@@ -638,9 +638,13 @@ PHASE_MONTHS = {"ncaab": (11, 12)}
 # the live early-K replay, curve fitted on 2024-25: check 2025-26 +0.0009 log
 # loss, p(worse) 0.03 on 5,814 games, 65%+ gap 0.020 unchanged; the 2026-27
 # games to 27 Nov +0.0024, p(worse) 0.11 on 1,175. Live neutral picks at 70%+
-# had landed 48 of 76 v 79% quoted. Inert until a --tune run writes the flag
-# into sports.json (rule 5). tools/ncaab_neutral_eval.py,
-# claude/ncaab-neutral-intercept-2026-11-27.md.
+# had landed 48 of 76 v 79% quoted. Inert until a --tune run wrote the flag
+# into sports.json (rule 5): live since 28 Nov 2026, the refit run at Douglas's
+# request for a re-evaluation of every sport's confidence (by then the listed
+# first side at a neutral court had landed 64 of 120 at 60%+ v 72.8% quoted,
+# z -4.9, the listed second side 35 of 51 v 69.4%). tools/ncaab_neutral_eval.py,
+# claude/ncaab-neutral-intercept-2026-11-27.md,
+# claude/model-reevaluation-2026-11-28.md.
 NEUTRAL0 = {"ncaab"}
 
 
