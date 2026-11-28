@@ -6,6 +6,12 @@ from unittest import mock
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import card_review_post as P
 
+# 28 Nov 2026: review_body runs the replay from 10 Nov in-process
+# (clean_window_reports); these tests feed their own replay files and stay
+# off the real archive. The section itself is tested in CleanWindow below.
+_REAL_CLEAN_WINDOW = P.clean_window_reports
+P.clean_window_reports = lambda *a, **k: ({}, {})
+
 
 def post_with(record):
     files = {"groupings-record.json": record}
@@ -275,6 +281,53 @@ class ContextPause(unittest.TestCase):
         self.assertEqual(P.context_pause_line({"pausedUntil": "2026-11-01T00:00Z"}, now), [])
         self.assertEqual(P.context_pause_line({"2026-11-14": 6}, now), [])
         self.assertEqual(P.context_pause_line({}, now), [])
+
+
+def _cw(v, d=None):
+    return {"from": "2026-11-10", "to": "2026-11-28", "days": 19, "variants": v}
+
+
+class CleanWindow(unittest.TestCase):
+    """28 Nov 2026: the real-price window (from 10 Nov) at both prices."""
+    LIVE = {"groups": 10, "won": 4, "expected": 4.2, "legs": 30, "return": 0.988}
+
+    def test_rules_rows_and_ahead_at_both(self):
+        first = _cw({"live": self.LIVE,
+                     "rule13": {"groups": 35, "won": 14, "expected": 13.95, "legs": 105, "return": 0.938, "vsLivePerDay": -0.23, "pWorse": 0.677, "daysDiffer": 18, "legsDiffer": 105},
+                     "pay15": {"groups": 12, "won": 10, "expected": 7.18, "legs": 24, "return": 1.41, "vsLivePerDay": 1.01, "pWorse": 0.074, "daysDiffer": 10, "legsDiffer": 24},
+                     "ladder": {"groups": 15, "won": 8, "expected": 6.2, "legs": 41, "return": 1.26, "vsLivePerDay": 0.81, "pWorse": 0.107, "daysDiffer": 10, "legsDiffer": 41}})
+        last = _cw({"live": self.LIVE,
+                    "rule13": {"groups": 34, "won": 13, "expected": 13.67, "legs": 102, "return": 0.874, "vsLivePerDay": -0.32, "pWorse": 0.708, "daysDiffer": 19, "legsDiffer": 102},
+                    "pay15": {"groups": 15, "won": 10, "expected": 8.94, "legs": 30, "return": 1.178, "vsLivePerDay": 0.71, "pWorse": 0.135, "daysDiffer": 11, "legsDiffer": 30},
+                    "ladder": {"groups": 15, "won": 3, "expected": 6.8, "legs": 41, "return": 0.46, "vsLivePerDay": -1.05, "pWorse": 0.9, "daysDiffer": 13, "legsDiffer": 41}})
+        body = "\n".join(P.clean_window_section(first, last))
+        self.assertIn("## The Card from 2026-11-10", body)
+        self.assertIn("| rule13 | 35 | 14 / 13.95 | -6.2% | -0.23 | 0.677 | 34 | 13 / 13.67 | -12.6% | -0.32 | 0.708 | 18 / 105 · 19 / 102 |", body)
+        self.assertIn("| ladder |", body)   # ahead at the first price: shown
+        self.assertIn("Ahead of live at both prices: pay15", body)
+        self.assertNotIn("ladder (differs", body)   # behind at the last: not named ahead
+        self.assertIn("under the 100-leg gate", body)
+        self.assertIn("Behind live at both prices: rule13.", body)
+
+    def test_rule6_family_and_empty_variants_are_not_candidates(self):
+        ahead = {"groups": 5, "won": 3, "expected": 2, "legs": 15, "return": 1.3, "vsLivePerDay": 0.7, "pWorse": 0.1, "daysDiffer": 4, "legsDiffer": 15}
+        v = {"live": self.LIVE, "under8": dict(ahead, base="rule6"),
+             "short": dict(ahead, groups=0, legs=0, legsDiffer=0)}
+        body = "\n".join(P.clean_window_section(_cw(v), _cw(v)))
+        self.assertNotIn("| under8 |", body)
+        self.assertNotIn("| short |", body)
+        self.assertIn("No variant is ahead of live at both prices", body)
+
+    def test_no_differing_legs_is_not_ahead_and_a_total_loss_shows(self):
+        v1 = {"live": self.LIVE, "m7opp5": {"groups": 8, "won": 4, "expected": 3.4, "legs": 24, "return": 1.2, "vsLivePerDay": 0.44, "pWorse": 0.0, "daysDiffer": 3, "legsDiffer": 3},
+              "lost": {"groups": 3, "won": 0, "expected": 1.2, "legs": 9, "return": 0.0, "vsLivePerDay": -0.5, "pWorse": 0.9, "daysDiffer": 3, "legsDiffer": 9}}
+        v2 = {"live": self.LIVE, "m7opp5": {"groups": 5, "won": 2, "expected": 2.3, "legs": 15, "return": 0.95, "vsLivePerDay": 0.40, "pWorse": 0.0, "daysDiffer": 1, "legsDiffer": 0}}
+        body = "\n".join(P.clean_window_section(_cw(v1), _cw(v2), rules=("lost",)))
+        self.assertIn("No variant is ahead of live at both prices", body)
+        self.assertIn("| lost | 3 | 0 / 1.2 | -100.0% |", body)
+
+    def test_nothing_when_the_replay_could_not_run(self):
+        self.assertEqual(P.clean_window_section({}, {}), [])
 
 
 if __name__ == "__main__":

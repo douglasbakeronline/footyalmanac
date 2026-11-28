@@ -49,6 +49,8 @@ before the 30 Nov read").
 - `python3 tools/card_replay.py --since 2026-11-10` (no `--recover`): with
   `card-leg-unreplayable` silent, its live row is the real Card's legs
   (`card-pool-coverage-2026-11-09.md`).
+  Since 28 Nov 2026 the nightly issue prints it at both prices ("The Card from
+  2026-11-10, the real-price window", `card-review-clean-window-2026-11-28.md`).
 - `flatstake` on the pool from 10 Nov, judged on return a unit, for
   `CARD_STAKE` (`card-staking-2026-11-09.md`, `card-record-at-stakes-2026-11-11.md`).
   Moot while the Card builds the 2x alone: every group is staked two units.
