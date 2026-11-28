@@ -91,6 +91,86 @@ def differs(r):
     return f"{r['daysDiffer']} / {r['legsDiffer']}"
 
 
+CLEAN_FROM = "2026-11-10"   # the first day every Card leg was archived at a real price (card-leg-unreplayable)
+CLEAN_RULES = ("rule13", "rule12")   # the 30 Nov question: rule 14 v these (claude/card-rule14-rule8-2026-11-19.md)
+
+
+def clean_window_reports(since=CLEAN_FROM):
+    """28 Nov 2026: the replay from `since` only, at the first and the last
+    pre-start price, run in-process (card_replay.main takes argv) so the
+    workflow is unchanged. From 10 Nov every Card leg reached the pool at a
+    real price, so the live row is the real Card's legs, which the whole
+    archive (from 29 Oct, mostly estimates to 9 Nov) is not
+    (claude/card-pool-coverage-2026-11-09.md). Returns (first, last); empty
+    dicts when the replay cannot run."""
+    import contextlib, io
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import card_replay as CR
+        out = []
+        for extra in ([], ["--closing"]):
+            CR.random.seed(7)   # the seed a standalone run starts from
+            with contextlib.redirect_stdout(io.StringIO()):
+                out.append(CR.main(["card_replay.py", "--since", since] + extra) or {})
+        return out[0], out[1]
+    except Exception as e:
+        print("clean window replay failed:", e, flush=True)
+        return {}, {}
+
+
+def _cw_cells(r):
+    if not r: return ["", "", "", "", ""]
+    ret = pct(r["return"] - 1) if r.get("return") is not None and r.get("groups") else "n/a"   # 0.0 is every group lost
+    return [str(r.get("groups", 0)), f"{r.get('won', 0)} / {r.get('expected', 0)}", ret,
+            "" if r.get("vsLivePerDay") is None else f"{r['vsLivePerDay']:+.2f}",
+            "" if r.get("pWorse") is None else str(r["pWorse"])]
+
+
+def _cw_ahead(r):
+    """Ahead of live on the days it differs. A rule 6 family variant (`base`
+    rule6) is one change to rule 6, not a candidate for the live rule
+    (claude/card-replay-rule6-family-2026-11-11.md), and a variant that built
+    nothing, or differs from live on no legs (a day live lost and it built
+    nothing), is ahead only by live's losses: neither is named."""
+    return bool(r) and r.get("base") != "rule6" and gate_legs(r) > 0 and (r.get("legsDiffer") or 0) > 0 \
+        and (r.get("vsLivePerDay") or 0) > 0 and r.get("pWorse") is not None \
+        and r["pWorse"] <= GATE_P and (r.get("daysDiffer") or 0) > 0
+
+
+def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES):
+    """28 Nov 2026: the review agenda's first re-read
+    (claude/card-review-agenda-2026-11-30.md, section 3), written into the
+    issue each night instead of run by hand: live, rule 13 and rule 12, and
+    every variant ahead of live (p(worse) at most 0.30 on days it differs) at
+    either price, from `since`, at both prices side by side. A variant is
+    named ahead only when it is ahead at both; the 100-leg gate is read on
+    the legs it differs on."""
+    fv, lv = (first or {}).get("variants") or {}, (last or {}).get("variants") or {}
+    if not fv and not lv: return []
+    ahead_any = sorted(v for v in set(fv) | set(lv) if v != "live" and v not in rules and (_cw_ahead(fv.get(v)) or _cw_ahead(lv.get(v))))
+    rows = [v for v in ("live",) + tuple(rules) if v in fv or v in lv] + ahead_any
+    span = f"{(first or last).get('from', since)} to {(first or last).get('to', '')}"
+    out = [f"## The Card from {since}, the real-price window ({span})", "",
+           "Every Card leg from 10 Nov reached the pool at a real price, so this live row is the real Card's legs; the table above reads from 29 Oct, mostly estimates to 9 Nov. "
+           "Rule 14 (live) against the 30 Nov question (rule 13, rule 12) and any variant ahead of live at either price.", "",
+           "| variant | first: groups | won / exp | return | v live / day | p(worse) | last: groups | won / exp | return | v live / day | p(worse) | differs, first / last: days / legs |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for v in rows:
+        d1, d2 = differs(fv.get(v) or {}), differs(lv.get(v) or {})
+        out.append("| " + " | ".join([v] + _cw_cells(fv.get(v)) + _cw_cells(lv.get(v)) + [f"{d1 or '-'} · {d2 or '-'}" if d1 or d2 else ""]) + " |")
+    both = [v for v in sorted(set(fv) & set(lv)) if v != "live" and _cw_ahead(fv[v]) and _cw_ahead(lv[v])]
+    if both:
+        out.append("Ahead of live at both prices: " + ", ".join(
+            f"{v} (differs on {fv[v]['daysDiffer']} day(s) and {fv[v]['legsDiffer']} legs at the first price, {lv[v].get('daysDiffer')} and {lv[v].get('legsDiffer')} at the last; "
+            f"{'at' if min(fv[v].get('legsDiffer') or 0, lv[v].get('legsDiffer') or 0) >= GATE_LEGS else 'under'} the {GATE_LEGS}-leg gate)" for v in both) + ".")
+    else:
+        out.append("No variant is ahead of live at both prices in this window.")
+    beh = [v for v in rules if (fv.get(v) or {}).get("vsLivePerDay") is not None and (lv.get(v) or {}).get("vsLivePerDay") is not None
+           and fv[v]["vsLivePerDay"] < 0 and lv[v]["vsLivePerDay"] < 0]
+    if beh: out.append("Behind live at both prices: " + ", ".join(beh) + ".")
+    return out + ["Advisory: a rule change still needs the gate on the whole archive and both football-data seasons; no Card rule changes before the 30 Nov read.", ""]
+
+
 def fill_lines(rep):
     """10 Nov 2026 (#155): each empty-day filler on its own days. fillwide is
     the page's fallback today; a filler is worth its place only if its own
@@ -1259,6 +1339,7 @@ def review_body():
         lines += fidelity_why(load("groupings-record.json"), rep, rep_close)
         lines += rule6_lines(rep)
         lines.append("")
+        lines += clean_window_section(*clean_window_reports())   # 28 Nov 2026: the agenda's re-read from 10 Nov
         lines += rules_section(rep, load("groupings-record.json"))
         lines.append("")
         lines += fill_lines(rep)
