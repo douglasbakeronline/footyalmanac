@@ -577,9 +577,12 @@ def summarise(days, label):
     return gs
 
 
-def main():
-    since = sys.argv[sys.argv.index("--since") + 1] if "--since" in sys.argv else None
-    use_pool, closing, recover = "--no-pool" not in sys.argv, "--closing" in sys.argv, "--recover" in sys.argv
+def main(argv=None):
+    # 28 Nov 2026: argv may be passed, so the nightly review can run the
+    # replay on another window in-process (card_review_post.clean_window_reports)
+    argv = sys.argv if argv is None else argv
+    since = argv[argv.index("--since") + 1] if "--since" in argv else None
+    use_pool, closing, recover = "--no-pool" not in argv, "--closing" in argv, "--recover" in argv
     rows = M.rows()
     by = legs_of(rows)
     if use_pool:
@@ -670,8 +673,8 @@ def main():
         print(f"  rule {r['rule']:>2} ({r['from']} to {r['to'] or 'now'}): {r['groups']} groups, won {r['won']} (expected {r['expected']}), "
               f"return {(r['return'] - 1) * 100:+.0f}%, {r['legs']} legs" + (f", v live {r['vsLivePerDay']:+.2f} a day, p(worse) {r['pWorse']}" if r.get("pWorse") is not None else "")
               + f"  {r['what']}" if r["groups"] else f"  rule {r['rule']:>2}: no groups  {r['what']}")
-    if "--json" in sys.argv:
-        with open(sys.argv[sys.argv.index("--json") + 1], "w") as f: json.dump(report, f, indent=1)
+    if "--json" in argv:
+        with open(argv[argv.index("--json") + 1], "w") as f: json.dump(report, f, indent=1)
     return report
 
 

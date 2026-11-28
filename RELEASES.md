@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-28-review-clean-window: the Card review reads the real-price window from 10 Nov (tag pending)
+
+**What changed:** the nightly Card review issue has a new section, "The Card from 2026-11-10, the real-price window": the replay from 10 Nov (every Card leg at a real price, so its live row is the real Card's legs) at the first and the last pre-start price side by side, for live, `rule13`, `rule12` and any variant ahead of live, naming a variant ahead only when it is ahead at both prices. The 30 Nov review agenda had asked for this re-read by hand. `card_replay.main` takes an argv so the review runs it in-process; the workflow is unchanged.
+**Evidence:** at 28 Nov, `rule13` -0.23 a day (p(worse) 0.68) at the first price and -0.32 (0.71) at the last; `rule12` +0.06 (0.48) and +0.00 (0.51). Ahead at both but under the 100-leg gate: `comp3` (12 and 21 differing legs), `pay15` (24 and 30), `m7opp9` and `m7short` on 3 to 9; a variant differing from live on no legs is not named ahead. `claude/card-review-clean-window-2026-11-28.md`.
+**Files:** `tools/card_replay.py`, `tools/card_review_post.py`, `tests/test_card_review_post.py`, `claude/card-review-clean-window-2026-11-28.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), the replay's numbers, `.github/`, the page, the record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-28-prime-filter: Prime, a filter in the Daily List's Sport row (tag pending)
 
 **What changed:** the Daily List's filter bar has a **Prime** button at the end of its Sport row, on or off like the sports beside it. It applies to the rows, the day ribbon's counts and At a glance, on the days ahead and on each of the seven days behind: every pinned and past pick now carries its pre-start price from the results ledger (`px`, `daylist.py`), since the page's own prices reach back to yesterday only. Prime keeps only Daily List picks (never the reserve) at 80%+, priced 1.10 to 1.40 at the price the row shows, with the college sports left out. It carries a chip, the count, a line saying what it is and how it has landed, and the address `#list?show=prime`; the glance and the day ribbon follow it. A pick with no price on file is not Prime.
