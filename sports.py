@@ -647,19 +647,41 @@ PHASE_MONTHS = {"ncaab": (11, 12)}
 # claude/model-reevaluation-2026-11-28.md.
 NEUTRAL0 = {"ncaab"}
 
+# A flatter slope at a neutral court in the early months (28 Nov 2026, the
+# owner's call, not a gate pass). November and December neutral-court games
+# are tournament games between sides from different conferences the ratings
+# have never seen meet, and the ratings' gap is worth less there. A sport here
+# also fits one slope, no intercept, on its early-season neutral games in the
+# fit window (the phase curve's "early" carries it as "nb") and a neutral game
+# in those months takes that slope in place of "b". College basketball, fitted
+# on 2024-25's 376 such games: 0.71 against 1.01 (standard error 0.135).
+# Against the neutral0 curve: check 2025-26 +0.0003 log loss over all 5,814
+# games, under rule 3's 0.0005 bar, which is why a session rejected it that
+# morning (claude/ncaab-neutral-slope-2026-11-28.md). On the games it touches:
+# check 349 games 0.6374 -> 0.6328 (p(worse) 0.26), this season 252 games
+# 0.6909 -> 0.6744 (0.01), both 601 games 0.6598 -> 0.6503 (0.02); 60-80%
+# neutral picks 58.7% landed v 68.5% quoted -> 64.0% v 67.2%. Douglas, shown
+# that: "Yes and push". It only ever lowers a quote. Review after next
+# November's games (tools/ncaab_neutral_slope_eval.py); an empty set here and
+# a --tune run takes it off. claude/model-reevaluation-2026-11-28.md.
+NEUTRAL_EARLY_B = {"ncaab"}
+NEUTRAL_B_MIN_N = 200   # fewer early neutral games in the fit window: no slope
+
 
 def calibrate(p, cal, when=None, neutral=False):
     """Raw Elo probability -> calibrated. cal = {"a", "b"}: logistic in the
     log-odds, two parameters, as football's temperature line. None = as is.
     A cal with "early" and "months" uses that curve for games in those months
     (needs `when`, an ISO date string). A cal with "neutral0" drops the
-    intercept for a game at a neutral site."""
+    intercept for a game at a neutral site, and there the early curve's "nb",
+    when it has one, is the slope in place of "b"."""
     if not cal:
         return p
     drop = bool(neutral and cal.get("neutral0"))
     if when and cal.get("early") and int(when[5:7]) in cal.get("months", ()):
         cal = cal["early"]
-    z = (0.0 if drop else cal["a"]) + cal["b"] * _logit(p)
+    b = cal["nb"] if drop and cal.get("nb") is not None else cal["b"]
+    z = (0.0 if drop else cal["a"]) + b * _logit(p)
     return 1 / (1 + math.exp(-max(min(z, 30), -30)))
 
 
@@ -685,11 +707,35 @@ def fit_calibration(preds, win):
     return {"a": round(a, 4), "b": round(b, 4)}
 
 
-def fit_phase_calibration(preds, win, months, neutral0=False):
+def fit_slope(preds, win):
+    """One slope, no intercept, on home-win for warm decided games in a
+    window: (slope, games). Newton's method, as fit_calibration."""
+    xs = [(_logit(ph), 1 if g["hs"] > g["as"] else 0) for g, ph, warm in preds
+          if warm and in_window(g, win) and g["hs"] != g["as"]]
+    b = 1.0
+    for _ in range(50):
+        gb = hbb = 0.0
+        for x, y in xs:
+            p = 1 / (1 + math.exp(-max(min(b * x, 30), -30)))
+            gb += (p - y) * x
+            hbb += p * (1 - p) * x * x
+        if not hbb:
+            break
+        db = gb / hbb
+        b -= db
+        if abs(db) < 1e-9:
+            break
+    return round(b, 4), len(xs)
+
+
+def fit_phase_calibration(preds, win, months, neutral0=False, neutral_b=False):
     """The late-season curve as the base ("a", "b") and the early one under
     "early", each fitted on the window only. neutral0: fitted on games at a
     venue only, and the cal says so (`calibrate` then drops "a" at a neutral
-    site)."""
+    site). neutral_b (with neutral0): the early curve also carries "nb", one
+    slope fitted on the window's early-season neutral games, when there are
+    NEUTRAL_B_MIN_N of them."""
+    neutral_early = [x for x in preds if x[0].get("neutral") and int(x[0]["when"][5:7]) in months]
     if neutral0:
         preds = [x for x in preds if not x[0].get("neutral")]
     early = [x for x in preds if int(x[0]["when"][5:7]) in months]
@@ -698,6 +744,10 @@ def fit_phase_calibration(preds, win, months, neutral0=False):
            "months": list(months)}
     if neutral0:
         out["neutral0"] = True
+        if neutral_b:
+            nb, n = fit_slope(neutral_early, win)
+            if n >= NEUTRAL_B_MIN_N:
+                out["early"]["nb"] = nb
     return out
 
 
@@ -798,7 +848,8 @@ def tune_sport(sport, verbose=True):
         return abs(sum(r[0] for r in g) / len(g) - sum(r[1] for r in g) / len(g)) if g else 0.0
     if sport in PHASE_MONTHS:
         # season-phase curve instead of the single one, same gates
-        cal = fit_phase_calibration(preds, FIT, PHASE_MONTHS[sport], neutral0=sport in NEUTRAL0)
+        cal = fit_phase_calibration(preds, FIT, PHASE_MONTHS[sport], neutral0=sport in NEUTRAL0,
+                                    neutral_b=sport in NEUTRAL_EARLY_B)
         ll_cal, rows_chk_cal = losses(preds, CHECK, cal)
         m_c, sd_c, pw_c = paired(ll_cal, ll_new) if n else (0, 0, 1)
     gap_raw, gap_cal = top_gap(rows_chk), top_gap(rows_chk_cal)
