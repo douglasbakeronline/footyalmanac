@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-28T19:13:37Z",
+ "graded": "2026-11-28T21:08:55Z",
  "overall": {
   "groups": 161,
   "settled": 160,
@@ -96,7 +96,7 @@
    "n": 10,
    "shortened": 1,
    "drifted": 5,
-   "mean": -0.0093
+   "mean": -0.0086
   }
  },
  "cardLiveRule": 14,
@@ -190,18 +190,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 93,
-   "won": 81,
-   "rate": 0.871,
-   "quoted": 0.8714,
-   "returned": 89.32,
-   "ret": -0.0396
+   "n": 94,
+   "won": 82,
+   "rate": 0.8723,
+   "quoted": 0.8722,
+   "returned": 90.32,
+   "ret": -0.0391
   },
   "notAtBook": {
-   "n": 203,
-   "won": 193,
-   "rate": 0.9507,
-   "quoted": 0.9159
+   "n": 208,
+   "won": 197,
+   "rate": 0.9471,
+   "quoted": 0.9161
   },
   "unchecked": {
    "n": 44,
@@ -256,17 +256,17 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 44,
-     "won": 38,
-     "rate": 0.8636,
-     "quoted": 0.902,
-     "returned": 39.99,
-     "ret": -0.0911
+     "n": 45,
+     "won": 39,
+     "rate": 0.8667,
+     "quoted": 0.9029,
+     "returned": 40.99,
+     "ret": -0.0891
     },
     "notAtBook": {
-     "n": 195,
-     "won": 185,
-     "rate": 0.9487,
+     "n": 200,
+     "won": 189,
+     "rate": 0.945,
      "quoted": 0.9184
     },
     "unchecked": {
@@ -1047,7 +1047,7 @@
    "n": 109,
    "shortened": 36,
    "drifted": 44,
-   "mean": -0.0046
+   "mean": -0.0045
   }
  },
  "cardWide": {
@@ -1425,7 +1425,7 @@
     "n": 10,
     "shortened": 1,
     "drifted": 5,
-    "mean": -0.0093
+    "mean": -0.0086
    }
   }
  },
@@ -1452,7 +1452,7 @@
     "n": 63,
     "shortened": 18,
     "drifted": 26,
-    "mean": -0.003
+    "mean": -0.0029
    }
   },
   "Daytime": {
@@ -2057,7 +2057,7 @@
        "when": "2026-11-29T01:00:00Z",
        "odds": 1.37,
        "best": 1.4,
-       "lastOdds": 1.4,
+       "lastOdds": 1.39,
        "lockOdds": 1.45,
        "lockBest": 1.5,
        "lockBook": "Betfair",
