@@ -2686,9 +2686,9 @@
      "edge": -0.0808,
      "basis": "model",
      "firstOdds": 1.44,
-     "lastOdds": 1.59,
-     "lastBest": 1.6,
-     "lastAt": "2026-11-28T22:30:47Z",
+     "lastOdds": 1.62,
+     "lastBest": 1.62,
+     "lastAt": "2026-11-28T22:44:24Z",
      "lockPrice": {
       "odds": 1.55,
       "best": 1.6,
@@ -3981,7 +3981,7 @@
      "firstOdds": 1.4,
      "lastOdds": 1.39,
      "lastBest": 1.4,
-     "lastAt": "2026-11-28T22:30:47Z",
+     "lastAt": "2026-11-28T22:44:24Z",
      "lockPrice": {
       "odds": 1.45,
       "best": 1.5,
