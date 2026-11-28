@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-28T21:57:24Z",
+ "graded": "2026-11-28T22:30:58Z",
  "overall": {
   "groups": 161,
   "settled": 160,
@@ -198,10 +198,10 @@
    "ret": -0.0391
   },
   "notAtBook": {
-   "n": 209,
-   "won": 198,
-   "rate": 0.9474,
-   "quoted": 0.9163
+   "n": 210,
+   "won": 199,
+   "rate": 0.9476,
+   "quoted": 0.9161
   },
   "unchecked": {
    "n": 44,
@@ -264,10 +264,10 @@
      "ret": -0.0891
     },
     "notAtBook": {
-     "n": 201,
-     "won": 190,
-     "rate": 0.9453,
-     "quoted": 0.9186
+     "n": 202,
+     "won": 191,
+     "rate": 0.9455,
+     "quoted": 0.9184
     },
     "unchecked": {
      "n": 13,
@@ -654,18 +654,18 @@
    "ncaab|duquesne dukes|south carolina state bulldogs|2026-11-29": 0,
    "ncaab|notre dame fighting irish|stonehill skyhawks|2026-11-29": 0,
    "ncaab|app state mountaineers|dartmouth big green|2026-11-29": -1,
-   "ncaab|uic flames|canisius golden griffins|2026-11-29": -1,
-   "ncaab|oregon state beavers|milwaukee panthers|2026-11-29": -1,
+   "ncaab|uic flames|canisius golden griffins|2026-11-29": 0,
+   "ncaab|oregon state beavers|milwaukee panthers|2026-11-29": 0,
    "ncaab|tulsa golden hurricane|iu indianapolis jaguars|2026-11-29": -1,
    "ncaab|sacred heart pioneers|njit highlanders|2026-11-29": -1,
-   "ncaab|tulane green wave|ul monroe warhawks|2026-11-29": -1,
-   "ncaab|charlotte 49ers|western carolina catamounts|2026-11-29": -1,
+   "ncaab|tulane green wave|ul monroe warhawks|2026-11-29": 0,
+   "ncaab|charlotte 49ers|western carolina catamounts|2026-11-29": 0,
    "ncaab|longwood lancers|maryland eastern shore hawks|2026-11-29": -1,
-   "ncaab|wyoming cowboys|eastern washington eagles|2026-11-29": -1,
-   "ncaab|oklahoma state cowboys|tennessee state tigers|2026-11-29": -1,
+   "ncaab|wyoming cowboys|eastern washington eagles|2026-11-29": 0,
+   "ncaab|oklahoma state cowboys|tennessee state tigers|2026-11-29": 0,
    "ncaab|houston cougars|queens university royals|2026-11-29": -1,
    "ncaab|southern miss golden eagles|grambling tigers|2026-11-29": -1,
-   "ncaab|stanford cardinal|portland pilots|2026-11-29": -1,
+   "ncaab|stanford cardinal|portland pilots|2026-11-29": 0,
    "ncaab|american university eagles|hampton pirates|2026-11-29": -1,
    "ncaab|texas state bobcats|nicholls colonels|2026-11-29": -1,
    "ncaab|ohio state buckeyes|lipscomb bisons|2026-11-29": -1,
