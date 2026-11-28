@@ -1,5 +1,7 @@
 # College basketball: a flatter slope at neutral sites, rejected (28 Nov 2026)
 
+**Overtaken the same evening:** Douglas, shown the read on the 601 touched games (both unseen seasons, p(worse) 0.02), switched the early-months slope on as the owner's call (`sports.NEUTRAL_EARLY_B`, `nb` 0.7085). The gate result below stands as written. `claude/model-reevaluation-2026-11-28.md`.
+
 HQ's backlog, "Reserve (other sports) landing below its quotes" (z -3.2, 301 of 452 over 28 days). Located on `sports-graded.json` (tally only, rule 1), reserve-only picks from 31 Oct:
 
 | group | picks | landed | quoted | z |

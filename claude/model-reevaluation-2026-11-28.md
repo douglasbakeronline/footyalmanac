@@ -16,7 +16,8 @@ across all sports."
 - Its tested fix had been sitting switched off since 27 Nov, waiting for a
   by-hand refit. **Switched on in this release.**
 - Three smaller inconsistencies are measured below and not changed, each
-  with the test that would settle it. Two are decisions for Douglas.
+  with the test that would settle it. Two were decisions for Douglas, and he
+  took them that evening ("Yes and push"): see "Douglas's answer" below.
 
 ## Method
 
@@ -128,11 +129,11 @@ every game and this touches six in a hundred. On the games it touches:
 | This season | 252 | 0.6909 to 0.6744 | 0.01 | 52.5% v 68.1% | 60.0% v 66.8% |
 | Both, neither fitted on | 601 | 0.6598 to 0.6503 | 0.02 | 58.7% v 68.5% | 64.0% v 67.2% |
 
-Not shipped: the gate failed and Rule 3 is the rule. **It is Douglas's call**
-whether to switch it on as the owner's decision, as he has with Card rules.
-The case for: same sign in three seasons, 601 unseen games at p 0.02, and it
-only ever lowers a quote. The case against: one more exception to the gate.
-Until then the Neutral mark and the Caution tier flag these rows.
+Not shipped with the review: the gate failed and Rule 3 is the rule. It was
+put to Douglas as his call, as with the Card rules. The case for: same sign
+in three seasons, 601 unseen games at p 0.02, and it only ever lowers a
+quote. The case against: one more exception to the gate. He switched it on
+that evening (below).
 
 ## The smaller inconsistencies, measured and left
 
@@ -225,7 +226,8 @@ quote on both tours at every band from 50% up.
 ## Shipped
 
 - `sports.json`: college basketball refitted with `neutral0` (the one
-  number that moves). No other sport's entry changed.
+  number that moves; #593), then with the early neutral slope `nb` 0.7085
+  (the owner's call, the same evening). No other sport's entry changed.
 - `tools/confidence_review.py`: this review, re-runnable.
 - `tests/test_sports_neutral_cal.py`: the live curve must carry the flag.
 
@@ -235,19 +237,56 @@ Football (engine, `calibration.json`), tennis, the NFL, rugby, the list
 rule and every bar (college basketball stays 85%), the Card, the Neutral
 mark, the record. Past picks keep the numbers they were published with.
 
-## For Douglas
+## Douglas's answer (28 Nov, 21:38: "Yes and push")
 
-1. **The neutral-court slope** (above): switch it on as the owner's call, or
-   wait for next November's games. It would take November and December
-   neutral picks from about 68% quoted to about 62%.
-2. **Roll the Elo sports' fit windows forward a season**, as football's
-   already are. It is the proper cure for college basketball's middle bands
-   and should be settled before January.
+Shown the review's summary with three calls (merge the fix, the neutral
+slope, the fit windows). #593 merged at once. Then:
+
+### The early neutral-court slope, switched on (the owner's call)
+
+`sports.NEUTRAL_EARLY_B` (college basketball alone): the season-phase fit
+also fits one slope, no intercept, on the fit window's early-season neutral
+games (`fit_slope`; at least `NEUTRAL_B_MIN_N` 200 of them) and writes it on
+the early curve as `nb`; `calibrate` uses it in place of `b` at a neutral
+court in those months. `sports.py --tune --only ncaab` wrote 0.7085 (376
+games); the check season's log loss reads 0.5463 and the list bar stays 85%.
+Not a gate pass: the numbers are the table above. On the 25 neutral-court
+games on the 28 Nov board, from the 16 Nov curve to the intercept fix to the
+slope: picks at 70%+ 7, 7, 1; reserve level (62%+) 15, 10, 9; the one
+list-level pick (Florida State v West Florida, 89%) 86% then 79%. The slope
+step takes 3.4 points off a neutral pick on average, 7.9 at most, never
+changes the side picked, and touches no venue game.
+
+What it costs: a true mismatch at a neutral court is quoted lower than it
+should be. What would take it off: `NEUTRAL_EARLY_B` emptied and a refit.
+Review after next November's games with
+`tools/ncaab_neutral_slope_eval.py`: if the check gain on the touched games
+has gone or reversed, off.
+
+### The fit windows, tested and not moved
+
+Against the curve now live (intercept fix and slope), on this season's
+replay (1,262 games), the phase curve refitted on newer seasons:
+
+| Fitted on | Log loss | Change | p(worse) |
+|---|---|---|---|
+| 2024-25 (live) | 0.4899 | | |
+| 2025-26 alone | 0.4911 | +0.0012 | 0.75 |
+| 2024-25 and 2025-26 | 0.4901 | +0.0002 | 0.60 |
+| Both, cubic early curve | 0.4902 | +0.0003 | 0.54 |
+
+None passes; the earlier gain was the neutral slope, which is now live. So
+the windows stay. This season's 60 to 80% picks still land under quote on the
+replay (439 games, 65.6% v 70.1%) and no curve fitted on a past season mends
+it. The late-season curve cannot be judged until there are January games:
+re-run then (`tools/confidence_review.py --replay`), and roll the windows
+only if a refit beats live at the gate.
 
 ## Roll back
 
-`git revert` the merge. `sports.json` then carries the 16 Nov curve again,
-with the home term back at a neutral court.
+`git revert` the merge. Reverting the slope's merge alone leaves the
+intercept fix live; reverting #593 as well brings back the 16 Nov curve, with
+the home term back at a neutral court.
 
 ## Re-run
 

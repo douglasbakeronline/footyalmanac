@@ -1,5 +1,7 @@
 """College basketball: a separate (flatter) slope at a neutral site, early season. Advisory, writes nothing.
-Rejected 28 Nov 2026: check-season gain +0.00028 under the 0.0005 bar. claude/ncaab-neutral-slope-2026-11-28.md"""
+Rejected 28 Nov 2026: check-season gain +0.00028 under the 0.0005 bar. claude/ncaab-neutral-slope-2026-11-28.md
+Switched on that evening as the owner's call (sports.NEUTRAL_EARLY_B); this tool is its yearly review.
+Run it against the neutral0 curve without the slope: it refits that base itself."""
 import sys, math, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, 'tools'))
