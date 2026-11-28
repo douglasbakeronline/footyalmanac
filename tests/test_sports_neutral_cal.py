@@ -57,6 +57,16 @@ class NeutralIntercept(unittest.TestCase):
         self.assertEqual(sports.NEUTRAL0, {"ncaab"})
         self.assertTrue(sports.NEUTRAL0 <= set(sports.PHASE_MONTHS))
 
+    def test_live_curve_carries_the_flag(self):
+        # 28 Nov 2026: the refit that switched it on. A later sports.json
+        # written without the flag would hand the +0.31 back to the side
+        # ESPN lists first at a neutral court.
+        cal = (sports.load_params().get("ncaab") or {}).get("cal") or {}
+        self.assertTrue(cal.get("neutral0"))
+        when = "2026-11-29T20:00Z"
+        self.assertAlmostEqual(sports.calibrate(0.64, cal, when, True) + sports.calibrate(0.36, cal, when, True), 1.0, places=9)
+        self.assertLess(sports.calibrate(0.7, cal, when, True), sports.calibrate(0.7, cal, when, False))
+
 
 if __name__ == "__main__":
     unittest.main()
