@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T22:43:02Z",
+ "graded": "2026-11-29T23:03:00Z",
  "overall": {
   "groups": 166,
   "settled": 161,
@@ -198,9 +198,9 @@
    "ret": -0.0328
   },
   "notAtBook": {
-   "n": 233,
-   "won": 219,
-   "rate": 0.9399,
+   "n": 236,
+   "won": 222,
+   "rate": 0.9407,
    "quoted": 0.9141
   },
   "unchecked": {
@@ -264,9 +264,9 @@
      "ret": -0.087
     },
     "notAtBook": {
-     "n": 225,
-     "won": 211,
-     "rate": 0.9378,
+     "n": 228,
+     "won": 214,
+     "rate": 0.9386,
      "quoted": 0.9161
     },
     "unchecked": {
