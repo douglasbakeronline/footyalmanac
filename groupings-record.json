@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T19:38:42Z",
+ "graded": "2026-11-29T21:09:15Z",
  "overall": {
   "groups": 166,
   "settled": 161,
@@ -7,8 +7,8 @@
   "z": -1.17,
   "lost": 112,
   "pending": 5,
-  "legs": 612,
-  "legsWon": 450,
+  "legs": 613,
+  "legsWon": 451,
   "returned": 138.41,
   "staked": 161,
   "returnedBest": 144.22,
@@ -20,7 +20,7 @@
   "unitsReturnedBest": 165.72,
   "clv": {
    "n": 207,
-   "shortened": 77,
+   "shortened": 78,
    "drifted": 82,
    "mean": -0.0011
   }
@@ -94,9 +94,9 @@
   "unitsReturnedBest": 5.12,
   "clv": {
    "n": 15,
-   "shortened": 1,
+   "shortened": 2,
    "drifted": 8,
-   "mean": -0.011
+   "mean": -0.0099
   }
  },
  "cardLiveRule": 14,
@@ -190,18 +190,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 96,
-   "won": 84,
-   "rate": 0.875,
-   "quoted": 0.8714,
-   "returned": 92.58,
-   "ret": -0.0356
+   "n": 98,
+   "won": 86,
+   "rate": 0.8776,
+   "quoted": 0.8713,
+   "returned": 94.79,
+   "ret": -0.0328
   },
   "notAtBook": {
-   "n": 223,
-   "won": 209,
-   "rate": 0.9372,
-   "quoted": 0.9154
+   "n": 227,
+   "won": 213,
+   "rate": 0.9383,
+   "quoted": 0.9146
   },
   "unchecked": {
    "n": 46,
@@ -256,18 +256,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 45,
-     "won": 39,
-     "rate": 0.8667,
-     "quoted": 0.9029,
-     "returned": 40.99,
-     "ret": -0.0891
+     "n": 46,
+     "won": 40,
+     "rate": 0.8696,
+     "quoted": 0.9032,
+     "returned": 42.0,
+     "ret": -0.087
     },
     "notAtBook": {
-     "n": 215,
-     "won": 201,
-     "rate": 0.9349,
-     "quoted": 0.9176
+     "n": 219,
+     "won": 205,
+     "rate": 0.9361,
+     "quoted": 0.9167
     },
     "unchecked": {
      "n": 13,
@@ -278,12 +278,12 @@
    },
    "nfl": {
     "atBook": {
-     "n": 4,
-     "won": 4,
+     "n": 5,
+     "won": 5,
      "rate": 1.0,
-     "quoted": 0.8343,
-     "returned": 4.48,
-     "ret": 0.12
+     "quoted": 0.8292,
+     "returned": 5.68,
+     "ret": 0.136
     },
     "notAtBook": {
      "n": 0,
@@ -649,7 +649,7 @@
    "football|slavia praha|baník ostrava|2026-11-29": 1.2,
    "football|virtus|cailungo|2026-11-29": 1.15,
    "nfl|cincinnati bengals|new orleans saints|2026-11-29": 1.2,
-   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.22,
+   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.2,
    "ncaab|santa clara broncos|utah tech trailblazers|2026-11-29": 0,
    "ncaab|duquesne dukes|south carolina state bulldogs|2026-11-29": 0,
    "ncaab|notre dame fighting irish|stonehill skyhawks|2026-11-29": 0,
@@ -674,17 +674,17 @@
    "ncaab|washington huskies|norfolk state spartans|2026-11-30": 0,
    "ncaab|grand canyon lopes|incarnate word cardinals|2026-11-30": 0,
    "ncaab|texas a&m-corpus christi islanders|southwestern adventist knights|2026-11-30": -1,
-   "ncaab|uconn huskies|rider broncs|2026-11-30": -1,
+   "ncaab|uconn huskies|rider broncs|2026-11-30": 0,
    "football|waterhouse|molynes united|2026-11-30": 0,
-   "football|al bukayriyah|al ula|2026-12-01": 0,
+   "football|al bukayriyah|al ula|2026-12-01": 1.22,
    "nba|milwaukee bucks|san antonio spurs|2026-12-01": -1,
    "ncaab|kennesaw state owls|florida a&m rattlers|2026-12-01": -1,
    "ncaab|mcneese cowboys|champion christian tigers|2026-12-01": -1,
-   "ncaab|wichita state shockers|southeast missouri state redhawks|2026-12-01": -1,
-   "ncaab|missouri state bears|lindenwood lions|2026-12-01": -1,
-   "ncaab|murray state racers|washington state cougars|2026-12-01": -1,
+   "ncaab|wichita state shockers|southeast missouri state redhawks|2026-12-01": 0,
+   "ncaab|missouri state bears|lindenwood lions|2026-12-01": 0,
+   "ncaab|murray state racers|washington state cougars|2026-12-01": 0,
    "ncaab|houston christian huskies|western illinois leathernecks|2026-12-01": -1,
-   "ncaab|arizona state sun devils|montana grizzlies|2026-12-01": -1,
+   "ncaab|arizona state sun devils|montana grizzlies|2026-12-01": 0,
    "ncaab|southern jaguars|champion christian tigers|2026-12-01": -1,
    "ncaab|st. john's red storm|columbia lions|2026-12-01": -1,
    "ncaab|app state mountaineers|carolina university bruins|2026-12-01": -1,
@@ -752,9 +752,9 @@
    "unitsReturnedBest": 52.2,
    "clv": {
     "n": 100,
-    "shortened": 29,
+    "shortened": 30,
     "drifted": 40,
-    "mean": -0.0066
+    "mean": -0.0065
    }
   },
   "Card 3x": {
@@ -1069,9 +1069,9 @@
   "unitsReturnedBest": 61.12,
   "clv": {
    "n": 114,
-   "shortened": 36,
+   "shortened": 37,
    "drifted": 47,
-   "mean": -0.005
+   "mean": -0.0048
   }
  },
  "cardWide": {
@@ -1208,8 +1208,8 @@
   "z": 0.2,
   "lost": 1,
   "pending": 1,
-  "legs": 8,
-  "legsWon": 7,
+  "legs": 9,
+  "legsWon": 8,
   "returned": 2.24,
   "staked": 2,
   "returnedBest": 2.29,
@@ -1221,9 +1221,9 @@
   "unitsReturnedBest": 2.29,
   "clv": {
    "n": 8,
-   "shortened": 4,
+   "shortened": 5,
    "drifted": 2,
-   "mean": 0.0215
+   "mean": 0.0235
   }
  },
  "cardDaily": {
@@ -1246,9 +1246,9 @@
   "unitsReturnedBest": 11.12,
   "clv": {
    "n": 31,
-   "shortened": 14,
+   "shortened": 15,
    "drifted": 11,
-   "mean": 0.0019
+   "mean": 0.0025
   }
  },
  "cardListLong": {
@@ -1447,9 +1447,9 @@
    "unitsReturnedBest": 5.12,
    "clv": {
     "n": 15,
-    "shortened": 1,
+    "shortened": 2,
     "drifted": 8,
-    "mean": -0.011
+    "mean": -0.0099
    }
   }
  },
@@ -1474,9 +1474,9 @@
    "unitsReturnedBest": 48.68,
    "clv": {
     "n": 68,
-    "shortened": 18,
+    "shortened": 19,
     "drifted": 29,
-    "mean": -0.0039
+    "mean": -0.0036
    }
   },
   "Daytime": {
@@ -1849,7 +1849,7 @@
        "when": "2026-11-30T02:00Z",
        "odds": 1.28,
        "best": 1.28,
-       "lastOdds": 1.28,
+       "lastOdds": 1.26,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1883,9 +1883,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Slavia Praha",
@@ -1921,8 +1921,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8084,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "19-9",
        "opp": 5.15,
        "rule12Fault": null,
        "r12": false
@@ -1955,7 +1955,7 @@
        "when": "2026-11-30T02:00Z",
        "odds": 1.28,
        "best": 1.28,
-       "lastOdds": 1.28,
+       "lastOdds": 1.26,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -2041,7 +2041,7 @@
        "when": "2026-11-30T02:00Z",
        "odds": 1.28,
        "best": 1.28,
-       "lastOdds": 1.28,
+       "lastOdds": 1.26,
        "lockOdds": 1.28,
        "lockBest": 1.28,
        "lockBook": null,
