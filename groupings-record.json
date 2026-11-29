@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T19:15:51Z",
+ "graded": "2026-11-29T19:38:42Z",
  "overall": {
   "groups": 166,
   "settled": 161,
@@ -22,7 +22,7 @@
    "n": 207,
    "shortened": 77,
    "drifted": 82,
-   "mean": -0.0012
+   "mean": -0.0011
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 15,
    "shortened": 1,
    "drifted": 8,
-   "mean": -0.0115
+   "mean": -0.011
   }
  },
  "cardLiveRule": 14,
@@ -754,7 +754,7 @@
     "n": 100,
     "shortened": 29,
     "drifted": 40,
-    "mean": -0.0067
+    "mean": -0.0066
    }
   },
   "Card 3x": {
@@ -1221,9 +1221,9 @@
   "unitsReturnedBest": 2.29,
   "clv": {
    "n": 8,
-   "shortened": 3,
+   "shortened": 4,
    "drifted": 2,
-   "mean": 0.0205
+   "mean": 0.0215
   }
  },
  "cardDaily": {
@@ -1246,9 +1246,9 @@
   "unitsReturnedBest": 11.12,
   "clv": {
    "n": 31,
-   "shortened": 13,
+   "shortened": 14,
    "drifted": 11,
-   "mean": 0.0017
+   "mean": 0.0019
   }
  },
  "cardListLong": {
@@ -1449,7 +1449,7 @@
     "n": 15,
     "shortened": 1,
     "drifted": 8,
-    "mean": -0.0115
+    "mean": -0.011
    }
   }
  },
@@ -1476,7 +1476,7 @@
     "n": 68,
     "shortened": 18,
     "drifted": 29,
-    "mean": -0.004
+    "mean": -0.0039
    }
   },
   "Daytime": {
@@ -1723,7 +1723,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.22,
        "best": 1.22,
-       "lastOdds": 1.24,
+       "lastOdds": 1.23,
        "lockOdds": 1.22,
        "lockBest": 1.22,
        "lockBook": null,
@@ -1829,7 +1829,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.24,
        "best": 1.24,
-       "lastOdds": 1.24,
+       "lastOdds": 1.23,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1935,7 +1935,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.24,
        "best": 1.24,
-       "lastOdds": 1.24,
+       "lastOdds": 1.23,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
