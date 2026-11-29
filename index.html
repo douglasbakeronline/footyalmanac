@@ -8037,6 +8037,21 @@ function placeHabit(t) {
   if (!t || !t.n) return `<b>Place once, before the first start.</b> Nearer it than not: ${why}`;
   const on = `on ${t.n} settled Card-rule picks${t.at ? ` to ${fmtShort(t.at)}` : ""}`;
   const pts = Math.abs(t.lateGainPct).toFixed(1);
+  // 29 Nov 2026: the read by sport (price_timing.by_sport_read). When the sports
+  // read differently, say which: the pooled "late" of 28 Nov was the NBA alone
+  // (117 picks, +3.3 points), football read nothing (169 picks, -0.4).
+  const bs = Object.entries(t.bySport || {});
+  const reads = new Set(bs.map(([, v]) => v.read));
+  if (bs.length > 1 && reads.size > 1) {
+    const nm = sp => ({football:"Football", tennis:"Tennis", nba:"NBA", nfl:"NFL", rugby:"Rugby", ncaab:"College basketball", cfb:"College football"}[sp] || sp);
+    const one = ([sp, v]) => {
+      const p = Math.abs(v.lateGainPct).toFixed(1);
+      if (v.read === "take the price late") return `<b>${nm(sp)} picks late</b>, nearer the start than not: the last price before it paid ${p} points more than the first on ${v.n} settled picks.`;
+      if (v.read === "take the price when published") return `<b>${nm(sp)} picks early</b>, soon after the group is published: the first price paid ${p} points more than the last on ${v.n} settled picks.`;
+      return `${nm(sp)} picks any time before the start: the first and the last pre-start prices paid about the same on ${v.n} settled picks.`;
+    };
+    return `<b>Place once, before the first start.</b> ${bs.map(one).join(" ")} A group is one slip: with a late pick in it, place it late. It can still change until its first start, so check it before the first kick-off.`;
+  }
   if (t.read === "take the price late")
     return `<b>Place once, late.</b> Any time before a group's first kick-off, nearer it than not: ${on} the last price before the start paid ${pts} points more than the first, and ${why}`;
   if (t.read === "take the price when published")

@@ -113,10 +113,24 @@ class PriceTiming(unittest.TestCase):
         with mock.patch.object(PT, "settle", lambda L, idx=None: [dict(l, won=True) for l in L]):
             r = PT.page_read(self.dir, now=now)
             self.assertEqual((r["n"], r["won"], r["read"], r["at"], r["rule"]), (5, 5, "too few legs to read", "2026-11-22", G.CARD_RULE))
-            self.assertEqual(set(r), {"n", "won", "lateGainPct", "p", "read", "lastMedianH", "at", "rule"})
+            self.assertEqual(set(r), {"n", "won", "lateGainPct", "p", "read", "lastMedianH", "at", "rule", "bySport"})
+            self.assertEqual(r["bySport"], {})                               # 29 Nov 2026: no sport has MIN_READ legs here
             self.assertEqual(PT.page_read(tempfile.mkdtemp(), now=now), {"n": 0, "at": "2026-11-22", "rule": G.CARD_RULE})
         with mock.patch.object(PT, "page_read", side_effect=OSError("no archive")):
             self.assertIsNone(G.timing_page())                               # the page then makes no price claim
+
+    def test_by_sport_read(self):
+        # 29 Nov 2026: each sport read apart, only on MIN_READ+ settled legs, so a
+        # pooled "late" carried by one sport says which (NBA +3.3 v football -0.4)
+        S = [dict(fb(i, 1.30, 1.36), sport="nba", won=True, date=f"2026-11-{10 + i % 15:02d}") for i in range(60)]
+        S += [dict(fb(i, 1.30, 1.30 + (0.06, -0.06, 0.03, -0.02, -0.01)[i % 5]), won=True, date=f"d{i}") for i in range(60)]
+        S += [dict(tennis(i, 1.25, 1.40), won=True) for i in range(10)]
+        r = PT.by_sport_read(S)
+        self.assertEqual(set(r), {"nba", "football"})                        # tennis: 10 legs, no read
+        self.assertEqual(r["nba"]["read"], "take the price late"); self.assertEqual(r["nba"]["n"], 60)
+        self.assertAlmostEqual(r["nba"]["lateGainPct"], 6.0, places=2)
+        self.assertEqual(r["football"]["read"], "no clear read")
+        self.assertEqual(PT.by_sport_read([]), {})
 
     def test_empty(self):
         self.assertEqual(PT.report([]), {"legs": 0, "lastAfterStart": 0})

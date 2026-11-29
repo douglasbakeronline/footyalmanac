@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-place-habit-by-sport: the "Place once" habit says which sport the price-timing read comes from (tag pending)
+
+**What changed:** the Bets tab's first habit had told every reader to place every group late since 28 Nov. That read was the NBA alone. When the sports read differently, the habit now names each: football picks any time before the start, NBA picks late, and a group with a late pick in it is placed late. `price_timing.page_read` carries `bySport` (each sport with 50+ settled legs, the same read and bar as the pooled one).
+**Evidence:** settled Card-rule legs from 30 Oct at first v last pre-start price: NBA 117 legs, +3.33 points a single late, p 0.024; football 169 legs, -0.37, p 0.84; pooled 295, +1.11, p 0.098. `claude/place-habit-by-sport-2026-11-29.md`. Checked at 1280 and 400 wide.
+**Files:** `tools/price_timing.py`, `index.html`, `tests/test_price_timing.py`, `claude/place-habit-by-sport-2026-11-29.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), `CARD_BOOK`, the push times, the record, the nightly review.
+**Roll back:** `git revert` the merge; the habit then reads the pooled line only.
+
 ## 2026-11-28-ncaab-neutral-slope-on: College basketball's early-season neutral-court slope switched on, the owner's call (tag pending)
 
 **What changed:** a college basketball game at a neutral court in November or December is now quoted on a flatter slope (0.71 against 1.01): the ratings' gap is worth less in tournament games between sides that have never met. `sports.NEUTRAL_EARLY_B`; the season-phase fit writes the slope on the early curve as `nb` (`fit_slope`, 376 games of 2024-25), `calibrate` reads it only at a neutral court in those months. On the 25 neutral-court games on the 28 Nov board: picks at 70%+ fall from 7 to 1, the slope takes 3.4 points off a pick on average and 7.9 at most, no pick changes side, no venue game moves.
