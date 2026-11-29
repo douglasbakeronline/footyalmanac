@@ -110,6 +110,30 @@ class TestDecisions(unittest.TestCase):
         self.assertIn("rule 14 not behind on the pool", r)
         self.assertIn("**due**", row(C.decisions_section(rec, rep, {}, today_="2026-11-30"), "Rule 14"))
 
+    def test_rule14_verdict_on_the_day(self):
+        # 29 Nov 2026: on the review day the row says what the agenda's reading
+        # rule gives: a variant is ahead only when ahead of live at both the
+        # first and the last pre-start price, p(worse) 0.30 or under at each
+        # (claude/card-review-agenda-2026-11-30.md, section 1).
+        rec = {"cardLiveRule": 14, "cardLive": tally(6, 1, 2.41, -1.18, 12, 5)}
+        first = {"variants": {"rule13": {"vsLivePerDay": -0.03, "pWorse": 0.524, "legs": 153},
+                              "rule12": {"vsLivePerDay": -0.26, "pWorse": 0.666, "legs": 93}}}
+        last = {"variants": {"rule13": {"vsLivePerDay": -0.37, "pWorse": 0.747, "legs": 147},
+                             "rule12": {"vsLivePerDay": 0.18, "pWorse": 0.413, "legs": 87}}}
+        r = row(C.decisions_section(rec, first, {}, today_="2026-11-29", rep_close=last), "Rule 14")
+        self.assertNotIn("Verdict", r)
+        r = row(C.decisions_section(rec, first, {}, today_="2026-11-30", rep_close=last), "Rule 14")
+        self.assertIn("Verdict: neither `rule13` nor `rule12` is ahead at both prices; rule 14 stays", r)
+        last["variants"]["rule12"]["pWorse"] = 0.2
+        first["variants"]["rule12"].update(vsLivePerDay=0.1, pWorse=0.25)
+        out = C.decisions_section(rec, first, {}, today_="2026-11-30", rep_close=last)
+        r = row(out, "Rule 14")
+        self.assertIn("**Verdict: `rule12` ahead at both prices**", r)
+        self.assertIn("put the reversal to Douglas with these numbers", r)
+        # no last-price read: the verdict cannot be given
+        r = row(C.decisions_section(rec, first, {}, today_="2026-11-30"), "Rule 14")
+        self.assertIn("Verdict: no last-price replay tonight", r)
+
     def test_rule14_opposition_owner(self):
         rep = {"variants": {"m7opp5": {"vsLivePerDay": -0.1, "pWorse": 0.6, "legs": 18}}}
         r = row(C.decisions_section({"cardLiveRule": 14}, rep, {}, today_="2026-11-22"), "Opposition floor `m7opp5`")
