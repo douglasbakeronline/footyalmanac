@@ -137,7 +137,7 @@ def _cw_ahead(r):
         and r["pWorse"] <= GATE_P and (r.get("daysDiffer") or 0) > 0
 
 
-def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES):
+def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today_=None):
     """28 Nov 2026: the review agenda's first re-read
     (claude/card-review-agenda-2026-11-30.md, section 3), written into the
     issue each night instead of run by hand: live, rule 13 and rule 12, and
@@ -168,7 +168,11 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES):
     beh = [v for v in rules if (fv.get(v) or {}).get("vsLivePerDay") is not None and (lv.get(v) or {}).get("vsLivePerDay") is not None
            and fv[v]["vsLivePerDay"] < 0 and lv[v]["vsLivePerDay"] < 0]
     if beh: out.append("Behind live at both prices: " + ", ".join(beh) + ".")
-    return out + ["Advisory: a rule change still needs the gate on the whole archive and both football-data seasons; no Card rule changes before the 30 Nov read.", ""]
+    # 29 Nov 2026: after the review day the footer no longer says a read is to
+    # come (claude/card-review-after-the-day-2026-11-29.md).
+    held = (today_ or today) > REVIEW_DAY
+    return out + ["Advisory: a rule change still needs the gate on the whole archive and both football-data seasons; "
+                  + ("the 30 Nov read is held; a change goes to Douglas with the numbers." if held else "no Card rule changes before the 30 Nov read."), ""]
 
 
 def fill_lines(rep):
@@ -558,10 +562,18 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         if (rep_close or {}).get("variants"):
             close = (f"; at the last pre-start price: {_pool(rep_close, 'rule13')}; {_pool(rep_close, 'rule12')}")
         verdict = "; " + rule14_verdict(rep, rep_close) if days_left <= 0 else ""
+        # 29 Nov 2026: from the review day the status is the verdict's, so a
+        # "rule 14 stays" read is not **due** every night after 30 Nov; ahead
+        # at both prices (on any later night too) goes to Douglas, and a night
+        # with no last-price replay is due to be read by hand
+        # (claude/card-review-after-the-day-2026-11-29.md).
+        if days_left > 0: st14 = "waiting"
+        elif "Verdict: neither" in verdict: st14 = "reviewed, stays"
+        else: st14 = "**due**"
         row(f"Rule {live_rule} (rule 8's constants) v rule 13 and rule 12",
             f"{REVIEW_DAY}, read beside `rule13` and `rule12` on the same days; no Card rule change before then",
             f"{_tally(t14)}; {_pool(rep, 'rule13')}; {_pool(rep, 'rule12')}{lead}{close}{verdict}",
-            "**due**" if days_left <= 0 else "waiting", "Douglas (the switch was his)")
+            st14, "Douglas (the switch was his)")
         settled_by14 = ["Settled by rule 14 (19 Nov): tennis back at 75% and core leagues only, so `tennis75` and `m7core` "
                         "equal live and their rows are retired (claude/card-rule14-rule8-2026-11-19.md)."]
     else:
@@ -596,7 +608,8 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
                   else "; no football-data read on file")
         row(f"Opposition floor `{v}`", "beats live on both football-data seasons and the pool, 100+ legs", _pool(rep, v) + fd_txt,
             "**due**" if pool and fd_ok else "waiting",
-            "Douglas (no Card rule change before the 30 Nov read)" if live_rule >= 14 else "Douglas (rule 13 dropped it at his call)")
+            ("Douglas (a Card rule change)" if days_left < 0 else "Douglas (no Card rule change before the 30 Nov read)") if live_rule >= 14
+            else "Douglas (rule 13 dropped it at his call)")
     # 7. The context veto (claude/context-check-2026-11-11.md)
     a = (rec.get("cardContext") or {}).get("against") or {}
     n = a.get("legs", 0)
@@ -653,7 +666,7 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # name him. A read of the replays, never the record (Rule 1).
     for v, label, key, legs_of, who in (
             ("modelcard", "The Model card's rule", "cardModel", lambda r: r.get("legs") or 0,
-             "Douglas (a Card rule change; no change before the 30 Nov read)"),
+             "Douglas (a Card rule change)" if days_left < 0 else "Douglas (a Card rule change; no change before the 30 Nov read)"),
             ("fillrule5", "A filler again (`fillrule5`)", "cardFillRule5", gate_legs,
              "Douglas (the filler went off at his call, 11 Nov)")):
         r = vs.get(v) or {}
@@ -678,7 +691,8 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
-            else f"## Pre-registered decisions (the {REVIEW_DAY} review is due)", "",
+            else f"## Pre-registered decisions (the {REVIEW_DAY} review is due)" if days_left == 0
+            else f"## Pre-registered decisions (the {REVIEW_DAY} review was held)", "",
             "| decision | trigger | now | status | who acts |", "|---|---|---|---|---|"]
     live = [r for r in rows if "**fired**" in r or "**due**" in r]
     tail = [f"**{len(live)} decision(s) due or fired: the next build session acts on each as its row says.**" if live
