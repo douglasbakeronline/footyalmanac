@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-list-bar-replay: Daily List bar replay rerun, no change (tag pending)
+
+**What changed:** nothing a reader sees. The 80% league bar stays; no per-league bars.
+**Evidence:** `tools/list_bar_replay.py` on 2025/26 (6,451 win picks): hit 78.4/80.9/82.3/80.4/80.3/66.7% at 70/75/77.5/80/82.5/85%; paired bootstrap vs 80%: only 85% differs (-13.6, -24.1 to -4.6). 2026/27 (2,549 picks, 17 at 80%): every interval spans zero. 77.5% is +1.9 (-1.5 to +5.3) fit and +3.0 (-5.2 to +11.9) check, so it fails the gate. No league has 30 calls.
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+**Not changed:** `LIST_MIN`, `sports.list_threshold`, any model number.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-calibration-rerun: calibration by band and sport, rerun (tag pending)
 
 **What changed:** a dated note only; the weekly calibration read re-run on the new football curve (a 1.085, b -0.2).
