@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T02:02:38Z",
+ "graded": "2026-11-29T03:06:15Z",
  "overall": {
   "groups": 161,
   "settled": 161,
@@ -198,10 +198,10 @@
    "ret": -0.0391
   },
   "notAtBook": {
-   "n": 221,
-   "won": 207,
-   "rate": 0.9367,
-   "quoted": 0.9155
+   "n": 223,
+   "won": 209,
+   "rate": 0.9372,
+   "quoted": 0.9154
   },
   "unchecked": {
    "n": 44,
@@ -264,10 +264,10 @@
      "ret": -0.0891
     },
     "notAtBook": {
-     "n": 213,
-     "won": 199,
-     "rate": 0.9343,
-     "quoted": 0.9177
+     "n": 215,
+     "won": 201,
+     "rate": 0.9349,
+     "quoted": 0.9176
     },
     "unchecked": {
      "n": 13,
@@ -646,33 +646,33 @@
    "ncaab|richmond spiders|vmi keydets|2026-11-28": 0,
    "ncaab|middle tennessee blue raiders|toccoa falls eagles|2026-11-28": -1,
    "football|tornado pekanbaru|persiba balikpapan|2026-11-29": 0,
-   "football|slavia praha|baník ostrava|2026-11-29": 1.25,
+   "football|slavia praha|baník ostrava|2026-11-29": 1.22,
    "football|virtus|cailungo|2026-11-29": 0,
    "nfl|cincinnati bengals|new orleans saints|2026-11-29": 1.2,
-   "nba|portland trail blazers|new orleans pelicans|2026-11-29": -1,
+   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.25,
    "ncaab|santa clara broncos|utah tech trailblazers|2026-11-29": 0,
    "ncaab|duquesne dukes|south carolina state bulldogs|2026-11-29": 0,
    "ncaab|notre dame fighting irish|stonehill skyhawks|2026-11-29": 0,
    "ncaab|app state mountaineers|dartmouth big green|2026-11-29": -1,
-   "ncaab|uic flames|canisius golden griffins|2026-11-29": 0,
+   "ncaab|uic flames|canisius golden griffins|2026-11-29": 1.01,
    "ncaab|oregon state beavers|milwaukee panthers|2026-11-29": 0,
    "ncaab|tulsa golden hurricane|iu indianapolis jaguars|2026-11-29": -1,
-   "ncaab|sacred heart pioneers|njit highlanders|2026-11-29": -1,
+   "ncaab|sacred heart pioneers|njit highlanders|2026-11-29": 0,
    "ncaab|tulane green wave|ul monroe warhawks|2026-11-29": 0,
    "ncaab|charlotte 49ers|western carolina catamounts|2026-11-29": 0,
-   "ncaab|longwood lancers|maryland eastern shore hawks|2026-11-29": -1,
+   "ncaab|longwood lancers|maryland eastern shore hawks|2026-11-29": 0,
    "ncaab|wyoming cowboys|eastern washington eagles|2026-11-29": 0,
    "ncaab|oklahoma state cowboys|tennessee state tigers|2026-11-29": 0,
-   "ncaab|houston cougars|queens university royals|2026-11-29": -1,
-   "ncaab|southern miss golden eagles|grambling tigers|2026-11-29": -1,
+   "ncaab|houston cougars|queens university royals|2026-11-29": 0,
+   "ncaab|southern miss golden eagles|grambling tigers|2026-11-29": 0,
    "ncaab|stanford cardinal|portland pilots|2026-11-29": 0,
    "ncaab|american university eagles|hampton pirates|2026-11-29": -1,
-   "ncaab|texas state bobcats|nicholls colonels|2026-11-29": -1,
-   "ncaab|ohio state buckeyes|lipscomb bisons|2026-11-29": -1,
-   "ncaab|florida state seminoles|west florida argonauts|2026-11-29": -1,
-   "nba|sacramento kings|minnesota timberwolves|2026-11-30": -1,
-   "ncaab|washington huskies|norfolk state spartans|2026-11-30": -1,
-   "ncaab|grand canyon lopes|incarnate word cardinals|2026-11-30": -1,
+   "ncaab|texas state bobcats|nicholls colonels|2026-11-29": 0,
+   "ncaab|ohio state buckeyes|lipscomb bisons|2026-11-29": 0,
+   "ncaab|florida state seminoles|west florida argonauts|2026-11-29": 0,
+   "nba|sacramento kings|minnesota timberwolves|2026-11-30": 1.25,
+   "ncaab|washington huskies|norfolk state spartans|2026-11-30": 0,
+   "ncaab|grand canyon lopes|incarnate word cardinals|2026-11-30": 0,
    "ncaab|texas a&m-corpus christi islanders|southwestern adventist knights|2026-11-30": -1,
    "ncaab|uconn huskies|rider broncs|2026-11-30": -1,
    "nba|milwaukee bucks|san antonio spurs|2026-12-01": -1,
