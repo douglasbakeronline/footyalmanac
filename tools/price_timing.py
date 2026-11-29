@@ -298,10 +298,28 @@ def page_read(pool_dir=os.path.join(HERE, "groupings-archive"), now=None, idx=No
     on 10 Nov (+1.95 points on 104 legs, gone by 12 Nov: -0.25 on 174)."""
     now = now or datetime.now(timezone.utc)
     L = legs(pool_dir, now=now)
-    s = settled(settle(L, idx))
+    S = settle(L, idx)
+    s = settled(S)
     if not s.get("n"): return {"n": 0, "at": now.date().isoformat(), "rule": G.CARD_RULE}
     return {"n": s["n"], "won": s["won"], "lateGainPct": s["lateGainPct"], "p": s["pLateNoBetter"], "read": s["read"],
-            "lastMedianH": last_lead(L).get("medianH"), "at": now.date().isoformat(), "rule": G.CARD_RULE}
+            "lastMedianH": last_lead(L).get("medianH"), "at": now.date().isoformat(), "rule": G.CARD_RULE,
+            "bySport": by_sport_read(S)}
+
+
+def by_sport_read(S, min_n=MIN_READ):
+    """29 Nov 2026: the same late-v-first read for each sport with MIN_READ+
+    settled legs. The pooled "take the price late" of 28 Nov was NBA alone
+    (117 legs +3.33 points, p 0.024) while football read nothing (169 legs
+    -0.37, p 0.84), so the page names the sport a read comes from
+    (claude/place-habit-by-sport-2026-11-29.md)."""
+    by = defaultdict(list)
+    for l in S: by[l.get("sport") or "?"].append(l)
+    out = {}
+    for sp, v in sorted(by.items(), key=lambda kv: -len(kv[1])):
+        if len(v) < min_n: continue
+        r = settled(v)
+        out[sp] = {"n": r["n"], "lateGainPct": r["lateGainPct"], "p": r["pLateNoBetter"], "read": r["read"]}
+    return out
 
 
 def report(L, dropped=(), S=None, pending=()):
