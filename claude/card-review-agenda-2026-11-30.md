@@ -27,6 +27,9 @@ No rule changed. `CARD_RULE` stays 14 until the read.
 - Since 29 Nov 2026 the decisions table's row gives this verdict itself on the
   day (`rule14_verdict`, `card-review-rule14-verdict-2026-11-29.md`); on 29 Nov's
   numbers it reads "rule 14 stays".
+  Since 29 Nov 2026 (night) the row's status follows the verdict from 30 Nov:
+  "reviewed, stays", or **due** to Douglas when one is ahead at both prices, on
+  any later night too (`card-review-after-the-day-2026-11-29.md`).
 - Acts: Douglas. A reversal goes to him with the numbers; rolling back to rule
   13 is the `rule13` constants and `CARD_RULE` 15.
 

@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-review-after-the-day: the review's decisions table after 30 Nov (tag pending)
+
+**What changed:** from the 30 Nov review day the nightly Card review's rule 14 row takes its status from its verdict: "reviewed, stays" when neither `rule13` nor `rule12` is ahead at both prices, **due** (to Douglas) when one is, on that night or any later one. It had turned **due** on 30 Nov and stayed due every night after, so from 1 Dec the issue would have said "1 decision due" with nothing to act on. From 1 Dec the lines that said "no Card rule change before the 30 Nov read" say the read is held, and the table's head says "the review was held".
+**Evidence:** `decisions_section` set the row `**due**` whenever `days_left <= 0`. On 29 Nov's numbers (issue #598) the verdict reads "rule 14 stays" (`rule13` -0.39 / -0.15 a day, `rule12` -0.30 / +0.69 at first / last price). `claude/card-review-after-the-day-2026-11-29.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_decisions.py`, `tests/test_card_review_post.py`, `claude/card-review-after-the-day-2026-11-29.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), the verdict's reading rule, the triggers, the replay, the record, the page, the workflow.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-fidelity-held: the review's Fidelity block names a pick the pool holds but cannot settle (tag pending)
 
 **What changed:** the nightly Card review's Fidelity block had called 28 Nov's UPNFM "not in the pool". It is in the pool at a real price (1.40, kicked off 01:00 UTC on the 29th, inside 28 Nov's Card day) with no result on file yet, so the replay could not settle it. A pick the pool holds is now named for why the replay left it out ("in the pool, no result on file yet", or "at the model's estimate only") and counted apart; "not in the pool" is kept for picks in no pool file.

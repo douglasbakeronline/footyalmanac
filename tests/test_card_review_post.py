@@ -326,6 +326,13 @@ class CleanWindow(unittest.TestCase):
         self.assertIn("No variant is ahead of live at both prices", body)
         self.assertIn("| lost | 3 | 0 / 1.2 | -100.0% |", body)
 
+    def test_footer_after_the_review_day(self):
+        v = _cw({"live": self.LIVE})
+        self.assertIn("no Card rule changes before the 30 Nov read", "\n".join(P.clean_window_section(v, v, today_="2026-11-30")))
+        body = "\n".join(P.clean_window_section(v, v, today_="2026-12-01"))
+        self.assertNotIn("before the 30 Nov read", body)
+        self.assertIn("the 30 Nov read is held; a change goes to Douglas with the numbers", body)
+
     def test_nothing_when_the_replay_could_not_run(self):
         self.assertEqual(P.clean_window_section({}, {}), [])
 

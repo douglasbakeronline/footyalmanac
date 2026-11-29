@@ -134,6 +134,41 @@ class TestDecisions(unittest.TestCase):
         r = row(C.decisions_section(rec, first, {}, today_="2026-11-30"), "Rule 14")
         self.assertIn("Verdict: no last-price replay tonight", r)
 
+    def test_rule14_status_follows_the_verdict(self):
+        # 29 Nov 2026: from the review day the row's status is the verdict's,
+        # so "rule 14 stays" does not read **due** every night after 30 Nov
+        # (claude/card-review-after-the-day-2026-11-29.md).
+        rec = {"cardLiveRule": 14, "cardLive": tally(6, 1, 2.41, -1.18, 12, 5)}
+        first = {"variants": {"rule13": {"vsLivePerDay": -0.39, "pWorse": 0.77, "legs": 111},
+                              "rule12": {"vsLivePerDay": -0.30, "pWorse": 0.657, "legs": 72}}}
+        last = {"variants": {"rule13": {"vsLivePerDay": -0.15, "pWorse": 0.587, "legs": 111},
+                             "rule12": {"vsLivePerDay": 0.69, "pWorse": 0.219, "legs": 72}}}
+        for day in ("2026-11-30", "2026-12-04"):
+            out = C.decisions_section(rec, first, {}, today_=day, rep_close=last)
+            r = row(out, "Rule 14")
+            self.assertIn("| reviewed, stays |", r)
+            self.assertIn("Nothing due or fired", "".join(out))
+        # ahead at both prices later on: due again, to Douglas
+        first["variants"]["rule12"].update(vsLivePerDay=0.2, pWorse=0.25)
+        out = C.decisions_section(rec, first, {}, today_="2026-12-04", rep_close=last)
+        self.assertIn("**due**", row(out, "Rule 14"))
+        self.assertIn("decision(s) due or fired", "".join(out))
+        # the head after the day names it as held, not still due
+        self.assertEqual(out[0], "## Pre-registered decisions (the 2026-11-30 review was held)")
+
+    def test_owner_wording_after_the_day(self):
+        rep = {"variants": {"m7opp5": {"vsLivePerDay": -0.1, "pWorse": 0.6, "legs": 18},
+                            "modelcard": {"vsLivePerDay": -0.18, "pWorse": 0.65, "legs": 57}}}
+        for day in ("2026-11-29", "2026-11-30"):
+            out = C.decisions_section({"cardLiveRule": 14}, rep, {}, today_=day)
+            self.assertIn("no Card rule change before the 30 Nov read", row(out, "Opposition floor `m7opp5`"))
+            self.assertIn("no change before the 30 Nov read", row(out, "The Model card's rule"))
+        out = C.decisions_section({"cardLiveRule": 14}, rep, {}, today_="2026-12-01")
+        for name in ("Opposition floor `m7opp5`", "The Model card's rule"):
+            r = row(out, name)
+            self.assertNotIn("30 Nov read", r)
+            self.assertIn("Douglas (a Card rule change)", r)
+
     def test_rule14_opposition_owner(self):
         rep = {"variants": {"m7opp5": {"vsLivePerDay": -0.1, "pWorse": 0.6, "legs": 18}}}
         r = row(C.decisions_section({"cardLiveRule": 14}, rep, {}, today_="2026-11-22"), "Opposition floor `m7opp5`")
