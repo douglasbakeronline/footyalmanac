@@ -43,7 +43,10 @@ No rule changed. `CARD_RULE` stays 14 until the read.
 | Fillers (`fillwide`, `fillrule5`) | filler's own legs 100+ | 30 and 18 | `card-fillers-2026-11-10.md` |
 | Hold band for published groups (added 28 Nov) | 10 settled withdrawn groups at or above the model | 1 settled, 1 won v 0.48 | `card-hold-band-row-2026-11-28.md` |
 
-None is due at 30 Nov on today's numbers. The rule-change items (`m7opp5`,
+None is due at 30 Nov on today's numbers. Since 29 Nov 2026 every row here is
+in the nightly issue's decisions table (`modelcard` and `fillrule5` added,
+`card-review-modelcard-filler-rows-2026-11-29.md`; 29 Nov: `modelcard` 57
+legs p(worse) 0.65, `fillrule5` 18 filler legs, both waiting). The rule-change items (`m7opp5`,
 `modelcard`) name Douglas while the rule 14 read stands ("no Card rule change
 before the 30 Nov read").
 
