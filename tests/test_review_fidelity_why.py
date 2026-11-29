@@ -64,6 +64,27 @@ class TestFidelityWhy(unittest.TestCase):
         self.assertEqual(C.fidelity_why({}, FIRST, CLOSE, today_="2026-11-24"), [])
 
 
+class TestUnsettledInPool(unittest.TestCase):
+    """29 Nov 2026: UPNFM (28 Nov's Card, kicked off 01:00 UTC on the 29th)
+    sat in the pool at a real price with no result on file; the review
+    called it "not in the pool". A pick the pool holds is named for why the
+    replay left it out."""
+    def test_pool_pick_without_result_is_not_missing(self):
+        import gzip
+        r = rep([], {"2026-11-28": {"A": "", "B": ""}})
+        rec = {"cardLiveRule": 14, "days": [{"date": "2026-11-28", "groups": [grp(["A", "B", "U"], status="lost"),
+                                                                             grp(["A", "B", "E"], status="lost")]}]}
+        r["to"] = "2026-11-29"
+        with tempfile.TemporaryDirectory() as t:
+            with gzip.open(os.path.join(t, "pool-2026-11-29.json.gz"), "wt") as f:
+                json.dump({"legs": [{"event": "U v X", "pick": "U", "priced": {"fair": 0.645, "odds": 1.4}},
+                                    {"event": "E v Y", "pick": "E", "est": True}]}, f)
+            out = C.fidelity_why(rec, r, None, today_="2026-11-29", archive=t)
+        self.assertIn("2 a pick in the pool the replay could not settle or price, 0 a pick not in the pool", out[0])
+        self.assertIn("- page: 11-28 A, B, U: at first prices in the pool, no result on file yet: U", out)
+        self.assertIn("- page: 11-28 A, B, E: at first prices in the pool at the model's estimate only: E", out)
+
+
 class TestLegFaults(unittest.TestCase):
     def test_reason_without_the_name_and_sport_off_left_out(self):
         G = R.G
