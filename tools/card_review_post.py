@@ -855,13 +855,40 @@ def _first_published(day, picks, archive="groupings-archive"):
     return None
 
 
-def _why_group(picks, faults):
+def _pool_held(day, archive="groupings-archive"):
+    """29 Nov 2026: pick -> why the replay left out a leg the pool holds for
+    a Card day ("no result on file yet" or "at the model's estimate only"),
+    over the pool files from the day before to the day after
+    (card_integrity.pool_index: a Card day runs 07:00 UK to 07:00, so a late
+    game sits in the next file). Empty when the pool cannot be read."""
+    try:
+        import card_integrity as CI
+        idx = CI.pool_index(day, archive)
+    except Exception:
+        return {}
+    return {pick: ("no result on file yet" if CI.replayable(row) else "at the model's estimate only")
+            for (_, pick), row in idx.items()}
+
+
+def _why_group(picks, faults, held=None):
     """One group's picks read against one price's leg faults: (kind, words).
-    kind is "missing" (a pick not in the pool), "price" (a pick refused at
+    kind is "missing" (a pick not in the pool), "held" (in the pool but not
+    replayed: no result on file yet, or an estimate only; 29 Nov 2026, UPNFM
+    on 28 Nov had been called "not in the pool"), "price" (a pick refused at
     this price) or "choice" (every pick clear: the same legs grouped another
     way)."""
+    held = held or {}
     gone = [p for p in picks if p not in faults]
     bad = [(p, faults[p]) for p in picks if faults.get(p)]
+    kept = [p for p in gone if p in held]
+    if kept:
+        whys = {}
+        for p in kept: whys.setdefault(held[p], []).append(p)
+        words = "; ".join(f"in the pool, {w}: " + ", ".join(ps) if w.startswith("no ") else f"in the pool {w}: " + ", ".join(ps)
+                          for w, ps in whys.items())
+        lost = [p for p in gone if p not in held]
+        if lost: words += "; not in the pool: " + ", ".join(lost)
+        return "held", words
     if gone: return "missing", "not in the pool: " + ", ".join(gone)
     if bad: return "price", "; ".join(f"{p} {why}" for p, why in bad)
     return "choice", "every pick clear"
@@ -915,8 +942,9 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
         for picks in pub.get(d, []):
             if picks in rp[d]: continue
             reads = []
+            held = _pool_held(d, archive) if any(p not in ((live.get("legFaults") or {}).get(d) or {}) for p in picks) else {}
             for label, r in prices:
-                kind, words = _why_group(picks, (r.get("legFaults") or {}).get(d) or {})
+                kind, words = _why_group(picks, (r.get("legFaults") or {}).get(d) or {}, held)
                 if label == "first": tally[kind] += 1
                 reads.append(f"at {label} prices {words}")
             first = _first_published(d, picks, archive)
@@ -926,7 +954,8 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
             if picks in pub.get(d, []): continue
             reads = []
             for label, r in prices[1:]:
-                kind, words = _why_group(picks, (r.get("legFaults") or {}).get(d) or {})
+                faults = (r.get("legFaults") or {}).get(d) or {}
+                kind, words = _why_group(picks, faults, _pool_held(d, archive) if any(p not in faults for p in picks) else {})
                 reads.append(f"at {label} prices {words}")
             pr = _page_read(d, picks, archive)
             if pr: reads.append(pr)
@@ -937,7 +966,9 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
         n = sum(tally.values())
         out.append(f"Why the replay did not rebuild {n} of the page's group(s), read at first prices: "
                    f"{tally['price']} a pick refused at that price, {tally['choice']} every pick clear (the replay grouped the same legs "
-                   f"another way; the page holds a group from the build that first published it), {tally['missing']} a pick not in the pool.")
+                   f"another way; the page holds a group from the build that first published it), "
+                   + (f"{tally['held']} a pick in the pool the replay could not settle or price, " if tally["held"] else "")
+                   + f"{tally['missing']} a pick not in the pool.")
         out += [f"- page: {x}" for x in page_lines]
     out += [f"- replay at first prices, not on the page: {x}" for x in rep_lines]
     return out

@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-fidelity-held: the review's Fidelity block names a pick the pool holds but cannot settle (tag pending)
+
+**What changed:** the nightly Card review's Fidelity block had called 28 Nov's UPNFM "not in the pool". It is in the pool at a real price (1.40, kicked off 01:00 UTC on the 29th, inside 28 Nov's Card day) with no result on file yet, so the replay could not settle it. A pick the pool holds is now named for why the replay left it out ("in the pool, no result on file yet", or "at the model's estimate only") and counted apart; "not in the pool" is kept for picks in no pool file.
+**Evidence:** issue #598's Fidelity block: "1 a pick not in the pool: UPNFM"; `pool-2026-11-29.json.gz` holds UPNFM v Juticalpa with a `priced` block; the replay counts it `pending`; the record has it pending in a group already lost. `claude/card-review-fidelity-held-2026-11-29.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_fidelity_why.py`, `claude/card-review-fidelity-held-2026-11-29.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), the replay, the integrity check, the record, the page, the workflow.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-list-bar-replay: Daily List bar replay rerun, no change (tag pending)
 
 **What changed:** nothing a reader sees. The 80% league bar stays; no per-league bars.
