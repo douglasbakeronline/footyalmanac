@@ -1037,9 +1037,9 @@
      "edge": -0.0397,
      "basis": "model",
      "firstOdds": 1.26,
-     "lastOdds": 1.22,
-     "lastBest": 1.22,
-     "lastAt": "2026-11-29T16:32:12Z",
+     "lastOdds": 1.24,
+     "lastBest": 1.24,
+     "lastAt": "2026-11-29T19:14:55Z",
      "lockPrice": {
       "odds": 1.22,
       "best": 1.22,
@@ -1224,9 +1224,9 @@
      "edge": -0.0393,
      "basis": "model",
      "firstOdds": 1.51,
-     "lastOdds": 1.51,
-     "lastBest": 1.51,
-     "lastAt": "2026-11-29T16:32:12Z",
+     "lastOdds": 1.54,
+     "lastBest": 1.54,
+     "lastAt": "2026-11-29T19:14:55Z",
      "lockPrice": {
       "odds": 1.51,
       "best": 1.51,
@@ -1834,9 +1834,9 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.24,
-     "lastOdds": 1.22,
-     "lastBest": 1.22,
-     "lastAt": "2026-11-29T16:32:12Z"
+     "lastOdds": 1.24,
+     "lastBest": 1.24,
+     "lastAt": "2026-11-29T19:14:55Z"
     },
     {
      "sport": "nba",
@@ -2022,7 +2022,7 @@
      "firstOdds": 1.28,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-11-29T16:32:12Z"
+     "lastAt": "2026-11-29T19:14:55Z"
     }
    ],
    "tested": 0.4389,
@@ -2611,9 +2611,9 @@
      "edge": -0.037,
      "basis": "model",
      "firstOdds": 1.24,
-     "lastOdds": 1.22,
-     "lastBest": 1.22,
-     "lastAt": "2026-11-29T16:32:12Z"
+     "lastOdds": 1.24,
+     "lastBest": 1.24,
+     "lastAt": "2026-11-29T19:14:55Z"
     },
     {
      "sport": "nba",
@@ -2798,7 +2798,7 @@
      "firstOdds": 1.28,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-11-29T16:32:12Z"
+     "lastAt": "2026-11-29T19:14:55Z"
     }
    ],
    "tested": 0.3791,
@@ -3222,9 +3222,9 @@
      "edge": -0.0412,
      "basis": "model",
      "firstOdds": 1.49,
-     "lastOdds": 1.49,
-     "lastBest": 1.49,
-     "lastAt": "2026-11-29T16:32:12Z",
+     "lastOdds": 1.54,
+     "lastBest": 1.54,
+     "lastAt": "2026-11-29T19:14:55Z",
      "lockPrice": {
       "odds": 1.49,
       "best": 1.49,
@@ -3417,7 +3417,7 @@
      "firstOdds": 1.28,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-11-29T16:32:12Z",
+     "lastAt": "2026-11-29T19:14:55Z",
      "lockPrice": {
       "odds": 1.28,
       "best": 1.28,

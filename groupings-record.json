@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T16:32:17Z",
+ "graded": "2026-11-29T19:15:51Z",
  "overall": {
   "groups": 166,
   "settled": 161,
@@ -21,8 +21,8 @@
   "clv": {
    "n": 207,
    "shortened": 77,
-   "drifted": 79,
-   "mean": -0.0008
+   "drifted": 82,
+   "mean": -0.0012
   }
  },
  "cardLegsBySport": {
@@ -95,8 +95,8 @@
   "clv": {
    "n": 15,
    "shortened": 1,
-   "drifted": 5,
-   "mean": -0.007
+   "drifted": 8,
+   "mean": -0.0115
   }
  },
  "cardLiveRule": 14,
@@ -204,10 +204,10 @@
    "quoted": 0.9154
   },
   "unchecked": {
-   "n": 44,
+   "n": 46,
    "won": 39,
-   "rate": 0.8864,
-   "quoted": 0.8428
+   "rate": 0.8478,
+   "quoted": 0.8408
   },
   "bySport": {
    "football": {
@@ -226,10 +226,10 @@
      "quoted": 0.8626
     },
     "unchecked": {
-     "n": 26,
+     "n": 28,
      "won": 21,
-     "rate": 0.8077,
-     "quoted": 0.8021
+     "rate": 0.75,
+     "quoted": 0.8017
     }
    },
    "nba": {
@@ -649,7 +649,7 @@
    "football|slavia praha|baník ostrava|2026-11-29": 1.2,
    "football|virtus|cailungo|2026-11-29": 1.15,
    "nfl|cincinnati bengals|new orleans saints|2026-11-29": 1.2,
-   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.2,
+   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.22,
    "ncaab|santa clara broncos|utah tech trailblazers|2026-11-29": 0,
    "ncaab|duquesne dukes|south carolina state bulldogs|2026-11-29": 0,
    "ncaab|notre dame fighting irish|stonehill skyhawks|2026-11-29": 0,
@@ -753,8 +753,8 @@
    "clv": {
     "n": 100,
     "shortened": 29,
-    "drifted": 37,
-    "mean": -0.006
+    "drifted": 40,
+    "mean": -0.0067
    }
   },
   "Card 3x": {
@@ -1070,8 +1070,8 @@
   "clv": {
    "n": 114,
    "shortened": 36,
-   "drifted": 44,
-   "mean": -0.0044
+   "drifted": 47,
+   "mean": -0.005
   }
  },
  "cardWide": {
@@ -1221,9 +1221,9 @@
   "unitsReturnedBest": 2.29,
   "clv": {
    "n": 8,
-   "shortened": 4,
+   "shortened": 3,
    "drifted": 2,
-   "mean": 0.0225
+   "mean": 0.0205
   }
  },
  "cardDaily": {
@@ -1246,9 +1246,9 @@
   "unitsReturnedBest": 11.12,
   "clv": {
    "n": 31,
-   "shortened": 14,
+   "shortened": 13,
    "drifted": 11,
-   "mean": 0.0022
+   "mean": 0.0017
   }
  },
  "cardListLong": {
@@ -1448,8 +1448,8 @@
    "clv": {
     "n": 15,
     "shortened": 1,
-    "drifted": 5,
-    "mean": -0.007
+    "drifted": 8,
+    "mean": -0.0115
    }
   }
  },
@@ -1475,8 +1475,8 @@
    "clv": {
     "n": 68,
     "shortened": 18,
-    "drifted": 26,
-    "mean": -0.003
+    "drifted": 29,
+    "mean": -0.004
    }
   },
   "Daytime": {
@@ -1723,7 +1723,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.22,
        "best": 1.22,
-       "lastOdds": 1.22,
+       "lastOdds": 1.24,
        "lockOdds": 1.22,
        "lockBest": 1.22,
        "lockBook": null,
@@ -1743,7 +1743,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.51,
        "best": 1.51,
-       "lastOdds": 1.51,
+       "lastOdds": 1.54,
        "lockOdds": 1.51,
        "lockBest": 1.51,
        "lockBook": null,
@@ -1829,7 +1829,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.24,
        "best": 1.24,
-       "lastOdds": 1.22,
+       "lastOdds": 1.24,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1935,7 +1935,7 @@
        "when": "2026-11-29T23:00Z",
        "odds": 1.24,
        "best": 1.24,
-       "lastOdds": 1.22,
+       "lastOdds": 1.24,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -2021,7 +2021,7 @@
        "when": "2026-11-29T22:00Z",
        "odds": 1.49,
        "best": 1.49,
-       "lastOdds": 1.49,
+       "lastOdds": 1.54,
        "lockOdds": 1.49,
        "lockBest": 1.49,
        "lockBook": null,
