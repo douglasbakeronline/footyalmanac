@@ -61,7 +61,13 @@ before the 30 Nov read").
 - `python3 tools/market_gap.py`: if Bookies-marked picks stop landing under the
   model, the mark goes (`bookies-mark-2026-11-20.md`).
 - Re-cut tested rate and Celtic's Law on the pool's real-priced legs
-  (`leg-property-third-2026-11-09.md`).
+  (`leg-property-third-2026-11-09.md`). Celtic's Law needs no cut (29 Nov):
+  `groupings.legs` drops every Celtic's Law and blind-spot football row before
+  the pool is written (`g.get("celtic") or g.get("why") not in CLEAN_WHY`), so
+  every pool football leg is already clean. Tested rate waits for 250 settled
+  real-priced football legs (`leg-property-fifth-2026-11-24.md`: 98 at 24 Nov).
+- Price timing by sport (29 Nov, `place-habit-by-sport-2026-11-29.md`): the
+  pooled "late" read is the NBA alone; the page now says so.
 - `uncapped`, `opp7` and the rest of the rule 6 family: read only as rule 6
   variants (`card-replay-rule6-family-2026-11-11.md`); under rule 14 they are
   not candidates for the live rule.
