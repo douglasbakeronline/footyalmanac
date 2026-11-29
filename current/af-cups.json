@@ -1,6 +1,6 @@
 {
 "note": "Domestic cups found on API-Football by sources.af_refresh_cups; written by the build.",
-"checked": 1795654585,
+"checked": 1795917545,
 "cups": [
 {
 "code": "afc.707",
@@ -28,7 +28,7 @@
 "id": 655,
 "name": "Copa Constitució",
 "country": "Andorra",
-"season": 2025
+"season": 2026
 },
 {
 "code": "afc.130",
@@ -140,7 +140,7 @@
 "id": 77,
 "name": "Alagoano",
 "country": "Brazil",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.1146",
@@ -735,7 +735,7 @@
 "id": 720,
 "name": "Emir Cup",
 "country": "Kuwait",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.658",
@@ -882,7 +882,7 @@
 "id": 757,
 "name": "Irish Cup",
 "country": "Northern Ireland",
-"season": 2025
+"season": 2026
 },
 {
 "code": "afc.559",

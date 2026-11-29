@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-29T00:57:36Z",
+ "graded": "2026-11-29T02:02:38Z",
  "overall": {
   "groups": 161,
   "settled": 161,
@@ -7,7 +7,7 @@
   "z": -1.17,
   "lost": 112,
   "pending": 0,
-  "legs": 610,
+  "legs": 611,
   "legsWon": 449,
   "returned": 138.41,
   "staked": 161,
@@ -27,12 +27,12 @@
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 54,
+   "legs": 55,
    "landed": 37,
-   "expected": 37.26,
-   "rate": 0.6852,
-   "quoted": 0.6899,
-   "z": -0.08,
+   "expected": 37.95,
+   "rate": 0.6727,
+   "quoted": 0.69,
+   "z": -0.28,
    "tripwire": false
   },
   "nba": {
@@ -81,7 +81,7 @@
   "z": -1.18,
   "lost": 5,
   "pending": 0,
-  "legs": 16,
+  "legs": 17,
   "legsWon": 11,
   "returned": 2.49,
   "staked": 6,
@@ -102,12 +102,12 @@
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 14,
+   "legs": 15,
    "landed": 9,
-   "expected": 10.23,
-   "rate": 0.6429,
-   "quoted": 0.7307,
-   "z": -0.75,
+   "expected": 10.93,
+   "rate": 0.6,
+   "quoted": 0.7284,
+   "z": -1.13,
    "tripwire": false
   },
   "nba": {
@@ -198,10 +198,10 @@
    "ret": -0.0391
   },
   "notAtBook": {
-   "n": 217,
-   "won": 203,
-   "rate": 0.9355,
-   "quoted": 0.9153
+   "n": 221,
+   "won": 207,
+   "rate": 0.9367,
+   "quoted": 0.9155
   },
   "unchecked": {
    "n": 44,
@@ -264,10 +264,10 @@
      "ret": -0.0891
     },
     "notAtBook": {
-     "n": 209,
-     "won": 195,
-     "rate": 0.933,
-     "quoted": 0.9175
+     "n": 213,
+     "won": 199,
+     "rate": 0.9343,
+     "quoted": 0.9177
     },
     "unchecked": {
      "n": 13,
@@ -737,7 +737,7 @@
    "z": -1.19,
    "lost": 31,
    "pending": 0,
-   "legs": 129,
+   "legs": 130,
    "legsWon": 90,
    "returned": 30.24,
    "staked": 44,
@@ -1054,7 +1054,7 @@
   "z": -0.73,
   "lost": 35,
   "pending": 0,
-  "legs": 148,
+  "legs": 149,
   "legsWon": 99,
   "returned": 41.1,
   "staked": 50,
@@ -1432,7 +1432,7 @@
    "z": -1.18,
    "lost": 5,
    "pending": 0,
-   "legs": 16,
+   "legs": 17,
    "legsWon": 11,
    "returned": 2.49,
    "staked": 6,
@@ -1459,7 +1459,7 @@
    "z": -0.51,
    "lost": 23,
    "pending": 0,
-   "legs": 99,
+   "legs": 100,
    "legsWon": 70,
    "returned": 28.88,
    "staked": 34,
@@ -1856,8 +1856,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 1,
-     "legsLost": 1,
-     "legsPending": 1,
+     "legsLost": 2,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Hertha Berlin",
@@ -1913,8 +1913,8 @@
        "lockBook": "Bet365",
        "est": false,
        "p": 0.6963,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "2-2",
        "opp": 4.57,
        "rule12Fault": null,
        "r12": false
