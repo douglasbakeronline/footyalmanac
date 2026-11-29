@@ -157,6 +157,38 @@ class TestDecisions(unittest.TestCase):
         self.assertFalse(any(l.startswith("| The Bookies mark") for l in C.decisions_section({}, {}, {}, today_="2026-11-29")))
         self.assertFalse(any(l.startswith("| The Bookies mark") for l in C.decisions_section({}, {}, {}, today_="2026-11-29", bookies={"n": 0})))
 
+    def test_modelcard_row(self):
+        # 29 Nov 2026: the agenda's `modelcard` gate (claude/card-modelcard-2026-11-10.md)
+        hist = {"seasons": {"fit": {"season": "2025-26", "card": {"return": 1.108}, "cardModel": {"return": 0.956}},
+                            "check": {"season": "2026-27", "card": {"return": 1.717}, "cardModel": {"return": 1.536}}}}
+        rep = {"variants": {"modelcard": {"vsLivePerDay": -0.18, "pWorse": 0.652, "legs": 57}}}
+        r = row(C.decisions_section({"cardLiveRule": 14}, rep, hist, today_="2026-11-29"), "The Model card's rule")
+        self.assertIn("`modelcard` v live -0.18 a day, p(worse) 0.652, 57 legs", r)
+        self.assertIn("football-data not worse in 0 of 2 season(s)", r)
+        self.assertIn("| waiting |", r)
+        self.assertIn("Douglas", r)
+        ahead = {"variants": {"modelcard": {"vsLivePerDay": 0.4, "pWorse": 0.2, "legs": 120}}}
+        self.assertIn("| waiting |", row(C.decisions_section({}, ahead, hist, today_="2026-11-30"), "The Model card's rule"))
+        good = {"seasons": {k: dict(v, cardModel={"return": 2.0}) for k, v in hist["seasons"].items()}}
+        self.assertIn("**due**", row(C.decisions_section({}, ahead, good, today_="2026-11-30"), "The Model card's rule"))
+        thin = {"variants": {"modelcard": {"vsLivePerDay": 0.4, "pWorse": 0.2, "legs": 99}}}
+        self.assertIn("| waiting |", row(C.decisions_section({}, thin, good, today_="2026-11-30"), "The Model card's rule"))
+
+    def test_filler_row(self):
+        # 29 Nov 2026: `fillrule5` gated on its own legs (claude/card-fillers-2026-11-10.md); the filler is off
+        hist = {"seasons": {"fit": {"season": "2025-26", "card": {"return": 1.108}, "cardFillRule5": {"return": 1.169}},
+                            "check": {"season": "2026-27", "card": {"return": 1.717}, "cardFillRule5": {"return": 1.682}}}}
+        rep = {"variants": {"fillrule5": {"vsLivePerDay": 0.339, "pWorse": 0.196, "legs": 66, "fill": {"legs": 18}}}}
+        out = C.decisions_section({}, rep, hist, today_="2026-11-29")
+        r = row(out, "A filler again (`fillrule5`)")
+        self.assertIn("18 filler legs", r)
+        self.assertIn("football-data ahead in 1 of 2 season(s)", r)
+        self.assertIn("| waiting |", r)
+        self.assertTrue(any("`fillwide`" in l and "11 Nov" in l for l in out))
+        big = {"variants": {"fillrule5": {"vsLivePerDay": 0.3, "pWorse": 0.2, "legs": 400, "fill": {"legs": 120}}}}
+        good = {"seasons": {k: dict(v, cardFillRule5={"return": 2.0}) for k, v in hist["seasons"].items()}}
+        self.assertIn("**due**", row(C.decisions_section({}, big, good, today_="2026-11-29"), "A filler again (`fillrule5`)"))
+
     def test_bookies_tally_reads_market_gap(self):
         rows = [{"first": {"o": 2.0}, "result": "won", "conf": 0.80},    # fair 0.476: marked
                 {"first": {"o": 2.0}, "result": "lost", "conf": 0.80},

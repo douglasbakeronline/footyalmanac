@@ -642,13 +642,48 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row("The Bookies mark", f"{REVIEW_DAY}: marked picks (model 10+ points above the bookmakers) landing at or above the model; the mark goes",
             f"{n} marked picks landed {ld * 100:.1f}% v the model's {md * 100:.1f}% and the bookmakers' {bk * 100:.1f}% (z {z:+.1f} v the model)",
             st, "the next session, without asking (display only)")
+    # 12, 13. The Model card's rule and the empty-day filler (29 Nov 2026). The
+    # 30 Nov agenda (claude/card-review-agenda-2026-11-30.md, section 2) lists
+    # both as gates, and the table had no row for either. Triggers copied from
+    # claude/card-modelcard-2026-11-10.md (pool 100+ legs at p(worse) 0.30 or
+    # under, and `cardModel` not worse than `card` on both football-data
+    # seasons) and claude/card-fillers-2026-11-10.md (`fillrule5` passes the
+    # gate on its own legs and the football-data seasons). Either is a Card
+    # rule change, and the filler was switched off at Douglas's call, so both
+    # name him. A read of the replays, never the record (Rule 1).
+    for v, label, key, legs_of, who in (
+            ("modelcard", "The Model card's rule", "cardModel", lambda r: r.get("legs") or 0,
+             "Douglas (a Card rule change; no change before the 30 Nov read)"),
+            ("fillrule5", "A filler again (`fillrule5`)", "cardFillRule5", gate_legs,
+             "Douglas (the filler went off at his call, 11 Nov)")):
+        r = vs.get(v) or {}
+        n = legs_of(r)
+        pool = _ahead(rep, v) and n >= GATE_LEGS
+        fd = [(s.get("season") or k, s[key].get("return"), s["card"].get("return"))
+              for k, s in ((hist or {}).get("seasons") or {}).items()
+              if isinstance(s, dict) and isinstance(s.get(key), dict) and isinstance(s.get("card"), dict)]
+        if v == "modelcard":
+            ok = sum(1 for _, a, b in fd if a is not None and b is not None and a >= b)
+            fd_txt = f"; football-data not worse in {ok} of {len(fd)} season(s)" if fd else "; no football-data read on file"
+        else:
+            ok = sum(1 for _, a, b in fd if a is not None and b is not None and a > b)
+            fd_txt = f"; football-data ahead in {ok} of {len(fd)} season(s)" if fd else "; no football-data read on file"
+        fd_ok = len(fd) >= 2 and ok == len(fd)
+        now = (_pool(rep, v) if v == "modelcard" else
+               (f"`{v}` {n} filler legs, v live {r.get('vsLivePerDay', 0):+.2f} a day, p(worse) {r['pWorse']}"
+                if r.get("pWorse") is not None else _pool(rep, v)))
+        row(label, f"beats live on the pool at {GATE_LEGS}+ {'filler ' if v != 'modelcard' else ''}legs, p(worse) {GATE_P:.2f} or under, "
+            f"and {'not worse than' if v == 'modelcard' else 'ahead of'} the Card on both football-data seasons",
+            now + fd_txt, "**due**" if pool and fd_ok else "waiting", who)
+    fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
+                                   "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
             else f"## Pre-registered decisions (the {REVIEW_DAY} review is due)", "",
             "| decision | trigger | now | status | who acts |", "|---|---|---|---|---|"]
     live = [r for r in rows if "**fired**" in r or "**due**" in r]
     tail = [f"**{len(live)} decision(s) due or fired: the next build session acts on each as its row says.**" if live
             else "Nothing due or fired; every trigger is copied from the note behind it."]
-    return head + rows + [""] + tail + settled_by14 + [""]
+    return head + rows + [""] + fill_off + tail + settled_by14 + [""]
 
 
 CHAIN_FROM = "2026-11-17"   # first full UK day of the briefing chain (16 Nov's morning predates it)

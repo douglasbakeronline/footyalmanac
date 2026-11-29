@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-modelcard-filler-rows: the Model card and filler gates in the review's decisions table (tag pending)
+
+**What changed:** the nightly Card review's decisions table has rows for the two 30 Nov agenda gates it did not print: the Model card's rule (`modelcard` on the pool at 100+ legs, p(worse) 0.30 or under, `cardModel` not worse than the Card on both football-data seasons) and a filler again (`fillrule5` on its own legs, ahead on both seasons). Both name Douglas. The `fillwide` drop is a settled line: the filler went off at his call on 11 Nov.
+**Evidence:** 29 Nov (issue #598): `modelcard` -0.18 a day, p(worse) 0.652, 57 legs, football-data not worse in 0 of 2; `fillrule5` +0.34 a day, p(worse) 0.196 on 18 filler legs, ahead in 1 of 2. Both waiting. `claude/card-review-modelcard-filler-rows-2026-11-29.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_decisions.py`, `claude/card-review-modelcard-filler-rows-2026-11-29.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), `CARD_FILLER`, the replay, the workflow, the page, the record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-rule14-verdict: the review's rule 14 row gives the 30 Nov verdict (tag pending)
 
 **What changed:** from 30 Nov the nightly Card review's rule 14 row ends with the verdict the agenda's reading rule gives: `rule13` or `rule12` is ahead only when ahead of live at both the first and the last pre-start price, p(worse) 0.30 or under at each. Ahead goes to Douglas with the numbers; otherwise "rule 14 stays". Before, the row listed the numbers and the rule lived in a note.
