@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-bookies-review-row: the Bookies mark's 30 Nov re-read in the review's decisions table (tag pending)
+
+**What changed:** the nightly Card review's decisions table has a row for the Bookies mark: marked picks (the model 10+ points above the bookmakers) on the results ledger, landed v the model and the bookmakers, z against the model. From 30 Nov it reads **fired** if marked picks land at or above the model (the mark goes, the next session acts), else "reviewed, stays". It was the one 30 Nov agenda item the issue did not print.
+**Evidence:** 29 Nov, ledger first price, 60%+: 357 marked picks landed 54.1% v the model's 72.3% and the bookmakers' 54.0% (z -7.7); the rest 1,792 at 74.8% v 72.2%. The mark stays. `claude/bookies-mark-review-row-2026-11-29.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_decisions.py`, `claude/bookies-mark-review-row-2026-11-29.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** the mark, `BOOK_GAP`, any Card rule (`CARD_RULE` 14), the workflow, the page, the record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-place-habit-by-sport: the "Place once" habit says which sport the price-timing read comes from (tag pending)
 
 **What changed:** the Bets tab's first habit had told every reader to place every group late since 28 Nov. That read was the NBA alone. When the sports read differently, the habit now names each: football picks any time before the start, NBA picks late, and a group with a late pick in it is placed late. `price_timing.page_read` carries `bySport` (each sport with 50+ settled legs, the same read and bar as the pooled one).
