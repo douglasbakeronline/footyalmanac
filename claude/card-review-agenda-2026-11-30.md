@@ -24,6 +24,9 @@ No rule changed. `CARD_RULE` stays 14 until the read.
   (p(worse) 0.57, 135 legs), `rule12` -0.29 (0.67, 81); last price `rule13`
   -0.59 (0.84), `rule12` -0.20 (0.62). Rule 13's split: 4 groups, 1 won v 1.39,
   rule-13-only picks 4 of 7 v 4.62. Nothing says switch.
+- Since 29 Nov 2026 the decisions table's row gives this verdict itself on the
+  day (`rule14_verdict`, `card-review-rule14-verdict-2026-11-29.md`); on 29 Nov's
+  numbers it reads "rule 14 stays".
 - Acts: Douglas. A reversal goes to him with the numbers; rolling back to rule
   13 is the `rule13` constants and `CARD_RULE` 15.
 

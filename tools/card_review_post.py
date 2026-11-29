@@ -471,6 +471,29 @@ def _pool(rep, v):
     return f"`{v}` v live {r.get('vsLivePerDay', 0):+.2f} a day, p(worse) {r['pWorse']}, {r.get('legs', 0)} legs"
 
 
+def _ahead(rep, v, p_max=0.30):
+    r = ((rep or {}).get("variants") or {}).get(v) or {}
+    return r.get("pWorse") is not None and (r.get("vsLivePerDay") or 0) > 0 and r["pWorse"] <= p_max
+
+
+def rule14_verdict(rep, rep_close, variants=CLEAN_RULES):
+    """29 Nov 2026: the 30 Nov read of rule 14 v `rule13` and `rule12`, by the
+    agenda's reading rule (claude/card-review-agenda-2026-11-30.md, section 1):
+    a variant is ahead only when it is ahead of live at both the first and the
+    last pre-start price, p(worse) 0.30 or under at each. The switch was
+    Douglas's, so an ahead verdict goes to him; nothing changes the rule here."""
+    if not (rep_close or {}).get("variants"):
+        return "Verdict: no last-price replay tonight, so the agenda's two-price read cannot be given"
+    ahead = [v for v in variants if _ahead(rep, v) and _ahead(rep_close, v)]
+    if ahead:
+        names = " and ".join(f"`{v}`" for v in ahead)
+        return (f"**Verdict: {names} ahead at both prices** (p(worse) 0.30 or under at each); "
+                "put the reversal to Douglas with these numbers, rule 14 stays until he answers")
+    names = " nor ".join(f"`{v}`" for v in variants)
+    return (f"Verdict: neither {names} is ahead at both prices; rule 14 stays "
+            "(the agenda's reading: ahead at one price and behind at the other is not ahead)")
+
+
 def card_tennis_since(rec, rule=10):
     """Settled tennis legs on full-rule Card groups from CARD_RULE `rule` (the
     tennis75 review counts legs under the 85% floor's rule)."""
@@ -534,9 +557,10 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         close = ""
         if (rep_close or {}).get("variants"):
             close = (f"; at the last pre-start price: {_pool(rep_close, 'rule13')}; {_pool(rep_close, 'rule12')}")
+        verdict = "; " + rule14_verdict(rep, rep_close) if days_left <= 0 else ""
         row(f"Rule {live_rule} (rule 8's constants) v rule 13 and rule 12",
             f"{REVIEW_DAY}, read beside `rule13` and `rule12` on the same days; no Card rule change before then",
-            f"{_tally(t14)}; {_pool(rep, 'rule13')}; {_pool(rep, 'rule12')}{lead}{close}",
+            f"{_tally(t14)}; {_pool(rep, 'rule13')}; {_pool(rep, 'rule12')}{lead}{close}{verdict}",
             "**due**" if days_left <= 0 else "waiting", "Douglas (the switch was his)")
         settled_by14 = ["Settled by rule 14 (19 Nov): tennis back at 75% and core leagues only, so `tennis75` and `m7core` "
                         "equal live and their rows are retired (claude/card-rule14-rule8-2026-11-19.md)."]

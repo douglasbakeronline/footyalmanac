@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-rule14-verdict: the review's rule 14 row gives the 30 Nov verdict (tag pending)
+
+**What changed:** from 30 Nov the nightly Card review's rule 14 row ends with the verdict the agenda's reading rule gives: `rule13` or `rule12` is ahead only when ahead of live at both the first and the last pre-start price, p(worse) 0.30 or under at each. Ahead goes to Douglas with the numbers; otherwise "rule 14 stays". Before, the row listed the numbers and the rule lived in a note.
+**Evidence:** on 29 Nov's replay (issue #598) neither is ahead at both prices (`rule13` -0.03 / -0.37 a day, `rule12` -0.26 / +0.18 at p(worse) 0.41), so the verdict would read "rule 14 stays". `claude/card-review-rule14-verdict-2026-11-29.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_decisions.py`, `claude/card-review-rule14-verdict-2026-11-29.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), the replay, the workflow, the page, the record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-bookies-review-row: the Bookies mark's 30 Nov re-read in the review's decisions table (tag pending)
 
 **What changed:** the nightly Card review's decisions table has a row for the Bookies mark: marked picks (the model 10+ points above the bookmakers) on the results ledger, landed v the model and the bookmakers, z against the model. From 30 Nov it reads **fired** if marked picks land at or above the model (the mark goes, the next session acts), else "reviewed, stays". It was the one 30 Nov agenda item the issue did not print.
