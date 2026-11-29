@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-29-calibration-rerun: calibration by band and sport, rerun (tag pending)
+
+**What changed:** a dated note only; the weekly calibration read re-run on the new football curve (a 1.085, b -0.2).
+**Evidence:** football check season 2,551 calls: 55%+ +4.5 [+1.4,+7.8], 62%+ +4.5 [+0.3,+8.9], fit season 62%+ -0.2 [-2.9,+2.5]; under-confident at 60-70%, on quote on the fit season. Hockey (-6.1 at 55%+) and college basketball (-1.7) still under quote on the check window only. Report by nature, gates n/a. `claude/calibration-rerun-2026-11-29.md`.
+**Files:** `claude/calibration-rerun-2026-11-29.md`, `RELEASES.md`.
+**Not changed:** `calibration.json`, `sports.json`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-modelcard-filler-rows: the Model card and filler gates in the review's decisions table (tag pending)
 
 **What changed:** the nightly Card review's decisions table has rows for the two 30 Nov agenda gates it did not print: the Model card's rule (`modelcard` on the pool at 100+ legs, p(worse) 0.30 or under, `cardModel` not worse than the Card on both football-data seasons) and a filler again (`fillrule5` on its own legs, ahead on both seasons). Both name Douglas. The `fillwide` drop is a settled line: the filler went off at his call on 11 Nov.
