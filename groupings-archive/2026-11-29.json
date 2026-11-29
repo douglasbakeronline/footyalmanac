@@ -623,7 +623,7 @@
      "firstOdds": 1.3,
      "lastOdds": 1.29,
      "lastBest": 1.3,
-     "lastAt": "2026-11-29T14:17:27Z",
+     "lastAt": "2026-11-29T16:08:37Z",
      "lockPrice": {
       "odds": 1.29,
       "best": 1.3,
@@ -1039,7 +1039,7 @@
      "firstOdds": 1.26,
      "lastOdds": 1.22,
      "lastBest": 1.22,
-     "lastAt": "2026-11-29T14:17:27Z",
+     "lastAt": "2026-11-29T16:08:37Z",
      "lockPrice": {
       "odds": 1.22,
       "best": 1.22,
@@ -1226,7 +1226,7 @@
      "firstOdds": 1.51,
      "lastOdds": 1.51,
      "lastBest": 1.51,
-     "lastAt": "2026-11-29T14:17:27Z",
+     "lastAt": "2026-11-29T16:08:37Z",
      "lockPrice": {
       "odds": 1.51,
       "best": 1.51,
@@ -1836,7 +1836,7 @@
      "firstOdds": 1.24,
      "lastOdds": 1.22,
      "lastBest": 1.22,
-     "lastAt": "2026-11-29T14:17:27Z"
+     "lastAt": "2026-11-29T16:08:37Z"
     },
     {
      "sport": "nba",
@@ -2022,7 +2022,7 @@
      "firstOdds": 1.28,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-11-29T14:17:27Z"
+     "lastAt": "2026-11-29T16:08:37Z"
     }
    ],
    "tested": 0.4389,
@@ -2425,9 +2425,9 @@
      "edge": -0.0483,
      "basis": "model",
      "firstOdds": 1.18,
-     "lastOdds": 1.19,
-     "lastBest": 1.19,
-     "lastAt": "2026-11-29T14:17:27Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.18,
+     "lastAt": "2026-11-29T16:08:37Z"
     },
     {
      "sport": "nba",
@@ -2613,7 +2613,7 @@
      "firstOdds": 1.24,
      "lastOdds": 1.22,
      "lastBest": 1.22,
-     "lastAt": "2026-11-29T14:17:27Z"
+     "lastAt": "2026-11-29T16:08:37Z"
     },
     {
      "sport": "nba",
@@ -2798,7 +2798,7 @@
      "firstOdds": 1.28,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-11-29T14:17:27Z"
+     "lastAt": "2026-11-29T16:08:37Z"
     }
    ],
    "tested": 0.3791,
@@ -2818,6 +2818,617 @@
    "stake": 0,
    "bookOdds": 2.29,
    "archivedAt": "2026-11-29T14:17:27Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 3,
+   "first": "2026-11-29T03:05:00Z",
+   "lockAt": "2026-11-29T16:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": 3.26,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 3.11,
+   "p": 0.3468,
+   "implied": 0.3216,
+   "bestOdds": 3.24,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "SK Brann v Kristiansund BK",
+     "home": "SK Brann",
+     "away": "Kristiansund BK",
+     "side": "h",
+     "pick": "SK Brann",
+     "code": "nor.1",
+     "comp": "Eliteserien",
+     "country": "Norway",
+     "when": "2026-11-29T16:00:00Z",
+     "date": "2026-11-29",
+     "pModel": 0.6089,
+     "p": 0.6089,
+     "fx": {
+      "u21Side": false,
+      "league": "nor.1",
+      "leagueName": "Eliteserien",
+      "short": "NOR",
+      "country": "Norway",
+      "iso": "nor",
+      "tier": 1,
+      "order": 40,
+      "round": "2026-eliteserien",
+      "cup": false,
+      "date": "2026-11-29",
+      "time": "16:00",
+      "kickoff": "2026-11-29T16:00:00Z",
+      "home": {
+       "name": "SK Brann",
+       "att": 1.151,
+       "def": 1.023,
+       "played": 27,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Eliteserien",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "LLWDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024 + 2025 so far",
+       "last": {
+        "P": 30,
+        "W": 17,
+        "D": 8,
+        "L": 5,
+        "GF": 55,
+        "GA": 33,
+        "GD": 22,
+        "Pts": 59,
+        "PPG": 1.967
+       },
+       "now": {
+        "P": 27,
+        "W": 11,
+        "D": 3,
+        "L": 13,
+        "GF": 51,
+        "GA": 47,
+        "GD": 4,
+        "Pts": 36,
+        "PPG": 1.333
+       }
+      },
+      "away": {
+       "name": "Kristiansund BK",
+       "att": 0.758,
+       "def": 1.095,
+       "played": 27,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Eliteserien",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "LDWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024 + 2025 so far",
+       "last": {
+        "P": 30,
+        "W": 8,
+        "D": 10,
+        "L": 12,
+        "GF": 32,
+        "GA": 45,
+        "GD": -13,
+        "Pts": 34,
+        "PPG": 1.133
+       },
+       "now": {
+        "P": 27,
+        "W": 7,
+        "D": 7,
+        "L": 13,
+        "GF": 31,
+        "GA": 50,
+        "GD": -19,
+        "Pts": 28,
+        "PPG": 1.037
+       }
+      },
+      "p": {
+       "h": 0.6089,
+       "d": 0.2225,
+       "a": 0.1686
+      },
+      "xg": [
+       2.06,
+       0.96
+      ],
+      "btts": 0.5415,
+      "over25": 0.5451,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6089,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.57,
+        0.2052,
+        0.2248
+       ],
+       "best": [
+        1.7,
+        4.75,
+        4.5
+       ],
+       "avg": [
+        1.63,
+        4.53,
+        4.13
+       ],
+       "ev": [
+        0.0351,
+        0.0569,
+        -0.2413
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 54,
+      "list": false,
+      "why": "below",
+      "reserve": false,
+      "accuracy": {
+       "from": 0.6,
+       "to": 0.65,
+       "hit": 0.7052,
+       "n": 78,
+       "cumHit": 0.7459,
+       "cumN": 181,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7459,
+     "n": 181,
+     "list": false,
+     "reserve": false,
+     "pDraw": 0.2225,
+     "multOnly": true,
+     "odds": 1.63,
+     "best": 1.7,
+     "books": 9,
+     "opp": 4.13,
+     "draw": 4.53,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.67,
+      "Bet365": 1.7,
+      "Betfair": 1.55,
+      "BetVictor": 1.62
+     },
+     "margin": 1.0763,
+     "pricedAt": "2026-11-29T14:16:34Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6135,
+     "pTested": 0.6089,
+     "fair": 0.57,
+     "edge": -0.0709,
+     "basis": "model",
+     "firstOdds": 1.57
+    },
+    {
+     "sport": "nba",
+     "event": "Utah Jazz v Phoenix Suns",
+     "home": "Utah Jazz",
+     "away": "Phoenix Suns",
+     "pick": "Phoenix Suns",
+     "comp": "NBA",
+     "when": "2026-11-29T22:00Z",
+     "date": "2026-11-29",
+     "id": "401910053",
+     "pModel": 0.6957,
+     "p": 0.6957,
+     "hit": 0.769,
+     "n": 658,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910053",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-11-29T22:00Z",
+      "home": "Utah Jazz",
+      "away": "Phoenix Suns",
+      "neutral": false,
+      "pHome": 0.3043,
+      "pick": "Phoenix Suns",
+      "confidence": 0.6957,
+      "tier": "Firm",
+      "eloH": 1334,
+      "eloA": 1515,
+      "gamesH": 266,
+      "gamesA": 274,
+      "hfa": 25,
+      "eloDiff": -155.8,
+      "line": {
+       "spread": 4.5,
+       "total": 222.5,
+       "mlH": 169.0,
+       "mlA": -203.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6776,
+       "n": 183,
+       "cumHit": 0.769,
+       "cumN": 658
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "107-120",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "94-109",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "114-116",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-11-23"
+       },
+       {
+        "r": "L",
+        "score": "101-111",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "W",
+        "score": "109-97",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-11-19"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "109-113",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "104-116",
+        "opp": "Houston Rockets",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "123-119",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "111-101",
+        "opp": "Utah Jazz",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "W",
+        "score": "128-107",
+        "opp": "Sacramento Kings",
+        "home": false,
+        "date": "2026-11-19"
+       }
+      ],
+      "recordH": {
+       "w": 3,
+       "l": 17,
+       "d": 0
+      },
+      "recordA": {
+       "w": 9,
+       "l": 9,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-21",
+        "home": "Utah Jazz",
+        "away": "Phoenix Suns",
+        "score": "101-111"
+       },
+       {
+        "date": "2026-03-29",
+        "home": "Phoenix Suns",
+        "away": "Utah Jazz",
+        "score": "134-109"
+       },
+       {
+        "date": "2025-11-01",
+        "home": "Phoenix Suns",
+        "away": "Utah Jazz",
+        "score": "118-96"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.49,
+     "margin": 1.0429,
+     "opp": 2.69,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.5
+     },
+     "pricedAt": "2026-11-29T14:18:26Z",
+     "implied": 0.6711,
+     "pTested": 0.6776,
+     "fair": 0.6435,
+     "edge": -0.0412,
+     "basis": "model",
+     "firstOdds": 1.49,
+     "lastOdds": 1.49,
+     "lastBest": 1.49,
+     "lastAt": "2026-11-29T16:08:37Z",
+     "lockPrice": {
+      "odds": 1.49,
+      "best": 1.49,
+      "book": null,
+      "at": "2026-11-29T16:08:37Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Sacramento Kings v Minnesota Timberwolves",
+     "home": "Sacramento Kings",
+     "away": "Minnesota Timberwolves",
+     "pick": "Minnesota Timberwolves",
+     "comp": "NBA",
+     "when": "2026-11-30T02:00Z",
+     "date": "2026-11-30",
+     "id": "401910060",
+     "pModel": 0.8186,
+     "p": 0.8186,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910060",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-11-30T02:00Z",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "neutral": false,
+      "pHome": 0.1814,
+      "pick": "Minnesota Timberwolves",
+      "confidence": 0.8186,
+      "tier": "Strong",
+      "eloH": 1314,
+      "eloA": 1614,
+      "gamesH": 267,
+      "gamesA": 309,
+      "hfa": 25,
+      "eloDiff": -274.7,
+      "line": {
+       "spread": 8.5,
+       "total": 220.5,
+       "mlH": 286.0,
+       "mlA": -359.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "110-129",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "107-123",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "97-96",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "L",
+        "score": "104-106",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "L",
+        "score": "107-128",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-11-19"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "109-114",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "113-106",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "142-116",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "104-95",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "L",
+        "score": "99-102",
+        "opp": "New York Knicks",
+        "home": true,
+        "date": "2026-11-20"
+       }
+      ],
+      "recordH": {
+       "w": 2,
+       "l": 16,
+       "d": 0
+      },
+      "recordA": {
+       "w": 14,
+       "l": 6,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2025-12-15",
+        "home": "Minnesota Timberwolves",
+        "away": "Sacramento Kings",
+        "score": "117-103"
+       },
+       {
+        "date": "2025-11-25",
+        "home": "Sacramento Kings",
+        "away": "Minnesota Timberwolves",
+        "score": "117-112"
+       },
+       {
+        "date": "2025-11-15",
+        "home": "Minnesota Timberwolves",
+        "away": "Sacramento Kings",
+        "score": "124-110"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.28,
+     "margin": 1.0403,
+     "opp": 3.86,
+     "src": "ESPN, Draft Kings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Betfair": 1.34,
+      "888sport": 1.3,
+      "Paddy Power": 1.3,
+      "William Hill": 1.3,
+      "BetVictor": 1.3,
+      "Coral": 1.28,
+      "Ladbrokes": 1.28,
+      "Sky Bet": 1.3,
+      "Betway": 1.3
+     },
+     "pricedAt": "2026-11-29T14:18:26Z",
+     "implied": 0.7812,
+     "pTested": 0.8186,
+     "fair": 0.7509,
+     "edge": -0.0388,
+     "basis": "model",
+     "firstOdds": 1.28,
+     "lastOdds": 1.28,
+     "lastBest": 1.28,
+     "lastAt": "2026-11-29T16:08:37Z",
+     "lockPrice": {
+      "odds": 1.28,
+      "best": 1.28,
+      "book": null,
+      "at": "2026-11-29T16:08:37Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-11-29T14:17:27Z",
+   "archivedAt": "2026-11-29T16:08:37Z"
   }
  ]
 }
