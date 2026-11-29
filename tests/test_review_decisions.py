@@ -115,6 +115,32 @@ class TestDecisions(unittest.TestCase):
         r = row(C.decisions_section({"cardLiveRule": 14}, rep, {}, today_="2026-11-22"), "Opposition floor `m7opp5`")
         self.assertIn("no Card rule change before the 30 Nov read", r)
 
+    def test_bookies_mark_row(self):
+        # 29 Nov 2026: the Bookies mark's 30 Nov re-read (claude/bookies-mark-2026-11-20.md)
+        held = {"n": 357, "landed": 0.5406, "model": 0.7228, "bookies": 0.5404}
+        out = C.decisions_section({}, {}, {}, today_="2026-11-29", bookies=held)
+        r = row(out, "The Bookies mark")
+        self.assertIn("357 marked picks landed 54.1% v the model's 72.3% and the bookmakers' 54.0%", r)
+        self.assertIn("z -", r)
+        self.assertIn("| waiting |", r)
+        r = row(C.decisions_section({}, {}, {}, today_="2026-11-30", bookies=held), "The Bookies mark")
+        self.assertIn("| reviewed, stays |", r)
+        caught_up = dict(held, landed=0.73)
+        out = C.decisions_section({}, {}, {}, today_="2026-11-30", bookies=caught_up)
+        self.assertIn("**fired**", row(out, "The Bookies mark"))
+        self.assertIn("decision(s) due or fired", "".join(out))
+        # no ledger on disk: no row
+        self.assertFalse(any(l.startswith("| The Bookies mark") for l in C.decisions_section({}, {}, {}, today_="2026-11-29")))
+        self.assertFalse(any(l.startswith("| The Bookies mark") for l in C.decisions_section({}, {}, {}, today_="2026-11-29", bookies={"n": 0})))
+
+    def test_bookies_tally_reads_market_gap(self):
+        rows = [{"first": {"o": 2.0}, "result": "won", "conf": 0.80},    # fair 0.476: marked
+                {"first": {"o": 2.0}, "result": "lost", "conf": 0.80},
+                {"first": {"o": 1.25}, "result": "won", "conf": 0.80}]   # fair 0.762: not marked
+        w = C.bookies_tally(rows)
+        self.assertEqual(w["n"], 2)
+        self.assertEqual(w["landed"], 0.5)
+
 
 if __name__ == "__main__":
     unittest.main()

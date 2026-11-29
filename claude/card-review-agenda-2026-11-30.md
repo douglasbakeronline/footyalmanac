@@ -60,6 +60,11 @@ before the 30 Nov read").
   +0.52% a pick, p 0.004 (`CARD_BOOK` is Douglas's).
 - `python3 tools/market_gap.py`: if Bookies-marked picks stop landing under the
   model, the mark goes (`bookies-mark-2026-11-20.md`).
+  Since 29 Nov 2026 the nightly issue's decisions table carries it ("The
+  Bookies mark", **fired** from 30 Nov if marked picks land at or above the
+  model). 29 Nov: 357 marked picks 54.1% v the model's 72.3% and the
+  bookmakers' 54.0%, z -7.7: the mark stays
+  (`bookies-mark-review-row-2026-11-29.md`).
 - Re-cut tested rate and Celtic's Law on the pool's real-priced legs
   (`leg-property-third-2026-11-09.md`). Celtic's Law needs no cut (29 Nov):
   `groupings.legs` drops every Celtic's Law and blind-spot football row before

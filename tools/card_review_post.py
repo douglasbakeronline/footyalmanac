@@ -483,7 +483,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -605,6 +605,19 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             f"{HOLD_REVIEW_AT} settled withdrawn groups (the publication log, from {WITHDRAWN_FROM}) landing at or above the model's number",
             f"{withdrawn.get('groups', 0)} withdrawn; " + (f"{won} of {n} won v {exp:.2f} expected, {_ret(withdrawn)}" if n else "none settled"),
             st, "the next session pre-registers the variant; a rule change is Douglas's")
+    # 11. The Bookies mark (29 Nov 2026). claude/bookies-mark-2026-11-20.md
+    # asked for `tools/market_gap.py` at the 30 Nov review: "if marked picks
+    # stop landing under the model, the mark goes". Display only, so the next
+    # session acts. Read from the results ledger (market_gap.warned, the
+    # page's BOOK_GAP 10 points), never fitted (Rule 1).
+    if bookies and bookies.get("n"):
+        n, ld, md, bk = bookies["n"], bookies.get("landed") or 0, bookies.get("model") or 0, bookies.get("bookies") or 0
+        sd = (md * (1 - md) / n) ** 0.5 if 0 < md < 1 else 0
+        z = round((ld - md) / sd, 1) if sd else 0
+        st = "waiting" if days_left > 0 else ("**fired**" if ld >= md else "reviewed, stays")
+        row("The Bookies mark", f"{REVIEW_DAY}: marked picks (model 10+ points above the bookmakers) landing at or above the model; the mark goes",
+            f"{n} marked picks landed {ld * 100:.1f}% v the model's {md * 100:.1f}% and the bookmakers' {bk * 100:.1f}% (z {z:+.1f} v the model)",
+            st, "the next session, without asking (display only)")
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
             else f"## Pre-registered decisions (the {REVIEW_DAY} review is due)", "",
             "| decision | trigger | now | status | who acts |", "|---|---|---|---|---|"]
@@ -1073,6 +1086,15 @@ def shown_not_archived(archive, span, got, now=None):
     return shown, still
 
 
+def bookies_tally(rows=None):
+    """The Bookies mark's picks on the results ledger (market_gap.warned
+    "warn": n, landed, model, bookies), or {} when the ledger is missing."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import market_gap
+    rows = _ledger_rows() if rows is None else rows
+    return market_gap.warned(rows)["warn"] if rows else {}
+
+
 def _ledger_rows(path="results-ledger.json.gz"):
     """The results ledger's rows (ledger.py), or [] when it is not on disk."""
     import gzip
@@ -1315,7 +1337,8 @@ def review_body():
     lines += [f"## Integrity: {len(f)} finding(s)"] + [f"- `{x['check']}` " + " ".join(f"{k}={v}" for k, v in x.items() if k != "check") for x in f[:20]] + [""]
     lines += live_days_section()
     lines += decisions_section(load("groupings-record.json"), rep, load("card-legs-history.json"), rep_close=rep_close,
-                               withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()))
+                               withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
+                               bookies=bookies_tally())
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]
