@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-pay15-row: the 1.5x payout (`pay15`) as a row of the Card review's decisions table (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for `pay15`, the Card built as a 1.5x instead of the 2x, the other variant the 30 Nov review found ahead of live at both prices. It is **due** when the pool has it ahead at the first and the last pre-start price (p(worse) 0.30 or under, 100+ legs at each) and it is ahead on both football-data seasons; a pass goes to Douglas (the payout order is his, and a second group changes the Card's shape).
+
+**Evidence:** tonight on the committed archive: pool +0.98 a day at the first price (p(worse) 0.032, 44 legs, 18 of 22 won v 12.9), +0.58 at the last (0.154, 44 legs); football-data 2025-26 -0.14 a day (p 0.70, 142 legs), 2026-27 +0.01 (p 0.50, 22 legs). Waiting. `claude/card-pay15-row-2026-11-30.md`.
+
+**Files:** `tools/card_review_post.py` (`decisions_section` row 17), `tests/test_review_decisions.py` (`test_pay15_row`), `claude/card-pay15-row-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Checked:** `nametest.py` all clear; the full suite passes (1,650 tests).
+
+**Not changed:** `CARD_BUILD`, `CARD_RULE` 14, the record, the page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-30-serie-d-c: Serie D Girone C, gap located, test still blocked (tag pending)
 
 **What changed:** a dated note only. Nothing on the page or in the model.

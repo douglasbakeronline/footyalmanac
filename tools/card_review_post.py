@@ -809,6 +809,35 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             now, "**due**" if due else "waiting",
             "the next session, without asking (`COMP_MAX` 3, a `CARD_RULE` bump)" if n_same == 0
             else "Douglas (a football-data season is identical, so only the pool has read it)")
+    # 17. The 1.5x payout (`pay15`, 30 Nov 2026). The 30 Nov review named it,
+    # with `comp3`, ahead of live at both prices in the real-price window, and
+    # its gate lived only in claude/card-payout-bands-2026-11-11.md ("its own
+    # legs reach 100 with p(worse) <= 0.30 against live"). Read here by
+    # CLAUDE.md's whole gate: the pool at the first and the last pre-start
+    # price, GATE_LEGS+ legs and p(worse) GATE_P or under at each, and ahead on
+    # every football-data season (an identical season beats nothing). The
+    # payout order is Douglas's own (3x, 2.5x, 2x, 1.5x, 11 Nov), and a second
+    # group is a change of the Card's shape, so a pass goes to him. A read of
+    # the replays, never the record (Rule 1). claude/card-pay15-row-2026-11-30.md
+    r = vs.get("pay15")
+    if r:
+        rc = ((rep_close or {}).get("variants") or {}).get("pay15") or {}
+        fd = fd_side(hist, "pay15")
+        n_ahead = sum(1 for _, x, _ in fd if fd_beats(x))
+        both = _ahead(rep, "pay15") and _ahead(rep_close, "pay15")
+        legs_ok = (r.get("legs") or 0) >= GATE_LEGS and (rc.get("legs") or 0) >= GATE_LEGS
+        fd_ok = len(fd) >= 2 and n_ahead == len(fd)
+        now = _pool(rep, "pay15")
+        if r.get("daysDiffer") is not None:
+            now += f", differs on {r['daysDiffer']} day(s), {r['legsDiffer']} leg(s)"
+        now += (f"; at the last pre-start price {rc.get('vsLivePerDay', 0):+.2f} a day, p(worse) {rc['pWorse']}, {rc.get('legs', 0)} legs"
+                if rc.get("pWorse") is not None else "; no last-price read tonight")
+        now += (f"; football-data ahead in {n_ahead} of {len(fd)} season(s)" if fd else "; no football-data read on file")
+        row("The 1.5x payout (`pay15`)",
+            f"ahead of live on the pool at the first and last price, {GATE_LEGS}+ legs, p(worse) {GATE_P:.2f} or under at each; "
+            "ahead on both football-data seasons",
+            now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
+            "Douglas (the payout order is his; a second, labelled group changes the Card's shape)")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
