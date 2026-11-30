@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-upset-watch: Upset watch, a filter on the Daily List for the favourites most often beaten (tag pending)
+
+**What changed:** the Daily List's Sport row has a second on/off button beside Prime, **Upset watch** (Douglas, 30 Nov 2026: "also highlights potential upsets"). It keeps the picks, list and reserve, that the bookmakers rate 5 or more points under the model. Under it every row carries its Bookies chip (the bookmakers' chance for the pick), the day ribbon and At a glance follow it, and a past day shows how its Upset watch picks did (Saturday 28 Nov: 31 picks, 22 won, 9 lost). Off the filter nothing changes: the Bookies mark and the ⭐ stay on the 10-point line. Display only: no bookmaker number reaches a model and the list is not re-ranked.
+**Evidence:** `python3 tools/market_gap.py` on the results ledger, 3 Oct to 29 Nov, settled priced picks: at 70%+ the picks over the 5-point line landed 63.5% of 381 against the model's 79.0%, the other 751 landed 85.6%. Half of those 381 are college basketball in its November fault; with it left out, 73.0% of 189 against the model's 77.8%, the other 474 at 83.3%. The page quotes both. Table and form, team news, hot form and the mismatch rule were each tested before and add nothing. `claude/upset-watch-2026-11-30.md`.
+**Files:** `index.html`, `tools/market_gap.py` (the Upset watch line, `GAP_UPSET`, `warned(gap=)`), `tests/test_upset_watch.py`, `claude/upset-watch-2026-11-30.md`, `claude/model-improvements-2026-11-30.md` (its gap table re-read with the repo's tool), `CLAUDE.md`, `RELEASES.md`.
+**Checked:** headless Chrome at 1280 and 400 wide on a local build: no page errors, no sideways scroll, the default view the same 123 rows, marks and stars as the page on `main`.
+**Not changed:** any model or number, the list's order or bar, the Bookies mark's line (10) and its nightly review row, the ⭐ rule, Prime, any card.
+**Roll back:** `git revert` the merge, or take `"upset"` out of `FVIEWS.list.show`.
+
 ## 2026-11-30-card-review: the 30 Nov Card review, read (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. The 30 Nov review is read and recorded: rule 14 stays (`rule13` behind live at the first and last price, `rule12` behind at the first), the Bookies mark stays, and every other pre-registered gate is waiting. Nothing is due to Douglas apart from the standing Bet365 question.

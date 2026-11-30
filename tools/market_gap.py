@@ -32,6 +32,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(HERE, "results-ledger.json.gz")
 GAP_WARN = 0.10          # mirrored as BOOK_GAP in index.html
 LEDGER_MARGIN = 1.05     # the ledger keeps the pick's price, not the market's margin
+GAP_UPSET = 0.05         # the page's Upset watch filter (UPSET.gap in index.html, 30 Nov 2026)
 BANDS = ((None, 0.0, "under"), (0.0, 0.05, "0-5"), (0.05, 0.10, "5-10"), (0.10, 0.15, "10-15"), (0.15, None, "15+"))
 
 
@@ -81,11 +82,13 @@ def tally(rows, floor=0.60):
     return out
 
 
-def warned(rows, floor=0.60):
-    """The picks the Bookies mark would have carried (GAP_WARN+) v the rest."""
+def warned(rows, floor=0.60, gap=None):
+    """The picks the Bookies mark would have carried (GAP_WARN+) v the rest;
+    with `gap`, the picks at that lead or more (Upset watch, GAP_UPSET)."""
+    gap = GAP_WARN if gap is None else gap
     a = {"warn": [0, 0, 0.0, 0.0], "rest": [0, 0, 0.0, 0.0]}
     for r, o, fair in settled(rows, floor):
-        t = a["warn" if r["conf"] - fair >= GAP_WARN else "rest"]
+        t = a["warn" if r["conf"] - fair >= gap else "rest"]
         t[0] += 1; t[1] += r["result"] == "won"; t[2] += r["conf"]; t[3] += fair
     return {k: {"n": n, "landed": round(w / n, 4) if n else None, "model": round(c / n, 4) if n else None,
                 "bookies": round(f / n, 4) if n else None} for k, (n, w, c, f) in a.items()}
@@ -112,6 +115,8 @@ def main(argv=None):
                         f"bookies {t['bookies']:.1%}  return {t['ret']:+.1%}")
     w = warned(rows, a.min)
     print(f"\nBookies mark ({round(GAP_WARN * 100)}+ points above): {w['warn']}\nThe rest: {w['rest']}")
+    u = warned(rows, a.min, GAP_UPSET)
+    print(f"\nUpset watch ({round(GAP_UPSET * 100)}+ points above): {u['warn']}\nThe rest: {u['rest']}")
 
 
 if __name__ == "__main__":
