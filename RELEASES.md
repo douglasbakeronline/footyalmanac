@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-price-band-row: the Card's 1.30-1.60 legs read every night (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for the Card's middle price band (`card_review_post.price_band_tally`): every settled leg the live rule admits on the results ledger, by price band (1.15-1.30, 1.30-1.60, 1.60-1.90), landed against the model. At 150 legs in 1.30-1.60 landing z -2 or under, the next session pre-registers a variant. It was a hand read (`claude/card-mid-price-band-2026-11-19.md`) that HQ's planner has re-flagged on every build since.
+**Evidence:** ledger to 29 Nov, from 29 Oct: 1.30-1.60 86 Card-rule legs landed 61 v the model's 60.5 (z +0.11, +2.9% flat); 1.15-1.30 34 legs z +1.12; 1.60-1.90 49 legs z -0.96. The planner's z -1.5 is the Card's own 71 legs against the bookmakers' chance. Waiting.
+**Files:** `tools/card_review_post.py`, `tests/test_review_price_band.py`, `claude/card-price-band-row-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Checked:** `nametest.py` all clear; the full suite passes (9 new tests).
+**Not changed:** `CARD_ODDS`, any Card rule (`CARD_RULE` 14), the record, the page, the workflow, HQ's planner.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-30-series-over: best-of-three game 3s taken off once a series ends 2-0 (tag pending)
 
 **What changed:** four MLS games that will not be played are off the board for 3 Dec: Nashville v FC Cincinnati and Vancouver Whitecaps v Real Salt Lake (both 68%, in the reserve and reachable by the Card), Inter Miami v Columbus Crew and Chicago Fire v Charlotte. Each was game 3 "if necessary" of a first-round series one side won 2-0 on 28 Nov. The build now drops a game 3 when its pair met twice in the 14 days before it, at alternate grounds, and the same club won both (`build.decided_series`); a drawn meeting (penalties), a 1-1 series or a game 2 still to play keeps it. What it dropped is kept in `current/series-over.json`, so the Daily List does not pin a copy archived before game 2.
