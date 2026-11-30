@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-30T16:10:21Z",
+ "graded": "2026-11-30T16:58:05Z",
  "overall": {
   "groups": 167,
   "settled": 166,
@@ -677,8 +677,9 @@
    "ncaab|uconn huskies|rider broncs|2026-11-30": 0,
    "football|waterhouse|molynes united|2026-11-30": 1.3,
    "football|al bukayriyah|al ula|2026-12-01": 1.22,
+   "football|faetano|folgore|2026-12-01": 0,
    "nba|milwaukee bucks|san antonio spurs|2026-12-01": 1.12,
-   "ncaab|kennesaw state owls|florida a&m rattlers|2026-12-01": 1.01,
+   "ncaab|kennesaw state owls|florida a&m rattlers|2026-12-01": 1.0,
    "ncaab|mcneese cowboys|champion christian tigers|2026-12-01": -1,
    "ncaab|wichita state shockers|southeast missouri state redhawks|2026-12-01": 1.02,
    "ncaab|missouri state bears|lindenwood lions|2026-12-01": 1.22,
