@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T15:28:08+00:00",
+ "generated": "2026-11-30T16:18:48+00:00",
  "market": "over/under 2.5",
  "source": "football-data.co.uk",
  "edge": 0.05,
@@ -76,9 +76,9 @@
    "pricedMatches": 7274
   },
   "check": {
-   "n": 1392,
-   "logLossModel": 0.6804,
-   "logLossMarket": 0.661,
+   "n": 1629,
+   "logLossModel": 0.6801,
+   "logLossMarket": 0.6595,
    "bands": {
     "0-40": {
      "n": 0,
@@ -87,34 +87,34 @@
      "market": null
     },
     "40-45": {
-     "n": 40,
-     "landed": 0.5,
-     "model": 0.436,
-     "market": 0.435
+     "n": 45,
+     "landed": 0.556,
+     "model": 0.437,
+     "market": 0.443
     },
     "45-50": {
-     "n": 380,
-     "landed": 0.558,
+     "n": 448,
+     "landed": 0.538,
      "model": 0.48,
-     "market": 0.514
+     "market": 0.516
     },
     "50-55": {
-     "n": 647,
-     "landed": 0.58,
+     "n": 755,
+     "landed": 0.581,
      "model": 0.525,
-     "market": 0.557
+     "market": 0.562
     },
     "55-60": {
-     "n": 295,
-     "landed": 0.688,
-     "model": 0.568,
-     "market": 0.633
+     "n": 344,
+     "landed": 0.695,
+     "model": 0.569,
+     "market": 0.635
     },
     "60-65": {
-     "n": 29,
-     "landed": 0.828,
-     "model": 0.612,
-     "market": 0.745
+     "n": 36,
+     "landed": 0.778,
+     "model": 0.613,
+     "market": 0.748
     },
     "65-101": {
      "n": 1,
@@ -123,28 +123,28 @@
      "market": 0.773
     }
    },
-   "bets": 809,
-   "hit": 0.35,
-   "quoted": 0.385,
-   "roi": -0.1234,
-   "pRoiNotPositive": 0.998,
-   "clvBets": 809,
-   "clv": -0.0343,
+   "bets": 973,
+   "hit": 0.342,
+   "quoted": 0.384,
+   "roi": -0.1359,
+   "pRoiNotPositive": 0.999,
+   "clvBets": 973,
+   "clv": -0.0326,
    "pClvNotPositive": 1.0,
    "bySide": {
     "over": {
-     "bets": 130,
-     "won": 59,
-     "roi": 0.0027
+     "bets": 140,
+     "won": 62,
+     "roi": -0.0239
     },
     "under": {
-     "bets": 679,
-     "won": 224,
-     "roi": -0.1476
+     "bets": 833,
+     "won": 271,
+     "roi": -0.1548
     }
    },
    "season": "2026-27",
-   "pricedMatches": 2306
+   "pricedMatches": 2692
   }
  },
  "valueGate": false,

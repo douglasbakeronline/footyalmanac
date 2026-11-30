@@ -1,10 +1,10 @@
 {
  "baseline": {
   "kind": "curve",
-  "a": 1.135,
-  "b": -0.3,
+  "a": 1.085,
+  "b": -0.2,
   "source": "calibration.json",
-  "describe": "T = 1.135 + -0.3 x (confidence - 0.45)"
+  "describe": "T = 1.085 + -0.2 x (confidence - 0.45)"
  },
  "candidate": {
   "kind": "curve",
@@ -1149,26 +1149,26 @@
  },
  "fitSeason": {
   "n": 8449,
-  "shipped": 1.0227,
+  "shipped": 1.0226,
   "fitted": 1.0226
  },
  "checkSeason": {
-  "n": 3144,
-  "shipped": 1.0069,
-  "fitted": 1.006,
-  "delta": -0.0009,
-  "sd": 0.0002,
+  "n": 3384,
+  "shipped": 1.0076,
+  "fitted": 1.0076,
+  "delta": 0.0,
+  "sd": 0.0,
   "pWorse": 0.0,
-  "shippedAcc": 0.5067,
-  "fittedAcc": 0.5067
+  "shippedAcc": 0.5086,
+  "fittedAcc": 0.5086
  },
  "gates": {
   "enoughData": true,
   "notWorse": true,
-  "worthIt": true
+  "worthIt": false
  },
- "pass": true,
- "generated": "2026-11-23",
- "consecutivePasses": 2,
- "applied": true
+ "pass": false,
+ "generated": "2026-11-30",
+ "consecutivePasses": 0,
+ "applied": false
 }

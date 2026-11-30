@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T15:29:39+00:00",
+ "generated": "2026-11-30T16:20:30+00:00",
  "source": "football-data.co.uk",
  "rule": {
   "fairMin": 0.6,
@@ -37686,69 +37686,69 @@
   },
   "check": {
    "season": "2026-27",
-   "pricedMatches": 2306,
-   "matched": 1392,
-   "candidates": 291,
+   "pricedMatches": 2692,
+   "matched": 1629,
+   "candidates": 354,
    "cuts": {
     "all60": {
-     "n": 291,
-     "landed": 0.7526,
-     "quoted": 0.6892,
-     "gap": 0.0634,
-     "se": 0.0271,
-     "roi": 0.0164,
-     "pRoiNotPositive": 0.327,
-     "roiBest": 0.0439,
-     "pRoiBestNotPositive": 0.124,
-     "clvBets": 291,
-     "clv": -0.0374,
+     "n": 354,
+     "landed": 0.7401,
+     "quoted": 0.6887,
+     "gap": 0.0515,
+     "se": 0.0246,
+     "roi": -0.0018,
+     "pRoiNotPositive": 0.511,
+     "roiBest": 0.025,
+     "pRoiBestNotPositive": 0.213,
+     "clvBets": 354,
+     "clv": -0.0392,
      "pClvNotPositive": 1.0,
      "bands": {
       "1.15-1.35": {
-       "n": 131,
-       "landed": 0.817,
-       "quoted": 0.747,
-       "roi": 0.0195
+       "n": 157,
+       "landed": 0.822,
+       "quoted": 0.748,
+       "roi": 0.0239
       },
       "1.35-1.55": {
-       "n": 149,
-       "landed": 0.698,
-       "quoted": 0.645,
-       "roi": 0.0053
+       "n": 184,
+       "landed": 0.674,
+       "quoted": 0.644,
+       "roi": -0.0293
       },
       "1.55-1.75": {
-       "n": 11,
-       "landed": 0.727,
+       "n": 13,
+       "landed": 0.692,
        "quoted": 0.603,
-       "roi": 0.1309
+       "roi": 0.0769
       }
      }
     },
     "under5": {
-     "n": 201,
-     "landed": 0.7313,
-     "quoted": 0.6896,
-     "gap": 0.0418,
-     "se": 0.0326,
-     "roi": -0.0164,
-     "pRoiNotPositive": 0.647,
-     "roiBest": 0.0112,
-     "pRoiBestNotPositive": 0.387,
-     "clvBets": 201,
-     "clv": -0.0383,
+     "n": 244,
+     "landed": 0.7336,
+     "quoted": 0.6898,
+     "gap": 0.0438,
+     "se": 0.0296,
+     "roi": -0.0159,
+     "pRoiNotPositive": 0.654,
+     "roiBest": 0.0114,
+     "pRoiBestNotPositive": 0.392,
+     "clvBets": 244,
+     "clv": -0.0388,
      "pClvNotPositive": 1.0,
      "bands": {
       "1.15-1.35": {
-       "n": 88,
-       "landed": 0.818,
-       "quoted": 0.747,
-       "roi": 0.0207
+       "n": 108,
+       "landed": 0.843,
+       "quoted": 0.748,
+       "roi": 0.0499
       },
       "1.35-1.55": {
-       "n": 106,
-       "landed": 0.67,
-       "quoted": 0.648,
-       "roi": -0.041
+       "n": 129,
+       "landed": 0.651,
+       "quoted": 0.646,
+       "roi": -0.066
       },
       "1.55-1.75": {
        "n": 7,
@@ -37759,52 +37759,52 @@
      }
     },
     "near": {
-     "n": 80,
-     "landed": 0.775,
-     "quoted": 0.6894,
-     "gap": 0.0856,
-     "se": 0.0517,
-     "roi": 0.0534,
-     "pRoiNotPositive": 0.202,
-     "roiBest": 0.0795,
-     "pRoiBestNotPositive": 0.123,
-     "clvBets": 80,
-     "clv": -0.0377,
+     "n": 98,
+     "landed": 0.7449,
+     "quoted": 0.6879,
+     "gap": 0.057,
+     "se": 0.0468,
+     "roi": 0.0147,
+     "pRoiNotPositive": 0.411,
+     "roiBest": 0.0399,
+     "pRoiBestNotPositive": 0.265,
+     "clvBets": 98,
+     "clv": -0.0421,
      "pClvNotPositive": 1.0,
      "bands": {
       "1.15-1.35": {
-       "n": 38,
-       "landed": 0.789,
-       "quoted": 0.749,
-       "roi": -0.0163
+       "n": 44,
+       "landed": 0.75,
+       "quoted": 0.751,
+       "roi": -0.0677
       },
       "1.35-1.55": {
-       "n": 39,
-       "landed": 0.744,
-       "quoted": 0.638,
-       "roi": 0.0828
+       "n": 50,
+       "landed": 0.72,
+       "quoted": 0.64,
+       "roi": 0.044
       },
       "1.55-1.75": {
-       "n": 3,
+       "n": 4,
        "landed": 1.0,
-       "quoted": 0.603,
-       "roi": 0.5533
+       "quoted": 0.602,
+       "roi": 0.555
       }
      }
     },
     "above5": {
-     "n": 10,
-     "landed": 1.0,
-     "quoted": 0.6804,
-     "gap": 0.3196,
-     "se": 0.1475,
-     "roi": 0.381,
-     "pRoiNotPositive": 0.0,
-     "roiBest": 0.417,
-     "pRoiBestNotPositive": 0.0,
-     "clvBets": 10,
-     "clv": -0.016,
-     "pClvNotPositive": 0.817,
+     "n": 12,
+     "landed": 0.8333,
+     "quoted": 0.6713,
+     "gap": 0.1621,
+     "se": 0.1356,
+     "roi": 0.1508,
+     "pRoiNotPositive": 0.141,
+     "roiBest": 0.1808,
+     "pRoiBestNotPositive": 0.12,
+     "clvBets": 12,
+     "clv": -0.0238,
+     "pClvNotPositive": 0.947,
      "bands": {
       "1.15-1.35": {
        "n": 5,
@@ -37813,44 +37813,44 @@
        "roi": 0.27
       },
       "1.35-1.55": {
-       "n": 4,
-       "landed": 1.0,
-       "quoted": 0.631,
-       "roi": 0.4775
+       "n": 5,
+       "landed": 0.8,
+       "quoted": 0.634,
+       "roi": 0.182
       },
       "1.55-1.75": {
-       "n": 1,
-       "landed": 1.0,
+       "n": 2,
+       "landed": 0.5,
        "quoted": 0.604,
-       "roi": 0.55
+       "roi": -0.225
       }
      }
     },
     "under8": {
-     "n": 177,
-     "landed": 0.7119,
-     "quoted": 0.6912,
-     "gap": 0.0207,
-     "se": 0.0347,
-     "roi": -0.0471,
-     "pRoiNotPositive": 0.847,
-     "roiBest": -0.0203,
-     "pRoiBestNotPositive": 0.656,
-     "clvBets": 177,
-     "clv": -0.0397,
+     "n": 212,
+     "landed": 0.7217,
+     "quoted": 0.6902,
+     "gap": 0.0315,
+     "se": 0.0318,
+     "roi": -0.0339,
+     "pRoiNotPositive": 0.788,
+     "roiBest": -0.0071,
+     "pRoiBestNotPositive": 0.554,
+     "clvBets": 212,
+     "clv": -0.0401,
      "pClvNotPositive": 1.0,
      "bands": {
       "1.15-1.35": {
-       "n": 77,
-       "landed": 0.818,
+       "n": 93,
+       "landed": 0.839,
        "quoted": 0.749,
-       "roi": 0.019
+       "roi": 0.0445
       },
       "1.35-1.55": {
-       "n": 95,
-       "landed": 0.642,
-       "quoted": 0.649,
-       "roi": -0.0834
+       "n": 114,
+       "landed": 0.64,
+       "quoted": 0.646,
+       "roi": -0.083
       },
       "1.55-1.75": {
        "n": 5,
@@ -37862,37 +37862,37 @@
     }
    },
    "trebles": {
-    "n": 24,
-    "won": 10,
-    "landed": 0.417,
-    "expected": 0.374,
-    "roi": -0.0738,
-    "pRoiNotPositive": 0.641,
-    "z": 0.43
+    "n": 29,
+    "won": 13,
+    "landed": 0.448,
+    "expected": 0.377,
+    "roi": -0.0114,
+    "pRoiNotPositive": 0.519,
+    "z": 0.8
    },
    "card": {
-    "days": 3,
-    "groups": 3,
+    "days": 4,
+    "groups": 4,
     "won": 2,
-    "expected": 1.14,
-    "landed": 0.667,
-    "expectedRate": 0.382,
-    "z": 1.02,
-    "units": 6,
+    "expected": 1.54,
+    "landed": 0.5,
+    "expectedRate": 0.384,
+    "z": 0.48,
+    "units": 8,
     "returned": 10.3,
-    "return": 1.717,
-    "returnBest": 1.833,
+    "return": 1.288,
+    "returnBest": 1.375,
     "return90": [
-     0.817,
-     2.617
+     0.0,
+     2.513
     ],
-    "pLoss": 0.268,
+    "pLoss": 0.318,
     "kinds": {
      "Card 2x": {
-      "n": 3,
+      "n": 4,
       "won": 2,
-      "expected": 0.382,
-      "return": 1.717
+      "expected": 0.384,
+      "return": 1.288
      }
     },
     "months": {
@@ -37909,10 +37909,10 @@
       "pnl": 3.4
      },
      "2026-11": {
-      "groups": 1,
+      "groups": 2,
       "won": 1,
-      "units": 2.0,
-      "pnl": 2.9
+      "units": 4.0,
+      "pnl": 0.9
      }
     },
     "series": [
@@ -37927,6 +37927,10 @@
      [
       "2026-11-08",
       4.3
+     ],
+     [
+      "2026-11-28",
+      2.3
      ]
     ],
     "groupList": [
@@ -37956,32 +37960,47 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Card 2x",
+      "p": 0.391,
+      "odds": 2.32,
+      "stake": 2,
+      "won": false,
+      "legs": 3
      }
     ]
    },
    "cardRule5": {
-    "days": 3,
-    "groups": 3,
+    "days": 4,
+    "groups": 5,
     "won": 2,
-    "expected": 0.95,
-    "landed": 0.667,
-    "expectedRate": 0.318,
-    "z": 1.3,
-    "units": 6,
+    "expected": 1.54,
+    "landed": 0.4,
+    "expectedRate": 0.308,
+    "z": 0.45,
+    "units": 9,
     "returned": 9.88,
-    "return": 1.647,
-    "returnBest": 1.77,
+    "return": 1.098,
+    "returnBest": 1.18,
     "return90": [
-     0.803,
-     2.49
+     0.0,
+     2.44
     ],
-    "pLoss": 0.249,
+    "pLoss": 0.381,
     "kinds": {
      "Card 2x": {
-      "n": 3,
+      "n": 4,
       "won": 2,
-      "expected": 0.318,
-      "return": 1.647
+      "expected": 0.334,
+      "return": 1.235
+     },
+     "Card 3x": {
+      "n": 1,
+      "won": 0,
+      "expected": 0.203,
+      "return": 0.0
      }
     },
     "months": {
@@ -37992,10 +38011,10 @@
       "pnl": 1.06
      },
      "2026-11": {
-      "groups": 1,
+      "groups": 3,
       "won": 1,
-      "units": 2.0,
-      "pnl": 2.82
+      "units": 5.0,
+      "pnl": -0.18
      }
     },
     "series": [
@@ -38010,6 +38029,10 @@
      [
       "2026-11-01",
       3.88
+     ],
+     [
+      "2026-11-21",
+      0.88
      ]
     ],
     "groupList": [
@@ -38039,32 +38062,50 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 2x",
+      "p": 0.381,
+      "odds": 2.12,
+      "stake": 2,
+      "won": false,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 3x",
+      "p": 0.2034,
+      "odds": 3.73,
+      "stake": 1,
+      "won": false,
+      "legs": 4
      }
     ]
    },
    "cardUncapped": {
-    "days": 4,
-    "groups": 4,
+    "days": 5,
+    "groups": 5,
     "won": 2,
-    "expected": 1.42,
-    "landed": 0.5,
-    "expectedRate": 0.354,
-    "z": 0.61,
-    "units": 8,
+    "expected": 1.75,
+    "landed": 0.4,
+    "expectedRate": 0.351,
+    "z": 0.23,
+    "units": 10,
     "returned": 8.42,
-    "return": 1.052,
-    "returnBest": 1.185,
+    "return": 0.842,
+    "returnBest": 0.948,
     "return90": [
      0.0,
-     2.077
+     1.684
     ],
-    "pLoss": 0.331,
+    "pLoss": 0.686,
     "kinds": {
      "Card 2x": {
-      "n": 4,
+      "n": 5,
       "won": 2,
-      "expected": 0.354,
-      "return": 1.052
+      "expected": 0.351,
+      "return": 0.842
      }
     },
     "months": {
@@ -38079,6 +38120,12 @@
       "won": 1,
       "units": 6.0,
       "pnl": -1.9
+     },
+     "2026-11": {
+      "groups": 1,
+      "won": 0,
+      "units": 2.0,
+      "pnl": -2.0
      }
     },
     "series": [
@@ -38097,6 +38144,10 @@
      [
       "2026-09-13",
       0.42
+     ],
+     [
+      "2026-11-21",
+      -1.58
      ]
     ],
     "groupList": [
@@ -38135,6 +38186,15 @@
       "stake": 2,
       "won": true,
       "legs": 4
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 2x",
+      "p": 0.3358,
+      "odds": 2.3,
+      "stake": 2,
+      "won": false,
+      "legs": 4
      }
     ]
    },
@@ -38142,28 +38202,28 @@
     "groups": 0
    },
    "cardFillWide": {
-    "days": 34,
-    "groups": 34,
-    "won": 18,
-    "expected": 12.97,
-    "landed": 0.529,
-    "expectedRate": 0.381,
-    "z": 1.78,
-    "units": 68,
-    "returned": 77.78,
-    "return": 1.144,
-    "returnBest": 1.239,
+    "days": 39,
+    "groups": 39,
+    "won": 20,
+    "expected": 14.93,
+    "landed": 0.513,
+    "expectedRate": 0.383,
+    "z": 1.67,
+    "units": 78,
+    "returned": 86.34,
+    "return": 1.107,
+    "returnBest": 1.199,
     "return90": [
-     0.839,
-     1.457
+     0.833,
+     1.397
     ],
-    "pLoss": 0.214,
+    "pLoss": 0.256,
     "kinds": {
      "Card 2x": {
-      "n": 34,
-      "won": 18,
-      "expected": 0.381,
-      "return": 1.144
+      "n": 39,
+      "won": 20,
+      "expected": 0.383,
+      "return": 1.107
      }
     },
     "months": {
@@ -38186,10 +38246,10 @@
       "pnl": 1.42
      },
      "2026-11": {
-      "groups": 3,
-      "won": 3,
-      "units": 6.0,
-      "pnl": 6.92
+      "groups": 8,
+      "won": 5,
+      "units": 16.0,
+      "pnl": 5.48
      }
     },
     "series": [
@@ -38328,6 +38388,26 @@
      [
       "2026-11-08",
       9.78
+     ],
+     [
+      "2026-11-21",
+      7.78
+     ],
+     [
+      "2026-11-22",
+      5.78
+     ],
+     [
+      "2026-11-24",
+      8.34
+     ],
+     [
+      "2026-11-28",
+      6.34
+     ],
+     [
+      "2026-11-29",
+      8.34
      ]
     ],
     "groupList": [
@@ -38636,32 +38716,83 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 2x",
+      "p": 0.4121,
+      "odds": 2.01,
+      "stake": 2,
+      "won": false,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-22",
+      "name": "Card 2x",
+      "p": 0.4031,
+      "odds": 2.02,
+      "stake": 2,
+      "won": false,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-24",
+      "name": "Card 2x",
+      "p": 0.3586,
+      "odds": 2.28,
+      "stake": 2,
+      "won": true,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Card 2x",
+      "p": 0.391,
+      "odds": 2.32,
+      "stake": 2,
+      "won": false,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-29",
+      "name": "Card 2x",
+      "p": 0.3991,
+      "odds": 2.0,
+      "stake": 2,
+      "won": true,
+      "legs": 3
      }
     ]
    },
    "cardFillRule5": {
-    "days": 6,
-    "groups": 6,
+    "days": 8,
+    "groups": 9,
     "won": 4,
-    "expected": 2.1,
-    "landed": 0.667,
-    "expectedRate": 0.35,
-    "z": 1.63,
-    "units": 12,
+    "expected": 3.07,
+    "landed": 0.444,
+    "expectedRate": 0.342,
+    "z": 0.66,
+    "units": 17,
     "returned": 20.18,
-    "return": 1.682,
-    "returnBest": 1.802,
+    "return": 1.187,
+    "returnBest": 1.272,
     "return90": [
-     0.823,
-     2.512
+     0.536,
+     1.9
     ],
-    "pLoss": 0.103,
+    "pLoss": 0.346,
     "kinds": {
      "Card 2x": {
-      "n": 6,
+      "n": 8,
       "won": 4,
-      "expected": 0.35,
-      "return": 1.682
+      "expected": 0.359,
+      "return": 1.261
+     },
+     "Card 3x": {
+      "n": 1,
+      "won": 0,
+      "expected": 0.203,
+      "return": 0.0
      }
     },
     "months": {
@@ -38678,10 +38809,10 @@
       "pnl": 4.46
      },
      "2026-11": {
-      "groups": 2,
+      "groups": 5,
       "won": 2,
-      "units": 4.0,
-      "pnl": 5.72
+      "units": 9.0,
+      "pnl": 0.72
      }
     },
     "series": [
@@ -38708,6 +38839,14 @@
      [
       "2026-11-08",
       8.18
+     ],
+     [
+      "2026-11-21",
+      5.18
+     ],
+     [
+      "2026-11-28",
+      3.18
      ]
     ],
     "groupList": [
@@ -38764,32 +38903,59 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 2x",
+      "p": 0.381,
+      "odds": 2.12,
+      "stake": 2,
+      "won": false,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 3x",
+      "p": 0.2034,
+      "odds": 3.73,
+      "stake": 1,
+      "won": false,
+      "legs": 4
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Card 2x",
+      "p": 0.391,
+      "odds": 2.32,
+      "stake": 2,
+      "won": false,
+      "legs": 3
      }
     ]
    },
    "cardFillOpp7": {
-    "days": 3,
-    "groups": 3,
+    "days": 4,
+    "groups": 4,
     "won": 2,
-    "expected": 1.14,
-    "landed": 0.667,
-    "expectedRate": 0.382,
-    "z": 1.02,
-    "units": 6,
+    "expected": 1.54,
+    "landed": 0.5,
+    "expectedRate": 0.384,
+    "z": 0.48,
+    "units": 8,
     "returned": 10.3,
-    "return": 1.717,
-    "returnBest": 1.833,
+    "return": 1.288,
+    "returnBest": 1.375,
     "return90": [
-     0.817,
-     2.617
+     0.0,
+     2.513
     ],
-    "pLoss": 0.268,
+    "pLoss": 0.318,
     "kinds": {
      "Card 2x": {
-      "n": 3,
+      "n": 4,
       "won": 2,
-      "expected": 0.382,
-      "return": 1.717
+      "expected": 0.384,
+      "return": 1.288
      }
     },
     "months": {
@@ -38806,10 +38972,10 @@
       "pnl": 3.4
      },
      "2026-11": {
-      "groups": 1,
+      "groups": 2,
       "won": 1,
-      "units": 2.0,
-      "pnl": 2.9
+      "units": 4.0,
+      "pnl": 0.9
      }
     },
     "series": [
@@ -38824,6 +38990,10 @@
      [
       "2026-11-08",
       4.3
+     ],
+     [
+      "2026-11-28",
+      2.3
      ]
     ],
     "groupList": [
@@ -38853,38 +39023,47 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Card 2x",
+      "p": 0.391,
+      "odds": 2.32,
+      "stake": 2,
+      "won": false,
+      "legs": 3
      }
     ]
    },
    "cardModel": {
-    "days": 9,
-    "groups": 9,
-    "won": 5,
-    "expected": 3.15,
-    "landed": 0.556,
-    "expectedRate": 0.35,
-    "z": 1.29,
-    "units": 14,
-    "returned": 21.5,
-    "return": 1.536,
-    "returnBest": 1.65,
+    "days": 11,
+    "groups": 11,
+    "won": 6,
+    "expected": 3.82,
+    "landed": 0.545,
+    "expectedRate": 0.347,
+    "z": 1.39,
+    "units": 17,
+    "returned": 24.68,
+    "return": 1.452,
+    "returnBest": 1.556,
     "return90": [
-     0.811,
-     2.307
+     0.749,
+     2.195
     ],
-    "pLoss": 0.116,
+    "pLoss": 0.132,
     "kinds": {
      "Card 2x": {
-      "n": 5,
+      "n": 6,
       "won": 3,
-      "expected": 0.381,
-      "return": 1.486
+      "expected": 0.384,
+      "return": 1.238
      },
      "Card 3x": {
-      "n": 4,
-      "won": 2,
-      "expected": 0.312,
-      "return": 1.66
+      "n": 5,
+      "won": 3,
+      "expected": 0.303,
+      "return": 1.964
      }
     },
     "months": {
@@ -38901,10 +39080,10 @@
       "pnl": 7.47
      },
      "2026-11": {
-      "groups": 2,
-      "won": 1,
-      "units": 3.0,
-      "pnl": 1.9
+      "groups": 4,
+      "won": 2,
+      "units": 6.0,
+      "pnl": 2.08
      }
     },
     "series": [
@@ -38943,6 +39122,14 @@
      [
       "2026-11-08",
       7.5
+     ],
+     [
+      "2026-11-21",
+      9.68
+     ],
+     [
+      "2026-11-28",
+      7.68
      ]
     ],
     "groupList": [
@@ -39026,33 +39213,51 @@
       "stake": 2,
       "won": true,
       "legs": 3
+     },
+     {
+      "date": "2026-11-21",
+      "name": "Card 3x",
+      "p": 0.265,
+      "odds": 3.18,
+      "stake": 1,
+      "won": true,
+      "legs": 3
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Card 2x",
+      "p": 0.4016,
+      "odds": 2.53,
+      "stake": 2,
+      "won": false,
+      "legs": 3
      }
     ]
    },
    "cardM7": {
     "live": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -39069,10 +39274,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -39095,6 +39300,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -39141,6 +39350,15 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
@@ -39200,28 +39418,28 @@
      "groups": 0
     },
     "m7legs3": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -39238,10 +39456,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -39264,6 +39482,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -39310,6 +39532,15 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
@@ -39385,28 +39616,28 @@
      ]
     },
     "m7only2x": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -39423,10 +39654,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -39449,6 +39680,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -39496,32 +39731,41 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "m7legs2": {
-     "days": 18,
-     "groups": 20,
-     "won": 10,
-     "expected": 8.8,
-     "landed": 0.5,
-     "expectedRate": 0.44,
-     "z": 0.54,
-     "units": 40,
-     "returned": 47.76,
-     "return": 1.194,
-     "returnBest": 1.257,
+     "days": 21,
+     "groups": 23,
+     "won": 11,
+     "expected": 10.19,
+     "landed": 0.478,
+     "expectedRate": 0.443,
+     "z": 0.34,
+     "units": 46,
+     "returned": 51.84,
+     "return": 1.127,
+     "returnBest": 1.186,
      "return90": [
-      0.779,
-      1.599
+      0.749,
+      1.517
      ],
-     "pLoss": 0.226,
+     "pLoss": 0.296,
      "kinds": {
       "Card 2x": {
-       "n": 20,
-       "won": 10,
-       "expected": 0.44,
-       "return": 1.194
+       "n": 23,
+       "won": 11,
+       "expected": 0.443,
+       "return": 1.127
       }
      },
      "months": {
@@ -39544,10 +39788,10 @@
        "pnl": 4.64
       },
       "2026-11": {
-       "groups": 4,
-       "won": 2,
-       "units": 8.0,
-       "pnl": 1.04
+       "groups": 7,
+       "won": 3,
+       "units": 14.0,
+       "pnl": -0.88
       }
      },
      "series": [
@@ -39622,6 +39866,18 @@
       [
        "2026-11-08",
        7.76
+      ],
+      [
+       "2026-11-21",
+       9.84
+      ],
+      [
+       "2026-11-28",
+       7.84
+      ],
+      [
+       "2026-11-29",
+       5.84
       ]
      ],
      "groupList": [
@@ -39804,32 +40060,59 @@
        "stake": 2,
        "won": false,
        "legs": 2
+      },
+      {
+       "date": "2026-11-21",
+       "name": "Card 2x",
+       "p": 0.4396,
+       "odds": 2.04,
+       "stake": 2,
+       "won": true,
+       "legs": 2
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.5165,
+       "odds": 2.03,
+       "stake": 2,
+       "won": false,
+       "legs": 2
+      },
+      {
+       "date": "2026-11-29",
+       "name": "Card 2x",
+       "p": 0.4388,
+       "odds": 2.23,
+       "stake": 2,
+       "won": false,
+       "legs": 2
       }
      ]
     },
     "pay15": {
-     "days": 9,
-     "groups": 10,
+     "days": 10,
+     "groups": 11,
      "won": 7,
-     "expected": 5.37,
-     "landed": 0.7,
-     "expectedRate": 0.537,
-     "z": 1.04,
-     "units": 20,
+     "expected": 5.98,
+     "landed": 0.636,
+     "expectedRate": 0.544,
+     "z": 0.62,
+     "units": 22,
      "returned": 24.92,
-     "return": 1.246,
-     "returnBest": 1.309,
+     "return": 1.133,
+     "returnBest": 1.19,
      "return90": [
-      0.771,
-      1.781
+      0.68,
+      1.629
      ],
-     "pLoss": 0.203,
+     "pLoss": 0.312,
      "kinds": {
       "Card 1.5x": {
-       "n": 10,
+       "n": 11,
        "won": 7,
-       "expected": 0.537,
-       "return": 1.246
+       "expected": 0.544,
+       "return": 1.133
       }
      },
      "months": {
@@ -39846,10 +40129,10 @@
        "pnl": 6.24
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 1.28
+       "units": 4.0,
+       "pnl": -0.72
       }
      },
      "series": [
@@ -39888,6 +40171,10 @@
       [
        "2026-11-08",
        4.92
+      ],
+      [
+       "2026-11-28",
+       2.92
       ]
      ],
      "groupList": [
@@ -39980,32 +40267,41 @@
        "stake": 2,
        "won": true,
        "legs": 2
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 1.5x",
+       "p": 0.6112,
+       "odds": 1.52,
+       "stake": 2,
+       "won": false,
+       "legs": 2
       }
      ]
     },
     "pay25": {
-     "days": 4,
-     "groups": 4,
+     "days": 5,
+     "groups": 5,
      "won": 2,
-     "expected": 1.42,
-     "landed": 0.5,
-     "expectedRate": 0.355,
-     "z": 0.6,
-     "units": 8,
+     "expected": 1.82,
+     "landed": 0.4,
+     "expectedRate": 0.365,
+     "z": 0.16,
+     "units": 10,
      "returned": 10.3,
-     "return": 1.288,
-     "returnBest": 1.375,
+     "return": 1.03,
+     "returnBest": 1.1,
      "return90": [
       0.0,
-      2.45
+      2.06
      ],
-     "pLoss": 0.319,
+     "pLoss": 0.414,
      "kinds": {
       "Card 2.5x": {
-       "n": 4,
+       "n": 5,
        "won": 2,
-       "expected": 0.355,
-       "return": 1.288
+       "expected": 0.365,
+       "return": 1.03
       }
      },
      "months": {
@@ -40022,10 +40318,10 @@
        "pnl": 3.4
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -40044,6 +40340,10 @@
       [
        "2026-11-08",
        2.3
+      ],
+      [
+       "2026-11-28",
+       0.3
       ]
      ],
      "groupList": [
@@ -40082,32 +40382,41 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2.5x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "pay3": {
-     "days": 6,
-     "groups": 6,
-     "won": 3,
-     "expected": 1.79,
+     "days": 8,
+     "groups": 8,
+     "won": 4,
+     "expected": 2.39,
      "landed": 0.5,
      "expectedRate": 0.298,
-     "z": 1.08,
-     "units": 12,
-     "returned": 20.22,
-     "return": 1.685,
-     "returnBest": 1.82,
+     "z": 1.25,
+     "units": 16,
+     "returned": 26.58,
+     "return": 1.661,
+     "returnBest": 1.785,
      "return90": [
-      0.578,
-      2.842
+      0.789,
+      2.57
      ],
-     "pLoss": 0.106,
+     "pLoss": 0.144,
      "kinds": {
       "Card 3x": {
-       "n": 6,
-       "won": 3,
+       "n": 8,
+       "won": 4,
        "expected": 0.298,
-       "return": 1.685
+       "return": 1.661
       }
      },
      "months": {
@@ -40124,10 +40433,10 @@
        "pnl": 3.02
       },
       "2026-11": {
-       "groups": 2,
-       "won": 1,
-       "units": 4.0,
-       "pnl": 2.94
+       "groups": 4,
+       "won": 2,
+       "units": 8.0,
+       "pnl": 5.3
       }
      },
      "series": [
@@ -40154,6 +40463,14 @@
       [
        "2026-11-08",
        8.22
+      ],
+      [
+       "2026-11-21",
+       12.58
+      ],
+      [
+       "2026-11-28",
+       10.58
       ]
      ],
      "groupList": [
@@ -40210,32 +40527,50 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-21",
+       "name": "Card 3x",
+       "p": 0.265,
+       "odds": 3.18,
+       "stake": 2,
+       "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 3x",
+       "p": 0.3304,
+       "odds": 3.08,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "ladder": {
-     "days": 11,
-     "groups": 12,
-     "won": 7,
-     "expected": 4.46,
-     "landed": 0.583,
-     "expectedRate": 0.372,
-     "z": 1.54,
-     "units": 24,
-     "returned": 37.74,
-     "return": 1.573,
-     "returnBest": 1.685,
+     "days": 13,
+     "groups": 14,
+     "won": 8,
+     "expected": 5.06,
+     "landed": 0.571,
+     "expectedRate": 0.361,
+     "z": 1.67,
+     "units": 28,
+     "returned": 44.1,
+     "return": 1.575,
+     "returnBest": 1.684,
      "return90": [
-      1.006,
-      2.169
+      1.024,
+      2.124
      ],
-     "pLoss": 0.048,
+     "pLoss": 0.043,
      "kinds": {
       "Card 3x": {
-       "n": 6,
-       "won": 3,
+       "n": 8,
+       "won": 4,
        "expected": 0.298,
-       "return": 1.685
+       "return": 1.661
       },
       "Card 1.5x": {
        "n": 3,
@@ -40270,10 +40605,10 @@
        "pnl": 10.78
       },
       "2026-11": {
-       "groups": 3,
-       "won": 1,
-       "units": 6.0,
-       "pnl": 0.94
+       "groups": 5,
+       "won": 2,
+       "units": 10.0,
+       "pnl": 3.3
       }
      },
      "series": [
@@ -40320,6 +40655,14 @@
       [
        "2026-11-08",
        13.74
+      ],
+      [
+       "2026-11-21",
+       18.1
+      ],
+      [
+       "2026-11-28",
+       16.1
       ]
      ],
      "groupList": [
@@ -40430,32 +40773,50 @@
        "stake": 2,
        "won": false,
        "legs": 2
+      },
+      {
+       "date": "2026-11-21",
+       "name": "Card 3x",
+       "p": 0.265,
+       "odds": 3.18,
+       "stake": 2,
+       "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 3x",
+       "p": 0.3304,
+       "odds": 3.08,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "m7under5": {
-     "days": 14,
-     "groups": 14,
+     "days": 17,
+     "groups": 17,
      "won": 5,
-     "expected": 5.04,
-     "landed": 0.357,
+     "expected": 6.12,
+     "landed": 0.294,
      "expectedRate": 0.36,
-     "z": -0.02,
-     "units": 28,
+     "z": -0.57,
+     "units": 34,
      "returned": 21.64,
-     "return": 0.773,
-     "returnBest": 0.831,
+     "return": 0.636,
+     "returnBest": 0.685,
      "return90": [
-      0.311,
-      1.244
+      0.254,
+      1.034
      ],
-     "pLoss": 0.809,
+     "pLoss": 0.913,
      "kinds": {
       "Card 2x": {
-       "n": 14,
+       "n": 17,
        "won": 5,
        "expected": 0.36,
-       "return": 0.773
+       "return": 0.636
       }
      },
      "months": {
@@ -40478,10 +40839,10 @@
        "pnl": -5.44
       },
       "2026-11": {
-       "groups": 3,
+       "groups": 6,
        "won": 2,
-       "units": 6.0,
-       "pnl": 2.42
+       "units": 12.0,
+       "pnl": -3.58
       }
      },
      "series": [
@@ -40540,6 +40901,18 @@
       [
        "2026-11-08",
        -6.36
+      ],
+      [
+       "2026-11-21",
+       -8.36
+      ],
+      [
+       "2026-11-22",
+       -10.36
+      ],
+      [
+       "2026-11-28",
+       -12.36
       ]
      ],
      "groupList": [
@@ -40668,32 +41041,59 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-21",
+       "name": "Card 2x",
+       "p": 0.3635,
+       "odds": 2.16,
+       "stake": 2,
+       "won": false,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-22",
+       "name": "Card 2x",
+       "p": 0.3111,
+       "odds": 2.38,
+       "stake": 2,
+       "won": false,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "m7core": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -40710,10 +41110,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -40736,6 +41136,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -40783,6 +41187,15 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
@@ -40790,28 +41203,28 @@
      "groups": 0
     },
     "m7opp5": {
-     "days": 4,
-     "groups": 4,
+     "days": 5,
+     "groups": 5,
      "won": 3,
-     "expected": 1.54,
-     "landed": 0.75,
-     "expectedRate": 0.385,
-     "z": 1.5,
-     "units": 8,
+     "expected": 1.93,
+     "landed": 0.6,
+     "expectedRate": 0.386,
+     "z": 0.98,
+     "units": 10,
      "returned": 14.86,
-     "return": 1.857,
-     "returnBest": 1.985,
+     "return": 1.486,
+     "returnBest": 1.588,
      "return90": [
-      1.14,
-      2.575
+      0.49,
+      2.432
      ],
-     "pLoss": 0.05,
+     "pLoss": 0.234,
      "kinds": {
       "Card 2x": {
-       "n": 4,
+       "n": 5,
        "won": 3,
-       "expected": 0.385,
-       "return": 1.857
+       "expected": 0.386,
+       "return": 1.486
       }
      },
      "months": {
@@ -40828,10 +41241,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -40850,6 +41263,10 @@
       [
        "2026-11-08",
        6.86
+      ],
+      [
+       "2026-11-28",
+       4.86
       ]
      ],
      "groupList": [
@@ -40888,32 +41305,41 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.391,
+       "odds": 2.32,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "m7noopp": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -40930,10 +41356,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -40956,6 +41382,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -41003,32 +41433,41 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "rule12": {
-     "days": 6,
-     "groups": 6,
+     "days": 7,
+     "groups": 7,
      "won": 4,
-     "expected": 2.34,
-     "landed": 0.667,
+     "expected": 2.73,
+     "landed": 0.571,
      "expectedRate": 0.39,
-     "z": 1.39,
-     "units": 12,
+     "z": 0.98,
+     "units": 14,
      "returned": 19.34,
-     "return": 1.612,
-     "returnBest": 1.725,
+     "return": 1.381,
+     "returnBest": 1.479,
      "return90": [
-      0.803,
-      2.387
+      0.663,
+      2.104
      ],
-     "pLoss": 0.107,
+     "pLoss": 0.192,
      "kinds": {
       "Card 2x": {
-       "n": 6,
+       "n": 7,
        "won": 4,
        "expected": 0.39,
-       "return": 1.612
+       "return": 1.381
       }
      },
      "months": {
@@ -41045,10 +41484,10 @@
        "pnl": 3.7
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.24
+       "units": 4.0,
+       "pnl": 0.24
       }
      },
      "series": [
@@ -41075,6 +41514,10 @@
       [
        "2026-11-07",
        7.34
+      ],
+      [
+       "2026-11-28",
+       5.34
       ]
      ],
      "groupList": [
@@ -41131,32 +41574,41 @@
        "stake": 2,
        "won": true,
        "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.391,
+       "odds": 2.32,
+       "stake": 2,
+       "won": false,
+       "legs": 3
       }
      ]
     },
     "m7value": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -41173,10 +41625,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -41199,6 +41651,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -41245,33 +41701,42 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
     },
     "comp3": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -41288,10 +41753,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -41314,6 +41779,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -41360,33 +41829,42 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
     },
     "nospan": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.31,
+     "landed": 0.5,
+     "expectedRate": 0.384,
+     "z": 0.58,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.384,
+       "return": 1.238
       }
      },
      "months": {
@@ -41403,10 +41881,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -41429,6 +41907,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -41475,33 +41957,42 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.4016,
+       "odds": 2.53,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
     },
     "m7cap160": {
-     "days": 5,
-     "groups": 5,
+     "days": 6,
+     "groups": 6,
      "won": 3,
-     "expected": 1.9,
-     "landed": 0.6,
-     "expectedRate": 0.381,
-     "z": 1.01,
-     "units": 10,
+     "expected": 2.29,
+     "landed": 0.5,
+     "expectedRate": 0.382,
+     "z": 0.59,
+     "units": 12,
      "returned": 14.86,
-     "return": 1.486,
-     "returnBest": 1.588,
+     "return": 1.238,
+     "returnBest": 1.323,
      "return90": [
-      0.49,
-      2.432
+      0.408,
+      2.068
      ],
-     "pLoss": 0.248,
+     "pLoss": 0.355,
      "kinds": {
       "Card 2x": {
-       "n": 5,
+       "n": 6,
        "won": 3,
-       "expected": 0.381,
-       "return": 1.486
+       "expected": 0.382,
+       "return": 1.238
       }
      },
      "months": {
@@ -41518,10 +42009,10 @@
        "pnl": 5.96
       },
       "2026-11": {
-       "groups": 1,
+       "groups": 2,
        "won": 1,
-       "units": 2.0,
-       "pnl": 2.9
+       "units": 4.0,
+       "pnl": 0.9
       }
      },
      "series": [
@@ -41544,6 +42035,10 @@
       [
        "2026-11-08",
        4.86
+      ],
+      [
+       "2026-11-28",
+       2.86
       ]
      ],
      "groupList": [
@@ -41590,6 +42085,15 @@
        "odds": 2.45,
        "stake": 2,
        "won": true,
+       "legs": 3
+      },
+      {
+       "date": "2026-11-28",
+       "name": "Card 2x",
+       "p": 0.391,
+       "odds": 2.32,
+       "stake": 2,
+       "won": false,
        "legs": 3
       }
      ]
@@ -41597,141 +42101,141 @@
    },
    "cardM7Paired": {
     "m7edge3": {
-     "days": 5,
+     "days": 6,
      "legs": 3,
-     "perDay": -1.372,
-     "pWorse": 0.919,
+     "perDay": -0.81,
+     "pWorse": 0.771,
      "identical": false
     },
     "m7edge6": {
-     "days": 5,
+     "days": 6,
      "legs": 0,
-     "perDay": -0.972,
-     "pWorse": 0.759,
+     "perDay": -0.477,
+     "pWorse": 0.65,
      "identical": false
     },
     "m7legs3": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "m7short": {
-     "days": 5,
+     "days": 6,
      "legs": 6,
-     "perDay": -0.792,
-     "pWorse": 0.804,
+     "perDay": -0.327,
+     "pWorse": 0.62,
      "identical": false
     },
     "m7only2x": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "m7legs2": {
-     "days": 18,
-     "legs": 42,
-     "perDay": 0.161,
-     "pWorse": 0.392,
+     "days": 21,
+     "legs": 48,
+     "perDay": 0.142,
+     "pWorse": 0.4,
      "identical": false
     },
     "pay15": {
-     "days": 9,
-     "legs": 20,
-     "perDay": 0.007,
-     "pWorse": 0.49,
+     "days": 10,
+     "legs": 22,
+     "perDay": 0.006,
+     "pWorse": 0.495,
      "identical": false
     },
     "pay25": {
-     "days": 5,
-     "legs": 12,
-     "perDay": -0.512,
-     "pWorse": 0.68,
+     "days": 6,
+     "legs": 15,
+     "perDay": -0.427,
+     "pWorse": 0.667,
      "identical": false
     },
     "pay3": {
-     "days": 9,
-     "legs": 19,
-     "perDay": 0.373,
-     "pWorse": 0.357,
+     "days": 11,
+     "legs": 25,
+     "perDay": 0.702,
+     "pWorse": 0.219,
      "identical": false
     },
     "ladder": {
-     "days": 11,
-     "legs": 34,
-     "perDay": 0.807,
-     "pWorse": 0.097,
+     "days": 13,
+     "legs": 40,
+     "perDay": 1.018,
+     "pWorse": 0.04,
      "identical": false
     },
     "m7under5": {
-     "days": 14,
-     "legs": 42,
-     "perDay": -0.801,
-     "pWorse": 0.924,
+     "days": 17,
+     "legs": 51,
+     "perDay": -0.895,
+     "pWorse": 0.968,
      "identical": false
     },
     "m7core": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "m7opp9": {
-     "days": 5,
+     "days": 6,
      "legs": 0,
-     "perDay": -0.972,
-     "pWorse": 0.759,
+     "perDay": -0.477,
+     "pWorse": 0.65,
      "identical": false
     },
     "m7opp5": {
-     "days": 5,
-     "legs": 12,
-     "perDay": 0.4,
+     "days": 6,
+     "legs": 15,
+     "perDay": 0.333,
      "pWorse": 0.0,
      "identical": false
     },
     "m7noopp": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "rule12": {
-     "days": 9,
-     "legs": 18,
-     "perDay": 0.276,
-     "pWorse": 0.389,
+     "days": 10,
+     "legs": 21,
+     "perDay": 0.248,
+     "pWorse": 0.391,
      "identical": false
     },
     "m7value": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "comp3": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "nospan": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
     },
     "m7cap160": {
-     "days": 5,
-     "legs": 15,
+     "days": 6,
+     "legs": 18,
      "perDay": 0.0,
      "pWorse": null,
      "identical": true
@@ -41739,116 +42243,116 @@
    },
    "edgeAccas": {
     "1": {
-     "n": 57,
-     "won": 44,
-     "landed": 0.772,
-     "expected": 0.748,
+     "n": 65,
+     "won": 50,
+     "landed": 0.769,
+     "expected": 0.749,
      "avgOdds": 1.25,
      "avgLegs": 1.0,
-     "roi": -0.0289,
-     "pRoiNotPositive": 0.651,
-     "roiBest": -0.0019,
-     "pRoiBestNotPositive": 0.504,
+     "roi": -0.0394,
+     "pRoiNotPositive": 0.735,
+     "roiBest": -0.0134,
+     "pRoiBestNotPositive": 0.575,
      "losingMonths": 1,
      "months": 4
     },
     "2": {
-     "n": 43,
-     "won": 24,
-     "landed": 0.558,
-     "expected": 0.545,
-     "avgOdds": 1.62,
+     "n": 48,
+     "won": 28,
+     "landed": 0.583,
+     "expected": 0.551,
+     "avgOdds": 1.6,
      "avgLegs": 2.0,
-     "roi": -0.1203,
-     "pRoiNotPositive": 0.831,
-     "roiBest": -0.072,
-     "pRoiBestNotPositive": 0.715,
+     "roi": -0.0901,
+     "pRoiNotPositive": 0.779,
+     "roiBest": -0.0412,
+     "pRoiBestNotPositive": 0.642,
      "losingMonths": 2,
      "months": 4
     },
     "3": {
-     "n": 33,
-     "won": 18,
-     "landed": 0.545,
-     "expected": 0.404,
-     "avgOdds": 2.04,
+     "n": 38,
+     "won": 22,
+     "landed": 0.579,
+     "expected": 0.41,
+     "avgOdds": 2.01,
      "avgLegs": 3.0,
-     "roi": 0.1158,
-     "pRoiNotPositive": 0.267,
-     "roiBest": 0.2126,
-     "pRoiBestNotPositive": 0.142,
+     "roi": 0.166,
+     "pRoiNotPositive": 0.159,
+     "roiBest": 0.2643,
+     "pRoiBestNotPositive": 0.072,
      "losingMonths": 2,
      "months": 4
     },
     "4": {
-     "n": 30,
-     "won": 13,
-     "landed": 0.433,
-     "expected": 0.285,
-     "avgOdds": 2.71,
+     "n": 35,
+     "won": 15,
+     "landed": 0.429,
+     "expected": 0.291,
+     "avgOdds": 2.66,
      "avgLegs": 4.0,
-     "roi": 0.1193,
-     "pRoiNotPositive": 0.286,
-     "roiBest": 0.2481,
-     "pRoiBestNotPositive": 0.154,
+     "roi": 0.0851,
+     "pRoiNotPositive": 0.359,
+     "roiBest": 0.2101,
+     "pRoiBestNotPositive": 0.206,
      "losingMonths": 1,
      "months": 4
     },
     "all": {
-     "n": 43,
+     "n": 48,
      "won": 9,
-     "landed": 0.209,
-     "expected": 0.199,
-     "avgOdds": 13.67,
-     "avgLegs": 6.12,
-     "roi": -0.1835,
-     "pRoiNotPositive": 0.721,
-     "roiBest": -0.0783,
-     "pRoiBestNotPositive": 0.609,
+     "landed": 0.188,
+     "expected": 0.183,
+     "avgOdds": 39.57,
+     "avgLegs": 6.67,
+     "roi": -0.2686,
+     "pRoiNotPositive": 0.824,
+     "roiBest": -0.1743,
+     "pRoiBestNotPositive": 0.717,
      "losingMonths": 3,
      "months": 4
     }
    },
    "mismatch": {
     "singles": {
-     "n": 10,
-     "landed": 0.9,
-     "quoted": 0.7165,
-     "gap": 0.1835,
-     "se": 0.1425,
-     "roi": 0.175,
-     "pRoiNotPositive": 0.078,
-     "roiBest": 0.205,
-     "pRoiBestNotPositive": 0.073,
+     "n": 15,
+     "landed": 0.8667,
+     "quoted": 0.7067,
+     "gap": 0.16,
+     "se": 0.1176,
+     "roi": 0.1393,
+     "pRoiNotPositive": 0.129,
+     "roiBest": 0.166,
+     "pRoiBestNotPositive": 0.111,
      "clvBets": 0,
      "clv": null,
      "pClvNotPositive": null
     },
     "slips": {
      "1": {
-      "n": 7,
-      "won": 6,
-      "landed": 0.857,
-      "expected": 0.728,
-      "avgOdds": 1.28,
+      "n": 11,
+      "won": 9,
+      "landed": 0.818,
+      "expected": 0.713,
+      "avgOdds": 1.31,
       "avgLegs": 1.0,
-      "roi": 0.1014,
-      "pRoiNotPositive": 0.275,
-      "roiBest": 0.13,
-      "pRoiBestNotPositive": 0.273,
+      "roi": 0.0627,
+      "pRoiNotPositive": 0.33,
+      "roiBest": 0.0864,
+      "pRoiBestNotPositive": 0.308,
       "losingMonths": 0,
       "months": 2
      },
      "2": {
-      "n": 2,
-      "won": 2,
+      "n": 3,
+      "won": 3,
       "landed": 1.0,
-      "expected": 0.526,
-      "avgOdds": 1.63,
+      "expected": 0.536,
+      "avgOdds": 1.62,
       "avgLegs": 2.0,
-      "roi": 0.6349,
+      "roi": 0.6158,
       "pRoiNotPositive": 0.0,
-      "roiBest": 0.72,
+      "roiBest": 0.6973,
       "pRoiBestNotPositive": 0.0,
       "losingMonths": 0,
       "months": 1
@@ -41863,31 +42367,31 @@
       "n": 0
      },
      "all": {
-      "n": 2,
-      "won": 2,
+      "n": 3,
+      "won": 3,
       "landed": 1.0,
-      "expected": 0.445,
-      "avgOdds": 1.9,
-      "avgLegs": 2.5,
-      "roi": 0.895,
+      "expected": 0.482,
+      "avgOdds": 1.79,
+      "avgLegs": 2.33,
+      "roi": 0.7892,
       "pRoiNotPositive": 0.0,
-      "roiBest": 1.0312,
+      "roiBest": 0.9048,
       "pRoiBestNotPositive": 0.0,
       "losingMonths": 0,
       "months": 1
      }
     },
-    "edgeCaught": 6,
+    "edgeCaught": 10,
     "notEdge": {
-     "n": 4,
-     "landed": 0.75,
-     "quoted": 0.7041,
-     "gap": 0.0459,
-     "se": 0.2282,
-     "roi": 0.01,
-     "pRoiNotPositive": 0.417,
-     "roiBest": 0.035,
-     "pRoiBestNotPositive": 0.327,
+     "n": 5,
+     "landed": 0.8,
+     "quoted": 0.6837,
+     "gap": 0.1163,
+     "se": 0.208,
+     "roi": 0.112,
+     "pRoiNotPositive": 0.267,
+     "roiBest": 0.136,
+     "pRoiBestNotPositive": 0.265,
      "clvBets": 0,
      "clv": null,
      "pClvNotPositive": null
@@ -41911,15 +42415,15 @@
       }
      },
      "11-20": {
-      "n": 2,
-      "landed": 1.0,
-      "quoted": 0.7741,
-      "gap": 0.2259,
-      "se": 0.2957,
-      "roi": 0.2,
-      "pRoiNotPositive": 0.0,
-      "roiBest": 0.235,
-      "pRoiBestNotPositive": 0.0,
+      "n": 7,
+      "landed": 0.8571,
+      "quoted": 0.7119,
+      "gap": 0.1453,
+      "se": 0.1712,
+      "roi": 0.1057,
+      "pRoiNotPositive": 0.247,
+      "roiBest": 0.13,
+      "pRoiBestNotPositive": 0.241,
       "clvBets": 0,
       "clv": null,
       "pClvNotPositive": null,
@@ -41935,6 +42439,38 @@
      }
     },
     "legs": [
+     {
+      "date": "2026-11-24",
+      "code": "en.2",
+      "home": "Wolves",
+      "away": "Derby",
+      "time": "20:00",
+      "fair": 0.7231,
+      "price": 1.3,
+      "best": 1.32,
+      "won": true,
+      "opp": 9.47,
+      "draw": 5.29,
+      "gp": 16,
+      "clv": null,
+      "edge": true
+     },
+     {
+      "date": "2026-11-28",
+      "code": "en.2",
+      "home": "Birmingham",
+      "away": "Bolton",
+      "time": "15:00",
+      "fair": 0.6153,
+      "price": 1.52,
+      "best": 1.57,
+      "won": false,
+      "opp": 5.51,
+      "draw": 4.35,
+      "gp": 17,
+      "clv": null,
+      "edge": true
+     },
      {
       "date": "2026-10-31",
       "code": "en.3",
@@ -41984,6 +42520,22 @@
       "edge": true
      },
      {
+      "date": "2026-11-21",
+      "code": "sco.1",
+      "home": "Celtic",
+      "away": "St Mirren",
+      "time": "15:00",
+      "fair": 0.8042,
+      "price": 1.16,
+      "best": 1.18,
+      "won": true,
+      "opp": 12.63,
+      "draw": 7.65,
+      "gp": 13,
+      "clv": null,
+      "edge": true
+     },
+     {
       "date": "2026-10-24",
       "code": "it.1",
       "home": "Lazio",
@@ -42016,6 +42568,22 @@
       "edge": true
      },
      {
+      "date": "2026-11-21",
+      "code": "it.1",
+      "home": "Lazio",
+      "away": "Lecce",
+      "time": "14:00",
+      "fair": 0.6905,
+      "price": 1.36,
+      "best": 1.4,
+      "won": true,
+      "opp": 7.79,
+      "draw": 4.97,
+      "gp": 11,
+      "clv": null,
+      "edge": true
+     },
+     {
       "date": "2026-10-04",
       "code": "es.2",
       "home": "Castellon",
@@ -42028,6 +42596,22 @@
       "opp": 8.88,
       "draw": 5.88,
       "gp": 7,
+      "clv": null,
+      "edge": false
+     },
+     {
+      "date": "2026-11-29",
+      "code": "es.2",
+      "home": "Granada",
+      "away": "Ceuta",
+      "time": "13:00",
+      "fair": 0.6019,
+      "price": 1.52,
+      "best": 1.54,
+      "won": true,
+      "opp": 5.28,
+      "draw": 4.07,
+      "gp": 14,
       "clv": null,
       "edge": false
      },
@@ -42101,170 +42685,183 @@
     "all": {
      "1.15-1.90": {
       "opp 4-6": {
-       "n": 73,
-       "landed": 0.726,
+       "n": 93,
+       "landed": 0.667,
        "quoted": 0.621,
-       "gap": 0.105,
-       "se": 0.057,
-       "roi": 0.0836,
-       "pRoiNotPositive": 0.144,
-       "roiBest": 0.1123,
-       "drawPrice": 4.44
+       "gap": 0.045,
+       "se": 0.05,
+       "roi": -0.0047,
+       "pRoiNotPositive": 0.531,
+       "roiBest": 0.0209,
+       "drawPrice": 4.45
       },
       "opp 6-9": {
-       "n": 131,
-       "landed": 0.725,
+       "n": 154,
+       "landed": 0.727,
        "quoted": 0.676,
-       "gap": 0.049,
-       "se": 0.041,
-       "roi": -0.0063,
-       "pRoiNotPositive": 0.551,
-       "roiBest": 0.0206,
-       "drawPrice": 4.9
+       "gap": 0.052,
+       "se": 0.038,
+       "roi": -0.0023,
+       "pRoiNotPositive": 0.503,
+       "roiBest": 0.0253,
+       "drawPrice": 4.89
       },
       "opp 9+": {
-       "n": 87,
-       "landed": 0.816,
+       "n": 107,
+       "landed": 0.822,
        "quoted": 0.766,
-       "gap": 0.051,
-       "se": 0.045,
-       "roi": -0.0056,
-       "pRoiNotPositive": 0.541,
-       "roiBest": 0.0216,
-       "drawPrice": 6.31
+       "gap": 0.056,
+       "se": 0.041,
+       "roi": 0.0014,
+       "pRoiNotPositive": 0.469,
+       "roiBest": 0.0281,
+       "drawPrice": 6.36
       }
      },
      "1.15-1.35": {
       "opp 6-9": {
-       "n": 44,
-       "landed": 0.818,
+       "n": 50,
+       "landed": 0.82,
        "quoted": 0.71,
-       "gap": 0.108,
-       "se": 0.068,
-       "roi": 0.0691,
-       "pRoiNotPositive": 0.161,
-       "roiBest": 0.0968,
-       "drawPrice": 5.41
+       "gap": 0.11,
+       "se": 0.064,
+       "roi": 0.0722,
+       "pRoiNotPositive": 0.166,
+       "roiBest": 0.1006,
+       "drawPrice": 5.4
       },
       "opp 9+": {
-       "n": 87,
-       "landed": 0.816,
+       "n": 107,
+       "landed": 0.822,
        "quoted": 0.766,
-       "gap": 0.051,
-       "se": 0.045,
-       "roi": -0.0056,
-       "pRoiNotPositive": 0.541,
-       "roiBest": 0.0216,
-       "drawPrice": 6.31
+       "gap": 0.056,
+       "se": 0.041,
+       "roi": 0.0014,
+       "pRoiNotPositive": 0.469,
+       "roiBest": 0.0281,
+       "drawPrice": 6.36
       }
      },
      "1.35-1.55": {
       "opp 4-6": {
-       "n": 64,
-       "landed": 0.719,
+       "n": 82,
+       "landed": 0.659,
        "quoted": 0.624,
-       "gap": 0.095,
-       "se": 0.061,
-       "roi": 0.0659,
-       "pRoiNotPositive": 0.235,
-       "roiBest": 0.0947,
+       "gap": 0.035,
+       "se": 0.053,
+       "roi": -0.0229,
+       "pRoiNotPositive": 0.646,
+       "roiBest": 0.0028,
        "drawPrice": 4.47
       },
       "opp 6-9": {
-       "n": 85,
-       "landed": 0.682,
+       "n": 102,
+       "landed": 0.686,
        "quoted": 0.66,
-       "gap": 0.022,
-       "se": 0.051,
-       "roi": -0.0404,
-       "pRoiNotPositive": 0.717,
-       "roiBest": -0.0134,
-       "drawPrice": 4.66
+       "gap": 0.026,
+       "se": 0.047,
+       "roi": -0.0345,
+       "pRoiNotPositive": 0.691,
+       "roiBest": -0.007,
+       "drawPrice": 4.67
+      }
+     },
+     "1.55-1.75": {
+      "opp 4-6": {
+       "n": 11,
+       "landed": 0.727,
+       "quoted": 0.603,
+       "gap": 0.124,
+       "se": 0.148,
+       "roi": 0.1309,
+       "pRoiNotPositive": 0.365,
+       "roiBest": 0.1555,
+       "drawPrice": 4.3
       }
      }
     },
     "under5": {
      "1.15-1.90": {
       "opp 4-6": {
-       "n": 43,
-       "landed": 0.605,
+       "n": 54,
+       "landed": 0.574,
        "quoted": 0.62,
-       "gap": -0.015,
-       "se": 0.074,
-       "roi": -0.0949,
-       "pRoiNotPositive": 0.78,
-       "roiBest": -0.0693,
-       "drawPrice": 4.41
+       "gap": -0.046,
+       "se": 0.066,
+       "roi": -0.1411,
+       "pRoiNotPositive": 0.933,
+       "roiBest": -0.1178,
+       "drawPrice": 4.43
       },
       "opp 6-9": {
-       "n": 97,
-       "landed": 0.711,
-       "quoted": 0.674,
-       "gap": 0.038,
-       "se": 0.048,
-       "roi": -0.019,
-       "pRoiNotPositive": 0.618,
-       "roiBest": 0.0085,
-       "drawPrice": 4.86
+       "n": 114,
+       "landed": 0.719,
+       "quoted": 0.673,
+       "gap": 0.046,
+       "se": 0.044,
+       "roi": -0.0078,
+       "pRoiNotPositive": 0.542,
+       "roiBest": 0.0203,
+       "drawPrice": 4.85
       },
       "opp 9+": {
-       "n": 61,
-       "landed": 0.852,
-       "quoted": 0.764,
-       "gap": 0.088,
-       "se": 0.054,
-       "roi": 0.043,
-       "pRoiNotPositive": 0.205,
-       "roiBest": 0.0723,
-       "drawPrice": 6.29
+       "n": 76,
+       "landed": 0.868,
+       "quoted": 0.765,
+       "gap": 0.104,
+       "se": 0.049,
+       "roi": 0.0608,
+       "pRoiNotPositive": 0.115,
+       "roiBest": 0.0897,
+       "drawPrice": 6.32
       }
      },
      "1.15-1.35": {
       "opp 6-9": {
-       "n": 27,
-       "landed": 0.741,
-       "quoted": 0.708,
-       "gap": 0.033,
-       "se": 0.088,
-       "roi": -0.0296,
-       "pRoiNotPositive": 0.572,
-       "roiBest": -0.0041,
-       "drawPrice": 5.33
+       "n": 32,
+       "landed": 0.781,
+       "quoted": 0.707,
+       "gap": 0.074,
+       "se": 0.08,
+       "roi": 0.0241,
+       "pRoiNotPositive": 0.401,
+       "roiBest": 0.0519,
+       "drawPrice": 5.32
       },
       "opp 9+": {
-       "n": 61,
-       "landed": 0.852,
-       "quoted": 0.764,
-       "gap": 0.088,
-       "se": 0.054,
-       "roi": 0.043,
-       "pRoiNotPositive": 0.205,
-       "roiBest": 0.0723,
-       "drawPrice": 6.29
+       "n": 76,
+       "landed": 0.868,
+       "quoted": 0.765,
+       "gap": 0.104,
+       "se": 0.049,
+       "roi": 0.0608,
+       "pRoiNotPositive": 0.115,
+       "roiBest": 0.0897,
+       "drawPrice": 6.32
       }
      },
      "1.35-1.55": {
       "opp 4-6": {
-       "n": 38,
-       "landed": 0.605,
-       "quoted": 0.622,
-       "gap": -0.017,
-       "se": 0.079,
-       "roi": -0.0987,
-       "pRoiNotPositive": 0.789,
-       "roiBest": -0.0729,
-       "drawPrice": 4.43
+       "n": 49,
+       "landed": 0.571,
+       "quoted": 0.621,
+       "gap": -0.05,
+       "se": 0.069,
+       "roi": -0.1488,
+       "pRoiNotPositive": 0.924,
+       "roiBest": -0.1255,
+       "drawPrice": 4.45
       },
       "opp 6-9": {
-       "n": 68,
-       "landed": 0.706,
-       "quoted": 0.662,
-       "gap": 0.044,
-       "se": 0.057,
-       "roi": -0.0088,
-       "pRoiNotPositive": 0.537,
-       "roiBest": 0.0199,
-       "drawPrice": 4.7
+       "n": 80,
+       "landed": 0.7,
+       "quoted": 0.661,
+       "gap": 0.039,
+       "se": 0.053,
+       "roi": -0.0153,
+       "pRoiNotPositive": 0.558,
+       "roiBest": 0.0134,
+       "drawPrice": 4.69
       }
      }
     }
@@ -42272,30 +42869,30 @@
    "byGap": {
     "all60": {
      "5-8 under": {
-      "n": 24,
-      "landed": 0.875,
-      "quoted": 0.6777,
-      "gap": 0.1973,
-      "se": 0.0954,
-      "roi": 0.2096,
-      "pRoiNotPositive": 0.032,
-      "roiBest": 0.2433,
-      "pRoiBestNotPositive": 0.021,
-      "clvBets": 24,
-      "clv": -0.0276,
-      "pClvNotPositive": 0.999,
+      "n": 32,
+      "landed": 0.8125,
+      "quoted": 0.6872,
+      "gap": 0.1253,
+      "se": 0.082,
+      "roi": 0.1031,
+      "pRoiNotPositive": 0.166,
+      "roiBest": 0.1334,
+      "pRoiBestNotPositive": 0.111,
+      "clvBets": 32,
+      "clv": -0.0304,
+      "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 11,
-        "landed": 0.818,
-        "quoted": 0.733,
-        "roi": 0.0327
+        "n": 15,
+        "landed": 0.867,
+        "quoted": 0.741,
+        "roi": 0.0833
        },
        "1.35-1.55": {
-        "n": 11,
-        "landed": 0.909,
-        "quoted": 0.636,
-        "roi": 0.3245
+        "n": 15,
+        "landed": 0.733,
+        "quoted": 0.644,
+        "roi": 0.0633
        },
        "1.55-1.75": {
         "n": 2,
@@ -42306,58 +42903,58 @@
       }
      },
      "8-10 under": {
-      "n": 23,
-      "landed": 0.6957,
-      "quoted": 0.6914,
-      "gap": 0.0043,
-      "se": 0.0963,
-      "roi": -0.0739,
-      "pRoiNotPositive": 0.721,
-      "roiBest": -0.0496,
-      "pRoiBestNotPositive": 0.633,
-      "clvBets": 23,
-      "clv": -0.0389,
+      "n": 30,
+      "landed": 0.6667,
+      "quoted": 0.6897,
+      "gap": -0.0231,
+      "se": 0.0845,
+      "roi": -0.1117,
+      "pRoiNotPositive": 0.829,
+      "roiBest": -0.0883,
+      "pRoiBestNotPositive": 0.761,
+      "clvBets": 30,
+      "clv": -0.0404,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 10,
-        "landed": 0.9,
-        "quoted": 0.752,
-        "roi": 0.123
+        "n": 13,
+        "landed": 0.846,
+        "quoted": 0.754,
+        "roi": 0.0538
        },
        "1.35-1.55": {
-        "n": 13,
-        "landed": 0.538,
-        "quoted": 0.645,
-        "roi": -0.2254
+        "n": 17,
+        "landed": 0.529,
+        "quoted": 0.64,
+        "roi": -0.2382
        }
       }
      },
      "10+ under": {
-      "n": 154,
-      "landed": 0.7143,
-      "quoted": 0.6912,
-      "gap": 0.0231,
-      "se": 0.0372,
-      "roi": -0.0431,
-      "pRoiNotPositive": 0.803,
-      "roiBest": -0.0159,
-      "pRoiBestNotPositive": 0.627,
-      "clvBets": 154,
-      "clv": -0.0399,
+      "n": 182,
+      "landed": 0.7308,
+      "quoted": 0.6903,
+      "gap": 0.0405,
+      "se": 0.0343,
+      "roi": -0.0211,
+      "pRoiNotPositive": 0.679,
+      "roiBest": 0.0063,
+      "pRoiBestNotPositive": 0.452,
+      "clvBets": 182,
+      "clv": -0.04,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 67,
-        "landed": 0.806,
+        "n": 80,
+        "landed": 0.838,
         "quoted": 0.748,
-        "roi": 0.0034
+        "roi": 0.043
        },
        "1.35-1.55": {
-        "n": 82,
-        "landed": 0.659,
-        "quoted": 0.65,
-        "roi": -0.0609
+        "n": 97,
+        "landed": 0.66,
+        "quoted": 0.647,
+        "roi": -0.0558
        },
        "1.55-1.75": {
         "n": 5,
@@ -42368,58 +42965,58 @@
       }
      },
      "opp 4-6": {
-      "n": 73,
-      "landed": 0.726,
-      "quoted": 0.6215,
-      "gap": 0.1046,
-      "se": 0.0568,
-      "roi": 0.0836,
-      "pRoiNotPositive": 0.144,
-      "roiBest": 0.1123,
-      "pRoiBestNotPositive": 0.078,
-      "clvBets": 73,
-      "clv": -0.0319,
+      "n": 93,
+      "landed": 0.6667,
+      "quoted": 0.6214,
+      "gap": 0.0453,
+      "se": 0.0503,
+      "roi": -0.0047,
+      "pRoiNotPositive": 0.531,
+      "roiBest": 0.0209,
+      "pRoiBestNotPositive": 0.373,
+      "clvBets": 93,
+      "clv": -0.0379,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.35-1.55": {
-        "n": 64,
-        "landed": 0.719,
+        "n": 82,
+        "landed": 0.659,
         "quoted": 0.624,
-        "roi": 0.0659
+        "roi": -0.0229
        },
        "1.55-1.75": {
-        "n": 9,
-        "landed": 0.778,
+        "n": 11,
+        "landed": 0.727,
         "quoted": 0.603,
-        "roi": 0.2089
+        "roi": 0.1309
        }
       }
      },
      "opp 6-9": {
-      "n": 131,
-      "landed": 0.7252,
-      "quoted": 0.6763,
-      "gap": 0.0489,
-      "se": 0.0409,
-      "roi": -0.0063,
-      "pRoiNotPositive": 0.551,
-      "roiBest": 0.0206,
-      "pRoiBestNotPositive": 0.377,
-      "clvBets": 131,
-      "clv": -0.0398,
+      "n": 154,
+      "landed": 0.7273,
+      "quoted": 0.6756,
+      "gap": 0.0517,
+      "se": 0.0377,
+      "roi": -0.0023,
+      "pRoiNotPositive": 0.503,
+      "roiBest": 0.0253,
+      "pRoiBestNotPositive": 0.295,
+      "clvBets": 154,
+      "clv": -0.0389,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 44,
-        "landed": 0.818,
+        "n": 50,
+        "landed": 0.82,
         "quoted": 0.71,
-        "roi": 0.0691
+        "roi": 0.0722
        },
        "1.35-1.55": {
-        "n": 85,
-        "landed": 0.682,
+        "n": 102,
+        "landed": 0.686,
         "quoted": 0.66,
-        "roi": -0.0404
+        "roi": -0.0345
        },
        "1.55-1.75": {
         "n": 2,
@@ -42430,54 +43027,54 @@
       }
      },
      "opp 9+": {
-      "n": 87,
-      "landed": 0.8161,
-      "quoted": 0.7655,
-      "gap": 0.0506,
-      "se": 0.0454,
-      "roi": -0.0056,
-      "pRoiNotPositive": 0.541,
-      "roiBest": 0.0216,
-      "pRoiBestNotPositive": 0.333,
-      "clvBets": 87,
-      "clv": -0.0383,
+      "n": 107,
+      "landed": 0.8224,
+      "quoted": 0.7659,
+      "gap": 0.0565,
+      "se": 0.0409,
+      "roi": 0.0014,
+      "pRoiNotPositive": 0.469,
+      "roiBest": 0.0281,
+      "pRoiBestNotPositive": 0.268,
+      "clvBets": 107,
+      "clv": -0.0408,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 87,
-        "landed": 0.816,
+        "n": 107,
+        "landed": 0.822,
         "quoted": 0.766,
-        "roi": -0.0056
+        "roi": 0.0014
        }
       }
      }
     },
     "under5": {
      "5-8 under": {
-      "n": 24,
-      "landed": 0.875,
-      "quoted": 0.6777,
-      "gap": 0.1973,
-      "se": 0.0954,
-      "roi": 0.2096,
-      "pRoiNotPositive": 0.032,
-      "roiBest": 0.2433,
-      "pRoiBestNotPositive": 0.021,
-      "clvBets": 24,
-      "clv": -0.0276,
-      "pClvNotPositive": 0.999,
+      "n": 32,
+      "landed": 0.8125,
+      "quoted": 0.6872,
+      "gap": 0.1253,
+      "se": 0.082,
+      "roi": 0.1031,
+      "pRoiNotPositive": 0.166,
+      "roiBest": 0.1334,
+      "pRoiBestNotPositive": 0.111,
+      "clvBets": 32,
+      "clv": -0.0304,
+      "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 11,
-        "landed": 0.818,
-        "quoted": 0.733,
-        "roi": 0.0327
+        "n": 15,
+        "landed": 0.867,
+        "quoted": 0.741,
+        "roi": 0.0833
        },
        "1.35-1.55": {
-        "n": 11,
-        "landed": 0.909,
-        "quoted": 0.636,
-        "roi": 0.3245
+        "n": 15,
+        "landed": 0.733,
+        "quoted": 0.644,
+        "roi": 0.0633
        },
        "1.55-1.75": {
         "n": 2,
@@ -42488,58 +43085,58 @@
       }
      },
      "8-10 under": {
-      "n": 23,
-      "landed": 0.6957,
-      "quoted": 0.6914,
-      "gap": 0.0043,
-      "se": 0.0963,
-      "roi": -0.0739,
-      "pRoiNotPositive": 0.721,
-      "roiBest": -0.0496,
-      "pRoiBestNotPositive": 0.633,
-      "clvBets": 23,
-      "clv": -0.0389,
+      "n": 30,
+      "landed": 0.6667,
+      "quoted": 0.6897,
+      "gap": -0.0231,
+      "se": 0.0845,
+      "roi": -0.1117,
+      "pRoiNotPositive": 0.829,
+      "roiBest": -0.0883,
+      "pRoiBestNotPositive": 0.761,
+      "clvBets": 30,
+      "clv": -0.0404,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 10,
-        "landed": 0.9,
-        "quoted": 0.752,
-        "roi": 0.123
+        "n": 13,
+        "landed": 0.846,
+        "quoted": 0.754,
+        "roi": 0.0538
        },
        "1.35-1.55": {
-        "n": 13,
-        "landed": 0.538,
-        "quoted": 0.645,
-        "roi": -0.2254
+        "n": 17,
+        "landed": 0.529,
+        "quoted": 0.64,
+        "roi": -0.2382
        }
       }
      },
      "10+ under": {
-      "n": 154,
-      "landed": 0.7143,
-      "quoted": 0.6912,
-      "gap": 0.0231,
-      "se": 0.0372,
-      "roi": -0.0431,
-      "pRoiNotPositive": 0.803,
-      "roiBest": -0.0159,
-      "pRoiBestNotPositive": 0.627,
-      "clvBets": 154,
-      "clv": -0.0399,
+      "n": 182,
+      "landed": 0.7308,
+      "quoted": 0.6903,
+      "gap": 0.0405,
+      "se": 0.0343,
+      "roi": -0.0211,
+      "pRoiNotPositive": 0.679,
+      "roiBest": 0.0063,
+      "pRoiBestNotPositive": 0.452,
+      "clvBets": 182,
+      "clv": -0.04,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 67,
-        "landed": 0.806,
+        "n": 80,
+        "landed": 0.838,
         "quoted": 0.748,
-        "roi": 0.0034
+        "roi": 0.043
        },
        "1.35-1.55": {
-        "n": 82,
-        "landed": 0.659,
-        "quoted": 0.65,
-        "roi": -0.0609
+        "n": 97,
+        "landed": 0.66,
+        "quoted": 0.647,
+        "roi": -0.0558
        },
        "1.55-1.75": {
         "n": 5,
@@ -42550,24 +43147,24 @@
       }
      },
      "opp 4-6": {
-      "n": 43,
-      "landed": 0.6047,
+      "n": 54,
+      "landed": 0.5741,
       "quoted": 0.6198,
-      "gap": -0.0151,
-      "se": 0.074,
-      "roi": -0.0949,
-      "pRoiNotPositive": 0.78,
-      "roiBest": -0.0693,
-      "pRoiBestNotPositive": 0.705,
-      "clvBets": 43,
-      "clv": -0.036,
+      "gap": -0.0457,
+      "se": 0.0661,
+      "roi": -0.1411,
+      "pRoiNotPositive": 0.933,
+      "roiBest": -0.1178,
+      "pRoiBestNotPositive": 0.892,
+      "clvBets": 54,
+      "clv": -0.039,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.35-1.55": {
-        "n": 38,
-        "landed": 0.605,
-        "quoted": 0.622,
-        "roi": -0.0987
+        "n": 49,
+        "landed": 0.571,
+        "quoted": 0.621,
+        "roi": -0.1488
        },
        "1.55-1.75": {
         "n": 5,
@@ -42578,30 +43175,30 @@
       }
      },
      "opp 6-9": {
-      "n": 97,
-      "landed": 0.7113,
-      "quoted": 0.6736,
-      "gap": 0.0377,
-      "se": 0.0476,
-      "roi": -0.019,
-      "pRoiNotPositive": 0.618,
-      "roiBest": 0.0085,
-      "pRoiBestNotPositive": 0.449,
-      "clvBets": 97,
-      "clv": -0.0382,
+      "n": 114,
+      "landed": 0.7193,
+      "quoted": 0.6729,
+      "gap": 0.0464,
+      "se": 0.0439,
+      "roi": -0.0078,
+      "pRoiNotPositive": 0.542,
+      "roiBest": 0.0203,
+      "pRoiBestNotPositive": 0.361,
+      "clvBets": 114,
+      "clv": -0.0372,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 27,
-        "landed": 0.741,
-        "quoted": 0.708,
-        "roi": -0.0296
+        "n": 32,
+        "landed": 0.781,
+        "quoted": 0.707,
+        "roi": 0.0241
        },
        "1.35-1.55": {
-        "n": 68,
-        "landed": 0.706,
-        "quoted": 0.662,
-        "roi": -0.0088
+        "n": 80,
+        "landed": 0.7,
+        "quoted": 0.661,
+        "roi": -0.0153
        },
        "1.55-1.75": {
         "n": 2,
@@ -42612,24 +43209,24 @@
       }
      },
      "opp 9+": {
-      "n": 61,
-      "landed": 0.8525,
-      "quoted": 0.7642,
-      "gap": 0.0883,
-      "se": 0.0544,
-      "roi": 0.043,
-      "pRoiNotPositive": 0.205,
-      "roiBest": 0.0723,
-      "pRoiBestNotPositive": 0.114,
-      "clvBets": 61,
-      "clv": -0.0401,
+      "n": 76,
+      "landed": 0.8684,
+      "quoted": 0.7649,
+      "gap": 0.1035,
+      "se": 0.0486,
+      "roi": 0.0608,
+      "pRoiNotPositive": 0.115,
+      "roiBest": 0.0897,
+      "pRoiBestNotPositive": 0.045,
+      "clvBets": 76,
+      "clv": -0.0411,
       "pClvNotPositive": 1.0,
       "bands": {
        "1.15-1.35": {
-        "n": 61,
-        "landed": 0.852,
-        "quoted": 0.764,
-        "roi": 0.043
+        "n": 76,
+        "landed": 0.868,
+        "quoted": 0.765,
+        "roi": 0.0608
        }
       }
      }
@@ -42961,6 +43558,96 @@
      "draw": 7.42
     },
     {
+     "date": "2026-11-21",
+     "code": "en.1",
+     "home": "Man City",
+     "away": "Fulham",
+     "side": "h",
+     "time": "12:30",
+     "model": 0.6192,
+     "fair": 0.6858,
+     "price": 1.37,
+     "best": 1.4,
+     "margin": 1.0643,
+     "won": false,
+     "clv": -0.028,
+     "core": true,
+     "opp": 7.17,
+     "draw": 5.13
+    },
+    {
+     "date": "2026-11-21",
+     "code": "en.1",
+     "home": "Tottenham",
+     "away": "Ipswich",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.4613,
+     "fair": 0.617,
+     "price": 1.52,
+     "best": 1.55,
+     "margin": 1.0663,
+     "won": true,
+     "clv": -0.0063,
+     "core": true,
+     "opp": 5.49,
+     "draw": 4.42
+    },
+    {
+     "date": "2026-11-22",
+     "code": "en.1",
+     "home": "Hull",
+     "away": "Brighton",
+     "side": "a",
+     "time": "14:00",
+     "model": 0.4885,
+     "fair": 0.6355,
+     "price": 1.48,
+     "best": 1.51,
+     "margin": 1.0632,
+     "won": false,
+     "clv": -0.0355,
+     "core": true,
+     "opp": 6.22,
+     "draw": 4.41
+    },
+    {
+     "date": "2026-11-28",
+     "code": "en.1",
+     "home": "Leeds",
+     "away": "Coventry",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.5461,
+     "fair": 0.6417,
+     "price": 1.46,
+     "best": 1.5,
+     "margin": 1.0674,
+     "won": true,
+     "clv": -0.0254,
+     "core": true,
+     "opp": 6.36,
+     "draw": 4.44
+    },
+    {
+     "date": "2026-11-29",
+     "code": "en.1",
+     "home": "Brighton",
+     "away": "Newcastle",
+     "side": "h",
+     "time": "14:05",
+     "model": 0.6728,
+     "fair": 0.6033,
+     "price": 1.56,
+     "best": 1.58,
+     "margin": 1.0625,
+     "won": false,
+     "clv": -0.069,
+     "core": true,
+     "opp": 5.15,
+     "draw": 4.4
+    },
+    {
      "date": "2026-08-14",
      "code": "en.2",
      "home": "Wolves",
@@ -43267,6 +43954,168 @@
      "draw": 4.44
     },
     {
+     "date": "2026-11-21",
+     "code": "en.2",
+     "home": "Southampton",
+     "away": "Derby",
+     "side": "h",
+     "time": "12:30",
+     "model": 0.6916,
+     "fair": 0.6814,
+     "price": 1.37,
+     "best": 1.4,
+     "margin": 1.0712,
+     "won": true,
+     "clv": -0.1147,
+     "core": true,
+     "opp": 7.18,
+     "draw": 4.95
+    },
+    {
+     "date": "2026-11-21",
+     "code": "en.2",
+     "home": "Middlesbrough",
+     "away": "Bristol City",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.6063,
+     "fair": 0.6781,
+     "price": 1.38,
+     "best": 1.41,
+     "margin": 1.0687,
+     "won": true,
+     "clv": -0.0367,
+     "core": true,
+     "opp": 6.98,
+     "draw": 4.98
+    },
+    {
+     "date": "2026-11-21",
+     "code": "en.2",
+     "home": "West Ham",
+     "away": "Preston",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.694,
+     "fair": 0.7831,
+     "price": 1.2,
+     "best": 1.22,
+     "margin": 1.0642,
+     "won": false,
+     "clv": -0.0787,
+     "core": true,
+     "opp": 11.5,
+     "draw": 6.95
+    },
+    {
+     "date": "2026-11-21",
+     "code": "en.2",
+     "home": "Wolves",
+     "away": "Charlton",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.5827,
+     "fair": 0.7115,
+     "price": 1.32,
+     "best": 1.34,
+     "margin": 1.0648,
+     "won": true,
+     "clv": 0.0223,
+     "core": true,
+     "opp": 8.46,
+     "draw": 5.29
+    },
+    {
+     "date": "2026-11-24",
+     "code": "en.2",
+     "home": "Cardiff",
+     "away": "Preston",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.58,
+     "fair": 0.6373,
+     "price": 1.47,
+     "best": 1.5,
+     "margin": 1.0675,
+     "won": false,
+     "clv": -0.0123,
+     "core": true,
+     "opp": 5.66,
+     "draw": 4.75
+    },
+    {
+     "date": "2026-11-24",
+     "code": "en.2",
+     "home": "Middlesbrough",
+     "away": "Swansea",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.5277,
+     "fair": 0.6497,
+     "price": 1.44,
+     "best": 1.48,
+     "margin": 1.0689,
+     "won": true,
+     "clv": -0.0509,
+     "core": true,
+     "opp": 6.15,
+     "draw": 4.72
+    },
+    {
+     "date": "2026-11-24",
+     "code": "en.2",
+     "home": "Wolves",
+     "away": "Derby",
+     "side": "h",
+     "time": "20:00",
+     "model": 0.6413,
+     "fair": 0.7231,
+     "price": 1.3,
+     "best": 1.32,
+     "margin": 1.0639,
+     "won": true,
+     "clv": -0.0102,
+     "core": true,
+     "opp": 9.47,
+     "draw": 5.29
+    },
+    {
+     "date": "2026-11-28",
+     "code": "en.2",
+     "home": "Lincoln",
+     "away": "Wolves",
+     "side": "a",
+     "time": "12:30",
+     "model": 0.5142,
+     "fair": 0.606,
+     "price": 1.54,
+     "best": 1.58,
+     "margin": 1.0715,
+     "won": false,
+     "clv": -0.0115,
+     "core": true,
+     "opp": 5.63,
+     "draw": 4.09
+    },
+    {
+     "date": "2026-11-28",
+     "code": "en.2",
+     "home": "Birmingham",
+     "away": "Bolton",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.6397,
+     "fair": 0.6153,
+     "price": 1.52,
+     "best": 1.57,
+     "margin": 1.0693,
+     "won": false,
+     "clv": -0.033,
+     "core": true,
+     "opp": 5.51,
+     "draw": 4.35
+    },
+    {
      "date": "2026-08-08",
      "code": "en.5",
      "home": "Boreham Wood",
@@ -43553,6 +44402,96 @@
      "core": true,
      "opp": 6.22,
      "draw": 4.76
+    },
+    {
+     "date": "2026-11-24",
+     "code": "en.5",
+     "home": "Carlisle",
+     "away": "Tamworth",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.7061,
+     "fair": 0.6479,
+     "price": 1.4,
+     "best": 1.42,
+     "margin": 1.1025,
+     "won": false,
+     "clv": -0.0568,
+     "core": true,
+     "opp": 5.67,
+     "draw": 4.72
+    },
+    {
+     "date": "2026-11-24",
+     "code": "en.5",
+     "home": "Scunthorpe",
+     "away": "Gateshead",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.6184,
+     "fair": 0.6392,
+     "price": 1.42,
+     "best": 1.45,
+     "margin": 1.1018,
+     "won": false,
+     "clv": -0.093,
+     "core": true,
+     "opp": 5.61,
+     "draw": 4.56
+    },
+    {
+     "date": "2026-11-25",
+     "code": "en.5",
+     "home": "Boreham Wood",
+     "away": "Aldershot",
+     "side": "h",
+     "time": "19:00",
+     "model": 0.6918,
+     "fair": 0.7811,
+     "price": 1.17,
+     "best": 1.19,
+     "margin": 1.0942,
+     "won": true,
+     "clv": -0.079,
+     "core": true,
+     "opp": 10.67,
+     "draw": 6.86
+    },
+    {
+     "date": "2026-11-28",
+     "code": "en.5",
+     "home": "Fylde",
+     "away": "Aldershot",
+     "side": "h",
+     "time": "12:30",
+     "model": 0.5148,
+     "fair": 0.6309,
+     "price": 1.44,
+     "best": 1.47,
+     "margin": 1.1007,
+     "won": false,
+     "clv": -0.0749,
+     "core": true,
+     "opp": 5.35,
+     "draw": 4.56
+    },
+    {
+     "date": "2026-11-28",
+     "code": "en.5",
+     "home": "Carlisle",
+     "away": "Sutton",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.5859,
+     "fair": 0.6232,
+     "price": 1.46,
+     "best": 1.5,
+     "margin": 1.0991,
+     "won": true,
+     "clv": -0.0704,
+     "core": true,
+     "opp": 5.54,
+     "draw": 4.28
     },
     {
      "date": "2026-08-03",
@@ -43895,6 +44834,78 @@
      "core": true,
      "opp": 12.28,
      "draw": 7.69
+    },
+    {
+     "date": "2026-11-21",
+     "code": "sco.1",
+     "home": "Celtic",
+     "away": "St Mirren",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.7415,
+     "fair": 0.8042,
+     "price": 1.16,
+     "best": 1.18,
+     "margin": 1.072,
+     "won": true,
+     "clv": -0.0589,
+     "core": true,
+     "opp": 12.63,
+     "draw": 7.65
+    },
+    {
+     "date": "2026-11-21",
+     "code": "sco.1",
+     "home": "Motherwell",
+     "away": "Rangers",
+     "side": "a",
+     "time": "20:00",
+     "model": 0.4438,
+     "fair": 0.6039,
+     "price": 1.54,
+     "best": 1.57,
+     "margin": 1.0753,
+     "won": true,
+     "clv": -0.0384,
+     "core": true,
+     "opp": 5.06,
+     "draw": 4.38
+    },
+    {
+     "date": "2026-11-24",
+     "code": "sco.1",
+     "home": "Rangers",
+     "away": "Aberdeen",
+     "side": "h",
+     "time": "20:00",
+     "model": 0.5978,
+     "fair": 0.7635,
+     "price": 1.22,
+     "best": 1.25,
+     "margin": 1.0736,
+     "won": true,
+     "clv": -0.033,
+     "core": true,
+     "opp": 10.56,
+     "draw": 6.28
+    },
+    {
+     "date": "2026-11-28",
+     "code": "sco.1",
+     "home": "Rangers",
+     "away": "Falkirk",
+     "side": "h",
+     "time": "15:00",
+     "model": 0.5229,
+     "fair": 0.7581,
+     "price": 1.23,
+     "best": 1.25,
+     "margin": 1.0725,
+     "won": true,
+     "clv": -0.0403,
+     "core": true,
+     "opp": 9.88,
+     "draw": 6.32
     },
     {
      "date": "2026-08-28",
@@ -44309,6 +45320,96 @@
      "core": true,
      "opp": 5.89,
      "draw": 4.39
+    },
+    {
+     "date": "2026-11-21",
+     "code": "de.1",
+     "home": "Leverkusen",
+     "away": "Paderborn",
+     "side": "h",
+     "time": "14:30",
+     "model": 0.5458,
+     "fair": 0.7397,
+     "price": 1.27,
+     "best": 1.3,
+     "margin": 1.0644,
+     "won": true,
+     "clv": -0.0441,
+     "core": true,
+     "opp": 8.72,
+     "draw": 6.16
+    },
+    {
+     "date": "2026-11-21",
+     "code": "de.1",
+     "home": "M'gladbach",
+     "away": "Dortmund",
+     "side": "a",
+     "time": "14:30",
+     "model": 0.6029,
+     "fair": 0.6007,
+     "price": 1.56,
+     "best": 1.57,
+     "margin": 1.0671,
+     "won": true,
+     "clv": -0.1376,
+     "core": true,
+     "opp": 5.03,
+     "draw": 4.4
+    },
+    {
+     "date": "2026-11-21",
+     "code": "de.1",
+     "home": "Union Berlin",
+     "away": "RB Leipzig",
+     "side": "a",
+     "time": "14:30",
+     "model": 0.6356,
+     "fair": 0.6293,
+     "price": 1.49,
+     "best": 1.53,
+     "margin": 1.0665,
+     "won": true,
+     "clv": -0.0114,
+     "core": true,
+     "opp": 5.59,
+     "draw": 4.62
+    },
+    {
+     "date": "2026-11-28",
+     "code": "de.1",
+     "home": "Hamburg",
+     "away": "Bayern Munich",
+     "side": "a",
+     "time": "14:30",
+     "model": 0.7775,
+     "fair": 0.7529,
+     "price": 1.25,
+     "best": 1.28,
+     "margin": 1.0626,
+     "won": false,
+     "clv": -0.1263,
+     "core": true,
+     "opp": 9.28,
+     "draw": 6.46
+    },
+    {
+     "date": "2026-11-28",
+     "code": "de.1",
+     "home": "Mainz",
+     "away": "Union Berlin",
+     "side": "h",
+     "time": "14:30",
+     "model": 0.6047,
+     "fair": 0.6285,
+     "price": 1.49,
+     "best": 1.52,
+     "margin": 1.0678,
+     "won": true,
+     "clv": 0.0044,
+     "core": true,
+     "opp": 5.7,
+     "draw": 4.52
     },
     {
      "date": "2026-08-22",
@@ -44815,6 +45916,114 @@
      "draw": 5.93
     },
     {
+     "date": "2026-11-21",
+     "code": "it.1",
+     "home": "Como",
+     "away": "Cagliari",
+     "side": "h",
+     "time": "14:00",
+     "model": 0.6038,
+     "fair": 0.7281,
+     "price": 1.29,
+     "best": 1.33,
+     "margin": 1.0647,
+     "won": true,
+     "clv": -0.0074,
+     "core": true,
+     "opp": 9.09,
+     "draw": 5.57
+    },
+    {
+     "date": "2026-11-21",
+     "code": "it.1",
+     "home": "Lazio",
+     "away": "Lecce",
+     "side": "h",
+     "time": "14:00",
+     "model": 0.6752,
+     "fair": 0.6905,
+     "price": 1.36,
+     "best": 1.4,
+     "margin": 1.0649,
+     "won": true,
+     "clv": -0.1317,
+     "core": true,
+     "opp": 7.79,
+     "draw": 4.97
+    },
+    {
+     "date": "2026-11-21",
+     "code": "it.1",
+     "home": "Parma",
+     "away": "Roma",
+     "side": "a",
+     "time": "17:00",
+     "model": 0.6198,
+     "fair": 0.7324,
+     "price": 1.28,
+     "best": 1.31,
+     "margin": 1.0667,
+     "won": true,
+     "clv": 0.0209,
+     "core": true,
+     "opp": 9.3,
+     "draw": 5.62
+    },
+    {
+     "date": "2026-11-21",
+     "code": "it.1",
+     "home": "Napoli",
+     "away": "Torino",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.5349,
+     "fair": 0.6381,
+     "price": 1.47,
+     "best": 1.51,
+     "margin": 1.066,
+     "won": true,
+     "clv": -0.1023,
+     "core": true,
+     "opp": 6.21,
+     "draw": 4.45
+    },
+    {
+     "date": "2026-11-22",
+     "code": "it.1",
+     "home": "Milan",
+     "away": "Frosinone",
+     "side": "h",
+     "time": "17:00",
+     "model": 0.4685,
+     "fair": 0.6173,
+     "price": 1.52,
+     "best": 1.54,
+     "margin": 1.0658,
+     "won": true,
+     "clv": -0.1228,
+     "core": true,
+     "opp": 5.21,
+     "draw": 4.63
+    },
+    {
+     "date": "2026-11-29",
+     "code": "it.1",
+     "home": "Roma",
+     "away": "Monza",
+     "side": "h",
+     "time": "17:00",
+     "model": 0.7369,
+     "fair": 0.79,
+     "price": 1.19,
+     "best": 1.21,
+     "margin": 1.0637,
+     "won": true,
+     "clv": -0.0865,
+     "core": true,
+     "opp": 12.03,
+     "draw": 7.13
+    },
+    {
      "date": "2026-08-19",
      "code": "es.1",
      "home": "Ath Madrid",
@@ -45247,6 +46456,60 @@
      "draw": 4.41
     },
     {
+     "date": "2026-11-20",
+     "code": "es.1",
+     "home": "Ath Bilbao",
+     "away": "Espanol",
+     "side": "h",
+     "time": "20:00",
+     "model": 0.467,
+     "fair": 0.6347,
+     "price": 1.48,
+     "best": 1.52,
+     "margin": 1.0645,
+     "won": false,
+     "clv": 0.0188,
+     "core": true,
+     "opp": 6.23,
+     "draw": 4.38
+    },
+    {
+     "date": "2026-11-22",
+     "code": "es.1",
+     "home": "Barcelona",
+     "away": "Villarreal",
+     "side": "h",
+     "time": "13:00",
+     "model": 0.7346,
+     "fair": 0.7813,
+     "price": 1.2,
+     "best": 1.22,
+     "margin": 1.0666,
+     "won": true,
+     "clv": -0.0308,
+     "core": true,
+     "opp": 10.31,
+     "draw": 7.34
+    },
+    {
+     "date": "2026-11-29",
+     "code": "es.1",
+     "home": "La Coruna",
+     "away": "Barcelona",
+     "side": "a",
+     "time": "15:15",
+     "model": 0.5885,
+     "fair": 0.7731,
+     "price": 1.21,
+     "best": 1.25,
+     "margin": 1.0689,
+     "won": true,
+     "clv": -0.0402,
+     "core": true,
+     "opp": 9.8,
+     "draw": 7.12
+    },
+    {
      "date": "2026-08-22",
      "code": "fr.1",
      "home": "Lens",
@@ -45533,6 +46796,96 @@
      "core": true,
      "opp": 8.33,
      "draw": 5.83
+    },
+    {
+     "date": "2026-11-21",
+     "code": "fr.1",
+     "home": "Nice",
+     "away": "Paris SG",
+     "side": "a",
+     "time": "16:15",
+     "model": 0.52,
+     "fair": 0.6503,
+     "price": 1.44,
+     "best": 1.48,
+     "margin": 1.0679,
+     "won": true,
+     "clv": -0.0361,
+     "core": true,
+     "opp": 5.92,
+     "draw": 4.89
+    },
+    {
+     "date": "2026-11-21",
+     "code": "fr.1",
+     "home": "Monaco",
+     "away": "Auxerre",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.6003,
+     "fair": 0.6725,
+     "price": 1.39,
+     "best": 1.42,
+     "margin": 1.0697,
+     "won": false,
+     "clv": -0.0252,
+     "core": true,
+     "opp": 6.84,
+     "draw": 4.9
+    },
+    {
+     "date": "2026-11-22",
+     "code": "fr.1",
+     "home": "Paris FC",
+     "away": "Angers",
+     "side": "h",
+     "time": "14:00",
+     "model": 0.6485,
+     "fair": 0.7135,
+     "price": 1.31,
+     "best": 1.35,
+     "margin": 1.0699,
+     "won": true,
+     "clv": -0.0303,
+     "core": true,
+     "opp": 8.7,
+     "draw": 5.22
+    },
+    {
+     "date": "2026-11-22",
+     "code": "fr.1",
+     "home": "Marseille",
+     "away": "Le Mans",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.6786,
+     "fair": 0.645,
+     "price": 1.45,
+     "best": 1.48,
+     "margin": 1.0693,
+     "won": false,
+     "clv": -0.0494,
+     "core": true,
+     "opp": 6.06,
+     "draw": 4.66
+    },
+    {
+     "date": "2026-11-28",
+     "code": "fr.1",
+     "home": "Paris SG",
+     "away": "Lorient",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.6345,
+     "fair": 0.7804,
+     "price": 1.2,
+     "best": 1.23,
+     "margin": 1.0679,
+     "won": true,
+     "clv": -0.0458,
+     "core": true,
+     "opp": 12.25,
+     "draw": 6.54
     },
     {
      "date": "2026-08-08",
@@ -46201,6 +47554,96 @@
      "draw": 5.48
     },
     {
+     "date": "2026-11-21",
+     "code": "nl.1",
+     "home": "Feyenoord",
+     "away": "Excelsior",
+     "side": "h",
+     "time": "17:45",
+     "model": 0.7725,
+     "fair": 0.783,
+     "price": 1.19,
+     "best": 1.22,
+     "margin": 1.0732,
+     "won": false,
+     "clv": -0.0863,
+     "core": true,
+     "opp": 10.84,
+     "draw": 7.11
+    },
+    {
+     "date": "2026-11-22",
+     "code": "nl.1",
+     "home": "Ajax",
+     "away": "Den Haag",
+     "side": "h",
+     "time": "13:30",
+     "model": 0.6888,
+     "fair": 0.7931,
+     "price": 1.18,
+     "best": 1.2,
+     "margin": 1.0686,
+     "won": true,
+     "clv": -0.0937,
+     "core": true,
+     "opp": 11.78,
+     "draw": 7.34
+    },
+    {
+     "date": "2026-11-27",
+     "code": "nl.1",
+     "home": "Groningen",
+     "away": "Willem II",
+     "side": "h",
+     "time": "19:00",
+     "model": 0.6807,
+     "fair": 0.7278,
+     "price": 1.28,
+     "best": 1.33,
+     "margin": 1.0734,
+     "won": false,
+     "clv": -0.0244,
+     "core": true,
+     "opp": 8.59,
+     "draw": 5.69
+    },
+    {
+     "date": "2026-11-28",
+     "code": "nl.1",
+     "home": "PSV Eindhoven",
+     "away": "Go Ahead Eagles",
+     "side": "h",
+     "time": "17:45",
+     "model": 0.7861,
+     "fair": 0.7651,
+     "price": 1.22,
+     "best": 1.25,
+     "margin": 1.0714,
+     "won": true,
+     "clv": -0.0126,
+     "core": true,
+     "opp": 9.33,
+     "draw": 6.92
+    },
+    {
+     "date": "2026-11-29",
+     "code": "nl.1",
+     "home": "Zwolle",
+     "away": "AZ Alkmaar",
+     "side": "a",
+     "time": "15:45",
+     "model": 0.4757,
+     "fair": 0.607,
+     "price": 1.53,
+     "best": 1.57,
+     "margin": 1.0768,
+     "won": false,
+     "clv": -0.0457,
+     "core": true,
+     "opp": 5.05,
+     "draw": 4.44
+    },
+    {
      "date": "2026-08-07",
      "code": "be.1",
      "home": "Club Brugge",
@@ -46541,6 +47984,132 @@
      "core": true,
      "opp": 6.43,
      "draw": 4.37
+    },
+    {
+     "date": "2026-11-21",
+     "code": "be.1",
+     "home": "Genk",
+     "away": "RAAL La Louviere",
+     "side": "h",
+     "time": "17:15",
+     "model": 0.5612,
+     "fair": 0.6506,
+     "price": 1.42,
+     "best": 1.48,
+     "margin": 1.0824,
+     "won": true,
+     "clv": -0.0307,
+     "core": true,
+     "opp": 6.22,
+     "draw": 4.6
+    },
+    {
+     "date": "2026-11-21",
+     "code": "be.1",
+     "home": "Mechelen",
+     "away": "Club Brugge",
+     "side": "a",
+     "time": "19:45",
+     "model": 0.4756,
+     "fair": 0.6735,
+     "price": 1.37,
+     "best": 1.4,
+     "margin": 1.0837,
+     "won": true,
+     "clv": -0.0114,
+     "core": true,
+     "opp": 6.42,
+     "draw": 5.05
+    },
+    {
+     "date": "2026-11-22",
+     "code": "be.1",
+     "home": "Kortrijk",
+     "away": "St. Gilloise",
+     "side": "a",
+     "time": "15:00",
+     "model": 0.6241,
+     "fair": 0.6741,
+     "price": 1.37,
+     "best": 1.41,
+     "margin": 1.0829,
+     "won": true,
+     "clv": 0.0037,
+     "core": true,
+     "opp": 7.0,
+     "draw": 4.76
+    },
+    {
+     "date": "2026-11-22",
+     "code": "be.1",
+     "home": "Anderlecht",
+     "away": "Oud-Heverlee Leuven",
+     "side": "h",
+     "time": "17:30",
+     "model": 0.5009,
+     "fair": 0.6405,
+     "price": 1.44,
+     "best": 1.48,
+     "margin": 1.0842,
+     "won": true,
+     "clv": -0.0939,
+     "core": true,
+     "opp": 5.95,
+     "draw": 4.51
+    },
+    {
+     "date": "2026-11-28",
+     "code": "be.1",
+     "home": "Charleroi",
+     "away": "Beveren",
+     "side": "h",
+     "time": "19:45",
+     "model": 0.6165,
+     "fair": 0.6178,
+     "price": 1.5,
+     "best": 1.53,
+     "margin": 1.079,
+     "won": false,
+     "clv": -0.1719,
+     "core": true,
+     "opp": 5.63,
+     "draw": 4.26
+    },
+    {
+     "date": "2026-11-29",
+     "code": "be.1",
+     "home": "Standard",
+     "away": "Club Brugge",
+     "side": "a",
+     "time": "17:30",
+     "model": 0.4365,
+     "fair": 0.6044,
+     "price": 1.53,
+     "best": 1.58,
+     "margin": 1.0813,
+     "won": false,
+     "clv": -0.033,
+     "core": true,
+     "opp": 4.89,
+     "draw": 4.48
+    },
+    {
+     "date": "2026-11-29",
+     "code": "be.1",
+     "home": "St. Gilloise",
+     "away": "Gent",
+     "side": "h",
+     "time": "18:15",
+     "model": 0.5065,
+     "fair": 0.6369,
+     "price": 1.45,
+     "best": 1.5,
+     "margin": 1.0828,
+     "won": true,
+     "clv": -0.0132,
+     "core": true,
+     "opp": 6.25,
+     "draw": 4.29
     },
     {
      "date": "2026-08-08",
@@ -47425,6 +48994,78 @@
      "draw": 6.33
     },
     {
+     "date": "2026-11-21",
+     "code": "tr.1",
+     "home": "Galatasaray",
+     "away": "Samsunspor",
+     "side": "h",
+     "time": "13:00",
+     "model": 0.7403,
+     "fair": 0.7586,
+     "price": 1.22,
+     "best": 1.25,
+     "margin": 1.0806,
+     "won": true,
+     "clv": -0.1015,
+     "core": true,
+     "opp": 9.67,
+     "draw": 6.35
+    },
+    {
+     "date": "2026-11-21",
+     "code": "tr.1",
+     "home": "Kocaelispor",
+     "away": "Fenerbahce",
+     "side": "a",
+     "time": "16:00",
+     "model": 0.5079,
+     "fair": 0.6051,
+     "price": 1.52,
+     "best": 1.57,
+     "margin": 1.0872,
+     "won": false,
+     "clv": -0.0825,
+     "core": true,
+     "opp": 5.31,
+     "draw": 4.15
+    },
+    {
+     "date": "2026-11-29",
+     "code": "tr.1",
+     "home": "Eyupspor",
+     "away": "Buyuksehyr",
+     "side": "a",
+     "time": "13:00",
+     "model": 0.6522,
+     "fair": 0.6427,
+     "price": 1.43,
+     "best": 1.5,
+     "margin": 1.0881,
+     "won": true,
+     "clv": 0.0816,
+     "core": true,
+     "opp": 6.04,
+     "draw": 4.48
+    },
+    {
+     "date": "2026-11-29",
+     "code": "tr.1",
+     "home": "Fenerbahce",
+     "away": "Erzurumspor",
+     "side": "h",
+     "time": "16:00",
+     "model": 0.6672,
+     "fair": 0.7451,
+     "price": 1.23,
+     "best": 1.28,
+     "margin": 1.0911,
+     "won": true,
+     "clv": -0.031,
+     "core": true,
+     "opp": 9.86,
+     "draw": 5.66
+    },
+    {
      "date": "2026-08-22",
      "code": "gr.1",
      "home": "AEK",
@@ -47873,6 +49514,96 @@
      "core": true,
      "opp": 7.55,
      "draw": 4.63
+    },
+    {
+     "date": "2026-11-21",
+     "code": "gr.1",
+     "home": "Kalamata",
+     "away": "AEK",
+     "side": "a",
+     "time": "17:30",
+     "model": 0.5345,
+     "fair": 0.683,
+     "price": 1.33,
+     "best": 1.37,
+     "margin": 1.1009,
+     "won": true,
+     "clv": -0.0431,
+     "core": true,
+     "opp": 7.11,
+     "draw": 4.8
+    },
+    {
+     "date": "2026-11-22",
+     "code": "gr.1",
+     "home": "Panathinaikos",
+     "away": "OFI Crete",
+     "side": "h",
+     "time": "15:30",
+     "model": 0.6099,
+     "fair": 0.766,
+     "price": 1.19,
+     "best": 1.23,
+     "margin": 1.0971,
+     "won": true,
+     "clv": -0.0331,
+     "core": true,
+     "opp": 10.56,
+     "draw": 6.17
+    },
+    {
+     "date": "2026-11-22",
+     "code": "gr.1",
+     "home": "Olympiakos",
+     "away": "Iraklis",
+     "side": "h",
+     "time": "17:00",
+     "model": 0.679,
+     "fair": 0.7949,
+     "price": 1.15,
+     "best": 1.18,
+     "margin": 1.0939,
+     "won": true,
+     "clv": -0.0624,
+     "core": true,
+     "opp": 13.09,
+     "draw": 6.76
+    },
+    {
+     "date": "2026-11-22",
+     "code": "gr.1",
+     "home": "PAOK",
+     "away": "Kifisia",
+     "side": "h",
+     "time": "17:30",
+     "model": 0.5007,
+     "fair": 0.6765,
+     "price": 1.34,
+     "best": 1.41,
+     "margin": 1.1032,
+     "won": true,
+     "clv": -0.024,
+     "core": true,
+     "opp": 6.96,
+     "draw": 4.69
+    },
+    {
+     "date": "2026-11-29",
+     "code": "gr.1",
+     "home": "Atromitos",
+     "away": "Panathinaikos",
+     "side": "a",
+     "time": "15:00",
+     "model": 0.5355,
+     "fair": 0.6534,
+     "price": 1.39,
+     "best": 1.44,
+     "margin": 1.101,
+     "won": true,
+     "clv": -0.0769,
+     "core": true,
+     "opp": 6.64,
+     "draw": 4.33
     }
    ]
   }
@@ -47883,45 +49614,45 @@
    "2026-27"
   ],
   "singles": {
-   "n": 59,
-   "landed": 0.7119,
-   "quoted": 0.7115,
-   "gap": 0.0004,
-   "se": 0.059,
-   "roi": -0.069,
-   "pRoiNotPositive": 0.817,
-   "roiBest": -0.0447,
-   "pRoiBestNotPositive": 0.72,
+   "n": 64,
+   "landed": 0.7188,
+   "quoted": 0.7095,
+   "gap": 0.0092,
+   "se": 0.0567,
+   "roi": -0.0583,
+   "pRoiNotPositive": 0.772,
+   "roiBest": -0.0344,
+   "pRoiBestNotPositive": 0.671,
    "clvBets": 0,
    "clv": null,
    "pClvNotPositive": null
   },
   "slips": {
    "1": {
-    "n": 46,
-    "won": 32,
-    "landed": 0.696,
-    "expected": 0.721,
-    "avgOdds": 1.3,
+    "n": 50,
+    "won": 35,
+    "landed": 0.7,
+    "expected": 0.718,
+    "avgOdds": 1.31,
     "avgLegs": 1.0,
-    "roi": -0.0998,
-    "pRoiNotPositive": 0.875,
-    "roiBest": -0.078,
-    "pRoiBestNotPositive": 0.799,
+    "roi": -0.0922,
+    "pRoiNotPositive": 0.863,
+    "roiBest": -0.071,
+    "pRoiBestNotPositive": 0.796,
     "losingMonths": 8,
     "months": 11
    },
    "2": {
-    "n": 12,
-    "won": 8,
-    "landed": 0.667,
-    "expected": 0.51,
-    "avgOdds": 1.73,
+    "n": 13,
+    "won": 9,
+    "landed": 0.692,
+    "expected": 0.513,
+    "avgOdds": 1.72,
     "avgLegs": 2.0,
-    "roi": 0.1332,
-    "pRoiNotPositive": 0.301,
-    "roiBest": 0.1993,
-    "pRoiBestNotPositive": 0.225,
+    "roi": 0.1674,
+    "pRoiNotPositive": 0.233,
+    "roiBest": 0.2341,
+    "pRoiBestNotPositive": 0.163,
     "losingMonths": 3,
     "months": 8
    },
@@ -47935,31 +49666,31 @@
     "n": 0
    },
    "all": {
-    "n": 12,
-    "won": 8,
-    "landed": 0.667,
-    "expected": 0.496,
-    "avgOdds": 1.78,
+    "n": 13,
+    "won": 9,
+    "landed": 0.692,
+    "expected": 0.501,
+    "avgOdds": 1.76,
     "avgLegs": 2.08,
-    "roi": 0.1765,
-    "pRoiNotPositive": 0.255,
-    "roiBest": 0.2512,
-    "pRoiBestNotPositive": 0.186,
+    "roi": 0.2074,
+    "pRoiNotPositive": 0.187,
+    "roiBest": 0.282,
+    "pRoiBestNotPositive": 0.125,
     "losingMonths": 3,
     "months": 8
    }
   },
-  "edgeCaught": 30,
+  "edgeCaught": 34,
   "notEdge": {
-   "n": 29,
-   "landed": 0.6552,
-   "quoted": 0.7002,
-   "gap": -0.0451,
-   "se": 0.0851,
-   "roi": -0.1376,
-   "pRoiNotPositive": 0.884,
-   "roiBest": -0.1114,
-   "pRoiBestNotPositive": 0.817,
+   "n": 30,
+   "landed": 0.6667,
+   "quoted": 0.697,
+   "gap": -0.0303,
+   "se": 0.0839,
+   "roi": -0.1157,
+   "pRoiNotPositive": 0.848,
+   "roiBest": -0.0897,
+   "pRoiBestNotPositive": 0.783,
    "clvBets": 0,
    "clv": null,
    "pClvNotPositive": null
@@ -47983,15 +49714,15 @@
     }
    },
    "11-20": {
-    "n": 17,
-    "landed": 0.8235,
-    "quoted": 0.7301,
-    "gap": 0.0934,
-    "se": 0.1077,
-    "roi": 0.0476,
-    "pRoiNotPositive": 0.351,
-    "roiBest": 0.0712,
-    "pRoiBestNotPositive": 0.283,
+    "n": 22,
+    "landed": 0.8182,
+    "quoted": 0.7203,
+    "gap": 0.0979,
+    "se": 0.0957,
+    "roi": 0.0523,
+    "pRoiNotPositive": 0.311,
+    "roiBest": 0.075,
+    "pRoiBestNotPositive": 0.229,
     "clvBets": 0,
     "clv": null,
     "pClvNotPositive": null,
@@ -48021,7 +49752,7 @@
    "all": {
     "seasons": 2,
     "aheadOfPrice": 1,
-    "pBest": 0.72,
+    "pBest": 0.671,
     "passes": false
    },
    "6-10": {
@@ -48033,7 +49764,7 @@
    "11-20": {
     "seasons": 2,
     "aheadOfPrice": 2,
-    "pBest": 0.283,
+    "pBest": 0.229,
     "passes": false
    },
    "21+": {
@@ -48046,12 +49777,12 @@
  },
  "cardM7Pooled": {
   "live": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": null
   },
   "m7edge3": {
@@ -48063,10 +49794,10 @@
    "return": 1.025,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
+    "days": 49,
     "legs": 72,
-    "perDay": -0.394,
-    "pWorse": 0.885,
+    "perDay": -0.345,
+    "pWorse": 0.861,
     "identical": false
    },
    "seasons": 2
@@ -48080,25 +49811,25 @@
    "return": 0.955,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
+    "days": 49,
     "legs": 24,
-    "perDay": -0.434,
-    "pWorse": 0.874,
+    "perDay": -0.384,
+    "pWorse": 0.839,
     "identical": false
    },
    "seasons": 2
   },
   "m7legs3": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48114,25 +49845,25 @@
    "return": 1.221,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
+    "days": 49,
     "legs": 93,
-    "perDay": -0.134,
-    "pWorse": 0.687,
+    "perDay": -0.09,
+    "pWorse": 0.636,
     "identical": false
    },
    "seasons": 2
   },
   "m7only2x": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48140,118 +49871,118 @@
    "seasons": 2
   },
   "m7legs2": {
-   "groups": 157,
-   "won": 62,
-   "expected": 73.3,
-   "legs": 326,
-   "units": 314,
-   "return": 0.871,
+   "groups": 160,
+   "won": 63,
+   "expected": 74.7,
+   "legs": 332,
+   "units": 320,
+   "return": 0.867,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 99,
-    "legs": 326,
-    "perDay": -0.614,
-    "pWorse": 0.996,
+    "days": 102,
+    "legs": 332,
+    "perDay": -0.595,
+    "pWorse": 0.994,
     "identical": false
    },
    "seasons": 2
   },
   "pay15": {
-   "groups": 81,
+   "groups": 82,
    "won": 50,
-   "expected": 45.94,
-   "legs": 162,
-   "units": 162,
-   "return": 1.079,
+   "expected": 46.55,
+   "legs": 164,
+   "units": 164,
+   "return": 1.065,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 63,
-    "legs": 162,
-    "perDay": -0.117,
-    "pWorse": 0.683,
+    "days": 64,
+    "legs": 164,
+    "perDay": -0.115,
+    "pWorse": 0.677,
     "identical": false
    },
    "seasons": 2
   },
   "pay25": {
-   "groups": 56,
+   "groups": 57,
    "won": 23,
-   "expected": 21.83,
-   "legs": 168,
-   "units": 112,
-   "return": 1.088,
+   "expected": 22.23,
+   "legs": 171,
+   "units": 114,
+   "return": 1.069,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 168,
-    "perDay": -0.214,
-    "pWorse": 0.896,
+    "days": 49,
+    "legs": 171,
+    "perDay": -0.21,
+    "pWorse": 0.893,
     "identical": false
    },
    "seasons": 2
   },
   "pay3": {
-   "groups": 80,
-   "won": 24,
-   "expected": 25.67,
-   "legs": 246,
-   "units": 160,
-   "return": 0.979,
+   "groups": 82,
+   "won": 25,
+   "expected": 26.26,
+   "legs": 252,
+   "units": 164,
+   "return": 0.994,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 74,
-    "legs": 246,
-    "perDay": -0.316,
-    "pWorse": 0.795,
+    "days": 76,
+    "legs": 252,
+    "perDay": -0.251,
+    "pWorse": 0.749,
     "identical": false
    },
    "seasons": 2
   },
   "ladder": {
-   "groups": 101,
-   "won": 39,
-   "expected": 37.08,
-   "legs": 293,
-   "units": 202,
-   "return": 1.068,
+   "groups": 103,
+   "won": 40,
+   "expected": 37.68,
+   "legs": 299,
+   "units": 206,
+   "return": 1.078,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 83,
-    "legs": 293,
-    "perDay": -0.077,
-    "pWorse": 0.606,
+    "days": 85,
+    "legs": 299,
+    "perDay": -0.024,
+    "pWorse": 0.534,
     "identical": false
    },
    "seasons": 2
   },
   "m7under5": {
-   "groups": 99,
+   "groups": 102,
    "won": 40,
-   "expected": 38.33,
-   "legs": 297,
-   "units": 198,
-   "return": 0.958,
+   "expected": 39.4,
+   "legs": 306,
+   "units": 204,
+   "return": 0.93,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 78,
-    "legs": 297,
-    "perDay": -0.363,
-    "pWorse": 0.935,
+    "days": 81,
+    "legs": 306,
+    "perDay": -0.399,
+    "pWorse": 0.96,
     "identical": false
    },
    "seasons": 2
   },
   "m7core": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48267,42 +49998,42 @@
    "return": 0.0,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
+    "days": 49,
     "legs": 4,
-    "perDay": -0.46,
-    "pWorse": 0.858,
+    "perDay": -0.41,
+    "pWorse": 0.833,
     "identical": false
    },
    "seasons": 2
   },
   "m7opp5": {
-   "groups": 48,
+   "groups": 49,
    "won": 23,
-   "expected": 19.6,
-   "legs": 144,
-   "units": 96,
-   "return": 1.154,
+   "expected": 19.99,
+   "legs": 147,
+   "units": 98,
+   "return": 1.131,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 48,
-    "legs": 144,
-    "perDay": -0.11,
-    "pWorse": 0.719,
+    "days": 49,
+    "legs": 147,
+    "perDay": -0.108,
+    "pWorse": 0.709,
     "identical": false
    },
    "seasons": 2
   },
   "m7noopp": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48310,33 +50041,33 @@
    "seasons": 2
   },
   "rule12": {
-   "groups": 70,
+   "groups": 71,
    "won": 32,
-   "expected": 28.14,
-   "legs": 211,
-   "units": 140,
-   "return": 1.109,
+   "expected": 28.53,
+   "legs": 214,
+   "units": 142,
+   "return": 1.093,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 74,
-    "legs": 211,
-    "perDay": -0.066,
-    "pWorse": 0.6,
+    "days": 75,
+    "legs": 214,
+    "perDay": -0.065,
+    "pWorse": 0.59,
     "identical": false
    },
    "seasons": 2
   },
   "m7value": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48344,33 +50075,33 @@
    "seasons": 2
   },
   "comp3": {
-   "groups": 54,
+   "groups": 55,
    "won": 27,
-   "expected": 22.03,
-   "legs": 162,
-   "units": 108,
-   "return": 1.224,
+   "expected": 22.44,
+   "legs": 165,
+   "units": 110,
+   "return": 1.202,
    "seasonsAhead": 1,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
-    "perDay": 0.086,
+    "days": 49,
+    "legs": 165,
+    "perDay": 0.084,
     "pWorse": 0.0,
     "identical": false
    },
    "seasons": 2
   },
   "nospan": {
-   "groups": 54,
+   "groups": 55,
    "won": 26,
-   "expected": 22.0,
-   "legs": 162,
-   "units": 108,
-   "return": 1.186,
+   "expected": 22.4,
+   "legs": 165,
+   "units": 110,
+   "return": 1.165,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 162,
+    "days": 49,
+    "legs": 165,
     "perDay": 0.0,
     "pWorse": null,
     "identical": true
@@ -48378,18 +50109,18 @@
    "seasons": 2
   },
   "m7cap160": {
-   "groups": 49,
+   "groups": 50,
    "won": 23,
-   "expected": 19.96,
-   "legs": 147,
-   "units": 98,
-   "return": 1.131,
+   "expected": 20.35,
+   "legs": 150,
+   "units": 100,
+   "return": 1.108,
    "seasonsAhead": 0,
    "vsLive": {
-    "days": 48,
-    "legs": 147,
-    "perDay": -0.152,
-    "pWorse": 0.797,
+    "days": 49,
+    "legs": 150,
+    "perDay": -0.149,
+    "pWorse": 0.799,
     "identical": false
    },
    "seasons": 2
