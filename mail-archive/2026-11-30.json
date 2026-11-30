@@ -1,0 +1,204 @@
+{
+ "day": "2026-11-30",
+ "sentAt": "2026-11-30T07:11:15Z",
+ "subject": "The Daily List, Mon 30 Nov: 7 picks",
+ "list": [
+  {
+   "sport": "tennis",
+   "home": "Laura Pigossi",
+   "away": "Valentina Vargas",
+   "pick": "Laura Pigossi",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-11-30T18:00:00Z",
+   "timed": true,
+   "conf": 0.9402,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "tennis",
+   "home": "Barbora Palicova",
+   "away": "Sonay Kartal",
+   "pick": "Sonay Kartal",
+   "comp": "WTA · Open Angers Loire Trélazé · Round 1",
+   "start": "2026-11-30T17:30:00Z",
+   "timed": true,
+   "conf": 0.9284,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Houston Christian Huskies",
+   "away": "Western Illinois Leathernecks",
+   "pick": "Houston Christian Huskies",
+   "comp": "NCAA",
+   "start": "2026-12-01T01:00:00Z",
+   "timed": true,
+   "conf": 0.895,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Missouri State Bears",
+   "away": "Lindenwood Lions",
+   "pick": "Missouri State Bears",
+   "comp": "NCAA",
+   "start": "2026-12-01T01:00:00Z",
+   "timed": true,
+   "conf": 0.8829,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.29
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Murray State Racers",
+   "away": "Washington State Cougars",
+   "pick": "Murray State Racers",
+   "comp": "NCAA",
+   "start": "2026-12-01T01:00:00Z",
+   "timed": true,
+   "conf": 0.8792,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "nba",
+   "home": "Milwaukee Bucks",
+   "away": "San Antonio Spurs",
+   "pick": "San Antonio Spurs",
+   "comp": "NBA",
+   "start": "2026-12-01T01:00:00Z",
+   "timed": true,
+   "conf": 0.8607,
+   "tested": 0.8816,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Waterhouse",
+   "away": "Molynes United",
+   "pick": "Waterhouse",
+   "comp": "Jamaica Premier League",
+   "start": "2026-11-30T22:05:00Z",
+   "timed": true,
+   "conf": 0.7683,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.26,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.13,
+  "hill": null,
+  "stake": 1,
+  "p": 0.2454,
+  "short": false,
+  "legs": [
+   {
+    "pick": "PSMS Medan",
+    "event": "Persiku Kudus v PSMS Medan",
+    "sport": "football",
+    "comp": "Liga 2",
+    "when": "2026-11-30T08:30:00Z",
+    "p": 0.6544,
+    "odds": 1.12,
+    "hill": 1.12,
+    "est": false
+   },
+   {
+    "pick": "Sport Lisboa e Benfica",
+    "event": "Sport Lisboa e Benfica v FC Famalicão",
+    "sport": "football",
+    "comp": "Primeira Liga",
+    "when": "2026-11-30T20:15:00Z",
+    "p": 0.6925,
+    "odds": 1.17,
+    "hill": 1.17,
+    "est": false
+   },
+   {
+    "pick": "Waterhouse",
+    "event": "Waterhouse v Molynes United",
+    "sport": "football",
+    "comp": "Premier League",
+    "when": "2026-11-30T22:05:00Z",
+    "p": 0.7683,
+    "odds": 1.26,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Oklahoma City Thunder",
+    "event": "Brooklyn Nets v Oklahoma City Thunder",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-01T00:30Z",
+    "p": 0.7049,
+    "odds": 1.29,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: 2 picks clear the rule so far, and a group needs 3. A blank day is the rule working.",
+ "edge": [
+  {
+   "pick": "Real Oviedo",
+   "opp": 5.64,
+   "comp": "LaLiga 2",
+   "kickoff": "2026-11-30T19:30:00Z",
+   "odds": 1.47,
+   "best": 1.5
+  },
+  {
+   "pick": "Sport Lisboa e Benfica",
+   "opp": 12.53,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-11-30T20:15:00Z",
+   "odds": 1.17,
+   "best": 1.2
+  },
+  {
+   "pick": "Sporting Clube de Braga",
+   "opp": 6.56,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-11-30T20:15:00Z",
+   "odds": 1.45,
+   "best": 1.48
+  }
+ ]
+}
