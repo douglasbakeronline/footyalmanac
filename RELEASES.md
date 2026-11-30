@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-lead-time-row: the Card's publish lead time read every night (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for the trigger the 30 Nov review set by hand: when Card groups first shown 48h+ before their first start reach 20 settled under the model's number, the next session pre-registers an "on its day" Card variant (`card_review_post.lead_time_tally`). It was a monthly hand read.
+**Evidence:** on the record to 29 Nov, 60 settled Card groups, every one matched to its archive copy: under 12h 11 of 30 v 10.83 expected (-17.5%), 12-24h 7 of 22 v 7.53 (-15.9%), 24-48h 0 of 3 v 0.96, 48h+ 2 of 5 v 1.85 (-5.7%). Waiting. The review note's own table (12-24h 11 of 20, +33%) does not reproduce; archive copies are now matched on name, `seq` and picks, as window-era days held several Card 2x groups with no `seq`. `claude/card-lead-time-row-2026-11-30.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_lead_time.py`, `claude/card-lead-time-row-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Checked:** `nametest.py` all clear; 1,628 tests pass.
+**Not changed:** any Card rule (`CARD_RULE` 14), how groups are held, the replay, the record, the page, the workflow.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-30-upset-watch: Upset watch, a filter on the Daily List for the favourites most often beaten (tag pending)
 
 **What changed:** the Daily List's Sport row has a second on/off button beside Prime, **Upset watch** (Douglas, 30 Nov 2026: "also highlights potential upsets"). It keeps the picks, list and reserve, that the bookmakers rate 5 or more points under the model. Under it every row carries its Bookies chip (the bookmakers' chance for the pick), the day ribbon and At a glance follow it, and a past day shows how its Upset watch picks did (Saturday 28 Nov: 31 picks, 22 won, 9 lost). Off the filter nothing changes: the Bookies mark and the ⭐ stay on the 10-point line. Display only: no bookmaker number reaches a model and the list is not re-ranked.
