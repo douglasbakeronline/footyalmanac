@@ -1,5 +1,5 @@
 {
- "graded": "2026-11-30T11:09:36Z",
+ "graded": "2026-11-30T16:10:21Z",
  "overall": {
   "groups": 167,
   "settled": 166,
@@ -7,8 +7,8 @@
   "z": -1.0,
   "lost": 114,
   "pending": 1,
-  "legs": 629,
-  "legsWon": 464,
+  "legs": 630,
+  "legsWon": 465,
   "returned": 145.42,
   "staked": 166,
   "returnedBest": 151.36,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 175.51,
   "clv": {
    "n": 210,
-   "shortened": 79,
+   "shortened": 80,
    "drifted": 83,
-   "mean": -0.0011
+   "mean": -0.001
   }
  },
  "cardLegsBySport": {
@@ -204,10 +204,10 @@
    "quoted": 0.9145
   },
   "unchecked": {
-   "n": 46,
-   "won": 39,
-   "rate": 0.8478,
-   "quoted": 0.8408
+   "n": 47,
+   "won": 40,
+   "rate": 0.8511,
+   "quoted": 0.8395
   },
   "bySport": {
    "football": {
@@ -226,10 +226,10 @@
      "quoted": 0.8626
     },
     "unchecked": {
-     "n": 28,
-     "won": 21,
-     "rate": 0.75,
-     "quoted": 0.8017
+     "n": 29,
+     "won": 22,
+     "rate": 0.7586,
+     "quoted": 0.8009
     }
    },
    "nba": {
@@ -675,14 +675,14 @@
    "ncaab|grand canyon lopes|incarnate word cardinals|2026-11-30": 0,
    "ncaab|texas a&m-corpus christi islanders|southwestern adventist knights|2026-11-30": -1,
    "ncaab|uconn huskies|rider broncs|2026-11-30": 0,
-   "football|waterhouse|molynes united|2026-11-30": 0,
+   "football|waterhouse|molynes united|2026-11-30": 1.3,
    "football|al bukayriyah|al ula|2026-12-01": 1.22,
    "nba|milwaukee bucks|san antonio spurs|2026-12-01": 1.12,
-   "ncaab|kennesaw state owls|florida a&m rattlers|2026-12-01": 1.0,
+   "ncaab|kennesaw state owls|florida a&m rattlers|2026-12-01": 1.01,
    "ncaab|mcneese cowboys|champion christian tigers|2026-12-01": -1,
    "ncaab|wichita state shockers|southeast missouri state redhawks|2026-12-01": 1.02,
-   "ncaab|missouri state bears|lindenwood lions|2026-12-01": 1.29,
-   "ncaab|murray state racers|washington state cougars|2026-12-01": 1.12,
+   "ncaab|missouri state bears|lindenwood lions|2026-12-01": 1.22,
+   "ncaab|murray state racers|washington state cougars|2026-12-01": 1.15,
    "ncaab|houston christian huskies|western illinois leathernecks|2026-12-01": 1.07,
    "ncaab|arizona state sun devils|montana grizzlies|2026-12-01": 1.01,
    "ncaab|southern jaguars|champion christian tigers|2026-12-01": -1,
@@ -1261,8 +1261,8 @@
   "z": -0.07,
   "lost": 8,
   "pending": 1,
-  "legs": 46,
-  "legsWon": 37,
+  "legs": 47,
+  "legsWon": 38,
   "returned": 12.9,
   "staked": 13,
   "returnedBest": 13.33,
@@ -1274,9 +1274,9 @@
   "unitsReturnedBest": 13.33,
   "clv": {
    "n": 34,
-   "shortened": 15,
+   "shortened": 16,
    "drifted": 13,
-   "mean": 0.0028
+   "mean": 0.0033
   }
  },
  "cardListLong": {
@@ -1633,9 +1633,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "PSMS Medan",
@@ -1651,8 +1651,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.6544,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "0-3",
        "opp": 14.25,
        "rule12Fault": null,
        "r12": false
@@ -1665,7 +1665,7 @@
        "when": "2026-11-30T20:15:00Z",
        "odds": 1.17,
        "best": 1.18,
-       "lastOdds": 1.17,
+       "lastOdds": 1.15,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
