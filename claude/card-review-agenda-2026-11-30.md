@@ -9,6 +9,8 @@ session that runs it reads one page. Standings are the 27 Nov Card review
 
 No rule changed. `CARD_RULE` stays 14 until the read.
 
+The read, 30 Nov: `card-review-2026-11-30.md` (rule 14 stays, nothing due).
+
 ## 1. The rule: rule 14 v rule 13 and rule 12 (Douglas's)
 
 - Trigger: 30 Nov, `rule13` and `rule12` paired against live on the same days,
