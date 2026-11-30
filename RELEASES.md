@@ -12,6 +12,14 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Not changed:** any model or number, the list's order or bar, the Bookies mark's line (10) and its nightly review row, the ⭐ rule, Prime, any card.
 **Roll back:** `git revert` the merge, or take `"upset"` out of `FVIEWS.list.show`.
 
+## 2026-11-30-card-review: the 30 Nov Card review, read (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. The 30 Nov review is read and recorded: rule 14 stays (`rule13` behind live at the first and last price, `rule12` behind at the first), the Bookies mark stays, and every other pre-registered gate is waiting. Nothing is due to Douglas apart from the standing Bet365 question.
+**Evidence:** the review pipeline (`card_integrity.py`, `card_replay.py` at both prices, `price_timing.py`, `staking.py`, `card_review_post.review_body()`) run on the committed archive, nothing posted. Whole archive: `rule13` -0.25 / -0.57 a day (p(worse) 0.69 / 0.84), `rule12` -0.26 / -0.12 (0.67 / 0.58). From 10 Nov `comp3`, `m7short` and `pay15` lead at both prices, all under the 100-leg gate. 374 Bookies-marked picks landed 55.1% v the model's 72.2%. Publish lead time read on 57 settled live groups: no pattern to act on. `claude/card-review-2026-11-30.md`.
+**Files:** `claude/card-review-2026-11-30.md`, `claude/card-review-agenda-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any Card rule (`CARD_RULE` 14), `CARD_BOOK`, the mark, the page, the record, the tools.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-30-model-conference-level: college sports pulled to their own level each summer; rugby's club home advantage; a faster start for college football and rugby (tag pending)
 
 **What changed:** three additions to the Elo sports' model (Douglas, 30 Nov 2026: "any other suggested improvements to the model ... better at predicting winners"). (1) College basketball and college football: the summer pull goes towards the level of the sides a team played last season, not towards the average side for everyone (`sports.OPP_MIX`, `oppMix`), so a strong conference and a weak one are no longer squeezed together every autumn; college basketball's summer regression moves 0.25 to 0.35 and college football's 0.25 to 0.5. (2) College football and rugby take a faster early-season K (`EARLY_K`: x1.5 for 4 games, x2 for 6). (3) Rugby's club pool takes a home advantage of its own, 150 against 100 (`HFA_POOL`, `hfaPool`); internationals and Super Rugby keep 100. Rugby's Daily List bar moves from 70% to 85% by the list's own rule: the same club games now carry higher numbers, so each band lands nearer its quote (check season: 331 list picks landing 83% become 138 landing 88%, the rest in the reserve).
