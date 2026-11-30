@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-comp3-row: `comp3` as a row of the Card review's decisions table
+
+**Tag:** pending (cloud session; `release-tags.yml` tags it on merge)
+
+**What changed for a reader.** The nightly Card review's decisions table has a row for `comp3` (three picks from one competition in a Card 2x, `COMP_MAX` 3), the variant the 30 Nov review named the one to watch. It is **due** when the pool replay has it ahead of live at both the first and the last pre-start price (p(worse) 0.30 or under, 100+ legs at each) and no football-data season is behind. All seasons ahead: the next session sets `COMP_MAX = 3` with a `CARD_RULE` bump, as `claude/card-comp3-2026-11-16.md` pre-registered; a pass with a season identical to live goes to Douglas.
+
+**Evidence.** Tonight on the committed archive: pool +0.41 a day at the first price (p(worse) 0.14, 60 legs, 3 differing days), +1.05 at the last (0.032, 57 legs); football-data fit +0.096 (p 0.00), check identical. Waiting: 60 of 100 legs, about three weeks. `claude/card-comp3-row-2026-11-30.md`.
+
+**Files.** `tools/card_review_post.py` (`decisions_section` row 16), `tests/test_review_decisions.py` (`test_comp3_row`), `claude/card-comp3-row-2026-11-30.md`, `CLAUDE.md`.
+
+**Not changed.** No Card rule: `COMP_MAX` 2, `CARD_RULE` 14. No model, record or page.
+
+**Roll back.** `git revert` the merge commit.
+
 ## 2026-11-30-price-band-row: the Card's 1.30-1.60 legs read every night (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for the Card's middle price band (`card_review_post.price_band_tally`): every settled leg the live rule admits on the results ledger, by price band (1.15-1.30, 1.30-1.60, 1.60-1.90), landed against the model. At 150 legs in 1.30-1.60 landing z -2 or under, the next session pre-registers a variant. It was a hand read (`claude/card-mid-price-band-2026-11-19.md`) that HQ's planner has re-flagged on every build since.
