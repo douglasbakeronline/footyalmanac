@@ -774,6 +774,41 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row("The Card's 1.30-1.60 legs", f"{PRICE_BAND_AT}+ Card-rule legs at 1.30-1.60 on the results ledger (from {PRICE_BAND_FROM}), "
             f"landing z {PRICE_BAND_Z:g} or under v the model", now or "none settled",
             "**due**" if fired else "waiting", "the next session pre-registers a variant; a rule change takes the gate")
+    # 16. Three picks a competition (`comp3`, 30 Nov 2026). The 30 Nov review
+    # named it the real-price window's one variant to watch (ahead of live at
+    # both prices, changing only NBA-heavy nights) and the table had no row,
+    # so its gate lived only in claude/card-comp3-2026-11-16.md. Pool: ahead
+    # at the first and the last pre-start price, p(worse) GATE_P or under at
+    # each, GATE_LEGS+ legs (the agenda's two-price reading). Football-data:
+    # no season behind and at least one ahead. A football-data season can be
+    # identical (no league puts three clear picks in one 2x), which beats
+    # nothing and refuses nothing: all seasons ahead goes to the next session,
+    # as the note pre-registered; a pass with an identical season goes to
+    # Douglas. A read of the replays, never the record (Rule 1).
+    r = vs.get("comp3")
+    if r:
+        rc = ((rep_close or {}).get("variants") or {}).get("comp3") or {}
+        fd = fd_side(hist, "comp3")
+        n_ahead = sum(1 for _, x, _ in fd if fd_beats(x))
+        n_same = sum(1 for _, x, _ in fd if x.get("identical"))
+        n_behind = len(fd) - n_ahead - n_same
+        both = _ahead(rep, "comp3") and _ahead(rep_close, "comp3")
+        legs_ok = (r.get("legs") or 0) >= GATE_LEGS and (rc.get("legs") or 0) >= GATE_LEGS
+        fd_ok = len(fd) >= 2 and n_behind == 0 and n_ahead >= 1
+        now = _pool(rep, "comp3")
+        if r.get("daysDiffer") is not None:
+            now += f", differs on {r['daysDiffer']} day(s), {r['legsDiffer']} leg(s)"
+        now += (f"; at the last pre-start price {rc.get('vsLivePerDay', 0):+.2f} a day, p(worse) {rc['pWorse']}, {rc.get('legs', 0)} legs"
+                if rc.get("pWorse") is not None else "; no last-price read tonight")
+        now += (f"; football-data ahead in {n_ahead}, identical in {n_same}, behind in {n_behind} of {len(fd)} season(s)"
+                if fd else "; no football-data read on file")
+        due = both and legs_ok and fd_ok
+        row("Three picks a competition (`comp3`)",
+            f"ahead of live on the pool at the first and last price, {GATE_LEGS}+ legs, p(worse) {GATE_P:.2f} or under at each; "
+            "no football-data season behind",
+            now, "**due**" if due else "waiting",
+            "the next session, without asking (`COMP_MAX` 3, a `CARD_RULE` bump)" if n_same == 0
+            else "Douglas (a football-data season is identical, so only the pool has read it)")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0

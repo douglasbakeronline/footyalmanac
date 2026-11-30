@@ -224,6 +224,37 @@ class TestDecisions(unittest.TestCase):
         good = {"seasons": {k: dict(v, cardFillRule5={"return": 2.0}) for k, v in hist["seasons"].items()}}
         self.assertIn("**due**", row(C.decisions_section({}, big, good, today_="2026-11-29"), "A filler again (`fillrule5`)"))
 
+    def test_comp3_row(self):
+        # 30 Nov 2026: `comp3` (COMP_MAX 3), the real-price window's leader to watch
+        # (claude/card-comp3-2026-11-16.md, claude/card-comp3-row-2026-11-30.md)
+        hist = {"seasons": {"fit": {"season": "2025-26", "cardM7Paired": {"comp3": {"perDay": 0.096, "pWorse": 0.0, "legs": 147, "identical": False}}},
+                            "check": {"season": "2026-27", "cardM7Paired": {"comp3": {"perDay": 0.0, "pWorse": None, "legs": 18, "identical": True}}}}}
+        rep = {"variants": {"comp3": {"vsLivePerDay": 0.405, "pWorse": 0.14, "legs": 60, "daysDiffer": 3, "legsDiffer": 12}}}
+        close = {"variants": {"comp3": {"vsLivePerDay": 0.9, "pWorse": 0.07, "legs": 60, "daysDiffer": 3, "legsDiffer": 12}}}
+        r = row(C.decisions_section({"cardLiveRule": 14}, rep, hist, today_="2026-12-01", rep_close=close), "Three picks a competition")
+        self.assertIn("`comp3` v live +0.41 a day, p(worse) 0.14, 60 legs", r)
+        self.assertIn("differs on 3 day(s), 12 leg(s)", r)
+        self.assertIn("at the last pre-start price +0.90 a day, p(worse) 0.07", r)
+        self.assertIn("football-data ahead in 1, identical in 1, behind in 0 of 2 season(s)", r)
+        self.assertIn("| waiting |", r)
+        big = {"variants": {"comp3": dict(rep["variants"]["comp3"], legs=120)}}
+        bigc = {"variants": {"comp3": dict(close["variants"]["comp3"], legs=118)}}
+        r = row(C.decisions_section({}, big, hist, today_="2026-12-01", rep_close=bigc), "Three picks a competition")
+        self.assertIn("**due**", r)
+        self.assertIn("Douglas", r)      # a season identical: his call
+        ahead_fd = {"comp3": {"perDay": 0.1, "pWorse": 0.1, "legs": 50, "identical": False}}
+        both = {"seasons": {k: {"season": v["season"], "cardM7Paired": ahead_fd} for k, v in hist["seasons"].items()}}
+        r = row(C.decisions_section({}, big, both, today_="2026-12-01", rep_close=bigc), "Three picks a competition")
+        self.assertIn("**due**", r)
+        self.assertIn("the next session, without asking", r)
+        behind = {"seasons": dict(both["seasons"], check={"season": "2026-27", "cardM7Paired": {"comp3": {"perDay": -0.2, "pWorse": 0.8, "legs": 30, "identical": False}}})}
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, behind, today_="2026-12-01", rep_close=bigc), "Three picks a competition"))
+        # ahead at the first price only: not ahead (the 30 Nov agenda's reading)
+        lag = {"variants": {"comp3": dict(bigc["variants"]["comp3"], vsLivePerDay=-0.1, pWorse=0.6)}}
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, both, today_="2026-12-01", rep_close=lag), "Three picks a competition"))
+        # no last-price replay tonight: the first price alone cannot make it due
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, both, today_="2026-12-01"), "Three picks a competition"))
+
     def test_bookies_tally_reads_market_gap(self):
         rows = [{"first": {"o": 2.0}, "result": "won", "conf": 0.80},    # fair 0.476: marked
                 {"first": {"o": 2.0}, "result": "lost", "conf": 0.80},
