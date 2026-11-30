@@ -37,6 +37,18 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Not changed:** the NFL, the NBA and baseball (their replays are identical to the number, checked against the code on `main`), football, tennis, any curve's rule, college football's place off the Daily List, college basketball's list bar (85%), the record. Tested and left out: an NBA rest term, early K for the NBA and the NFL, `oppMix` for the NBA and the NFL.
 **Roll back:** `git revert` the merge, or take the sport out of `OPP_MIX` / `HFA_POOL` / `EARLY_K`, restore its `GRID_SPORT` line and run `python3 sports.py --tune --only <sport>`.
 
+## 2026-11-30-isthmian: Isthmian League Premier v its quotes, third read: no test possible, no change (tag pending)
+
+**What changed:** a dated note only, `claude/isthmian-gap-2026-11-30.md`. No model, band, calibration or grading change.
+
+**Evidence:** 114 graded en.7i rows: the pick won 56 v 58.5 expected, z -0.47 (the planner's -2.0 counts draw reads in `ok`). Away wins 35% v 28% quoted, draws 19% v 23%. No en.7i history exists and there is no API key here, so Rule 3's 250 check games cannot be built; fitting on the live rows breaks Rule 1.
+
+**Files:** `claude/isthmian-gap-2026-11-30.md`, `RELEASES.md`.
+
+**Not changed:** everything else.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-29-review-after-the-day: the review's decisions table after 30 Nov (tag pending)
 
 **What changed:** from the 30 Nov review day the nightly Card review's rule 14 row takes its status from its verdict: "reviewed, stays" when neither `rule13` nor `rule12` is ahead at both prices, **due** (to Douglas) when one is, on that night or any later one. It had turned **due** on 30 Nov and stayed due every night after, so from 1 Dec the issue would have said "1 decision due" with nothing to act on. From 1 Dec the lines that said "no Card rule change before the 30 Nov read" say the read is held, and the table's head says "the review was held".
