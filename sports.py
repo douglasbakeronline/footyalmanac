@@ -267,7 +267,15 @@ GRID_SPORT = {"mlb": {"k": (3, 4, 5, 6, 8, 12, 16, 20), "hfa": (0, 15, 25, 50),
               # chose k 25 and no summer regression and lost the season-phase
               # calibration (65%+ gap 0.022 -> 0.028): untested together, so
               # not shipped. Unpin only with a paired test of that set.
-              "ncaab": {"k": (32,), "hfa": (100,), "regress": (0.25,), "mov": (1,)}}
+              # 30 Nov 2026: regress 0.35 with the pull towards the level of
+              # last season's opponents (OPP_MIX), chosen on the fit season
+              # with the early K kept (0.25 0.5462, 0.35 0.5461, 0.5 0.5465).
+              "ncaab": {"k": (32,), "hfa": (100,), "regress": (0.35,), "mov": (1,)},
+              # College football and rugby pinned at their live settings for
+              # the 30 Nov 2026 additions (OPP_MIX, EARLY_K, HFA_POOL), each
+              # tested on those settings alone. Unpin only with a paired test.
+              "cfb": {"k": (32,), "hfa": (50,), "regress": (0.5,), "mov": (1,)},
+              "rugby": {"k": (12,), "hfa": (100,), "regress": (0.0,), "mov": (1,)}}
 
 # A feed: an ESPN scoreboard path, the months it plays in, which weekdays to
 # walk for history (rugby is almost all Friday to Sunday; asking for every day
@@ -550,7 +558,68 @@ def p_home(eh, ea, hfa, neutral):
 # 0.022 -> 0.020; a heavier summer regression (0.35, 0.5) was worse. Merged into
 # the sport's params by tune_sport, so sports.json carries it.
 # tools/ncaab_carry_eval.py, claude/ncaab-early-k-2026-11-16.md.
-EARLY_K = {"ncaab": {"earlyK": 1.5, "earlyN": 6}}
+# 30 Nov 2026 (Douglas: "any other suggested improvements to the model"), each
+# chosen on the fit season with the sport's other additions in place:
+# college football x1.5 for 4 games (alone: check 2025-26 -0.0074 log loss,
+# p(worse) 0.00 on 1,032 games) and rugby x2 for 6 games (alone: check -0.0033,
+# p(worse) 0.16 on 731). The NBA and NFL were tested and gain nothing.
+# claude/model-improvements-2026-11-30.md.
+EARLY_K = {"ncaab": {"earlyK": 1.5, "earlyN": 6},
+           "cfb": {"earlyK": 1.5, "earlyN": 4},
+           "rugby": {"earlyK": 2.0, "earlyN": 6}}
+
+# The summer pull goes towards a team's own level, not towards 1500 (30 Nov
+# 2026). `regress` used to pull every team the same way towards the average
+# side, which squeezes a strong conference and a weak one together every
+# autumn: the favourite in an early cross-conference game was under-rated (the
+# +0.31 early-season home term in college basketball's curve is the patch for
+# it). With `oppMix` the target is 1500 + oppMix x (the mean rating of the
+# sides the team played last season - 1500): its conference's level, near
+# enough, with no conference table needed. 1.0 is the whole way. A team with
+# fewer than OPP_MIN_GAMES games last season is pulled towards 1500 as before.
+# Chosen on the fit season from mix (0.5, 1.0) x regress (0.25, 0.35, 0.5),
+# the curve refitted for each (rule 4); against live on games never fitted on:
+# college basketball (1.0, regress 0.35) check 2025-26 0.5463 -> 0.5433
+# (p(worse) 0.00, 5,814 games), this season 0.4920 -> 0.4830 (0.00, 1,339);
+# college football (1.0, regress 0.5, with its early K) check 0.5396 -> 0.5253
+# (0.00, 1,032 games; picked the winner 72.8% -> 73.6%), this season 0.5697 ->
+# 0.5629 (0.07, 778). The NBA gains nothing (no conferences of unequal
+# strength): left out. tools/elo_extras_eval.py,
+# claude/model-improvements-2026-11-30.md.
+OPP_MIX = {"ncaab": 1.0, "cfb": 1.0}
+OPP_MIN_GAMES = 5
+
+# Home advantage by pool (30 Nov 2026). Rugby's three pools never meet and do
+# not share a home advantage: club sides win 71% at home, internationals 57%.
+# One number (100, on the old grid's top edge) under-rated every club home
+# side: on the check season 80%+ picks landed 90.7% v 86.2% quoted. A pool
+# takes its own number only with HFA_POOL_MIN_N decided games in the fit
+# season to choose it on (club 517; internationals 67 and Super Rugby 82 keep
+# the sport's 100). Club at 150, with the early K: check 2025-26 0.5609 ->
+# 0.5487 (p(worse) 0.01, 731 games; picked the winner 71.8% -> 74.0%), this
+# season 0.5582 -> 0.5394 (140 games; 68.6% -> 70.7%). The fit season's best
+# was 175 by 0.0019 (0.5412 v 0.5431, noise on 666 games); 150 is the smaller
+# step, taken because 175 over-quoted the top on later games (check 80%+
+# 84.1% v 87.7%, this season's 65%+ five points over) and 150 does not
+# (85.6% v 87.2%; one point). Rule 9: under-quote before over-quote.
+HFA_POOL = {"rugby": {"club": 150}}
+HFA_POOL_MIN_N = 250
+
+
+def sport_extras(sport):
+    """The per-sport additions to the Elo parameters, as sports.json carries
+    them: the early K, the summer pull's target and a home advantage by pool."""
+    out = dict(EARLY_K.get(sport, {}))
+    if sport in OPP_MIX:
+        out["oppMix"] = OPP_MIX[sport]
+    if sport in HFA_POOL:
+        out["hfaPool"] = dict(HFA_POOL[sport])
+    return out
+
+
+def hfa_of(p, pool):
+    """The home advantage for a pool: its own when the parameters carry one."""
+    return (p.get("hfaPool") or {}).get(pool, p["hfa"])
 
 
 class Elo:
@@ -558,6 +627,7 @@ class Elo:
         self.p = p
         self.r = {}       # (pool, team id) -> [elo, last date, games]
         self.season = {}  # (pool, team id) -> games since the last summer break
+        self.opp = {}     # (pool, team id) -> [sum of opponents' ratings, games] since the break (oppMix)
 
     def get(self, pool, team, when):
         k = (pool, team)
@@ -566,18 +636,31 @@ class Elo:
             e = self.r[k] = [1500.0, when, 0]
             self.season[k] = 0
         elif (datetime.fromisoformat(when[:10]) - datetime.fromisoformat(e[1][:10])).days > OFFSEASON_DAYS:
-            e[0] = 1500 + (e[0] - 1500) * (1 - self.p["regress"])
+            mix, (s, n) = self.p.get("oppMix"), self.opp.get(k, (0.0, 0))
+            if mix and n >= OPP_MIN_GAMES:
+                # towards the level of the sides it played last season (OPP_MIX)
+                target = 1500.0 + mix * (s / n - 1500.0)
+                e[0] = e[0] + self.p["regress"] * (target - e[0])
+            else:
+                e[0] = 1500 + (e[0] - 1500) * (1 - self.p["regress"])
             e[1] = when   # regress once per break: predict() is called again for later games
             self.season[k] = 0
+            self.opp[k] = [0.0, 0]
         return e
 
     def predict(self, g):
         eh = self.get(g["pool"], g["h"], g["when"])
         ea = self.get(g["pool"], g["a"], g["when"])
-        return p_home(eh[0], ea[0], self.p["hfa"], g["neutral"]), eh, ea
+        return p_home(eh[0], ea[0], hfa_of(self.p, g["pool"]), g["neutral"]), eh, ea
 
     def update(self, g):
         ph, eh, ea = self.predict(g)
+        if self.p.get("oppMix"):
+            # each side's rating before the game, for the other's summer target
+            for t, r in (((g["pool"], g["h"]), ea[0]), ((g["pool"], g["a"]), eh[0])):
+                o = self.opp.setdefault(t, [0.0, 0])
+                o[0] += r
+                o[1] += 1
         s = 1.0 if g["hs"] > g["as"] else (0.0 if g["hs"] < g["as"] else 0.5)
         m = 1.0
         if self.p["mov"] and g["hs"] != g["as"]:
@@ -805,14 +888,14 @@ def tune_sport(sport, verbose=True):
         for hfa in grid["hfa"]:
             for reg in grid["regress"]:
                 for mov in grid["mov"]:
-                    p = {"k": k, "hfa": hfa, "regress": reg, "mov": mov, **EARLY_K.get(sport, {})}
+                    p = {"k": k, "hfa": hfa, "regress": reg, "mov": mov, **sport_extras(sport)}
                     ll, _ = score(p, FIT)
                     if ll and (best is None or sum(ll) / len(ll) < best[0]):
                         best = (sum(ll) / len(ll), p)
     fitted = best[1]
     ll_fit_c, rows_fit = score(fitted, FIT)
     ll_new, rows_chk = score(fitted, CHECK)
-    defaults = {**DEFAULTS, **EARLY_K.get(sport, {})}
+    defaults = {**DEFAULTS, **sport_extras(sport)}
     ll_def, _ = score(defaults, CHECK)
     n = len(ll_new)
 
@@ -995,11 +1078,11 @@ def build(start=None):
                    "pHome": round(ph, 4), "pick": g["hn"] if ph >= 0.5 else g["an"],
                    "confidence": round(conf, 4), "tier": tier_of(conf),
                    "eloH": round(eh[0]), "eloA": round(ea[0]), "gamesH": eh[2], "gamesA": ea[2],
-                   "hfa": 0 if g["neutral"] else sp["params"]["hfa"],
+                   "hfa": 0 if g["neutral"] else hfa_of(sp["params"], g["pool"]),
                    # 16 Nov 2026: the rating gap the pick rests on, home's side,
                    # home advantage included (a margin in points is read from it
                    # later against history), and the line ESPN showed at the time
-                   "eloDiff": round(eh[0] - ea[0] + (0 if g["neutral"] else sp["params"]["hfa"]), 1),
+                   "eloDiff": round(eh[0] - ea[0] + (0 if g["neutral"] else hfa_of(sp["params"], g["pool"])), 1),
                    **({"line": g["line"]} if g.get("line") else {}),
                    "wary": wary(sport, ph >= 0.5, g["neutral"]),
                    "accuracy": accuracy_for(conf, sp.get("bandsCheck")),
