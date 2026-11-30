@@ -333,6 +333,85 @@ def tie_marks(games, rows_by_league, days=TIE_DAYS):
     return n
 
 
+# 30 Nov 2026: MLS's first round is best of three, and its sources list game 3
+# "if necessary" until it is struck off. Four series ended 2-0 on 28 Nov, yet
+# their game 3 stayed on the board for 3 Dec: Nashville v FC Cincinnati and
+# Vancouver Whitecaps v Real Salt Lake at 68%, in the reserve and reachable by
+# the Card (the price log's "football Card unpriced" named both; API-Football
+# lists neither, as neither will be played).
+SERIES_DAYS = 14   # game 1 to game 3 in MLS's 2026 first round: 9 to 12 days
+
+
+def decided_series(fixtures, season_so_far, start, days=SERIES_DAYS):
+    """Drop an unplayed game 3 of a best-of-three series one side has already
+    won 2-0. A row from `start` on is dropped only when its pair met exactly
+    twice in the `days` before it, the first meeting at this row's home ground
+    and the second at the other's (the best-of-three order), both won, and by
+    the same club. A drawn meeting (a penalty shoot-out the score cannot read),
+    a series at 1-1, a game 2 still to play, a two-legged tie (two meetings,
+    never a third) and cups are left alone. Mutates `fixtures`; returns
+    [(code, date, home, away, series winner)] for the build log."""
+    out = []
+    for c, rows in fixtures.items():
+        m = E.LEAGUES.get(c, {})
+        if m.get("cup") or m.get("international"):
+            continue
+        played = {}
+        for x in list(rows) + list((season_so_far or {}).get(c) or []):
+            if x.get("hg") is not None and x.get("ag") is not None and x.get("date"):
+                played[(x["date"], x["home"], x["away"])] = x
+        by_pair = defaultdict(list)
+        for x in played.values():
+            by_pair[frozenset((x["home"], x["away"]))].append(x)
+        keep = []
+        for x in rows:
+            drop = None
+            if x.get("hg") is None and x.get("date", "") >= start.isoformat():
+                try:
+                    d = date.fromisoformat(x["date"])
+                    met = sorted((y for y in by_pair.get(frozenset((x["home"], x["away"])), [])
+                                  if 1 <= (d - date.fromisoformat(y["date"])).days <= days),
+                                 key=lambda y: y["date"])
+                except ValueError:
+                    met = []
+                if (len(met) == 2 and met[0]["home"] == x["home"] and met[1]["home"] == x["away"]
+                        and all(y["hg"] != y["ag"] for y in met)):
+                    wins = {y["home"] if y["hg"] > y["ag"] else y["away"] for y in met}
+                    if len(wins) == 1:
+                        drop = wins.pop()
+            if drop:
+                out.append((c, x["date"], x["home"], x["away"], drop))
+            else:
+                keep.append(x)
+        rows[:] = keep
+    return out
+
+
+SERIES_OVER = "series-over.json"   # in current/, read by daylist.pinned
+SERIES_KEEP_DAYS = 60
+
+
+def keep_series_over(dropped, cur_dir, today_):
+    """Merge this build's dropped game 3s into current/series-over.json, so
+    the Daily List's archive reader (daylist.pinned) does not pin a copy the
+    build wrote before the series ended. Keys as daylist.football_item's:
+    "f|league|date|home|away" -> the series winner. Entries older than
+    SERIES_KEEP_DAYS are let go. Returns the merged map."""
+    path = os.path.join(cur_dir, SERIES_OVER)
+    try:
+        old = json.load(open(path))
+    except (OSError, ValueError):
+        old = {}
+    cut = (today_ - timedelta(days=SERIES_KEEP_DAYS)).isoformat()
+    out = {k: v for k, v in old.items() if (k.split("|") + [""] * 3)[2] >= cut}
+    for c, d, h, a, w in dropped:
+        out[f"f|{c}|{d}|{h}|{a}"] = w
+    if out != old:
+        with open(path, "w") as f:
+            json.dump(out, f, indent=1, sort_keys=True, ensure_ascii=False)
+    return out
+
+
 def edge_tested(path=None):
     """{season label: edgeAccas} from card-legs-history.json, or {}: what the
     Bets tab's Edge section quotes for singles, doubles and whole-day
@@ -1383,6 +1462,15 @@ def main():
         print("    stale watch (API-Football / football-data, not flagged): "
               + "; ".join(f"{c} {n} unplayed from {d}" for c, (n, d) in sorted(stale_watch.items())),
               file=sys.stderr)
+
+    # 30 Nov 2026: a best-of-three game 3 after a 2-0 series is not played
+    over = decided_series(fixtures, season_so_far, start)
+    for c, d, h, a, w in over:
+        print(f"    series over: {c} {d} {h} v {a} dropped ({w} won the first two)", file=sys.stderr)
+    try:
+        keep_series_over(over, os.path.join(os.path.dirname(os.path.abspath(__file__)), "current"), start)
+    except OSError as e:
+        print(f"series-over file not written: {e}", file=sys.stderr)
 
     dedupe_cups(fixtures)
     last_league = team_pool(history, fixtures)
