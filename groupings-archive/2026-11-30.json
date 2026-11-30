@@ -1,0 +1,829 @@
+{
+ "date": "2026-11-30",
+ "published": "2026-11-30T08:59:56Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.13,
+   "p": 0.2454,
+   "pFair": 0.3446,
+   "implied": 0.4696,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Persiku Kudus v PSMS Medan",
+     "home": "Persiku Kudus",
+     "away": "PSMS Medan",
+     "side": "a",
+     "pick": "PSMS Medan",
+     "code": "af.275",
+     "comp": "Liga 2",
+     "country": "Indonesia",
+     "when": "2026-11-30T08:30:00Z",
+     "date": "2026-11-30",
+     "pModel": 0.6544,
+     "p": 0.6544,
+     "fx": {
+      "u21Side": false,
+      "league": "af.275",
+      "leagueName": "Liga 2",
+      "short": "LIG",
+      "country": "Indonesia",
+      "iso": "idn",
+      "tier": 2,
+      "order": 500,
+      "round": null,
+      "cup": false,
+      "date": "2026-11-30",
+      "time": "08:30",
+      "kickoff": "2026-11-30T08:30:00Z",
+      "home": {
+       "name": "Persiku Kudus",
+       "att": 0.803,
+       "def": 1.466,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga 2",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 27,
+        "W": 7,
+        "D": 6,
+        "L": 14,
+        "GF": 35,
+        "GA": 41,
+        "GD": -6,
+        "Pts": 27,
+        "PPG": 1.0
+       },
+       "now": {
+        "P": 9,
+        "W": 1,
+        "D": 1,
+        "L": 7,
+        "GF": 8,
+        "GA": 28,
+        "GD": -20,
+        "Pts": 4,
+        "PPG": 0.444
+       }
+      },
+      "away": {
+       "name": "PSMS Medan",
+       "att": 1.248,
+       "def": 0.731,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga 2",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 27,
+        "W": 9,
+        "D": 9,
+        "L": 9,
+        "GF": 33,
+        "GA": 31,
+        "GD": 2,
+        "Pts": 36,
+        "PPG": 1.333
+       },
+       "now": {
+        "P": 10,
+        "W": 6,
+        "D": 3,
+        "L": 1,
+        "GF": 25,
+        "GA": 8,
+        "GD": 17,
+        "Pts": 21,
+        "PPG": 2.1
+       }
+      },
+      "p": {
+       "h": 0.1433,
+       "d": 0.2022,
+       "a": 0.6544
+      },
+      "xg": [
+       0.94,
+       2.26
+      ],
+      "btts": 0.5432,
+      "over25": 0.5596,
+      "score": [
+       0,
+       2
+      ],
+      "confidence": 0.6544,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.0634,
+        0.132,
+        0.8046
+       ],
+       "best": [
+        14.25,
+        8.5,
+        1.2
+       ],
+       "avg": [
+        14.25,
+        6.84,
+        1.12
+       ],
+       "ev": [
+        1.0419,
+        0.7187,
+        -0.2147
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6793,
+       "n": 2254,
+       "cumHit": 0.7483,
+       "cumN": 5916,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7483,
+     "n": 5916,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2022,
+     "multOnly": false,
+     "odds": 1.12,
+     "best": 1.2,
+     "books": 9,
+     "opp": 14.25,
+     "draw": 6.84,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.12,
+      "Bet365": 1.2,
+      "Betfair": 1.13,
+      "BetVictor": 1.08
+     },
+     "margin": 1.1068,
+     "pricedAt": "2026-11-30T02:42:02Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.8929,
+     "pTested": 0.6544,
+     "fair": 0.8067,
+     "edge": -0.2671,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.12
+    },
+    {
+     "sport": "football",
+     "event": "Sport Lisboa e Benfica v FC Famalicão",
+     "home": "Sport Lisboa e Benfica",
+     "away": "FC Famalicão",
+     "side": "h",
+     "pick": "Sport Lisboa e Benfica",
+     "code": "pt.1",
+     "comp": "Primeira Liga",
+     "country": "Portugal",
+     "when": "2026-11-30T20:15:00Z",
+     "date": "2026-11-30",
+     "pModel": 0.6925,
+     "p": 0.6925,
+     "fx": {
+      "u21Side": false,
+      "league": "pt.1",
+      "leagueName": "Primeira Liga",
+      "short": "PRI",
+      "country": "Portugal",
+      "iso": "prt",
+      "tier": 1,
+      "order": 15,
+      "round": "Matchday 12",
+      "cup": false,
+      "date": "2026-11-30",
+      "time": "20:15",
+      "kickoff": "2026-11-30T20:15:00Z",
+      "home": {
+       "name": "Sport Lisboa e Benfica",
+       "att": 1.71,
+       "def": 0.712,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "LWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 23,
+        "D": 11,
+        "L": 0,
+        "GF": 74,
+        "GA": 25,
+        "GD": 49,
+        "Pts": 80,
+        "PPG": 2.353
+       },
+       "now": {
+        "P": 11,
+        "W": 9,
+        "D": 1,
+        "L": 1,
+        "GF": 30,
+        "GA": 10,
+        "GD": 20,
+        "Pts": 28,
+        "PPG": 2.545
+       }
+      },
+      "away": {
+       "name": "FC Famalicão",
+       "att": 0.995,
+       "def": 0.872,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "WLWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 15,
+        "D": 11,
+        "L": 8,
+        "GF": 42,
+        "GA": 29,
+        "GD": 13,
+        "Pts": 56,
+        "PPG": 1.647
+       },
+       "now": {
+        "P": 11,
+        "W": 3,
+        "D": 4,
+        "L": 4,
+        "GF": 15,
+        "GA": 14,
+        "GD": 1,
+        "Pts": 13,
+        "PPG": 1.182
+       }
+      },
+      "p": {
+       "h": 0.6925,
+       "d": 0.1882,
+       "a": 0.1192
+      },
+      "xg": [
+       2.35,
+       0.85
+      ],
+      "btts": 0.5331,
+      "over25": 0.5605,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6925,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7923,
+        0.1338,
+        0.074
+       ],
+       "best": [
+        1.2,
+        7.5,
+        14.0
+       ],
+       "avg": [
+        1.17,
+        6.93,
+        12.53
+       ],
+       "ev": [
+        -0.169,
+        0.4115,
+        0.6688
+       ]
+      },
+      "rank": 4,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.17,
+       "best": 1.2,
+       "opp": 12.53,
+       "fair": 0.7923,
+       "model": 0.6925,
+       "rule": 2
+      }
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1882,
+     "multOnly": false,
+     "odds": 1.17,
+     "best": 1.18,
+     "books": 9,
+     "opp": 14.46,
+     "draw": 7.24,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.17,
+      "Bet365": 1.18,
+      "Betfair": 1.15,
+      "BetVictor": 1.15
+     },
+     "margin": 1.0649,
+     "pricedAt": "2026-11-30T02:42:02Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.8547,
+     "pTested": 0.6925,
+     "fair": 0.8026,
+     "edge": -0.1898,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.17,
+     "lastOdds": 1.17,
+     "lastBest": 1.18,
+     "lastAt": "2026-11-30T08:59:56Z"
+    },
+    {
+     "sport": "football",
+     "event": "Waterhouse v Molynes United",
+     "home": "Waterhouse",
+     "away": "Molynes United",
+     "side": "h",
+     "pick": "Waterhouse",
+     "code": "af.322",
+     "comp": "Premier League",
+     "country": "Jamaica",
+     "when": "2026-11-30T22:05:00Z",
+     "date": "2026-11-30",
+     "pModel": 0.7683,
+     "p": 0.7683,
+     "fx": {
+      "u21Side": false,
+      "league": "af.322",
+      "leagueName": "Premier League",
+      "short": "PRE",
+      "country": "Jamaica",
+      "iso": "jam",
+      "tier": 2,
+      "order": 515,
+      "round": null,
+      "cup": false,
+      "date": "2026-11-30",
+      "time": "22:05",
+      "kickoff": "2026-11-30T22:05:00Z",
+      "home": {
+       "name": "Waterhouse",
+       "att": 1.184,
+       "def": 0.592,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premier League",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "DDWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 41,
+        "W": 19,
+        "D": 9,
+        "L": 13,
+        "GF": 53,
+        "GA": 36,
+        "GD": 17,
+        "Pts": 66,
+        "PPG": 1.61
+       },
+       "now": {
+        "P": 9,
+        "W": 5,
+        "D": 3,
+        "L": 1,
+        "GF": 19,
+        "GA": 4,
+        "GD": 15,
+        "Pts": 18,
+        "PPG": 2.0
+       }
+      },
+      "away": {
+       "name": "Molynes United",
+       "att": 0.851,
+       "def": 1.296,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premier League",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "WLLDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 39,
+        "W": 9,
+        "D": 15,
+        "L": 15,
+        "GF": 45,
+        "GA": 47,
+        "GD": -2,
+        "Pts": 42,
+        "PPG": 1.077
+       },
+       "now": {
+        "P": 10,
+        "W": 2,
+        "D": 1,
+        "L": 7,
+        "GF": 11,
+        "GA": 25,
+        "GD": -14,
+        "Pts": 7,
+        "PPG": 0.7
+       }
+      },
+      "p": {
+       "h": 0.7683,
+       "d": 0.1635,
+       "a": 0.0682
+      },
+      "xg": [
+       2.37,
+       0.56
+      ],
+      "btts": 0.4806,
+      "over25": 0.5365,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7683,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.715,
+        0.1728,
+        0.1121
+       ],
+       "best": [
+        1.3,
+        5.0,
+        7.0
+       ],
+       "avg": [
+        1.26,
+        5.2,
+        8.02
+       ],
+       "ev": [
+        -0.0012,
+        -0.1825,
+        -0.5226
+       ],
+       "src": "API-Football",
+       "books": 3
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1635,
+     "multOnly": false,
+     "odds": 1.26,
+     "best": 1.3,
+     "books": 3,
+     "opp": 8.02,
+     "draw": 5.2,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.3
+     },
+     "margin": 1.1126,
+     "pricedAt": "2026-11-30T02:42:02Z",
+     "src": "API-Football, average of 3 bookmakers",
+     "implied": 0.7937,
+     "pTested": 0.7683,
+     "fair": 0.7134,
+     "edge": -0.1011,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.26,
+     "lastOdds": 1.26,
+     "lastBest": 1.3,
+     "lastAt": "2026-11-30T08:59:56Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Brooklyn Nets v Oklahoma City Thunder",
+     "home": "Brooklyn Nets",
+     "away": "Oklahoma City Thunder",
+     "pick": "Oklahoma City Thunder",
+     "comp": "NBA",
+     "when": "2026-12-01T00:30Z",
+     "date": "2026-12-01",
+     "id": "401910063",
+     "pModel": 0.7049,
+     "p": 0.7049,
+     "hit": 0.8042,
+     "n": 475,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910063",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-01T00:30Z",
+      "home": "Brooklyn Nets",
+      "away": "Oklahoma City Thunder",
+      "neutral": false,
+      "pHome": 0.2951,
+      "pick": "Oklahoma City Thunder",
+      "confidence": 0.7049,
+      "tier": "Strong",
+      "eloH": 1345,
+      "eloA": 1534,
+      "gamesH": 265,
+      "gamesA": 315,
+      "hfa": 25,
+      "eloDiff": -163.4,
+      "line": {
+       "spread": 8.5,
+       "total": 225.5,
+       "mlH": 279.0,
+       "mlA": -349.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7741,
+       "n": 177,
+       "cumHit": 0.8042,
+       "cumN": 475
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "118-116",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "100-124",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "104-97",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "116-142",
+        "opp": "Minnesota Timberwolves",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "111-113",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-21"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "111-119",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "106-113",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "120-125",
+        "opp": "Indiana Pacers",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "113-123",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "W",
+        "score": "126-120",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-21"
+       }
+      ],
+      "recordH": {
+       "w": 5,
+       "l": 14,
+       "d": 0
+      },
+      "recordA": {
+       "w": 10,
+       "l": 10,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-18",
+        "home": "Brooklyn Nets",
+        "away": "Oklahoma City Thunder",
+        "score": "92-121"
+       },
+       {
+        "date": "2026-02-21",
+        "home": "Oklahoma City Thunder",
+        "away": "Brooklyn Nets",
+        "score": "105-86"
+       },
+       {
+        "date": "2025-02-27",
+        "home": "Brooklyn Nets",
+        "away": "Oklahoma City Thunder",
+        "score": "121-129"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.29,
+     "margin": 1.039,
+     "opp": 3.79,
+     "src": "ESPN, DraftKings moneyline",
+     "pricedAt": "2026-11-30T03:26:39Z",
+     "implied": 0.7752,
+     "pTested": 0.7049,
+     "fair": 0.7461,
+     "edge": -0.0907,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.29,
+     "lastOdds": 1.31,
+     "lastBest": 1.31,
+     "lastAt": "2026-11-30T08:59:56Z"
+    }
+   ],
+   "tested": 0.4488,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.37,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-11-30T03:26:36Z",
+   "checked": "2026-11-30T03:26:36Z",
+   "lockAt": "2026-11-30T08:30:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-11-30T08:59:56Z"
+  }
+ ]
+}
