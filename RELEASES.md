@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-series-over: best-of-three game 3s taken off once a series ends 2-0 (tag pending)
+
+**What changed:** four MLS games that will not be played are off the board for 3 Dec: Nashville v FC Cincinnati and Vancouver Whitecaps v Real Salt Lake (both 68%, in the reserve and reachable by the Card), Inter Miami v Columbus Crew and Chicago Fire v Charlotte. Each was game 3 "if necessary" of a first-round series one side won 2-0 on 28 Nov. The build now drops a game 3 when its pair met twice in the 14 days before it, at alternate grounds, and the same club won both (`build.decided_series`); a drawn meeting (penalties), a 1-1 series or a game 2 still to play keeps it. What it dropped is kept in `current/series-over.json`, so the Daily List does not pin a copy archived before game 2.
+**Evidence:** the 08:00 build's price log ("football Card unpriced: ... Nashville v FC Cincinnati (68%) ... Vancouver Whitecaps v Real Salt Lake (68%)", MLS noFixture 5); the results cache has all four series at 2-0. On the archived 30 Nov board (1,581 fixtures) and every archived board of the last 60 days the rule drops those four and nothing else. `claude/mls-series-over-2026-11-30.md`.
+**Files:** `build.py`, `daylist.py`, `tests/test_decided_series.py`, `claude/mls-series-over-2026-11-30.md`, `CLAUDE.md`, `RELEASES.md`.
+**Checked:** `nametest.py` all clear; the full suite passes (11 new tests).
+**Not changed:** any model number, the Card's rules (`CARD_RULE` 14), grading and the record, the tie mark.
+**Roll back:** `git revert` the merge.
+
 ## 2026-11-30-lead-time-row: the Card's publish lead time read every night (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for the trigger the 30 Nov review set by hand: when Card groups first shown 48h+ before their first start reach 20 settled under the model's number, the next session pre-registers an "on its day" Card variant (`card_review_post.lead_time_tally`). It was a monthly hand read.

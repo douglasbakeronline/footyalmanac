@@ -63,6 +63,17 @@ def _leagues():
         return {}
 
 
+def series_over(path=None):
+    """Keys of football games the build dropped as a best-of-three game 3 the
+    series did not need (build.decided_series, current/series-over.json,
+    30 Nov 2026). Their copies archived before the series ended are not
+    pinned to the list."""
+    try:
+        return set(json.load(open(path or os.path.join(HERE, "current", "series-over.json"))))
+    except (OSError, ValueError, TypeError):
+        return set()
+
+
 def _accuracy(g, leagues):
     """The row's tested rate. Archives before 28 Oct 2026 carry none for
     football (build.py did not write it), so a started pick lost its place
@@ -149,7 +160,7 @@ def sport_item(g):
 ROUND_DAYS = 3   # a pair's copies this close are one fixture moved off its round date (22 Nov 2026)
 
 
-def pinned(day, archives, now, every=False):
+def pinned(day, archives, now, every=False, dropped=None):
     """The day's list and reserve: per game, the latest price published before its start.
     `every` (scale.py, 15 Nov 2026) keeps the games on neither as well.
 
@@ -203,6 +214,10 @@ def pinned(day, archives, now, every=False):
                 return True
         return False
     best = {k: v for k, v in best.items() if not ghost(v)}
+    # 30 Nov 2026: a best-of-three game 3 the build dropped once the series
+    # ended 2-0 (build.decided_series); its earlier copies stay unpinned
+    gone = series_over() if dropped is None else set(dropped)
+    best = {k: v for k, v in best.items() if k not in gone}
     out = [it for it in best.values() if every or it["list"] or it["reserve"]]
     for it in out:
         it["started"] = parse_utc(it["start"]) <= now
