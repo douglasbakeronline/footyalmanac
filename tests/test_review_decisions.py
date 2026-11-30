@@ -255,6 +255,38 @@ class TestDecisions(unittest.TestCase):
         # no last-price replay tonight: the first price alone cannot make it due
         self.assertIn("| waiting |", row(C.decisions_section({}, big, both, today_="2026-12-01"), "Three picks a competition"))
 
+    def test_pay15_row(self):
+        # 30 Nov 2026: the 1.5x payout (`pay15`), the real-price window's other
+        # leader (claude/card-payout-bands-2026-11-11.md, claude/card-pay15-row-2026-11-30.md)
+        hist = {"seasons": {"fit": {"season": "2025-26", "cardM7Paired": {"pay15": {"perDay": -0.137, "pWorse": 0.697, "legs": 142, "identical": False}}},
+                            "check": {"season": "2026-27", "cardM7Paired": {"pay15": {"perDay": 0.006, "pWorse": 0.495, "legs": 22, "identical": False}}}}}
+        rep = {"variants": {"pay15": {"vsLivePerDay": 0.978, "pWorse": 0.029, "legs": 44, "daysDiffer": 16, "legsDiffer": 44}}}
+        close = {"variants": {"pay15": {"vsLivePerDay": 0.9, "pWorse": 0.1, "legs": 46, "daysDiffer": 16, "legsDiffer": 46}}}
+        r = row(C.decisions_section({}, rep, hist, today_="2026-12-01", rep_close=close), "The 1.5x payout")
+        self.assertIn("`pay15` v live +0.98 a day, p(worse) 0.029, 44 legs", r)
+        self.assertIn("differs on 16 day(s), 44 leg(s)", r)
+        self.assertIn("at the last pre-start price +0.90 a day, p(worse) 0.1, 46 legs", r)
+        self.assertIn("football-data ahead in 0 of 2 season(s)", r)
+        self.assertIn("| waiting |", r)
+        self.assertIn("Douglas", r)
+        big = {"variants": {"pay15": dict(rep["variants"]["pay15"], legs=120)}}
+        bigc = {"variants": {"pay15": dict(close["variants"]["pay15"], legs=118)}}
+        # the pool alone is not enough: the fit season is behind
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, hist, today_="2026-12-01", rep_close=bigc), "The 1.5x payout"))
+        ahead = {"pay15": {"perDay": 0.1, "pWorse": 0.2, "legs": 80, "identical": False}}
+        both = {"seasons": {k: {"season": v["season"], "cardM7Paired": ahead} for k, v in hist["seasons"].items()}}
+        self.assertIn("**due**", row(C.decisions_section({}, big, both, today_="2026-12-01", rep_close=bigc), "The 1.5x payout"))
+        # under 100 legs at either price: waiting
+        self.assertIn("| waiting |", row(C.decisions_section({}, rep, both, today_="2026-12-01", rep_close=bigc), "The 1.5x payout"))
+        # ahead at the first price only: not ahead
+        lag = {"variants": {"pay15": dict(bigc["variants"]["pay15"], vsLivePerDay=-0.1, pWorse=0.6)}}
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, both, today_="2026-12-01", rep_close=lag), "The 1.5x payout"))
+        # an identical season beats nothing
+        same = {"seasons": dict(both["seasons"], check={"season": "2026-27", "cardM7Paired": {"pay15": {"perDay": 0.0, "pWorse": None, "legs": 0, "identical": True}}})}
+        self.assertIn("| waiting |", row(C.decisions_section({}, big, same, today_="2026-12-01", rep_close=bigc), "The 1.5x payout"))
+        # not in tonight's replay: no row
+        self.assertFalse(any(l.startswith("| The 1.5x payout") for l in C.decisions_section({}, {}, hist, today_="2026-12-01")))
+
     def test_bookies_tally_reads_market_gap(self):
         rows = [{"first": {"o": 2.0}, "result": "won", "conf": 0.80},    # fair 0.476: marked
                 {"first": {"o": 2.0}, "result": "lost", "conf": 0.80},
