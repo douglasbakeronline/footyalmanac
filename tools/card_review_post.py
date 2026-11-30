@@ -571,7 +571,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -762,6 +762,18 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row("An on-its-day Card (publish lead time)",
             f"{LEAD_REVIEW_AT} settled groups first shown 48h+ before their first start, under the model's number",
             now or "none settled", st, "the next session pre-registers the variant; a rule change is Douglas's")
+    # 15. The Card's 1.30-1.60 price band (30 Nov 2026,
+    # claude/card-price-band-row-2026-11-30.md): the 19 Nov note's revisit
+    # line, read nightly on the Card-rule legs of the results ledger.
+    if bands:
+        wk = f"{PRICE_BAND_WATCH[0]:.2f}-{PRICE_BAND_WATCH[1]:.2f}"
+        w = bands.get(wk) or {}
+        fired = (w.get("n") or 0) >= PRICE_BAND_AT and w.get("z") is not None and w["z"] <= PRICE_BAND_Z
+        now = "; ".join(f"{k} {b['n']} legs landed {b['landed']} v the model's {b['model']:.1f} (z {b['z']:+.2f}), "
+                        f"{b['ret'] * 100:+.1f}% flat" for k, b in bands.items() if b.get("n") and b.get("z") is not None)
+        row("The Card's 1.30-1.60 legs", f"{PRICE_BAND_AT}+ Card-rule legs at 1.30-1.60 on the results ledger (from {PRICE_BAND_FROM}), "
+            f"landing z {PRICE_BAND_Z:g} or under v the model", now or "none settled",
+            "**due**" if fired else "waiting", "the next session pre-registers a variant; a rule change takes the gate")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
@@ -1273,6 +1285,66 @@ def bookies_tally(rows=None):
     return market_gap.warned(rows)["warn"] if rows else {}
 
 
+# 30 Nov 2026: the Card's price bands on the results ledger, a decisions-table
+# row. HQ's planner has flagged "Card legs priced 1.3-1.6 land below their
+# chance" on every build since 19 Nov, from the Card's own ~70 legs against
+# the bookmakers' chance. claude/card-mid-price-band-2026-11-19.md read the
+# band on the ledger by hand and set the revisit line: z -2 or under on 150+
+# legs. This reads it nightly on every settled leg the live rule admits
+# (sport on the Card, football from the core leagues and clear of Celtic's
+# Law, the model at CARD_FAIR_MIN and the sport's floor, the model at or
+# above the bookmakers' fair chance at the first real price, taken as
+# 1 / price / 1.05 as tools/market_gap.py does), landed against the model.
+# A tally, never a fit (Rule 1); a variant is pre-registered only when the
+# line is crossed. claude/card-price-band-row-2026-11-30.md
+PRICE_BANDS = ((1.15, 1.30), (1.30, 1.60), (1.60, 1.90))
+PRICE_BAND_WATCH = (1.30, 1.60)
+PRICE_BAND_FROM = "2026-10-29"     # the window the planner and the 19 Nov note read
+PRICE_BAND_AT, PRICE_BAND_Z = 150, -2.0
+LEDGER_MARGIN = 1.05               # tools/market_gap.py LEDGER_MARGIN
+
+
+def card_rule_leg(r, G=None):
+    """Whether a settled ledger row is a leg the live Card rule could take
+    (the conditions the ledger can see: the opposition price, the tested rate
+    and the Daily List's exclusions beyond Celtic's Law are not on a row)."""
+    if G is None:
+        sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        import groupings as G
+    o = (r.get("first") or {}).get("o")
+    conf = r.get("conf") or 0
+    if not o or o <= 1 or r.get("result") not in ("won", "lost"): return False
+    if not (G.CARD_ODDS[0] <= o <= G.CARD_ODDS[1]): return False
+    sp = r.get("sport")
+    if sp in G.CARD_SPORTS_OFF: return False
+    if sp == "football":
+        lg = G.core_league if G.CARD_CORE_ONLY else G.card_league
+        if not lg(r.get("comp")) or r.get("celtic"): return False
+    if conf < max(G.CARD_FAIR_MIN, G.CARD_SPORT_MIN.get(sp, 0)): return False
+    edge = G.CARD_MODEL_EDGE
+    return edge is None or conf >= (1 / o) / LEDGER_MARGIN + edge
+
+
+def price_band_tally(rows=None, since=PRICE_BAND_FROM, G=None):
+    """{"1.30-1.60": {n, landed, model, z, ret}, ...} over the Card-rule legs
+    on the results ledger from `since`, ret the flat return a unit at the
+    first price; {} when the ledger is missing."""
+    rows = _ledger_rows() if rows is None else rows
+    if not rows: return {}
+    acc = {f"{lo:.2f}-{hi:.2f}": [0, 0, 0.0, 0.0, 0.0] for lo, hi in PRICE_BANDS}
+    for r in rows:
+        if (r.get("date") or "") < since or not card_rule_leg(r, G): continue
+        o = r["first"]["o"]
+        for lo, hi in PRICE_BANDS:
+            if lo <= o < hi or (hi == PRICE_BANDS[-1][1] and o == hi):
+                t = acc[f"{lo:.2f}-{hi:.2f}"]
+                won = r["result"] == "won"
+                t[0] += 1; t[1] += won; t[2] += r["conf"]; t[3] += r["conf"] * (1 - r["conf"]); t[4] += (o - 1) if won else -1
+                break
+    return {k: {"n": n, "landed": w, "model": round(m, 2), "z": round((w - m) / v ** 0.5, 2) if v > 0 else None,
+                "ret": round(ret / n, 4) if n else None} for k, (n, w, m, v, ret) in acc.items()}
+
+
 def _ledger_rows(path="results-ledger.json.gz"):
     """The results ledger's rows (ledger.py), or [] when it is not on disk."""
     import gzip
@@ -1516,7 +1588,8 @@ def review_body():
     lines += live_days_section()
     lines += decisions_section(load("groupings-record.json"), rep, load("card-legs-history.json"), rep_close=rep_close,
                                withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
-                               bookies=bookies_tally(), leads=lead_time_tally())
+                               bookies=bookies_tally(), leads=lead_time_tally(),
+                               bands=price_band_tally())
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]
