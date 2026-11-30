@@ -468,6 +468,67 @@ def _tally(t):
     return f"{t.get('won', 0)} of {_settled(t)} won v {t.get('expected', 0):.2f} expected (z {z if z is not None else 'n/a'}), {_ret(t)}"
 
 
+# 30 Nov 2026: the publish lead time, read nightly. The 30 Nov review
+# (claude/card-review-2026-11-30.md, section 4) read settled Card groups by
+# how long before their first start the page first showed them and
+# pre-registered: when the 48h+ bucket reaches LEAD_REVIEW_AT settled groups
+# under the model's number, pre-register an "on its day" Card variant (the
+# Daily 2x and List card are already rebuilt until 07:00 UK on their day).
+# The pool replay builds each day from the first price, so it cannot read a
+# hold; the record and the archive's `first` stamp are the evidence. A tally
+# of the scoreboard, never a fit (Rule 1). claude/card-lead-time-row-2026-11-30.md
+LEAD_BUCKETS = ((12, "under 12h"), (24, "12-24h"), (48, "24-48h"), (None, "48h+"))
+LEAD_REVIEW_AT = 20
+
+
+def _instant_of(s):
+    s = str(s or "").replace("Z", "+00:00")
+    if len(s) == 22 and s[16] == "+": s = s[:16] + ":00" + s[16:]   # "12:00+00:00" with no seconds
+    try:
+        d = datetime.fromisoformat(s)
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def lead_time_tally(record=None, archive="groupings-archive"):
+    """Every Card group in the record (the filler left out), bucketed by its
+    lead: the first leg's start less the archive's `first` (the build that
+    first showed it), in the record's tally shape per bucket. A group with no
+    archive copy or no times is left out."""
+    record = load("groupings-record.json") if record is None else record
+    out = {name: {"groups": 0, "settled": 0, "won": 0, "expected": 0.0, "unitsStaked": 0, "unitsReturned": 0.0}
+           for _, name in LEAD_BUCKETS}
+    for d in record.get("days") or []:
+        cards = [g for g in d.get("groups") or [] if str(g.get("name", "")).startswith("Card ") and not g.get("wide")]
+        if not cards: continue
+        try:
+            with open(os.path.join(archive, f"{d.get('date')}.json")) as f:
+                arch = json.load(f).get("groups") or []
+        except (OSError, ValueError):
+            continue
+        # keyed by the picks too: before rule 8 a day held one Card 2x a window, all seq None
+        key = lambda x: (x.get("name"), x.get("seq"), frozenset(str(l.get("pick")) for l in x.get("legs") or []))
+        firsts = {key(a): a.get("first") for a in arch if not a.get("wide")}
+        for g in cards:
+            first = _instant_of(firsts.get(key(g)))
+            starts = [x for x in (_instant_of(l.get("when")) for l in g.get("legs") or []) if x]
+            if not first or not starts: continue
+            h = (min(starts) - first).total_seconds() / 3600
+            name = next(n for lim, n in LEAD_BUCKETS if lim is None or h < lim)
+            b = out[name]
+            b["groups"] += 1
+            if g.get("status") not in ("won", "lost"): continue
+            stake = g.get("stake") or 1
+            b["settled"] += 1
+            b["expected"] = round(b["expected"] + (g.get("p") or 0), 4)
+            b["unitsStaked"] += stake
+            if g["status"] == "won":
+                b["won"] += 1
+                b["unitsReturned"] = round(b["unitsReturned"] + (g.get("paid") or g.get("odds") or 0) * stake, 4)
+    return out
+
+
 def _pool(rep, v):
     r = ((rep or {}).get("variants") or {}).get(v)
     if not r: return f"`{v}` not in tonight's replay"
@@ -510,7 +571,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -688,6 +749,19 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row(label, f"beats live on the pool at {GATE_LEGS}+ {'filler ' if v != 'modelcard' else ''}legs, p(worse) {GATE_P:.2f} or under, "
             f"and {'not worse than' if v == 'modelcard' else 'ahead of'} the Card on both football-data seasons",
             now + fd_txt, "**due**" if pool and fd_ok else "waiting", who)
+    # 14. An on-its-day Card (30 Nov 2026, claude/card-review-2026-11-30.md
+    # section 4): groups published 48h+ before their first start, read from
+    # lead_time_tally. Pre-registering a variant is the next session's; a
+    # rule change is Douglas's.
+    if leads:
+        far = leads.get("48h+") or {}
+        n, won, exp = _settled(far), far.get("won", 0), far.get("expected", 0) or 0
+        st = ("**due**" if won < exp else "reviewed, no change") if n >= LEAD_REVIEW_AT else "waiting"
+        now = "; ".join(f"{k} {b.get('won', 0)} of {_settled(b)} won v {b.get('expected', 0) or 0:.2f} expected, {_ret(b)}"
+                        for k, b in leads.items() if _settled(b))
+        row("An on-its-day Card (publish lead time)",
+            f"{LEAD_REVIEW_AT} settled groups first shown 48h+ before their first start, under the model's number",
+            now or "none settled", st, "the next session pre-registers the variant; a rule change is Douglas's")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
@@ -1442,7 +1516,7 @@ def review_body():
     lines += live_days_section()
     lines += decisions_section(load("groupings-record.json"), rep, load("card-legs-history.json"), rep_close=rep_close,
                                withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
-                               bookies=bookies_tally())
+                               bookies=bookies_tally(), leads=lead_time_tally())
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]
