@@ -136,17 +136,17 @@ it into a model.
 ## Upset watch
 
 Picks the model rates above the bookmakers land at the bookmakers' rate, in
-every sport (ledger, 60%+ picks with a first real price, college basketball
+every sport (`tools/market_gap.py` on the ledger, 60%+ picks with a first
+real price, the bookmakers' chance as 1 / price / 1.05, college basketball
 left out because its November fault dominated it):
 
-| model against bookmakers | picks | landed | model | bookmakers |
+| model above bookmakers | picks | landed | model | bookmakers |
 |---|---|---|---|---|
-| 10+ under | 164 | 78.7% | 66.1% | 80.7% |
-| 5 to 10 under | 240 | 80.4% | 69.0% | 76.3% |
-| within 5 | 790 | 73.3% | 71.5% | 71.3% |
-| 5 to 10 over | 279 | 62.4% | 70.8% | 63.7% |
-| 10 to 15 over | 112 | 61.6% | 69.4% | 57.2% |
-| 15+ over | 82 | 61.0% | 69.0% | 47.3% |
+| under | 731 | 75.6% | 68.9% | 75.7% |
+| 0-5 | 399 | 75.9% | 72.5% | 70.0% |
+| 5-10 | 264 | 61.4% | 70.9% | 63.9% |
+| 10-15 | 102 | 59.8% | 69.3% | 57.0% |
+| 15+ | 72 | 61.1% | 68.5% | 46.6% |
 
 That is the one upset signal the record supports. Table position and form,
 team news, hot form and the mismatch rule were each tested and add nothing

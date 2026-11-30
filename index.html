@@ -2552,7 +2552,7 @@ const BANDS = [
    Display only: nothing is re-ranked or regraded. */
 const FILT_KEY = "almanacFilters";
 const SHOW_LABEL = {all: "Every pick", list: "Daily List", reserve: "Reserve", other: "Board only",
-  hill: "At William Hill", edge: "Edge", open: "Still to start", read: "Confident only", prime: "Prime"};
+  hill: "At William Hill", edge: "Edge", open: "Still to start", read: "Confident only", prime: "Prime", upset: "Upset watch"};
 const ORDER_LABEL = {strength: "Strongest", time: "Kick-off time", upset: "Upsets", goals: "Goals", sport: "Sport", tag: "List first"};
 const own = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
 function fClean(v){
@@ -2604,7 +2604,7 @@ let BETS_SPORTS = fSportLoad("betsSport"), SCALE_SPORTS = fSportLoad("scaleSport
    page's own set; `unset` / `clear` reset the page's own filters (football's
    competitions). Functions are read late, so later declarations are fine. */
 const FVIEWS = {
-  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime"], order: ["strength", "time"],
+  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset"], order: ["strength", "time"],
          sport: {get: () => LIST_SPORTS, set: v => { LIST_SPORTS = v; listSportSave(); }}, redraw: () => renderList()},
   starred: {show: ["all", "list", "reserve", "other", "edge", "open"], order: ["strength", "time", "sport", "tag"],
             sport: {get: () => STAR.sports, set: v => { STAR.sports = v; saveStarView(); }}, redraw: () => renderStarred()},
@@ -4302,6 +4302,37 @@ function primeOk(it){
   const px = primePrice(it);
   return !!px && px >= PRIME.lo && px <= PRIME.hi;
 }
+/* 30 Nov 2026 (Douglas: "better at predicting winners and also highlights
+   potential upsets"): Upset watch, a second on/off button beside Prime in the
+   Daily List's Sport row. It keeps the picks, list and reserve, that the
+   bookmakers rate UPSET.gap (5 points) or more under the model: the one upset
+   signal the record supports. On the results ledger (3 Oct to 29 Nov, every
+   sport, first price, tools/market_gap.py) picks at 70%+ with that gap landed
+   63.5% of 381 against the model's 79.0%; the other 751 landed 85.6%. Half of
+   those 381 are college basketball in its November fault: with it left out,
+   73.0% of 189 against the model's 77.8%, the other 474 at 83.3%. Table
+   and form, team news and hot form were each tested and add nothing
+   (claude/bookies-mark-2026-11-20.md). Under the filter every row carries its
+   Bookies chip (bookGapChip reads the 5-point line while it is on; the
+   Bookies mark itself and the star stay at BOOK_GAP, 10). A past day's pick
+   reads its ledger price (px) at the usual margin, as the tool does. Display
+   only: no bookmaker number reaches a model and nothing is re-ranked.
+   claude/upset-watch-2026-11-30.md. */
+const UPSET = {gap: 0.05, margin: 1.05};
+function upsetOn(){   // the filter is on, on the page it belongs to
+  try { return fShow("list") === "upset" && navView() === "list"; } catch(e){ return false; }
+}
+function upsetFair(g, sport){   // the bookmakers' chance for the pick: {fair, pick, by} or null
+  if(!g) return null;
+  // a past day's pick: the ledger's price first (the page's price for that pair may be a later meeting's)
+  if(g.past && g.px > 1 && g.pick) return {fair: Math.min(0.985, 1 / g.px / UPSET.margin), pick: g.pick, by: "its price before the start"};
+  return bookFair(g, sport);
+}
+function upsetOk(it){
+  if(!it || !it.g) return false;
+  const conf = it.g.confidence || 0, b = conf ? upsetFair(it.past ? {...it.g, past: true} : it.g, itemSport(it)) : null;
+  return !!b && conf - b.fair >= UPSET.gap;
+}
 function listShown(g){   // a sport game flagged for the list: shown there, or left on its tab
   // 23 Nov 2026 (Douglas: "remove leave out from daily list"): a college pick
   // tiered Leave out (away, or favoured by under 6 on the line; 52% v 78%
@@ -4530,7 +4561,7 @@ setInterval(() => { if(document.visibilityState === "visible") glanceRefresh(); 
    reserve; the day's tally is in its head. */
 function pastAsPin(g, date){
   const st = g.status, r = g.result || (["won", "lost", "void"].includes(st) ? {ok: st === "won", void: st === "void"} : null);
-  return {...g, result: r, side: g.side || (g.pick === g.home ? "h" : g.pick === g.away ? "a" : ""), list: true, day: date};
+  return {...g, result: r, side: g.side || (g.pick === g.home ? "h" : g.pick === g.away ? "a" : ""), list: true, day: date, past: true};
 }
 function listPastDay(host, date, items, byTime){
   const xs = items.slice();
@@ -4584,6 +4615,7 @@ function renderList(){
       <details class="how"><summary>How the list works</summary>
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 10+ points lower. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
+        <p><b>Upset watch</b>, beside it, keeps the picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. On the record those are the favourites most often beaten: at 70%+ they landed 64% where the rest landed 86% (73% against 83% with college basketball left out). It shows the gap; it does not change the model's number.</p>
         <p>Each row shows its own tested rate, for picks at its own level only: <b>"86% landed"</b> means calls at that level came off 86% of the time on games the model never saw.</p>
         ${coverageLine()}
         <p>A pick qualifies only if calls at its level landed at least 80% of the time in testing, on
@@ -4623,10 +4655,11 @@ function renderList(){
   const spKeys = Object.keys(spCount).sort((a, b) => spCount[b] - spCount[a] || sportLabel(a).localeCompare(sportLabel(b)));
   const sportOk = it => !LIST_SPORTS.length || LIST_SPORTS.includes(itemSport(it));
   const primeOn = fShow("list") === "prime";   // 28 Nov 2026: Prime, the Show option (primeOk)
-  const keepIt = it => sportOk(it) && inBand("list", it.g.confidence) && (!primeOn || primeOk(it));
+  const upsetShow = fShow("list") === "upset";   // 30 Nov 2026: Upset watch (upsetOk)
+  const keepIt = it => sportOk(it) && inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it));
   GL_KEEP = keepIt;   // the glance plots the same picks the list shows
   // 70%+ keeps every list pick (the bar is 75%+), so it leaves Groups A and B labelled
-  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn;
+  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow;
   // 23 Nov 2026: the filter bar (drawn below the day strip); counted on every list and reserve pick shown
   // in the window, the count after every filter.
   const allPicks = [...Object.values(byDay), ...Object.values(resDay).map(xs => xs.filter(resShown))].flat();
@@ -4654,10 +4687,13 @@ function renderList(){
     // counted on the days still to come, whatever the other filters: what Prime holds this week
     showIn: "sport",
     show: [{k: "all"}, {k: "prime", keep: true, n: Object.values(byDay).flat().filter(primeOk).length,
-            title: `Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out`}],
+            title: `Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out`},
+           {k: "upset", keep: true, n: every.filter(upsetOk).length,
+            title: `Picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model: where an upset is likelier than the model's number says`}],
     order: [{k: "strength"}, {k: "time"}],
     count: {shown: scope.filter(pastKeep).length, total: scope.length, noun: one ? "picks on this day" : "picks"},
-    note: primeOn ? `<b>Prime</b>: Daily List picks at ${PRIME.conf}%+, priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out. On the record to 27 Nov they landed 53 of 61. A read of past results, not a tested rule: expect about one in eight to miss.` : "",
+    note: primeOn ? `<b>Prime</b>: Daily List picks at ${PRIME.conf}%+, priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out. On the record to 27 Nov they landed 53 of 61. A read of past results, not a tested rule: expect about one in eight to miss.`
+      : upsetShow ? `<b>Upset watch</b>: picks, list and reserve, that the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. Since 3 Oct such picks at 70%+ landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% (189) against 83%. The model's number is unchanged.` : "",
   });
   // Confidence first, tested rate second (28 Oct 2026; was the reverse, which
   // ranked band tables from different families against each other). Same key
@@ -4680,7 +4716,7 @@ function renderList(){
     const allExtra = resAll.filter(resShown);
     if(filtered && !allItems.length && !allExtra.length) return;
     // Prime leaves the college sports out, so their left-off line would only be noise under it
-    const offHill = !primeOn && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
+    const offHill = !primeOn && !upsetShow && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
     const sec = document.createElement("section");
     sec.className = "day";
     sec.id = "lday-" + date;
@@ -5402,10 +5438,20 @@ function bookFair(g, sport){
   const f = mlFair(g.line, side);
   return f == null ? null : {fair: f, pick, by: g.line.by ? `${g.line.by} via ESPN` : "ESPN's line"};
 }
-function bookGapChip(g, sport){
+function bookGap(g, sport){   // the model's lead over the bookmakers for the row's pick, or null
+  const conf = g && g.confidence, b = conf ? (upsetOn() ? upsetFair(g, sport) : bookFair(g, sport)) : null;
+  return b ? {...b, conf, gap: conf - b.fair} : null;
+}
+function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter: the star's rule reads this
   const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
-  if(!b || !(conf - b.fair >= BOOK_GAP)) return "";
+  return !!b && conf - b.fair >= BOOK_GAP;
+}
+function bookGapChip(g, sport){
+  const b = bookGap(g, sport), conf = b && b.conf;
+  if(!b || !(b.gap >= (upsetOn() ? UPSET.gap : BOOK_GAP))) return "";
   const m = Math.round(conf * 100), f = Math.round(b.fair * 100);
+  // 30 Nov 2026: under Upset watch the chip also shows from 5 points, with that line's own record
+  if(b.gap < BOOK_GAP) return `<span class="flagged wary gap" title="The bookmakers (${ogEsc(b.by)}) give ${ogEsc(b.pick)} ${f}%, ${m - f} points under the model's ${m}%. Since 3 Oct, picks at 70%+ that the bookmakers rated 5+ points under the model landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% against 83%. Display only: the model's number is unchanged.">Bookies ${f}</span>`;
   return `<span class="flagged wary gap" title="The bookmakers (${ogEsc(b.by)}) give ${ogEsc(b.pick)} ${f}%, ${m - f} points under the model's ${m}%. Since 3 Oct, picks the model rated 10+ points above the bookmakers landed 51% (193 picks), near the bookmakers' 53%, not the model's 71%. Display only: the model's number is unchanged.">Bookies ${f}</span>`;
 }
 /* 23 Nov 2026 (Douglas, after the weekend's nine lost slips: "add a ⭐ next
@@ -5452,7 +5498,7 @@ function likelyWinner(g, sport){
     if(px && px >= WIN_FB_MAX) return false;
   }
   if(tennisWary(g) || sideWary(g) || trailWary(g)) return false;
-  if(bookGapChip(g, sport)) return false;
+  if(bookMarked(g, sport)) return false;
   const ct = collegeTier(g); if(ct === "caution" || ct === "leave") return false;   // 23 Nov 2026
   const home = g.home && g.home.name || g.home, away = g.away && g.away.name || g.away;
   const c = cxFor(sport, home, away);
