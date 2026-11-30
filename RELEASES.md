@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-11-30-serie-d-c: Serie D Girone C, gap located, test still blocked (tag pending)
+
+**What changed:** a dated note only. Nothing on the page or in the model.
+
+**Evidence:** 81 graded games: model gives home/draw/away 42/30/28%, actual 33/32/35%. The model backs home 63 times and 20 won. The shortfall is home advantage, not draws. No af.428 history or API key in the run, so no paired fit/check (same blocker as 13 Nov).
+
+**Files:** `claude/serie-d-girone-c-2026-11-30.md`, `RELEASES.md`.
+
+**Not changed:** no home advantage entry, calibration or constants (Rules 1, 3, 5).
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-11-30-comp3-row: `comp3` as a row of the Card review's decisions table
 
 **Tag:** pending (cloud session; `release-tags.yml` tags it on merge)
