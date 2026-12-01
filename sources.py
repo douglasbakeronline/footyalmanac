@@ -866,10 +866,21 @@ def af_status_from(doc):
             "used": req.get("current") if isinstance(req.get("current"), int) else None}
 
 
-def af_plan_warnings(st, today):
+AF_PRO_USE_DAY = 800       # about what the builds spend a day on the Pro plan
+
+
+def af_plan_warnings(st, today, why=None):
     """Plain sentences for a lapsed, inactive or ending plan; [] when all is
-    well or nothing is known. `today` is a date."""
+    well or nothing is known. `today` is a date. `why` is af_status_why's line
+    when /status gave no plan: it is refused for the day's request limit too
+    (the first CI read, 1 Dec 2026), and the builds spend about
+    AF_PRO_USE_DAY of the Pro plan's 7,500, so that refusal is the lapse."""
     if not st:
+        if why and why.startswith("requests:") and "request limit" in why:
+            return [f"API-Football refused even /status for the day's request limit, which the builds "
+                    f"(about {AF_PRO_USE_DAY} calls a day) never reach on the Pro plan: the plan has most likely "
+                    "lapsed; football prices, kick-off times and Czech results run on the last copy until it is "
+                    "renewed at dashboard.api-football.com"]
         return []
     out = []
     if st.get("active") is False:

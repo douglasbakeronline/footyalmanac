@@ -3,6 +3,16 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-af-limit-lapse: a /status refusal for the day's limit warned as the lapse (tag pending)
+
+**For a reader:** while the paid feed is lapsed, the coverage line and the briefing pushes say "the plan has most likely lapsed" on every build, not only the first of the day.
+
+**Evidence:** the build after #620: `/status` itself refused with "You have reached the request limit for the day ... upgrade your plan". The builds spend about 800 calls a day of the Pro plan's 7,500, so that refusal means the plan has dropped. `claude/af-plan-lapse-2026-12-01.md`.
+
+**Files:** `sources.py` (`af_plan_warnings(why=)`, `AF_PRO_USE_DAY`), `build.py`, `tests/test_af_plan.py`, `claude/af-plan-lapse-2026-12-01.md`.
+
+**Not changed:** anything else. **Roll back:** `git revert` the merge.
+
 ## 2026-12-01-af-status-why: the build says what API-Football's /status answered when it gives no plan (tag pending)
 
 **For a reader:** nothing changes. The first build after `2026-12-01-af-plan` printed no plan line; the build log now prints `/status`'s own errors (or its shape) when it gives no subscription, so the lapse's cause is on the record.
