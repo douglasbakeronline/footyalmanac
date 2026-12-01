@@ -1,0 +1,234 @@
+"""A second source for the graded US sports and rugby results (1 Dec 2026, #472).
+
+Issue #472 asks for every graded result to be checked against an independent
+source. Football has one since 25 Nov 2026 (periods.py against API-Football's
+day files). The note then said the US sports and rugby had none the runners
+could reach, but the build already calls one: API-Sports (the same key as
+API-Football, groupings.price_api_sports) lists every game of a date with its
+final score, for basketball, American football, baseball and rugby.
+
+This reads that list for the graded games of the Elo sports the Card can take
+(SPORTS: the NBA, the WNBA, the NFL, MLB and rugby; the college sports are left
+out, AS_SKIP, their names are too loose to match safely), matches each graded
+game by both names (groupings.same) and the start (within 3 hours), and keeps:
+
+    periods/sports-check.json
+      {"agree": {espn id: date}, "missed": {espn id: tries},
+       "disagree": {espn id: {sport, date, when, home, away, graded, as,
+                              asHome, asAway, asId, sim}}}
+
+A disagreement stays while sports-graded.json grades the game as it did, and
+is dropped on a regrade. tools/card_integrity.py raises `result-disagrees` for
+a settled leg of a staked slip found here, as it does for football. Nothing is
+regraded from it: a person or a session reads it.
+
+Calls: one /games?date= per product per date that has graded games not yet
+checked, only for yesterday and today (UTC; the free plan serves yesterday to
+tomorrow), paced and counted in the same day ledger as the prices
+(groupings.AS_DAY, apisports-ledger.json). None on a push build (AF_FRUGAL) or
+without API_FOOTBALL_KEY. A date's list is cached for CACHE_TTL.
+
+Standard library only. Run from periods.py's main, allowed to fail.
+"""
+import json
+import os
+import sys
+import time
+from datetime import date, datetime, timedelta, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import groupings as G  # noqa: E402
+
+SPORTS = ("nba", "wnba", "nfl", "mlb", "rugby")
+STATE = "sports-check.json"
+FINISHED = {"FT", "AOT", "AET", "AP", "POST", "AW", "Final"}
+MAX_TRIES = 2          # runs a game is looked for and not matched before it is left alone
+CACHE_TTL = 2 * 3600
+NEAR_H = 3             # hours between the graded start and API-Sports' start
+KEEP_DAYS = 60         # agreeing games remembered this long
+LOG_NAMES = 5
+
+
+def _load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def _write(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(obj, f, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
+    os.replace(path + ".tmp", path)
+
+
+def _total(v):
+    if isinstance(v, dict):
+        v = v.get("total")
+    return v if isinstance(v, int) else None
+
+
+def game_of(g):
+    """One API-Sports game, either shape (American football nests id, date and
+    status under "game"): (id, start, status, home, away, home total, away total)."""
+    inner = g.get("game") if isinstance(g.get("game"), dict) else g
+    tm = g.get("teams") or {}
+    h, a = (tm.get("home") or {}).get("name", ""), (tm.get("away") or {}).get("name", "")
+    d = inner.get("date")
+    t = None
+    if isinstance(d, str):
+        t = G.parse(d)
+    elif isinstance(d, dict) and d.get("timestamp"):
+        t = datetime.fromtimestamp(d["timestamp"], timezone.utc)
+    if t is None and inner.get("timestamp"):
+        t = datetime.fromtimestamp(inner["timestamp"], timezone.utc)
+    st = (inner.get("status") or {}).get("short") or ""
+    sc = g.get("scores") or {}
+    return inner.get("id"), t, st, h, a, _total(sc.get("home")), _total(sc.get("away"))
+
+
+def match(row, games):
+    """The listed game for one graded row, home and away as the row has them,
+    else None. Returns (id, status, home name, away name, [home, away])."""
+    t = G.parse(row.get("when"))
+    for g in games:
+        gid, gt, st, h, a, sh, sa = game_of(g)
+        if t and gt and abs((t - gt).total_seconds()) > NEAR_H * 3600:
+            continue
+        if G.same(h, row["home"]) and G.same(a, row["away"]):
+            return gid, st, h, a, [sh, sa]
+        if G.same(a, row["home"]) and G.same(h, row["away"]):      # a neutral ground listed the other way
+            return gid, st, a, h, [sa, sh]
+    return None
+
+
+def _sim(a, b):
+    from difflib import SequenceMatcher
+    return round(SequenceMatcher(None, G.norm(a), G.norm(b)).ratio(), 2)
+
+
+def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
+    """Check what is new; returns (wanted, agreed, disagreed)."""
+    log = log if log is not None else []
+    now = now or datetime.now(timezone.utc)
+    rows = [r for r in (_load(os.path.join(here, "sports-graded.json"), {}) or {}).get("graded") or []
+            if r.get("sport") in SPORTS and isinstance(r.get("score"), list) and len(r["score"]) == 2 and r.get("id")]
+    path = os.path.join(here, "periods", STATE)
+    st = _load(path, {}) or {}
+    agree, missed, dis = st.get("agree") or {}, st.get("missed") or {}, st.get("disagree") or {}
+    by_id = {str(r["id"]): r for r in rows}
+    # a regrade drops the disagreement; the game is out of the window by then, so it is not looked for again
+    dis = {k: v for k, v in dis.items() if k in by_id and list(by_id[k]["score"]) == v.get("graded")}
+    cut = (now.date() - timedelta(days=KEEP_DAYS)).isoformat()
+    agree = {k: v for k, v in agree.items() if v >= cut}
+    days = {(now.date() - timedelta(days=1)).isoformat(), now.date().isoformat()}
+    want = [r for r in rows if str(r["when"])[:10] in days and str(r["id"]) not in agree
+            and str(r["id"]) not in dis and missed.get(str(r["id"]), 0) < MAX_TRIES]
+    key = os.environ.get("API_FOOTBALL_KEY")
+    frugal = bool(os.environ.get("AF_FRUGAL"))
+    if not want:
+        _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+        return 0, 0, 0
+    if fetch is None and (not key or frugal):
+        log.append(f"sports check: {len(want)} graded game(s) to check, " + ("no key" if not key else "push build, no calls"))
+        _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+        return len(want), 0, 0
+    stub = fetch is not None
+    fetch = fetch or (lambda url: G.get(url, {"x-apisports-key": key}))
+    if cache_dir is None:
+        import sources as S
+        cache_dir = S.AF_CACHE_DIR
+    os.makedirs(cache_dir, exist_ok=True)
+    led_path = os.path.join(cache_dir, "apisports-ledger.json")
+    uk_day = now.astimezone(G.ZoneInfo("Europe/London")).date().isoformat()
+    led = _load(led_path, {}) or {}
+    if led.get("day") != uk_day:
+        led = {"day": uk_day, "used": {}}
+    lists, calls, last = {}, 0, {}
+
+    def games(host, d):
+        nonlocal calls
+        if (host, d) in lists:
+            return lists[(host, d)]
+        cpath = os.path.join(cache_dir, f"apisports2-{host.split('.')[1]}-results-{d}.json")
+        out = None
+        try:
+            if time.time() - os.path.getmtime(cpath) < CACHE_TTL:
+                out = json.load(open(cpath))
+        except (OSError, ValueError):
+            pass
+        if out is None and led["used"].get(host, 0) < G.AS_DAY:
+            wait = G.AS_GAP - (time.time() - last.get(host, 0))
+            if wait > 0 and not stub:
+                time.sleep(wait)
+            try:
+                resp = fetch(f"https://{host}/games?date={d}")
+                last[host] = time.time()
+                led["used"][host] = led["used"].get(host, 0) + 1; calls += 1
+                errs = resp.get("errors") if isinstance(resp, dict) else None
+                out = (resp.get("response") or []) if isinstance(resp, dict) else []
+                if errs:
+                    log.append(f"sports check: {host.split('.')[1]} {d}: {list(errs)[:2] if isinstance(errs, dict) else errs}")
+                else:
+                    with open(cpath, "w") as f:
+                        json.dump(out, f)
+            except Exception as e:
+                log.append(f"sports check: {host.split('.')[1]} {d}: {type(e).__name__}")
+                out = None
+        lists[(host, d)] = out
+        return out
+
+    ok = bad = 0
+    named = []
+    for r in sorted(want, key=lambda r: r["when"]):
+        rid = str(r["id"])
+        gl = games(G.AS_HOST[r["sport"]], str(r["when"])[:10])
+        if gl is None:
+            continue                       # no list this run: not counted as a try
+        m = match(r, gl)
+        if not m or m[1] not in FINISHED or None in m[4]:
+            missed[rid] = missed.get(rid, 0) + 1
+            continue
+        missed.pop(rid, None)
+        gid, _, h, a, score = m
+        if score == list(r["score"]):
+            agree[rid] = str(r["when"])[:10]; ok += 1
+        else:
+            dis[rid] = {"sport": r["sport"], "date": str(r["when"])[:10], "when": r["when"], "home": r["home"],
+                        "away": r["away"], "graded": list(r["score"]), "as": score, "asHome": h, "asAway": a,
+                        "asId": gid, "sim": [_sim(h, r["home"]), _sim(a, r["away"])]}
+            bad += 1; named.append(rid)
+    if calls:
+        _write(led_path, led)
+    _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+    log.append(f"sports check: {len(want)} graded game(s) looked for, {ok} agree, {bad} scored another way"
+               f" by API-Sports, {calls} call(s)")
+    for rid in named[:LOG_NAMES]:
+        e = dis[rid]
+        log.append(f"  {e['home']} v {e['away']} {e['date']} graded {e['graded'][0]}-{e['graded'][1]}, "
+                   f"API-Sports {e['as'][0]}-{e['as'][1]} ({e['asHome']} v {e['asAway']})")
+    return len(want), ok, bad
+
+
+def disagreements(here=HERE):
+    """{(date, home, away): entry} for the integrity check, under the game's UTC
+    date and its UK date (a leg's archived date is the UK day)."""
+    out = {}
+    for e in ((_load(os.path.join(here, "periods", STATE), {}) or {}).get("disagree") or {}).values():
+        t = G.parse(e.get("when"))
+        dates = {e.get("date")}
+        if t:
+            dates.add(t.astimezone(G.ZoneInfo("Europe/London")).date().isoformat())
+        for d in dates:
+            out[(d, e.get("home"), e.get("away"))] = dict(e, src="API-Sports")
+    return out
+
+
+if __name__ == "__main__":
+    lines = []
+    build(log=lines)
+    for line in lines:
+        print(line, file=sys.stderr)
