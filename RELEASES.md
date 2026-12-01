@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-01-odds-api-country: the football price fallback reaches the 70 core leagues with no key (tag pending)
+
+**For a reader:** while API-Football is lapsed, a Card-grade pick in a core league The Odds API was never mapped for (Bolivia, Paraguay, the National League, Czechia and 66 more) can still be priced from UK bookmakers when The Odds API lists that league, so it is not kept off the Card for want of a price.
+
+**Evidence:** the 16:48 UTC build named Always Ready v Blooming (Bolivia, 65%, 26h out) as the one Card-reachable leg nothing priced; 70 of 109 core leagues had no key. Which ones The Odds API carries is not on file, so the build now tries keys named for the league's country and logs every unmapped soccer key it sees. `claude/odds-api-country-keys-2026-12-01.md`.
+
+**Files:** `groupings.py` (`ODDS_COUNTRY_SLUG`, `ODDS_KEY_SKIP`, `_country_keys`, `_odds_keys`, `soccerKeys` / `countryKeys` in `oddsApiFootball`, the "Odds API football:" log line), `tests/test_odds_api_football.py`, `claude/odds-api-country-keys-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the Daily List, the record, the 39 mapped leagues. One credit a key inside the existing caps.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-odds-api-untimed: untimed football legs take The Odds API's kick-off (tag pending)
 
 **For a reader:** nothing changes while API-Football answers. If its lapse runs past about 7 Dec, La Liga, Süper Lig and Brazilian Serie A picks the Card could take still get a kick-off time (and a price where none exists) from The Odds API, so they are not kept off the Card for want of a start time.

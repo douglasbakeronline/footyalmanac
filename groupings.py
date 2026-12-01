@@ -964,6 +964,45 @@ def _odds_get(url):
         return json.loads(r.read()), (int(float(left)) if left not in (None, "") else None)
 
 
+# 1 Dec 2026 (night): 70 of the 109 core leagues have no ODDS_API_FOOTBALL key,
+# so while API-Football is lapsed their Card legs stay bare (the 16:48 build:
+# Always Ready v Blooming, Bolivia, 65%, 26h out). Which of them The Odds API
+# carries is not on file, so an unmapped league tries the active soccer keys
+# that start with its country's slug and that no league here maps to: never
+# a cup, an outright or (for a men's league) a women's key. One credit a key,
+# inside the same caps; the event is still matched on both names and the
+# kick-off, so a key for another division of the country prices nothing.
+# The build log names every unmapped key (soccerKeys) so a session can map
+# the ones that price.
+ODDS_COUNTRY_SLUG = {"Czechia": ("czech",), "USA": ("usa",), "UAE": ("uae",),
+                     "Bosnia": ("bosnia",), "Faroe Islands": ("faroe",),
+                     "North Macedonia": ("north_macedonia", "macedonia")}
+ODDS_KEY_SKIP = ("cup", "copa", "pokal", "coupe", "coppa", "taca", "beker", "winner", "playoff", "friendl", "super_cup")
+
+
+def _country_keys(l, active):
+    code = str(l.get("code") or "")
+    if code in ODDS_API_FOOTBALL or not core_league(code): return []
+    country = l.get("country")
+    if not country:
+        try:
+            import engine as E
+            country = (E.LEAGUES.get(code) or {}).get("country")
+        except Exception:
+            country = None
+    if not country: return []
+    slugs = ODDS_COUNTRY_SLUG.get(country) or (re.sub(r"[^a-z0-9]+", "_", country.lower()).strip("_"),)
+    women = code.split(".")[-1].startswith("w")
+    mapped = set(ODDS_API_FOOTBALL.values())
+    out = []
+    for sp in active:
+        k = str(sp.get("key", ""))
+        if k in mapped or sp.get("has_outrights") or any(w in k for w in ODDS_KEY_SKIP): continue
+        if ("women" in k) != women: continue
+        if any(k.startswith(f"soccer_{sl}_") for sl in slugs): out.append(k)
+    return out
+
+
 def _odds_keys(l, active):
     """The Odds API sport keys that could price leg l, from the free /sports list."""
     out = []
@@ -983,6 +1022,9 @@ def _odds_keys(l, active):
             if k == LIST_BOOK_KEYS[l["sport"]]: out.append(k)
         elif l["sport"] == "football":
             if k == ODDS_API_FOOTBALL.get(l.get("code")): out.append(k)
+    # 1 Dec 2026 (night): a core league with no key of its own tries any
+    # unmapped soccer key named for its country (_country_keys)
+    if l["sport"] == "football" and not out: out = _country_keys(l, active)
     # 21 Oct 2026: five URC and Top 14 legs (81-91%) went unpriced because no
     # key's title named their competition. When none does, try every active
     # union key: the event is still matched on both team names and kick-off,
@@ -1070,6 +1112,11 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
     # free /sports list is logged so --probe shows what the API carries and what matched nothing.
     rep["tennisKeys"] = sorted(f"{s.get('key')} | {s.get('title')}" for s in active if str(s.get("key", "")).startswith("tennis"))
     rep["rugbyKeys"] = sorted(f"{s.get('key')} | {s.get('title')}" for s in active if str(s.get("key", "")).startswith("rugby"))
+    if football:
+        mapped = set(ODDS_API_FOOTBALL.values())
+        rep["soccerKeys"] = sorted(str(sp.get("key")) for sp in active if str(sp.get("key", "")).startswith("soccer_")
+                                   and sp.get("key") not in mapped and not sp.get("has_outrights"))
+        rep["countryKeys"] = sorted({f"{l.get('code')} {k}" for l in want for k in _country_keys(l, active)})
     rep["noKey"] = sorted({f"{l.get('tour')} {l.get('tournament')}" for l in want
                            if l["sport"] == "tennis" and not _odds_keys(l, active)} |
                           {f"rugby {l.get('comp')}" for l in want if l["sport"] == "rugby" and not _odds_keys(l, active)} |
@@ -4114,6 +4161,12 @@ def main():
         return f"{name}: {r}" if r else None
     srcs = [x for x in (_src(n) for n in ("football", "espn", "espn_soccer", "apiSports", "pinnwire", "oddsApi", "sgo", "betfair", "matchbook", "oddsApiFootball", "oddsApiList")) if x]
     print("  prices: " + " | ".join(srcs), file=sys.stderr)
+    # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
+    # here maps to, and those the country fallback tried (_country_keys)
+    oaf = report.get("oddsApiFootball")
+    if isinstance(oaf, dict) and (oaf.get("soccerKeys") or oaf.get("countryKeys")):
+        print(f"  Odds API football: tried by country {', '.join(oaf.get('countryKeys') or []) or 'none'}; "
+              f"unmapped soccer keys {', '.join(oaf.get('soccerKeys') or []) or 'none'}"[:2000], file=sys.stderr)
     # 14 Nov 2026: why football legs stayed unpriced, and where, so a session
     # can tell a name API-Football spells another way (noFixture) from a game
     # it lists with no odds (noOdds) without the published JSON
