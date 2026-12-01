@@ -90,6 +90,21 @@ class PricedBlock(unittest.TestCase):
         row = self.read()["legs"][0]
         self.assertEqual(row["when"], first_when); self.assertEqual(row["whenLast"], f"{DAY}T19:45:00Z")
 
+    def test_last_read_time_kept(self):
+        # 1 Dec 2026: lastAt is the build's stamp; lastPricedAt is when the
+        # price itself was read, so a copy carried through a feed lapse is
+        # told from a fresh late read (claude/carried-prices-2026-12-01.md)
+        real = fb("Leeds v Fulham", "Leeds", "Leeds", "Fulham", 1.60, 0.56)
+        G.archive_pool([real], T0, [DAY])
+        carried = dict(real, odds=1.60)
+        G.archive_pool([carried], T0 + timedelta(days=1), [DAY])
+        row = self.read()["legs"][0]
+        self.assertEqual(row["lastAt"], G.iso(T0 + timedelta(days=1)))
+        self.assertEqual(row["lastPricedAt"], G.iso(T0))
+        fresh = dict(real, odds=1.70, pricedAt=G.iso(T0 + timedelta(days=2)))
+        G.archive_pool([fresh], T0 + timedelta(days=2), [DAY])
+        self.assertEqual(self.read()["legs"][0]["lastPricedAt"], G.iso(T0 + timedelta(days=2)))
+
     def test_pool_keys_carry_id_and_flags(self):
         for k in ("id", "listOff", "timeEst"): self.assertIn(k, G.POOL_KEYS)
         t = {"sport": "tennis", "event": "A v B", "pick": "B", "when": f"{DAY}T12:00:00Z", "date": DAY, "odds": 1.3, "est": False,

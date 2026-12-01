@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-carried-prices: carried price copies told from late prices (tag pending)
+
+**For a reader:** nothing changes today. The Bets tab's "Place once" habit and the nightly review's price-timing read no longer count a football price carried through a feed lapse as a late price.
+
+**Evidence:** API-Football lapsed on 30 Nov at about 19:55 UTC and every build since re-used its last copies, stamped with the build's time. 30 of the 62 football pool legs re-priced after the lapse carry their first price unchanged. `claude/carried-prices-2026-12-01.md`.
+
+**Files:** `groupings.py` (`lastPricedAt` in `archive_pool` and `update_closing`), `tools/price_timing.py` (`first_read_at`, `last_read_at`, `is_carried`, `legs(carried=)`, `carried` in the report), `tools/card_review_post.py`, `ledger.py`, `tests/test_price_timing.py`, `tests/test_card_pool_replay.py`, `tests/test_card_review_post.py`, `claude/carried-prices-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** the Card's rules (CARD_RULE 14), the model, the record. Rows before 1 Dec have no last read time and are read as before.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-af-limit-lapse: a /status refusal for the day's limit warned as the lapse (tag pending)
 
 **For a reader:** while the paid feed is lapsed, the coverage line and the briefing pushes say "the plan has most likely lapsed" on every build, not only the first of the day.

@@ -77,7 +77,7 @@ class Gate(unittest.TestCase):
 class PriceTimingLines(unittest.TestCase):
     def test_settled_and_not_started(self):
         # 10 Nov 2026 (#156): the singles return first v last, the day-resampled p, unstarted legs counted
-        pt = {"legs": 107, "lastAfterStart": 0, "notStarted": 5,
+        pt = {"legs": 107, "lastAfterStart": 0, "notStarted": 5, "carried": 3, "carriedBySport": {"football": 3},
               "timing": {"n": 107, "drifted": 52, "shortened": 41, "unchanged": 14, "meanMovePct": 1.76, "pNoDrift": 0.003, "read": "take the price late"},
               "settled": {"n": 104, "won": 69, "returnFirstPct": -7.21, "returnLastPct": -5.26, "lateGainPct": 1.95, "pLateNoBetter": 0.011, "read": "take the price late"}}
         files = {"price-timing.json": pt}
@@ -90,6 +90,7 @@ class PriceTimingLines(unittest.TestCase):
         self.assertIn("(take the price late), day-resampled p(no drift) 0.003", body)
         self.assertIn("singles on 104 settled legs (69 won): -7.21% at the first price, -5.26% at the last pre-start price, late +1.95 points, p(late no better) 0.011", body)
         self.assertIn("not started yet, left out until their last price is in: 5 leg(s)", body)
+        self.assertIn("left out: 3 leg(s) whose last price is the first copy carried forward, no later read (a feed lapse) (football 3)", body)   # 1 Dec 2026
 
 
 class OncePerDay(unittest.TestCase):

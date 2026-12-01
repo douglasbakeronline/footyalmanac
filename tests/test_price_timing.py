@@ -136,5 +136,43 @@ class PriceTiming(unittest.TestCase):
         self.assertEqual(PT.report([]), {"legs": 0, "lastAfterStart": 0})
 
 
+
+
+class CarriedCopies(unittest.TestCase):
+    """1 Dec 2026: a last price whose read time (lastPricedAt) is no later
+    than the first price's read is a copy carried forward (API-Football's
+    plan lapsed on 30 Nov and the builds kept the last copy), not a late
+    price: left out of the first-v-last read and counted as `carried`."""
+
+    def setUp(self):
+        from unittest import mock
+        self._floor = mock.patch.object(G, "CARD_SPORT_MIN", {"tennis": 0.75}); self._floor.start()
+        self.dir = tempfile.mkdtemp()
+        a = fb(1, 1.30, 1.30); a["pricedAt"] = f"{DAY[:8]}18T09:00:00Z"; a["lastPricedAt"] = f"{DAY[:8]}18T09:00:00Z"; a["lastAt"] = f"{DAY}T14:00:00Z"
+        b = fb(2, 1.40, 1.36); b["pricedAt"] = f"{DAY[:8]}18T09:00:00Z"; b["lastPricedAt"] = f"{DAY}T13:30:00Z"; b["lastAt"] = f"{DAY}T14:00:00Z"
+        c = fb(3, 1.35, 1.38); c["pricedAt"] = f"{DAY[:8]}18T09:00:00Z"; c["lastAt"] = f"{DAY}T14:00:00Z"     # before 1 Dec: no read time, kept
+        d = fb(4, 1.25, 1.25, est=True, priced={"odds": 1.25, "fair": round(1 / 1.25 / 1.04, 4), "margin": 1.04, "opp": 11.0,
+                                               "bookOdds": {"William Hill": 1.27}, "pricedAt": f"{DAY[:8]}19T07:00:00Z", "at": f"{DAY[:8]}19T08:00:00Z"})
+        d["lastPricedAt"] = f"{DAY[:8]}19T07:00:00Z"; d["lastAt"] = f"{DAY}T14:00:00Z"
+        with gzip.open(os.path.join(self.dir, f"pool-{DAY}.json.gz"), "wt") as f: json.dump({"date": DAY, "legs": [a, b, c, d]}, f)
+
+    def tearDown(self): self._floor.stop()
+
+    def test_carried_left_out(self):
+        carried = []
+        L = PT.legs(self.dir, carried=carried)
+        self.assertEqual(sorted(l["pick"] for l in L), ["H2", "H3"])
+        self.assertEqual(sorted(l["pick"] for l in carried), ["H1", "H4"])
+        rep = PT.report(L, carried=carried)
+        self.assertEqual(rep["carried"], 2); self.assertEqual(rep["carriedBySport"], {"football": 2})
+
+    def test_last_lead_reads_the_price_time(self):
+        L = PT.legs(self.dir)
+        h2 = next(l for l in L if l["pick"] == "H2")
+        self.assertEqual(PT.last_read_at(h2), f"{DAY}T13:30:00Z")
+        self.assertEqual(PT.last_lead([h2])["medianH"], 1.5)
+
+
 if __name__ == "__main__":
     unittest.main()
+

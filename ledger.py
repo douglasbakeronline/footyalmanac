@@ -277,7 +277,7 @@ def _pool_prices(row, book):
         books = row.get("lastBooks") or {}
         top = max(books.items(), key=lambda kv: kv[1]) if books else (None, None)
         out.append(("last", {"o": row["lastOdds"], "b": row.get("lastBest") or top[1], "bb": top[0],
-                             "h": books.get(book), "n": len(books) or None, "src": "pool", "t": row.get("lastAt")}))
+                             "h": books.get(book), "n": len(books) or None, "src": "pool", "t": row.get("lastPricedAt") or row.get("lastAt")}))
     return out
 
 
