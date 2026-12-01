@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-01T21:07:30Z",
+ "graded": "2026-12-01T23:55:41Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 175.51,
   "clv": {
    "n": 213,
-   "shortened": 82,
-   "drifted": 84,
-   "mean": -0.0009
+   "shortened": 81,
+   "drifted": 85,
+   "mean": -0.0015
   }
  },
  "cardLegsBySport": {
@@ -94,9 +94,9 @@
   "unitsReturnedBest": 10.42,
   "clv": {
    "n": 17,
-   "shortened": 4,
-   "drifted": 8,
-   "mean": -0.0083
+   "shortened": 3,
+   "drifted": 9,
+   "mean": -0.0159
   }
  },
  "cardLiveRule": 14,
@@ -809,9 +809,9 @@
    "unitsReturnedBest": 57.5,
    "clv": {
     "n": 102,
-    "shortened": 32,
-    "drifted": 40,
-    "mean": -0.0063
+    "shortened": 31,
+    "drifted": 41,
+    "mean": -0.0075
    }
   },
   "Card 3x": {
@@ -1126,9 +1126,9 @@
   "unitsReturnedBest": 66.42,
   "clv": {
    "n": 116,
-   "shortened": 39,
-   "drifted": 47,
-   "mean": -0.0047
+   "shortened": 38,
+   "drifted": 48,
+   "mean": -0.0058
   }
  },
  "cardWide": {
@@ -1303,9 +1303,9 @@
   "unitsReturnedBest": 13.33,
   "clv": {
    "n": 37,
-   "shortened": 18,
-   "drifted": 14,
-   "mean": 0.0038
+   "shortened": 17,
+   "drifted": 15,
+   "mean": 0.0002
   }
  },
  "cardListLong": {
@@ -1504,9 +1504,9 @@
    "unitsReturnedBest": 10.42,
    "clv": {
     "n": 17,
-    "shortened": 4,
-    "drifted": 8,
-    "mean": -0.0083
+    "shortened": 3,
+    "drifted": 9,
+    "mean": -0.0159
    }
   }
  },
@@ -1531,9 +1531,9 @@
    "unitsReturnedBest": 53.98,
    "clv": {
     "n": 70,
-    "shortened": 21,
-    "drifted": 29,
-    "mean": -0.0034
+    "shortened": 20,
+    "drifted": 30,
+    "mean": -0.0053
    }
   },
   "Daytime": {
@@ -1694,7 +1694,7 @@
        "when": "2026-12-02T00:00Z",
        "odds": 1.65,
        "best": 1.65,
-       "lastOdds": 1.62,
+       "lastOdds": 1.83,
        "lockOdds": 1.65,
        "lockBest": 1.65,
        "lockBook": null,
@@ -1714,7 +1714,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.44,
+       "lastOdds": 1.46,
        "lockOdds": 1.46,
        "lockBest": 1.46,
        "lockBook": null,
@@ -1800,7 +1800,7 @@
        "when": "2026-12-02T00:00Z",
        "odds": 1.68,
        "best": 1.68,
-       "lastOdds": 1.62,
+       "lastOdds": 1.83,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1820,7 +1820,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.44,
+       "lastOdds": 1.46,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
