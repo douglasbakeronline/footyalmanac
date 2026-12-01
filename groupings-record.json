@@ -1,28 +1,28 @@
 {
- "graded": "2026-12-01T09:57:39Z",
+ "graded": "2026-12-01T11:07:09Z",
  "overall": {
   "groups": 169,
-  "settled": 167,
+  "settled": 169,
   "won": 52,
-  "z": -1.04,
-  "lost": 115,
-  "pending": 2,
-  "legs": 633,
+  "z": -1.16,
+  "lost": 117,
+  "pending": 0,
+  "legs": 635,
   "legsWon": 467,
   "returned": 145.42,
-  "staked": 167,
+  "staked": 169,
   "returnedBest": 151.36,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 58.32,
-  "unitsStaked": 202,
+  "expected": 59.09,
+  "unitsStaked": 205,
   "unitsReturned": 169.26,
   "unitsReturnedBest": 175.51,
   "clv": {
    "n": 213,
-   "shortened": 80,
+   "shortened": 81,
    "drifted": 84,
-   "mean": -0.0012
+   "mean": -0.001
   }
  },
  "cardLegsBySport": {
@@ -45,21 +45,21 @@
    "tripwire": false
   },
   "tennis": {
-   "legs": 41,
+   "legs": 42,
    "landed": 23,
-   "expected": 29.11,
-   "rate": 0.561,
-   "quoted": 0.71,
-   "z": -2.13,
+   "expected": 29.9,
+   "rate": 0.5476,
+   "quoted": 0.7118,
+   "z": -2.38,
    "tripwire": false,
    "floor": 0.75,
    "atFloor": {
-    "legs": 15,
+    "legs": 16,
     "landed": 11,
-    "expected": 11.9,
-    "rate": 0.7333,
-    "quoted": 0.7932,
-    "z": -0.57,
+    "expected": 12.68,
+    "rate": 0.6875,
+    "quoted": 0.7928,
+    "z": -1.04,
     "tripwire": false
    },
    "tripwireAll": false
@@ -76,27 +76,27 @@
  },
  "cardLive": {
   "groups": 10,
-  "settled": 9,
+  "settled": 10,
   "won": 2,
-  "z": -1.08,
-  "lost": 7,
-  "pending": 1,
-  "legs": 27,
+  "z": -1.3,
+  "lost": 8,
+  "pending": 0,
+  "legs": 28,
   "legsWon": 18,
   "returned": 5.03,
-  "staked": 9,
+  "staked": 10,
   "returnedBest": 5.21,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 3.58,
-  "unitsStaked": 18,
+  "expected": 4.01,
+  "unitsStaked": 20,
   "unitsReturned": 10.06,
   "unitsReturnedBest": 10.42,
   "clv": {
    "n": 17,
    "shortened": 3,
    "drifted": 8,
-   "mean": -0.0101
+   "mean": -0.0098
   }
  },
  "cardLiveRule": 14,
@@ -118,6 +118,26 @@
    "quoted": 0.7941,
    "z": -0.78,
    "tripwire": false
+  },
+  "tennis": {
+   "legs": 1,
+   "landed": 0,
+   "expected": 0.79,
+   "rate": 0.0,
+   "quoted": 0.7866,
+   "z": -1.92,
+   "tripwire": false,
+   "floor": 0.75,
+   "atFloor": {
+    "legs": 1,
+    "landed": 0,
+    "expected": 0.79,
+    "rate": 0.0,
+    "quoted": 0.7866,
+    "z": -1.92,
+    "tripwire": false
+   },
+   "tripwireAll": false
   }
  },
  "cardRule13Split": {
@@ -752,12 +772,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 6,
+   "legs": 7,
    "landed": 4,
-   "rate": 0.6667,
-   "model": 0.7281,
-   "fair": 0.6443,
-   "zModel": -0.35
+   "rate": 0.5714,
+   "model": 0.7365,
+   "fair": 0.6684,
+   "zModel": -1.01
   },
   "caution": {
    "legs": 16,
@@ -771,27 +791,27 @@
  "byBand": {
   "Card 2x": {
    "groups": 48,
-   "settled": 47,
+   "settled": 48,
    "won": 14,
-   "z": -1.21,
-   "lost": 33,
-   "pending": 1,
-   "legs": 140,
+   "z": -1.32,
+   "lost": 34,
+   "pending": 0,
+   "legs": 141,
    "legsWon": 97,
    "returned": 32.78,
-   "staked": 47,
+   "staked": 48,
    "returnedBest": 33.35,
    "returnedLock": 6.81,
    "stakedLock": 12,
-   "expected": 18.01,
-   "unitsStaked": 82,
+   "expected": 18.44,
+   "unitsStaked": 84,
    "unitsReturned": 56.62,
    "unitsReturnedBest": 57.5,
    "clv": {
     "n": 102,
     "shortened": 31,
     "drifted": 40,
-    "mean": -0.0066
+    "mean": -0.0065
    }
   },
   "Card 3x": {
@@ -1088,27 +1108,27 @@
  },
  "card": {
   "groups": 54,
-  "settled": 53,
+  "settled": 54,
   "won": 16,
-  "z": -0.76,
-  "lost": 37,
-  "pending": 1,
-  "legs": 159,
+  "z": -0.88,
+  "lost": 38,
+  "pending": 0,
+  "legs": 160,
   "legsWon": 106,
   "returned": 43.64,
-  "staked": 53,
+  "staked": 54,
   "returnedBest": 44.36,
   "returnedLock": 12.04,
   "stakedLock": 16,
-  "expected": 18.63,
-  "unitsStaked": 85,
+  "expected": 19.06,
+  "unitsStaked": 87,
   "unitsReturned": 65.39,
   "unitsReturnedBest": 66.42,
   "clv": {
    "n": 116,
    "shortened": 38,
    "drifted": 47,
-   "mean": -0.005
+   "mean": -0.0049
   }
  },
  "cardWide": {
@@ -1265,27 +1285,27 @@
  },
  "cardDaily": {
   "groups": 15,
-  "settled": 14,
+  "settled": 15,
   "won": 5,
-  "z": -0.2,
-  "lost": 9,
-  "pending": 1,
-  "legs": 50,
+  "z": -0.38,
+  "lost": 10,
+  "pending": 0,
+  "legs": 51,
   "legsWon": 40,
   "returned": 12.9,
-  "staked": 14,
+  "staked": 15,
   "returnedBest": 13.33,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 5.36,
-  "unitsStaked": 14,
+  "expected": 5.71,
+  "unitsStaked": 15,
   "unitsReturned": 12.9,
   "unitsReturnedBest": 13.33,
   "clv": {
    "n": 37,
-   "shortened": 17,
+   "shortened": 18,
    "drifted": 14,
-   "mean": 0.0024
+   "mean": 0.0031
   }
  },
  "cardListLong": {
@@ -1466,54 +1486,54 @@
   },
   "14": {
    "groups": 10,
-   "settled": 9,
+   "settled": 10,
    "won": 2,
-   "z": -1.08,
-   "lost": 7,
-   "pending": 1,
-   "legs": 27,
+   "z": -1.3,
+   "lost": 8,
+   "pending": 0,
+   "legs": 28,
    "legsWon": 18,
    "returned": 5.03,
-   "staked": 9,
+   "staked": 10,
    "returnedBest": 5.21,
    "returnedLock": 0,
    "stakedLock": 0,
-   "expected": 3.58,
-   "unitsStaked": 18,
+   "expected": 4.01,
+   "unitsStaked": 20,
    "unitsReturned": 10.06,
    "unitsReturnedBest": 10.42,
    "clv": {
     "n": 17,
     "shortened": 3,
     "drifted": 8,
-    "mean": -0.0101
+    "mean": -0.0098
    }
   }
  },
  "cardByWindow": {
   "Day": {
    "groups": 38,
-   "settled": 37,
+   "settled": 38,
    "won": 12,
-   "z": -0.55,
-   "lost": 25,
-   "pending": 1,
-   "legs": 110,
+   "z": -0.69,
+   "lost": 26,
+   "pending": 0,
+   "legs": 111,
    "legsWon": 77,
    "returned": 31.42,
-   "staked": 37,
+   "staked": 38,
    "returnedBest": 31.92,
    "returnedLock": 0,
    "stakedLock": 1,
-   "expected": 13.61,
-   "unitsStaked": 69,
+   "expected": 14.04,
+   "unitsStaked": 71,
    "unitsReturned": 53.17,
    "unitsReturnedBest": 53.98,
    "clv": {
     "n": 70,
     "shortened": 20,
     "drifted": 29,
-    "mean": -0.0039
+    "mean": -0.0038
    }
   },
   "Daytime": {
@@ -1631,7 +1651,7 @@
      "wideRule": null,
      "odds": 2.89,
      "p": 0.4272,
-     "status": "pending",
+     "status": "lost",
      "stake": 2,
      "wide": false,
      "late": false,
@@ -1643,8 +1663,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsLost": 1,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1660,8 +1680,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7866,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "Mina Hodzic (GER) bt Samira De Stefano (ITA) 6-3 6-2",
        "opp": 4.1,
        "rule12Fault": null,
        "r12": false
@@ -1694,7 +1714,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.46,
+       "lastOdds": 1.45,
        "lockOdds": 1.46,
        "lockBest": 1.46,
        "lockBook": null,
@@ -1717,7 +1737,7 @@
      "wideRule": null,
      "odds": 3.29,
      "p": 0.3426,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1729,8 +1749,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 4,
+     "legsLost": 1,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1746,8 +1766,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7866,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "Mina Hodzic (GER) bt Samira De Stefano (ITA) 6-3 6-2",
        "opp": 4.1,
        "rule12Fault": null,
        "r12": false
@@ -1760,7 +1780,7 @@
        "when": "2026-12-01T12:00:00Z",
        "odds": 1.12,
        "best": 1.12,
-       "lastOdds": 1.12,
+       "lastOdds": 1.1,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1800,7 +1820,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.46,
+       "lastOdds": 1.45,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
