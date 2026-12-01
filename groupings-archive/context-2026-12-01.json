@@ -81,31 +81,31 @@
   "verdict": "clear"
  },
  "Mina Hodzic v Samira De Stefano|Samira De Stefano": {
-  "at": "2026-12-01T04:53:08Z",
+  "at": "2026-12-01T06:48:34Z",
   "model": "claude-sonnet-5-5",
-  "news": "Nothing significant: both players are in the Angers WTA 125 round of 32 (indoor hard) and I found no fitness or withdrawal reports.",
-  "numbers": "Tennis, so there is no league table. De Stefano is about No. 257 on Wikipedia (Tennis Explorer lists 190), with a 2026 record of 40-14 that is 25-8 on clay, 9-1 on hard and 6-5 indoors, and she won the Ljubljana WTA 125 in September. Hodzic is No. 277\u2013286 (peak 272) and lost her last recorded match, to Brockmann in Glasgow. De Stefano beat Hodzic 6-7, 6-2, 6-3 in a qualifying round on 3 March, and",
-  "reads": 1,
-  "reason": "I found no injury, withdrawal or fatigue news for either player, but De Stefano's 2026 results are mostly on clay, and the market price of 1.22\u20131.25 (about 80%) already matches the model's 79% (Tennis Explorer, Probsee).",
+  "news": "Nothing significant: no injury, illness or retirement reports for either player, and this is a WTA 125 indoor hard-court event where both are unseeded in the Round of 32. The WTA order of play listed the match as in progress, and I found no result yet.",
+  "numbers": "Tennis, so no league table. De Stefano: 2026 record 34-12 per CoreTennis, 7 wins in her last 10 (Scores24), won the Ljubljana WTA 125 in September, last five 3W-2L (Tipsterio), ranked about 205-209. Hodzic: ranked about 286-304, last five 1W-4L and described as barely winning since September (Tipsterio), lost the first set in 8 of her last 9 matches (Scores24).",
+  "reads": 2,
+  "reason": "Nothing found argues against the pick: De Stefano is ranked about 100 places higher (205 v 304 per Tipsterio) and won their only 2026 meeting 6-7, 6-2, 6-3 (Tennis Explorer), and no injury or withdrawal news turned up for either player.",
   "sources": [
    {
-    "title": "Cuadro WTA 125 Angers 2026 (canaltenis)",
-    "url": "https://canaltenis.com/cuadro-wta-125-angers-2026/"
+    "title": "Open Angers Loire Tr\u00e9laz\u00e9 2026 Order of Play (WTA)",
+    "url": "https://www.wtatennis.com/tournaments/2056/angers-125/2026/order-of-play"
    },
    {
-    "title": "Open Angers Loire Tr\u00e9laz\u00e9 2026 Overview (WTA)",
-    "url": "https://www.wtatennis.com/tournaments/2056/angers-125/2026"
+    "title": "De Stefano vs Hodzic Prediction for 1 December 2026 (Scores24)",
+    "url": "https://scores24.live/en/tennis/m-29-11-2026-de-stefano-samira-hodzic-mina-prediction"
+   },
+   {
+    "title": "Samira De Stefano vs Mina Hodzic Wett Tipp & Prognose (Tipsterio)",
+    "url": "https://tipsterio.de/sportwetten-tipps/samira-de-stefano-vs-mina-hodzic-wett-tipp-prognose-01-12-2026"
    },
    {
     "title": "Mina Hodzic - Tennis Explorer",
     "url": "https://www.tennisexplorer.com/player/hodzic-4835b/"
-   },
-   {
-    "title": "Samira De Stefano - Tennis Explorer",
-    "url": "https://www.tennisexplorer.com/player/de-stefano/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  },
  "Phoenix Suns v LA Clippers|Phoenix Suns": {
   "at": "2026-12-01T04:53:08Z",
