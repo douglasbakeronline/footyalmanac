@@ -63,7 +63,7 @@ date `/status` gives. If no plan line prints at all, `/status` failed
 
 The push build of #618 (1 Dec, about 03:50 UTC) printed no plan line: `/status`
 answered without a subscription block, most likely an `errors` body while
-the plan is lapsed. Since #619 the build prints `API-Football plan: /status
+the plan is lapsed. Since #620 the build prints `API-Football plan: /status
 gave no plan (<its errors, or its shape>)`, so the next build says what the
 API answered.
 
