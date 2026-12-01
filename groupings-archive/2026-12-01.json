@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "published": "2026-12-01T09:04:58Z",
+ "published": "2026-12-01T09:12:37Z",
  "groups": [
   {
    "name": "Card 2x",
@@ -352,13 +352,13 @@
      "firstOdds": 1.63,
      "lastOdds": 1.65,
      "lastBest": 1.65,
-     "lastAt": "2026-12-01T09:04:58Z",
-     "lastPricedAt": "2026-12-01T09:05:41Z",
+     "lastAt": "2026-12-01T09:12:37Z",
+     "lastPricedAt": "2026-12-01T09:12:42Z",
      "lockPrice": {
       "odds": 1.65,
       "best": 1.65,
       "book": null,
-      "at": "2026-12-01T09:04:58Z"
+      "at": "2026-12-01T09:12:37Z"
      }
     },
     {
@@ -559,21 +559,21 @@
      },
      "basis": "model",
      "firstOdds": 1.38,
-     "lastOdds": 1.44,
-     "lastBest": 1.44,
-     "lastAt": "2026-12-01T09:04:58Z",
-     "lastPricedAt": "2026-12-01T09:05:41Z",
+     "lastOdds": 1.46,
+     "lastBest": 1.46,
+     "lastAt": "2026-12-01T09:12:37Z",
+     "lastPricedAt": "2026-12-01T09:12:42Z",
      "lockPrice": {
-      "odds": 1.44,
-      "best": 1.44,
+      "odds": 1.46,
+      "best": 1.46,
       "book": null,
-      "at": "2026-12-01T09:04:58Z"
+      "at": "2026-12-01T09:12:37Z"
      }
     }
    ],
    "status": "underway",
    "checked": "2026-12-01T07:32:26Z",
-   "archivedAt": "2026-12-01T09:04:58Z"
+   "archivedAt": "2026-12-01T09:12:37Z"
   },
   {
    "name": "Daily 2x",
@@ -800,7 +800,7 @@
      "firstOdds": 1.12,
      "lastOdds": 1.12,
      "lastBest": 1.12,
-     "lastAt": "2026-12-01T09:04:58Z",
+     "lastAt": "2026-12-01T09:12:37Z",
      "lastPricedAt": "2026-12-01T09:05:03Z"
     },
     {
@@ -1010,8 +1010,8 @@
      "firstOdds": 1.68,
      "lastOdds": 1.65,
      "lastBest": 1.65,
-     "lastAt": "2026-12-01T09:04:58Z",
-     "lastPricedAt": "2026-12-01T09:05:41Z"
+     "lastAt": "2026-12-01T09:12:37Z",
+     "lastPricedAt": "2026-12-01T09:12:42Z"
     },
     {
      "sport": "nba",
@@ -1212,10 +1212,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.4,
-     "lastOdds": 1.44,
-     "lastBest": 1.44,
-     "lastAt": "2026-12-01T09:04:58Z",
-     "lastPricedAt": "2026-12-01T09:05:41Z"
+     "lastOdds": 1.46,
+     "lastBest": 1.46,
+     "lastAt": "2026-12-01T09:12:37Z",
+     "lastPricedAt": "2026-12-01T09:12:42Z"
     }
    ],
    "tested": 0.2947,
@@ -1239,7 +1239,7 @@
    "book": "William Hill",
    "stake": 0,
    "bookOdds": null,
-   "archivedAt": "2026-12-01T09:04:58Z"
+   "archivedAt": "2026-12-01T09:12:37Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-01T09:05:42Z",
+ "graded": "2026-12-01T09:12:44Z",
  "overall": {
   "groups": 169,
   "settled": 167,
@@ -22,7 +22,7 @@
    "n": 213,
    "shortened": 80,
    "drifted": 84,
-   "mean": -0.0011
+   "mean": -0.0012
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 17,
    "shortened": 3,
    "drifted": 8,
-   "mean": -0.0094
+   "mean": -0.0101
   }
  },
  "cardLiveRule": 14,
@@ -791,7 +791,7 @@
     "n": 102,
     "shortened": 31,
     "drifted": 40,
-    "mean": -0.0065
+    "mean": -0.0066
    }
   },
   "Card 3x": {
@@ -1108,7 +1108,7 @@
    "n": 116,
    "shortened": 38,
    "drifted": 47,
-   "mean": -0.0048
+   "mean": -0.005
   }
  },
  "cardWide": {
@@ -1285,7 +1285,7 @@
    "n": 37,
    "shortened": 17,
    "drifted": 14,
-   "mean": 0.0028
+   "mean": 0.0024
   }
  },
  "cardListLong": {
@@ -1486,7 +1486,7 @@
     "n": 17,
     "shortened": 3,
     "drifted": 8,
-    "mean": -0.0094
+    "mean": -0.0101
    }
   }
  },
@@ -1513,7 +1513,7 @@
     "n": 70,
     "shortened": 20,
     "drifted": 29,
-    "mean": -0.0037
+    "mean": -0.0039
    }
   },
   "Daytime": {
@@ -1620,7 +1620,7 @@
  "days": [
   {
    "date": "2026-12-01",
-   "published": "2026-12-01T09:04:58Z",
+   "published": "2026-12-01T09:12:37Z",
    "groups": [
     {
      "name": "Card 2x",
@@ -1694,9 +1694,9 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.44,
-       "lockOdds": 1.44,
-       "lockBest": 1.44,
+       "lastOdds": 1.46,
+       "lockOdds": 1.46,
+       "lockBest": 1.46,
        "lockBook": null,
        "est": false,
        "p": 0.7549,
@@ -1800,7 +1800,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.44,
+       "lastOdds": 1.46,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
