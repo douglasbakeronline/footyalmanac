@@ -1270,6 +1270,8 @@ def main():
     if af_plan:
         print(f"  API-Football plan: {af_plan.get('plan')}, ends {af_plan.get('end')}, "
               f"{af_plan.get('used')} of {af_plan.get('limitDay')} calls used today", file=sys.stderr)
+    elif S._AF_STATUS.get("why"):
+        print(f"  API-Football plan: /status gave no plan ({S._AF_STATUS['why']})", file=sys.stderr)
     for w in af_plan_warn:
         print(f"::warning::{w}", file=sys.stderr)
 

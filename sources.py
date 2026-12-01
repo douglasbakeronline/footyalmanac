@@ -832,10 +832,25 @@ def af_status():
                                                                          "User-Agent": "football-almanac/1.0"})
             doc = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
             out = af_status_from(doc)
-        except Exception:
+            if out is None:
+                # 1 Dec 2026: the first build after this shipped printed no
+                # plan line; say what /status answered (its words, never the key)
+                _AF_STATUS["why"] = af_status_why(doc)
+        except Exception as e:
             out = None
+            _AF_STATUS["why"] = type(e).__name__
     _AF_STATUS["v"] = out
     return out
+
+
+def af_status_why(doc):
+    """Why a /status body gave no plan, in a line: its errors, else its shape."""
+    errs = (doc or {}).get("errors")
+    if errs:
+        items = errs.items() if isinstance(errs, dict) else enumerate(errs if isinstance(errs, list) else [errs])
+        return "; ".join(f"{k}: {str(v)[:160]}" for k, v in items)
+    r = (doc or {}).get("response")
+    return f"no subscription in the answer (response is {type(r).__name__})"
 
 
 def af_status_from(doc):
