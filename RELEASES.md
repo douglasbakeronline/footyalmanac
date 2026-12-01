@@ -10,7 +10,7 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **What changed:** a tool and a workflow that replay the football half of Prime (the model at 80%+, priced 1.10 to 1.40) on football-data.co.uk seasons, with the opposition condition and four other cuts beside it, and a gate written before the past seasons were read. Asked for by Douglas on 1 Dec ("is prime selection the absolute best example of proven returns? or can it be bettered?").
 
-**Evidence:** on the results ledger Prime is 63 of 72, +3.8%, and exactly level without thirteen NFL and rugby winners. On the two seasons already on file at 1.15+ (`card-legs-history.json`): prime 53 of 64, -0.1% at the average price and +2.5% at the best; the opposition at 9+ with no model bar 283 of 339, +2.3% and +4.9%; every favourite in the band 533 of 677, +0.8% and +3.5%. The five-season run is the workflow's, on this pull request.
+**Evidence:** on the results ledger Prime is 63 of 72, +3.8%, and exactly level without thirteen NFL and rugby winners. On the two seasons already on file at 1.15+ (`card-legs-history.json`): prime 53 of 64, -0.1% at the average price and +2.5% at the best; the opposition at 9+ with no model bar 283 of 339, +2.3% and +4.9%; every favourite in the band 533 of 677, +0.8% and +3.5%. The five-season run (2,049 picks, run 46623081554): prime 270 of 326, -2.5% at the average price and -0.4% at the best, ahead in 2 seasons of 4, so it does not hold; the opposition at 9+ with no model bar 1,036 of 1,251, +1.3% and +3.7%, p(loss) 0.004, ahead in all five.
 
 **Files:** `tools/prime_seasons.py`, `tests/test_prime_seasons.py`, `.github/workflows/prime-seasons.yml`, `claude/prime-seasons-2026-12-01.md`, `CLAUDE.md`, `RELEASES.md`.
 

@@ -77,11 +77,49 @@ The read so far, before the full run:
 - Every favourite in the band returned +3.5% at the best price and +0.8% at
   the average: most of what any of these cuts shows is the best price.
 
-## The full run
+## The five-season read
 
-The first pull request that carried the tool ran the workflow on five
-seasons. Its numbers are in the pull request and in "The five-season read"
-below once the run has finished.
+Run 46623081554 on pull request #625, 1 Dec 2026: 2022-23 to 2026-27 (to
+date), 2,049 model picks priced 1.10 to 1.40. Pooled:
+
+| cut | picks | landed | model | bookmakers | average price | best price | p(loss) at best | seasons ahead | gate |
+|---|---|---|---|---|---|---|---|---|---|
+| band | 1,617 of 2,049 | 78.9% | 69.2% | 74.4% | +0.3% | +2.8% | 0.014 | 5 of 5 | holds |
+| prime | 270 of 326 | 82.8% | 83.9% | 80.4% | -2.5% | -0.4% | 0.54 | 2 of 4 | does not hold |
+| primeOpp9 | 257 of 308 | 83.4% | 84.0% | 80.9% | -2.4% | -0.2% | 0.52 | 2 of 4 | does not hold |
+| primeNear | 178 of 206 | 86.4% | 83.1% | 82.1% | -0.4% | +1.7% | 0.27 | 3 of 4 | does not hold |
+| opp9 | 1,036 of 1,251 | 82.8% | 72.4% | 77.4% | +1.3% | +3.7% | 0.004 | 5 of 5 | holds |
+| model75 | 252 of 307 | 82.1% | 77.0% | 76.1% | +2.0% | +4.4% | 0.06 | 3 of 4 | does not hold |
+
+`prime` by season, average price then best: 2022-23 78 of 92 (-0.4%, +1.6%);
+2023-24 44 of 52 (-1.0%, +1.3%); 2024-25 80 of 101 (-6.8%, -4.8%); 2025-26
+57 of 69 (-2.6%, -0.2%); 2026-27 11 of 12 (too few to count as a season).
+
+`opp9` by season: 232 of 281 (+1.8%, +4.2%); 213 of 256 (+2.1%, +4.3%); 282
+of 344 (+0.3%, +2.5%); 210 of 250 (+2.3%, +4.8%); 99 of 120 (-0.4%, +2.2%).
+
+What it says:
+
+- **Prime's football rule does not hold.** Its picks land a point under the
+  model (82.8% v 83.9%) and above the bookmakers (80.4%), which at an average
+  price of 1.18 is a loss of 2.5% and level at the best price. Two seasons of
+  four ahead. November's +1.2% on 35 football picks was inside that.
+- **The opposition condition does not rescue it** (`primeOpp9`: 308 of its
+  326 picks already meet it).
+- **The opposition at 9+ with no model bar holds**: 1,251 picks, ahead at the
+  best price in all five seasons, p(loss) 0.004. At the average price it is
+  +1.3% with p(loss) 0.16, so the return is the best price. This is the Edge
+  flag's first line, where the evidence already was.
+- **The model's 80% bar costs return in this band.** Every pick in the band
+  made +2.8% at the best price; the 80%+ picks among them -0.4%. They are the
+  shortest priced (1.18 v 1.28) and the price has them right.
+- "Best price" is the highest of the books in football-data's file. One
+  bookmaker's account will not get it on every bet; the average price is the
+  floor of what was on offer.
+
+Not acted on: `PRIME` on the page, its wording ("A read of past results, not
+a tested rule") and every rule. Whether the page should now say the football
+half was tested and did not hold is Douglas's call.
 
 ## What it cannot replay
 
