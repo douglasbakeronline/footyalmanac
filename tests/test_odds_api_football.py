@@ -135,6 +135,58 @@ class FootballFallback(unittest.TestCase):
         l = leg(); self.run_([l])
         self.assertEqual(l["when"], "2026-12-01T19:45:00Z"); self.assertNotIn("whenSrc", l)
 
+    # 1 Dec 2026 (night): 70 of the 109 core leagues had no key, so a lapse
+    # left their Card legs bare (Always Ready v Blooming, Bolivia, 65%). An
+    # unmapped league now tries an unmapped soccer key named for its country.
+    def country_sports(self, *keys):
+        global SPORTS
+        self._sports = SPORTS
+        SPORTS = SPORTS + [{"key": k, "title": k, "active": True} for k in keys]
+
+    def tearDown_sports(self):
+        global SPORTS
+        SPORTS = self._sports
+
+    def test_unmapped_league_tries_its_countrys_unmapped_key(self):
+        self.country_sports("soccer_bolivia_primera", "soccer_peru_primera_division")
+        try:
+            self.events = [event("Always Ready", "Blooming", [("Bet365", 1.55)])]
+            orig = self.fetch
+            self.fetch = lambda url: (self.calls.append(url), (SPORTS, None) if "/odds?" not in url
+                                      else (self.events if "soccer_bolivia_primera" in url else [], 300))[1]
+            l = leg("Always Ready", "Blooming", code="bo.1", comp="División Profesional", country="Bolivia")
+            r = self.run_([l])
+            self.assertEqual(l["odds"], 1.55)
+            odds_calls = [u for u in self.calls if "/odds?" in u]
+            self.assertEqual(len(odds_calls), 1); self.assertIn("soccer_bolivia_primera", odds_calls[0])
+            self.assertEqual(r["oddsApiFootball"]["countryKeys"], ["bo.1 soccer_bolivia_primera"])
+            self.fetch = orig
+        finally:
+            self.tearDown_sports()
+
+    def test_country_key_never_a_mapped_league_cup_or_outright(self):
+        act = [{"key": k, "active": True} for k in
+               ("soccer_netherlands_eredivisie", "soccer_netherlands_knvb_cup", "soccer_england_efl_cup",
+                "soccer_fa_cup", "soccer_czech_republic_first_league", "soccer_uefa_champs_league_women")]
+        act.append({"key": "soccer_netherlands_eerste_divisie_winner", "active": True, "has_outrights": True})
+        self.assertEqual(G._odds_keys(leg(code="nl.2", country="Netherlands"), act), [])
+        self.assertEqual(G._odds_keys(leg(code="en.6n", country="England"), act), [])
+        self.assertEqual(G._odds_keys(leg(code="cze.1", country="Czechia"), act), ["soccer_czech_republic_first_league"])
+        self.assertEqual(G._odds_keys(leg(code="en.w1", country="England"), act), [])
+
+    def test_mapped_league_does_not_widen(self):
+        act = [{"key": "soccer_england_league1", "active": True}, {"key": "soccer_england_national_league", "active": True}]
+        self.assertEqual(G._odds_keys(leg(), act), ["soccer_england_league1"])
+        self.assertEqual(G._odds_keys(leg(code="en.5", country="England"), act), ["soccer_england_national_league"])
+
+    def test_unmapped_soccer_keys_are_listed(self):
+        self.country_sports("soccer_bolivia_primera")
+        try:
+            r = self.run_([leg()])
+            self.assertEqual(r["oddsApiFootball"]["soccerKeys"], ["soccer_bolivia_primera"])
+        finally:
+            self.tearDown_sports()
+
 
 if __name__ == "__main__":
     unittest.main()
