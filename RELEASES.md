@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-01-odds-api-football: The Odds API prices Card football legs the lapse left bare (tag pending)
+
+**For a reader:** while API-Football is lapsed, a core-league football pick the Card could take, starting within 24 hours and priced by nothing else, now takes UK bookmakers' prices (William Hill among them) from The Odds API, so it can reach the Card instead of sitting on an estimate.
+
+**Evidence:** API-Football lapsed at about 19:55 UTC on 30 Nov; the 1 Dec 11:05 build named the first Card leg unpriced within 24h (Leyton Orient v Peterborough United, 61%, 8h out), the 23 Nov trigger for a second football source. Matchbook has no secrets and Betfair is refused from the runners, so nothing else fills it. Spends only on those legs: nil on an ordinary day, one credit a league slate inside the existing caps.
+
+**Files:** `groupings.py` (`ODDS_API_FOOTBALL`, `football_odds_wanted`, `price_odds_api(football=True)`, called after the free feeds; `oddsApiFootball` in the "prices:" log line), `tests/test_odds_api_football.py`, `claude/odds-api-football-fallback-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the Daily List, the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-legs6: Leg properties, sixth look, no rule (tag pending)
 
 **What changed:** nothing on the site. A dated note recording that the leg-property question cannot yet be tested: the pool holds 131 eligible football legs against the 250 the gates need.
