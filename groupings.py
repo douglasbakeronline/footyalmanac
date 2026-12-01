@@ -921,11 +921,30 @@ ODDS_API_FOOTBALL = {
 }
 
 
+# 1 Dec 2026 (evening): La Liga, the Süper Lig and Brazil's Serie A reach the
+# board with no kick-off (sources.AF_UNTIMED) and took API-Football's; once its
+# cached day files run out during a lapse, such a leg had no start time, so the
+# fallback never asked for it and the Card refused it. An untimed leg dated
+# from yesterday to UNTIMED_NEAR_DAYS ahead (UK) is asked for, matched on both
+# names with a kick-off within UNTIMED_MATCH_DAYS of the board's date (a round
+# date can be days off the real one, daylist.ROUND_DAYS), not under way, and
+# takes The Odds API's kick-off (whenSrc), as the API-Football path does.
+UNTIMED_NEAR_DAYS = 2
+UNTIMED_MATCH_DAYS = 3
+
+
 def football_odds_wanted(l, now):
     """A football leg the Odds API fallback may spend on: one the Card could
     take once priced (card_reach), unpriced, starting within
-    CARD_UNPRICED_NEAR_H and not started (the 23 Nov trigger's own count)."""
-    if l.get("sport") != "football" or l.get("odds") or not card_reach(l): return False
+    CARD_UNPRICED_NEAR_H and not started (the 23 Nov trigger's own count),
+    or with no kick-off at all and dated near today (UNTIMED_NEAR_DAYS),
+    priced or not: a priced one takes only the kick-off."""
+    if l.get("sport") != "football" or not card_reach(l): return False
+    if not l.get("when"):
+        try: d = datetime.fromisoformat(str(l.get("date"))).date()
+        except ValueError: return False
+        return -1 <= (d - now.astimezone(UK).date()).days <= UNTIMED_NEAR_DAYS
+    if l.get("odds"): return False
     h = _hours_to(l, now)
     return h is not None and 0 <= h <= CARD_UNPRICED_NEAR_H
 
@@ -1076,14 +1095,20 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             # 10 Nov 2026: this UK slate was read for the leg, so a leg it does
             # not list was not found at a UK book (as against never looked up)
             l["ukChecked"] = True
-            if l.get("odds") if not books_only else l.get("bookOdds"): continue
-            names = l.get("players") or [l.get("home"), l.get("away")]
             t = parse(l.get("when"))
+            time_only = football and not t and bool(l.get("odds"))
+            if (l.get("odds") if not books_only else l.get("bookOdds")) and not time_only: continue
+            names = l.get("players") or [l.get("home"), l.get("away")]
             for ev in events:
                 h, a = ev.get("home_team", ""), ev.get("away_team", "")
                 if not (any(same(h, x) for x in names if x) and any(same(a, x) for x in names if x)): continue
                 ct = parse(ev.get("commence_time"))
                 if t and ct and abs((t - ct).total_seconds()) > 6 * 3600: continue
+                untimed = football and not t
+                if untimed:
+                    try: bd = datetime.fromisoformat(str(l.get("date"))).date()
+                    except ValueError: continue
+                    if not ct or ct <= now or abs((ct.astimezone(UK).date() - bd).days) > UNTIMED_MATCH_DAYS: continue
                 prices, books, margins, top, uk_px = [], set(), [], (0, None), {}
                 opp_px, draw_px = [], []
                 for b in ev.get("bookmakers") or []:
@@ -1104,6 +1129,10 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                 if books_only:
                     if uk_px: l["bookOdds"] = uk_px; rep["matched"] += 1
                     break
+                if untimed:
+                    l["when"], l["whenSrc"] = iso(ct.astimezone(timezone.utc)), "The Odds API"
+                    rep.setdefault("timed", []).append(f"{l['home']} v {l['away']}")
+                if time_only: break
                 if prices:
                     l.update(odds=round(sum(prices) / len(prices), 2), best=round(max(prices), 2), books=len(books), bestBook=top[1],
                              bookOdds=uk_px, opp=round(sum(opp_px) / len(opp_px), 2) if opp_px else None,

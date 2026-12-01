@@ -99,6 +99,42 @@ class FootballFallback(unittest.TestCase):
         self.assertEqual(r["oddsApi"], "no legs")
         self.assertNotIn("odds", l)
 
+    # 1 Dec 2026 (evening): a La Liga, Süper Lig or Brazil leg has no kick-off
+    # once API-Football's cached day files run out (the lapse), so it was never
+    # asked for and the Card refused it for want of a start time
+    def test_untimed_leg_near_its_date_is_priced_and_timed(self):
+        self.events = [event("Leyton Orient", "Peterborough United", [("Bet365", 1.66)], when="2026-12-02T20:00:00Z")]
+        l = leg(when=None, date="2026-12-02"); r = self.run_([l])
+        self.assertEqual(l["odds"], 1.66)
+        self.assertEqual((l["when"], l["whenSrc"]), ("2026-12-02T20:00:00Z", "The Odds API"))
+        self.assertEqual(r["oddsApiFootball"]["timed"], ["Leyton Orient v Peterborough United"])
+
+    def test_untimed_leg_far_from_today_is_not_asked(self):
+        l = leg(when=None, date="2026-12-06"); r = self.run_([l])
+        self.assertEqual(r["oddsApiFootball"], "no legs")
+        self.assertFalse(any("/odds?" in u for u in self.calls))
+
+    def test_untimed_leg_matches_only_near_its_board_date(self):
+        self.events = [event("Leyton Orient", "Peterborough United", [("Bet365", 1.66)], when="2026-12-08T20:00:00Z")]
+        l = leg(when=None, date="2026-12-02"); self.run_([l])
+        self.assertNotIn("odds", l); self.assertNotIn("when", {k for k, v in l.items() if v})
+
+    def test_untimed_leg_already_under_way_is_left(self):
+        self.events = [event("Leyton Orient", "Peterborough United", [("Bet365", 1.66)], when="2026-12-01T10:30:00Z")]
+        l = leg(when=None, date="2026-12-01"); self.run_([l])
+        self.assertNotIn("odds", l); self.assertIsNone(l["when"])
+
+    def test_untimed_leg_priced_elsewhere_takes_only_the_kickoff(self):
+        self.events = [event("Leyton Orient", "Peterborough United", [("Bet365", 1.66)], when="2026-12-02T20:00:00Z")]
+        l = leg(when=None, date="2026-12-02", odds=1.70, src="football-data.co.uk"); r = self.run_([l])
+        self.assertEqual((l["odds"], l["src"]), (1.70, "football-data.co.uk"))
+        self.assertEqual((l["when"], l["whenSrc"]), ("2026-12-02T20:00:00Z", "The Odds API"))
+        self.assertEqual(r["oddsApiFootball"]["matched"], 0)
+
+    def test_a_timed_leg_keeps_its_own_kickoff(self):
+        l = leg(); self.run_([l])
+        self.assertEqual(l["when"], "2026-12-01T19:45:00Z"); self.assertNotIn("whenSrc", l)
+
 
 if __name__ == "__main__":
     unittest.main()
