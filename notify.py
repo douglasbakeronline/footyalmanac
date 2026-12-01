@@ -215,6 +215,10 @@ def briefing(og, data, now, slot="morning", idx=None):
         lines.append(f"Card: {len(card)} group{'s' if len(card) != 1 else ''} open" + (f", Hill {', '.join(f'{x:.2f}' for x in hill)}" if hill else ""))
     elif slot == "morning":
         lines.append("Card: nothing qualifies yet; prices are read again on every build")
+    # 1 Dec 2026: a lapsed API-Football plan starves the Card's football
+    # prices; say so in the briefing (claude/af-plan-lapse-2026-12-01.md)
+    for w in (((data.get("health") or {}).get("apiFootball") or {}).get("planWarnings") or [])[:1]:
+        lines.append(f"Feed: {w}")
     return title, "\n".join(lines)
 
 

@@ -805,6 +805,79 @@ def _af_get_once(path, key):
     return []
 
 
+# The plan behind the key (1 Dec 2026). The Pro plan (7,500 calls a day) has
+# lapsed to the free tier (100 a day) on its monthly date twice, 30 Oct and
+# 30 Nov 2026, and both times the builds only said "allowance used up", which
+# reads like a busy day: the board, prices, kick-off times and Czech results
+# ran on the last copy until someone noticed. /status does not count against
+# the daily quota (API-Football's documentation), so every build reads it and
+# says plainly when the plan has dropped or is about to end.
+# claude/af-plan-lapse-2026-12-01.md
+AF_PRO_DAY_MIN = 1000      # a daily limit under this is not the Pro plan
+AF_PLAN_WARN_DAYS = 3      # warn this many days before the subscription ends
+_AF_STATUS = {}
+
+
+def af_status():
+    """{"plan", "end", "active", "limitDay", "used"} from /status, or None
+    without a key or on any failure. Called once a run; never counted, never
+    blocked by the spent marker (it is how a lapse is told from a busy day)."""
+    if "v" in _AF_STATUS:
+        return _AF_STATUS["v"]
+    key = os.environ.get("API_FOOTBALL_KEY")
+    out = None
+    if key:
+        try:
+            req = urllib.request.Request(AF_BASE + "/status", headers={"x-apisports-key": key,
+                                                                         "User-Agent": "football-almanac/1.0"})
+            doc = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
+            out = af_status_from(doc)
+        except Exception:
+            out = None
+    _AF_STATUS["v"] = out
+    return out
+
+
+def af_status_from(doc):
+    """The /status body read into a small dict (None when it says nothing)."""
+    r = (doc or {}).get("response")
+    if not isinstance(r, dict):
+        return None
+    sub, req = r.get("subscription") or {}, r.get("requests") or {}
+    lim = req.get("limit_day")
+    return {"plan": sub.get("plan"), "end": (sub.get("end") or "")[:10] or None,
+            "active": sub.get("active"),
+            "limitDay": lim if isinstance(lim, int) else None,
+            "used": req.get("current") if isinstance(req.get("current"), int) else None}
+
+
+def af_plan_warnings(st, today):
+    """Plain sentences for a lapsed, inactive or ending plan; [] when all is
+    well or nothing is known. `today` is a date."""
+    if not st:
+        return []
+    out = []
+    if st.get("active") is False:
+        out.append(f"API-Football subscription is inactive (plan {st.get('plan') or 'unknown'}): "
+                   "renew it at dashboard.api-football.com")
+    lim = st.get("limitDay")
+    if lim is not None and lim < AF_PRO_DAY_MIN:
+        out.append(f"API-Football daily limit is {lim} (plan {st.get('plan') or 'unknown'}): the Pro plan has lapsed; "
+                   "football prices, kick-off times and Czech results run on the last copy until it is renewed")
+    end = st.get("end")
+    if end and not out:
+        try:
+            left = (datetime.fromisoformat(end).date() - today).days
+        except ValueError:
+            left = None
+        if left is not None and left <= AF_PLAN_WARN_DAYS:
+            out.append(f"API-Football plan {st.get('plan') or ''} ends {end}"
+                       + (" (today)" if left == 0 else f" (in {left} day{'s' if left != 1 else ''})" if left > 0
+                          else f" ({-left} day{'s' if left != -1 else ''} ago)")
+                       + ": check the renewal at dashboard.api-football.com")
+    return out
+
+
 AF_CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".afcache")
 
 

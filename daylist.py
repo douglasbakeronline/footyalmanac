@@ -412,10 +412,14 @@ def coverage(day, archives, here=HERE, now=None):
             gaps.append(f"{label}: board last rebuilt {gen.strftime('%d %b %H:%M')} UTC")
     af = (data.get("health") or {}).get("apiFootball") or {}
     miss = [d for d in af.get("daysMissing") or [] if d >= (datetime.fromisoformat(day).date() - timedelta(days=1)).isoformat()]
+    # 1 Dec 2026: a lapsed or inactive plan is named, not left to read as a
+    # busy day (build.py writes planWarnings from sources.af_plan_warnings).
+    for w in af.get("planWarnings") or []:
+        gaps.append(f"football: {w}")
     if miss:
         gaps.append(f"football: API-Football fixtures not fetched for {', '.join(miss[:4])}"
                     + (f" and {len(miss) - 4} more days" if len(miss) > 4 else ""))
-    elif af.get("spent") and not af.get("calls"):
+    elif af.get("spent") and not af.get("calls") and not af.get("planWarnings"):
         gaps.append("football: API-Football allowance used up; the board used the last copy it had")
     return {"sports": out, "gaps": gaps}
 
