@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-01-odds-api-untimed: untimed football legs take The Odds API's kick-off (tag pending)
+
+**For a reader:** nothing changes while API-Football answers. If its lapse runs past about 7 Dec, La Liga, Süper Lig and Brazilian Serie A picks the Card could take still get a kick-off time (and a price where none exists) from The Odds API, so they are not kept off the Card for want of a start time.
+
+**Evidence:** every es.1, tr.1 and br.1 row is timed to 7 Dec from API-Football's cached day files (15:54 UTC build); rows after that would arrive untimed, and the fallback shipped earlier today never asked for a leg with no time. `claude/odds-api-untimed-2026-12-01.md`.
+
+**Files:** `groupings.py` (`UNTIMED_NEAR_DAYS`, `UNTIMED_MATCH_DAYS`, `football_odds_wanted`, `price_odds_api(football=True)`), `tests/test_odds_api_football.py`, `claude/odds-api-untimed-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the board rows, the record. A timed leg is read as before.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-odds-api-football: The Odds API prices Card football legs the lapse left bare (tag pending)
 
 **For a reader:** while API-Football is lapsed, a core-league football pick the Card could take, starting within 24 hours and priced by nothing else, now takes UK bookmakers' prices (William Hill among them) from The Odds API, so it can reach the Card instead of sitting on an estimate.
