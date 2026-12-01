@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-01T16:50:56Z",
+ "graded": "2026-12-01T20:53:03Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 175.51,
   "clv": {
    "n": 213,
-   "shortened": 81,
+   "shortened": 82,
    "drifted": 84,
-   "mean": -0.0011
+   "mean": -0.0009
   }
  },
  "cardLegsBySport": {
@@ -94,9 +94,9 @@
   "unitsReturnedBest": 10.42,
   "clv": {
    "n": 17,
-   "shortened": 3,
+   "shortened": 4,
    "drifted": 8,
-   "mean": -0.0101
+   "mean": -0.0083
   }
  },
  "cardLiveRule": 14,
@@ -218,16 +218,16 @@
    "ret": -0.0491
   },
   "notAtBook": {
-   "n": 244,
-   "won": 229,
-   "rate": 0.9385,
-   "quoted": 0.915
+   "n": 245,
+   "won": 230,
+   "rate": 0.9388,
+   "quoted": 0.9151
   },
   "unchecked": {
-   "n": 47,
-   "won": 40,
-   "rate": 0.8511,
-   "quoted": 0.8395
+   "n": 49,
+   "won": 41,
+   "rate": 0.8367,
+   "quoted": 0.8399
   },
   "bySport": {
    "football": {
@@ -284,10 +284,10 @@
      "ret": -0.0917
     },
     "notAtBook": {
-     "n": 236,
-     "won": 221,
-     "rate": 0.9364,
-     "quoted": 0.917
+     "n": 237,
+     "won": 222,
+     "rate": 0.9367,
+     "quoted": 0.9171
     },
     "unchecked": {
      "n": 13,
@@ -340,10 +340,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 3,
-     "won": 3,
-     "rate": 1.0,
-     "quoted": 0.8457
+     "n": 5,
+     "won": 4,
+     "rate": 0.8,
+     "quoted": 0.8472
     }
    }
   },
@@ -709,11 +709,10 @@
    "ncaab|southern jaguars|champion christian tigers|2026-12-01": -1,
    "ncaab|st. john's red storm|columbia lions|2026-12-01": 1.0,
    "ncaab|app state mountaineers|carolina university bruins|2026-12-01": -1,
-   "ncaab|northwestern state demons|ecclesia royals|2026-12-01": -1,
    "ncaab|tennessee volunteers|florida state seminoles|2026-12-02": 1.4,
    "ncaab|east tennessee state buccaneers|virginia lynchburg dragons|2026-12-02": -1,
    "ncaab|ucf knights|jacksonville dolphins|2026-12-02": 1.02,
-   "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": 0,
+   "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": 1.0,
    "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": 1.02,
    "ncaab|rhode island rams|brown bears|2026-12-02": 1.11,
    "ncaab|george washington revolutionaries|se louisiana lions|2026-12-02": -1,
@@ -732,6 +731,7 @@
    "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": 0,
    "ncaab|memphis tigers|jackson state tigers|2026-12-02": -1,
    "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": -1,
+   "ncaab|northwestern state demons|ecclesia royals|2026-12-02": -1,
    "nba|milwaukee bucks|new york knicks|2026-12-03": -1,
    "nba|san antonio spurs|toronto raptors|2026-12-03": -1,
    "ncaab|stetson hatters|trinity college of jacksonville eagles|2026-12-03": -1,
@@ -741,23 +741,23 @@
    "ncaab|northeastern huskies|holy cross crusaders|2026-12-03": -1,
    "ncaab|davidson wildcats|dartmouth big green|2026-12-03": -1,
    "ncaab|high point panthers|george mason patriots|2026-12-03": -1,
-   "ncaab|purdue fort wayne mastodons|detroit mercy titans|2026-12-03": -1,
+   "ncaab|purdue fort wayne mastodons|detroit mercy titans|2026-12-03": 0,
    "ncaab|south florida bulls|west florida argonauts|2026-12-03": -1,
    "ncaab|lamar cardinals|ul monroe warhawks|2026-12-03": -1,
-   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": -1,
-   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": -1,
-   "ncaab|akron zips|ball state cardinals|2026-12-03": -1,
+   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": 0,
+   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": 0,
+   "ncaab|akron zips|ball state cardinals|2026-12-03": 0,
    "ncaab|xavier musketeers|texas southern tigers|2026-12-03": -1,
    "ncaab|butler bulldogs|presbyterian blue hose|2026-12-03": -1,
-   "ncaab|virginia cavaliers|kentucky wildcats|2026-12-03": -1,
+   "ncaab|virginia cavaliers|kentucky wildcats|2026-12-03": 0,
    "ncaab|houston cougars|central arkansas bears|2026-12-03": -1,
    "ncaab|texas state bobcats|louisiana tech bulldogs|2026-12-03": -1,
    "ncaab|murray state racers|chicago state cougars|2026-12-03": -1,
    "ncaab|saint louis billikens|arkansas-pine bluff golden lions|2026-12-03": -1,
    "ncaab|southern miss golden eagles|tulane green wave|2026-12-03": -1,
    "ncaab|wyoming cowboys|austin peay governors|2026-12-03": -1,
-   "ncaab|texas a&m aggies|stanford cardinal|2026-12-03": -1,
-   "ncaab|mississippi state bulldogs|georgia tech yellow jackets|2026-12-03": -1,
+   "ncaab|texas a&m aggies|stanford cardinal|2026-12-03": 0,
+   "ncaab|mississippi state bulldogs|georgia tech yellow jackets|2026-12-03": 0,
    "ncaab|santa clara broncos|fresno state bulldogs|2026-12-03": -1,
    "ncaab|indiana hoosiers|western illinois leathernecks|2026-12-03": -1,
    "nba|miami heat|washington wizards|2026-12-04": -1,
@@ -809,9 +809,9 @@
    "unitsReturnedBest": 57.5,
    "clv": {
     "n": 102,
-    "shortened": 31,
+    "shortened": 32,
     "drifted": 40,
-    "mean": -0.0066
+    "mean": -0.0063
    }
   },
   "Card 3x": {
@@ -1126,9 +1126,9 @@
   "unitsReturnedBest": 66.42,
   "clv": {
    "n": 116,
-   "shortened": 38,
+   "shortened": 39,
    "drifted": 47,
-   "mean": -0.005
+   "mean": -0.0047
   }
  },
  "cardWide": {
@@ -1305,7 +1305,7 @@
    "n": 37,
    "shortened": 18,
    "drifted": 14,
-   "mean": 0.0029
+   "mean": 0.0038
   }
  },
  "cardListLong": {
@@ -1504,9 +1504,9 @@
    "unitsReturnedBest": 10.42,
    "clv": {
     "n": 17,
-    "shortened": 3,
+    "shortened": 4,
     "drifted": 8,
-    "mean": -0.0101
+    "mean": -0.0083
    }
   }
  },
@@ -1531,9 +1531,9 @@
    "unitsReturnedBest": 53.98,
    "clv": {
     "n": 70,
-    "shortened": 20,
+    "shortened": 21,
     "drifted": 29,
-    "mean": -0.0039
+    "mean": -0.0034
    }
   },
   "Daytime": {
@@ -1694,7 +1694,7 @@
        "when": "2026-12-02T00:00Z",
        "odds": 1.65,
        "best": 1.65,
-       "lastOdds": 1.65,
+       "lastOdds": 1.62,
        "lockOdds": 1.65,
        "lockBest": 1.65,
        "lockBook": null,
@@ -1714,7 +1714,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.46,
+       "lastOdds": 1.44,
        "lockOdds": 1.46,
        "lockBest": 1.46,
        "lockBook": null,
@@ -1800,7 +1800,7 @@
        "when": "2026-12-02T00:00Z",
        "odds": 1.68,
        "best": 1.68,
-       "lastOdds": 1.65,
+       "lastOdds": 1.62,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1820,7 +1820,7 @@
        "when": "2026-12-02T01:30Z",
        "odds": 1.4,
        "best": 1.4,
-       "lastOdds": 1.46,
+       "lastOdds": 1.44,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
