@@ -1,4 +1,139 @@
 {
+ "Cleveland Cavaliers v Indiana Pacers|Cleveland Cavaliers": {
+  "at": "2026-12-01T04:53:08Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Cleveland are without Evan Mobley (toe) and Nae'Qwan Tomlin (back) and have allowed 121.9 points per game since Mobley's injury, while Indiana are without Tyrese Haliburton, Ben Sheppard and Johnny Furphy, and Quenton Jackson is questionable for a personal reason.",
+  "numbers": "Cleveland are 9-11 and 8th in the East, scoring 117.4 and conceding 117.3 per game, 7-4 at home, 4-6 in their last 10 and on a three-game losing streak. Indiana are 6-14 and 12th, scoring 110.8 and conceding 115.1, 3-7 away, 3-7 in their last 10 and on a two-game losing streak. Cleveland won the last meeting 128-119 on Nov 20.",
+  "reads": 1,
+  "reason": "Cleveland are 9-11 on a three-game losing streak and without Evan Mobley, so the model's 72% looks high against a market price implying roughly 60% (Fox Sports standings; Archysport and bangthebook injury news).",
+  "sources": [
+   {
+    "title": "2026-27 NBA Standings: Conference - Fox Sports",
+    "url": "https://www.foxsports.com/nba/standings"
+   },
+   {
+    "title": "Cavaliers Host Pacers Without Haliburton After Three Straight Losses - Archysport",
+    "url": "https://www.archysport.com/2026/12/cavaliers-host-pacers-without-haliburton-after-three-straight-losses/"
+   },
+   {
+    "title": "Pacers vs Cavaliers Prediction, Pick & Odds - Bang the Book",
+    "url": "https://bangthebook.com/indiana-pacers-vs-cleveland-cavaliers-prediction-2026-12-01"
+   },
+   {
+    "title": "Pacers vs. Cavaliers: free picks & statistics - RealGM",
+    "url": "https://basketball.realgm.com/betting/picks/indiana-pacers-vs-cleveland-cavaliers-prediction-12-01-2026/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Golden State Warriors v Utah Jazz|Golden State Warriors": {
+  "at": "2026-12-01T04:53:08Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Curry (abdominal tear, earliest return Dec 7), Butler, Porzi\u0146\u0123is and Moody are out for Golden State, and Podziemski (knee bone bruise), Melton (ankle) and Santos (knee) are questionable; Utah is without Markkanen, Jaren Jackson Jr. and Mykhailiuk.",
+  "numbers": "Warriors 11-9, 9th in the West, 9-1 at home, 4-6 in their last 10, scoring 111.0 and allowing 111.7 per game; last five 3-2 (L @MEM, W BOS, W SAC, L @POR, W LAC). Jazz 4-17, 14th in the West, 2-7 away, 3-7 in their last 10, scoring 108.0 and allowing 115.1 per game; last five 1-4 (L PHX, L DAL, L @LAL, L DEN, W PHX); Warriors won 4 of the last 6 meetings (Statz).",
+  "reads": 1,
+  "reason": "Warriors are missing Curry, Butler, Porzi\u0146\u0123is and Moody, with Podziemski, Melton and Santos questionable (Golden State of Mind, Dec 1), but Utah (4-17) is also without Markkanen and Jackson Jr. and the Warriors are 4.5-point favourites, so nothing clearly cuts the chance below 71%.",
+  "sources": [
+   {
+    "title": "Several Warriors key rotation pieces listed as questionable vs. Jazz",
+    "url": "https://www.goldenstateofmind.com/warriors-injury-report/113833/several-warriors-key-rotation-pieces-listed-as-questionable-vs-jazz"
+   },
+   {
+    "title": "Jazz at Warriors preview: Utah looks for a second straight win at Chase Center",
+    "url": "https://hoopsnightly.com/games/2026-12-01-uta-at-gsw"
+   },
+   {
+    "title": "Jazz vs. Warriors Predictions, Odds & Stats",
+    "url": "https://iheartsportsbayarea.iheart.com/content/2026-12-01-jazz-vs-warriors-predictions-odds-stats-dec-1/"
+   },
+   {
+    "title": "Jazz vs Warriors Prediction, Picks and Odds for December 1 (Statz)",
+    "url": "https://statz.ai/nba/news/utah-jazz-vs-golden-state-warriors-prediction-picks-odds-december-1-2026"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Houston Rockets v Toronto Raptors|Houston Rockets": {
+  "at": "2026-12-01T04:53:08Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Leonard (knee) and Barrett (hamstring, back around Dec 13) are out for Toronto, whose Allen Graves is day-to-day with a hip problem, while Houston's listed absence is Steven Adams (knee), though one source lists Isaiah Crawford instead, so the Houston injury report is inconsistent.",
+  "numbers": "Houston are 15-5 and 3rd in the West, scoring 118.7 and allowing 109.1 per game, with a 10-1 home record, 8-2 in their last 10 and a W3 streak. Toronto are 8-11 and 9th in the East, scoring 112.5 and allowing 110.7, 4-4 away and 3-7 in their last 10. They have won their last two (118-105 v Denver, 124-100 v Nets), and the last five also include a 116-111 loss to Milwaukee, a 105-102 win at Detroit",
+  "reads": 1,
+  "reason": "Toronto are without Kawhi Leonard and RJ Barrett while Houston are 10-1 at home, and the only Houston absence listed is a minor one (Steven Adams, per ESPN and HoopsNightly).",
+  "sources": [
+   {
+    "title": "Raptors vs. Rockets (2 Dec, 2026) - ESPN",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910072/raptors-rockets"
+   },
+   {
+    "title": "Raptors at Rockets Tue, Dec 1: TV, time, how to watch - HoopsNightly",
+    "url": "https://hoopsnightly.com/games/2026-12-01-tor-at-hou"
+   },
+   {
+    "title": "2026-27 NBA Standings: Conference - FOX Sports",
+    "url": "https://www.foxsports.com/nba/standings"
+   },
+   {
+    "title": "Raptors vs Rockets Prediction, Pick & Odds - BangTheBook",
+    "url": "https://bangthebook.com/toronto-raptors-vs-houston-rockets-prediction-2026-12-01/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Mina Hodzic v Samira De Stefano|Samira De Stefano": {
+  "at": "2026-12-01T04:53:08Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: both players are in the Angers WTA 125 round of 32 (indoor hard) and I found no fitness or withdrawal reports.",
+  "numbers": "Tennis, so there is no league table. De Stefano is about No. 257 on Wikipedia (Tennis Explorer lists 190), with a 2026 record of 40-14 that is 25-8 on clay, 9-1 on hard and 6-5 indoors, and she won the Ljubljana WTA 125 in September. Hodzic is No. 277\u2013286 (peak 272) and lost her last recorded match, to Brockmann in Glasgow. De Stefano beat Hodzic 6-7, 6-2, 6-3 in a qualifying round on 3 March, and",
+  "reads": 1,
+  "reason": "I found no injury, withdrawal or fatigue news for either player, but De Stefano's 2026 results are mostly on clay, and the market price of 1.22\u20131.25 (about 80%) already matches the model's 79% (Tennis Explorer, Probsee).",
+  "sources": [
+   {
+    "title": "Cuadro WTA 125 Angers 2026 (canaltenis)",
+    "url": "https://canaltenis.com/cuadro-wta-125-angers-2026/"
+   },
+   {
+    "title": "Open Angers Loire Tr\u00e9laz\u00e9 2026 Overview (WTA)",
+    "url": "https://www.wtatennis.com/tournaments/2056/angers-125/2026"
+   },
+   {
+    "title": "Mina Hodzic - Tennis Explorer",
+    "url": "https://www.tennisexplorer.com/player/hodzic-4835b/"
+   },
+   {
+    "title": "Samira De Stefano - Tennis Explorer",
+    "url": "https://www.tennisexplorer.com/player/de-stefano/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Phoenix Suns v LA Clippers|Phoenix Suns": {
+  "at": "2026-12-01T04:53:08Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Clippers: Bradley Beal (knee, back about Dec 6), Jordan Miller (shoulder) and Yanic Konan Niederhauser (toe, listed out or questionable depending on the source) are out; Suns: only Mark Williams (shoulder) is out, and Jordan Goodwin's calf injury had cleared by the Nov 11 meeting. I found no later G",
+  "numbers": "Suns are 9-10 (11th in the West), scoring 113.1 and allowing 114.8 per game, and are on a 3-game losing streak; Clippers are 4-15 (13th), scoring 109.2 and allowing 116.1, on a 7-game losing streak and 0-10 away. Phoenix won the only meeting this season 133-110 on Nov 11.",
+  "reads": 1,
+  "reason": "Nothing found argues against Phoenix: the Clippers are 4-15 and 0-10 on the road with a seven-game losing streak, and are missing Beal and Niederhauser, while the Suns' only absentee is Mark Williams (bangthebook.com, hoopsnightly.com).",
+  "sources": [
+   {
+    "title": "Suns face the Clippers on 3-game losing streak - Yahoo Sports (AP)",
+    "url": "https://sports.yahoo.com/nba/articles/suns-face-clippers-3-game-070030056.html"
+   },
+   {
+    "title": "Clippers at Suns Tuesday, December 1 - Hoops Nightly",
+    "url": "https://hoopsnightly.com/games/2026-12-01-lac-at-phx"
+   },
+   {
+    "title": "LA Clippers vs Phoenix Suns Prediction, Pick & Odds - Bang the Book",
+    "url": "https://bangthebook.com/la-clippers-vs-phoenix-suns-prediction-2026-12-01/"
+   },
+   {
+    "title": "Suns-Clippers Injury Report: Beal, Williams Out for Tuesday Matchup (SI)",
+    "url": "https://www.newsminimalist.com/articles/suns-clippers-injury-report-beal-williams-out-for-tuesday-matchup-3b5d6a34"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Reading v Doncaster Rovers|Reading": {
   "at": "2026-12-01T00:05:16Z",
   "model": "claude-sonnet-5-5",

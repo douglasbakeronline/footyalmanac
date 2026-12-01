@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-01T00:54:27Z",
+ "graded": "2026-12-01T04:54:43Z",
  "overall": {
   "groups": 167,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -1.04,
   "lost": 115,
   "pending": 0,
-  "legs": 632,
-  "legsWon": 466,
+  "legs": 633,
+  "legsWon": 467,
   "returned": 145.42,
   "staked": 167,
   "returnedBest": 151.36,
@@ -190,18 +190,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 102,
-   "won": 89,
-   "rate": 0.8725,
-   "quoted": 0.8691,
-   "returned": 98.42,
-   "ret": -0.0351
+   "n": 109,
+   "won": 94,
+   "rate": 0.8624,
+   "quoted": 0.8707,
+   "returned": 103.65,
+   "ret": -0.0491
   },
   "notAtBook": {
-   "n": 242,
-   "won": 227,
-   "rate": 0.938,
-   "quoted": 0.9144
+   "n": 244,
+   "won": 229,
+   "rate": 0.9385,
+   "quoted": 0.915
   },
   "unchecked": {
    "n": 47,
@@ -234,12 +234,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 18,
+     "n": 19,
      "won": 15,
-     "rate": 0.8333,
-     "quoted": 0.8439,
+     "rate": 0.7895,
+     "quoted": 0.8448,
      "returned": 17.18,
-     "ret": -0.0456
+     "ret": -0.0958
     },
     "notAtBook": {
      "n": 1,
@@ -256,18 +256,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 46,
-     "won": 40,
-     "rate": 0.8696,
-     "quoted": 0.9032,
-     "returned": 42.0,
-     "ret": -0.087
+     "n": 52,
+     "won": 45,
+     "rate": 0.8654,
+     "quoted": 0.9029,
+     "returned": 47.23,
+     "ret": -0.0917
     },
     "notAtBook": {
-     "n": 234,
-     "won": 219,
-     "rate": 0.9359,
-     "quoted": 0.9164
+     "n": 236,
+     "won": 221,
+     "rate": 0.9364,
+     "quoted": 0.917
     },
     "unchecked": {
      "n": 13,
@@ -687,29 +687,29 @@
    "ncaab|houston christian huskies|western illinois leathernecks|2026-12-01": 1.07,
    "ncaab|arizona state sun devils|montana grizzlies|2026-12-01": 1.01,
    "ncaab|southern jaguars|champion christian tigers|2026-12-01": -1,
-   "ncaab|st. john's red storm|columbia lions|2026-12-01": 0,
+   "ncaab|st. john's red storm|columbia lions|2026-12-01": 1.0,
    "ncaab|app state mountaineers|carolina university bruins|2026-12-01": -1,
    "ncaab|northwestern state demons|ecclesia royals|2026-12-01": -1,
-   "ncaab|tennessee volunteers|florida state seminoles|2026-12-02": 0,
+   "ncaab|tennessee volunteers|florida state seminoles|2026-12-02": 1.4,
    "ncaab|east tennessee state buccaneers|virginia lynchburg dragons|2026-12-02": -1,
-   "ncaab|ucf knights|jacksonville dolphins|2026-12-02": -1,
-   "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": -1,
-   "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": -1,
-   "ncaab|rhode island rams|brown bears|2026-12-02": 0,
+   "ncaab|ucf knights|jacksonville dolphins|2026-12-02": 0,
+   "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": 0,
+   "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": 1.01,
+   "ncaab|rhode island rams|brown bears|2026-12-02": 1.11,
    "ncaab|george washington revolutionaries|se louisiana lions|2026-12-02": -1,
-   "ncaab|providence friars|stonehill skyhawks|2026-12-02": -1,
-   "ncaab|marquette golden eagles|wagner seahawks|2026-12-02": -1,
-   "ncaab|kansas jayhawks|northern iowa panthers|2026-12-02": -1,
+   "ncaab|providence friars|stonehill skyhawks|2026-12-02": 0,
+   "ncaab|marquette golden eagles|wagner seahawks|2026-12-02": 0,
+   "ncaab|kansas jayhawks|northern iowa panthers|2026-12-02": 0,
    "ncaab|indiana hoosiers|rutgers scarlet knights|2026-12-02": 0,
    "ncaab|omaha mavericks|mount marty lancers|2026-12-02": -1,
-   "ncaab|michigan wolverines|mississippi valley state delta devils|2026-12-02": -1,
-   "ncaab|iowa state cyclones|alcorn state braves|2026-12-02": -1,
+   "ncaab|michigan wolverines|mississippi valley state delta devils|2026-12-02": 0,
+   "ncaab|iowa state cyclones|alcorn state braves|2026-12-02": 0,
    "ncaab|depaul blue demons|north alabama lions|2026-12-02": 0,
-   "ncaab|arizona wildcats|lsu new orleans privateers|2026-12-02": -1,
+   "ncaab|arizona wildcats|lsu new orleans privateers|2026-12-02": 0,
    "ncaab|san diego toreros|hawai'i rainbow warriors|2026-12-02": 0,
-   "ncaab|saint mary's gaels|hofstra pride|2026-12-02": -1,
+   "ncaab|saint mary's gaels|hofstra pride|2026-12-02": 0,
    "ncaab|ucla bruins|oregon ducks|2026-12-02": 0,
-   "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": -1,
+   "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": 0,
    "ncaab|memphis tigers|jackson state tigers|2026-12-02": -1,
    "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": -1,
    "nba|milwaukee bucks|new york knicks|2026-12-03": -1,
@@ -1270,8 +1270,8 @@
   "z": -0.2,
   "lost": 9,
   "pending": 0,
-  "legs": 49,
-  "legsWon": 39,
+  "legs": 50,
+  "legsWon": 40,
   "returned": 12.9,
   "staked": 14,
   "returnedBest": 13.33,
@@ -1642,9 +1642,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "PSMS Medan",
@@ -1720,8 +1720,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7049,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "101-109",
        "opp": 3.79,
        "rule12Fault": null,
        "r12": false
