@@ -1262,6 +1262,17 @@ def main():
     start = date.fromisoformat(args.start) if args.start else E.uk_today()   # UK day, not UTC (bug 22)
     end = start + timedelta(days=args.days - 1)
 
+    # The API-Football plan (1 Dec 2026): /status is free, so read it first and
+    # say plainly when the Pro plan has lapsed or is about to end, rather than
+    # only "allowance used up" (claude/af-plan-lapse-2026-12-01.md).
+    af_plan = S.af_status()
+    af_plan_warn = S.af_plan_warnings(af_plan, start)
+    if af_plan:
+        print(f"  API-Football plan: {af_plan.get('plan')}, ends {af_plan.get('end')}, "
+              f"{af_plan.get('used')} of {af_plan.get('limitDay')} calls used today", file=sys.stderr)
+    for w in af_plan_warn:
+        print(f"::warning::{w}", file=sys.stderr)
+
     # Domestic cups on API-Football (6 Oct 2026): refresh the list at most
     # every three days, one call, and use any new cup in this same run.
     cup_log = []
@@ -2235,7 +2246,8 @@ def main():
         "missing": sorted(missing),
         # whether the day's fixtures were all fetched (daylist.py coverage)
         "health": {"apiFootball": {"calls": S.AF_USAGE["calls"], "spent": bool(S._AF_SPENT[0]),
-                                   "daysMissing": S.af_days_missing(start, end)},
+                                   "daysMissing": S.af_days_missing(start, end),
+                                   "plan": af_plan, "planWarnings": af_plan_warn},
                    "missingFeeds": len(missing)},
         "odds": odds_meta,
         # 10 Nov 2026: the Edge flag's legs as accumulators on the football-data

@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-af-plan: API-Football's plan named when it lapses (tag pending)
+
+**For a reader:** when the paid football feed lapses, the coverage line says so ("the Pro plan has lapsed") instead of "allowance used up", and Douglas's briefing pushes carry one `Feed:` line until it is renewed.
+
+**Evidence:** the builds' own usage lines: 6,311 calls left at 17:00 UTC on 30 Nov, refused with "upgrade your plan" by 19:55, about 118 in all for 1 Dec (the free tier's 100 a day). The second monthly lapse after 30 Oct. `claude/af-plan-lapse-2026-12-01.md`.
+
+**Files:** `sources.py` (`af_status`, `af_status_from`, `af_plan_warnings`, `AF_PRO_DAY_MIN`, `AF_PLAN_WARN_DAYS`), `build.py` (plan line, `::warning::`, `health.apiFootball.plan` / `planWarnings`), `daylist.py`, `notify.py`, `tests/test_af_plan.py`, `claude/af-plan-lapse-2026-12-01.md`, `CLAUDE.md`.
+
+**Checked:** `nametest.py` all clear; the full suite passes (1,668 tests); a fast build writes the new health fields (no key in the sandbox, so `plan` is null and no warning).
+
+**Not changed:** the model, the Card's rules, the record, prices. `/status` is one uncounted call a build.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-sports-crosscheck: graded NBA, NFL, MLB and rugby results checked against API-Sports (tag pending)
 
 **For a reader:** nothing changes on the page. Every graded game of the sports the Card can take is now checked against a second source, API-Sports' final score, the day after it is played; a disagreement is named in the build log and, when it is a leg of a slip Douglas stakes, raised by the nightly Card review's integrity check. Football has had this since 25 Nov (API-Football); the US sports and rugby had only ESPN. Part of #472.
