@@ -29,6 +29,12 @@ class Status(unittest.TestCase):
         self.assertIsNone(S.af_status_from({"errors": {"token": "bad"}, "response": []}))
         self.assertIsNone(S.af_status_from(None))
 
+    def test_why_names_the_errors(self):
+        self.assertEqual(S.af_status_why({"errors": {"access": "Your subscription has expired"}, "response": []}),
+                         "access: Your subscription has expired")
+        self.assertEqual(S.af_status_why({"errors": [], "response": []}),
+                         "no subscription in the answer (response is list)")
+
     def test_no_key_no_call(self):
         old = os.environ.pop("API_FOOTBALL_KEY", None)
         S._AF_STATUS.clear()

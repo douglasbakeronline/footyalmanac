@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-af-status-why: the build says what API-Football's /status answered when it gives no plan (tag pending)
+
+**For a reader:** nothing changes. The first build after `2026-12-01-af-plan` printed no plan line; the build log now prints `/status`'s own errors (or its shape) when it gives no subscription, so the lapse's cause is on the record.
+
+**Files:** `sources.py` (`af_status_why`), `build.py`, `tests/test_af_plan.py`, `claude/af-plan-lapse-2026-12-01.md`.
+
+**Not changed:** anything else. **Roll back:** `git revert` the merge.
+
 ## 2026-12-01-af-plan: API-Football's plan named when it lapses (tag pending)
 
 **For a reader:** when the paid football feed lapses, the coverage line says so ("the Pro plan has lapsed") instead of "allowance used up", and Douglas's briefing pushes carry one `Feed:` line until it is renewed.

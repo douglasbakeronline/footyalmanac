@@ -59,6 +59,14 @@ Once renewed: the Pro line and no warning until three days before the end
 date `/status` gives. If no plan line prints at all, `/status` failed
 (network or key) and nothing else changed.
 
+## The first build after it shipped
+
+The push build of #618 (1 Dec, about 03:50 UTC) printed no plan line: `/status`
+answered without a subscription block, most likely an `errors` body while
+the plan is lapsed. Since #620 the build prints `API-Football plan: /status
+gave no plan (<its errors, or its shape>)`, so the next build says what the
+API answered.
+
 ## Not changed
 
 No model, no Card rule, no record. Prices still only veto legs. The renewal
