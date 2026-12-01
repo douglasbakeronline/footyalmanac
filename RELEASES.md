@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+
+## 2026-12-01-legs6: Leg properties, sixth look, no rule (tag pending)
+
+**What changed:** nothing on the site. A dated note recording that the leg-property question cannot yet be tested: the pool holds 131 eligible football legs against the 250 the gates need.
+**Evidence:** `groupings-archive/pool-*.json.gz`, 36 files, football, real price, not `multOnly`, no draws, model 65%+. Earlier looks (23 Oct, 31 Oct, 9, 17, 24 Nov) and the edge retest of 1 Dec found no property positive on both seasons.
+**Files:** `claude/leg-property-sixth-2026-12-01.md`, `claude/odds-groupings.md`, `RELEASES.md`.
+**Not changed:** `groupings.py`, any Card rule, any model number.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-carried-prices: carried price copies told from late prices (tag pending)
 
 **For a reader:** nothing changes today. The Bets tab's "Place once" habit and the nightly review's price-timing read no longer count a football price carried through a feed lapse as a late price.

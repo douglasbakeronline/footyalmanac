@@ -308,3 +308,7 @@ Same read as 18 Nov, `groupings-record.json` `byBand` (published chance summed a
 | Card 3x (not built since rule 8) | 16 | 7 | 4.25 | +1.56 | +41% |
 
 Changes since 18 Nov: only the Card 2x grew (36 to 41 settled, 31% v 38% stated, still inside noise). The retired bands are frozen, so their numbers cannot move. No band has 100 settled groups, the gate for a rule change, and a replay of the retired 65% / 30 tested-rate and spread rules on past days is still not possible without using the scoreboard (rule 1) or pre-30 Oct prices. Verdict: no rule change clearly improves the hit rate at the same odds; write-up only, no code touched.
+
+## Leg properties, sixth look (1 Dec 2026)
+
+No new rule. Pool holds 131 eligible real-priced football 65%+ legs (36 daily files), under the 250 the Rule 3 gates need; no outcomes read. Rescan at 250 settled. See `claude/leg-property-sixth-2026-12-01.md`.
