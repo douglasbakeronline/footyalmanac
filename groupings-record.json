@@ -1,12 +1,12 @@
 {
- "graded": "2026-12-01T07:32:30Z",
+ "graded": "2026-12-01T09:05:42Z",
  "overall": {
-  "groups": 167,
+  "groups": 169,
   "settled": 167,
   "won": 52,
   "z": -1.04,
   "lost": 115,
-  "pending": 0,
+  "pending": 2,
   "legs": 633,
   "legsWon": 467,
   "returned": 145.42,
@@ -19,10 +19,10 @@
   "unitsReturned": 169.26,
   "unitsReturnedBest": 175.51,
   "clv": {
-   "n": 210,
+   "n": 213,
    "shortened": 80,
-   "drifted": 83,
-   "mean": -0.001
+   "drifted": 84,
+   "mean": -0.0011
   }
  },
  "cardLegsBySport": {
@@ -75,12 +75,12 @@
   }
  },
  "cardLive": {
-  "groups": 9,
+  "groups": 10,
   "settled": 9,
   "won": 2,
   "z": -1.08,
   "lost": 7,
-  "pending": 0,
+  "pending": 1,
   "legs": 27,
   "legsWon": 18,
   "returned": 5.03,
@@ -93,10 +93,10 @@
   "unitsReturned": 10.06,
   "unitsReturnedBest": 10.42,
   "clv": {
-   "n": 15,
+   "n": 17,
    "shortened": 3,
-   "drifted": 7,
-   "mean": -0.0088
+   "drifted": 8,
+   "mean": -0.0094
   }
  },
  "cardLiveRule": 14,
@@ -692,9 +692,9 @@
    "ncaab|northwestern state demons|ecclesia royals|2026-12-01": -1,
    "ncaab|tennessee volunteers|florida state seminoles|2026-12-02": 1.4,
    "ncaab|east tennessee state buccaneers|virginia lynchburg dragons|2026-12-02": -1,
-   "ncaab|ucf knights|jacksonville dolphins|2026-12-02": 0,
+   "ncaab|ucf knights|jacksonville dolphins|2026-12-02": 1.02,
    "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": 0,
-   "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": 1.01,
+   "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": 1.02,
    "ncaab|rhode island rams|brown bears|2026-12-02": 1.11,
    "ncaab|george washington revolutionaries|se louisiana lions|2026-12-02": -1,
    "ncaab|providence friars|stonehill skyhawks|2026-12-02": 0,
@@ -770,12 +770,12 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 47,
+   "groups": 48,
    "settled": 47,
    "won": 14,
    "z": -1.21,
    "lost": 33,
-   "pending": 0,
+   "pending": 1,
    "legs": 140,
    "legsWon": 97,
    "returned": 32.78,
@@ -788,10 +788,10 @@
    "unitsReturned": 56.62,
    "unitsReturnedBest": 57.5,
    "clv": {
-    "n": 100,
+    "n": 102,
     "shortened": 31,
-    "drifted": 39,
-    "mean": -0.0063
+    "drifted": 40,
+    "mean": -0.0065
    }
   },
   "Card 3x": {
@@ -1087,12 +1087,12 @@
   }
  },
  "card": {
-  "groups": 53,
+  "groups": 54,
   "settled": 53,
   "won": 16,
   "z": -0.76,
   "lost": 37,
-  "pending": 0,
+  "pending": 1,
   "legs": 159,
   "legsWon": 106,
   "returned": 43.64,
@@ -1105,10 +1105,10 @@
   "unitsReturned": 65.39,
   "unitsReturnedBest": 66.42,
   "clv": {
-   "n": 114,
+   "n": 116,
    "shortened": 38,
-   "drifted": 46,
-   "mean": -0.0047
+   "drifted": 47,
+   "mean": -0.0048
   }
  },
  "cardWide": {
@@ -1264,12 +1264,12 @@
   }
  },
  "cardDaily": {
-  "groups": 14,
+  "groups": 15,
   "settled": 14,
   "won": 5,
   "z": -0.2,
   "lost": 9,
-  "pending": 0,
+  "pending": 1,
   "legs": 50,
   "legsWon": 40,
   "returned": 12.9,
@@ -1282,10 +1282,10 @@
   "unitsReturned": 12.9,
   "unitsReturnedBest": 13.33,
   "clv": {
-   "n": 34,
-   "shortened": 16,
-   "drifted": 13,
-   "mean": 0.0033
+   "n": 37,
+   "shortened": 17,
+   "drifted": 14,
+   "mean": 0.0028
   }
  },
  "cardListLong": {
@@ -1465,12 +1465,12 @@
    }
   },
   "14": {
-   "groups": 9,
+   "groups": 10,
    "settled": 9,
    "won": 2,
    "z": -1.08,
    "lost": 7,
-   "pending": 0,
+   "pending": 1,
    "legs": 27,
    "legsWon": 18,
    "returned": 5.03,
@@ -1483,21 +1483,21 @@
    "unitsReturned": 10.06,
    "unitsReturnedBest": 10.42,
    "clv": {
-    "n": 15,
+    "n": 17,
     "shortened": 3,
-    "drifted": 7,
-    "mean": -0.0088
+    "drifted": 8,
+    "mean": -0.0094
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 37,
+   "groups": 38,
    "settled": 37,
    "won": 12,
    "z": -0.55,
    "lost": 25,
-   "pending": 0,
+   "pending": 1,
    "legs": 110,
    "legsWon": 77,
    "returned": 31.42,
@@ -1510,10 +1510,10 @@
    "unitsReturned": 53.17,
    "unitsReturnedBest": 53.98,
    "clv": {
-    "n": 68,
+    "n": 70,
     "shortened": 20,
-    "drifted": 28,
-    "mean": -0.0034
+    "drifted": 29,
+    "mean": -0.0037
    }
   },
   "Daytime": {
@@ -1618,6 +1618,204 @@
   }
  },
  "days": [
+  {
+   "date": "2026-12-01",
+   "published": "2026-12-01T09:04:58Z",
+   "groups": [
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.89,
+     "p": 0.4272,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-01T09:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "Samira De Stefano",
+       "event": "Mina Hodzic v Samira De Stefano",
+       "sport": "tennis",
+       "comp": "Open Angers Loire Trélazé Round 1",
+       "when": "2026-12-01T09:00:00Z",
+       "odds": 1.25,
+       "best": 1.25,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7866,
+       "status": "pending",
+       "result": null,
+       "opp": 4.1,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Cleveland Cavaliers",
+       "event": "Cleveland Cavaliers v Indiana Pacers",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-02T00:00Z",
+       "odds": 1.65,
+       "best": 1.65,
+       "lastOdds": 1.65,
+       "lockOdds": 1.65,
+       "lockBest": 1.65,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7195,
+       "status": "pending",
+       "result": null,
+       "opp": 2.3,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Houston Rockets",
+       "event": "Houston Rockets v Toronto Raptors",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-02T01:30Z",
+       "odds": 1.4,
+       "best": 1.4,
+       "lastOdds": 1.44,
+       "lockOdds": 1.44,
+       "lockBest": 1.44,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7549,
+       "status": "pending",
+       "result": null,
+       "opp": 3.05,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Daily 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 1,
+     "wideRule": null,
+     "odds": 3.29,
+     "p": 0.3426,
+     "status": "pending",
+     "stake": 1,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-01T09:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 4,
+     "legs": [
+      {
+       "pick": "Samira De Stefano",
+       "event": "Mina Hodzic v Samira De Stefano",
+       "sport": "tennis",
+       "comp": "Open Angers Loire Trélazé Round 1",
+       "when": "2026-12-01T09:00:00Z",
+       "odds": 1.25,
+       "best": 1.25,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7866,
+       "status": "pending",
+       "result": null,
+       "opp": 4.1,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Greet Minnen",
+       "event": "Greet Minnen v Lidia Encheva",
+       "sport": "tennis",
+       "comp": "Open Angers Loire Trélazé Round 1",
+       "when": "2026-12-01T12:00:00Z",
+       "odds": 1.12,
+       "best": 1.12,
+       "lastOdds": 1.12,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.802,
+       "status": "pending",
+       "result": null,
+       "opp": 6.16,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Cleveland Cavaliers",
+       "event": "Cleveland Cavaliers v Indiana Pacers",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-02T00:00Z",
+       "odds": 1.68,
+       "best": 1.68,
+       "lastOdds": 1.65,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7195,
+       "status": "pending",
+       "result": null,
+       "opp": 2.25,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Houston Rockets",
+       "event": "Houston Rockets v Toronto Raptors",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-02T01:30Z",
+       "odds": 1.4,
+       "best": 1.4,
+       "lastOdds": 1.44,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7549,
+       "status": "pending",
+       "result": null,
+       "opp": 3.05,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "published": "2026-11-30T08:59:56Z",

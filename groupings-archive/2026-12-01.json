@@ -1,0 +1,1245 @@
+{
+ "date": "2026-12-01",
+ "published": "2026-12-01T09:04:58Z",
+ "groups": [
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-01T04:53:08Z",
+   "lockAt": "2026-12-01T09:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.89,
+   "p": 0.4272,
+   "implied": 0.3463,
+   "bestOdds": 2.89,
+   "legs": [
+    {
+     "sport": "tennis",
+     "event": "Mina Hodzic v Samira De Stefano",
+     "pick": "Samira De Stefano",
+     "tour": "WTA",
+     "tournament": "Open Angers Loire Trélazé",
+     "players": [
+      "Mina Hodzic",
+      "Samira De Stefano"
+     ],
+     "comp": "Open Angers Loire Trélazé Round 1",
+     "when": "2026-12-01T09:00:00Z",
+     "timeEst": false,
+     "date": "2026-12-01",
+     "id": "186871",
+     "fx": {
+      "id": "186871",
+      "espn": [
+       "Mina Hodzic",
+       "Samira De Stefano"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-01",
+      "time": "09:00",
+      "timeTbc": false,
+      "tournament": "Open Angers Loire Trélazé",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Mina Hodzic",
+      "playerB": "Samira De Stefano",
+      "ratingA": {
+       "elo": 1786,
+       "matches": 271,
+       "surfaceElo": 1669
+      },
+      "ratingB": {
+       "elo": 2042,
+       "matches": 230,
+       "surfaceElo": 1827
+      },
+      "p": {
+       "a": 0.2134,
+       "b": 0.7866
+      },
+      "pick": "Samira De Stefano",
+      "confidence": 0.7866,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": null,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.8286,
+       "n": 70,
+       "cumHit": 0.8286,
+       "cumN": 70,
+       "quoted": 0.7733,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.7866,
+     "p": 0.7866,
+     "hit": 0.8286,
+     "n": 70,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.25,
+     "best": 1.25,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 4.1,
+     "draw": null,
+     "margin": 1.0439,
+     "pricedAt": "2026-12-01T06:48:38Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8,
+     "pTested": 0.7866,
+     "fair": 0.7664,
+     "edge": -0.042,
+     "context": {
+      "at": "2026-12-01T06:48:34Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant: no injury, illness or retirement reports for either player, and this is a WTA 125 indoor hard-court event where both are unseeded in the Round of 32. The WTA order of play listed the match as in progress, and I found no result yet.",
+      "numbers": "Tennis, so no league table. De Stefano: 2026 record 34-12 per CoreTennis, 7 wins in her last 10 (Scores24), won the Ljubljana WTA 125 in September, last five 3W-2L (Tipsterio), ranked about 205-209. Hodzic: ranked about 286-304, last five 1W-4L and described as barely winning since September (Tipsterio), lost the first set in 8 of her last 9 matches (Scores24).",
+      "reads": 2,
+      "reason": "Nothing found argues against the pick: De Stefano is ranked about 100 places higher (205 v 304 per Tipsterio) and won their only 2026 meeting 6-7, 6-2, 6-3 (Tennis Explorer), and no injury or withdrawal news turned up for either player.",
+      "sources": [
+       {
+        "title": "Open Angers Loire Trélazé 2026 Order of Play (WTA)",
+        "url": "https://www.wtatennis.com/tournaments/2056/angers-125/2026/order-of-play"
+       },
+       {
+        "title": "De Stefano vs Hodzic Prediction for 1 December 2026 (Scores24)",
+        "url": "https://scores24.live/en/tennis/m-29-11-2026-de-stefano-samira-hodzic-mina-prediction"
+       },
+       {
+        "title": "Samira De Stefano vs Mina Hodzic Wett Tipp & Prognose (Tipsterio)",
+        "url": "https://tipsterio.de/sportwetten-tipps/samira-de-stefano-vs-mina-hodzic-wett-tipp-prognose-01-12-2026"
+       },
+       {
+        "title": "Mina Hodzic - Tennis Explorer",
+        "url": "https://www.tennisexplorer.com/player/hodzic-4835b/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.25
+    },
+    {
+     "sport": "nba",
+     "event": "Cleveland Cavaliers v Indiana Pacers",
+     "home": "Cleveland Cavaliers",
+     "away": "Indiana Pacers",
+     "pick": "Cleveland Cavaliers",
+     "comp": "NBA",
+     "when": "2026-12-02T00:00Z",
+     "date": "2026-12-02",
+     "id": "401910068",
+     "pModel": 0.7195,
+     "p": 0.7195,
+     "hit": 0.8042,
+     "n": 475,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910068",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-02T00:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Indiana Pacers",
+      "neutral": false,
+      "pHome": 0.7195,
+      "pick": "Cleveland Cavaliers",
+      "confidence": 0.7195,
+      "tier": "Strong",
+      "eloH": 1501,
+      "eloA": 1372,
+      "gamesH": 305,
+      "gamesA": 307,
+      "hfa": 25,
+      "eloDiff": 153.5,
+      "line": {
+       "spread": -3.5,
+       "total": 237.5,
+       "mlH": -155.0,
+       "mlA": 130.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7741,
+       "n": 177,
+       "cumHit": 0.8042,
+       "cumN": 475
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "119-124",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "102-121",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "108-122",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "128-119",
+        "opp": "Indiana Pacers",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "L",
+        "score": "121-124",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-19"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "107-108",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "87-111",
+        "opp": "Philadelphia 76ers",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "125-120",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "106-113",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-23"
+       },
+       {
+        "r": "L",
+        "score": "119-128",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-11-21"
+       }
+      ],
+      "recordH": {
+       "w": 9,
+       "l": 11,
+       "d": 0
+      },
+      "recordA": {
+       "w": 6,
+       "l": 14,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-21",
+        "home": "Cleveland Cavaliers",
+        "away": "Indiana Pacers",
+        "score": "128-119"
+       },
+       {
+        "date": "2026-04-05",
+        "home": "Cleveland Cavaliers",
+        "away": "Indiana Pacers",
+        "score": "117-108"
+       },
+       {
+        "date": "2026-01-07",
+        "home": "Indiana Pacers",
+        "away": "Cleveland Cavaliers",
+        "score": "116-120"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.65,
+     "margin": 1.0408,
+     "opp": 2.3,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.62,
+      "Bet365": 1.62,
+      "Betfair": 1.62,
+      "BetVictor": 1.58
+     },
+     "pricedAt": "2026-12-01T07:32:29Z",
+     "implied": 0.6061,
+     "pTested": 0.7195,
+     "fair": 0.5823,
+     "edge": -0.0392,
+     "context": {
+      "at": "2026-12-01T04:53:08Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Cleveland are without Evan Mobley (toe) and Nae'Qwan Tomlin (back) and have allowed 121.9 points per game since Mobley's injury, while Indiana are without Tyrese Haliburton, Ben Sheppard and Johnny Furphy, and Quenton Jackson is questionable for a personal reason.",
+      "numbers": "Cleveland are 9-11 and 8th in the East, scoring 117.4 and conceding 117.3 per game, 7-4 at home, 4-6 in their last 10 and on a three-game losing streak. Indiana are 6-14 and 12th, scoring 110.8 and conceding 115.1, 3-7 away, 3-7 in their last 10 and on a two-game losing streak. Cleveland won the last meeting 128-119 on Nov 20.",
+      "reads": 1,
+      "reason": "Cleveland are 9-11 on a three-game losing streak and without Evan Mobley, so the model's 72% looks high against a market price implying roughly 60% (Fox Sports standings; Archysport and bangthebook injury news).",
+      "sources": [
+       {
+        "title": "2026-27 NBA Standings: Conference - Fox Sports",
+        "url": "https://www.foxsports.com/nba/standings"
+       },
+       {
+        "title": "Cavaliers Host Pacers Without Haliburton After Three Straight Losses - Archysport",
+        "url": "https://www.archysport.com/2026/12/cavaliers-host-pacers-without-haliburton-after-three-straight-losses/"
+       },
+       {
+        "title": "Pacers vs Cavaliers Prediction, Pick & Odds - Bang the Book",
+        "url": "https://bangthebook.com/indiana-pacers-vs-cleveland-cavaliers-prediction-2026-12-01"
+       },
+       {
+        "title": "Pacers vs. Cavaliers: free picks & statistics - RealGM",
+        "url": "https://basketball.realgm.com/betting/picks/indiana-pacers-vs-cleveland-cavaliers-prediction-12-01-2026/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.63,
+     "lastOdds": 1.65,
+     "lastBest": 1.65,
+     "lastAt": "2026-12-01T09:04:58Z",
+     "lastPricedAt": "2026-12-01T09:05:41Z",
+     "lockPrice": {
+      "odds": 1.65,
+      "best": 1.65,
+      "book": null,
+      "at": "2026-12-01T09:04:58Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Houston Rockets v Toronto Raptors",
+     "home": "Houston Rockets",
+     "away": "Toronto Raptors",
+     "pick": "Houston Rockets",
+     "comp": "NBA",
+     "when": "2026-12-02T01:30Z",
+     "date": "2026-12-02",
+     "id": "401910072",
+     "pModel": 0.7549,
+     "p": 0.7549,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910072",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-02T01:30Z",
+      "home": "Houston Rockets",
+      "away": "Toronto Raptors",
+      "neutral": false,
+      "pHome": 0.7549,
+      "pick": "Houston Rockets",
+      "confidence": 0.7549,
+      "tier": "Strong",
+      "eloH": 1643,
+      "eloA": 1483,
+      "gamesH": 280,
+      "gamesA": 272,
+      "hfa": 25,
+      "eloDiff": 185.5,
+      "line": {
+       "spread": -6.5,
+       "total": 216.5,
+       "mlH": -249.0,
+       "mlA": 205.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "110-105",
+        "opp": "Los Angeles Lakers",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "W",
+        "score": "131-93",
+        "opp": "Philadelphia 76ers",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "116-104",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "116-104",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "124-133",
+        "opp": "Denver Nuggets",
+        "home": false,
+        "date": "2026-11-21"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "118-105",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "124-100",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "111-116",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "105-102",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "L",
+        "score": "99-103",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-11-19"
+       }
+      ],
+      "recordH": {
+       "w": 16,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 8,
+       "l": 11,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-11",
+        "home": "Houston Rockets",
+        "away": "Toronto Raptors",
+        "score": "113-99"
+       },
+       {
+        "date": "2025-10-29",
+        "home": "Toronto Raptors",
+        "away": "Houston Rockets",
+        "score": "121-139"
+       },
+       {
+        "date": "2025-02-09",
+        "home": "Houston Rockets",
+        "away": "Toronto Raptors",
+        "score": "94-87"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.4,
+     "margin": 1.0422,
+     "opp": 3.05,
+     "src": "ESPN, DraftKings moneyline",
+     "pricedAt": "2026-12-01T07:32:29Z",
+     "implied": 0.7143,
+     "pTested": 0.7549,
+     "fair": 0.6854,
+     "edge": -0.0404,
+     "context": {
+      "at": "2026-12-01T04:53:08Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Leonard (knee) and Barrett (hamstring, back around Dec 13) are out for Toronto, whose Allen Graves is day-to-day with a hip problem, while Houston's listed absence is Steven Adams (knee), though one source lists Isaiah Crawford instead, so the Houston injury report is inconsistent.",
+      "numbers": "Houston are 15-5 and 3rd in the West, scoring 118.7 and allowing 109.1 per game, with a 10-1 home record, 8-2 in their last 10 and a W3 streak. Toronto are 8-11 and 9th in the East, scoring 112.5 and allowing 110.7, 4-4 away and 3-7 in their last 10. They have won their last two (118-105 v Denver, 124-100 v Nets), and the last five also include a 116-111 loss to Milwaukee, a 105-102 win at Detroit",
+      "reads": 1,
+      "reason": "Toronto are without Kawhi Leonard and RJ Barrett while Houston are 10-1 at home, and the only Houston absence listed is a minor one (Steven Adams, per ESPN and HoopsNightly).",
+      "sources": [
+       {
+        "title": "Raptors vs. Rockets (2 Dec, 2026) - ESPN",
+        "url": "https://africa.espn.com/nba/game/_/gameId/401910072/raptors-rockets"
+       },
+       {
+        "title": "Raptors at Rockets Tue, Dec 1: TV, time, how to watch - HoopsNightly",
+        "url": "https://hoopsnightly.com/games/2026-12-01-tor-at-hou"
+       },
+       {
+        "title": "2026-27 NBA Standings: Conference - FOX Sports",
+        "url": "https://www.foxsports.com/nba/standings"
+       },
+       {
+        "title": "Raptors vs Rockets Prediction, Pick & Odds - BangTheBook",
+        "url": "https://bangthebook.com/toronto-raptors-vs-houston-rockets-prediction-2026-12-01/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.38,
+     "lastOdds": 1.44,
+     "lastBest": 1.44,
+     "lastAt": "2026-12-01T09:04:58Z",
+     "lastPricedAt": "2026-12-01T09:05:41Z",
+     "lockPrice": {
+      "odds": 1.44,
+      "best": 1.44,
+      "book": null,
+      "at": "2026-12-01T09:04:58Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-01T07:32:26Z",
+   "archivedAt": "2026-12-01T09:04:58Z"
+  },
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 3.29,
+   "p": 0.3426,
+   "pFair": 0.2547,
+   "implied": 0.3037,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "tennis",
+     "event": "Mina Hodzic v Samira De Stefano",
+     "pick": "Samira De Stefano",
+     "tour": "WTA",
+     "tournament": "Open Angers Loire Trélazé",
+     "players": [
+      "Mina Hodzic",
+      "Samira De Stefano"
+     ],
+     "comp": "Open Angers Loire Trélazé Round 1",
+     "when": "2026-12-01T09:00:00Z",
+     "timeEst": false,
+     "date": "2026-12-01",
+     "id": "186871",
+     "fx": {
+      "id": "186871",
+      "espn": [
+       "Mina Hodzic",
+       "Samira De Stefano"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-01",
+      "time": "09:00",
+      "timeTbc": false,
+      "tournament": "Open Angers Loire Trélazé",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Mina Hodzic",
+      "playerB": "Samira De Stefano",
+      "ratingA": {
+       "elo": 1786,
+       "matches": 271,
+       "surfaceElo": 1669
+      },
+      "ratingB": {
+       "elo": 2042,
+       "matches": 230,
+       "surfaceElo": 1827
+      },
+      "p": {
+       "a": 0.2134,
+       "b": 0.7866
+      },
+      "pick": "Samira De Stefano",
+      "confidence": 0.7866,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": null,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.8286,
+       "n": 70,
+       "cumHit": 0.8286,
+       "cumN": 70,
+       "quoted": 0.7733,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.7866,
+     "p": 0.7866,
+     "hit": 0.8286,
+     "n": 70,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.25,
+     "best": 1.25,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 4.1,
+     "draw": null,
+     "margin": 1.0439,
+     "pricedAt": "2026-12-01T06:48:38Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8,
+     "pTested": 0.7866,
+     "fair": 0.7664,
+     "edge": -0.042,
+     "context": {
+      "verdict": "clear",
+      "reason": "Nothing found argues against the pick: De Stefano is ranked about 100 places higher (205 v 304 per Tipsterio) and won their only 2026 meeting 6-7, 6-2, 6-3 (Tennis Explorer), and no injury or withdrawal news turned up for either player.",
+      "numbers": "Tennis, so no league table. De Stefano: 2026 record 34-12 per CoreTennis, 7 wins in her last 10 (Scores24), won the Ljubljana WTA 125 in September, last five 3W-2L (Tipsterio), ranked about 205-209. Hodzic: ranked about 286-304, last five 1W-4L and described as barely winning since September (Tipsterio), lost the first set in 8 of her last 9 matches (Scores24).",
+      "news": "Nothing significant: no injury, illness or retirement reports for either player, and this is a WTA 125 indoor hard-court event where both are unseeded in the Round of 32. The WTA order of play listed the match as in progress, and I found no result yet.",
+      "sources": [
+       {
+        "title": "Open Angers Loire Trélazé 2026 Order of Play (WTA)",
+        "url": "https://www.wtatennis.com/tournaments/2056/angers-125/2026/order-of-play"
+       },
+       {
+        "title": "De Stefano vs Hodzic Prediction for 1 December 2026 (Scores24)",
+        "url": "https://scores24.live/en/tennis/m-29-11-2026-de-stefano-samira-hodzic-mina-prediction"
+       },
+       {
+        "title": "Samira De Stefano vs Mina Hodzic Wett Tipp & Prognose (Tipsterio)",
+        "url": "https://tipsterio.de/sportwetten-tipps/samira-de-stefano-vs-mina-hodzic-wett-tipp-prognose-01-12-2026"
+       },
+       {
+        "title": "Mina Hodzic - Tennis Explorer",
+        "url": "https://www.tennisexplorer.com/player/hodzic-4835b/"
+       }
+      ],
+      "at": "2026-12-01T06:48:34Z",
+      "model": "claude-sonnet-5-5",
+      "reads": 2
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.25
+    },
+    {
+     "sport": "tennis",
+     "event": "Greet Minnen v Lidia Encheva",
+     "pick": "Greet Minnen",
+     "tour": "WTA",
+     "tournament": "Open Angers Loire Trélazé",
+     "players": [
+      "Greet Minnen",
+      "Lidia Encheva"
+     ],
+     "comp": "Open Angers Loire Trélazé Round 1",
+     "when": "2026-12-01T12:00:00Z",
+     "timeEst": false,
+     "date": "2026-12-01",
+     "id": "186851",
+     "fx": {
+      "id": "186851",
+      "espn": [
+       "Greet Minnen",
+       "Lidia Encheva"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "timeTbc": false,
+      "tournament": "Open Angers Loire Trélazé",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Greet Minnen",
+      "playerB": "Lidia Encheva",
+      "ratingA": {
+       "elo": 2103,
+       "matches": 429,
+       "surfaceElo": 1944
+      },
+      "ratingB": {
+       "elo": 1863,
+       "matches": 157,
+       "surfaceElo": 1694
+      },
+      "p": {
+       "a": 0.802,
+       "b": 0.198
+      },
+      "pick": "Greet Minnen",
+      "confidence": 0.802,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": null,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.7895,
+       "n": 38,
+       "cumHit": 0.7895,
+       "cumN": 38,
+       "quoted": 0.8233,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.802,
+     "p": 0.802,
+     "hit": 0.7895,
+     "n": 38,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.12,
+     "best": 1.12,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 6.16,
+     "draw": null,
+     "margin": 1.0544,
+     "pricedAt": "2026-12-01T06:48:38Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8929,
+     "pTested": 0.7895,
+     "fair": 0.8468,
+     "edge": -0.1158,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.12,
+     "lastOdds": 1.12,
+     "lastBest": 1.12,
+     "lastAt": "2026-12-01T09:04:58Z",
+     "lastPricedAt": "2026-12-01T09:05:03Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Cleveland Cavaliers v Indiana Pacers",
+     "home": "Cleveland Cavaliers",
+     "away": "Indiana Pacers",
+     "pick": "Cleveland Cavaliers",
+     "comp": "NBA",
+     "when": "2026-12-02T00:00Z",
+     "date": "2026-12-02",
+     "id": "401910068",
+     "pModel": 0.7195,
+     "p": 0.7195,
+     "hit": 0.8042,
+     "n": 475,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910068",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-02T00:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Indiana Pacers",
+      "neutral": false,
+      "pHome": 0.7195,
+      "pick": "Cleveland Cavaliers",
+      "confidence": 0.7195,
+      "tier": "Strong",
+      "eloH": 1501,
+      "eloA": 1372,
+      "gamesH": 305,
+      "gamesA": 307,
+      "hfa": 25,
+      "eloDiff": 153.5,
+      "line": {
+       "spread": -3.5,
+       "total": 237.5,
+       "mlH": -148.0,
+       "mlA": 125.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7741,
+       "n": 177,
+       "cumHit": 0.8042,
+       "cumN": 475
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "119-124",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "102-121",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "108-122",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "128-119",
+        "opp": "Indiana Pacers",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "L",
+        "score": "121-124",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-19"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "107-108",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "87-111",
+        "opp": "Philadelphia 76ers",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "125-120",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "106-113",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-23"
+       },
+       {
+        "r": "L",
+        "score": "119-128",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-11-21"
+       }
+      ],
+      "recordH": {
+       "w": 9,
+       "l": 11,
+       "d": 0
+      },
+      "recordA": {
+       "w": 6,
+       "l": 14,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-21",
+        "home": "Cleveland Cavaliers",
+        "away": "Indiana Pacers",
+        "score": "128-119"
+       },
+       {
+        "date": "2026-04-05",
+        "home": "Cleveland Cavaliers",
+        "away": "Indiana Pacers",
+        "score": "117-108"
+       },
+       {
+        "date": "2026-01-07",
+        "home": "Indiana Pacers",
+        "away": "Cleveland Cavaliers",
+        "score": "116-120"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.68,
+     "margin": 1.0397,
+     "opp": 2.25,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.62,
+      "Bet365": 1.62,
+      "Betfair": 1.62,
+      "BetVictor": 1.58
+     },
+     "pricedAt": "2026-12-01T06:49:08Z",
+     "implied": 0.5952,
+     "pTested": 0.7195,
+     "fair": 0.5725,
+     "edge": -0.0382,
+     "context": {
+      "at": "2026-12-01T04:53:08Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Cleveland are without Evan Mobley (toe) and Nae'Qwan Tomlin (back) and have allowed 121.9 points per game since Mobley's injury, while Indiana are without Tyrese Haliburton, Ben Sheppard and Johnny Furphy, and Quenton Jackson is questionable for a personal reason.",
+      "numbers": "Cleveland are 9-11 and 8th in the East, scoring 117.4 and conceding 117.3 per game, 7-4 at home, 4-6 in their last 10 and on a three-game losing streak. Indiana are 6-14 and 12th, scoring 110.8 and conceding 115.1, 3-7 away, 3-7 in their last 10 and on a two-game losing streak. Cleveland won the last meeting 128-119 on Nov 20.",
+      "reads": 1,
+      "reason": "Cleveland are 9-11 on a three-game losing streak and without Evan Mobley, so the model's 72% looks high against a market price implying roughly 60% (Fox Sports standings; Archysport and bangthebook injury news).",
+      "sources": [
+       {
+        "title": "2026-27 NBA Standings: Conference - Fox Sports",
+        "url": "https://www.foxsports.com/nba/standings"
+       },
+       {
+        "title": "Cavaliers Host Pacers Without Haliburton After Three Straight Losses - Archysport",
+        "url": "https://www.archysport.com/2026/12/cavaliers-host-pacers-without-haliburton-after-three-straight-losses/"
+       },
+       {
+        "title": "Pacers vs Cavaliers Prediction, Pick & Odds - Bang the Book",
+        "url": "https://bangthebook.com/indiana-pacers-vs-cleveland-cavaliers-prediction-2026-12-01"
+       },
+       {
+        "title": "Pacers vs. Cavaliers: free picks & statistics - RealGM",
+        "url": "https://basketball.realgm.com/betting/picks/indiana-pacers-vs-cleveland-cavaliers-prediction-12-01-2026/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.68,
+     "lastOdds": 1.65,
+     "lastBest": 1.65,
+     "lastAt": "2026-12-01T09:04:58Z",
+     "lastPricedAt": "2026-12-01T09:05:41Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Houston Rockets v Toronto Raptors",
+     "home": "Houston Rockets",
+     "away": "Toronto Raptors",
+     "pick": "Houston Rockets",
+     "comp": "NBA",
+     "when": "2026-12-02T01:30Z",
+     "date": "2026-12-02",
+     "id": "401910072",
+     "pModel": 0.7549,
+     "p": 0.7549,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910072",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-02T01:30Z",
+      "home": "Houston Rockets",
+      "away": "Toronto Raptors",
+      "neutral": false,
+      "pHome": 0.7549,
+      "pick": "Houston Rockets",
+      "confidence": 0.7549,
+      "tier": "Strong",
+      "eloH": 1643,
+      "eloA": 1483,
+      "gamesH": 280,
+      "gamesA": 272,
+      "hfa": 25,
+      "eloDiff": 185.5,
+      "line": {
+       "spread": -6.5,
+       "total": 217.5,
+       "mlH": -249.0,
+       "mlA": 205.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "110-105",
+        "opp": "Los Angeles Lakers",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "W",
+        "score": "131-93",
+        "opp": "Philadelphia 76ers",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "116-104",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "116-104",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "124-133",
+        "opp": "Denver Nuggets",
+        "home": false,
+        "date": "2026-11-21"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "118-105",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "124-100",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "111-116",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "105-102",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "r": "L",
+        "score": "99-103",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-11-19"
+       }
+      ],
+      "recordH": {
+       "w": 16,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 8,
+       "l": 11,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-11",
+        "home": "Houston Rockets",
+        "away": "Toronto Raptors",
+        "score": "113-99"
+       },
+       {
+        "date": "2025-10-29",
+        "home": "Toronto Raptors",
+        "away": "Houston Rockets",
+        "score": "121-139"
+       },
+       {
+        "date": "2025-02-09",
+        "home": "Houston Rockets",
+        "away": "Toronto Raptors",
+        "score": "94-87"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.4,
+     "margin": 1.0422,
+     "opp": 3.05,
+     "src": "ESPN, DraftKings moneyline",
+     "pricedAt": "2026-12-01T06:49:08Z",
+     "implied": 0.7143,
+     "pTested": 0.7549,
+     "fair": 0.6854,
+     "edge": -0.0404,
+     "context": {
+      "at": "2026-12-01T04:53:08Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Leonard (knee) and Barrett (hamstring, back around Dec 13) are out for Toronto, whose Allen Graves is day-to-day with a hip problem, while Houston's listed absence is Steven Adams (knee), though one source lists Isaiah Crawford instead, so the Houston injury report is inconsistent.",
+      "numbers": "Houston are 15-5 and 3rd in the West, scoring 118.7 and allowing 109.1 per game, with a 10-1 home record, 8-2 in their last 10 and a W3 streak. Toronto are 8-11 and 9th in the East, scoring 112.5 and allowing 110.7, 4-4 away and 3-7 in their last 10. They have won their last two (118-105 v Denver, 124-100 v Nets), and the last five also include a 116-111 loss to Milwaukee, a 105-102 win at Detroit",
+      "reads": 1,
+      "reason": "Toronto are without Kawhi Leonard and RJ Barrett while Houston are 10-1 at home, and the only Houston absence listed is a minor one (Steven Adams, per ESPN and HoopsNightly).",
+      "sources": [
+       {
+        "title": "Raptors vs. Rockets (2 Dec, 2026) - ESPN",
+        "url": "https://africa.espn.com/nba/game/_/gameId/401910072/raptors-rockets"
+       },
+       {
+        "title": "Raptors at Rockets Tue, Dec 1: TV, time, how to watch - HoopsNightly",
+        "url": "https://hoopsnightly.com/games/2026-12-01-tor-at-hou"
+       },
+       {
+        "title": "2026-27 NBA Standings: Conference - FOX Sports",
+        "url": "https://www.foxsports.com/nba/standings"
+       },
+       {
+        "title": "Raptors vs Rockets Prediction, Pick & Odds - BangTheBook",
+        "url": "https://bangthebook.com/toronto-raptors-vs-houston-rockets-prediction-2026-12-01/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.4,
+     "lastOdds": 1.44,
+     "lastBest": 1.44,
+     "lastAt": "2026-12-01T09:04:58Z",
+     "lastPricedAt": "2026-12-01T09:05:41Z"
+    }
+   ],
+   "tested": 0.2947,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 3.29,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-01T06:48:34Z",
+   "checked": "2026-12-01T06:48:34Z",
+   "lockAt": "2026-12-01T09:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-01T09:04:58Z"
+  }
+ ]
+}
