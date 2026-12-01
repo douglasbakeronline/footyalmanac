@@ -1,0 +1,149 @@
+"""A second source for the graded US sports and rugby (1 Dec 2026, #472):
+sports_check.py matches each graded game to API-Sports' list of the date,
+names the ones scored another way in periods/sports-check.json, and
+tools/card_integrity.py raises one when it is a leg Douglas staked."""
+import json, os, sys, tempfile, unittest
+from datetime import datetime, timezone
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, "tools"))
+import sports_check as SC
+import card_integrity as CI
+
+NOW = datetime(2026, 12, 1, 9, 0, tzinfo=timezone.utc)
+
+
+def graded(here, rows):
+    json.dump({"graded": rows}, open(os.path.join(here, "sports-graded.json"), "w"))
+
+
+def row(rid="1", sport="nba", home="Utah Jazz", away="Los Angeles Lakers", score=(123, 132), when="2026-11-30T21:00Z"):
+    return {"id": rid, "sport": sport, "home": home, "away": away, "score": list(score), "when": when, "pick": away}
+
+
+def bball(home="Utah Jazz", away="Los Angeles Lakers", h=123, a=132, st="FT", t="2026-11-30T21:00:00+00:00", gid=77):
+    return {"id": gid, "date": t, "status": {"short": st}, "teams": {"home": {"name": home}, "away": {"name": away}},
+            "scores": {"home": {"total": h}, "away": {"total": a}}}
+
+
+def nfl(h=20, a=17, gid=88):
+    # American football nests id, date and status under "game"
+    return {"game": {"id": gid, "date": {"timestamp": int(datetime(2026, 11, 30, 18, 0, tzinfo=timezone.utc).timestamp())},
+                     "status": {"short": "FT"}},
+            "teams": {"home": {"name": "Kansas City Chiefs"}, "away": {"name": "Denver Broncos"}},
+            "scores": {"home": {"total": h}, "away": {"total": a}}}
+
+
+class Fetcher:
+    def __init__(self, by_host): self.by_host, self.urls = by_host, []
+    def __call__(self, url):
+        self.urls.append(url)
+        host = url.split("/")[2]
+        return {"response": self.by_host.get(host, []), "errors": []}
+
+
+class Build(unittest.TestCase):
+    def run_once(self, here, fetch, log=None):
+        cache = os.path.join(here, ".afcache")
+        return SC.build(here, now=NOW, cache_dir=cache, fetch=fetch, log=log)
+
+    def state(self, here):
+        return json.load(open(os.path.join(here, "periods", SC.STATE)))
+
+    def test_agree_and_not_asked_again(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            f = Fetcher({"v1.basketball.api-sports.io": [bball()]})
+            self.assertEqual(self.run_once(here, f), (1, 1, 0))
+            self.assertEqual(self.state(here)["agree"], {"1": "2026-11-30"})
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))
+            self.assertEqual(len(f.urls), 1)
+            self.assertIn("/games?date=2026-11-30", f.urls[0])
+
+    def test_disagreement_named_then_dropped_on_regrade(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row(score=(0, 0))])
+            log = []
+            self.assertEqual(self.run_once(here, Fetcher({"v1.basketball.api-sports.io": [bball()]}), log), (1, 0, 1))
+            e = self.state(here)["disagree"]["1"]
+            self.assertEqual((e["graded"], e["as"], e["asId"], e["sim"]), ([0, 0], [123, 132], 77, [1.0, 1.0]))
+            self.assertTrue(any("graded 0-0, API-Sports 123-132" in l for l in log), log)
+            self.assertIn(("2026-11-30", "Utah Jazz", "Los Angeles Lakers"), SC.disagreements(here))
+            graded(here, [row()])                     # regraded
+            self.run_once(here, Fetcher({}))
+            self.assertEqual(self.state(here)["disagree"], {})
+
+    def test_american_football_shape_and_swapped_sides(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row("2", "nfl", "Kansas City Chiefs", "Denver Broncos", (20, 17), "2026-11-30T18:00Z"),
+                          row("3", "rugby", "Saracens", "Sale Sharks", (17, 21), "2026-11-30T15:00Z")])
+            rugby = {"id": 5, "date": "2026-11-30T15:00:00+00:00", "status": {"short": "FT"},
+                     "teams": {"home": {"name": "Sale Sharks"}, "away": {"name": "Saracens"}},
+                     "scores": {"home": 21, "away": 17}}    # rugby scores are plain numbers, listed the other way
+            f = Fetcher({"v1.american-football.api-sports.io": [nfl()], "v1.rugby.api-sports.io": [rugby]})
+            self.assertEqual(self.run_once(here, f), (2, 2, 0))
+
+    def test_unfinished_or_unmatched_tried_twice_then_left(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            f = Fetcher({"v1.basketball.api-sports.io": [bball(st="Q4")]})
+            self.run_once(here, f)
+            os.remove(os.path.join(here, ".afcache", "apisports2-basketball-results-2026-11-30.json"))
+            self.run_once(here, f)
+            self.assertEqual(self.state(here)["missed"], {"1": 2})
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))
+
+    def test_far_start_not_matched(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            f = Fetcher({"v1.basketball.api-sports.io": [bball(t="2026-11-30T03:00:00+00:00", h=99, a=98)]})
+            self.assertEqual(self.run_once(here, f), (1, 0, 0))
+
+    def test_old_games_and_college_left_out(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row(when="2026-11-20T21:00Z"), row("9", sport="ncaab")])
+            f = Fetcher({})
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))
+            self.assertEqual(f.urls, [])
+
+    def test_no_calls_without_key_or_on_a_push_build(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            old = {k: os.environ.pop(k, None) for k in ("API_FOOTBALL_KEY", "AF_FRUGAL")}
+            try:
+                log = []
+                self.assertEqual(SC.build(here, now=NOW, log=log), (1, 0, 0))
+                self.assertIn("no key", log[0])
+                os.environ["API_FOOTBALL_KEY"] = "x"; os.environ["AF_FRUGAL"] = "1"
+                log = []
+                self.assertEqual(SC.build(here, now=NOW, log=log), (1, 0, 0))
+                self.assertIn("push build", log[0])
+            finally:
+                for k, v in old.items():
+                    os.environ.pop(k, None)
+                    if v is not None: os.environ[k] = v
+
+
+class Integrity(unittest.TestCase):
+    def rec(self, sport="nba", name="Card 2x", date="2026-11-30"):
+        return [{"date": date, "groups": [{"name": name, "legs": [
+            {"event": "Utah Jazz v Los Angeles Lakers", "pick": "Los Angeles Lakers", "sport": sport,
+             "status": "won", "when": "2026-11-30T21:00Z"}]}]}]
+
+    def dis(self, sim=(1.0, 1.0)):
+        return {("2026-11-30", "Utah Jazz", "Los Angeles Lakers"):
+                {"sport": "nba", "graded": [123, 132], "as": [132, 123], "asId": 77, "sim": list(sim)}}
+
+    def test_staked_sports_leg_raised(self):
+        out = CI.result_disagrees(self.rec(), self.dis())
+        self.assertEqual(len(out), 1)
+        self.assertEqual((out[0]["graded"], out[0]["apiSports"], out[0]["asId"]), ("123-132", "132-123", 77))
+
+    def test_not_raised(self):
+        self.assertEqual(CI.result_disagrees(self.rec(sport="nfl"), self.dis()), [])        # another sport's entry
+        self.assertEqual(CI.result_disagrees(self.rec(name="Model 2x"), self.dis()), [])
+        self.assertEqual(CI.result_disagrees(self.rec(), self.dis(sim=(1.0, 0.5))), [])
+        self.assertEqual(CI.result_disagrees(self.rec(date="2026-11-29"), self.dis()), [])  # before the check began
+
+
+if __name__ == "__main__":
+    unittest.main()

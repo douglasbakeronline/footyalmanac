@@ -22,7 +22,9 @@ named in periods/disagree.json (both scores, API-Football's names and how
 closely they match) and in the build log, and dropped again when the record is
 regraded. tools/card_integrity.py reads it for the legs Douglas stakes.
 
-The US sports, rugby and college sports keep their points by period in
+The US sports and rugby have their own second-source check since 1 Dec 2026
+(sports_check.py, API-Sports' final scores, periods/sports-check.json), run
+from this file's main. They, and the college sports, keep their points by period in
 history-sports/ (sports._game, `hp` / `ap`); tennis keeps every set score in
 tennis-record.json's notes. So this file is football's only.
 
@@ -230,3 +232,14 @@ if __name__ == "__main__":
     k, b = check()
     print(f"periods: {k} football fixtures with a half-time score on file" + (f", {b} disagree with the record" if b else ""),
           file=sys.stderr)
+    # 1 Dec 2026 (#472): the US sports and rugby against API-Sports' final
+    # scores (sports_check.py), run here so deploy.yml needs no new step.
+    # Its failure never costs the half times above.
+    try:
+        import sports_check
+        lines = []
+        sports_check.build(log=lines)
+        for line in lines:
+            print(line, file=sys.stderr)
+    except Exception as e:
+        print(f"sports check failed: {type(e).__name__}: {e}", file=sys.stderr)

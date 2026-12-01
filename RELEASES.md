@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-sports-crosscheck: graded NBA, NFL, MLB and rugby results checked against API-Sports (tag pending)
+
+**For a reader:** nothing changes on the page. Every graded game of the sports the Card can take is now checked against a second source, API-Sports' final score, the day after it is played; a disagreement is named in the build log and, when it is a leg of a slip Douglas stakes, raised by the nightly Card review's integrity check. Football has had this since 25 Nov (API-Football); the US sports and rugby had only ESPN. Part of #472.
+
+**Evidence:** none needed for a check that changes no number. 24 graded games sat in the window on 30 Nov's file, so one or two calls a product a build, counted in the price ledger; none on a push build or without the key. Tested on stubs for both API-Sports shapes (American football nests the game; rugby's scores are numbers), sides listed the other way, unfinished games, a regrade.
+
+**Files:** `sports_check.py` (new), `periods.py` (runs it from its main, so `deploy.yml` is unchanged), `tools/card_integrity.py` (`result-disagrees` reads both files, `SPORTS_FROM`), `tests/test_sports_check.py`, `claude/results-crosscheck-sports-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** grading, the record, the Card's rules, the college sports and tennis (no safe second source).
+
+**Roll back:** `git revert` this commit; `periods/sports-check.json` is then left unread.
+
 ## 2026-11-30-pay15-row: the 1.5x payout (`pay15`) as a row of the Card review's decisions table (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. The nightly Card review's decisions table has a row for `pay15`, the Card built as a 1.5x instead of the 2x, the other variant the 30 Nov review found ahead of live at both prices. It is **due** when the pool has it ahead at the first and the last pre-start price (p(worse) 0.30 or under, 100+ legs at each) and it is ahead on both football-data seasons; a pass goes to Douglas (the payout order is his, and a second group changes the Card's shape).
