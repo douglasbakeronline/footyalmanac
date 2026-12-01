@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-01-edge-retest: Edge over the price, sixth run: still none (tag pending)
+
+**What changed:** a note only. Nothing on the site changes.
+**Evidence:** legs 2 / 4 / 6 points above the bookmakers' fair chance landed -1.5 / -2.1 / -1.5 on 2025-26 (n 4,120 / 2,555 / 1,555) and -1.6 / -1.5 / -0.8 on 2026-27 (n 1,647 / 1,087 / 720); no 250+ cell positive on both; control (model below price) +2.3 / +2.0.
+**Files:** `claude/odds-edge-retest-2026-12-01.md`, `claude/odds-groupings.md`, `RELEASES.md`.
+**Not changed:** `MAX_ABOVE_BOOK`, any group rule, any model.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-af-limit-lapse: a /status refusal for the day's limit warned as the lapse (tag pending)
 
 **For a reader:** while the paid feed is lapsed, the coverage line and the briefing pushes say "the plan has most likely lapsed" on every build, not only the first of the day.
