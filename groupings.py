@@ -2338,6 +2338,37 @@ def fault_under(l, patch):
     finally:
         g.update(saved)
 
+# 1 Dec 2026 (Douglas, shown the rule with the best five-season replay on
+# file: "add a filter tab for this somewhere on site so I can see what daily
+# fixtures are included in this rule"): Lopsided. The Card's own leg rule for
+# the model's picks with the football opposition at 5.0 or longer, the replay
+# variant `m7opp5` (rule 12): core leagues, the price in CARD_ODDS, the model at
+# CARD_FAIR_MIN+ and at or above the bookmakers' chance, nothing the Daily List
+# excludes for blindness. On five football-data seasons that Card won 73 of 150
+# groups, +17.5%, ahead of the Card without the floor in all five (p(worse)
+# 0.014, 450 legs; claude/card-m7opp-2026-11-15.md). The three constants that
+# define it are pinned here, so the flag is that rule whatever the live Card
+# runs. Display only: a mark on the page's price entry (`lop`), read by the
+# Show filter of that name; no Card, list, model or record reads it.
+# claude/lopsided-filter-2026-12-01.md.
+LOPSIDED_PATCH = {"CARD_MODEL_EDGE": 0.0, "CARD_CORE_ONLY": True, "CARD_MODEL_OPP_MIN": {"football": 5.0}}
+
+def lopsided(l):
+    """True when the rule above admits the leg. A leg missing anything the
+    rule reads (a price, the model's number) is not known to pass: False."""
+    if l.get("sport") != "football": return False
+    try:
+        return fault_under(l, LOPSIDED_PATCH) is None
+    except (KeyError, TypeError):
+        return False
+
+def _pool_priced(r):
+    """A pool row as it stood at its first real price: a row first archived as
+    an estimate takes its `priced` block (archive_pool); with neither a real
+    price nor the block it stays an estimate, which no price rule admits."""
+    pr = r.get("priced") or {}
+    return dict(r, **pr, est=bool(r.get("est")) and not pr)
+
 def rule12_fault(l):
     """What rule 12's two bookmaker conditions alone say of a leg the live
     rule admitted (18 Nov 2026): the value demand, then the football
@@ -3358,7 +3389,9 @@ def board_prices(L):
                                           "t": l.get("pricedAt"), **({"x": l["exchange"]} if l.get("exchange") else {}),
                                           # 20 Nov 2026: the bookmakers' fair chance for the pick, for the
                                           # page's Bookies mark (tools/market_gap.py). Display only.
-                                          **({"f": l["fair"]} if l.get("fair") is not None else {})}
+                                          **({"f": l["fair"]} if l.get("fair") is not None else {}),
+                                          # 1 Dec 2026: the Lopsided filter's mark (lopsided, above). Display only.
+                                          **({"lop": 1} if lopsided(l) else {})}
     return out
 
 PAST_PRICE_DAYS = (-1, 0)   # yesterday's and today's pool files
@@ -3395,7 +3428,10 @@ def past_prices(have, now=None, pool_dir=None):
                       # 19 Nov 2026: the other side's and the draw's last price too, for
                       # the Bookies line under the bar on a started Daily List row
                       "opp": r.get("lastOpp") or r.get("opp"), "draw": r.get("draw"), "pk": r.get("pick"),
-                      **({"f": f} if (f := r.get("fair") if r.get("fair") is not None else (r.get("priced") or {}).get("fair")) is not None else {})}
+                      **({"f": f} if (f := r.get("fair") if r.get("fair") is not None else (r.get("priced") or {}).get("fair")) is not None else {}),
+                      # 1 Dec 2026: Lopsided as the row stood at its first real price, so a
+                      # game started today or yesterday keeps its mark
+                      **({"lop": 1} if lopsided(_pool_priced(r)) else {})}
     return out
 
 def list_books_page(L, dates, now=None):

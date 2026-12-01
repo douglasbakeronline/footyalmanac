@@ -4,6 +4,20 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-01-lopsided: Lopsided, a filter for the Card's best-tested football rule (tag pending)
+
+**For a reader:** a third button, **Lopsided**, at the end of the Daily List's Sport filters after Prime and Upset watch, and a Show option of the same name on the Football tab. It keeps the football picks in the main leagues priced 1.15 to 1.90 where the model is at 60%+ and at or above the bookmakers' chance and the other side is priced 5.0 or longer. On the list it shows them whatever the Confidence filter says. Asked for by Douglas on 1 Dec.
+
+**Evidence:** the rule is the Card's own leg rule with the opposition test, the replay variant `m7opp5`: as groups of three paying about 2x it won 73 of 150 groups over five football-data seasons, +17.5% at the average price, ahead of the same Card without the test in all five (p(worse) 0.014, 450 legs; `claude/card-m7opp-2026-11-15.md`). The page says it is tested as groups, with one losing season in four.
+
+**Checked:** `tests/test_lopsided.py`; headless Chrome at 1280 and 400 wide on a local build with six marked fixtures, no page errors and no sideways scroll.
+
+**Files:** `groupings.py` (`LOPSIDED_PATCH`, `lopsided`, `_pool_priced`, the `lop` mark in `board_prices` and `past_prices`), `index.html` (`LOPSIDED`, `lopsidedOk`, `lopsidedWhat`, the list's and the Football tab's Show options), `tests/test_lopsided.py`, `tests/test_upset_watch.py`, `claude/lopsided-filter-2026-12-01.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the Card (`CARD_RULE` 14), the Daily List's picks and order, any model number, any record. Display only.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-01-prime-seasons: Prime's football rule replayed on past seasons, advisory (tag pending)
 
 **For a reader:** nothing on the site changes. Prime stays a display filter.

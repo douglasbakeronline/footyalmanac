@@ -2552,7 +2552,7 @@ const BANDS = [
    Display only: nothing is re-ranked or regraded. */
 const FILT_KEY = "almanacFilters";
 const SHOW_LABEL = {all: "Every pick", list: "Daily List", reserve: "Reserve", other: "Board only",
-  hill: "At William Hill", edge: "Edge", open: "Still to start", read: "Confident only", prime: "Prime", upset: "Upset watch"};
+  hill: "At William Hill", edge: "Edge", open: "Still to start", read: "Confident only", prime: "Prime", upset: "Upset watch", lopsided: "Lopsided"};
 const ORDER_LABEL = {strength: "Strongest", time: "Kick-off time", upset: "Upsets", goals: "Goals", sport: "Sport", tag: "List first"};
 const own = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
 function fClean(v){
@@ -2604,11 +2604,11 @@ let BETS_SPORTS = fSportLoad("betsSport"), SCALE_SPORTS = fSportLoad("scaleSport
    page's own set; `unset` / `clear` reset the page's own filters (football's
    competitions). Functions are read late, so later declarations are fine. */
 const FVIEWS = {
-  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset"], order: ["strength", "time"],
+  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset", "lopsided"], order: ["strength", "time"],
          sport: {get: () => LIST_SPORTS, set: v => { LIST_SPORTS = v; listSportSave(); }}, redraw: () => renderList()},
   starred: {show: ["all", "list", "reserve", "other", "edge", "open"], order: ["strength", "time", "sport", "tag"],
             sport: {get: () => STAR.sports, set: v => { STAR.sports = v; saveStarView(); }}, redraw: () => renderStarred()},
-  fixtures: {show: ["all", "read", "list", "reserve", "edge"], order: ["strength", "upset", "goals", "time"],
+  fixtures: {show: ["all", "read", "list", "reserve", "edge", "lopsided"], order: ["strength", "upset", "goals", "time"],
              unset: k => { if(k === "comp") fbClearComps(); }, clear: () => fbClearComps(),
              before: a => { if(a === "show") state.open = null; }, redraw: () => render()},
   tennis: {show: ["all", "list", "reserve"], order: ["strength", "time"], redraw: () => renderTennis()},
@@ -4333,6 +4333,36 @@ function upsetOk(it){
   const conf = it.g.confidence || 0, b = conf ? upsetFair(it.past ? {...it.g, past: true} : it.g, itemSport(it)) : null;
   return !!b && conf - b.fair >= UPSET.gap;
 }
+/* 1 Dec 2026 (Douglas, shown the rule with the best five-season replay on
+   file: "add a filter tab for this somewhere on site so I can see what daily
+   fixtures are included in this rule"): Lopsided, a third on/off button in the
+   Daily List's Sport row and a Show option on the Football tab. It keeps the
+   football picks the Card's own leg rule takes with the opposition priced
+   LOPSIDED.opp (5.0) or longer: a main league, the pick priced 1.15 to 1.90,
+   the model at 60%+ and at or above the bookmakers' chance, nothing the Daily
+   List leaves out as a blind spot. Built as groups of three paying about 2x
+   that rule won 73 of 150 groups over five football-data seasons, +17.5% at
+   the average price, ahead of the same Card without the opposition test in
+   all five (claude/card-m7opp-2026-11-15.md). The build decides which picks
+   pass (groupings.lopsided, the mark `lop` on a game's price entry); the
+   page only reads the mark, so the two cannot drift, and the numbers here
+   are held to the build's by tests/test_lopsided.py. On the Daily List it
+   shows every list and reserve pick with the mark whatever the Confidence
+   filter says: most sit at 60 to 75%. A game keeps its mark through the day
+   it starts and the day after; older days keep none. Display only: no card,
+   list, model or record reads it. claude/lopsided-filter-2026-12-01.md. */
+const LOPSIDED = {opp: 5.0, lo: 1.15, hi: 1.90, conf: 60};
+function lopsidedOk(it){   // hoisted functions and the build's file only: safe while the page loads
+  if(!it || !it.g) return false;
+  const g = it.g;
+  if(!(it.kind === "football" || g.sport === "football")) return false;
+  const nm = x => String(x && x.name || x || ""), home = nm(g.home), away = nm(g.away);
+  const side = pickSide(g, "football"), pick = side ? (side === "h" ? home : away) : (g.pick === home || g.pick === away ? g.pick : null);
+  if(!pick) return false;
+  const G = window.__GROUPINGS__, q = G && G.prices && G.prices[`football|${home.toLowerCase()}|${away.toLowerCase()}`];
+  return !!(q && q.lop && (!q.p || q.p === pick));
+}
+const lopsidedWhat = () => `football picks in the main leagues priced ${LOPSIDED.lo.toFixed(2)} to ${LOPSIDED.hi.toFixed(2)}, the model at ${LOPSIDED.conf}%+ and at or above the bookmakers' chance, the other side priced ${LOPSIDED.opp.toFixed(1)} or longer`;
 function listShown(g){   // a sport game flagged for the list: shown there, or left on its tab
   // 23 Nov 2026 (Douglas: "remove leave out from daily list"): a college pick
   // tiered Leave out (away, or favoured by under 6 on the line; 52% v 78%
@@ -4616,6 +4646,7 @@ function renderList(){
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 10+ points lower. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
         <p><b>Upset watch</b>, beside it, keeps the picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. On the record those are the favourites most often beaten: at 70%+ they landed 64% where the rest landed 86% (73% against 83% with college basketball left out). It shows the gap; it does not change the model's number.</p>
+        <p><b>Lopsided</b>, the third, keeps ${lopsidedWhat()}. It is the Card's own rule with the opposition test, the best-tested rule on file as groups of three (73 of 150 won over five seasons, +17.5%), and it shows a pick whatever the Confidence filter says.</p>
         <p>Each row shows its own tested rate, for picks at its own level only: <b>"86% landed"</b> means calls at that level came off 86% of the time on games the model never saw.</p>
         ${coverageLine()}
         <p>A pick qualifies only if calls at its level landed at least 80% of the time in testing, on
@@ -4656,10 +4687,11 @@ function renderList(){
   const sportOk = it => !LIST_SPORTS.length || LIST_SPORTS.includes(itemSport(it));
   const primeOn = fShow("list") === "prime";   // 28 Nov 2026: Prime, the Show option (primeOk)
   const upsetShow = fShow("list") === "upset";   // 30 Nov 2026: Upset watch (upsetOk)
-  const keepIt = it => sportOk(it) && inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it));
+  const lopOn = fShow("list") === "lopsided";    // 1 Dec 2026: Lopsided (lopsidedOk), whatever the Confidence band
+  const keepIt = it => sportOk(it) && (lopOn ? lopsidedOk(it) : inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it)));
   GL_KEEP = keepIt;   // the glance plots the same picks the list shows
   // 70%+ keeps every list pick (the bar is 75%+), so it leaves Groups A and B labelled
-  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow;
+  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow || lopOn;
   // 23 Nov 2026: the filter bar (drawn below the day strip); counted on every list and reserve pick shown
   // in the window, the count after every filter.
   const allPicks = [...Object.values(byDay), ...Object.values(resDay).map(xs => xs.filter(resShown))].flat();
@@ -4689,11 +4721,14 @@ function renderList(){
     show: [{k: "all"}, {k: "prime", keep: true, n: Object.values(byDay).flat().filter(primeOk).length,
             title: `Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out`},
            {k: "upset", keep: true, n: every.filter(upsetOk).length,
-            title: `Picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model: where an upset is likelier than the model's number says`}],
+            title: `Picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model: where an upset is likelier than the model's number says`},
+           {k: "lopsided", keep: true, n: every.filter(lopsidedOk).length,
+            title: `The Card's best-tested football rule: ${lopsidedWhat()}`}],
     order: [{k: "strength"}, {k: "time"}],
     count: {shown: scope.filter(pastKeep).length, total: scope.length, noun: one ? "picks on this day" : "picks"},
     note: primeOn ? `<b>Prime</b>: Daily List picks at ${PRIME.conf}%+, priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out. On the record to 27 Nov they landed 53 of 61. A read of past results, not a tested rule: expect about one in eight to miss.`
-      : upsetShow ? `<b>Upset watch</b>: picks, list and reserve, that the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. Since 3 Oct such picks at 70%+ landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% (189) against 83%. The model's number is unchanged.` : "",
+      : upsetShow ? `<b>Upset watch</b>: picks, list and reserve, that the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. Since 3 Oct such picks at 70%+ landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% (189) against 83%. The model's number is unchanged.`
+      : lopOn ? `<b>Lopsided</b>: ${lopsidedWhat()}. Shown whatever the Confidence filter says. As groups of three paying about 2x, this rule won 73 of 150 groups over five seasons, +17.5%, with one losing season in four; it is tested as groups, not as singles. A pick needs a bookmaker's price to qualify, so more appear as prices arrive.` : "",
   });
   // Confidence first, tested rate second (28 Oct 2026; was the reverse, which
   // ranked band tables from different families against each other). Same key
@@ -4716,7 +4751,7 @@ function renderList(){
     const allExtra = resAll.filter(resShown);
     if(filtered && !allItems.length && !allExtra.length) return;
     // Prime leaves the college sports out, so their left-off line would only be noise under it
-    const offHill = !primeOn && !upsetShow && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
+    const offHill = !primeOn && !upsetShow && !lopOn && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
     const sec = document.createElement("section");
     sec.className = "day";
     sec.id = "lday-" + date;
@@ -4968,14 +5003,16 @@ function render(){
   const fbConf = g => btts0 ? g.btts : g.confidence;
   const fbShowOk = g => state.show === "read" ? (btts0 ? bttsTier(g) : tier(g)).k >= 1
     // 10 Nov 2026: the green Edge flag's fixtures alone (groupings.edge_flag)
-    : state.show === "edge" ? !!g.edge : (showTest[state.show] || showTest.all)(g);
+    : state.show === "edge" ? !!g.edge
+    // 1 Dec 2026: Lopsided (lopsidedOk): the build's mark on the fixture's price entry
+    : state.show === "lopsided" ? lopsidedOk({kind: "football", g}) : (showTest[state.show] || showTest.all)(g);
   const preBand = day => day.games.filter(g => (state.leagues.size===0 || state.leagues.has(g.league)) && fbShowOk(g));
   const banded = bandOf("fixtures") !== "all";
   // the bar: counted on the board's fixtures (competition and Show applied, then the band)
   const pre = upcoming.flatMap(d => preBand(d)), every = upcoming.reduce((a, d) => a + d.games.length, 0);
   const matched = pre.filter(g => inBand("fixtures", fbConf(g))).length;
   const showN = k => upcoming.reduce((a, d) => a + d.games.filter(g => (state.leagues.size===0 || state.leagues.has(g.league))
-    && (k === "read" ? (btts0 ? bttsTier(g) : tier(g)).k >= 1 : k === "edge" ? !!g.edge : showTest[k](g))).length, 0);
+    && (k === "read" ? (btts0 ? bttsTier(g) : tier(g)).k >= 1 : k === "edge" ? !!g.edge : k === "lopsided" ? lopsidedOk({kind: "football", g}) : showTest[k](g))).length, 0);
   const compOpen = !$("#compPanel").hidden;
   const extra = fbarGroup("Board", [["win", "Clear winner"], ["btts", "Both to score"]].map(([k, l]) =>
       `<button type="button" data-board="${k}" aria-pressed="${state.board === k}">${l}</button>`).join(""), "", ` id="boards"`)
@@ -4983,7 +5020,7 @@ function render(){
       <b id="compNow">${fbEsc(compLabel())}</b><span class="caret" aria-hidden="true">▾</span></button></div></div>`;
   // 23 Nov 2026 (UX release 3): the day ribbon above the bar. Started games (daylist.js "played")
   // follow the board's own filters; Both to score and Edge only have none (the archive keeps no flag).
-  const fbPlayOk = (s, it) => s === "football" && !btts0 && state.show !== "edge"
+  const fbPlayOk = (s, it) => s === "football" && !btts0 && state.show !== "edge" && state.show !== "lopsided"
     && (state.leagues.size === 0 || state.leagues.has(it.league))
     && (state.show !== "read" || (it.tier && it.tier !== "No read"))
     && (state.show === "read" || (showTest[state.show] || showTest.all)(it)) && inBand("fixtures", it.confidence);
@@ -4999,7 +5036,8 @@ function render(){
     confs: pre.map(fbConf),
     show: [{k: "all", label: "Every fixture"}, {k: "read", n: showN("read"), title: "Firm, Strong and Lean reads only: the No read rows hidden"},
            {k: "list", n: showN("list")}, {k: "reserve", n: showN("reserve")},
-           {k: "edge", n: showN("edge"), title: "Only fixtures with the green Edge flag: the favourite at 1.15 to 1.90, the other side priced 4/1 (5.0) or more"}],
+           {k: "edge", n: showN("edge"), title: "Only fixtures with the green Edge flag: the favourite at 1.15 to 1.90, the other side priced 4/1 (5.0) or more"},
+           {k: "lopsided", n: showN("lopsided"), title: `The Card's best-tested football rule: ${lopsidedWhat()}`}],
     order: [{k: "strength"}, {k: "upset"}, {k: "goals"}, {k: "time"}],
     extra,
     chips: state.leagues.size ? [{k: "comp", label: compLabel()}] : [],
@@ -5068,13 +5106,15 @@ function render(){
     host.appendChild(sec);
   });
 
-  if(!shown && R3.sel !== "week") host.insertAdjacentHTML("beforeend", R3.sel === R3.yday && (btts0 || state.show === "edge")
-    ? `<div class="empty">Started games show on the Clear winner board, without Edge only: the archive keeps no Both to score read or Edge flag for them.</div>`
+  if(!shown && R3.sel !== "week") host.insertAdjacentHTML("beforeend", R3.sel === R3.yday && (btts0 || state.show === "edge" || state.show === "lopsided")
+    ? `<div class="empty">Started games show on the Clear winner board, without Edge only or Lopsided: the archive keeps no Both to score read, Edge flag or Lopsided mark for them.</div>`
     : fbEmpty("fixtures", `No fixtures on ${fmtDay(R3.sel)} match these filters.`));
   else if(!shown) host.insertAdjacentHTML("beforeend", !upcoming.length
     ? `<div class="empty">Nothing left to show. Every fixture in this build has been played.</div>`
     : state.show === "edge" && !banded && !state.leagues.size
         ? fbEmpty("fixtures", `No fixture carries the green Edge flag yet. It is rare by design: a favourite at 1.15 to 1.90 whose opponent is priced 4/1 (5.0) or more, in the leagues tested on price, a handful a week, mostly at weekends. Prices arrive through the week, so check back nearer the games.`)
+      : state.show === "lopsided" && !banded && !state.leagues.size
+        ? fbEmpty("fixtures", `No fixture passes the Lopsided rule yet: ${lopsidedWhat()}. A fixture needs a bookmaker's price to pass, and prices arrive through the week, so check back nearer the games.`)
       : fbEmpty("fixtures", `No fixtures match these filters.`));
 }
 
