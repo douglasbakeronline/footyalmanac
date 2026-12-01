@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-01T12:55:28Z",
+ "graded": "2026-12-01T15:58:33Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -7,8 +7,8 @@
   "z": -1.16,
   "lost": 117,
   "pending": 0,
-  "legs": 635,
-  "legsWon": 467,
+  "legs": 636,
+  "legsWon": 468,
   "returned": 145.42,
   "staked": 169,
   "returnedBest": 151.36,
@@ -1290,8 +1290,8 @@
   "z": -0.38,
   "lost": 10,
   "pending": 0,
-  "legs": 51,
-  "legsWon": 40,
+  "legs": 52,
+  "legsWon": 41,
   "returned": 12.9,
   "staked": 15,
   "returnedBest": 13.33,
@@ -1748,9 +1748,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1786,8 +1786,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.802,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "Greet Minnen (BEL) bt Lidia Encheva (BUL) 6-1 6-2",
        "opp": 6.16,
        "rule12Fault": null,
        "r12": false

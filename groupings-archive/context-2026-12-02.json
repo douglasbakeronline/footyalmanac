@@ -1,0 +1,29 @@
+{
+ "Heart of Midlothian v Aberdeen|Heart of Midlothian": {
+  "at": "2026-12-01T15:57:39Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Hearts are missing eight players through injury and Aberdeen about seven (Palaversa, Cadden, Ronan, Gyamfi, Mayo, Tobers, Knoester), and no confirmed line-ups were found, only predicted ones.",
+  "numbers": "Hearts are 3rd with 26 points from 14 games (GF 37, GA 23), and Sports Mole says they've lost one of their last five league games (3W 1D 1L) and have won five of seven at home. Aberdeen are 7th with 17 points from 15 games (GF 20, GA 23), have failed to score in seven league games and have lost four of their last six, but have won two of three under new boss Mario Frick (beat Kilmarnock 4-2 and Du",
+  "reads": 1,
+  "reason": "Hearts have eight players out (Fagan-Walcott, Kingsley, Miller, Magnusson, Milne, McEntee, Halkett, Renaud) and a short turnaround after beating Celtic 3-1 on Sunday, but Aberdeen also have about seven absentees, so the chance isn't clearly below 68% (Sports Mole, dave.sport).",
+  "sources": [
+   {
+    "title": "Preview: Hearts vs Aberdeen - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hearts/preview/hearts-vs-aberdeen-prediction-team-news-lineups_610229.html"
+   },
+   {
+    "title": "Scottish Premiership Table - Sky Sports",
+    "url": "https://www.skysports.com/scottish-premiership-table"
+   },
+   {
+    "title": "Hearts v Aberdeen injury news: 2 December updates - dave.sport",
+    "url": "https://dave.sport/news/hearts-v-aberdeen-injury-news-december-2026/"
+   },
+   {
+    "title": "Hearts vs Aberdeen Bet Builder Tips - Squawka",
+    "url": "https://squawka.com/en/news/hearts-vs-aberdeen-bet-builder-tips-02-12-2026"
+   }
+  ],
+  "verdict": "caution"
+ }
+}
