@@ -1,0 +1,359 @@
+{
+ "day": "2026-12-01",
+ "sentAt": "2026-12-01T07:09:59Z",
+ "subject": "The Daily List, Tue 1 Dec: 15 picks",
+ "list": [
+  {
+   "sport": "tennis",
+   "home": "Sol Ailin Larraya Guidi",
+   "away": "Tatjana Maria",
+   "pick": "Tatjana Maria",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-12-01T16:30:00Z",
+   "timed": true,
+   "conf": 0.9561,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Rhode Island Rams",
+   "away": "Brown Bears",
+   "pick": "Rhode Island Rams",
+   "comp": "NCAA",
+   "start": "2026-12-02T00:00:00Z",
+   "timed": true,
+   "conf": 0.9347,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "UCLA Bruins",
+   "away": "Oregon Ducks",
+   "pick": "UCLA Bruins",
+   "comp": "NCAA",
+   "start": "2026-12-02T03:00:00Z",
+   "timed": true,
+   "conf": 0.925,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "tennis",
+   "home": "Liv Boulard",
+   "away": "Elsa Jacquemot",
+   "pick": "Elsa Jacquemot",
+   "comp": "WTA · Open Angers Loire Trélazé · Round 1",
+   "start": "2026-12-01T13:30:00Z",
+   "timed": true,
+   "conf": 0.9223,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "tennis",
+   "home": "Alice Soulie",
+   "away": "Aliona Falei",
+   "pick": "Aliona Falei",
+   "comp": "WTA · Open Angers Loire Trélazé · Round 1",
+   "start": "2026-12-01T15:00:00Z",
+   "timed": true,
+   "conf": 0.9205,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Indiana Hoosiers",
+   "away": "Rutgers Scarlet Knights",
+   "pick": "Indiana Hoosiers",
+   "comp": "NCAA",
+   "start": "2026-12-02T01:00:00Z",
+   "timed": true,
+   "conf": 0.8846,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Abigail Rencheli",
+   "away": "Varvara Lepchenko",
+   "pick": "Varvara Lepchenko",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-12-01T16:30:00Z",
+   "timed": true,
+   "conf": 0.869,
+   "tested": 0.9474,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Lourdes Ayala",
+   "away": "Fernanda Labrana",
+   "pick": "Fernanda Labrana",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-12-01T15:00:00Z",
+   "timed": true,
+   "conf": 0.8297,
+   "tested": 0.7895,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Justina Maria Gonzalez Daniele",
+   "away": "Julia Riera",
+   "pick": "Julia Riera",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-12-01T15:00:00Z",
+   "timed": true,
+   "conf": 0.8159,
+   "tested": 0.7895,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Greet Minnen",
+   "away": "Lidia Encheva",
+   "pick": "Greet Minnen",
+   "comp": "WTA · Open Angers Loire Trélazé · Round 1",
+   "start": "2026-12-01T12:00:00Z",
+   "timed": true,
+   "conf": 0.802,
+   "tested": 0.7895,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "BKMA II",
+   "away": "Ararat-Armenia II",
+   "pick": "BKMA II",
+   "comp": "Armenia First League",
+   "start": "2026-12-01T10:00:00Z",
+   "timed": true,
+   "conf": 0.7967,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Al Bukayriyah",
+   "away": "Al Ula",
+   "pick": "Al Ula",
+   "comp": "Saudi Arabia Division 1",
+   "start": "2026-12-01T12:20:00Z",
+   "timed": true,
+   "conf": 0.7952,
+   "tested": 0.8229,
+   "px": {
+    "label": "Hill",
+    "price": 1.22
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Bianca Jolie Fernandez",
+   "away": "Ipek Oz",
+   "pick": "Ipek Oz",
+   "comp": "WTA · Quito Open · Round 1",
+   "start": "2026-12-01T15:00:00Z",
+   "timed": true,
+   "conf": 0.7899,
+   "tested": 0.8286,
+   "px": null,
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Mina Hodzic",
+   "away": "Samira De Stefano",
+   "pick": "Samira De Stefano",
+   "comp": "WTA · Open Angers Loire Trélazé · Round 1",
+   "start": "2026-12-01T09:00:00Z",
+   "timed": true,
+   "conf": 0.7866,
+   "tested": 0.8286,
+   "px": {
+    "label": "Avg",
+    "price": 1.25,
+    "not_hill": false
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Faetano",
+   "away": "Folgore",
+   "pick": "Folgore",
+   "comp": "San Marino Campionato",
+   "start": "2026-12-01T20:15:00Z",
+   "timed": true,
+   "conf": 0.777,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.08,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 3.29,
+  "hill": null,
+  "stake": 1,
+  "p": 0.3426,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Samira De Stefano",
+    "event": "Mina Hodzic v Samira De Stefano",
+    "sport": "tennis",
+    "comp": "Open Angers Loire Trélazé Round 1",
+    "when": "2026-12-01T09:00:00Z",
+    "p": 0.7866,
+    "odds": 1.25,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Greet Minnen",
+    "event": "Greet Minnen v Lidia Encheva",
+    "sport": "tennis",
+    "comp": "Open Angers Loire Trélazé Round 1",
+    "when": "2026-12-01T12:00:00Z",
+    "p": 0.802,
+    "odds": 1.12,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Cleveland Cavaliers",
+    "event": "Cleveland Cavaliers v Indiana Pacers",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-02T00:00Z",
+    "p": 0.7195,
+    "odds": 1.68,
+    "hill": 1.62,
+    "est": false
+   },
+   {
+    "pick": "Houston Rockets",
+    "event": "Houston Rockets v Toronto Raptors",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-02T01:30Z",
+    "p": 0.7549,
+    "odds": 1.4,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [
+  {
+   "name": "Card 2x",
+   "seq": 1,
+   "odds": 2.89,
+   "hill": null,
+   "stake": 2,
+   "p": 0.4272,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Samira De Stefano",
+     "event": "Mina Hodzic v Samira De Stefano",
+     "sport": "tennis",
+     "comp": "Open Angers Loire Trélazé Round 1",
+     "when": "2026-12-01T09:00:00Z",
+     "p": 0.7866,
+     "odds": 1.25,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "Cleveland Cavaliers",
+     "event": "Cleveland Cavaliers v Indiana Pacers",
+     "sport": "nba",
+     "comp": "NBA",
+     "when": "2026-12-02T00:00Z",
+     "p": 0.7195,
+     "odds": 1.65,
+     "hill": 1.62,
+     "est": false
+    },
+    {
+     "pick": "Houston Rockets",
+     "event": "Houston Rockets v Toronto Raptors",
+     "sport": "nba",
+     "comp": "NBA",
+     "when": "2026-12-02T01:30Z",
+     "p": 0.7549,
+     "odds": 1.4,
+     "hill": null,
+     "est": false
+    }
+   ]
+  }
+ ],
+ "cardShort": null,
+ "edge": [
+  {
+   "pick": "Dunfermline Athletic",
+   "opp": 7.26,
+   "comp": "Championship",
+   "kickoff": "2026-12-01T19:45:00Z",
+   "odds": 1.37,
+   "best": 1.4
+  }
+ ]
+}
