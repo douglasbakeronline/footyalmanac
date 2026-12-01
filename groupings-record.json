@@ -1,21 +1,21 @@
 {
- "graded": "2026-11-30T21:08:49Z",
+ "graded": "2026-12-01T00:15:13Z",
  "overall": {
   "groups": 167,
-  "settled": 166,
+  "settled": 167,
   "won": 52,
-  "z": -1.0,
-  "lost": 114,
-  "pending": 1,
-  "legs": 630,
-  "legsWon": 465,
+  "z": -1.04,
+  "lost": 115,
+  "pending": 0,
+  "legs": 632,
+  "legsWon": 466,
   "returned": 145.42,
-  "staked": 166,
+  "staked": 167,
   "returnedBest": 151.36,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 58.07,
-  "unitsStaked": 201,
+  "expected": 58.32,
+  "unitsStaked": 202,
   "unitsReturned": 169.26,
   "unitsReturnedBest": 175.51,
   "clv": {
@@ -190,12 +190,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 101,
+   "n": 102,
    "won": 89,
-   "rate": 0.8812,
-   "quoted": 0.87,
+   "rate": 0.8725,
+   "quoted": 0.8691,
    "returned": 98.42,
-   "ret": -0.0255
+   "ret": -0.0351
   },
   "notAtBook": {
    "n": 242,
@@ -212,12 +212,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 32,
+     "n": 33,
      "won": 29,
-     "rate": 0.9062,
-     "quoted": 0.8433,
+     "rate": 0.8788,
+     "quoted": 0.8412,
      "returned": 33.56,
-     "ret": 0.0487
+     "ret": 0.017
     },
     "notAtBook": {
      "n": 7,
@@ -739,7 +739,15 @@
    "ncaab|texas a&m aggies|stanford cardinal|2026-12-03": -1,
    "ncaab|mississippi state bulldogs|georgia tech yellow jackets|2026-12-03": -1,
    "ncaab|santa clara broncos|fresno state bulldogs|2026-12-03": -1,
-   "ncaab|indiana hoosiers|western illinois leathernecks|2026-12-03": -1
+   "ncaab|indiana hoosiers|western illinois leathernecks|2026-12-03": -1,
+   "nba|miami heat|washington wizards|2026-12-04": -1,
+   "nba|portland trail blazers|utah jazz|2026-12-04": -1,
+   "rugby|edinburgh|dragons|2026-12-04": -1,
+   "ncaab|radford highlanders|virginia lynchburg dragons|2026-12-04": -1,
+   "ncaab|vcu rams|coppin state eagles|2026-12-04": -1,
+   "ncaab|utah tech trailblazers|weber state wildcats|2026-12-04": -1,
+   "ncaab|uc irvine anteaters|uc riverside highlanders|2026-12-04": -1,
+   "ncaab|cal state fullerton titans|sacramento state hornets|2026-12-04": -1
   }
  },
  "cardContext": {
@@ -1257,20 +1265,20 @@
  },
  "cardDaily": {
   "groups": 14,
-  "settled": 13,
+  "settled": 14,
   "won": 5,
-  "z": -0.07,
-  "lost": 8,
-  "pending": 1,
-  "legs": 47,
-  "legsWon": 38,
+  "z": -0.2,
+  "lost": 9,
+  "pending": 0,
+  "legs": 49,
+  "legsWon": 39,
   "returned": 12.9,
-  "staked": 13,
+  "staked": 14,
   "returnedBest": 13.33,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 5.12,
-  "unitsStaked": 13,
+  "expected": 5.36,
+  "unitsStaked": 14,
   "unitsReturned": 12.9,
   "unitsReturnedBest": 13.33,
   "clv": {
@@ -1623,7 +1631,7 @@
      "wideRule": null,
      "odds": 2.13,
      "p": 0.2454,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1634,9 +1642,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsWon": 2,
+     "legsLost": 1,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "PSMS Medan",
@@ -1672,8 +1680,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.6925,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-0",
        "opp": 14.46,
        "rule12Fault": null,
        "r12": false
@@ -1692,8 +1700,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7683,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "0-0",
        "opp": 8.02,
        "rule12Fault": null,
        "r12": false

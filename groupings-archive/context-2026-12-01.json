@@ -1,0 +1,25 @@
+{
+ "Reading v Doncaster Rovers|Reading": {
+  "at": "2026-12-01T00:05:16Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Reading are without the injured Benn Ward and Paddy Lane, and Doncaster get striker Alfie May back from ineligibility along with several players returning from injury; no confirmed line-ups were found.",
+  "numbers": "Reading are 8th with 25 points from 17 games (GF 30, GA 20), two points off the play-offs, and form reads W L L L D after a 5-0 win at Peterborough. Doncaster are 21st with 13 points from 15 games (GF 18, GA 27), with form L D L L W; Doncaster won the last meeting 1-0 in April 2026, but Reading have lost only once in their last 12 meetings with them (Sports Mole).",
+  "reads": 1,
+  "reason": "Eighth-placed Reading host 21st-placed Doncaster, who have conceded 14 goals in their last four league games and are without a win in four, while Reading's only listed absentees are Benn Ward and Paddy Lane (Sports Mole preview).",
+  "sources": [
+   {
+    "title": "Preview: Reading vs Doncaster Rovers - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/reading/preview/reading-vs-doncaster-prediction-team-news-lineups_610138.html"
+   },
+   {
+    "title": "Reading vs Doncaster Rovers: Where to Watch, TV Channel and Live Stream - Goal",
+    "url": "https://www.goal.com/en-gb/news/reading-v-doncaster-rovers-preview-team-news-injury-latest/blt5e49562e7c28a39d"
+   },
+   {
+    "title": "Doncaster Rovers predicted lineup vs Reading - Doncaster Free Press",
+    "url": "https://www.doncasterfreepress.co.uk/sport/football/doncaster-rovers/doncaster-rovers-predicted-lineup-vs-reading-two-changes-as-summer-signing-tipped-for-first-start-since-september-9382332"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
