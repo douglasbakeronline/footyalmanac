@@ -18,6 +18,10 @@ as published, last price before the start, every UK book's price):
            (under 6h, 6-24h, 24-48h, 48-72h, 72h+), overall and by sport, and
            how close to the start the last price sat (9 Nov 2026, #156): the
            question behind the push time in notify.py.
+A leg whose last price is its first copy carried forward (`lastPricedAt`, the
+price's own read time from 1 Dec 2026, no later than the first read: a feed
+lapse keeps the last copy on every build) is left out and counted as
+`carried`; `lastLead` reads that time too, not the build's stamp.
 A leg whose last price was taken after its latest known start (`whenLast`,
 else `when`) is left out of every table and counted as `lastAfterStart`:
 nothing shows that price was pre-start (tennis `when` is the session's first
@@ -75,12 +79,38 @@ def lead_bucket(h):
         if top is None or h < top: return name
 
 
-def legs(pool_dir=os.path.join(HERE, "groupings-archive"), dropped=None, now=None, pending=None):
+def first_read_at(row):
+    """When the first real price was read: its `priced` block's pricedAt
+    (the leg was archived as an estimate first), else the row's own."""
+    pr = row.get("priced") or {}
+    return pr.get("pricedAt") if pr else row.get("pricedAt")
+
+
+def last_read_at(l):
+    """When the last pre-start price was read (1 Dec 2026): `lastPricedAt`,
+    the price's own read time, from 1 Dec; else the build that wrote it
+    (`lastAt`), which for a copy carried through a feed lapse is not when
+    the price was taken."""
+    return l.get("lastPricedAt") or l.get("lastAt")
+
+
+def is_carried(row):
+    """1 Dec 2026: a last price read no later than the first is the first
+    copy carried forward (API-Football's plan lapsed on 30 Nov and every
+    build kept the last copy), not a later price. Rows before 1 Dec carry no
+    `lastPricedAt` and are never read as carried."""
+    lp, fp = row.get("lastPricedAt"), first_read_at(row)
+    return bool(lp and fp and lp <= fp)
+
+
+def legs(pool_dir=os.path.join(HERE, "groupings-archive"), dropped=None, now=None, pending=None, carried=None):
     """Card-rule legs with a first and a last real price. `dropped`, a list,
     collects the legs left out because the last price came after the start.
     With `now` (an aware datetime), a leg not started by then is left out
     and counted in `pending`: its last price so far is not its last
-    (10 Nov 2026; the nightly run read 11 Nov legs as if closed)."""
+    (10 Nov 2026; the nightly run read 11 Nov legs as if closed).
+    `carried` collects the legs whose last price is the first copy carried
+    forward (is_carried, 1 Dec 2026): no later read, so no move to read."""
     out = []
     # 13 Nov 2026: one row a fixture (G.pool_rows), not a moved fixture twice
     for _, row in G.pool_rows(pool_dir):
@@ -92,6 +122,9 @@ def legs(pool_dir=os.path.join(HERE, "groupings-archive"), dropped=None, now=Non
         h = hours_before(l, l.get("lastAt"))
         if h is not None and h < 0:
             if dropped is not None: dropped.append(l)
+            continue
+        if is_carried(row):
+            if carried is not None: carried.append(l)
             continue
         st = _t(l.get("whenLast") or l.get("when") or "")
         if now is not None and (st is None or st > now):
@@ -287,7 +320,7 @@ def leads(L):
 
 
 def last_lead(L):
-    hs = sorted(h for h in (hours_before(l, l.get("lastAt")) for l in L) if h is not None)
+    hs = sorted(h for h in (hours_before(l, last_read_at(l)) for l in L) if h is not None)
     return {"n": len(hs), "medianH": round(hs[len(hs) // 2], 1), "within3h": sum(h <= 3 for h in hs)} if hs else {"n": 0}
 
 
@@ -322,9 +355,12 @@ def by_sport_read(S, min_n=MIN_READ):
     return out
 
 
-def report(L, dropped=(), S=None, pending=()):
+def report(L, dropped=(), S=None, pending=(), carried=()):
     rep = {"legs": len(L), "lastAfterStart": len(dropped)}
     if pending: rep["notStarted"] = len(pending)
+    if carried:
+        rep["carried"] = len(carried)
+        rep["carriedBySport"] = {s: sum(1 for l in carried if l.get("sport") == s) for s in sorted({l.get("sport") for l in carried})}
     if dropped: rep["lastAfterStartBySport"] = {s: sum(1 for l in dropped if l.get("sport") == s) for s in sorted({l.get("sport") for l in dropped})}
     if not L: return rep
     rep["timing"] = timing(L)
@@ -347,9 +383,9 @@ def report(L, dropped=(), S=None, pending=()):
 
 
 def main():
-    dropped, pending = [], []
-    L = legs(dropped=dropped, now=datetime.now(timezone.utc), pending=pending)
-    rep = report(L, dropped, settle(L), pending)
+    dropped, pending, carried = [], [], []
+    L = legs(dropped=dropped, now=datetime.now(timezone.utc), pending=pending, carried=carried)
+    rep = report(L, dropped, settle(L), pending, carried)
     print(json.dumps(rep, indent=1))
     if "--json" in sys.argv: json.dump(rep, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
 

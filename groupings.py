@@ -3227,6 +3227,12 @@ def archive_pool(L, now, dates):
                     if l.get("ukChecked"): old["lastChecked"] = True
                 if not started and not l.get("est"):
                     old["lastOdds"], old["lastBest"], old["lastAt"] = l["odds"], l.get("best") or l["odds"], stamp
+                    # 1 Dec 2026: lastAt is this build; lastPricedAt is when the
+                    # price was read (the cache file's time). A copy carried
+                    # through a feed lapse (API-Football, 30 Nov) keeps its
+                    # old read time, so the price-timing read can leave it out
+                    # (claude/carried-prices-2026-12-01.md).
+                    if l.get("pricedAt"): old["lastPricedAt"] = l["pricedAt"]
                     if l.get("opp"): old["lastOpp"] = l["opp"]
                     if l.get("fair") is not None: old["lastFair"] = l["fair"]
                     # 9 Nov 2026 (#156): the start this build judged by, when it
@@ -3269,6 +3275,7 @@ def update_closing(L, now, dates):
                 cur = by.get((l["event"], l["pick"]))
                 if not cur: continue
                 l.update(lastOdds=cur["odds"], lastBest=cur.get("best") or cur["odds"], lastAt=iso(now))
+                if cur.get("pricedAt"): l["lastPricedAt"] = cur["pricedAt"]   # 1 Dec 2026: the read time, as in the pool
                 # 25 Oct 2026 (review bug 10): the price at lock. A group is
                 # priced by the last build before its lock, which can be hours
                 # earlier, so the first build after the lock that still finds a

@@ -1721,6 +1721,11 @@ def review_body():
         if pt.get("lastAfterStart"):
             by = ", ".join(f"{k} {v}" for k, v in (pt.get("lastAfterStartBySport") or {}).items())
             lines.append(f"- left out: {pt['lastAfterStart']} leg(s) whose last price came after the start on file" + (f" ({by})" if by else ""))
+        if pt.get("carried"):
+            # 1 Dec 2026: a last price read no later than the first is a copy
+            # carried through a feed lapse, not a late price
+            by = ", ".join(f"{k} {v}" for k, v in (pt.get("carriedBySport") or {}).items())
+            lines.append(f"- left out: {pt['carried']} leg(s) whose last price is the first copy carried forward, no later read (a feed lapse)" + (f" ({by})" if by else ""))
         lines.append("")
     # 18 Nov 2026: the replay row is the live rule on football-data (it was
     # rule 5/6 football only), and the pool row the live rule on every sport
