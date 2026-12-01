@@ -59,6 +59,16 @@ class Warnings(unittest.TestCase):
         self.assertIn("daily limit is 100", w[0])
         self.assertIn("Pro plan has lapsed", w[0])
 
+    def test_status_refused_for_the_limit_is_a_lapse(self):
+        why = S.af_status_why({"errors": {"requests": "You have reached the request limit for the day, Go to "
+                                                       "https://dashboard.api-football.com to upgrade your plan."},
+                               "response": []})
+        w = S.af_plan_warnings(None, self.today, why)
+        self.assertEqual(len(w), 1)
+        self.assertIn("most likely lapsed", w[0])
+        self.assertEqual(S.af_plan_warnings(None, self.today, "URLError"), [])
+        self.assertEqual(S.af_plan_warnings(None, self.today, "token: bad key"), [])
+
     def test_inactive(self):
         w = S.af_plan_warnings(S.af_status_from(body(active=False)), self.today)
         self.assertTrue(w[0].startswith("API-Football subscription is inactive"))

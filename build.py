@@ -1266,7 +1266,7 @@ def main():
     # say plainly when the Pro plan has lapsed or is about to end, rather than
     # only "allowance used up" (claude/af-plan-lapse-2026-12-01.md).
     af_plan = S.af_status()
-    af_plan_warn = S.af_plan_warnings(af_plan, start)
+    af_plan_warn = S.af_plan_warnings(af_plan, start, S._AF_STATUS.get("why"))
     if af_plan:
         print(f"  API-Football plan: {af_plan.get('plan')}, ends {af_plan.get('end')}, "
               f"{af_plan.get('used')} of {af_plan.get('limitDay')} calls used today", file=sys.stderr)

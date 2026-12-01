@@ -67,6 +67,17 @@ the plan is lapsed. Since #620 the build prints `API-Football plan: /status
 gave no plan (<its errors, or its shape>)`, so the next build says what the
 API answered.
 
+The build after #620 printed `API-Football plan: /status gave no plan
+(requests: You have reached the request limit for the day, Go to
+https://dashboard.api-football.com to upgrade your plan.)`: `/status` is
+refused once the day's limit is reached, whatever the documentation says, so
+during a lapse it cannot name the plan. The refusal is the signal instead:
+the builds spend about 800 calls a day (`AF_PRO_USE_DAY`), a tenth of the Pro
+plan's 7,500, so a "request limit" refusal of `/status` is read as the lapse
+and warned on like a free-tier limit (#621). A real busy day on the Pro plan
+would have to spend nine times the usual to trip it. The first build of a UTC
+day, before the free tier's 100 calls are gone, still reads the plan itself.
+
 ## Not changed
 
 No model, no Card rule, no record. Prices still only veto legs. The renewal
