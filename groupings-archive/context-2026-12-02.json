@@ -53,6 +53,33 @@
   ],
   "verdict": "caution"
  },
+ "LA Clippers v Minnesota Timberwolves|Minnesota Timberwolves": {
+  "at": "2026-12-02T05:00:17Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Minnesota are missing Edwards, DiVincenzo and Clark, with Ball listed out with an ankle injury but pegged to return around Dec 2, while the Clippers are missing Bradley Beal (knee, back Dec 6), Jordan Miller and rookie centre Yanic Konan Niederhauser (toe, ruled out Dec 1).",
+  "numbers": "Minnesota are 15-6 (4th in the West, 6-2 away) and averaged 115.9 PPG before the Dec 1 game at Portland, whose result I couldn't find; they went 3-2 in the five games from Nov 12 to Nov 21 (W 133-94 Dallas, L Chicago, W Portland, L 99-102 New York, W Memphis), and I found no complete list of their most recent five. The Clippers are 5-15 after a 104-94 win over Phoenix on Dec 1, were 5-5 over a 10-",
+  "reads": 1,
+  "reason": "Minnesota are without Anthony Edwards (knee, out until about Dec 21), Donte DiVincenzo and Jaylen Clark, and LaMelo Ball is still listed out with an ankle injury (ESPN game page, Dec 2), but they are 15-6 against a 5-15 Clippers side that also lacks Bradley Beal.",
+  "sources": [
+   {
+    "title": "Timberwolves vs. Clippers (Dec 2, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers"
+   },
+   {
+    "title": "Timberwolves at Clippers Wed, Dec 2 - Hoopsnightly",
+    "url": "https://hoopsnightly.com/games/2026-12-02-min-at-lac"
+   },
+   {
+    "title": "LA Clippers - NBA.com",
+    "url": "https://www.nba.com/clippers/"
+   },
+   {
+    "title": "Timberwolves vs Clippers Prediction, Picks and Odds for December 2 - Statz",
+    "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-la-clippers-prediction-picks-odds-december-2-2026"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Milwaukee Bucks v New York Knicks|New York Knicks": {
   "at": "2026-12-02T04:51:51Z",
   "model": "claude-sonnet-5-5",
