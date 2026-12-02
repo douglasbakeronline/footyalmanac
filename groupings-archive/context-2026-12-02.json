@@ -107,6 +107,33 @@
   ],
   "verdict": "caution"
  },
+ "Laura Pigossi v Tatjana Maria|Tatjana Maria": {
+  "at": "2026-12-02T08:55:06Z",
+  "model": "claude-sonnet-5-5",
+  "news": "nothing significant; no injury, retirement or fitness reports found for either player, and the clay surface is the same for both.",
+  "numbers": "Maria: ranked 65-67 and the top seed. Her 2026 singles record was 14-20 per ESPN, and she won her opening match in Quito on 1 Dec per the Tennis Majors listing, which shows 'Third round' for it. Pigossi: ranked 255, also won her opening Quito match per stevegtennis, and the Tennis Majors list shows a mix of recent results. Head-to-head: Tennis Majors shows 1-0 to Maria since 2022, while Flashscore",
+  "reads": 1,
+  "reason": "I found no injury or fitness news for either player, and Maria is the 1st seed ranked about 65 against Pigossi at about 255 (Flashscore), but the listings disagree on dates and rounds and Maria's 2026 clay record was only 4-4 (stevegtennis).",
+  "sources": [
+   {
+    "title": "Tatjana Maria vs Laura Pigossi - Quito Open 2026 - Tennis Majors",
+    "url": "https://www.tennismajors.com/matches/wta/quito-open/tatjana-maria-vs-laura-pigossi"
+   },
+   {
+    "title": "Tatjana Maria v Laura Pigossi - Flashscore",
+    "url": "https://www.flashscore.co.uk/match/tennis/maria-tatjana-OGYNaUZG/pigossi-laura-l2FaZpEP/"
+   },
+   {
+    "title": "Laura Pigossi vs Tatjana Maria Prediction H2H - stevegtennis",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Laura_Pigossi/Tatjana_Maria/"
+   },
+   {
+    "title": "2026 Quito Open - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Quito_Open"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Milwaukee Bucks v New York Knicks|New York Knicks": {
   "at": "2026-12-02T04:51:51Z",
   "model": "claude-sonnet-5-5",
