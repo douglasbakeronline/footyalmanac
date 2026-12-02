@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T03:35:16Z",
+ "graded": "2026-12-02T04:52:25Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -7,8 +7,8 @@
   "z": -1.16,
   "lost": 117,
   "pending": 0,
-  "legs": 638,
-  "legsWon": 468,
+  "legs": 640,
+  "legsWon": 470,
   "returned": 145.42,
   "staked": 169,
   "returnedBest": 151.36,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 53,
-   "landed": 38,
-   "expected": 38.5,
-   "rate": 0.717,
-   "quoted": 0.7263,
-   "z": -0.15,
+   "legs": 54,
+   "landed": 39,
+   "expected": 39.25,
+   "rate": 0.7222,
+   "quoted": 0.7269,
+   "z": -0.08,
    "tripwire": false
   },
   "tennis": {
@@ -81,8 +81,8 @@
   "z": -1.3,
   "lost": 8,
   "pending": 0,
-  "legs": 29,
-  "legsWon": 18,
+  "legs": 30,
+  "legsWon": 19,
   "returned": 5.03,
   "staked": 10,
   "returnedBest": 5.21,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 7,
-   "landed": 4,
-   "expected": 5.48,
-   "rate": 0.5714,
-   "quoted": 0.7835,
-   "z": -1.38,
+   "legs": 8,
+   "landed": 5,
+   "expected": 6.24,
+   "rate": 0.625,
+   "quoted": 0.7799,
+   "z": -1.07,
    "tripwire": false
   },
   "tennis": {
@@ -218,10 +218,10 @@
    "ret": -0.0395
   },
   "notAtBook": {
-   "n": 258,
-   "won": 243,
-   "rate": 0.9419,
-   "quoted": 0.9155
+   "n": 261,
+   "won": 246,
+   "rate": 0.9425,
+   "quoted": 0.9159
   },
   "unchecked": {
    "n": 50,
@@ -284,10 +284,10 @@
      "ret": -0.0728
     },
     "notAtBook": {
-     "n": 249,
-     "won": 234,
-     "rate": 0.9398,
-     "quoted": 0.9179
+     "n": 252,
+     "won": 237,
+     "rate": 0.9405,
+     "quoted": 0.9182
     },
     "unchecked": {
      "n": 13,
@@ -803,12 +803,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 8,
-   "landed": 4,
+   "legs": 10,
+   "landed": 5,
    "rate": 0.5,
-   "model": 0.7237,
-   "fair": 0.6549,
-   "zModel": -1.45
+   "model": 0.7242,
+   "fair": 0.6614,
+   "zModel": -1.61
   },
   "caution": {
    "legs": 17,
@@ -827,8 +827,8 @@
    "z": -1.32,
    "lost": 34,
    "pending": 0,
-   "legs": 142,
-   "legsWon": 97,
+   "legs": 143,
+   "legsWon": 98,
    "returned": 32.78,
    "staked": 48,
    "returnedBest": 33.35,
@@ -1144,8 +1144,8 @@
   "z": -0.88,
   "lost": 38,
   "pending": 0,
-  "legs": 161,
-  "legsWon": 106,
+  "legs": 162,
+  "legsWon": 107,
   "returned": 43.64,
   "staked": 54,
   "returnedBest": 44.36,
@@ -1321,8 +1321,8 @@
   "z": -0.38,
   "lost": 10,
   "pending": 0,
-  "legs": 53,
-  "legsWon": 41,
+  "legs": 54,
+  "legsWon": 42,
   "returned": 12.9,
   "staked": 15,
   "returnedBest": 13.33,
@@ -1522,8 +1522,8 @@
    "z": -1.3,
    "lost": 8,
    "pending": 0,
-   "legs": 29,
-   "legsWon": 18,
+   "legs": 30,
+   "legsWon": 19,
    "returned": 5.03,
    "staked": 10,
    "returnedBest": 5.21,
@@ -1549,8 +1549,8 @@
    "z": -0.69,
    "lost": 26,
    "pending": 0,
-   "legs": 112,
-   "legsWon": 77,
+   "legs": 113,
+   "legsWon": 78,
    "returned": 31.42,
    "staked": 38,
    "returnedBest": 31.92,
@@ -1693,9 +1693,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 2,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1751,8 +1751,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7549,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "119-114",
        "opp": 3.05,
        "rule12Fault": null,
        "r12": false
@@ -1779,9 +1779,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 2,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1857,8 +1857,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7549,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "119-114",
        "opp": 3.05,
        "rule12Fault": null,
        "r12": false

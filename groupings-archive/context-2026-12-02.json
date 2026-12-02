@@ -53,6 +53,33 @@
   ],
   "verdict": "caution"
  },
+ "Milwaukee Bucks v New York Knicks|New York Knicks": {
+  "at": "2026-12-02T04:51:51Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Knicks list Josh Hart, Jordan Clarkson and Andre Drummond as out (Parlae; ESPN had Hart and Clarkson day-to-day), while the Bucks are without Myles Turner (sprained MCL, at least six weeks) and Kasparas Jakucionis, with Jaime Jaquez Jr. day-to-day.",
+  "numbers": "Knicks are 12-9 after a 123-117 loss at Chicago on Tuesday, their third straight defeat following a six-game winning streak. Bucks are 4-18 and 15th in the East, with consecutive wins over the Thunder (119-111) and Spurs (132-125, without Wembanyama) before this game. The Knicks beat the Bucks 117-85 on Nov 10 and won 2 of 3 in 2025-26.",
+  "reads": 1,
+  "reason": "The Knicks are on a three-game losing streak and play a back-to-back, but the Bucks are 4-18 and without Myles Turner, so nothing clearly pushes the Knicks below 75% (AP recap via SportsNewsReport, Yahoo/NY Post).",
+  "sources": [
+   {
+    "title": "Bulls rally from 17 down to defeat Knicks 123-117 for fourth straight win",
+    "url": "https://sportsnewsreport.com/stories/bulls-rally-from-17-down-to-defeat-knicks-123-117-for-fourth-straight-win-mx5lrgyu-bhkl"
+   },
+   {
+    "title": "Knicks blow 17-point lead to Bulls in ugly loss as losing streak hits three - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html"
+   },
+   {
+    "title": "Knicks vs. Bucks, Dec. 2: Milwaukee brings a two-game win streak into the rematch",
+    "url": "https://parlae.io/news/nba/2026/12/knicks-vs-bucks-dec-2-december-2"
+   },
+   {
+    "title": "Bucks hold off Spurs 132-125 for second straight win",
+    "url": "https://wire.report/article/bucks-hold-off-spurs-132-125-for-second-straight-win-2026-11-30"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Oklahoma City Thunder v Brooklyn Nets|Oklahoma City Thunder": {
   "at": "2026-12-02T00:54:27Z",
   "model": "claude-sonnet-5-5",
@@ -79,5 +106,32 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Phoenix Suns v Sacramento Kings|Phoenix Suns": {
+  "at": "2026-12-02T04:51:51Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Phoenix is without only center Mark Williams (shoulder, out until about Feb), while Sacramento lists LaVine, Simmons and Raynaud (knee, first possible return on Dec 2) as out, with no confirmed line-ups found.",
+  "numbers": "Suns are 9-10 overall and 5-5 at home (ESPN), with 4 wins in their last 5 completed games listed there (L LAL, W DEN, W SAC, W UTA, W NO OT, up to 11/23) and a 128-107 win at Sacramento on 11/18. Kings are 2-17 and 1-6 away (ESPN), have lost their last 5 games and been outscored by about 14 points per game in them (Land of Basketball), and score 106.5 and allow 119.7 per game (NBA.com).",
+  "reads": 1,
+  "reason": "Nothing found argues against the pick: the Kings are 2-17 and without Zach LaVine and Ben Simmons, with Maxime Raynaud only a possible debut, while the Suns are missing only Mark Williams (ESPN injury report).",
+  "sources": [
+   {
+    "title": "Kings vs. Suns (Dec 2, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910083"
+   },
+   {
+    "title": "Kings at Suns Wednesday, December 2 - Hoopsnightly",
+    "url": "https://hoopsnightly.com/games/2026-12-02-sac-at-phx"
+   },
+   {
+    "title": "Sacramento Kings Last 5 Games - Land of Basketball",
+    "url": "https://www.landofbasketball.com/nba_teams_games/last_5/kings_all.htm"
+   },
+   {
+    "title": "Sacramento Kings Team Info and News - NBA.com",
+    "url": "https://www.nba.com/team/1610612758/kings"
+   }
+  ],
+  "verdict": "clear"
  }
 }
