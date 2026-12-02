@@ -885,10 +885,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.18,
-     "lastOdds": 1.16,
-     "lastBest": 1.16,
-     "lastAt": "2026-12-02T16:15:42Z",
-     "lastPricedAt": "2026-12-02T16:15:49Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.18,
+     "lastAt": "2026-12-02T16:48:24Z",
+     "lastPricedAt": "2026-12-02T16:48:35Z"
     }
    ],
    "tested": 0.4202,
@@ -1245,8 +1245,8 @@
      "firstOdds": 1.25,
      "lastOdds": 1.28,
      "lastBest": 1.28,
-     "lastAt": "2026-12-02T16:15:42Z",
-     "lastPricedAt": "2026-12-02T15:31:18Z"
+     "lastAt": "2026-12-02T16:48:24Z",
+     "lastPricedAt": "2026-12-02T16:48:31Z"
     },
     {
      "sport": "tennis",
@@ -1338,8 +1338,8 @@
      "firstOdds": 1.2,
      "lastOdds": 1.19,
      "lastBest": 1.19,
-     "lastAt": "2026-12-02T16:15:42Z",
-     "lastPricedAt": "2026-12-02T15:31:18Z"
+     "lastAt": "2026-12-02T16:48:24Z",
+     "lastPricedAt": "2026-12-02T16:48:31Z"
     },
     {
      "sport": "football",
@@ -1514,7 +1514,7 @@
      "firstOdds": 1.33,
      "lastOdds": 1.33,
      "lastBest": 1.36,
-     "lastAt": "2026-12-02T16:15:42Z",
+     "lastAt": "2026-12-02T16:48:24Z",
      "lastPricedAt": "2026-12-02T00:55:06Z"
     }
    ],
