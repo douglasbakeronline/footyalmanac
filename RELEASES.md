@@ -4,6 +4,32 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-01-lopsided: Lopsided, a filter for the Card's best-tested football rule (tag pending)
+
+**For a reader:** a third button, **Lopsided**, at the end of the Daily List's Sport filters after Prime and Upset watch, and a Show option of the same name on the Football tab. It keeps the football picks in the main leagues priced 1.15 to 1.90 where the model is at 60%+ and at or above the bookmakers' chance and the other side is priced 5.0 or longer. On the list it shows them whatever the Confidence filter says. Asked for by Douglas on 1 Dec.
+
+**Evidence:** the rule is the Card's own leg rule with the opposition test, the replay variant `m7opp5`: as groups of three paying about 2x it won 73 of 150 groups over five football-data seasons, +17.5% at the average price, ahead of the same Card without the test in all five (p(worse) 0.014, 450 legs; `claude/card-m7opp-2026-11-15.md`). The page says it is tested as groups, with one losing season in four.
+
+**Checked:** `tests/test_lopsided.py`; headless Chrome at 1280 and 400 wide on a local build with six marked fixtures, no page errors and no sideways scroll.
+
+**Files:** `groupings.py` (`LOPSIDED_PATCH`, `lopsided`, `_pool_priced`, the `lop` mark in `board_prices` and `past_prices`), `index.html` (`LOPSIDED`, `lopsidedOk`, `lopsidedWhat`, the list's and the Football tab's Show options), `tests/test_lopsided.py`, `tests/test_upset_watch.py`, `claude/lopsided-filter-2026-12-01.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the Card (`CARD_RULE` 14), the Daily List's picks and order, any model number, any record. Display only.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-01-prime-seasons: Prime's football rule replayed on past seasons, advisory (tag pending)
+
+**For a reader:** nothing on the site changes. Prime stays a display filter.
+
+**What changed:** a tool and a workflow that replay the football half of Prime (the model at 80%+, priced 1.10 to 1.40) on football-data.co.uk seasons, with the opposition condition and four other cuts beside it, and a gate written before the past seasons were read. Asked for by Douglas on 1 Dec ("is prime selection the absolute best example of proven returns? or can it be bettered?").
+
+**Evidence:** on the results ledger Prime is 63 of 72, +3.8%, and exactly level without thirteen NFL and rugby winners. On the two seasons already on file at 1.15+ (`card-legs-history.json`): prime 53 of 64, -0.1% at the average price and +2.5% at the best; the opposition at 9+ with no model bar 283 of 339, +2.3% and +4.9%; every favourite in the band 533 of 677, +0.8% and +3.5%. The five-season run (2,049 picks, run 46623081554): prime 270 of 326, -2.5% at the average price and -0.4% at the best, ahead in 2 seasons of 4, so it does not hold; the opposition at 9+ with no model bar 1,036 of 1,251, +1.3% and +3.7%, p(loss) 0.004, ahead in all five.
+
+**Files:** `tools/prime_seasons.py`, `tests/test_prime_seasons.py`, `.github/workflows/prime-seasons.yml`, `claude/prime-seasons-2026-12-01.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `index.html` (`PRIME`), the Daily List, the Card, any model number, any record. `tools/card_legs_history.py` is untouched.
+
 ## 2026-12-01-odds-api-country: the football price fallback reaches the 70 core leagues with no key (tag pending)
 
 **For a reader:** while API-Football is lapsed, a Card-grade pick in a core league The Odds API was never mapped for (Bolivia, Paraguay, the National League, Czechia and 66 more) can still be priced from UK bookmakers when The Odds API lists that league, so it is not kept off the Card for want of a price.
