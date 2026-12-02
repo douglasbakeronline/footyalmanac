@@ -107,6 +107,33 @@
   ],
   "verdict": "caution"
  },
+ "Laura Pigossi v Tatjana Maria|Tatjana Maria": {
+  "at": "2026-12-02T09:36:20Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: I found no injury, retirement or withdrawal reports for either player, though Flashscore lists the match on 3 Dec rather than 2 Dec, so confirm the start time.",
+  "numbers": "Maria is ranked 65 (Flashscore) and is the No.1 seed, with a 2026 record of 14-20 overall and 4-4 on clay (Steve G Tennis); she won her opening Quito match in about 1h20 with a 78% first-serve win rate. Pigossi is ranked 255 and also won her opening match in Quito, against a 2026 form line of W-L-W-W-L (Flashscore). Their H2H is Maria 3-0 across 2022-2024 meetings, including the 2022 Bogot\u00e1 final.",
+  "reads": 1,
+  "reason": "Maria is the top seed and ranked about 65, while Pigossi is ranked about 255, and Maria has beaten her in each of their three past meetings (Flashscore H2H); I found no injury or withdrawal news for either player.",
+  "sources": [
+   {
+    "title": "Tatjana Maria vs Laura Pigossi - Quito Open 2026 - Tennis Majors",
+    "url": "https://www.tennismajors.com/matches/wta/quito-open/tatjana-maria-vs-laura-pigossi"
+   },
+   {
+    "title": "Tatjana Maria v Laura Pigossi - Flashscore",
+    "url": "https://www.flashscore.co.uk/match/tennis/maria-tatjana-OGYNaUZG/pigossi-laura-l2FaZpEP/"
+   },
+   {
+    "title": "Laura Pigossi vs Tatjana Maria Prediction H2H - Steve G Tennis",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Laura_Pigossi/Tatjana_Maria/"
+   },
+   {
+    "title": "Tatjana Maria Profile - Steve G Tennis",
+    "url": "https://www.stevegtennis.com/stats-ranking-titles-profile/Tatjana%20Maria"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Milwaukee Bucks v New York Knicks|New York Knicks": {
   "at": "2026-12-02T04:51:51Z",
   "model": "claude-sonnet-5-5",
