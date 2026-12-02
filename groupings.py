@@ -418,6 +418,16 @@ def af(path, key):
     return get(AF_BASE + path, {"x-apisports-key": key})
 
 ODDS_TTL = 90 * 60     # a fixture's prices are re-read at most every 90 minutes
+# 2 Dec 2026: while API-Football's Pro plan is lapsed (100 calls a day, all
+# spent by the first build of the UTC day), a fixture priced at 00:50 lost its
+# price at the 02:20 build and every build after: past ODDS_TTL the re-read
+# was refused and the leg went back to noOdds. The day prices
+# (odds.af_odds_day) already keep their last copy when the feed answers
+# nothing; a one-fixture copy now does the same, up to ODDS_CARRY_MAX old,
+# still stamped with its own read time (pricedAt), so the page marks it stale
+# and tools/price_timing.py tells it from a late price (`is_carried`).
+# claude/af-free-reserve-2026-12-02.md
+ODDS_CARRY_MAX = 36 * 3600
 
 
 def _odds_for(fid, key, cache_dir):
@@ -433,11 +443,15 @@ def _odds_for(fid, key, cache_dir):
     quota refusal, a bad reply or a network failure is never written to disk."""
     path = os.path.join(cache_dir, f"odds-{fid}.json")
     try:
-        if time.time() - os.path.getmtime(path) < ODDS_TTL:
+        age = time.time() - os.path.getmtime(path)
+    except OSError:
+        age = None
+    if age is not None and age < ODDS_TTL:
+        try:
             with open(path) as f:
                 return json.load(f), 0
-    except (OSError, ValueError):
-        pass
+        except (OSError, ValueError):
+            pass
     sys.path.insert(0, HERE)
     import sources as S
     q = f"/odds?fixture={fid}&bet=1"
@@ -448,6 +462,13 @@ def _odds_for(fid, key, cache_dir):
         os.makedirs(cache_dir, exist_ok=True)
         with open(path, "w") as f:
             json.dump(items, f)
+    elif age is not None and age < ODDS_CARRY_MAX:
+        # no answer (allowance spent, reserve, network): the last copy, as read
+        try:
+            with open(path) as f:
+                return json.load(f), calls
+        except (OSError, ValueError):
+            pass
     return items, calls
 
 
@@ -615,6 +636,7 @@ def price_football(L, dates, report):
     sys.path.insert(0, HERE)
     import sources as S
     from datetime import date as _date
+    S.af_priority()   # the free tier's reserve is for these calls (2 Dec 2026)
     calls, matched = 0, 0
     miss = Counter()      # 14 Nov 2026: why a football leg stayed unpriced
     miss_comps = defaultdict(Counter)

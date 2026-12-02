@@ -715,7 +715,41 @@ def _af_slow_to(limit):
 
 
 _AF_SPENT = [False]   # the day's allowance is gone: stop calling for the rest of this run
-AF_USAGE = {"calls": 0, "left": None}
+AF_USAGE = {"calls": 0, "left": None, "limit": None}
+
+# The free tier's reserve for the Card's prices (2 Dec 2026). On 100 calls a
+# day the first build of the UTC day spent them in script order: nametest 23,
+# build 50, score 20, leaving groupings.py's one-fixture price calls (Card-
+# reachable legs first, `call_order`) about seven. A script that has not
+# claimed priority (`af_priority`) stops calling once the day's limit, read
+# from the reply's x-ratelimit-requests-limit, is under AF_PRO_DAY_MIN and
+# AF_PRICE_RESERVE or fewer calls are left; its pools keep their last copy, as
+# for a spent allowance. On the Pro plan nothing changes.
+# claude/af-free-reserve-2026-12-02.md
+AF_PRICE_RESERVE = 40
+_AF_PRIORITY = [False]
+_AF_RESERVED = [False]
+
+
+def af_priority(on=True):
+    """This run's calls may use the reserve (groupings.py's price calls)."""
+    _AF_PRIORITY[0] = bool(on)
+
+
+def _af_reserve_hit():
+    """True when this run should leave the rest of the day's calls to the
+    Card's price calls. Call with _AF_LOCK held."""
+    if _AF_PRIORITY[0]:
+        return False
+    if _AF_RESERVED[0]:
+        return True
+    lim, left = AF_USAGE.get("limit"), AF_USAGE.get("left")
+    if not isinstance(lim, int) or lim >= AF_PRO_DAY_MIN or not isinstance(left, int) or left > AF_PRICE_RESERVE:
+        return False
+    _AF_RESERVED[0] = True
+    print(f"  API-Football: {left} of {lim} calls left today, kept for the Card's prices; "
+          f"no more calls by {os.path.basename(sys.argv[0])} this run", file=sys.stderr)
+    return True
 AF_PAGING = {}   # path -> the response's "paging" block, for paged endpoints (/odds)
 
 
@@ -755,7 +789,9 @@ def _af_usage_line():
         left = AF_USAGE["left"]
         print(f"  API-Football: {AF_USAGE['calls']} calls by {os.path.basename(sys.argv[0])}"
               + (f", {left} left today" if left is not None else "")
-              + ("; allowance used up" if _AF_SPENT[0] else ""), file=sys.stderr)
+              + ("; allowance used up" if _AF_SPENT[0] else "")
+              + ("; stood down for the Card's reserve" if _AF_RESERVED[0] and not _AF_SPENT[0] else ""),
+              file=sys.stderr)
 
 
 atexit.register(_af_usage_line)
@@ -783,7 +819,7 @@ def _af_get_once(path, key):
     with _AF_LOCK:
         if path in _AF_CACHE:        # answered while this thread waited
             return _AF_CACHE[path]
-        if _AF_SPENT[0]:
+        if _AF_SPENT[0] or _af_reserve_hit():
             return []
     if _af_spent_today():
         with _AF_LOCK:
@@ -803,10 +839,13 @@ def _af_get_once(path, key):
             hdrs = getattr(resp, "headers", None)
             left = hdrs.get("x-ratelimit-requests-remaining") if hasattr(hdrs, "get") else None
             per_min = hdrs.get("x-ratelimit-limit") if hasattr(hdrs, "get") else None
+            per_day = hdrs.get("x-ratelimit-requests-limit") if hasattr(hdrs, "get") else None
             with _AF_LOCK:
                 AF_USAGE["calls"] += 1
                 if isinstance(left, str) and left.isdigit():
                     AF_USAGE["left"] = int(left)
+                if isinstance(per_day, str) and per_day.isdigit():
+                    AF_USAGE["limit"] = int(per_day)
                 if isinstance(per_min, str) and per_min.isdigit():
                     _af_slow_to(int(per_min))
         except Exception:
