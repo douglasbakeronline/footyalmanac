@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T11:09:29Z",
+ "graded": "2026-12-02T12:52:26Z",
  "overall": {
   "groups": 171,
   "settled": 169,
@@ -7,8 +7,8 @@
   "z": -1.16,
   "lost": 117,
   "pending": 2,
-  "legs": 640,
-  "legsWon": 470,
+  "legs": 641,
+  "legsWon": 471,
   "returned": 145.42,
   "staked": 169,
   "returnedBest": 151.36,
@@ -1321,8 +1321,8 @@
   "z": -0.38,
   "lost": 10,
   "pending": 1,
-  "legs": 54,
-  "legsWon": 42,
+  "legs": 55,
+  "legsWon": 43,
   "returned": 12.9,
   "staked": 15,
   "returnedBest": 13.33,
@@ -1336,7 +1336,7 @@
    "n": 39,
    "shortened": 18,
    "drifted": 15,
-   "mean": 0.0009
+   "mean": 0.0006
   }
  },
  "cardListLong": {
@@ -1693,9 +1693,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 5,
+     "legsPending": 4,
      "legs": [
       {
        "pick": "Shkendija",
@@ -1751,8 +1751,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7519,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "Katarina Zavatska (UKR) bt Diana Martynov (FRA) 6-4 6-1",
        "opp": 5.21,
        "rule12Fault": null,
        "r12": false
@@ -1785,7 +1785,7 @@
        "when": "2026-12-03T01:00Z",
        "odds": 1.18,
        "best": 1.18,
-       "lastOdds": 1.15,
+       "lastOdds": 1.16,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
