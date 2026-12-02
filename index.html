@@ -9044,7 +9044,7 @@ function renderMailbox(){
       ${d.daily ? grp("The Daily 2x", d.daily) : ""}
       ${(d.cards || []).map(g => grp(esc(g.name), g)).join("") || `<section class="mb-sec"><h3>The Card</h3><p class="why">${esc(d.cardShort || "No Card group that day.")}</p></section>`}
       ${(d.edge || []).length ? `<section class="mb-sec"><h3>Edge picks<span class="o">${d.edge.length}</span></h3>${d.edge.map(e =>
-        row(e.st, e.kickoff ? hm(e.kickoff) : "", `<b>${esc(e.pick)}</b> <span class="v">v ${esc(e.opp)}</span>`, sportEmoji("football") + " " + esc(e.comp || "Football"),
+        row(e.st, e.kickoff ? hm(e.kickoff) : "", `<b>${esc(e.pick)}</b>${typeof e.opp === "string" && e.opp ? ` <span class="v">v ${esc(e.opp)}</span>` : ""}`, sportEmoji("football") + " " + esc(e.comp || "Football"),
           e.best ? (+e.best).toFixed(2) : e.odds ? (+e.odds).toFixed(2) : "")).join("")}</section>` : ""}
       <div class="mb-foot">${d.source === "sent" ? "As it went out at 7" : "Rebuilt from the archives: close to the email as sent, not the copy itself"}. Results from the record; % is the model's chance.</div>
     </article>`;

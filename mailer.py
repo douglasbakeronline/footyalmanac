@@ -422,8 +422,12 @@ def edge_picks(src, day):
         e = g.get("edge")
         if not e: continue
         who, vs = (g["home"], g["away"]) if e.get("side") == "h" else (g["away"], g["home"])
-        out.append({"pick": name_of(who), "opp": name_of(vs), "comp": g.get("leagueName") or g.get("short") or g.get("league"),
-                    "country": g.get("country"), "kickoff": g.get("kickoff"), **e})
+        # 2 Dec 2026: the edge dict's own "opp" is the opposition's price; spread
+        # first, so "opp" stays the opponent's name and the price is "oppOdds"
+        # (the emails had read "Fenerbahçe v 9.86").
+        out.append({**e, "pick": name_of(who), "opp": name_of(vs), "oppOdds": e.get("opp"),
+                    "comp": g.get("leagueName") or g.get("short") or g.get("league"),
+                    "country": g.get("country"), "kickoff": g.get("kickoff")})
     return sorted(out, key=lambda x: x.get("kickoff") or "")
 
 
@@ -737,7 +741,7 @@ def daily_email(day, src=None, with_scale=False, now=None):
         text.append("\nEDGE PICKS")
         for e in edges:
             inner.append(row(E(uk_time(e.get("kickoff"))), "Football", f'<b style="color:{GREEN}">{E(e["pick"])}</b> <span style="color:{MUTE}">v {E(e["opp"])}</span>',
-                             f'{E(e.get("comp") or "")} · bookmakers {pct(e.get("fair"))}, Sports Almanac model {pct(e.get("model"))}, {E(e["opp"])} priced {float(e.get("opp") or 0):.2f}',
+                             f'{E(e.get("comp") or "")} · bookmakers {pct(e.get("fair"))}, Sports Almanac model {pct(e.get("model"))}, {E(e["opp"])} priced {float(e.get("oppOdds") or 0):.2f}',
                              f'{float(e["odds"]):.2f}', f'best {float(e.get("best") or e["odds"]):.2f}', GREEN_SOFT))
             text.append(f"  {uk_time(e.get('kickoff'))}  {e['pick']} v {e['opp']} · {e.get('comp') or ''} · {float(e['odds']):.2f} (best {float(e.get('best') or e['odds']):.2f})")
         inner.append(_p("Football favourites at 1.15 to 1.90 whose opponent is priced 5.0 or more. Take the best price: at the average the edge is thin.", 12, MUTE, "padding-top:8px"))
@@ -819,7 +823,7 @@ def snapshot(day, src, now=None, mail=None):
             "daily": _group(d2) if d2 else None,
             "cards": [_group(g) for g in cards],
             "cardShort": None if cards else card_short_text(gd.get("cardShort")),
-            "edge": [{"pick": e["pick"], "opp": e["opp"], "comp": e.get("comp"), "kickoff": e.get("kickoff"),
+            "edge": [{"pick": e["pick"], "opp": e["opp"], "oppOdds": e.get("oppOdds"), "comp": e.get("comp"), "kickoff": e.get("kickoff"),
                       "odds": e.get("odds"), "best": e.get("best")} for e in edge_picks(src, day)]}
 
 

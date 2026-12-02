@@ -66,6 +66,28 @@ class Results(unittest.TestCase):
         s = B.summary(d)
         self.assertEqual((s["list"]["won"], s["list"]["lost"], s["list"]["open"]), (1, 1, 1))
 
+    def test_sent_edge_before_2_dec_kept_the_price_under_opp(self):
+        # 2 Dec 2026: mailer.edge_picks spread the edge dict last, so "opp" held
+        # the opposition's price; the sent pick is matched on it and named.
+        snap = {"day": "2026-11-29", "list": [], "daily": None, "cards": [], "cardShort": "none",
+                "edge": [{"pick": "Fenerbahçe", "opp": 9.86, "kickoff": "2026-11-29T16:00:00Z", "odds": 1.23, "best": 1.28},
+                         {"pick": "AZ", "opp": 5.05, "kickoff": "2026-11-29T15:45:00Z", "odds": 1.53, "best": 1.57}]}
+        rec = {"edge": {"days": [{"d": "2026-11-29", "p": [["AZ", "PEC Zwolle", 1.53, 1.57, 0, 1, 5.05],
+                                                           ["Fenerbahçe", "BB Erzurumspor", 1.23, 1.28, 1, 1, 9.86]]}]}}
+        d = B.from_sent(snap, {}, {}, B.edge_results(rec))
+        self.assertEqual([(e["opp"], e["oppOdds"], e["st"]) for e in d["edge"]],
+                         [("BB Erzurumspor", 9.86, "won"), ("PEC Zwolle", 5.05, "lost")])
+        s = B.summary(d)
+        self.assertEqual((s["edge"]["won"], s["edge"]["lost"], s["edge"]["open"]), (1, 1, 0))
+
+    def test_sent_edge_before_2_dec_still_open_is_named_from_the_board(self):
+        snap = {"day": "2026-12-02", "list": [], "daily": None, "cards": [], "cardShort": "none",
+                "edge": [{"pick": "Liverpool", "opp": 7.1, "kickoff": "2026-12-02T19:30:00Z", "odds": 1.33, "best": 1.36}]}
+        data = {"days": [{"date": "2026-12-02", "games": [{"home": {"name": "Liverpool"}, "away": {"name": "Leeds United"},
+                "kickoff": "2026-12-02T19:30:00Z", "edge": {"side": "h", "odds": 1.33, "best": 1.36, "opp": 7.1}}]}]}
+        d = B.from_sent(snap, {}, {}, B.edge_upcoming(B.edge_results({}), data))
+        self.assertEqual((d["edge"][0]["opp"], d["edge"][0]["oppOdds"], d["edge"][0]["st"]), ("Leeds United", 7.1, "open"))
+
     def test_rebuilt_day_keeps_the_seven_to_seven_window_and_the_college_price(self):
         dl = {"date": "2026-11-27", "list": [pin("Late", "X", .9, "won", "2026-11-27T05:00:00Z"),      # 05:00 UK: the 26th's email
                                              pin("Next", "Y", .9, "upcoming", "2026-11-27T12:00:00Z")],
