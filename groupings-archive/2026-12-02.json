@@ -887,8 +887,8 @@
      "firstOdds": 1.18,
      "lastOdds": 1.18,
      "lastBest": 1.18,
-     "lastAt": "2026-12-02T18:41:13Z",
-     "lastPricedAt": "2026-12-02T18:42:43Z"
+     "lastAt": "2026-12-02T21:09:21Z",
+     "lastPricedAt": "2026-12-02T21:10:31Z"
     }
    ],
    "tested": 0.4202,
@@ -1886,8 +1886,8 @@
      "firstOdds": 1.43,
      "lastOdds": 1.42,
      "lastBest": 1.42,
-     "lastAt": "2026-12-02T18:41:13Z",
-     "lastPricedAt": "2026-12-02T18:42:43Z",
+     "lastAt": "2026-12-02T21:09:21Z",
+     "lastPricedAt": "2026-12-02T21:10:31Z",
      "lockPrice": {
       "odds": 1.46,
       "best": 1.46,
@@ -2093,10 +2093,10 @@
      },
      "basis": "model",
      "firstOdds": 1.5,
-     "lastOdds": 1.46,
-     "lastBest": 1.46,
-     "lastAt": "2026-12-02T18:41:13Z",
-     "lastPricedAt": "2026-12-02T18:42:43Z",
+     "lastOdds": 1.54,
+     "lastBest": 1.54,
+     "lastAt": "2026-12-02T21:09:21Z",
+     "lastPricedAt": "2026-12-02T21:10:31Z",
      "lockPrice": {
       "odds": 1.46,
       "best": 1.46,
@@ -2108,6 +2108,692 @@
    "status": "underway",
    "checked": "2026-12-02T16:48:24Z",
    "archivedAt": "2026-12-02T17:28:03Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-02T04:51:51Z",
+   "lockAt": "2026-12-02T19:45:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": 2.34,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.5,
+   "p": 0.3939,
+   "implied": 0.4004,
+   "bestOdds": 2.53,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Heart of Midlothian v Aberdeen",
+     "home": "Heart of Midlothian",
+     "away": "Aberdeen",
+     "side": "h",
+     "pick": "Heart of Midlothian",
+     "code": "sco.1",
+     "comp": "Premiership",
+     "country": "Scotland",
+     "when": "2026-12-02T19:45:00Z",
+     "date": "2026-12-02",
+     "pModel": 0.6769,
+     "p": 0.6769,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.1",
+      "leagueName": "Premiership",
+      "short": "SPL",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 1,
+      "order": 5,
+      "round": "1st Phase - 16",
+      "cup": false,
+      "date": "2026-12-02",
+      "time": "19:45",
+      "kickoff": "2026-12-02T19:45:00Z",
+      "home": {
+       "name": "Heart of Midlothian",
+       "att": 1.496,
+       "def": 0.958,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "WDLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 38,
+        "W": 15,
+        "D": 7,
+        "L": 16,
+        "GF": 52,
+        "GA": 47,
+        "GD": 5,
+        "Pts": 52,
+        "PPG": 1.368
+       },
+       "now": {
+        "P": 14,
+        "W": 8,
+        "D": 2,
+        "L": 4,
+        "GF": 37,
+        "GA": 23,
+        "GD": 14,
+        "Pts": 26,
+        "PPG": 1.857
+       }
+      },
+      "away": {
+       "name": "Aberdeen",
+       "att": 0.843,
+       "def": 0.975,
+       "played": 15,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "LLWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 38,
+        "W": 15,
+        "D": 8,
+        "L": 15,
+        "GF": 48,
+        "GA": 61,
+        "GD": -13,
+        "Pts": 53,
+        "PPG": 1.395
+       },
+       "now": {
+        "P": 15,
+        "W": 5,
+        "D": 2,
+        "L": 8,
+        "GF": 20,
+        "GA": 23,
+        "GD": -3,
+        "Pts": 17,
+        "PPG": 1.133
+       }
+      },
+      "p": {
+       "h": 0.6769,
+       "d": 0.1846,
+       "a": 0.1386
+      },
+      "xg": [
+       2.5,
+       1.04
+      ],
+      "btts": 0.5624,
+      "over25": 0.5867,
+      "score": [
+       2,
+       1
+      ],
+      "confidence": 0.6769,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.597,
+        0.2156,
+        0.1874
+       ],
+       "best": [
+        1.58,
+        4.5,
+        5.5
+       ],
+       "avg": [
+        1.56,
+        4.32,
+        4.97
+       ],
+       "ev": [
+        0.0695,
+        -0.1693,
+        -0.2377
+       ]
+      },
+      "rank": 3,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1846,
+     "multOnly": false,
+     "odds": 1.48,
+     "best": 1.5,
+     "books": 10,
+     "opp": 5.76,
+     "draw": 4.6,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.44,
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.44
+     },
+     "margin": 1.0675,
+     "pricedAt": "2026-12-02T18:39:51Z",
+     "src": "API-Football, average of 10 bookmakers",
+     "implied": 0.6757,
+     "pTested": 0.6769,
+     "fair": 0.633,
+     "edge": -0.0632,
+     "context": {
+      "at": "2026-12-01T15:57:39Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Hearts are missing eight players through injury and Aberdeen about seven (Palaversa, Cadden, Ronan, Gyamfi, Mayo, Tobers, Knoester), and no confirmed line-ups were found, only predicted ones.",
+      "numbers": "Hearts are 3rd with 26 points from 14 games (GF 37, GA 23), and Sports Mole says they've lost one of their last five league games (3W 1D 1L) and have won five of seven at home. Aberdeen are 7th with 17 points from 15 games (GF 20, GA 23), have failed to score in seven league games and have lost four of their last six, but have won two of three under new boss Mario Frick (beat Kilmarnock 4-2 and Du",
+      "reads": 1,
+      "reason": "Hearts have eight players out (Fagan-Walcott, Kingsley, Miller, Magnusson, Milne, McEntee, Halkett, Renaud) and a short turnaround after beating Celtic 3-1 on Sunday, but Aberdeen also have about seven absentees, so the chance isn't clearly below 68% (Sports Mole, dave.sport).",
+      "sources": [
+       {
+        "title": "Preview: Hearts vs Aberdeen - prediction, team news, lineups - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/hearts/preview/hearts-vs-aberdeen-prediction-team-news-lineups_610229.html"
+       },
+       {
+        "title": "Scottish Premiership Table - Sky Sports",
+        "url": "https://www.skysports.com/scottish-premiership-table"
+       },
+       {
+        "title": "Hearts v Aberdeen injury news: 2 December updates - dave.sport",
+        "url": "https://dave.sport/news/hearts-v-aberdeen-injury-news-december-2026/"
+       },
+       {
+        "title": "Hearts vs Aberdeen Bet Builder Tips - Squawka",
+        "url": "https://squawka.com/en/news/hearts-vs-aberdeen-bet-builder-tips-02-12-2026"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.54
+    },
+    {
+     "sport": "nba",
+     "event": "Milwaukee Bucks v New York Knicks",
+     "home": "Milwaukee Bucks",
+     "away": "New York Knicks",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-03T01:00Z",
+     "date": "2026-12-03",
+     "id": "401910080",
+     "pModel": 0.7528,
+     "p": 0.7528,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910080",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-03T01:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "New York Knicks",
+      "neutral": false,
+      "pHome": 0.2472,
+      "pick": "New York Knicks",
+      "confidence": 0.7528,
+      "tier": "Strong",
+      "eloH": 1362,
+      "eloA": 1593,
+      "gamesH": 280,
+      "gamesA": 318,
+      "hfa": 25,
+      "eloDiff": -205.9,
+      "line": {
+       "spread": 7.5,
+       "total": 220.5,
+       "mlH": 231.0,
+       "mlA": -284.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "132-125",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "W",
+        "score": "119-111",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "98-113",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "97-104",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "116-111",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-11-24"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "117-123",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "108-132",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "105-108",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "121-102",
+        "opp": "Cleveland Cavaliers",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "113-106",
+        "opp": "Indiana Pacers",
+        "home": true,
+        "date": "2026-11-23"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 18,
+       "d": 0
+      },
+      "recordA": {
+       "w": 12,
+       "l": 9,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-11",
+        "home": "New York Knicks",
+        "away": "Milwaukee Bucks",
+        "score": "117-85"
+       },
+       {
+        "date": "2026-02-28",
+        "home": "Milwaukee Bucks",
+        "away": "New York Knicks",
+        "score": "98-127"
+       },
+       {
+        "date": "2025-11-29",
+        "home": "New York Knicks",
+        "away": "Milwaukee Bucks",
+        "score": "118-109"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.35,
+     "margin": 1.0429,
+     "opp": 3.31,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.33,
+      "BetVictor": 1.32
+     },
+     "pricedAt": "2026-12-02T18:42:43Z",
+     "implied": 0.7407,
+     "pTested": 0.7528,
+     "fair": 0.7102,
+     "edge": -0.0412,
+     "context": {
+      "at": "2026-12-02T04:51:51Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Knicks list Josh Hart, Jordan Clarkson and Andre Drummond as out (Parlae; ESPN had Hart and Clarkson day-to-day), while the Bucks are without Myles Turner (sprained MCL, at least six weeks) and Kasparas Jakucionis, with Jaime Jaquez Jr. day-to-day.",
+      "numbers": "Knicks are 12-9 after a 123-117 loss at Chicago on Tuesday, their third straight defeat following a six-game winning streak. Bucks are 4-18 and 15th in the East, with consecutive wins over the Thunder (119-111) and Spurs (132-125, without Wembanyama) before this game. The Knicks beat the Bucks 117-85 on Nov 10 and won 2 of 3 in 2025-26.",
+      "reads": 1,
+      "reason": "The Knicks are on a three-game losing streak and play a back-to-back, but the Bucks are 4-18 and without Myles Turner, so nothing clearly pushes the Knicks below 75% (AP recap via SportsNewsReport, Yahoo/NY Post).",
+      "sources": [
+       {
+        "title": "Bulls rally from 17 down to defeat Knicks 123-117 for fourth straight win",
+        "url": "https://sportsnewsreport.com/stories/bulls-rally-from-17-down-to-defeat-knicks-123-117-for-fourth-straight-win-mx5lrgyu-bhkl"
+       },
+       {
+        "title": "Knicks blow 17-point lead to Bulls in ugly loss as losing streak hits three - Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html"
+       },
+       {
+        "title": "Knicks vs. Bucks, Dec. 2: Milwaukee brings a two-game win streak into the rematch",
+        "url": "https://parlae.io/news/nba/2026/12/knicks-vs-bucks-dec-2-december-2"
+       },
+       {
+        "title": "Bucks hold off Spurs 132-125 for second straight win",
+        "url": "https://wire.report/article/bucks-hold-off-spurs-132-125-for-second-straight-win-2026-11-30"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.34,
+     "lastOdds": 1.35,
+     "lastBest": 1.35,
+     "lastAt": "2026-12-02T21:09:21Z",
+     "lastPricedAt": "2026-12-02T21:10:31Z",
+     "lockPrice": {
+      "odds": 1.35,
+      "best": 1.35,
+      "book": null,
+      "at": "2026-12-02T21:09:21Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Phoenix Suns v Sacramento Kings",
+     "home": "Phoenix Suns",
+     "away": "Sacramento Kings",
+     "pick": "Phoenix Suns",
+     "comp": "NBA",
+     "when": "2026-12-03T02:00Z",
+     "date": "2026-12-03",
+     "id": "401910083",
+     "pModel": 0.773,
+     "p": 0.773,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910083",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-03T02:00Z",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "neutral": false,
+      "pHome": 0.773,
+      "pick": "Phoenix Suns",
+      "confidence": 0.773,
+      "tier": "Strong",
+      "eloH": 1475,
+      "eloA": 1297,
+      "gamesH": 276,
+      "gamesA": 269,
+      "hfa": 25,
+      "eloDiff": 203.0,
+      "line": {
+       "spread": -9.5,
+       "total": 221.5,
+       "mlH": -408.0,
+       "mlA": 320.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "94-104",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "105-112",
+        "opp": "Utah Jazz",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "109-113",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "104-116",
+        "opp": "Houston Rockets",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "123-119",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-11-24"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "105-113",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "98-116",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "110-129",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "107-123",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "W",
+        "score": "97-96",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-22"
+       }
+      ],
+      "recordH": {
+       "w": 9,
+       "l": 11,
+       "d": 0
+      },
+      "recordA": {
+       "w": 2,
+       "l": 18,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-19",
+        "home": "Sacramento Kings",
+        "away": "Phoenix Suns",
+        "score": "107-128"
+       },
+       {
+        "date": "2026-03-04",
+        "home": "Sacramento Kings",
+        "away": "Phoenix Suns",
+        "score": "103-114"
+       },
+       {
+        "date": "2026-01-03",
+        "home": "Phoenix Suns",
+        "away": "Sacramento Kings",
+        "score": "129-102"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.25,
+     "margin": 1.0381,
+     "opp": 4.2,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.25,
+      "Betfair": 1.25,
+      "BetVictor": 1.24
+     },
+     "pricedAt": "2026-12-02T18:42:43Z",
+     "implied": 0.8,
+     "pTested": 0.7668,
+     "fair": 0.7706,
+     "edge": -0.0415,
+     "context": {
+      "at": "2026-12-02T04:51:51Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Phoenix is without only center Mark Williams (shoulder, out until about Feb), while Sacramento lists LaVine, Simmons and Raynaud (knee, first possible return on Dec 2) as out, with no confirmed line-ups found.",
+      "numbers": "Suns are 9-10 overall and 5-5 at home (ESPN), with 4 wins in their last 5 completed games listed there (L LAL, W DEN, W SAC, W UTA, W NO OT, up to 11/23) and a 128-107 win at Sacramento on 11/18. Kings are 2-17 and 1-6 away (ESPN), have lost their last 5 games and been outscored by about 14 points per game in them (Land of Basketball), and score 106.5 and allow 119.7 per game (NBA.com).",
+      "reads": 1,
+      "reason": "Nothing found argues against the pick: the Kings are 2-17 and without Zach LaVine and Ben Simmons, with Maxime Raynaud only a possible debut, while the Suns are missing only Mark Williams (ESPN injury report).",
+      "sources": [
+       {
+        "title": "Kings vs. Suns (Dec 2, 2026) - ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401910083"
+       },
+       {
+        "title": "Kings at Suns Wednesday, December 2 - Hoopsnightly",
+        "url": "https://hoopsnightly.com/games/2026-12-02-sac-at-phx"
+       },
+       {
+        "title": "Sacramento Kings Last 5 Games - Land of Basketball",
+        "url": "https://www.landofbasketball.com/nba_teams_games/last_5/kings_all.htm"
+       },
+       {
+        "title": "Sacramento Kings Team Info and News - NBA.com",
+        "url": "https://www.nba.com/team/1610612758/kings"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.25,
+     "lastOdds": 1.28,
+     "lastBest": 1.28,
+     "lastAt": "2026-12-02T21:09:21Z",
+     "lastPricedAt": "2026-12-02T21:10:31Z",
+     "lockPrice": {
+      "odds": 1.28,
+      "best": 1.28,
+      "book": null,
+      "at": "2026-12-02T21:09:21Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-02T18:41:13Z",
+   "archivedAt": "2026-12-02T21:09:21Z"
   }
  ]
 }
