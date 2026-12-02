@@ -681,6 +681,39 @@ _AF_PATH_LOCKS = {}
 
 
 _AF_PACE, _AF_NEXT = 0.25, [0.0]   # Pro allows 5 calls a second; keep under it
+# The free tier (the Pro plan lapsed, 30 Nov 2026) allows 10 calls a minute.
+# Paced at 0.25 s, groupings.py's one-fixture price calls met the minute limit
+# on 2 Dec 2026 and gave up on 25 Card-first legs after 42 s of retries each
+# (12 minutes of build, nothing priced). A minute limit under AF_SLOW_MINUTE,
+# read from the reply's x-ratelimit-limit header or told by a second refusal
+# in a row, slows the run to one call every 60/limit + AF_SLOW_MARGIN seconds,
+# and a repeated refusal waits out the minute (AF_MINUTE_WAIT) before its retry.
+# claude/af-free-tier-pace-2026-12-02.md
+AF_SLOW_MINUTE = 60        # a minute limit under this is not the Pro plan's
+AF_SLOW_MARGIN = 0.5
+AF_FREE_MINUTE = 10        # the free tier's minute limit, when no header says
+AF_MINUTE_WAIT = 61
+_AF_SLOW = [0.0]           # the run's slower pace once the minute limit is known
+
+
+def af_minute_pace(limit):
+    """Seconds between calls for a per-minute limit; 0.0 when it is the Pro
+    plan's (or unknown)."""
+    if not isinstance(limit, int) or limit <= 0 or limit >= AF_SLOW_MINUTE:
+        return 0.0
+    return 60.0 / limit + AF_SLOW_MARGIN
+
+
+def _af_slow_to(limit):
+    pace = af_minute_pace(limit)
+    if pace > _AF_SLOW[0]:
+        first = _AF_SLOW[0] == 0.0
+        _AF_SLOW[0] = pace
+        if first:
+            print(f"  API-Football allows {limit} calls a minute: one call every {pace:.1f}s for the rest of this run",
+                  file=sys.stderr)
+
+
 _AF_SPENT = [False]   # the day's allowance is gone: stop calling for the rest of this run
 AF_USAGE = {"calls": 0, "left": None}
 AF_PAGING = {}   # path -> the response's "paging" block, for paged endpoints (/odds)
@@ -761,7 +794,7 @@ def _af_get_once(path, key):
     for attempt in range(6):
         with _AF_LOCK:
             wait = _AF_NEXT[0] - time.time()
-            _AF_NEXT[0] = max(time.time(), _AF_NEXT[0]) + _AF_PACE
+            _AF_NEXT[0] = max(time.time(), _AF_NEXT[0]) + max(_AF_PACE, _AF_SLOW[0])
         if wait > 0:
             time.sleep(wait)
         try:
@@ -769,10 +802,13 @@ def _af_get_once(path, key):
             doc = json.loads(resp.read().decode("utf-8"))
             hdrs = getattr(resp, "headers", None)
             left = hdrs.get("x-ratelimit-requests-remaining") if hasattr(hdrs, "get") else None
+            per_min = hdrs.get("x-ratelimit-limit") if hasattr(hdrs, "get") else None
             with _AF_LOCK:
                 AF_USAGE["calls"] += 1
-                if left and left.isdigit():
+                if isinstance(left, str) and left.isdigit():
                     AF_USAGE["left"] = int(left)
+                if isinstance(per_min, str) and per_min.isdigit():
+                    _af_slow_to(int(per_min))
         except Exception:
             time.sleep(1 + attempt)
             continue
@@ -792,7 +828,14 @@ def _af_get_once(path, key):
                     _af_mark_spent()
                 return []
             if "rateLimit" in str(errs) or "requests" in str(errs).lower():
-                time.sleep(2 + 2 * attempt)
+                if attempt == 0:
+                    time.sleep(2)             # a burst on the Pro plan clears at once
+                else:
+                    # refused twice running: a minute limit (the free tier).
+                    # Slow the run and wait the minute out, not 42 s of retries.
+                    with _AF_LOCK:
+                        _af_slow_to(AF_FREE_MINUTE)
+                    time.sleep(AF_MINUTE_WAIT)
                 continue
             return []                     # a real refusal (bad key, plan): not retried, not cached
         out = doc.get("response") or []

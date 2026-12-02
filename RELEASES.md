@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-af-free-tier-pace: API-Football's free tier paced, not given up on (tag pending)
+
+**For a reader:** nothing on the page changes directly. While API-Football's Pro plan is lapsed, football legs, Card-reachable ones first, can be priced from the free tier's 100 calls a day instead of losing them to refusals.
+
+**What changed:** on 2 Dec (00:50 UTC build) `groupings.py`'s one-fixture price calls met the free tier's 10-a-minute limit, retried each for 42 s inside the same minute and gave up on 25 Card-first legs (12 minutes, nothing priced). `sources._af_get_once` now reads the minute limit from the reply's `x-ratelimit-limit` header and paces the run at 60/limit + 0.5 s (`af_minute_pace`, `_AF_SLOW`); a second rate-limit refusal in a row slows the run to 10 a minute and waits 61 s before its retry. The Pro plan's pace is unchanged.
+
+**Evidence:** the 2 Dec 00:50 deploy log (nametest 23, build 50, score 20, groupings 128 counted, 25 "gave up on /odds?fixture=..." lines, then "allowance used up"). Note: `claude/af-free-tier-pace-2026-12-02.md`.
+
+**Checked:** `tests/test_af_allowance.py` (four new tests); full suite 1,714 OK; `nametest.py` all clear.
+
+**Files:** `sources.py`, `tests/test_af_allowance.py`, `claude/af-free-tier-pace-2026-12-02.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, call order, the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-02-weakest-sport-reread: Weakest of the other sports, re-read, no change (tag pending)
 
 **What changed:** a note only, `claude/weakest-sport-reread-2026-12-02.md`. No model change.
