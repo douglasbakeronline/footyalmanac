@@ -3,6 +3,17 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-odds-api-country-read: the country-key fallback's first read, no league beyond the map (tag pending)
+
+**For a reader:** nothing on the site changes.
+
+**What changed:** the note on The Odds API's country-key fallback (#629) gains its first CI read. Three builds on 1 Dec printed `tried by country none`: every active soccer key no league maps to is a cup or a UEFA competition, so The Odds API carries no league beyond the 39 in `ODDS_API_FOOTBALL`. Always Ready v Blooming (Bolivia, 65%) stayed unpriced. While API-Football is on the free tier, Card-grade legs in the other 70 core leagues reach the Card only from cached day files; renewing API-Football Pro is Douglas's call.
+
+**Files:** `claude/odds-api-country-keys-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any code, any Card rule (`CARD_RULE` 14), the model, the record.
+
+**Roll back:** `git revert` the merge.
 
 ## 2026-12-01-lopsided: Lopsided, a filter for the Card's best-tested football rule (tag pending)
 

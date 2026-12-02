@@ -23,3 +23,11 @@ Any Card rule (`CARD_RULE` 14), the model, the Daily List, the record, the mappe
 ## Tests
 
 `tests/test_odds_api_football.py`: an unmapped league (Bolivia) priced through its country's key with one call; mapped leagues, cups, outrights and women's keys refused; a mapped league never widens; `soccerKeys` listed. Full suite 1,690 tests OK, `nametest.py` all clear.
+
+## The first CI read (2 Dec 2026, 03:17 London session)
+
+Three builds after #629 (1 Dec, 20:53, 21:07 and 23:55 UTC) printed the same line: `Odds API football: tried by country none`, and every active soccer key no league maps to is a cup or a continental competition (EFL Cup, FA Cup, DFB-Pokal, Coppa Italia, Copa del Rey, the three UEFA club competitions, the Nations League). The Odds API carries no league beyond the 39 already in `ODDS_API_FOOTBALL`, so the country route cannot price anything today; it costs nothing (no key, no call) and stays in case a league key appears.
+
+The leg that started this, Always Ready v Blooming (Bolivia, 64-65%), was still unpriced 19h before its start on the last of the three builds; League One's Leyton Orient v Peterborough United (61%) went to its kick-off unpriced on the 20:53 build, a mapped league where no UK book priced the game in time.
+
+What follows: while API-Football stays on the free tier, a Card-grade leg in any of the 70 unmapped core leagues reaches the Card only from API-Football's cached day files (written before 30 Nov, none for 5 Dec on) or the free feeds, and the Card's football volume will thin to the 39 mapped leagues. Renewing API-Football Pro is the one lever, and it is Douglas's (`claude/af-plan-lapse-2026-12-01.md`). No code changed for this read.
