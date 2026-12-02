@@ -350,10 +350,10 @@
      },
      "basis": "model",
      "firstOdds": 1.63,
-     "lastOdds": 1.65,
-     "lastBest": 1.65,
-     "lastAt": "2026-12-01T11:07:05Z",
-     "lastPricedAt": "2026-12-01T11:07:08Z",
+     "lastOdds": 1.83,
+     "lastBest": 1.83,
+     "lastAt": "2026-12-01T23:55:06Z",
+     "lastPricedAt": "2026-12-01T23:55:40Z",
      "lockPrice": {
       "odds": 1.65,
       "best": 1.65,
@@ -559,10 +559,10 @@
      },
      "basis": "model",
      "firstOdds": 1.38,
-     "lastOdds": 1.45,
-     "lastBest": 1.45,
-     "lastAt": "2026-12-01T11:07:05Z",
-     "lastPricedAt": "2026-12-01T11:07:08Z",
+     "lastOdds": 1.46,
+     "lastBest": 1.46,
+     "lastAt": "2026-12-01T23:55:06Z",
+     "lastPricedAt": "2026-12-01T23:55:40Z",
      "lockPrice": {
       "odds": 1.46,
       "best": 1.46,
@@ -1008,10 +1008,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.68,
-     "lastOdds": 1.65,
-     "lastBest": 1.65,
-     "lastAt": "2026-12-01T11:07:05Z",
-     "lastPricedAt": "2026-12-01T11:07:08Z"
+     "lastOdds": 1.83,
+     "lastBest": 1.83,
+     "lastAt": "2026-12-01T23:55:06Z",
+     "lastPricedAt": "2026-12-01T23:55:40Z"
     },
     {
      "sport": "nba",
@@ -1212,10 +1212,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.4,
-     "lastOdds": 1.45,
-     "lastBest": 1.45,
-     "lastAt": "2026-12-01T11:07:05Z",
-     "lastPricedAt": "2026-12-01T11:07:08Z"
+     "lastOdds": 1.46,
+     "lastBest": 1.46,
+     "lastAt": "2026-12-01T23:55:06Z",
+     "lastPricedAt": "2026-12-01T23:55:40Z"
     }
    ],
    "tested": 0.2947,

@@ -890,6 +890,65 @@ LIST_BOOK_DAY = 9          # of ODDS_API_DAY (15): the list pass stops here
 LIST_BOOK_TTL = 8 * 3600   # a US slate is re-read for the list at most every 8 hours
 LIST_BOOK_FROM = "2026-11-10"   # the at-the-book record starts with the pass
 LIST_BOOK_DAYS = 21        # days of per-pick marks kept for the page
+# 1 Dec 2026: The Odds API's soccer keys for the Card's core leagues, the
+# football fallback built when API-Football's plan lapsed (30 Nov) and the
+# 23 Nov trigger read a core leg unpriced within 24h of its start
+# (claude/odds-api-football-fallback-2026-12-01.md). Only legs card_reach
+# admits, still unpriced after every other source, starting within
+# CARD_UNPRICED_NEAR_H (`football_odds_wanted`); one credit a league slate,
+# inside the same ledger and caps. A key the free /sports list does not show
+# as active is never called, and an event is matched on both names and the
+# kick-off, so a wrong key prices nothing. Prices never feed a model.
+ODDS_API_FOOTBALL = {
+    "en.1": "soccer_epl", "en.2": "soccer_efl_champ", "en.3": "soccer_england_league1",
+    "en.4": "soccer_england_league2", "sco.1": "soccer_spl",
+    "es.1": "soccer_spain_la_liga", "es.2": "soccer_spain_segunda_division",
+    "de.1": "soccer_germany_bundesliga", "de.2": "soccer_germany_bundesliga2", "de.3": "soccer_germany_liga3",
+    "it.1": "soccer_italy_serie_a", "it.2": "soccer_italy_serie_b",
+    "fr.1": "soccer_france_ligue_one", "fr.2": "soccer_france_ligue_two",
+    "nl.1": "soccer_netherlands_eredivisie", "pt.1": "soccer_portugal_primeira_liga",
+    "be.1": "soccer_belgium_first_div", "tr.1": "soccer_turkey_super_league",
+    "at.1": "soccer_austria_bundesliga", "gr.1": "soccer_greece_super_league",
+    "ch.1": "soccer_switzerland_superleague", "dnk.1": "soccer_denmark_superliga",
+    "nor.1": "soccer_norway_eliteserien", "swe.1": "soccer_sweden_allsvenskan",
+    "pol.1": "soccer_poland_ekstraklasa", "fin.1": "soccer_finland_veikkausliiga",
+    "irl.1": "soccer_league_of_ireland", "ru.1": "soccer_russia_premier_league",
+    "br.1": "soccer_brazil_campeonato", "br.2": "soccer_brazil_serie_b",
+    "ar.1": "soccer_argentina_primera_division", "cl.1": "soccer_chile_campeonato",
+    "mx.1": "soccer_mexico_ligamx", "us.1": "soccer_usa_mls",
+    "jp.1": "soccer_japan_j_league", "kr.1": "soccer_korea_kleague1", "cn.1": "soccer_china_superleague",
+    "au.1": "soccer_australia_aleague", "sa.1": "soccer_saudi_arabia_pro_league",
+}
+
+
+# 1 Dec 2026 (evening): La Liga, the Süper Lig and Brazil's Serie A reach the
+# board with no kick-off (sources.AF_UNTIMED) and took API-Football's; once its
+# cached day files run out during a lapse, such a leg had no start time, so the
+# fallback never asked for it and the Card refused it. An untimed leg dated
+# from yesterday to UNTIMED_NEAR_DAYS ahead (UK) is asked for, matched on both
+# names with a kick-off within UNTIMED_MATCH_DAYS of the board's date (a round
+# date can be days off the real one, daylist.ROUND_DAYS), not under way, and
+# takes The Odds API's kick-off (whenSrc), as the API-Football path does.
+UNTIMED_NEAR_DAYS = 2
+UNTIMED_MATCH_DAYS = 3
+
+
+def football_odds_wanted(l, now):
+    """A football leg the Odds API fallback may spend on: one the Card could
+    take once priced (card_reach), unpriced, starting within
+    CARD_UNPRICED_NEAR_H and not started (the 23 Nov trigger's own count),
+    or with no kick-off at all and dated near today (UNTIMED_NEAR_DAYS),
+    priced or not: a priced one takes only the kick-off."""
+    if l.get("sport") != "football" or not card_reach(l): return False
+    if not l.get("when"):
+        try: d = datetime.fromisoformat(str(l.get("date"))).date()
+        except ValueError: return False
+        return -1 <= (d - now.astimezone(UK).date()).days <= UNTIMED_NEAR_DAYS
+    if l.get("odds"): return False
+    h = _hours_to(l, now)
+    return h is not None and 0 <= h <= CARD_UNPRICED_NEAR_H
+
+
 ODDS_STOP = {"atp", "wta", "open", "tennis", "the", "de", "di", "cup", "tournament", "international", "championships"}
 
 
@@ -903,6 +962,45 @@ def _odds_get(url):
     with urllib.request.urlopen(req, timeout=40) as r:
         left = r.headers.get("x-requests-remaining")
         return json.loads(r.read()), (int(float(left)) if left not in (None, "") else None)
+
+
+# 1 Dec 2026 (night): 70 of the 109 core leagues have no ODDS_API_FOOTBALL key,
+# so while API-Football is lapsed their Card legs stay bare (the 16:48 build:
+# Always Ready v Blooming, Bolivia, 65%, 26h out). Which of them The Odds API
+# carries is not on file, so an unmapped league tries the active soccer keys
+# that start with its country's slug and that no league here maps to: never
+# a cup, an outright or (for a men's league) a women's key. One credit a key,
+# inside the same caps; the event is still matched on both names and the
+# kick-off, so a key for another division of the country prices nothing.
+# The build log names every unmapped key (soccerKeys) so a session can map
+# the ones that price.
+ODDS_COUNTRY_SLUG = {"Czechia": ("czech",), "USA": ("usa",), "UAE": ("uae",),
+                     "Bosnia": ("bosnia",), "Faroe Islands": ("faroe",),
+                     "North Macedonia": ("north_macedonia", "macedonia")}
+ODDS_KEY_SKIP = ("cup", "copa", "pokal", "coupe", "coppa", "taca", "beker", "winner", "playoff", "friendl", "super_cup")
+
+
+def _country_keys(l, active):
+    code = str(l.get("code") or "")
+    if code in ODDS_API_FOOTBALL or not core_league(code): return []
+    country = l.get("country")
+    if not country:
+        try:
+            import engine as E
+            country = (E.LEAGUES.get(code) or {}).get("country")
+        except Exception:
+            country = None
+    if not country: return []
+    slugs = ODDS_COUNTRY_SLUG.get(country) or (re.sub(r"[^a-z0-9]+", "_", country.lower()).strip("_"),)
+    women = code.split(".")[-1].startswith("w")
+    mapped = set(ODDS_API_FOOTBALL.values())
+    out = []
+    for sp in active:
+        k = str(sp.get("key", ""))
+        if k in mapped or sp.get("has_outrights") or any(w in k for w in ODDS_KEY_SKIP): continue
+        if ("women" in k) != women: continue
+        if any(k.startswith(f"soccer_{sl}_") for sl in slugs): out.append(k)
+    return out
 
 
 def _odds_keys(l, active):
@@ -922,6 +1020,11 @@ def _odds_keys(l, active):
             if k == "rugbyleague_nrl": out.append(k)
         elif l["sport"] in LIST_BOOK_KEYS:
             if k == LIST_BOOK_KEYS[l["sport"]]: out.append(k)
+        elif l["sport"] == "football":
+            if k == ODDS_API_FOOTBALL.get(l.get("code")): out.append(k)
+    # 1 Dec 2026 (night): a core league with no key of its own tries any
+    # unmapped soccer key named for its country (_country_keys)
+    if l["sport"] == "football" and not out: out = _country_keys(l, active)
     # 21 Oct 2026: five URC and Top 14 legs (81-91%) went unpriced because no
     # key's title named their competition. When none does, try every active
     # union key: the event is still matched on both team names and kick-off,
@@ -940,7 +1043,8 @@ def list_books_wanted(l):
                 and (l.get("players") or (l.get("home") and l.get("away"))))
 
 
-def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books_only=False, list_books=False):
+def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books_only=False, list_books=False,
+                   football=False):
     import odds as _O
     """UK bookmaker match odds from The Odds API for legs nothing else priced.
 
@@ -964,12 +1068,14 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
     if books_only: want = [l for l in L if books_wanted(l, {"tennis", "rugby", "nrl"})]
     # 10 Nov 2026: list_books adds bookOdds (display only) to Daily List picks
     if list_books: books_only = True; want = [l for l in L if list_books_wanted(l)]
+    now = now or datetime.now(timezone.utc)
+    # 1 Dec 2026: football alone, the fallback for Card legs (ODDS_API_FOOTBALL)
+    if football: want = [l for l in L if football_odds_wanted(l, now)]
     ttl = LIST_BOOK_TTL if list_books else ODDS_API_TTL
-    rkey = "oddsApiList" if list_books else "oddsApiBooks" if books_only else "oddsApi"
+    rkey = "oddsApiList" if list_books else "oddsApiBooks" if books_only else "oddsApiFootball" if football else "oddsApi"
     if not key or not want:
         report[rkey] = "no key" if not key else "no legs"; return
     fetch = fetch or _odds_get
-    now = now or datetime.now(timezone.utc)
     if cache_dir is None:
         sys.path.insert(0, HERE)
         import sources as S
@@ -1006,9 +1112,15 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
     # free /sports list is logged so --probe shows what the API carries and what matched nothing.
     rep["tennisKeys"] = sorted(f"{s.get('key')} | {s.get('title')}" for s in active if str(s.get("key", "")).startswith("tennis"))
     rep["rugbyKeys"] = sorted(f"{s.get('key')} | {s.get('title')}" for s in active if str(s.get("key", "")).startswith("rugby"))
+    if football:
+        mapped = set(ODDS_API_FOOTBALL.values())
+        rep["soccerKeys"] = sorted(str(sp.get("key")) for sp in active if str(sp.get("key", "")).startswith("soccer_")
+                                   and sp.get("key") not in mapped and not sp.get("has_outrights"))
+        rep["countryKeys"] = sorted({f"{l.get('code')} {k}" for l in want for k in _country_keys(l, active)})
     rep["noKey"] = sorted({f"{l.get('tour')} {l.get('tournament')}" for l in want
                            if l["sport"] == "tennis" and not _odds_keys(l, active)} |
-                          {f"rugby {l.get('comp')}" for l in want if l["sport"] == "rugby" and not _odds_keys(l, active)})
+                          {f"rugby {l.get('comp')}" for l in want if l["sport"] == "rugby" and not _odds_keys(l, active)} |
+                          {f"football {comp_label(l)}" for l in want if l["sport"] == "football" and not _odds_keys(l, active)})
     # Keys the groups built to land need come first; Multiplier-only legs
     # (multOnly, 24 Oct 2026) ride on the same keys and spend what is left.
     for k in sorted(need, key=lambda k: (-sum(1 for l in need[k] if l.get("list")), -sum(1 for l in need[k] if not l.get("multOnly")), -len(need[k]))):
@@ -1030,14 +1142,20 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             # 10 Nov 2026: this UK slate was read for the leg, so a leg it does
             # not list was not found at a UK book (as against never looked up)
             l["ukChecked"] = True
-            if l.get("odds") if not books_only else l.get("bookOdds"): continue
-            names = l.get("players") or [l.get("home"), l.get("away")]
             t = parse(l.get("when"))
+            time_only = football and not t and bool(l.get("odds"))
+            if (l.get("odds") if not books_only else l.get("bookOdds")) and not time_only: continue
+            names = l.get("players") or [l.get("home"), l.get("away")]
             for ev in events:
                 h, a = ev.get("home_team", ""), ev.get("away_team", "")
                 if not (any(same(h, x) for x in names if x) and any(same(a, x) for x in names if x)): continue
                 ct = parse(ev.get("commence_time"))
                 if t and ct and abs((t - ct).total_seconds()) > 6 * 3600: continue
+                untimed = football and not t
+                if untimed:
+                    try: bd = datetime.fromisoformat(str(l.get("date"))).date()
+                    except ValueError: continue
+                    if not ct or ct <= now or abs((ct.astimezone(UK).date() - bd).days) > UNTIMED_MATCH_DAYS: continue
                 prices, books, margins, top, uk_px = [], set(), [], (0, None), {}
                 opp_px, draw_px = [], []
                 for b in ev.get("bookmakers") or []:
@@ -1058,6 +1176,10 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                 if books_only:
                     if uk_px: l["bookOdds"] = uk_px; rep["matched"] += 1
                     break
+                if untimed:
+                    l["when"], l["whenSrc"] = iso(ct.astimezone(timezone.utc)), "The Odds API"
+                    rep.setdefault("timed", []).append(f"{l['home']} v {l['away']}")
+                if time_only: break
                 if prices:
                     l.update(odds=round(sum(prices) / len(prices), 2), best=round(max(prices), 2), books=len(books), bestBook=top[1],
                              bookOdds=uk_px, opp=round(sum(opp_px) / len(opp_px), 2) if opp_px else None,
@@ -1329,6 +1451,10 @@ def price(L, dates):
     for fn in (FP.price_sgo, FP.price_betfair, FP.price_matchbook):
         try: fn(L, dates, report)
         except Exception as e: report.setdefault("errors", []).append(f"{fn.__name__}: {type(e).__name__}: {str(e)[:120]}")
+    # 1 Dec 2026: The Odds API for Card-reachable football legs within 24h of
+    # the start that every source above left unpriced (API-Football lapsed
+    # on 30 Nov); after the free feeds, so a credit is spent only on a gap
+    price_odds_api(L, dates, report, football=True)
     # 9 Nov 2026: UK bookmakers' prices for legs a non-UK source priced, so
     # every card shows William Hill and the other UK books (display only).
     price_api_sports(L, dates, report, books_only=True)
@@ -4069,8 +4195,14 @@ def main():
             bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
             return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
         return f"{name}: {r}" if r else None
-    srcs = [x for x in (_src(n) for n in ("football", "espn", "espn_soccer", "apiSports", "pinnwire", "oddsApi", "sgo", "betfair", "matchbook", "oddsApiList")) if x]
+    srcs = [x for x in (_src(n) for n in ("football", "espn", "espn_soccer", "apiSports", "pinnwire", "oddsApi", "sgo", "betfair", "matchbook", "oddsApiFootball", "oddsApiList")) if x]
     print("  prices: " + " | ".join(srcs), file=sys.stderr)
+    # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
+    # here maps to, and those the country fallback tried (_country_keys)
+    oaf = report.get("oddsApiFootball")
+    if isinstance(oaf, dict) and (oaf.get("soccerKeys") or oaf.get("countryKeys")):
+        print(f"  Odds API football: tried by country {', '.join(oaf.get('countryKeys') or []) or 'none'}; "
+              f"unmapped soccer keys {', '.join(oaf.get('soccerKeys') or []) or 'none'}"[:2000], file=sys.stderr)
     # 14 Nov 2026: why football legs stayed unpriced, and where, so a session
     # can tell a name API-Football spells another way (noFixture) from a game
     # it lists with no odds (noOdds) without the published JSON

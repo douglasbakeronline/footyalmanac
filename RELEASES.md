@@ -30,6 +30,40 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Not changed:** `index.html` (`PRIME`), the Daily List, the Card, any model number, any record. `tools/card_legs_history.py` is untouched.
 
+## 2026-12-01-odds-api-country: the football price fallback reaches the 70 core leagues with no key (tag pending)
+
+**For a reader:** while API-Football is lapsed, a Card-grade pick in a core league The Odds API was never mapped for (Bolivia, Paraguay, the National League, Czechia and 66 more) can still be priced from UK bookmakers when The Odds API lists that league, so it is not kept off the Card for want of a price.
+
+**Evidence:** the 16:48 UTC build named Always Ready v Blooming (Bolivia, 65%, 26h out) as the one Card-reachable leg nothing priced; 70 of 109 core leagues had no key. Which ones The Odds API carries is not on file, so the build now tries keys named for the league's country and logs every unmapped soccer key it sees. `claude/odds-api-country-keys-2026-12-01.md`.
+
+**Files:** `groupings.py` (`ODDS_COUNTRY_SLUG`, `ODDS_KEY_SKIP`, `_country_keys`, `_odds_keys`, `soccerKeys` / `countryKeys` in `oddsApiFootball`, the "Odds API football:" log line), `tests/test_odds_api_football.py`, `claude/odds-api-country-keys-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the Daily List, the record, the 39 mapped leagues. One credit a key inside the existing caps.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-01-odds-api-untimed: untimed football legs take The Odds API's kick-off (tag pending)
+
+**For a reader:** nothing changes while API-Football answers. If its lapse runs past about 7 Dec, La Liga, Süper Lig and Brazilian Serie A picks the Card could take still get a kick-off time (and a price where none exists) from The Odds API, so they are not kept off the Card for want of a start time.
+
+**Evidence:** every es.1, tr.1 and br.1 row is timed to 7 Dec from API-Football's cached day files (15:54 UTC build); rows after that would arrive untimed, and the fallback shipped earlier today never asked for a leg with no time. `claude/odds-api-untimed-2026-12-01.md`.
+
+**Files:** `groupings.py` (`UNTIMED_NEAR_DAYS`, `UNTIMED_MATCH_DAYS`, `football_odds_wanted`, `price_odds_api(football=True)`), `tests/test_odds_api_football.py`, `claude/odds-api-untimed-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the board rows, the record. A timed leg is read as before.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-01-odds-api-football: The Odds API prices Card football legs the lapse left bare (tag pending)
+
+**For a reader:** while API-Football is lapsed, a core-league football pick the Card could take, starting within 24 hours and priced by nothing else, now takes UK bookmakers' prices (William Hill among them) from The Odds API, so it can reach the Card instead of sitting on an estimate.
+
+**Evidence:** API-Football lapsed at about 19:55 UTC on 30 Nov; the 1 Dec 11:05 build named the first Card leg unpriced within 24h (Leyton Orient v Peterborough United, 61%, 8h out), the 23 Nov trigger for a second football source. Matchbook has no secrets and Betfair is refused from the runners, so nothing else fills it. Spends only on those legs: nil on an ordinary day, one credit a league slate inside the existing caps.
+
+**Files:** `groupings.py` (`ODDS_API_FOOTBALL`, `football_odds_wanted`, `price_odds_api(football=True)`, called after the free feeds; `oddsApiFootball` in the "prices:" log line), `tests/test_odds_api_football.py`, `claude/odds-api-football-fallback-2026-12-01.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (CARD_RULE 14), the model, the Daily List, the record.
+
 **Roll back:** `git revert` the merge.
 
 ## 2026-12-01-legs6: Leg properties, sixth look, no rule (tag pending)
