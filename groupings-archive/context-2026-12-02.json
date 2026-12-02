@@ -1,4 +1,31 @@
 {
+ "Chelsea v Crystal Palace|Chelsea": {
+  "at": "2026-12-02T00:54:27Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Chelsea are missing James, Joao Pedro, Lacroix, Hato and Gittens, with no new injuries; Palace lack Sarr, Riad and Tomiyasu, and Disasi is ineligible against his parent club, while Mateta and Pino return from suspension.",
+  "numbers": "Chelsea: 11th, 16 pts from 12 (W5 D1 L6), GF 22 GA 23, last five D-W-L-L-L, having lost to Sunderland, Leeds and Nottingham Forest in the last three. Crystal Palace: 20th, 7 pts from 12 (W2 D1 L9), GF 14 GA 30, last five all defeats, six league losses in a row including 3-2 to Hull; Chelsea won the last meeting 3-1 (Jan 2026) and are unbeaten in nine home league games against Palace.",
+  "reads": 1,
+  "reason": "Chelsea arrive on a three-league-game losing streak (11th) with Reece James, Joao Pedro, Lacroix, Hato and Gittens out, but Palace are bottom with six straight defeats and the league's worst defence, so nothing clearly cuts the 65% (Goal and Sports Mole previews).",
+  "sources": [
+   {
+    "title": "Chelsea vs Crystal Palace Premier League game preview: Team news and injury latest - Goal",
+    "url": "https://www.goal.com/en-gb/news/chelsea-v-crystal-palace-preview-team-news-injury-latest/blt49e725909417d489"
+   },
+   {
+    "title": "Team News: Chelsea vs. Crystal Palace injury, suspension list, predicted XIs - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/team-news/chelsea-vs-crystal-palace-injury-suspension-list-predicted-xis_610185.html"
+   },
+   {
+    "title": "Xabi Alonso confirms Chelsea team news for Crystal Palace - chelseafc.com",
+    "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-crystal-palace"
+   },
+   {
+    "title": "Premier League Table 2026/27 - premierleague.com",
+    "url": "https://www.premierleague.com/en/tables/premier-league/2026-27"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Heart of Midlothian v Aberdeen|Heart of Midlothian": {
   "at": "2026-12-01T15:57:39Z",
   "model": "claude-sonnet-5-5",
@@ -22,6 +49,33 @@
    {
     "title": "Hearts vs Aberdeen Bet Builder Tips - Squawka",
     "url": "https://squawka.com/en/news/hearts-vs-aberdeen-bet-builder-tips-02-12-2026"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Oklahoma City Thunder v Brooklyn Nets|Oklahoma City Thunder": {
+  "at": "2026-12-02T00:54:27Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Thunder list Chet Holmgren, Jalen Williams, Cason Wallace, Nikola Topic and Thomas Sorber out, with Aday Mara and Jaylin Williams game-time decisions, while Shai Gilgeous-Alexander (32.0 ppg) is playing; the Nets are without Moritz Wagner and Nolan Traore.",
+  "numbers": "Thunder 11-10, 10th in the West, 6-2 at home, allowing 110.3 ppg; they went 2-8 in their previous 10 and then beat Brooklyn 109-101 on Nov 30 after trailing by 20. Nets 5-15, 14th in the East, 1-7 at home but 4-8 on the road, with 3-7 over their last 10 (CBS) and ranked 25th in NBC's power rankings.",
+  "reads": 1,
+  "reason": "Seven Thunder players are listed out (Holmgren, Jalen Williams and Wallace among them, with Jaylin Williams and Mara game-time decisions) and the Thunder were 2-8 in their last 10 before Monday, but the market still has them about -11.5 and -486, so I found no concrete reason to put them clearly bel",
+  "sources": [
+   {
+    "title": "Nets vs. Thunder (Dec 2, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910082/nets-thunder"
+   },
+   {
+    "title": "Preview: Brooklyn Nets vs. Oklahoma City Thunder - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/basketball/brooklyn-nets/preview/brooklyn-nets-vs-oklahoma-city-thunder-player-props-injury-report-and-prediction--nba_610268.html"
+   },
+   {
+    "title": "Nets vs Thunder Prediction, Pick & Odds - BangTheBook",
+    "url": "https://bangthebook.com/brooklyn-nets-vs-oklahoma-city-thunder-prediction-2026-12-02/"
+   },
+   {
+    "title": "Oklahoma City Thunder Announce Injury Report vs. Brooklyn Nets (Nov. 30) - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/oklahoma-city-thunder-announce-injury-182253698.html"
    }
   ],
   "verdict": "caution"
