@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-weakest-sport-reread: Weakest of the other sports, re-read, no change (tag pending)
+
+**What changed:** a note only, `claude/weakest-sport-reread-2026-12-02.md`. No model change.
+**Evidence:** confidence review at 2 Dec: NFL 62.9% v 66.0% (132, z -0.8), college football z -0.6, college basketball z -0.2, tennis 64.2% v 64.1%. The under-quote segments (NFL home picks z -1.9, college basketball neutral court z -4.8 on the pre-fix record) are respectively pre-registered for after the Super Bowl and already refitted on 28 Nov.
+**Files:** claude/weakest-sport-reread-2026-12-02.md, RELEASES.md.
+**Not changed:** sports.py, sports.json, tennis code, any gate.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-02-band-50-55-third-read: Football 50-55% band, third read, no change (tag pending)
 
 **What changed:** a note only, `claude/band-50-55-third-read-2026-12-02.md`. No model change.
