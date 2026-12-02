@@ -1,4 +1,31 @@
 {
+ "Atlanta Hawks v Indiana Pacers|Atlanta Hawks": {
+  "at": "2026-12-02T07:07:59Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Hawks are without McCollum (calf, back around Dec 19), Landale, Gueye, Newell and Veesaar (out for the season); Pacers' Haliburton is expected to sit out the second night of a back-to-back, and Furphy and Sheppard are also out.",
+  "numbers": "Hawks are 13-7 (8-4 away) and were second in the East before the Miami loss, scoring 115.9 PPG; Indiana are 7-14 (4-7 away), scoring 110.9 and allowing 114.7, and were 3-7 in their last 10 before beating Cleveland on Dec 1. The Hawks beat the Pacers 108-104 on Nov 2, when Indiana played only six men.",
+  "reads": 1,
+  "reason": "Atlanta are on the second night of a back-to-back after a 105-100 loss at Miami on Dec 1 that ended their six-game winning streak, and they are missing five players including CJ McCollum, so 77% looks a little rich, though Indiana are weaker still (Haliburton resting) (ESPN/CBS Sports; AP injury lis",
+  "sources": [
+   {
+    "title": "Siakam, Pacers take on the Hawks - Yahoo Sports/AP",
+    "url": "https://sports.yahoo.com/nba/articles/siakam-pacers-hawks-070249914.html"
+   },
+   {
+    "title": "Pacers Star Tyrese Haliburton Gives Injury Update After Return vs. Cavaliers - Heavy",
+    "url": "https://heavy.com/sports/nba/indiana-pacers/tyrese-haliburton-injury-update-hawks/"
+   },
+   {
+    "title": "Pacers vs Hawks Prediction, Pick & Odds - Bang the Book",
+    "url": "https://bangthebook.com/indiana-pacers-vs-atlanta-hawks-prediction-2026-12-02/"
+   },
+   {
+    "title": "Heat 105-100 Hawks (Dec 1, 2026) Final Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910070"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Chelsea v Crystal Palace|Chelsea": {
   "at": "2026-12-02T00:54:27Z",
   "model": "claude-sonnet-5-5",

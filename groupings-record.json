@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T05:00:40Z",
+ "graded": "2026-12-02T07:09:22Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -218,9 +218,9 @@
    "ret": -0.0395
   },
   "notAtBook": {
-   "n": 262,
-   "won": 247,
-   "rate": 0.9427,
+   "n": 263,
+   "won": 248,
+   "rate": 0.943,
    "quoted": 0.916
   },
   "unchecked": {
@@ -284,10 +284,10 @@
      "ret": -0.0728
     },
     "notAtBook": {
-     "n": 253,
-     "won": 238,
-     "rate": 0.9407,
-     "quoted": 0.9183
+     "n": 254,
+     "won": 239,
+     "rate": 0.9409,
+     "quoted": 0.9184
     },
     "unchecked": {
      "n": 13,
@@ -732,32 +732,32 @@
    "ncaab|saint mary's gaels|hofstra pride|2026-12-02": 0,
    "ncaab|ucla bruins|oregon ducks|2026-12-02": 0,
    "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": 0,
-   "ncaab|memphis tigers|jackson state tigers|2026-12-02": -1,
-   "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": -1,
+   "ncaab|memphis tigers|jackson state tigers|2026-12-02": 1.0,
+   "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": 1.02,
    "football|mash'al|neftchi|2026-12-02": 1.17,
    "ncaab|northwestern state demons|ecclesia royals|2026-12-02": -1,
    "nba|milwaukee bucks|new york knicks|2026-12-03": -1,
    "nba|san antonio spurs|toronto raptors|2026-12-03": -1,
    "ncaab|stetson hatters|trinity college of jacksonville eagles|2026-12-03": -1,
    "ncaab|cincinnati bearcats|monmouth hawks|2026-12-03": 0,
-   "ncaab|dayton flyers|loyola maryland greyhounds|2026-12-03": -1,
-   "ncaab|delaware blue hens|bucknell bison|2026-12-03": -1,
-   "ncaab|northeastern huskies|holy cross crusaders|2026-12-03": -1,
-   "ncaab|davidson wildcats|dartmouth big green|2026-12-03": 0,
-   "ncaab|high point panthers|george mason patriots|2026-12-03": -1,
+   "ncaab|dayton flyers|loyola maryland greyhounds|2026-12-03": 0,
+   "ncaab|delaware blue hens|bucknell bison|2026-12-03": 1.36,
+   "ncaab|northeastern huskies|holy cross crusaders|2026-12-03": 0,
+   "ncaab|davidson wildcats|dartmouth big green|2026-12-03": 1.06,
+   "ncaab|high point panthers|george mason patriots|2026-12-03": 0,
    "ncaab|purdue fort wayne mastodons|detroit mercy titans|2026-12-03": 0,
-   "ncaab|south florida bulls|west florida argonauts|2026-12-03": -1,
-   "ncaab|lamar cardinals|ul monroe warhawks|2026-12-03": -1,
-   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": 0,
-   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": 0,
-   "ncaab|akron zips|ball state cardinals|2026-12-03": 0,
-   "ncaab|xavier musketeers|texas southern tigers|2026-12-03": -1,
-   "ncaab|butler bulldogs|presbyterian blue hose|2026-12-03": -1,
+   "ncaab|south florida bulls|west florida argonauts|2026-12-03": 0,
+   "ncaab|lamar cardinals|ul monroe warhawks|2026-12-03": 0,
+   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": 1.22,
+   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": 1.07,
+   "ncaab|akron zips|ball state cardinals|2026-12-03": 1.1,
+   "ncaab|xavier musketeers|texas southern tigers|2026-12-03": 0,
+   "ncaab|butler bulldogs|presbyterian blue hose|2026-12-03": 0,
    "ncaab|virginia cavaliers|kentucky wildcats|2026-12-03": 0,
    "ncaab|houston cougars|central arkansas bears|2026-12-03": 0,
    "ncaab|texas state bobcats|louisiana tech bulldogs|2026-12-03": 0,
-   "ncaab|murray state racers|chicago state cougars|2026-12-03": -1,
-   "ncaab|saint louis billikens|arkansas-pine bluff golden lions|2026-12-03": -1,
+   "ncaab|murray state racers|chicago state cougars|2026-12-03": 0,
+   "ncaab|saint louis billikens|arkansas-pine bluff golden lions|2026-12-03": 0,
    "ncaab|southern miss golden eagles|tulane green wave|2026-12-03": 0,
    "ncaab|wyoming cowboys|austin peay governors|2026-12-03": 0,
    "ncaab|texas a&m aggies|stanford cardinal|2026-12-03": 0,
@@ -811,12 +811,12 @@
    "zModel": -1.61
   },
   "caution": {
-   "legs": 17,
+   "legs": 18,
    "landed": 12,
-   "rate": 0.7059,
-   "model": 0.7632,
-   "fair": 0.696,
-   "zModel": -0.58
+   "rate": 0.6667,
+   "model": 0.7612,
+   "fair": 0.6891,
+   "zModel": -0.97
   }
  },
  "byBand": {
