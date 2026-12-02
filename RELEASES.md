@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-serie-d-c-recheck: Serie D Girone C second look, no change (tag pending)
+
+**What changed:** nothing for readers. A dated note records that the af.428 shortfall (31% over 81 games, 25 drawn out) cannot be tested from the checkout: no history for the league and no API key in the unattended run.
+**Evidence:** `history/` has no `af.*` files; per-game data is the scoreboard only (Rule 1). No test run, no gates claimed.
+**Files:** `claude/serie-d-girone-c-recheck-2026-12-02.md`, `RELEASES.md`.
+**Not changed:** the model, home advantage, draw handling.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-02-af-odds-not-asked: the day odds sweeps say when they were not asked (tag pending)
 
 **For a reader:** nothing on the page changes. The build log's price lines now say plainly when API-Football was not asked, so the first read of the Card's call reserve (first build of 3 Dec UTC) can be read at a glance.
