@@ -52,6 +52,16 @@ legs priced at 00:10 keep their price as a carried copy instead of `noOdds`.
 If `football Card unpriced` is no lower on 3 Dec than the 10 of 2 Dec, read
 which legs got the calls (`call_order`) before raising the reserve.
 
+## The log line for a sweep not asked (2 Dec 2026, afternoon)
+
+The 11:05 build of 2 Dec had the allowance spent before build.py ran, and
+each day sweep still logged "nothing returned (1 calls)", though `_af_get`
+made no request. `odds.af_odds_day` now says "not asked, the day's allowance
+is used up" or "not asked, the last calls are kept for the Card's prices".
+On 3 Dec's first build, build.py's sweeps should read "not asked ... kept for
+the Card's prices" once it reaches 40 left; "nothing returned (n calls)"
+there means API-Football answered empty, which is a different problem.
+
 ## Not changed
 
 No Card rule (`CARD_RULE` 14), no model, no record, the call order and caps.

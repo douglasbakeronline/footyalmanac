@@ -95,6 +95,38 @@ class DateRead(unittest.TestCase):
             rows = O.af_odds_day(d, now=now + O.AF_ODDS_TTL_FAR + 1)
         self.assertEqual(set(rows), {"1"})
 
+    def _spent_get(self, flag):
+        """_af_get as it behaves once the run is spent or stood down: no
+        request, no count, an empty answer (2 Dec 2026)."""
+        def get(path):
+            self.calls.append(path)
+            return []
+        return mock.patch.multiple(S, _af_get=get, _AF_SPENT=[flag == "spent"],
+                                   _AF_RESERVED=[flag == "reserve"])
+
+    def test_spent_run_logs_not_asked_rather_than_a_call(self):
+        # 2 Dec 2026: "nothing returned (1 calls)" read as API-Football answering
+        # empty, when no request had been made at all.
+        d, now, log = date(2026, 12, 5), datetime(2026, 12, 2, 11, tzinfo=timezone.utc).timestamp(), []
+        with self._spent_get("spent"):
+            self.assertEqual(O.af_odds_day(d, now=now, log=log), {})
+        self.assertEqual(log, ["API-Football odds 2026-12-05: not asked, the day's allowance is used up; "
+                               "no copy on file"])
+
+    def test_reserve_run_logs_not_asked_for_the_card(self):
+        d, now, log = date(2026, 12, 5), datetime(2026, 12, 2, 11, tzinfo=timezone.utc).timestamp(), []
+        with self._spent_get("reserve"):
+            O.af_odds_day(d, now=now, log=log)
+        self.assertEqual(log, ["API-Football odds 2026-12-05: not asked, the last calls are kept for the "
+                               "Card's prices; no copy on file"])
+
+    def test_a_real_empty_answer_still_counts_its_calls(self):
+        d, now, log = date(2026, 12, 5), datetime(2026, 12, 2, 11, tzinfo=timezone.utc).timestamp(), []
+        with mock.patch.multiple(S, _AF_SPENT=[False], _AF_RESERVED=[False]), \
+                mock.patch.object(S, "_af_get", self.fake([[]])):
+            O.af_odds_day(d, now=now, log=log)
+        self.assertEqual(log, ["API-Football odds 2026-12-05: nothing returned (1 calls), no copy on file"])
+
     def test_no_key_no_calls(self):
         os.environ.pop("API_FOOTBALL_KEY")
         with mock.patch.object(S, "_af_get", self.fake([[]])):

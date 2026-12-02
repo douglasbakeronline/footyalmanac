@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-af-odds-not-asked: the day odds sweeps say when they were not asked (tag pending)
+
+**For a reader:** nothing on the page changes. The build log's price lines now say plainly when API-Football was not asked, so the first read of the Card's call reserve (first build of 3 Dec UTC) can be read at a glance.
+
+**What changed:** once a run's API-Football allowance is spent, or the run has stood down for the Card's reserve, `sources._af_get` makes no request, but `odds.af_odds_day` still logged "nothing returned (1 calls)" for each day sweep (2 Dec 11:05 build, six lines), which reads as API-Football answering empty. It now logs "not asked, the day's allowance is used up" or "not asked, the last calls are kept for the Card's prices", with "kept the last copy" / "no copy on file" as before. A real empty answer is logged as it was.
+
+**Evidence:** the 2 Dec 11:05 deploy log ("daily allowance used up; no more calls this run", then six "nothing returned (1 calls)" lines). Note: a section added to `claude/af-free-reserve-2026-12-02.md`.
+
+**Checked:** three new tests in `tests/test_af_odds.py` (spent, stood down, a real empty answer); full suite 1,724 OK; `nametest.py` all clear.
+
+**Files:** `odds.py`, `tests/test_af_odds.py`, `claude/af-free-reserve-2026-12-02.md`.
+
+**Not changed:** any call, cache or price; any Card rule (`CARD_RULE` 14); the model; the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-02-af-free-reserve: the free tier's last calls kept for the Card's prices (tag pending)
 
 **For a reader:** while API-Football's Pro plan is lapsed, more football Card legs carry a price, and a leg priced early in the day keeps it (marked by its read time) instead of losing it at the next build.
