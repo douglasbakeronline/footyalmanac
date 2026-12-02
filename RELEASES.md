@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-mail-edge-opponent: the emails name the Edge pick's opponent, and the Mailer tab settles them (tag pending)
+
+**For a reader:** the Daily List email's Edge picks read "Fenerbahçe v BB Erzurumspor" again, not "Fenerbahçe v 9.86", and the Mailer tab shows each sent Edge pick won or lost (28 Nov 7 of 10, 29 Nov 5 of 6, 30 Nov 1 of 3) instead of leaving every one open.
+
+**What changed:** `mailer.edge_picks` spread the board's edge dict last, and its `opp` (the opposition's price) overwrote the opponent's name; the snapshot kept the price, so `mail_page.from_sent` never matched a sent pick to `record.json`. The name and the price are now kept apart (`opp`, `oppOdds`); `mail_page` matches on either, or the only pick of that name on the day, and names an open pick from the board (`edge_upcoming`). Sent archive files are not rewritten.
+
+**Evidence:** the 2 Dec 16:05 deploy log's mailbox lines (Edge 0/6, 0/10 against 5 and 7 won on the record). Note: `claude/mail-edge-opponent-2026-12-02.md`.
+
+**Checked:** three new tests (`tests/test_mailer.py`, `tests/test_mail_page.py`), failing on the old code; full suite OK; `nametest.py` all clear; the Mailer tab's Edge section rendered at 1280 and 400 wide.
+
+**Files:** `mailer.py`, `mail_page.py`, `index.html`, `tests/test_mailer.py`, `tests/test_mail_page.py`, `claude/mail-edge-opponent-2026-12-02.md`, `CLAUDE.md`.
+
+**Not changed:** the Edge record, the Bets tab, any Card rule (`CARD_RULE` 14), the model.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-02-serie-d-c-recheck: Serie D Girone C second look, no change (tag pending)
 
 **What changed:** nothing for readers. A dated note records that the af.428 shortfall (31% over 81 games, 25 drawn out) cannot be tested from the checkout: no history for the league and no API key in the unattended run.

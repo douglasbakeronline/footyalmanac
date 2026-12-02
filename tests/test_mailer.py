@@ -229,3 +229,18 @@ class SevenToSeven(unittest.TestCase):
     def test_window_in_summer_time(self):
         self.assertEqual(M.window(DAY), (datetime(2026, 11, 23, 7, tzinfo=timezone.utc), datetime(2026, 11, 24, 7, tzinfo=timezone.utc)))
         self.assertEqual(M.window("2026-07-01")[0], datetime(2026, 7, 1, 6, tzinfo=timezone.utc))
+
+
+class EdgeOpponent(unittest.TestCase):
+    """2 Dec 2026: the edge dict carries the opposition's price as "opp"; it
+    was spread last and overwrote the opponent's name, so every email read
+    "Fenerbahçe v 9.86" and the Mailer tab never settled a sent Edge pick."""
+    def test_name_kept_and_price_apart(self):
+        s = src()
+        s["data"] = {"days": [{"date": DAY, "games": [
+            {"home": {"name": "Fenerbahçe"}, "away": {"name": "BB Erzurumspor"}, "kickoff": "2026-11-23T16:00:00Z",
+             "leagueName": "Super Lig", "edge": {"side": "h", "odds": 1.23, "best": 1.28, "opp": 9.86, "fair": 0.78, "model": 0.8}}]}]}
+        e = M.edge_picks(s, DAY)
+        self.assertEqual((e[0]["pick"], e[0]["opp"], e[0]["oppOdds"]), ("Fenerbahçe", "BB Erzurumspor", 9.86))
+        snap = M.snapshot(DAY, s, NOW)
+        self.assertEqual((snap["edge"][0]["opp"], snap["edge"][0]["oppOdds"]), ("BB Erzurumspor", 9.86))

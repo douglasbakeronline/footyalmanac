@@ -99,12 +99,48 @@ def group_results(grecord):
 
 
 def edge_results(record):
-    """(date, pick, opp) -> 1/0 from record.json's edge days."""
+    """(date, pick) -> [graded Edge picks] from record.json's edge days, each
+    with the opponent's name and price (p[6]) so a sent snapshot is matched on
+    either (2 Dec 2026: emails sent before then kept the opposition's price
+    under "opp", so every sent Edge pick had read open)."""
     out = {}
     for d in ((record or {}).get("edge") or {}).get("days") or []:
         for p in d.get("p") or []:
-            out[(d.get("d"), p[0], p[1])] = {"won": p[4], "odds": p[2], "best": p[3]}
+            out.setdefault((d.get("d"), p[0]), []).append(
+                {"won": p[4], "odds": p[2], "best": p[3], "opp": p[1], "oppOdds": p[6] if len(p) > 6 else None})
     return out
+
+
+def edge_upcoming(ER, data):
+    """Add the board's unstarted Edge picks (data.json) to ER, ungraded
+    ("won" None), after the graded ones: an open pick from a snapshot that
+    kept only the price is still named."""
+    for d in (data or {}).get("days") or []:
+        for g in d.get("games") or []:
+            e = g.get("edge")
+            if not e: continue
+            who, vs = (g.get("home"), g.get("away")) if e.get("side") == "h" else (g.get("away"), g.get("home"))
+            k = M.parse_utc(g.get("kickoff"))
+            ER.setdefault((k.date().isoformat() if k else d.get("date"), M.name_of(who)), []).append(
+                {"won": None, "odds": e.get("odds"), "best": e.get("best"), "opp": M.name_of(vs), "oppOdds": e.get("opp")})
+    return ER
+
+
+def edge_match(ER, dates, e):
+    """The graded Edge pick for a sent one: same pick on its date, the
+    opponent by name, or by price for a snapshot that kept only the price."""
+    opp = e.get("opp")
+    num = opp if isinstance(opp, (int, float)) else e.get("oppOdds")
+    for d in dates:
+        for r in ER.get((d, e.get("pick"))) or []:
+            if isinstance(opp, str) and opp == r["opp"]: return r
+            if num is not None and r["oppOdds"] is not None and abs(float(num) - float(r["oppOdds"])) < 0.005: return r
+    # the price moved since the email (an open pick on the board): one pick of
+    # that name on the day is the same fixture
+    for d in dates:
+        rs = ER.get((d, e.get("pick"))) or []
+        if len(rs) == 1: return rs[0]
+    return None
 
 
 def gst(g):
@@ -141,8 +177,11 @@ def from_sent(snap, LR, GR, ER):
     for e in snap.get("edge") or []:
         k = M.parse_utc(e.get("kickoff"))
         dates = [k.date().isoformat()] if k else []
-        r = next((ER[(d, e["pick"], e["opp"])] for d in dates + [day] if (d, e["pick"], e["opp"]) in ER), None)
-        edge.append({**e, "st": ("won" if r["won"] else "lost") if r else "open"})
+        r = edge_match(ER, dates + [day], e)
+        e = dict(e)
+        if not isinstance(e.get("opp"), str):   # a snapshot from before 2 Dec 2026: the price under "opp"
+            e["oppOdds"], e["opp"] = e.get("opp"), (r or {}).get("opp") or ""
+        edge.append({**e, "st": ("won" if r["won"] else "lost") if r and r["won"] is not None else "open"})
     return {"day": day, "source": "sent", "sentAt": snap.get("sentAt"), "subject": snap.get("subject"),
             "list": lst, "daily": daily, "cards": cards, "cardShort": snap.get("cardShort"), "edge": edge}
 
@@ -253,7 +292,7 @@ def build(root=HERE, now=None):
     ledger_rows = {}
     for r in L.get("rows") or []:
         if r.get("start", "") >= MAIL_FROM: ledger_rows.setdefault(key(r.get("sport"), r.get("home"), r.get("away")), []).append(r)
-    LR, GR, ER = list_results(daylist), group_results(grecord), edge_results(record)
+    LR, GR, ER = list_results(daylist), group_results(grecord), edge_upcoming(edge_results(record), _json(p("data.json")))
     days = []
     for d in mail_days(now_uk.date().isoformat(), now_uk.hour):
         snap = _json(p(os.path.join(ARCHIVE, f"{d}.json")))
