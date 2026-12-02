@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T01:08:35Z",
+ "graded": "2026-12-02T03:35:16Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -7,7 +7,7 @@
   "z": -1.16,
   "lost": 117,
   "pending": 0,
-  "legs": 636,
+  "legs": 638,
   "legsWon": 468,
   "returned": 145.42,
   "staked": 169,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 52,
+   "legs": 53,
    "landed": 38,
-   "expected": 37.78,
-   "rate": 0.7308,
-   "quoted": 0.7265,
-   "z": 0.07,
+   "expected": 38.5,
+   "rate": 0.717,
+   "quoted": 0.7263,
+   "z": -0.15,
    "tripwire": false
   },
   "tennis": {
@@ -81,7 +81,7 @@
   "z": -1.3,
   "lost": 8,
   "pending": 0,
-  "legs": 28,
+  "legs": 29,
   "legsWon": 18,
   "returned": 5.03,
   "staked": 10,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 6,
+   "legs": 7,
    "landed": 4,
-   "expected": 4.76,
-   "rate": 0.6667,
-   "quoted": 0.7941,
-   "z": -0.78,
+   "expected": 5.48,
+   "rate": 0.5714,
+   "quoted": 0.7835,
+   "z": -1.38,
    "tripwire": false
   },
   "tennis": {
@@ -210,18 +210,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 110,
-   "won": 95,
-   "rate": 0.8636,
-   "quoted": 0.87,
-   "returned": 104.87,
-   "ret": -0.0466
+   "n": 116,
+   "won": 101,
+   "rate": 0.8707,
+   "quoted": 0.8724,
+   "returned": 111.42,
+   "ret": -0.0395
   },
   "notAtBook": {
-   "n": 246,
-   "won": 231,
-   "rate": 0.939,
-   "quoted": 0.9146
+   "n": 258,
+   "won": 243,
+   "rate": 0.9419,
+   "quoted": 0.9155
   },
   "unchecked": {
    "n": 50,
@@ -276,18 +276,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 52,
-     "won": 45,
-     "rate": 0.8654,
-     "quoted": 0.9029,
-     "returned": 47.23,
-     "ret": -0.0917
+     "n": 58,
+     "won": 51,
+     "rate": 0.8793,
+     "quoted": 0.9043,
+     "returned": 53.78,
+     "ret": -0.0728
     },
     "notAtBook": {
-     "n": 237,
-     "won": 222,
-     "rate": 0.9367,
-     "quoted": 0.9171
+     "n": 249,
+     "won": 234,
+     "rate": 0.9398,
+     "quoted": 0.9179
     },
     "unchecked": {
      "n": 13,
@@ -811,12 +811,12 @@
    "zModel": -1.45
   },
   "caution": {
-   "legs": 16,
+   "legs": 17,
    "landed": 12,
-   "rate": 0.75,
-   "model": 0.7655,
-   "fair": 0.7043,
-   "zModel": -0.15
+   "rate": 0.7059,
+   "model": 0.7632,
+   "fair": 0.696,
+   "zModel": -0.58
   }
  },
  "byBand": {
@@ -827,7 +827,7 @@
    "z": -1.32,
    "lost": 34,
    "pending": 0,
-   "legs": 141,
+   "legs": 142,
    "legsWon": 97,
    "returned": 32.78,
    "staked": 48,
@@ -1144,7 +1144,7 @@
   "z": -0.88,
   "lost": 38,
   "pending": 0,
-  "legs": 160,
+  "legs": 161,
   "legsWon": 106,
   "returned": 43.64,
   "staked": 54,
@@ -1321,7 +1321,7 @@
   "z": -0.38,
   "lost": 10,
   "pending": 0,
-  "legs": 52,
+  "legs": 53,
   "legsWon": 41,
   "returned": 12.9,
   "staked": 15,
@@ -1522,7 +1522,7 @@
    "z": -1.3,
    "lost": 8,
    "pending": 0,
-   "legs": 28,
+   "legs": 29,
    "legsWon": 18,
    "returned": 5.03,
    "staked": 10,
@@ -1549,7 +1549,7 @@
    "z": -0.69,
    "lost": 26,
    "pending": 0,
-   "legs": 111,
+   "legs": 112,
    "legsWon": 77,
    "returned": 31.42,
    "staked": 38,
@@ -1694,8 +1694,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 1,
-     "legsPending": 2,
+     "legsLost": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1731,8 +1731,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7195,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "107-124",
        "opp": 2.3,
        "rule12Fault": null,
        "r12": false
@@ -1780,8 +1780,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 1,
-     "legsLost": 1,
-     "legsPending": 2,
+     "legsLost": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Samira De Stefano",
@@ -1837,8 +1837,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7195,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "107-124",
        "opp": 2.25,
        "rule12Fault": null,
        "r12": false
