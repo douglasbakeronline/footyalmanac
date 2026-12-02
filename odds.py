@@ -383,7 +383,16 @@ def af_odds_day(d, log=None, now=None):
         page += 1
     if not rows:
         if log is not None:
-            log.append(f"API-Football odds {d}: nothing returned ({calls} calls), "
+            # 2 Dec 2026: once the run is spent or stood down for the Card's
+            # reserve, _af_get makes no request; saying "nothing returned (1
+            # calls)" read as API-Football answering empty.
+            if S._AF_SPENT[0]:
+                why = "not asked, the day's allowance is used up; "
+            elif S._AF_RESERVED[0]:
+                why = "not asked, the last calls are kept for the Card's prices; "
+            else:
+                why = f"nothing returned ({calls} calls), "
+            log.append(f"API-Football odds {d}: {why}"
                        + ("kept the last copy" if stale else "no copy on file"))
         return stale or {}
     os.makedirs(S.AF_CACHE_DIR, exist_ok=True)
