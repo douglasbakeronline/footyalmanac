@@ -15,6 +15,8 @@ class Allowance(unittest.TestCase):
         S._AF_CACHE.clear()
         S._AF_NEXT[0] = 0.0
         S._AF_SLOW[0] = 0.0
+        S._AF_PRIORITY[0] = False
+        S._AF_RESERVED[0] = False
         self._usage = dict(S.AF_USAGE)
         self._tmp = tempfile.TemporaryDirectory()
         self._mark = mock.patch.object(S, "_spent_marker", return_value=os.path.join(self._tmp.name, "spent"))
@@ -27,6 +29,8 @@ class Allowance(unittest.TestCase):
         S._AF_CACHE.clear()
         S._AF_NEXT[0] = 0.0
         S._AF_SLOW[0] = 0.0
+        S._AF_PRIORITY[0] = False
+        S._AF_RESERVED[0] = False
         S.AF_USAGE.update(self._usage)
 
     @mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"})
@@ -81,6 +85,41 @@ class Allowance(unittest.TestCase):
             S._af_get("/fixtures?league=5&season=2026")
         self.assertAlmostEqual(S._AF_SLOW[0], 6.5)
         self.assertEqual(S.AF_USAGE["left"], 71)
+
+    def _ok(self, limit, left):
+        ok = mock.MagicMock(read=lambda: json.dumps({"errors": [], "response": [{"id": 6}]}).encode())
+        ok.headers = {"x-ratelimit-requests-limit": str(limit), "x-ratelimit-requests-remaining": str(left)}
+        return ok
+
+    @mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"})
+    def test_free_tier_reserve_stops_other_scripts(self):
+        # 2 Dec 2026: on 100 a day, a script without priority leaves the last
+        # AF_PRICE_RESERVE calls to groupings.py's Card-first price calls
+        with mock.patch.object(S.urllib.request, "urlopen", return_value=self._ok(100, S.AF_PRICE_RESERVE)) as op, \
+             mock.patch.object(S.time, "sleep"), mock.patch("sys.stderr", io.StringIO()):
+            self.assertEqual(S._af_get("/fixtures?date=2026-12-03"), [{"id": 6}])
+            self.assertEqual(S._af_get("/fixtures?date=2026-12-04"), [])
+        self.assertEqual(op.call_count, 1)
+        self.assertTrue(S._AF_RESERVED[0])
+        self.assertFalse(S._AF_SPENT[0])   # no spent marker: later scripts still call
+
+    @mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"})
+    def test_priority_uses_the_reserve(self):
+        S.af_priority()
+        with mock.patch.object(S.urllib.request, "urlopen", return_value=self._ok(100, 12)) as op, \
+             mock.patch.object(S.time, "sleep"), mock.patch("sys.stderr", io.StringIO()):
+            S._af_get("/odds?fixture=1&bet=1")
+            S._af_get("/odds?fixture=2&bet=1")
+        self.assertEqual(op.call_count, 2)
+
+    @mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"})
+    def test_pro_plan_has_no_reserve(self):
+        with mock.patch.object(S.urllib.request, "urlopen", return_value=self._ok(7500, 10)) as op, \
+             mock.patch.object(S.time, "sleep"), mock.patch("sys.stderr", io.StringIO()):
+            S._af_get("/fixtures?date=2026-12-05")
+            S._af_get("/fixtures?date=2026-12-06")
+        self.assertEqual(op.call_count, 2)
+        self.assertFalse(S._AF_RESERVED[0])
 
     def test_minute_pace(self):
         self.assertEqual(S.af_minute_pace(300), 0.0)   # the Pro plan

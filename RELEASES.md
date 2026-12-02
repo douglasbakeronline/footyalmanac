@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-af-free-reserve: the free tier's last calls kept for the Card's prices (tag pending)
+
+**For a reader:** while API-Football's Pro plan is lapsed, more football Card legs carry a price, and a leg priced early in the day keeps it (marked by its read time) instead of losing it at the next build.
+
+**What changed:** on 100 calls a day the first build of the UTC day spent them in script order (2 Dec 00:50: nametest 23, build 50, score 20, leaving groupings.py's Card-first price calls about 7), and a one-fixture price past its 90-minute cache was dropped when the re-read was refused (2 Dec 07:05: football calls 0, noOdds 251, Card unpriced 10). Now a script without priority stops calling once the day's limit is under 1,000 and 40 or fewer calls are left (`sources.AF_PRICE_RESERVE`, `af_priority`, claimed by `groupings.price_football`), and `groupings._odds_for` carries its last copy up to 36 hours when no answer comes (`ODDS_CARRY_MAX`), with the copy's own read time as `pricedAt`, as `odds.af_odds_day` already did for the day prices.
+
+**Evidence:** the 2 Dec 00:50 and 07:05 deploy logs. Note: `claude/af-free-reserve-2026-12-02.md`.
+
+**Checked:** seven new tests (`tests/test_af_allowance.py`, `tests/test_groupings_odds_carry.py`); full suite 1,721 OK; `nametest.py` all clear.
+
+**Files:** `sources.py`, `groupings.py`, `tests/test_af_allowance.py`, `tests/test_groupings_odds_carry.py`, `claude/af-free-reserve-2026-12-02.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the call order and caps, the record. The Pro plan's behaviour.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-02-af-free-tier-pace: API-Football's free tier paced, not given up on (tag pending)
 
 **For a reader:** nothing on the page changes directly. While API-Football's Pro plan is lapsed, football legs, Card-reachable ones first, can be priced from the free tier's 100 calls a day instead of losing them to refusals.
