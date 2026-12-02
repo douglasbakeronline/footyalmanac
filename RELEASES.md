@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-02-band-50-55-third-read: Football 50-55% band, third read, no change (tag pending)
+
+**What changed:** a note only, `claude/band-50-55-third-read-2026-12-02.md`. No model change.
+**Evidence:** record-graded.json 50-55% calls: 1,192 of 2,182 v 1,143.5 expected (z +2.08); since 24 Nov under the new curve 137 of 230 v 120.4 (z +2.19). The fit season 2025-26 was on quote here (52.4 v 52.3, n 815) and the 17 Nov bend failed (check gain -0.0003, p(worse) 0.94). A fit on 2026-27 would be fitting the current season, so it waits for the season's end.
+**Files:** claude/band-50-55-third-read-2026-12-02.md, RELEASES.md.
+**Not changed:** calibration.json, tune.py.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-02-odds-api-country-read: the country-key fallback's first read, no league beyond the map (tag pending)
 
 **For a reader:** nothing on the site changes.
