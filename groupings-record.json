@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T14:24:16Z",
+ "graded": "2026-12-02T15:31:23Z",
  "overall": {
   "groups": 171,
   "settled": 169,
@@ -732,8 +732,8 @@
    "ncaab|saint mary's gaels|hofstra pride|2026-12-02": 0,
    "ncaab|ucla bruins|oregon ducks|2026-12-02": 0,
    "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": 0,
-   "ncaab|memphis tigers|jackson state tigers|2026-12-02": 1.0,
-   "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": 1.02,
+   "ncaab|memphis tigers|jackson state tigers|2026-12-02": 1.01,
+   "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": 1.03,
    "football|mash'al|neftchi|2026-12-02": 1.17,
    "ncaab|northwestern state demons|ecclesia royals|2026-12-02": -1,
    "nba|milwaukee bucks|new york knicks|2026-12-03": 1.3,
@@ -741,15 +741,15 @@
    "ncaab|stetson hatters|trinity college of jacksonville eagles|2026-12-03": -1,
    "ncaab|cincinnati bearcats|monmouth hawks|2026-12-03": 0,
    "ncaab|dayton flyers|loyola maryland greyhounds|2026-12-03": 0,
-   "ncaab|delaware blue hens|bucknell bison|2026-12-03": 1.36,
+   "ncaab|delaware blue hens|bucknell bison|2026-12-03": 1.4,
    "ncaab|northeastern huskies|holy cross crusaders|2026-12-03": 0,
-   "ncaab|davidson wildcats|dartmouth big green|2026-12-03": 1.05,
+   "ncaab|davidson wildcats|dartmouth big green|2026-12-03": 0,
    "ncaab|high point panthers|george mason patriots|2026-12-03": 0,
    "ncaab|purdue fort wayne mastodons|detroit mercy titans|2026-12-03": 0,
    "ncaab|south florida bulls|west florida argonauts|2026-12-03": 0,
    "ncaab|lamar cardinals|ul monroe warhawks|2026-12-03": 0,
-   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": 1.22,
-   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": 1.07,
+   "ncaab|western michigan broncos|buffalo bulls|2026-12-03": 1.29,
+   "ncaab|miami (oh) redhawks|central michigan chippewas|2026-12-03": 0,
    "ncaab|akron zips|ball state cardinals|2026-12-03": 1.1,
    "ncaab|xavier musketeers|texas southern tigers|2026-12-03": 0,
    "ncaab|butler bulldogs|presbyterian blue hose|2026-12-03": 0,
@@ -1311,7 +1311,7 @@
    "n": 11,
    "shortened": 6,
    "drifted": 3,
-   "mean": 0.0189
+   "mean": 0.0196
   }
  },
  "cardDaily": {
@@ -1851,7 +1851,7 @@
        "when": "2026-12-02T17:00:00Z",
        "odds": 1.25,
        "best": 1.25,
-       "lastOdds": 1.29,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
