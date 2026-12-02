@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-02T12:52:26Z",
+ "graded": "2026-12-02T13:52:33Z",
  "overall": {
   "groups": 171,
   "settled": 169,
@@ -1311,7 +1311,7 @@
    "n": 11,
    "shortened": 6,
    "drifted": 3,
-   "mean": 0.0196
+   "mean": 0.0189
   }
  },
  "cardDaily": {
@@ -1851,7 +1851,7 @@
        "when": "2026-12-02T17:00:00Z",
        "odds": 1.25,
        "best": 1.25,
-       "lastOdds": 1.28,
+       "lastOdds": 1.29,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
