@@ -1,0 +1,121 @@
+"""build.confirm_moves: a timed row moves to API-Football's kick-off only when
+ESPN lists the same pair at the same kick-off (3 Dec 2026, sources.AF_CONFIRM;
+Toulouse v Paris Saint-Germain on the board on Saturday, played Friday)."""
+import os, sys, unittest
+from datetime import date
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import build as B
+import sources as S
+
+START, END = date(2026, 12, 3), date(2026, 12, 9)
+
+
+def row(h, a, d, time="17:00", hg=None):
+    return {"date": d, "time": time, "round": None, "home": h, "away": a, "hg": hg, "ag": hg}
+
+
+def src(h, a, d, t):
+    return {"date": d, "time": t, "utc": True, "home": h, "away": a, "hg": None, "ag": None}
+
+
+def board():
+    # openfootball's Ligue 1: Paris time
+    return [row("Toulouse FC", "Paris Saint-Germain", "2026-12-05", "17:00"),
+            row("Olympique de Marseille", "OGC Nice", "2026-12-05", "21:00"),
+            row("Stade Rennais FC 1901", "RC Lens", "2026-12-06", "15:00")]
+
+
+AF = [src("Toulouse", "Paris Saint Germain", "2026-12-04", "19:45"),
+      src("Marseille", "Nice", "2026-12-06", "19:45"),
+      src("Rennes", "Lens", "2026-12-06", "14:00")]
+
+
+class ConfirmMoves(unittest.TestCase):
+    def test_registered(self):
+        for c in ("fr.1", "pt.1", "sco.1", "it.2"):
+            self.assertIn(c, S.AF_CONFIRM)
+        self.assertFalse(set(S.AF_CONFIRM) & (set(S.AF_UNTIMED) | set(S.AF_RETIME)))
+
+    def test_moves_where_both_agree(self):
+        rows, asked = board(), []
+
+        def espn(days):
+            asked.append(days)
+            return [src("Toulouse", "Paris Saint-Germain", "2026-12-04", "19:45"),
+                    src("Marseille", "Nice", "2026-12-06", "19:45"),
+                    src("Rennes", "Lens", "2026-12-06", "14:00")]
+
+        n, bad, refused = B.confirm_moves(rows, AF, espn, START, END, "fra")
+        self.assertEqual((n, bad, refused), (2, [], []))
+        self.assertEqual(asked, [["2026-12-04", "2026-12-06"]])
+        t = rows[0]
+        self.assertEqual((t["date"], t["time"], t["utc"]), ("2026-12-04", "19:45", True))
+        self.assertEqual((t["timeFrom"], t["confirmedBy"], t["movedFrom"]),
+                         ("apifootball", "espn", "2026-12-05 16:00"))
+        self.assertEqual(rows[1]["date"], "2026-12-06")
+        # Rennes v Lens: 15:00 Paris is 14:00 UTC, already right, untouched
+        self.assertEqual((rows[2]["date"], rows[2]["time"]), ("2026-12-06", "15:00"))
+        self.assertNotIn("utc", rows[2])
+
+    def test_espn_with_the_board_refuses(self):
+        rows = board()
+        n, _, refused = B.confirm_moves(
+            rows, AF, lambda days: [src("Toulouse", "Paris Saint-Germain", "2026-12-05", "16:00"),
+                                    src("Marseille", "Nice", "2026-12-06", "20:00")],
+            START, END, "fra")
+        self.assertEqual(n, 1)          # Marseille v Nice: 15 minutes, within the slack
+        self.assertEqual(rows[0]["date"], "2026-12-05")
+        self.assertEqual(len(refused), 1)
+        self.assertIn("ESPN 2026-12-05 16:00", refused[0])
+
+    def test_espn_silent_or_nothing_to_check(self):
+        rows = board()
+        n, _, refused = B.confirm_moves(rows, AF, lambda days: [], START, END, "fra")
+        self.assertEqual(n, 0)
+        self.assertEqual(len(refused), 2)
+        self.assertEqual(rows[0]["date"], "2026-12-05")
+        called = []
+        n, _, refused = B.confirm_moves([row("Stade Rennais FC 1901", "RC Lens", "2026-12-06", "15:00")],
+                                        AF, lambda d: called.append(d), START, END, "fra")
+        self.assertEqual((n, refused, called), (0, [], []))
+
+    def test_time_only_disagreement_needs_espn_too(self):
+        # Palermo v Benevento (25 Nov): API-Football's time was the wrong one
+        rows = [row("US Palermo", "Benevento", "2026-12-05", "19:30")]
+        n, _, refused = B.confirm_moves(
+            rows, [src("Palermo", "Benevento", "2026-12-05", "14:00")],
+            lambda d: [src("Palermo", "Benevento", "2026-12-05", "18:30")], START, END, "ita")
+        self.assertEqual(n, 0)
+        self.assertEqual(rows[0]["time"], "19:30")
+        self.assertTrue(refused)
+
+    def test_guards(self):
+        both = lambda d: [src("Toulouse", "Paris Saint-Germain", "2026-12-04", "19:45")]
+        # a name API-Football has that matches nothing: nothing moves
+        rows = board()
+        n, bad, _ = B.confirm_moves(rows, AF + [src("Zzyzx Rovers", "Lens", "2026-12-07", "20:00")],
+                                    both, START, END, "fra")
+        self.assertEqual(n, 0)
+        self.assertTrue(bad)
+        # the pair listed twice by API-Football, or held twice on the board
+        rows = board()
+        n, _, _ = B.confirm_moves(rows, AF + [src("Toulouse", "Paris Saint Germain", "2026-12-06", "19:45")],
+                                  both, START, END, "fra")
+        self.assertEqual(rows[0]["date"], "2026-12-05")
+        rows = board() + [row("Toulouse FC", "Paris Saint-Germain", "2026-12-07")]
+        B.confirm_moves(rows, AF, both, START, END, "fra")
+        self.assertEqual(rows[0]["date"], "2026-12-05")
+        # never to a day before the window, never a played row
+        rows = [row("Toulouse FC", "Paris Saint-Germain", "2026-12-03"),
+                row("Olympique de Marseille", "OGC Nice", "2026-12-05", hg=1)]
+        n, _, refused = B.confirm_moves(
+            rows, [src("Toulouse", "Paris Saint Germain", "2026-12-02", "19:45"),
+                   src("Marseille", "Nice", "2026-12-06", "19:45")],
+            both, START, END, "fra")
+        self.assertEqual((n, refused), (0, []))
+        self.assertEqual(rows[0]["date"], "2026-12-03")
+
+
+if __name__ == "__main__":
+    unittest.main()

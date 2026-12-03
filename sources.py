@@ -1559,13 +1559,31 @@ AF_RETIME = {"en.1": 39, "en.2": 40, "it.1": 135}
 # (claude/rescheduled-postponed-split-leagues-2026-11-22.md).
 AF_RESCHEDULE = {"pt.1": 94, "sco.1": 179, "gr.1": 197, "cze.1": 345}
 AF_SPLIT = {"sco.1", "gr.1", "cze.1"}
+# 3 Dec 2026: a game moved a day or two by the league's TV picks (Ligue 1's
+# Toulouse v Paris Saint-Germain and Marseille v Nice, the Primeira Liga's
+# Nacional v Benfica and Santa Clara v Porto, Hibernian v Rangers) stayed on
+# openfootball's first date: off its real day on the board, never priced
+# (`moved`), so off the Card. API-Football alone is not trusted to move a
+# timed row in these leagues: twice its time was the wrong one (Palermo v
+# Benevento, Iraklis v Panetolikos, claude/kickoff-board-right-2026-11-25.md)
+# and once its date (Deportivo Recoleta v Sportivo Luqueño, listed 29 Nov,
+# played 2 Dec). So build.confirm_moves moves a row only when ESPN, a second
+# source, lists the same pair at the same kick-off (within 15 minutes) as
+# API-Football, and asks ESPN only for the days a disagreement names.
+# Leagues whose board comes from openfootball and which ESPN carries; the ids
+# set by hand, so the country is checked as for the lists above
+# (claude/confirmed-moves-2026-12-03.md).
+AF_CONFIRM = {"fr.1": 61, "fr.2": 62, "it.2": 136, "pt.1": 94, "sco.1": 179,
+              "gr.1": 197, "nl.1": 88, "de.1": 78, "de.2": 79, "es.2": 141,
+              "at.1": 218}
 
 
 def af_untimed_rows(code, start, end):
     """API-Football's fixtures for one AF_UNTIMED league over start..end as
     fixture rows (UTC date and time), TBD stand-in times left out. [] without
     a key or when the country is not the league's."""
-    lid = AF_UNTIMED.get(code) or AF_RETIME.get(code) or AF_RESCHEDULE.get(code)
+    lid = (AF_UNTIMED.get(code) or AF_RETIME.get(code) or AF_RESCHEDULE.get(code)
+           or AF_CONFIRM.get(code))
     if not lid or not os.environ.get("API_FOOTBALL_KEY"):
         return []
     src = af_day_pool(start, end).get(lid, [])
@@ -2306,6 +2324,9 @@ ALIASES = {
     # otherwise reduces to "Dundee", a second club, and the matcher refuses
     # the league whole under sources.AF_RESCHEDULE
     "dundee utd": "dundee united",
+    # 3 Dec 2026: API-Football's Ligue 1 spelling (groupings.AF_SPELLINGS has
+    # it for prices since 26 Nov); without it fr.1 refuses AF_CONFIRM whole
+    "rennes": "stade rennais",
 }
 
 
