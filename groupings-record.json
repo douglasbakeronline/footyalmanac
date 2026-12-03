@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T04:57:58Z",
+ "graded": "2026-12-03T05:05:02Z",
  "overall": {
   "groups": 173,
   "settled": 173,
@@ -7,8 +7,8 @@
   "z": -1.41,
   "lost": 121,
   "pending": 0,
-  "legs": 651,
-  "legsWon": 475,
+  "legs": 652,
+  "legsWon": 476,
   "returned": 145.42,
   "staked": 173,
   "returnedBest": 151.36,
@@ -210,12 +210,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 126,
-   "won": 108,
-   "rate": 0.8571,
-   "quoted": 0.8734,
-   "returned": 119.45,
-   "ret": -0.052
+   "n": 127,
+   "won": 109,
+   "rate": 0.8583,
+   "quoted": 0.8729,
+   "returned": 120.78,
+   "ret": -0.049
   },
   "notAtBook": {
    "n": 286,
@@ -232,12 +232,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 36,
-     "won": 30,
-     "rate": 0.8333,
-     "quoted": 0.8396,
-     "returned": 34.78,
-     "ret": -0.0339
+     "n": 37,
+     "won": 31,
+     "rate": 0.8378,
+     "quoted": 0.8386,
+     "returned": 36.11,
+     "ret": -0.0241
     },
     "notAtBook": {
      "n": 10,
@@ -1294,8 +1294,8 @@
   "z": 0.24,
   "lost": 2,
   "pending": 0,
-  "legs": 14,
-  "legsWon": 12,
+  "legs": 15,
+  "legsWon": 13,
   "returned": 4.52,
   "staked": 4,
   "returnedBest": 4.57,
@@ -1817,9 +1817,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Neftchi",
@@ -1895,8 +1895,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.834,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-0",
        "opp": 7.28,
        "rule12Fault": null,
        "r12": false
