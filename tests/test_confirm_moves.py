@@ -32,6 +32,22 @@ AF = [src("Toulouse", "Paris Saint Germain", "2026-12-04", "19:45"),
 
 
 class ConfirmMoves(unittest.TestCase):
+    def test_ligue1_board_names_map(self):
+        # 3 Dec 2026, 07:05 UTC build: "Estac Troyes" unmatched refused fr.1 whole
+        pool = ["AJ Auxerre", "AS Monaco", "Angers SCO", "ES Troyes", "FC Lorient",
+                "Le Havre", "Le Mans", "Lille OSC", "OGC Nice", "Olympique Lyonnais",
+                "Olympique de Marseille", "Paris", "Paris Saint-Germain",
+                "RC Strasbourg Alsace", "Racing Club de Lens", "Stade Brestois 29",
+                "Stade Rennais FC 1901", "Toulouse"]
+        rows = [row(h, a, "2026-12-05") for h, a in zip(pool[::2], pool[1::2])]
+        af = [src(n, "Toulouse", "2026-12-05", "17:00")
+              for n in ("Estac Troyes", "Paris Saint Germain", "Paris FC", "Rennes",
+                        "Marseille", "Lens")]
+        mapping, bad = B._map_names(rows, af)
+        self.assertEqual(bad, [])
+        self.assertEqual(mapping["Estac Troyes"], "ES Troyes")
+        self.assertEqual(mapping["Paris Saint Germain"], "Paris Saint-Germain")
+
     def test_registered(self):
         for c in ("fr.1", "pt.1", "sco.1", "it.2"):
             self.assertIn(c, S.AF_CONFIRM)

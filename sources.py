@@ -2327,6 +2327,11 @@ ALIASES = {
     # 3 Dec 2026: API-Football's Ligue 1 spelling (groupings.AF_SPELLINGS has
     # it for prices since 26 Nov); without it fr.1 refuses AF_CONFIRM whole
     "rennes": "stade rennais",
+    # 3 Dec 2026 (morning): API-Football's Troyes; the one unmatched name that
+    # kept every fr.1 row out of build.confirm_moves on the 07:05 UTC build, so
+    # Toulouse v Paris Saint-Germain and Marseille v Nice stayed on the wrong
+    # day, unpriced ("fr.1: moved kick-offs not checked ... Estac Troyes")
+    "estac troyes": "es troyes",
 }
 
 
