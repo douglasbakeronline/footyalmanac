@@ -3,6 +3,19 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-brought-forward: games brought forward from a later round reach the board (tag pending)
+
+**For a reader:** a league game played weeks before its round's date (Real Sociedad v Real Madrid and Barcelona v Atlético, La Liga Matchday 23, played 2 Dec, dated 7 Feb 2027) now shows on the board on its real day, with its pick and price, and its result reaches the table and the ratings the next morning.
+
+**What changed:** `build.fill_untimed` had no path for a row dated after its real day by more than three days: it now moves an unplayed row whose pair the file holds once to API-Football's only listing of that pair in the window, earlier than the row (`broughtForward`, `rescheduledFrom`; split leagues left out). `build.fill_lagging(forward=True)` fills such a row from the result and re-dates it. `build.unboarded` warns in the build log on any API-Football fixture in the window with no row on the board.
+
+**Evidence:** `predictions/2026-11-28.json` to `2026-12-02.json` hold no es.1 row for 2 Dec; openfootball dates Matchday 23 on 2027-02-07. Note: `claude/brought-forward-fixtures-2026-12-03.md`.
+
+**Checked:** nine new tests (`tests/test_untimed.py`, `tests/test_lagging_results.py`), failing on the old code; full suite OK; `nametest.py` all clear; fast build ran. API-Football is unreachable from the sandbox, so the first CI build is the live read.
+
+**Files:** `build.py`, `tests/test_untimed.py`, `tests/test_lagging_results.py`, `claude/brought-forward-fixtures-2026-12-03.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record. The 2 Dec games cannot be priced or picked after the fact.
 ## 2026-12-03-past-days: every sport tab turns back four weeks (tag pending)
 
 **For a reader:** Football, Tennis and every sport tab now have the last 28 days on the day ribbon, each day with every game that was played, the pick, Won or Lost and the score. The Daily List reaches the same 28 days (it stopped at a week). The ribbon runs the days behind, then Week, then Today and the days ahead, and opens on Yday, Week, Today.

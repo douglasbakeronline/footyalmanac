@@ -102,6 +102,23 @@ class FillLagging(unittest.TestCase):
         self.assertEqual((n, un), (0, 1))
         self.assertIsNone(rows[0]["hg"])
 
+    def test_brought_forward_fills_the_far_row(self):
+        # 3 Dec 2026: Real Sociedad v Real Madrid, played 2 Dec, dated by
+        # openfootball on 7 Feb 2027 (claude/brought-forward-fixtures-2026-12-03.md)
+        rows = self.rows()
+        n, _, un = B.fill_lagging(rows, [res("2026-11-10", "Sunderland", "Man City", 1, 1)], BEFORE,
+                                  forward=True)
+        self.assertEqual((n, un), (1, 0))
+        self.assertEqual((rows[4]["hg"], rows[4]["date"]), (1, "2026-11-10"))
+        self.assertEqual(rows[4]["rescheduledFrom"], "2027-03-01")
+
+    def test_brought_forward_needs_the_only_row_of_the_pair(self):
+        rows = self.rows() + [fx("2026-08-20", "Sunderland", "Manchester City", 0, 2)]
+        n, _, un = B.fill_lagging(rows, [res("2026-11-10", "Sunderland", "Man City", 1, 1)], BEFORE,
+                                  forward=True)
+        self.assertEqual((n, un), (0, 1))
+        self.assertIsNone(rows[4]["hg"])
+
     def test_row_before_window_preferred(self):
         rows = [fx("2026-11-21", "Chelsea", "Everton"), fx("2026-11-23", "Chelsea", "Everton")]
         B.fill_lagging(rows, [res("2026-11-21", "Chelsea", "Everton", 1, 0)], date(2026, 11, 22))

@@ -1080,7 +1080,8 @@ def fill_window(rows, espn, window=LAG_WINDOW):
     return added, []
 
 
-def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source="espn"):
+def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source="espn",
+                 forward=False):
     """Score the primary source's unplayed fixtures from ESPN results.
 
     rows: one league's fixture rows (openfootball spelling), filled in place.
@@ -1098,6 +1099,11 @@ def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source=
     never added, so a dated fixture cannot be counted twice.
     source: what the filled rows are marked as coming from (`filledFrom`;
     "apifootball" for the AF_LAG leagues, 18 Nov 2026).
+    forward (3 Dec 2026): a result whose pair the source holds once, unplayed
+    and dated after the result by more than `window` days, is that game
+    brought forward (Real Sociedad v Real Madrid, La Liga Matchday 23, played
+    2 Dec, dated 7 Feb 2027): it fills that row and re-dates it to the day
+    played (`rescheduledFrom`). Not for split leagues (sources.AF_SPLIT).
     Returns (filled, unmatched names, results with no fixture to fill)."""
     mapping, bad = _map_names(rows, results)
     if bad:
@@ -1128,7 +1134,16 @@ def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source=
                        key=lambda t: t[:3])
         if not open_:
             pair = (mapping[x["home"]], mapping[x["away"]])
-            if append and not by_pair.get(pair):
+            only = by_pair.get(pair, [])
+            if (forward and len(only) == 1 and only[0]["hg"] is None
+                    and only[0]["date"] > x["date"]):
+                r = only[0]
+                r["hg"], r["ag"] = x["hg"], x["ag"]
+                r["rescheduledFrom"], r["date"] = r["date"], x["date"]
+                r["filledFrom"] = source
+                filled += 1
+                continue
+            if append and not only:
                 row = dict(x, home=pair[0], away=pair[1], filledFrom=source)
                 rows.append(row)
                 by_pair[pair].append(row)
@@ -1184,11 +1199,23 @@ def fill_untimed(rows, af, start, window=3, retime=None, postponed_only=False, s
     # its regular season (Scotland, Greece, Czechia) repeats pairs after the
     # split, which the source's file does not hold yet, so a postponed row
     # never moves past the file's last fixture date.
+    # 3 Dec 2026: a game brought forward from a round dated weeks ahead (Real
+    # Sociedad v Real Madrid and Barcelona v Atlético, La Liga Matchday 23,
+    # played 2 Dec, dated by openfootball on 7 Feb 2027) had no listing near
+    # its date and never reached the board. A row dated after the start whose
+    # pair the source holds once, unplayed, and API-Football lists once in all
+    # it returned, dated from the start and before the row, is that game: it
+    # moves there (`rescheduledFrom`, `broughtForward`). Every league here
+    # plays each ordered pair once a season; split leagues are left out, as
+    # their post-split meetings are not in the file
+    # (claude/brought-forward-fixtures-2026-12-03.md).
     first = start.isoformat()
     back = (start - timedelta(days=window)).isoformat()
     season_end = max((r["date"] for r in rows), default=first) if split else None
     unplayed = defaultdict(int)
+    held = defaultdict(int)
     for r in rows:
+        held[(r["home"], r["away"])] += 1
         if r.get("hg") is None:
             unplayed[(r["home"], r["away"])] += 1
     # 23 Nov 2026: a postponed game dated inside the look-back (Brazil's CA
@@ -1197,9 +1224,14 @@ def fill_untimed(rows, af, start, window=3, retime=None, postponed_only=False, s
     # `back` before the rescheduled step saw it, so it sat off the board for
     # up to `window` days. Such a row now takes that step when API-Football
     # lists no game of its pair within `window` days of its date.
-    todo = [r for r in rows if r.get("hg") is None and (
-        (not postponed_only and r["date"] >= back and (retime or not r.get("time")))
-        or (r["date"] < first and unplayed[(r["home"], r["away"])] == 1))]
+    def regular(r):
+        return ((not postponed_only and r["date"] >= back and (retime or not r.get("time")))
+                or (r["date"] < first and unplayed[(r["home"], r["away"])] == 1))
+
+    def ahead(r):
+        return not split and r["date"] > first and held[(r["home"], r["away"])] == 1
+
+    todo = [r for r in rows if r.get("hg") is None and (regular(r) or ahead(r))]
     if not todo or not af:
         return 0, []
     mapping, bad = _map_names(rows, af)
@@ -1225,6 +1257,18 @@ def fill_untimed(rows, af, start, window=3, retime=None, postponed_only=False, s
             r["timeFrom"], r["rescheduledFrom"] = "apifootball", d.isoformat()
             changed += 1
             continue
+        if not close and ahead(r):
+            # brought forward: the pair's one listing, in the window, before the row
+            early = [x for x in pair if first <= x["date"] < r["date"]]
+            if len(pair) != 1 or len(early) != 1 or not early[0].get("time"):
+                continue
+            r["date"], r["time"], r["utc"] = early[0]["date"], early[0]["time"], True
+            r["timeFrom"], r["rescheduledFrom"] = "apifootball", d.isoformat()
+            r["broughtForward"] = True
+            changed += 1
+            continue
+        if not regular(r):
+            continue      # a candidate only for the step above
         if postponed_only:
             continue      # a look-back row with a listing close by: the league's own date stands
         near = close
@@ -1239,6 +1283,36 @@ def fill_untimed(rows, af, start, window=3, retime=None, postponed_only=False, s
         r["timeFrom"] = "apifootball"
         changed += 1
     return changed, []
+
+
+def unboarded(rows, af, start):
+    """API-Football fixtures dated from `start` whose pair has no row on the
+    board within a day of them, after fill_untimed (3 Dec 2026): the next game
+    moved where no rule reaches is named in the build log, not found by a
+    reader. A played row counts as on the board. Names that do not map say
+    nothing (fill_untimed has already warned). Returns "Home v Away date
+    (board D)" lines, the source's spelling, the pair's board dates if any."""
+    if not af:
+        return []
+    mapping, bad = _map_names(rows, af)
+    if bad:
+        return []
+    by_pair = defaultdict(list)
+    for r in rows:
+        by_pair[(r["home"], r["away"])].append(r["date"])
+    first = start.isoformat()
+    out = []
+    for x in sorted(af, key=lambda x: (x["date"], x.get("time") or "")):
+        if x["date"] < first:
+            continue
+        pair = (mapping[x["home"]], mapping[x["away"]])
+        d = date.fromisoformat(x["date"])
+        held = by_pair.get(pair, [])
+        if any(abs((date.fromisoformat(h) - d).days) <= 1 for h in held):
+            continue
+        out.append(f"{pair[0]} v {pair[1]} {x['date']}"
+                   + (f" (board {', '.join(sorted(held))})" if held else " (no row)"))
+    return out
 
 
 def main():
@@ -1403,7 +1477,8 @@ def main():
                 got = list(pool.map(lag_top, sorted(lag)))
             for c, (rows, n) in got:
                 filled, bad, unplaced = fill_lagging(fixtures[c], list(rows.values()), start,
-                                                     append=c in exhausted)
+                                                     append=c in exhausted,
+                                                     forward=c not in S.AF_SPLIT)
                 if bad:
                     print(f"::warning::{c}: ESPN results not used, club names unmatched: "
                           + "; ".join(bad[:8]), file=sys.stderr)
@@ -1432,7 +1507,8 @@ def main():
                 print(f"    lag {c}: no API-Football results to fill (no key or none in the pool)",
                       file=sys.stderr)
                 continue
-            filled, bad, unplaced = fill_lagging(fixtures[c], res, start, source="apifootball")
+            filled, bad, unplaced = fill_lagging(fixtures[c], res, start, source="apifootball",
+                                                 forward=c not in S.AF_SPLIT)
             if bad:
                 print(f"::warning::{c}: API-Football results not used, club names unmatched: "
                       + "; ".join(bad[:8]), file=sys.stderr)
@@ -1465,6 +1541,15 @@ def main():
             else:
                 print(f"    untimed {c}: {n} fixture(s) took API-Football's date and time",
                       file=sys.stderr)
+            moved = sum(1 for r in fixtures[c] if r.get("broughtForward"))
+            if moved:
+                print(f"    brought forward {c}: {moved} fixture(s) moved to API-Football's "
+                      f"earlier date", file=sys.stderr)
+            if not bad:
+                missed = unboarded(fixtures[c], rows_af, start)
+                if missed:
+                    print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
+                          + "; ".join(missed[:8]), file=sys.stderr)
 
     stale, stale_watch = stale_leagues(fixtures, start)
     if stale:
