@@ -81,3 +81,17 @@ API-Football nor ESPN.
 Any Card rule (`CARD_RULE` 14), the model, the record. Leagues whose board is
 ESPN's own (the Eerste Divisie, Liga MX) are not in the list: ESPN cannot
 confirm a move against itself.
+
+## First CI read (3 Dec 2026, 07:05 UTC build)
+
+Moved where API-Football and ESPN agree: de.1 3, gr.1 1, pt.1 5, sco.1 2.
+Serie B refused two (Cremonese v Catanzaro, Avellino v Südtirol): ESPN sides
+with the board, as designed. Ligue 1 was refused whole: "fr.1: moved kick-offs
+not checked, club names unmatched: Estac Troyes" (API-Football's Troyes; the
+board says ES Troyes, ESPN Troyes). So Toulouse v Paris Saint-Germain and
+Marseille v Nice, both Ligue 1 and Card-reachable, stayed under "football
+moved:" on the wrong day, unpriced. `ALIASES` now maps "estac troyes" to
+"es troyes" (`tests/test_confirm_moves.py` `test_ligue1_board_names_map`, on
+the live board's 18 names). The next build should print "confirmed fr.1: 2
+fixture(s) moved" and drop both from "football moved:". The alias also reaches
+the price fallback (`af_same` reads `sources._norm`).

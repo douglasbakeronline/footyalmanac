@@ -3,6 +3,17 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-troyes: Ligue 1's moved games reach their real day (tag pending)
+
+**For a reader:** Toulouse v Paris Saint-Germain (Friday) and Marseille v Nice (Sunday) now show on the day they are played, with their price, instead of sitting unpriced on openfootball's Saturday.
+
+**What changed:** one spelling in `sources.ALIASES`: API-Football's "Estac Troyes" to the board's "ES Troyes". The 07:05 UTC build refused Ligue 1 whole in `build.confirm_moves` on that one name ("fr.1: moved kick-offs not checked, club names unmatched: Estac Troyes"); every other `AF_CONFIRM` league read (de.1 3 moved, gr.1 1, pt.1 5, sco.1 2).
+
+**Checked:** a test on the live Ligue 1 board's 18 names against API-Football's spellings (fails without the alias); full suite OK (1,751); `nametest.py` all clear.
+
+**Files:** `sources.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record.
 ## 2026-12-03-grading-audit: Grading audit and a test for unplayed games (tag pending)
 
 **What changed:** Nothing a reader sees. A results audit found no grading bug; added a regression test for how postponed, abandoned, walkover and retired games are graded.
