@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T05:05:02Z",
+ "graded": "2026-12-03T07:10:10Z",
  "overall": {
   "groups": 173,
   "settled": 173,
@@ -7,8 +7,8 @@
   "z": -1.41,
   "lost": 121,
   "pending": 0,
-  "legs": 652,
-  "legsWon": 476,
+  "legs": 653,
+  "legsWon": 477,
   "returned": 145.42,
   "staked": 173,
   "returnedBest": 151.36,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 57,
-   "landed": 40,
-   "expected": 41.54,
-   "rate": 0.7018,
-   "quoted": 0.7288,
-   "z": -0.47,
+   "legs": 58,
+   "landed": 41,
+   "expected": 42.29,
+   "rate": 0.7069,
+   "quoted": 0.7291,
+   "z": -0.38,
    "tripwire": false
   },
   "tennis": {
@@ -81,8 +81,8 @@
   "z": -1.7,
   "lost": 10,
   "pending": 0,
-  "legs": 34,
-  "legsWon": 21,
+  "legs": 35,
+  "legsWon": 22,
   "returned": 5.03,
   "staked": 12,
   "returnedBest": 5.21,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 11,
-   "landed": 6,
-   "expected": 8.53,
-   "rate": 0.5455,
-   "quoted": 0.7758,
-   "z": -1.85,
+   "legs": 12,
+   "landed": 7,
+   "expected": 9.28,
+   "rate": 0.5833,
+   "quoted": 0.773,
+   "z": -1.58,
    "tripwire": false
   },
   "tennis": {
@@ -809,12 +809,12 @@
    "zModel": -1.39
   },
   "caution": {
-   "legs": 23,
-   "landed": 14,
-   "rate": 0.6087,
-   "model": 0.7559,
-   "fair": 0.6858,
-   "zModel": -1.69
+   "legs": 24,
+   "landed": 15,
+   "rate": 0.625,
+   "model": 0.7551,
+   "fair": 0.6837,
+   "zModel": -1.52
   }
  },
  "byBand": {
@@ -825,8 +825,8 @@
    "z": -1.55,
    "lost": 36,
    "pending": 0,
-   "legs": 147,
-   "legsWon": 100,
+   "legs": 148,
+   "legsWon": 101,
    "returned": 32.78,
    "staked": 50,
    "returnedBest": 33.35,
@@ -1142,8 +1142,8 @@
   "z": -1.11,
   "lost": 40,
   "pending": 0,
-  "legs": 166,
-  "legsWon": 109,
+  "legs": 167,
+  "legsWon": 110,
   "returned": 43.64,
   "staked": 56,
   "returnedBest": 44.36,
@@ -1520,8 +1520,8 @@
    "z": -1.7,
    "lost": 10,
    "pending": 0,
-   "legs": 34,
-   "legsWon": 21,
+   "legs": 35,
+   "legsWon": 22,
    "returned": 5.03,
    "staked": 12,
    "returnedBest": 5.21,
@@ -1547,8 +1547,8 @@
    "z": -0.96,
    "lost": 28,
    "pending": 0,
-   "legs": 117,
-   "legsWon": 80,
+   "legs": 118,
+   "legsWon": 81,
    "returned": 31.42,
    "staked": 40,
    "returnedBest": 31.92,
@@ -1923,9 +1923,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Tatjana Maria",
@@ -1981,8 +1981,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7423,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "122-124",
        "opp": 2.8,
        "rule12Fault": null,
        "r12": false
