@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-grading-audit: Grading audit and a test for unplayed games (tag pending)
+
+**What changed:** Nothing a reader sees. A results audit found no grading bug; added a regression test for how postponed, abandoned, walkover and retired games are graded.
+
+**Evidence:** Every graded row checked for consistency: 16,933 football, 2,579 sports, 1,556 tennis, no wrong result, duplicate, tied game graded or walkover graded. API-Sports cross-check: 27 agree, 0 disagree. ESPN was unreachable (403) from the sandbox. Two `periods/disagree.json` rows are name-matcher false positives, not grading errors.
+
+**Files:** `tests/test_grading_unplayed.py`, `claude/results-review-board.md`, `RELEASES.md`.
+
+**Not changed:** `score.py`, `score_tennis.py`, `sports.py`, any record file.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-colombia-primera-b: Colombia Primera B looked at, no change possible (tag pending)
 
 **What changed:** a note only, `claude/colombia-primera-b-2026-12-03.md`. No code, model or page change.
