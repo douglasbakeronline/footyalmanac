@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-other-unpriced: the build log names the Card's unpriced tennis, rugby and NBA legs (tag pending)
+
+**What changed:** the build log and `groupings.json` now count and name the legs of the Card's other sports (tennis at 75%+, rugby and the NBA at 60%+) that no price source priced, by sport and within 24h of the start, each saying whether The Odds API's UK slate was read for it ("Card unpriced, other sports:", `sources.otherCardUnpriced`). Football had this line since 20 Nov; the others had none. The "prices:" summary now shows ESPN's matches by sport (it printed "espn: " with nothing after it on every build) and PinnWire's event count, and a line names The Odds API keys the day's cap left unread and the tournaments it has no key for.
+**Evidence:** pool archive 19 Nov to 3 Dec: 6 of 24 Card-grade tennis legs and 1 of 5 rugby legs were still estimates at the start; the NBA 0 of 84. Ten weekend rugby legs (5 to 6 Dec, 64% to 94%) sat on estimates on 3 Dec. `claude/card-unpriced-other-sports-2026-12-03.md`.
+**Files:** `groupings.py` (`card_reach_other`, `card_unpriced_other`, `price_source_line`, the log lines), `tests/test_card_unpriced_other.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** no price source, leg, Card rule (`CARD_RULE` 14), record or page.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-tennis-surface-6: ATP surface, sixth read, nothing to ship (tag pending)
 
 **What changed:** a note only.
