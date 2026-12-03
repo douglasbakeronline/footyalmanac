@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-colombia-primera-b: Colombia Primera B looked at, no change possible (tag pending)
+
+**What changed:** a note only, `claude/colombia-primera-b-2026-12-03.md`. No code, model or page change.
+
+**Evidence:** af.240 has no committed history and is left out of every replay by design (`AF_EXTRA`); the sandbox has no API-Football key, so no fit or check season could be built. The league's 68 graded games (32%, 27 drawn) cannot be used to fit (Rule 1) and are too few anyway (standard error about 5.7 points; a 40% draw share caps a pick-the-winner rate).
+
+**Files:** `claude/colombia-primera-b-2026-12-03.md`, `RELEASES.md`.
+
+**Not changed:** the model, calibration, home advantage, the ⚠️ caution mark.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-confirmed-moves: games the TV picks moved show on their real day (tag pending)
 
 **For a reader:** a league game moved a day or two after the fixture list was written (this weekend: Toulouse v Paris Saint-Germain on Friday, Marseille v Nice on Sunday, Nacional v Benfica, Santa Clara v Porto and Sporting v Marítimo, Hibernian v Rangers) now shows on the day it is played, with its kick-off and price, once two independent sources agree on the new time. Until now these sat on the old day, unpriced, so never on the Card.
