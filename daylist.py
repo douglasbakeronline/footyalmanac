@@ -254,9 +254,11 @@ def attach_results(items, record, trec, srec):
                        "winner": g.get("winner"), "note": g.get("note")}
         else:
             g = sp.get(str(it.get("id"))) or sp2.get((it["home"], it["away"], it["start"][:10]))
-            if g and g.get("ok") is not None:
+            if g and (g.get("ok") is not None or g.get("void")):
+                # a void row (not played, or a tie) is only in sports-graded.json, which
+                # back_days reads (3 Dec 2026); sports-record.json's day rows carry none
                 sc = g.get("score")
-                res = {"ok": bool(g.get("ok")), "void": bool(g.get("void")),
+                res = {"ok": None if g.get("void") else bool(g.get("ok")), "void": bool(g.get("void")),
                        "score": f"{sc[0]}-{sc[1]}" if isinstance(sc, list) and len(sc) == 2 else None,
                        "winner": g.get("winner")}
         it["result"] = res
@@ -291,6 +293,87 @@ def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS):
         items.sort(key=lambda i: i["start"])
         out += [dict({f: i[f] for f in PLAYED_KEEP if i.get(f) is not None}, day=dk) for i in items]
     return out
+
+
+# 3 Dec 2026 (Douglas, on the Football tab: "I want to be able to search
+# previous days of all sports ... Why can't I view past today? ... I want to be
+# able to do that with every sport tab"). The sport tabs reached back one day
+# (`played`, above) because every started game of a day is a few hundred rows:
+# a Saturday is 380 KB, too much to send with the first paint for every day
+# behind. So each day behind is its own file, days/<UK day>.js, fetched by the
+# page only when that day is opened (index.html `loadDay`), with a small index
+# in daylist.js (`back`) so the day ribbon knows which days each tab has and
+# how they went. The same rows as `played` (every started game, every sport,
+# at its last pre-start price, with its result), plus the ledger price `px`.
+# Results come from the full graded files, as the page's record files keep
+# only their last 14 days of rows. A read of the archive and the record:
+# nothing is priced or graded here.
+BACK_DAYS = 28
+BACK_KEEP = PLAYED_KEEP + ("px",)
+
+
+def full_records(here=HERE):
+    """(football, tennis, sports) records in attach_results' shape, reaching
+    back as far as anything was graded: record-graded.json by date (record.json
+    when it is missing), tennis-record.json (its `graded` is already whole) and
+    sports-graded.json (void picks included; sports-record.json when missing)."""
+    fb = (_load(os.path.join(here, "record-graded.json"), {}) or {}).get("graded")
+    if fb:
+        days = {}
+        for g in fb:
+            days.setdefault(g.get("date"), []).append(g)
+        rec = {"days": [{"date": d, "games": gs} for d, gs in days.items()]}
+    else:
+        rec = _load(os.path.join(here, "record.json"), {})
+    sg = (_load(os.path.join(here, "sports-graded.json"), {}) or {}).get("graded")
+    srec = {"days": [{"games": sg}]} if sg else _load(os.path.join(here, "sports-record.json"), {})
+    return rec, _load(os.path.join(here, "tennis-record.json"), {}), srec
+
+
+def back_days(day, now, here=HERE, n=BACK_DAYS, records=None, prices=None):
+    """{UK day: rows} for the n days before `day`: every game that started that
+    day, every sport, oldest start first. A day with nothing is left out, and a
+    day whose archive cannot be read never stops the rest."""
+    records = records or full_records(here)
+    prices = ledger_prices(here) if prices is None else prices
+    d0, out = datetime.fromisoformat(day).date(), {}
+    for k in range(1, n + 1):
+        dk = (d0 - timedelta(days=k)).isoformat()
+        try:
+            items = [i for i in pinned(dk, read_archives(dk, here), now, every=True) if i["started"]]
+            attach_results(items, *records)
+            attach_prices(items, prices)
+        except Exception as e:
+            print(f"day list: back {dk} skipped ({e})", file=sys.stderr); continue
+        if not items: continue
+        items.sort(key=lambda i: i["start"])
+        out[dk] = [dict({f: i[f] for f in BACK_KEEP if i.get(f) is not None}, day=dk) for i in items]
+    return out
+
+
+def back_index(back):
+    """{UK day: {sport: [games, won, lost]}}: what the ribbon shows for a day
+    it has not fetched."""
+    out = {}
+    for dk, rows in back.items():
+        day = out.setdefault(dk, {})
+        for r in rows:
+            t = day.setdefault(r["sport"], [0, 0, 0])
+            t[0] += 1
+            if r.get("status") == "won": t[1] += 1
+            elif r.get("status") == "lost": t[2] += 1
+    return out
+
+
+def write_back(back, here=HERE):
+    """days/<day>.js for each day, and nothing else left in days/."""
+    folder = os.path.join(here, "days")
+    os.makedirs(folder, exist_ok=True)
+    for path in glob.glob(os.path.join(folder, "*.js")):
+        if os.path.basename(path)[:-3] not in back: os.remove(path)
+    for dk, rows in back.items():
+        with open(os.path.join(folder, dk + ".js"), "w") as f:
+            f.write(f'(window.__DAYS__=window.__DAYS__||{{}})["{dk}"]=' + json.dumps(rows, separators=(",", ":")) + ";")
 
 
 SITE = "https://sportsalmanac.bet/"
@@ -609,6 +692,15 @@ def build(now=None, here=HERE, fetch=True):
 
 def main():
     d = build()
+    # 3 Dec 2026: the days behind, one file each, and their index in the day list.
+    # Allowed to fail: the tabs then reach back to yesterday, as before.
+    try:
+        back = back_days(d["date"], datetime.now(timezone.utc))
+        write_back(back)
+        d["back"] = back_index(back)
+        print(f"day list: {len(back)} days behind written to days/ ({sum(len(v) for v in back.values())} games)")
+    except Exception as e:
+        print(f"::warning::day list: days behind not written ({e})", file=sys.stderr)
     with open(os.path.join(HERE, "daylist.json"), "w") as f:
         json.dump(d, f, separators=(",", ":"))
     with open(os.path.join(HERE, "daylist.js"), "w") as f:
