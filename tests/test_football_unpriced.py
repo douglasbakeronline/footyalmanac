@@ -407,3 +407,28 @@ class KickoffNamed(unittest.TestCase):
         self.assertTrue(G.af_same("QPR", "Queens Park Rangers"))
         self.assertFalse(G.af_same("QPR", "Queen of the South"))
         self.assertFalse(G.af_same("Wolves", "Wolfsburg"))
+
+
+class NordicLetters(unittest.TestCase):
+    """3 Dec 2026, 11:05 UTC build: Brøndby IF v Odense Boldklub, Superliga,
+    noFixture beside "Brondby v Odense". NFKD leaves ø, æ, ß, ł, đ whole, so
+    norm() dropped them ("brndby"); they are folded first now."""
+
+    def test_folds_letters_nfkd_keeps(self):
+        import groupings as G
+        self.assertEqual(G.norm("Brøndby IF"), "brondby if")
+        self.assertEqual(G.norm("Lyngby Boldklub"), "lyngby boldklub")
+        self.assertEqual(G.norm("Bodø/Glimt"), "bodo glimt")
+        self.assertEqual(G.norm("Vålerenga"), "valerenga")
+        self.assertEqual(G.norm("Æbeltoft"), "aebeltoft")
+        self.assertEqual(G.norm("Łódź"), "lodz")
+        self.assertEqual(G.norm("Großaspach"), "grossaspach")
+
+    def test_superliga_pair_matches(self):
+        import groupings as G
+        self.assertTrue(G.af_same("Brondby", "Brøndby IF"))
+        self.assertTrue(G.af_same("Odense", "Odense Boldklub"))
+        self.assertTrue(G.af_same("Bodo/Glimt", "FK Bodø/Glimt"))
+        # still two clubs apart
+        self.assertFalse(G.same("Brondby", "Odense"))
+        self.assertFalse(G.same("Lyngby", "Brøndby IF"))

@@ -233,8 +233,16 @@ PUBLISHED = "https://sportsalmanac.bet/groupings.json"
 LOG_KEEP = 12           # replacement notes kept per day
 UA ={"User-Agent": "Mozilla/5.0 (footyalmanac groupings)"}
 
+# 3 Dec 2026: letters NFKD leaves whole, so the ASCII step dropped them
+# ("Brøndby" became "brndby" and missed API-Football's "Brondby"). Folded
+# first, as sources._base already does for the build's own matching.
+_NFKD_KEEPS = str.maketrans({"ø": "o", "Ø": "O", "æ": "ae", "Æ": "Ae", "œ": "oe", "Œ": "Oe",
+                             "ß": "ss", "ł": "l", "Ł": "L", "đ": "d", "Đ": "D", "ð": "d",
+                             "Ð": "D", "þ": "th", "Þ": "Th", "ı": "i", "ħ": "h"})
+
+
 def norm(s):
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = unicodedata.normalize("NFKD", (s or "").translate(_NFKD_KEEPS)).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9 ]", " ", s)
     s = re.sub(r"\b(fc|afc|cf|sc|ac|fk|sk|club|the|de|cd|ud|sd)\b", " ", s)
     return re.sub(r"\s+", " ", s).strip()
