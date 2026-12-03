@@ -1,4 +1,58 @@
 {
+ "Bath Rugby v Bristol Rugby|Bath Rugby": {
+  "at": "2026-12-03T13:59:39Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Bath's Santi Carreras is set for an extended spell out, Ciaran Donoghue starts at 15 and Sam Underhill is back on the bench; Bristol have changed their outside centre, and both sides have international players returning.",
+  "numbers": "Bath are 5th with 16 points from 5 games (3W 2L, PF 162, PA 173, PD -11) and Bristol are 6th with 15 points (3W 2L, PF 118, PA 109, PD +9), per RugbyPass; I couldn't confirm a reliable last-five sequence for either side, though Bath lost 23-5 at Gloucester and beat Sale 36-28 per All.Rugby. Bath have won 5 of their last 6 home Premiership games and 3 of their last 4 home games against Bristol, Bri",
+  "reads": 1,
+  "reason": "Both sides are level in the table (Bath 5th on 16 points, Bristol 6th on 15) and Bath's points difference is negative, but the bet365 team news and bets.co.za preview show no key Bath absence and Bath's home record is strong.",
+  "sources": [
+   {
+    "title": "Bath v Bristol Bears team news: International stars set for Prem return (bet365)",
+    "url": "https://news.bet365.com/en-gb/article/bath-v-bristol-bears-prem-rugby-team-news/2026120311583310011"
+   },
+   {
+    "title": "Prem rugby team news (round six) \u2014 urgent.news",
+    "url": "https://urgent.news/2026/12/03/prem-rugby-team-news-round-six"
+   },
+   {
+    "title": "Bath vs Bristol Predictions (bets.co.za)",
+    "url": "https://www.bets.co.za/rugby/premiership-rugby/bath-vs-bristol-predictions-20261202-0003/"
+   },
+   {
+    "title": "Gallagher Premiership Rugby Table 2026 (RugbyPass)",
+    "url": "https://www.rugbypass.com/premiership/standings/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Edinburgh v Dragons|Edinburgh": {
+  "at": "2026-12-03T13:59:39Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Edinburgh are boosted by Scotland returnees, and Dragons have a new signing; I could not find a confirmed line-up or injury list for either side.",
+  "numbers": "URC 2026-27 after 5 games: Edinburgh are 5th on 19 points (4W 1L, PF 123, PA 95, +28). Dragons are 8th on 14 points (2W 1D 2L, PF 137, PA 128, +9). Last five (all.rugby, order not confirmed): Edinburgh won 4 and lost 1, including a 31-12 loss at Benetton and a 17-13 win over the Stormers; Dragons won 2, drew 1 and lost 2, most recently beating Zebre 35-14. Edinburgh won the last two meetings in Ma",
+  "reads": 1,
+  "reason": "I found no concrete reason to go against Edinburgh, but the 92% model figure looks high next to the 1.23 price (about 81% implied), since the table gap is small: Edinburgh have 19 points to Dragons' 14, per the Edinburgh Rugby preview (https://edinburghrugby.org/news-and-features/edinburgh-return-to",
+  "sources": [
+   {
+    "title": "Edinburgh return to URC action against Dragons - Edinburgh Rugby",
+    "url": "https://edinburghrugby.org/news-and-features/edinburgh-return-to-urc-action-against-dragons/"
+   },
+   {
+    "title": "URC League Table 2026/27 - URC Match Centre",
+    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+   },
+   {
+    "title": "URC Table 2026 / 2027 - All.Rugby",
+    "url": "https://all.rugby/tournament/urc/table"
+   },
+   {
+    "title": "Edinburgh's options bolstered by Scotland returnees and a new signing for Dragons visit (via The Offside Line)",
+    "url": "https://theoffsideline.com/james-grayson-rewarded-for-bright-start-to-season-with-edinburgh-contract-extension"
+   }
+  ],
+  "verdict": "caution"
+ },
  "FK Pardubice v Slavia Praha|Slavia Praha": {
   "at": "2026-12-03T12:54:12Z",
   "model": "claude-sonnet-5-5",
@@ -22,6 +76,33 @@
    {
     "title": "Slavia Prague - fixtures, team info and top players (FotMob)",
     "url": "https://www.fotmob.com/teams/7787/overview/slavia-prague"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Ospreys v Leinster|Leinster": {
+  "at": "2026-12-03T13:59:39Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Leinster hooker Dan Sheehan is suspended for this game, Jamie Osborne (12 weeks) and Jordan Larmour (4 weeks) are out, and Doris, Conan, Snyman and others have no return dates. Ringrose and Byrne are back in training but not confirmed, and Ospreys fly-half Dan Edwards is out for a few months; no con",
+  "numbers": "After 5 rounds, Leinster are 6th with 18 pts (W3 L2, PF 149, PA 81, +68) and Ospreys are 9th with 11 pts (W2 L3, PF 112, PA 147, -35). Leinster's form string is D D V V V, with their latest three wins being 24-18 v Munster, 29-5 v Cardiff and 50-5 at Connacht. Ospreys' string is D D V V D, including a 0-26 home loss to Cardiff. Leinster won 68-14 at the last meeting on 16 May 2026 and have won all",
+  "reads": 1,
+  "reason": "Leinster are without several first-choice players, but Ospreys are also missing fly-half Dan Edwards and Leinster have won 9 of the last 10 meetings, so nothing clearly cuts the 76% (Irish Examiner on the Sheehan ban; Leinster Rugby injury update).",
+  "sources": [
+   {
+    "title": "Ringrose and Byrne back in training as Cullen issues injury update",
+    "url": "https://www.leinsterrugby.ie/news/ringrose-and-byrne-back-training-cullen-issues-injury-update"
+   },
+   {
+    "title": "Dan Sheehan handed two-match ban after 'croc roll' against South Africa",
+    "url": "https://www.irishexaminer.com/sport/rugby/arid-41942010.html"
+   },
+   {
+    "title": "Ospreys vs Leinster Predictions",
+    "url": "https://www.bets.co.za/rugby/pro14/ospreys-vs-leinster-predictions-20261202-0004/"
+   },
+   {
+    "title": "URC League Table 2026/27 - URC Match Centre",
+    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
    }
   ],
   "verdict": "caution"
