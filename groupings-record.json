@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T20:25:10Z",
+ "graded": "2026-12-03T20:54:39Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -7,7 +7,7 @@
   "z": -1.41,
   "lost": 121,
   "pending": 1,
-  "legs": 654,
+  "legs": 656,
   "legsWon": 478,
   "returned": 145.42,
   "staked": 173,
@@ -45,21 +45,21 @@
    "tripwire": false
   },
   "tennis": {
-   "legs": 42,
+   "legs": 43,
    "landed": 23,
-   "expected": 29.9,
-   "rate": 0.5476,
-   "quoted": 0.7118,
-   "z": -2.38,
+   "expected": 30.73,
+   "rate": 0.5349,
+   "quoted": 0.7145,
+   "z": -2.64,
    "tripwire": false,
    "floor": 0.75,
    "atFloor": {
-    "legs": 16,
+    "legs": 17,
     "landed": 11,
-    "expected": 12.68,
-    "rate": 0.6875,
-    "quoted": 0.7928,
-    "z": -1.04,
+    "expected": 13.51,
+    "rate": 0.6471,
+    "quoted": 0.795,
+    "z": -1.51,
     "tripwire": false
    },
    "tripwireAll": false
@@ -81,7 +81,7 @@
   "z": -1.7,
   "lost": 10,
   "pending": 0,
-  "legs": 35,
+  "legs": 36,
   "legsWon": 22,
   "returned": 5.03,
   "staked": 12,
@@ -120,21 +120,21 @@
    "tripwire": false
   },
   "tennis": {
-   "legs": 1,
+   "legs": 2,
    "landed": 0,
-   "expected": 0.79,
+   "expected": 1.62,
    "rate": 0.0,
-   "quoted": 0.7866,
-   "z": -1.92,
+   "quoted": 0.8081,
+   "z": -2.91,
    "tripwire": false,
    "floor": 0.75,
    "atFloor": {
-    "legs": 1,
+    "legs": 2,
     "landed": 0,
-    "expected": 0.79,
+    "expected": 1.62,
     "rate": 0.0,
-    "quoted": 0.7866,
-    "z": -1.92,
+    "quoted": 0.8081,
+    "z": -2.91,
     "tripwire": false
    },
    "tripwireAll": false
@@ -224,10 +224,10 @@
    "quoted": 0.9156
   },
   "unchecked": {
-   "n": 51,
+   "n": 52,
    "won": 43,
-   "rate": 0.8431,
-   "quoted": 0.8406
+   "rate": 0.8269,
+   "quoted": 0.8404
   },
   "bySport": {
    "football": {
@@ -340,10 +340,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 5,
+     "n": 6,
      "won": 4,
-     "rate": 0.8,
-     "quoted": 0.8472
+     "rate": 0.6667,
+     "quoted": 0.8442
     }
    }
   },
@@ -829,7 +829,7 @@
    "z": -1.55,
    "lost": 36,
    "pending": 0,
-   "legs": 148,
+   "legs": 149,
    "legsWon": 101,
    "returned": 32.78,
    "staked": 50,
@@ -1146,7 +1146,7 @@
   "z": -1.11,
   "lost": 40,
   "pending": 0,
-  "legs": 167,
+  "legs": 168,
   "legsWon": 110,
   "returned": 43.64,
   "staked": 56,
@@ -1298,7 +1298,7 @@
   "z": 0.24,
   "lost": 2,
   "pending": 0,
-  "legs": 15,
+  "legs": 16,
   "legsWon": 13,
   "returned": 4.52,
   "staked": 4,
@@ -1524,7 +1524,7 @@
    "z": -1.7,
    "lost": 10,
    "pending": 0,
-   "legs": 35,
+   "legs": 36,
    "legsWon": 22,
    "returned": 5.03,
    "staked": 12,
@@ -1551,7 +1551,7 @@
    "z": -0.96,
    "lost": 28,
    "pending": 0,
-   "legs": 118,
+   "legs": 119,
    "legsWon": 81,
    "returned": 31.42,
    "staked": 40,
@@ -1914,8 +1914,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 2,
-     "legsLost": 1,
-     "legsPending": 1,
+     "legsLost": 2,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Neftchi",
@@ -1951,8 +1951,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8296,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "Laura Pigossi (BRA) bt (1) Tatjana Maria (GER) 6-4 6-2",
        "opp": 4.0,
        "rule12Fault": null,
        "r12": false
@@ -2020,8 +2020,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 1,
-     "legsLost": 1,
-     "legsPending": 1,
+     "legsLost": 2,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Tatjana Maria",
@@ -2037,8 +2037,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8296,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "Laura Pigossi (BRA) bt (1) Tatjana Maria (GER) 6-4 6-2",
        "opp": 3.76,
        "rule12Fault": null,
        "r12": false
