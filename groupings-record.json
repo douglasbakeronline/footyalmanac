@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T12:55:38Z",
+ "graded": "2026-12-03T13:21:38Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -224,10 +224,10 @@
    "quoted": 0.9156
   },
   "unchecked": {
-   "n": 50,
-   "won": 42,
-   "rate": 0.84,
-   "quoted": 0.839
+   "n": 51,
+   "won": 43,
+   "rate": 0.8431,
+   "quoted": 0.8406
   },
   "bySport": {
    "football": {
@@ -246,10 +246,10 @@
      "quoted": 0.8434
     },
     "unchecked": {
-     "n": 30,
-     "won": 23,
-     "rate": 0.7667,
-     "quoted": 0.8007
+     "n": 31,
+     "won": 24,
+     "rate": 0.7742,
+     "quoted": 0.8046
     }
    },
    "nba": {
@@ -746,7 +746,7 @@
    "rugby|edinburgh|dragons|2026-12-04": 0,
    "ncaab|radford highlanders|virginia lynchburg dragons|2026-12-04": -1,
    "ncaab|vcu rams|coppin state eagles|2026-12-04": 1.0,
-   "ncaab|utah tech trailblazers|weber state wildcats|2026-12-04": 1.4,
+   "ncaab|utah tech trailblazers|weber state wildcats|2026-12-04": 0,
    "ncaab|uc irvine anteaters|uc riverside highlanders|2026-12-04": 0,
    "ncaab|cal state fullerton titans|sacramento state hornets|2026-12-04": 0,
    "rugby|stade toulousain|racing 92|2026-12-05": -1,
