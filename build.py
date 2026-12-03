@@ -1315,6 +1315,94 @@ def unboarded(rows, af, start):
     return out
 
 
+def _utc_at(d, t):
+    return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
+
+
+def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90):
+    """Move an unplayed row to the kick-off API-Football lists only when ESPN
+    lists the same pair at the same kick-off (3 Dec 2026, sources.AF_CONFIRM:
+    TV picks moved Ligue 1, Primeira Liga and Scottish games a day or two off
+    openfootball's dates, so the board showed them on the wrong day and never
+    priced them). API-Football alone has been wrong on times and once on a
+    date, so two sources must agree (claude/confirmed-moves-2026-12-03.md).
+
+    rows: one league's rows (primary spelling), changed in place. af: its
+    API-Football rows (UTC). espn_for(dates): ESPN's rows (UTC) around those
+    dates, called only when there is a disagreement to check. A row is a
+    candidate when it is unplayed, dated from `close` days before `start` to
+    `end`, the only unplayed row of its ordered pair within `close` days, and
+    API-Football lists that pair exactly once within `close` days, with a
+    time, dated from `start`, `gap`+ minutes from the row's kick-off (or on
+    another day, for a row with no time). It moves when ESPN lists the pair
+    once within a day of that listing, `slack` minutes or less from it. All or
+    nothing on names for each source (Rule 6).
+
+    Returns (moved, unmatched names, refused lines)."""
+    first = start.isoformat()
+    lo = (start - timedelta(days=close)).isoformat()
+    last = end.isoformat()
+    todo = [r for r in rows if r.get("hg") is None and lo <= r["date"] <= last]
+    if not todo or not af:
+        return 0, [], []
+    mapping, bad = _map_names(rows, af)
+    if bad:
+        return 0, bad, []
+    by_pair = defaultdict(list)
+    for x in af:
+        by_pair[(mapping[x["home"]], mapping[x["away"]])].append(x)
+    open_rows = defaultdict(list)
+    for r in rows:
+        if r.get("hg") is None:
+            open_rows[(r["home"], r["away"])].append(date.fromisoformat(r["date"]))
+    cands = []
+    for r in todo:
+        pair = (r["home"], r["away"])
+        d = date.fromisoformat(r["date"])
+        if sum(1 for o in open_rows[pair] if abs((o - d).days) <= close) != 1:
+            continue
+        near = [x for x in by_pair.get(pair, [])
+                if abs((date.fromisoformat(x["date"]) - d).days) <= close]
+        if len(near) != 1 or not near[0].get("time") or near[0]["date"] < first:
+            continue
+        x = near[0]
+        at = _utc_at(x["date"], x["time"])
+        was = S.kickoff_utc(r, iso)
+        if was:
+            if abs((at - datetime.strptime(was, "%Y-%m-%dT%H:%M:00Z")).total_seconds()) < gap * 60:
+                continue
+        elif x["date"] == r["date"]:
+            continue
+        cands.append((r, x, at, was))
+    if not cands:
+        return 0, [], []
+    espn = espn_for(sorted({x["date"] for _, x, _, _ in cands})) or []
+    emap, ebad = _map_names(rows, espn) if espn else ({}, [])
+    if ebad:
+        return 0, ebad, []
+    e_pair = defaultdict(list)
+    for y in espn:
+        e_pair[(emap[y["home"]], emap[y["away"]])].append(y)
+    moved, refused = 0, []
+    for r, x, at, was in cands:
+        pair = (r["home"], r["away"])
+        es = [y for y in e_pair.get(pair, []) if y.get("time")
+              and abs((date.fromisoformat(y["date"]) - date.fromisoformat(x["date"])).days) <= 1]
+        e_at = _utc_at(es[0]["date"], es[0]["time"]) if len(es) == 1 else None
+        board = (was[:16].replace("T", " ") if was else r["date"])
+        if e_at is None or abs((e_at - at).total_seconds()) > slack * 60:
+            refused.append(f"{pair[0]} v {pair[1]} board {board}, API-Football "
+                           f"{x['date']} {x['time'][:5]}, ESPN "
+                           + (e_at.strftime("%Y-%m-%d %H:%M") if e_at else
+                              ("listed twice" if es else "not listed")))
+            continue
+        r["movedFrom"] = board
+        r["date"], r["time"], r["utc"] = x["date"], x["time"][:5], True
+        r["timeFrom"], r["confirmedBy"] = "apifootball", "espn"
+        moved += 1
+    return moved, [], refused
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=4, help="days of fixtures to include")
@@ -1550,6 +1638,38 @@ def main():
                 if missed:
                     print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
                           + "; ".join(missed[:8]), file=sys.stderr)
+
+        # 3 Dec 2026: games the leagues' TV picks moved a day or two, where the
+        # board's source still has the first date and time, move when
+        # API-Football and ESPN agree on the new kick-off (sources.AF_CONFIRM).
+        for c in sorted(S.AF_CONFIRM):
+            if c not in fixtures or c in S.AF_UNTIMED or c in S.AF_RETIME:
+                continue
+            rows_af = S.af_untimed_rows(c, start - timedelta(days=1), end + timedelta(days=3))
+            tried = []
+
+            def espn_for(days, c=c, tried=tried):
+                lo, hi = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
+                got, _ = S.fetch_espn(c, lo - timedelta(days=1), hi, log=tried, clip=False)
+                return got
+
+            try:
+                n, bad, refused = confirm_moves(fixtures[c], rows_af, espn_for, start, end,
+                                                E.LEAGUES[c].get("iso"))
+            except Exception as e:      # a check, never a reason to lose the build
+                print(f"::warning::{c}: moved kick-offs not checked: {type(e).__name__} {e}",
+                      file=sys.stderr)
+                continue
+            if bad:
+                print(f"::warning::{c}: moved kick-offs not checked, club names unmatched: "
+                      + "; ".join(bad[:8]), file=sys.stderr)
+                continue
+            if n or refused:
+                print(f"    confirmed {c}: {n} fixture(s) moved where API-Football and ESPN agree"
+                      + (f"; not moved: {'; '.join(refused[:6])}" if refused else ""),
+                      file=sys.stderr)
+            for line in tried:
+                print(f"    espn {line}", file=sys.stderr)
 
     stale, stale_watch = stale_leagues(fixtures, start)
     if stale:

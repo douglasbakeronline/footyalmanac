@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-confirmed-moves: games the TV picks moved show on their real day (tag pending)
+
+**For a reader:** a league game moved a day or two after the fixture list was written (this weekend: Toulouse v Paris Saint-Germain on Friday, Marseille v Nice on Sunday, Nacional v Benfica, Santa Clara v Porto and Sporting v Marítimo, Hibernian v Rangers) now shows on the day it is played, with its kick-off and price, once two independent sources agree on the new time. Until now these sat on the old day, unpriced, so never on the Card.
+
+**What changed:** `build.confirm_moves` for the openfootball leagues ESPN carries (`sources.AF_CONFIRM`: Ligue 1 and 2, Serie B, the Primeira Liga, the Scottish Premiership, Greece, the Eredivisie, both Bundesligas, the Segunda, Austria): a row moves to API-Football's kick-off only when ESPN lists the same pair at the same kick-off (15 minutes). ESPN is asked only for the days a disagreement names. Disagreements ESPN does not back are named in the build log and left alone. "Rennes" joins `sources.ALIASES`.
+
+**Evidence:** the 3 Dec 00:50 UTC build's "football moved:" line (11 legs) and two `unboarded` warnings; API-Football alone was wrong on two times (25 Nov) and one date (Recoleta v Luqueño, 29 Nov listed, 2 Dec played), so it is not trusted alone. Note: `claude/confirmed-moves-2026-12-03.md`.
+
+**Checked:** six new tests (`tests/test_confirm_moves.py`); full suite OK; `nametest.py` all clear; fast build ran. Neither API-Football nor ESPN is reachable from the sandbox, so the first CI build is the live read ("confirmed fr.1: ...").
+
+**Files:** `build.py`, `sources.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`, `CLAUDE.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record. ESPN-sourced boards (Eerste Divisie, Liga MX) are left out.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-brought-forward: games brought forward from a later round reach the board (tag pending)
 
 **For a reader:** a league game played weeks before its round's date (Real Sociedad v Real Madrid and Barcelona v Atlético, La Liga Matchday 23, played 2 Dec, dated 7 Feb 2027) now shows on the board on its real day, with its pick and price, and its result reaches the table and the ratings the next morning.
