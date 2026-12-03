@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T18:08:00Z",
+ "graded": "2026-12-03T18:41:32Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -21,7 +21,7 @@
   "clv": {
    "n": 224,
    "shortened": 84,
-   "drifted": 88,
+   "drifted": 89,
    "mean": -0.0017
   }
  },
@@ -1337,8 +1337,8 @@
   "clv": {
    "n": 41,
    "shortened": 17,
-   "drifted": 15,
-   "mean": 0.0002
+   "drifted": 16,
+   "mean": -0.0
   }
  },
  "cardListLong": {
@@ -1727,7 +1727,7 @@
        "when": "2026-12-04T00:30Z",
        "odds": 1.21,
        "best": 1.21,
-       "lastOdds": 1.21,
+       "lastOdds": 1.22,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
