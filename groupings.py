@@ -629,6 +629,46 @@ def card_unpriced_near(L, now, hours=None):
     return n
 
 
+def card_reach_other(l):
+    """True when a leg of a sport other than football could reach the Card
+    once priced (3 Dec 2026): a sport the Card takes (not CARD_SPORTS_OFF),
+    the model at that sport's floor (CARD_SPORT_MIN, else CARD_FAIR_MIN). A
+    price test only, as card_reach is for football; model_fault decides."""
+    s = l.get("sport")
+    if not s or s == "football" or s in CARD_SPORTS_OFF: return False
+    return (l.get("pModel") or 0) >= CARD_SPORT_MIN.get(s, CARD_FAIR_MIN)
+
+
+def card_unpriced_other(L, now, keep=None, hours=None):
+    """The other sports' Card-reachable legs no source priced, after every
+    source (3 Dec 2026): tennis and rugby went to estimates on a third of
+    their 75%+ / 60%+ legs from 19 Nov to 3 Dec (Top 14, URC and Premiership
+    weekends among them) and the build log said nothing, as "football Card
+    unpriced" counts football alone. Started legs are left out. Each named
+    leg says whether The Odds API's UK slate was read for it (`uk`: listed
+    nowhere there) or never asked (no key mapped, or the day's cap spent)."""
+    keep = NOFIXTURE_KEEP if keep is None else keep
+    hours = CARD_UNPRICED_NEAR_H if hours is None else hours
+    out = []
+    for l in L:
+        if l.get("odds") or not card_reach_other(l): continue
+        h = _hours_to(l, now)
+        if h is not None and h < 0: continue
+        out.append((l, h))
+    out.sort(key=lambda x: (x[0].get("when") or x[0].get("date") or "9", -(x[0].get("pModel") or 0)))
+    by = Counter(l["sport"] for l, _ in out)
+    named = []
+    for l, h in out[:keep]:
+        names = l.get("players") or [l.get("home"), l.get("away")]
+        m = {"sport": l["sport"], "comp": l.get("comp") or l.get("tournament") or "?",
+             "event": " v ".join(str(n) for n in names if n), "pModel": round(l.get("pModel") or 0, 3),
+             "uk": bool(l.get("ukChecked"))}
+        if h is not None: m["hours"] = round(h, 1)
+        named.append(m)
+    return {"cardUnpriced": len(out), "near": sum(1 for _, h in out if h is not None and h <= hours),
+            "bySport": dict(sorted(by.items())), "legs": named}
+
+
 def price_football(L, dates, report):
     """API-Football prices for the football legs.
 
@@ -1465,6 +1505,19 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
             matched += 1; break
     report["pinnwire"] = {"calls": calls, "events": len(events), "legs": len(want), "matched": matched}
 
+def price_source_line(name, r):
+    """One price source's part of the build log's "prices:" line (11 Nov
+    2026), or None when the source reported nothing."""
+    # 3 Dec 2026: ESPN reports per sport ({"nba": {"matched", "legs"}}), so
+    # the line had printed "espn: " with nothing after it on every build
+    if isinstance(r, dict) and r and all(isinstance(v, dict) and "legs" in v for v in r.values()):
+        return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
+    if isinstance(r, dict):
+        bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
+        return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
+    return f"{name}: {r}" if r else None
+
+
 def price(L, dates):
     report = {}
     price_football(L, dates, report)
@@ -1500,6 +1553,9 @@ def price(L, dates):
         report["football"]["cardUnpriced"] = n
         report["football"]["cardUnpricedNear"] = card_unpriced_near(L, now)
         if named: report["football"]["cardUnpricedLegs"] = named
+    # 3 Dec 2026: the same count for tennis, rugby and the NBA ("Card
+    # unpriced, other sports:"), before the estimates below fill the gaps
+    report["otherCardUnpriced"] = card_unpriced_other(L, datetime.now(timezone.utc))
     for l in L:
         if not l.get("odds"):
             # 22 Oct 2026: with a typical bookmaker margin (MARGIN), so a group
@@ -4219,14 +4275,24 @@ def main():
           f"{report['priced']} of {report['legs']} legs priced", file=sys.stderr)
     # 11 Nov 2026: what each price source did this build, so the log answers
     # "is Betfair / SportsGameOdds working?" without the published JSON
-    def _src(name):
-        r = report.get(name)
-        if isinstance(r, dict):
-            bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
-            return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
-        return f"{name}: {r}" if r else None
+    def _src(name): return price_source_line(name, report.get(name))
     srcs = [x for x in (_src(n) for n in ("football", "espn", "espn_soccer", "apiSports", "pinnwire", "oddsApi", "sgo", "betfair", "matchbook", "oddsApiFootball", "oddsApiList")) if x]
     print("  prices: " + " | ".join(srcs), file=sys.stderr)
+    # 3 Dec 2026: what The Odds API left unread for the tennis and rugby legs
+    # (no key for the tournament, or the day's cap spent), so an estimate on
+    # a Card-grade leg can be traced to its cause from the log
+    oa = report.get("oddsApi")
+    if isinstance(oa, dict) and (oa.get("skipped") or oa.get("noKey")):
+        print(f"  Odds API unread: capped {', '.join(oa.get('skipped') or []) or 'none'}; "
+              f"no key {', '.join(oa.get('noKey') or []) or 'none'}"[:1500], file=sys.stderr)
+    ou = report.get("otherCardUnpriced")
+    if isinstance(ou, dict):
+        print(f"  Card unpriced, other sports: {ou['cardUnpriced']}"
+              + (" (" + ", ".join(f"{k} {v}" for k, v in ou["bySport"].items()) + ")" if ou["bySport"] else "")
+              + f", {ou['near']} within {CARD_UNPRICED_NEAR_H}h of the start" + (": " + "; ".join(
+            f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (f", {m['hours']:.0f}h out" if m.get("hours") is not None else "")
+            + (", UK slate read" if m["uk"] else ", not asked of The Odds API") + ")"
+            for m in ou["legs"])[:1500] if ou["legs"] else ""), file=sys.stderr)
     # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
     # here maps to, and those the country fallback tried (_country_keys)
     oaf = report.get("oddsApiFootball")
