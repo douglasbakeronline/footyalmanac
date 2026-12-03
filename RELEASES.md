@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-championship-late: Championship late-season flattening tested, held (tag pending)
+
+**What changed:** nothing a reader sees. A new advisory tool and a dated note on the one en.2 idea not yet tried: extra flattening of the calibration curve in the last fifth of the season.
+**Evidence:** last fifth of the season is worse than the middle in all three completed seasons (ll 1.103, 1.061, 1.071 v about 1.03). Extra temperature when the more-played side has 36+ games is ahead on all three completed seasons at every setting (best fit setting N 36 k 0.4: -0.0014 on 2025-26, p(worse) 0.24; -0.0014, p 0.27 on 2024-25; -0.0024, p 0.12 on 2023-24). Held: the confirm season has 95 fixtures and no late games, so Rule 3's 250-fixture confirmation cannot be met yet. Pre-registered re-run for late April 2027.
+**Files:** `tools/championship_late_temper.py`, `claude/championship-late-temper-2026-12-03.md`.
+**Not changed:** every model number, calibration, the Daily List.
+**Roll back:** `git revert` the merge; nothing else depends on it.
+
 ## 2026-12-04-confirm-names: Austrian and LaLiga 2 moved games checked again (tag pending)
 
 **For a reader:** Austrian Bundesliga and LaLiga 2 games the TV picks moved a day or two can now move to their real day on the board, so they are priced and can reach the Card, as Ligue 1's did from 3 Dec.
