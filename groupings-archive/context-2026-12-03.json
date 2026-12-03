@@ -1,0 +1,29 @@
+{
+ "Miami Heat v Washington Wizards|Miami Heat": {
+  "at": "2026-12-03T00:45:10Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Wizards are without Tristan Vukcevic (hip), Jamir Watkins (torn ACL), Justin Champagnie (foot) and Reece Beekman (shoulder), with Felix Okpara listed under suspension, while Miami lists no injuries and Giannis is available after leg tightness.",
+  "numbers": "Heat 13-7, 2nd in the East, on a three-game win streak, and 4-1 in their last five (W Thunder, L @76ers, W @Knicks, W @Cavaliers, W Hawks); Wizards 7-14, 12th in the East, on a three-game losing streak, and about 2-3 in their last five (W Bulls, W Magic, then losses to Celtics, Magic and Hornets, the last under interim coach Adam Caporn). I found no points-for/against totals for this season; last ",
+  "reads": 1,
+  "reason": "Giannis Antetokounmpo is cleared to play for Miami (NBC Sports/FantasyPros, Dec 2), no Heat players are on the injury report, and Washington is missing several players while on a three-game skid, so nothing argues against the 82% (price 1.21 implies about 83%).",
+  "sources": [
+   {
+    "title": "Wizards at Heat Thursday, December 3 - Hoops Nightly",
+    "url": "https://hoopsnightly.com/games/2026-12-03-was-at-mia"
+   },
+   {
+    "title": "Giannis Antetokounmpo (leg) available Thursday - NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday"
+   },
+   {
+    "title": "Washington Wizards vs Miami Heat Prediction & Odds - Bang the Book",
+    "url": "https://bangthebook.com/washington-wizards-vs-miami-heat-prediction-2026-12-03/"
+   },
+   {
+    "title": "How To Watch Miami Heat Vs. Washington Wizards - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/watch-miami-heat-vs-washington-200040240.html"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
