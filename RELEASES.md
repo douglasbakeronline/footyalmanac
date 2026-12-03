@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-tennis-surface-6: ATP surface, sixth read, nothing to ship (tag pending)
+
+**What changed:** a note only.
+**Evidence:** ATP last 28 days 50 of 65 landed v 42.9 expected (z +1.9, over-delivering, so not a surface fault); every event since mid-October is hard court, so a map changes nothing in the window; Sackmann 2026 CSV 404, tennis-data.co.uk 403, ESPN has no surface. Earlier map test rejected (ATP +0.0031, p(worse) 0.95).
+**Files:** `claude/tennis-surface-sixth-check-2026-12-03.md`, `RELEASES.md`.
+**Not changed:** any model, the Daily List, tennis ratings.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-03-tennis-card-legs-6: Card tennis legs, sixth read, nothing to ship (tag pending)
 
 **What changed:** a note only.
