@@ -246,3 +246,37 @@ drop the stale `be.1` source line so it cannot return as phantom fixtures.
 **No grading bug found, no code changed.** The 18 Nov note's open policy question (first-set retirements) stands for Douglas.
 
 **Not changed:** any grader, model, record file.
+
+## Grading audit, 3 Dec 2026 (Susie, Results Auditor)
+
+**Outcome: report plus a regression test. No grading bug found, no code change.**
+
+Independent source: the sandbox cannot reach ESPN (HTTP 403), so no fresh outside
+check was possible. What was used instead:
+
+- `periods/sports-check.json` (API-Sports final scores, nightly): 27 US-sport and rugby
+  results agree, 0 disagree, 3 missed (not found, not wrong).
+- `periods/disagree.json`: 2 football rows (Mintack v Tonnerre, Sportivo Trinidense v
+  Deportivo Recoleta, 28 Nov). API-Football's fixture there is a different pair of
+  clubs (Manacor v Porreres, Deportivo Lara v Fundación Lara, name similarity 0.50-0.57),
+  so these are matcher false positives in `periods.py`, not grading errors. Neither is a
+  staked Card leg. Left as is: a name-similarity floor would be a change for its own note.
+- Whole-file consistency over every graded row (more than the 50 asked for): football
+  16,933 rows: `actual` matches `result` on all, `won == (pick == actual)` on all, no
+  scoreline over 15 goals, no duplicate league/date/pair, none published at or after
+  kick-off unless `legacy-unverified`. Sports 2,579 graded: winner and `ok` agree with
+  the score on all, no tied game graded, no pick published after the start, 27 void
+  (23 not played, 4 ties). Tennis 1,556 graded: the winner is one of the two players
+  and `ok` agrees on all, no walkover (`w/o` / `walkover` in the note) graded, 26 void,
+  57 retirements graded by design (the result stands).
+
+Handling read in the code: sports `NOT_PLAYED` statuses never make a game final and a
+game with no result 7 days on, once its feed is walked past that day, is void; ties are
+void; tennis walkovers and cancellations are void, a match the priced pair did not play
+is void (`played_by_both`), a retirement is graded. One thing to know: `history-tennis/`
+keeps no `statusName` (`_HIST_FIELDS`), so in practice a walkover is caught by its note,
+and an abandoned match with no winner simply stays pending. Neither produced a wrong
+grade in the current files.
+
+Added `tests/test_grading_unplayed.py` to pin these rules (every `NOT_PLAYED` status,
+`not_played`'s walked-history guard, walkover by note, retirement graded).
