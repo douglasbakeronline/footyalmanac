@@ -1,0 +1,29 @@
+{
+ "FK Pardubice v Slavia Praha|Slavia Praha": {
+  "at": "2026-12-03T12:54:12Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Slavia were missing nine players against Ban\u00edk, are without striker Chytil (injured) and Ouanda (injured), and Chor\u00fd is out of the squad, with Nowak suspended after his fourth yellow card, so they are short of forwards, and Trpi\u0161ovsk\u00fd does not expect the injured to return (fotbalportal.cz, centrum.c",
+  "numbers": "Slavia are 1st with 40 points from 16 games (12W 4D 0L, goals 41-10), and Pardubice are 11th with 18 points (5W 3D 8L, goals 20-22), per the 2026\u201327 Czech First League table updated to 29 Nov. I could not find a reliable last-five for either side; Slavia's latest league game was a 2-1 comeback win over Ban\u00edk on 29 Nov after going 1-0 up and then behind, and the previous meeting at Pardubice was a ",
+  "reads": 1,
+  "reason": "Slavia arrive with a heavy injury and suspension list and a Champions League trip to Bayern four days later, but they are unbeaten in the league and nine points clear, so I found no clear reason to push the win chance below 67% (fotbalportal.cz and centrum.cz previews).",
+  "sources": [
+   {
+    "title": "Slavia jede do Pardubic bez Nowaka. Kdo j\u00ed bude hr\u00e1t na hrotu?",
+    "url": "https://www.fotbalportal.cz/cesko/synot-liga/82199-slavia-jede-do-pardubic-bez-nowaka-kdo-na-hrotu/"
+   },
+   {
+    "title": "Slavii zachr\u00e1nil g\u00f3l z\u00e1dy. Do Pardubic ale pojede bez \u010dty\u0159 \u00fato\u010dn\u00edk\u016f",
+    "url": "https://www.centrum.cz/clanek/slavii-zachranil-gol-zady-do-pardubic-ale-pojede-bez-ctyr-utocniku-355392"
+   },
+   {
+    "title": "2026\u201327 Czech First League",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Czech_First_League"
+   },
+   {
+    "title": "Slavia Prague - fixtures, team info and top players (FotMob)",
+    "url": "https://www.fotmob.com/teams/7787/overview/slavia-prague"
+   }
+  ],
+  "verdict": "caution"
+ }
+}
