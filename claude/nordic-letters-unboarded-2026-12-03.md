@@ -56,3 +56,25 @@ pt.1 or sco.1 "no row on the board" warning for a game listed under
 be named: it sits past the window `confirm_moves` asks ESPN about.
 
 Not changed: any Card rule (`CARD_RULE` 14), the model, the record.
+
+## Evening: listings past the window (3 Dec 2026, 21:17 session)
+
+First CI read, the 16:05 UTC build: `confirm_moves` moved fr.1 4 (the
+Troyes alias works), de.1 3, gr.1 2, pt.1 5, sco.1 2; "football Card
+unpriced: 0"; no "football moved:" line. But `unboarded` named whole
+rounds of de.2, fr.2 and it.2 dated 11 and 12 Dec as "no row", and the
+pt.1 Académico de Viseu v Arouca line above.
+
+Cause: API-Football is read from `start - 1` to `end + 3` (fill_untimed
+wants the margin), while `end` is the board's last day (9 Dec on a 7-day
+build). The second divisions are filled from ESPN for the window only, so
+every listing after `end` has no row by design. The warnings were true of
+nothing and buried any real one.
+
+Fix: `unboarded(rows, af, start, end)` leaves out listings after `end`;
+both call sites pass it. A game moved across `end` still shows when its
+new date enters the window. `tests/test_untimed.py`
+`test_listing_after_the_window_says_nothing` failed before the fix.
+
+What the next build should print: no de.2, fr.2 or it.2 "no row"
+warnings unless a game in the window is really missing.
