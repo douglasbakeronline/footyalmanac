@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-03",
+ "published": "2026-12-03T09:27:17Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.31,
+   "p": 0.4826,
+   "pFair": 0.3608,
+   "implied": 0.4328,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Pakhtakor v Sogdiana",
+     "home": "Pakhtakor",
+     "away": "Sogdiana",
+     "side": "h",
+     "pick": "Pakhtakor",
+     "code": "af.369",
+     "comp": "Super League",
+     "country": "Uzbekistan",
+     "when": "2026-12-03T09:00:00Z",
+     "date": "2026-12-03",
+     "pModel": 0.7079,
+     "p": 0.7079,
+     "fx": {
+      "u21Side": false,
+      "league": "af.369",
+      "leagueName": "Super League",
+      "short": "SUP",
+      "country": "Uzbekistan",
+      "iso": "uzb",
+      "tier": 2,
+      "order": 621,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-03",
+      "time": "09:00",
+      "kickoff": "2026-12-03T09:00:00Z",
+      "home": {
+       "name": "Pakhtakor",
+       "att": 1.34,
+       "def": 0.772,
+       "played": 29,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LWWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 30,
+        "W": 18,
+        "D": 6,
+        "L": 6,
+        "GF": 59,
+        "GA": 23,
+        "GD": 36,
+        "Pts": 60,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 29,
+        "W": 18,
+        "D": 8,
+        "L": 3,
+        "GF": 51,
+        "GA": 29,
+        "GD": 22,
+        "Pts": 62,
+        "PPG": 2.138
+       }
+      },
+      "away": {
+       "name": "Sogdiana",
+       "att": 1.175,
+       "def": 1.309,
+       "played": 29,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "LDLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 30,
+        "W": 10,
+        "D": 7,
+        "L": 13,
+        "GF": 37,
+        "GA": 37,
+        "GD": 0,
+        "Pts": 37,
+        "PPG": 1.233
+       },
+       "now": {
+        "P": 29,
+        "W": 10,
+        "D": 6,
+        "L": 13,
+        "GF": 47,
+        "GA": 54,
+        "GD": -7,
+        "Pts": 36,
+        "PPG": 1.241
+       }
+      },
+      "p": {
+       "h": 0.7079,
+       "d": 0.1724,
+       "a": 0.1198
+      },
+      "xg": [
+       2.61,
+       0.98
+      ],
+      "btts": 0.5565,
+      "over25": 0.5899,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7079,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.5853,
+        0.2269,
+        0.1878
+       ],
+       "best": [
+        1.57,
+        4.1,
+        5.0
+       ],
+       "avg": [
+        1.54,
+        3.97,
+        4.8
+       ],
+       "ev": [
+        0.1114,
+        -0.2932,
+        -0.401
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 5,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1724,
+     "multOnly": false,
+     "odds": 1.54,
+     "best": 1.57,
+     "books": 9,
+     "opp": 4.8,
+     "draw": 3.97,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.57,
+      "Betfair": 1.55,
+      "BetVictor": 1.53
+     },
+     "margin": 1.1101,
+     "pricedAt": "2026-12-03T05:03:12Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6494,
+     "pTested": 0.7079,
+     "fair": 0.585,
+     "edge": -0.0991,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.54
+    },
+    {
+     "sport": "nba",
+     "event": "Miami Heat v Washington Wizards",
+     "home": "Miami Heat",
+     "away": "Washington Wizards",
+     "pick": "Miami Heat",
+     "comp": "NBA",
+     "when": "2026-12-04T00:30Z",
+     "date": "2026-12-04",
+     "id": "401910086",
+     "pModel": 0.8212,
+     "p": 0.8212,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910086",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-04T00:30Z",
+      "home": "Miami Heat",
+      "away": "Washington Wizards",
+      "neutral": false,
+      "pHome": 0.8212,
+      "pick": "Miami Heat",
+      "confidence": 0.8212,
+      "tier": "Strong",
+      "eloH": 1586,
+      "eloA": 1355,
+      "gamesH": 280,
+      "gamesA": 267,
+      "hfa": 25,
+      "eloDiff": 255.4,
+      "line": {
+       "spread": -10.5,
+       "total": 231.5,
+       "mlH": -478.0,
+       "mlA": 368.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "105-100",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "124-119",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "108-105",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "104-111",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-11-25"
+       },
+       {
+        "r": "W",
+        "score": "123-113",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-11-22"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "103-115",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "91-116",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "116-131",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "r": "W",
+        "score": "116-96",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-23"
+       },
+       {
+        "r": "W",
+        "score": "98-94",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-21"
+       }
+      ],
+      "recordH": {
+       "w": 13,
+       "l": 7,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 14,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-04-10",
+        "home": "Washington Wizards",
+        "away": "Miami Heat",
+        "score": "117-140"
+       },
+       {
+        "date": "2026-04-04",
+        "home": "Miami Heat",
+        "away": "Washington Wizards",
+        "score": "152-136"
+       },
+       {
+        "date": "2026-03-10",
+        "home": "Miami Heat",
+        "away": "Washington Wizards",
+        "score": "150-129"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.21,
+     "margin": 1.0401,
+     "opp": 4.68,
+     "src": "ESPN, DraftKings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Paddy Power": 1.2,
+      "888sport": 1.2,
+      "William Hill": 1.2,
+      "BetVictor": 1.18,
+      "Sky Bet": 1.2,
+      "Coral": 1.18,
+      "Ladbrokes": 1.18,
+      "Betfair": 1.25,
+      "Betway": 1.2
+     },
+     "pricedAt": "2026-12-03T05:05:00Z",
+     "implied": 0.8264,
+     "pTested": 0.8212,
+     "fair": 0.7945,
+     "edge": -0.0387,
+     "context": {
+      "at": "2026-12-03T00:45:10Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Wizards are without Tristan Vukcevic (hip), Jamir Watkins (torn ACL), Justin Champagnie (foot) and Reece Beekman (shoulder), with Felix Okpara listed under suspension, while Miami lists no injuries and Giannis is available after leg tightness.",
+      "numbers": "Heat 13-7, 2nd in the East, on a three-game win streak, and 4-1 in their last five (W Thunder, L @76ers, W @Knicks, W @Cavaliers, W Hawks); Wizards 7-14, 12th in the East, on a three-game losing streak, and about 2-3 in their last five (W Bulls, W Magic, then losses to Celtics, Magic and Hornets, the last under interim coach Adam Caporn). I found no points-for/against totals for this season; last ",
+      "reads": 1,
+      "reason": "Giannis Antetokounmpo is cleared to play for Miami (NBC Sports/FantasyPros, Dec 2), no Heat players are on the injury report, and Washington is missing several players while on a three-game skid, so nothing argues against the 82% (price 1.21 implies about 83%).",
+      "sources": [
+       {
+        "title": "Wizards at Heat Thursday, December 3 - Hoops Nightly",
+        "url": "https://hoopsnightly.com/games/2026-12-03-was-at-mia"
+       },
+       {
+        "title": "Giannis Antetokounmpo (leg) available Thursday - NBC Sports",
+        "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday"
+       },
+       {
+        "title": "Washington Wizards vs Miami Heat Prediction & Odds - Bang the Book",
+        "url": "https://bangthebook.com/washington-wizards-vs-miami-heat-prediction-2026-12-03/"
+       },
+       {
+        "title": "How To Watch Miami Heat Vs. Washington Wizards - Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/watch-miami-heat-vs-washington-200040240.html"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.21,
+     "lastOdds": 1.21,
+     "lastBest": 1.21,
+     "lastAt": "2026-12-03T09:27:17Z",
+     "lastPricedAt": "2026-12-03T09:27:25Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Portland Trail Blazers v Utah Jazz",
+     "home": "Portland Trail Blazers",
+     "away": "Utah Jazz",
+     "pick": "Portland Trail Blazers",
+     "comp": "NBA",
+     "when": "2026-12-04T03:00Z",
+     "date": "2026-12-04",
+     "id": "401910089",
+     "pModel": 0.8302,
+     "p": 0.8302,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910089",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-04T03:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "neutral": false,
+      "pHome": 0.8302,
+      "pick": "Portland Trail Blazers",
+      "confidence": 0.8302,
+      "tier": "Strong",
+      "eloH": 1609,
+      "eloA": 1368,
+      "gamesH": 273,
+      "gamesA": 268,
+      "hfa": 25,
+      "eloDiff": 266.3,
+      "line": {
+       "spread": -10.5,
+       "total": 224.5,
+       "mlH": -422.0,
+       "mlA": 330.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "104-113",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "112-109",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "116-94",
+        "opp": "Golden State Warriors",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "116-111",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "128-111",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-11-24"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "114-110",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "112-105",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "107-120",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "94-109",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "r": "L",
+        "score": "114-116",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-11-23"
+       }
+      ],
+      "recordH": {
+       "w": 14,
+       "l": 7,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 17,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-10-31",
+        "home": "Utah Jazz",
+        "away": "Portland Trail Blazers",
+        "score": "90-112"
+       },
+       {
+        "date": "2026-03-14",
+        "home": "Portland Trail Blazers",
+        "away": "Utah Jazz",
+        "score": "124-114"
+       },
+       {
+        "date": "2026-02-13",
+        "home": "Utah Jazz",
+        "away": "Portland Trail Blazers",
+        "score": "119-135"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.24,
+     "margin": 1.039,
+     "opp": 4.3,
+     "src": "ESPN, DraftKings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Paddy Power": 1.22,
+      "888sport": 1.2,
+      "William Hill": 1.2,
+      "BetVictor": 1.2,
+      "Betway": 1.22,
+      "Sky Bet": 1.25,
+      "Coral": 1.22,
+      "Ladbrokes": 1.22,
+      "Betfair": 1.26
+     },
+     "pricedAt": "2026-12-03T05:05:00Z",
+     "implied": 0.8065,
+     "pTested": 0.8302,
+     "fair": 0.7762,
+     "edge": -0.0375,
+     "context": {
+      "at": "2026-12-03T04:56:19Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Portland have ruled out Lillard (calf, injury management), Sharpe, Krejci and Youngblood, with Robert Williams III (illness) and Yang Hansen (ankle) day-to-day; Utah are without Markkanen (hand) and Jaren Jackson Jr. (torn MCL), and Nurkic is also listed.",
+      "numbers": "Portland are 14-7 and 6th in the West, 6-2 at home per ESPN's earlier count, and lost 104-113 to Minnesota on Dec 2. Their results before that were W NO, W GS, W SA, W PHI, with the earlier loss at NY by 97-96. Utah are 5-17 and 14th in the West; their last five through Nov 29 were W PHX, L DEN, L LAL, L DAL, L PHX. Portland won the only meeting this season 112-90 on Oct 31.",
+      "reads": 1,
+      "reason": "Portland are without Damian Lillard for a fourth straight game, and their three-point shooting fell to 24.2% in his absence (FOX Sports radio/AP preview), but Utah are also missing Markkanen and Jaren Jackson Jr. and are 5-17, so the 83% is not clearly too high.",
+      "sources": [
+       {
+        "title": "Will Damian Lillard finally play? Official status for Blazers vs Jazz announced - Basketnews",
+        "url": "https://basketnews.com/news-260617-will-damian-lillard-finally-play-official-status-for-blazers-vs-jazz-announced.html"
+       },
+       {
+        "title": "Trail Blazers, seeking spacing without Damian Lillard, take on Jazz",
+        "url": "https://www.thefan1075.com/2026/12/02/trail-blazers-seeking-spacing-without-damian-lillard-take-on-jazz/"
+       },
+       {
+        "title": "Jazz vs. Trail Blazers (Dec 3, 2026) - ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers"
+       },
+       {
+        "title": "Trail Blazers injury report today - HoopsNightly",
+        "url": "https://hoopsnightly.com/teams/trail-blazers/injuries"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.24,
+     "lastOdds": 1.25,
+     "lastBest": 1.25,
+     "lastAt": "2026-12-03T09:27:17Z",
+     "lastPricedAt": "2026-12-03T09:27:25Z"
+    }
+   ],
+   "tested": 0.3588,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.36,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-03T05:04:29Z",
+   "checked": "2026-12-03T05:04:29Z",
+   "lockAt": "2026-12-03T09:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": 2.26,
+   "archivedAt": "2026-12-03T09:27:17Z"
+  }
+ ]
+}
