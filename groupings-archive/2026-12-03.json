@@ -430,8 +430,8 @@
      "firstOdds": 1.21,
      "lastOdds": 1.22,
      "lastBest": 1.22,
-     "lastAt": "2026-12-03T18:41:01Z",
-     "lastPricedAt": "2026-12-03T18:41:30Z"
+     "lastAt": "2026-12-03T20:16:59Z",
+     "lastPricedAt": "2026-12-03T20:18:08Z"
     },
     {
      "sport": "nba",
@@ -646,8 +646,8 @@
      "firstOdds": 1.24,
      "lastOdds": 1.24,
      "lastBest": 1.24,
-     "lastAt": "2026-12-03T18:41:01Z",
-     "lastPricedAt": "2026-12-03T18:41:30Z"
+     "lastAt": "2026-12-03T20:16:59Z",
+     "lastPricedAt": "2026-12-03T20:18:08Z"
     }
    ],
    "tested": 0.3588,
