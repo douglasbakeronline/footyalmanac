@@ -25,5 +25,32 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Portland Trail Blazers v Utah Jazz|Portland Trail Blazers": {
+  "at": "2026-12-03T04:56:19Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Portland have ruled out Lillard (calf, injury management), Sharpe, Krejci and Youngblood, with Robert Williams III (illness) and Yang Hansen (ankle) day-to-day; Utah are without Markkanen (hand) and Jaren Jackson Jr. (torn MCL), and Nurkic is also listed.",
+  "numbers": "Portland are 14-7 and 6th in the West, 6-2 at home per ESPN's earlier count, and lost 104-113 to Minnesota on Dec 2. Their results before that were W NO, W GS, W SA, W PHI, with the earlier loss at NY by 97-96. Utah are 5-17 and 14th in the West; their last five through Nov 29 were W PHX, L DEN, L LAL, L DAL, L PHX. Portland won the only meeting this season 112-90 on Oct 31.",
+  "reads": 1,
+  "reason": "Portland are without Damian Lillard for a fourth straight game, and their three-point shooting fell to 24.2% in his absence (FOX Sports radio/AP preview), but Utah are also missing Markkanen and Jaren Jackson Jr. and are 5-17, so the 83% is not clearly too high.",
+  "sources": [
+   {
+    "title": "Will Damian Lillard finally play? Official status for Blazers vs Jazz announced - Basketnews",
+    "url": "https://basketnews.com/news-260617-will-damian-lillard-finally-play-official-status-for-blazers-vs-jazz-announced.html"
+   },
+   {
+    "title": "Trail Blazers, seeking spacing without Damian Lillard, take on Jazz",
+    "url": "https://www.thefan1075.com/2026/12/02/trail-blazers-seeking-spacing-without-damian-lillard-take-on-jazz/"
+   },
+   {
+    "title": "Jazz vs. Trail Blazers (Dec 3, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers"
+   },
+   {
+    "title": "Trail Blazers injury report today - HoopsNightly",
+    "url": "https://hoopsnightly.com/teams/trail-blazers/injuries"
+   }
+  ],
+  "verdict": "caution"
  }
 }
