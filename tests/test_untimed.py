@@ -434,3 +434,88 @@ class RescheduleSplit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BroughtForward(unittest.TestCase):
+    """A game brought forward from a round dated weeks ahead (3 Dec 2026: Real
+    Sociedad v Real Madrid, La Liga Matchday 23, played 2 Dec, dated by
+    openfootball on 7 Feb 2027) took no listing in the window and never
+    reached the board (claude/brought-forward-fixtures-2026-12-03.md)."""
+    S2 = date(2026, 12, 2)
+
+    def rows(self):
+        return [row("Real Sociedad de Fútbol", "Real Madrid CF", "2027-02-07"),
+                row("FC Barcelona", "Club Atlético de Madrid", "2027-02-07"),
+                row("Athletic Club", "RCD Espanyol", "2026-12-05")]
+
+    def listing(self):
+        return [af("Real Sociedad", "Real Madrid", "2026-12-02", "18:00"),
+                af("Barcelona", "Atletico Madrid", "2026-12-02", "20:00"),
+                af("Athletic Club", "Espanyol", "2026-12-05", "17:30")]
+
+    def test_moves_to_the_listing_in_the_window(self):
+        rows = self.rows()
+        n, bad = B.fill_untimed(rows, self.listing(), self.S2)
+        self.assertEqual((n, bad), (3, []))
+        self.assertEqual((rows[0]["date"], rows[0]["time"], rows[0]["utc"]), ("2026-12-02", "18:00", True))
+        self.assertEqual(rows[0]["rescheduledFrom"], "2027-02-07")
+        self.assertTrue(rows[0]["broughtForward"])
+        self.assertEqual(rows[1]["date"], "2026-12-02")
+        self.assertNotIn("broughtForward", rows[2])
+
+    def test_timed_league_too(self):
+        # the Primeira Liga's own dates stand (postponed_only), but a game
+        # brought forward still moves
+        rows = [row("SL Benfica", "FC Porto", "2027-03-01", time="20:15")]
+        n, _ = B.fill_untimed(rows, [af("Benfica", "FC Porto", "2026-12-03", "19:45")],
+                              self.S2, postponed_only=True)
+        self.assertEqual(n, 1)
+        self.assertEqual((rows[0]["date"], rows[0]["time"]), ("2026-12-03", "19:45"))
+
+    def test_split_league_left_alone(self):
+        rows = self.rows()[:1]
+        n, _ = B.fill_untimed(rows, self.listing()[:1], self.S2, split=True)
+        self.assertEqual(n, 0)
+        self.assertEqual(rows[0]["date"], "2027-02-07")
+
+    def test_pair_with_a_second_row_left_alone(self):
+        # a pair the file holds twice (a league whose clubs meet more often)
+        rows = self.rows()[:1] + [row("Real Sociedad de Fútbol", "Real Madrid CF", "2026-09-01", hg=1)]
+        n, _ = B.fill_untimed(rows, self.listing()[:1], self.S2)
+        self.assertEqual(n, 0)
+        self.assertEqual(rows[0]["date"], "2027-02-07")
+
+    def test_listed_twice_or_untimed_left_alone(self):
+        rows = self.rows()[:1]
+        two = self.listing()[:1] + [af("Real Sociedad", "Real Madrid", "2026-12-04", "18:00")]
+        self.assertEqual(B.fill_untimed(rows, two, self.S2)[0], 0)
+        rows = self.rows()[:1]
+        self.assertEqual(B.fill_untimed(rows, [af("Real Sociedad", "Real Madrid", "2026-12-02", None)],
+                                        self.S2)[0], 0)
+        self.assertEqual(rows[0]["date"], "2027-02-07")
+
+    def test_listing_before_the_window_left_alone(self):
+        rows = self.rows()[:1]
+        n, _ = B.fill_untimed(rows, [af("Real Sociedad", "Real Madrid", "2026-12-01", "18:00")], self.S2)
+        self.assertEqual(n, 0)
+
+
+class Unboarded(unittest.TestCase):
+    """build.unboarded: an API-Football fixture in the window with no row on
+    the board is named, so the next brought-forward game is loud."""
+
+    def test_names_listing_with_no_row(self):
+        rows = [row("Real Sociedad de Fútbol", "Real Madrid CF", "2027-02-07"),
+                row("Athletic Club", "RCD Espanyol", "2026-12-05")]
+        out = B.unboarded(rows, [af("Real Sociedad", "Real Madrid", "2026-12-02", "18:00"),
+                                 af("Athletic Club", "Espanyol", "2026-12-05", "17:30"),
+                                 af("Athletic Club", "Espanyol", "2026-12-01", "17:30")],
+                          date(2026, 12, 2))
+        self.assertEqual(out, ["Real Sociedad de Fútbol v Real Madrid CF 2026-12-02 (board 2027-02-07)"])
+
+    def test_played_row_counts_and_bad_names_say_nothing(self):
+        rows = [row("Real Sociedad de Fútbol", "Real Madrid CF", "2026-12-02", hg=0)]
+        self.assertEqual(B.unboarded(rows, [af("Real Sociedad", "Real Madrid", "2026-12-02", "18:00")],
+                                     date(2026, 12, 2)), [])
+        self.assertEqual(B.unboarded(rows, [af("Zzyzx Rovers", "Real Madrid", "2026-12-02", "18:00")],
+                                     date(2026, 12, 2)), [])
