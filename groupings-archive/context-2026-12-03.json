@@ -1,27 +1,27 @@
 {
  "Miami Heat v Washington Wizards|Miami Heat": {
-  "at": "2026-12-03T00:45:10Z",
+  "at": "2026-12-03T21:34:30Z",
   "model": "claude-sonnet-5-5",
-  "news": "Wizards are without Tristan Vukcevic (hip), Jamir Watkins (torn ACL), Justin Champagnie (foot) and Reece Beekman (shoulder), with Felix Okpara listed under suspension, while Miami lists no injuries and Giannis is available after leg tightness.",
-  "numbers": "Heat 13-7, 2nd in the East, on a three-game win streak, and 4-1 in their last five (W Thunder, L @76ers, W @Knicks, W @Cavaliers, W Hawks); Wizards 7-14, 12th in the East, on a three-game losing streak, and about 2-3 in their last five (W Bulls, W Magic, then losses to Celtics, Magic and Hornets, the last under interim coach Adam Caporn). I found no points-for/against totals for this season; last ",
-  "reads": 1,
-  "reason": "Giannis Antetokounmpo is cleared to play for Miami (NBC Sports/FantasyPros, Dec 2), no Heat players are on the injury report, and Washington is missing several players while on a three-game skid, so nothing argues against the 82% (price 1.21 implies about 83%).",
+  "news": "Antetokounmpo (left posterior tibialis tightness) and Pelle Larsson (hip) are listed as available, so the Heat have no one out. The Wizards are without Tristan Vukcevic, Justin Champagnie and Jamir Watkins (ACL, out for the season), and Reece Beekman and Felix Okpara are with the G League. Anthony D",
+  "numbers": "Heat 13-7, second in the East, with three straight wins and 10 wins in their last 11. Wizards 7-14, 12th in the East, 4-7 on the road, and lost their last three. I found no 2026-27 points-for or points-against figures, and I didn't find this season's head-to-head. The Heat won both meetings last April (152-136 and 140-117).",
+  "reads": 2,
+  "reason": "Miami (13-7, 2nd in the East, 10 wins in 11) host a Washington side that is 7-14 and on a three-game losing streak, and the Heat injury report lists no one out, with Giannis Antetokounmpo available (Athlon Sports and iHeart injury reports, Dec 3).",
   "sources": [
    {
-    "title": "Wizards at Heat Thursday, December 3 - Hoops Nightly",
-    "url": "https://hoopsnightly.com/games/2026-12-03-was-at-mia"
+    "title": "Wizards vs. Heat Injury Report: 3 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/miami-heat/washington-wizards-vs-miami-heat-injury-report-december-3-2026"
    },
    {
-    "title": "Giannis Antetokounmpo (leg) available Thursday - NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday"
+    "title": "Wizards vs. Heat Injury Report - iHeart 1230 The Gambler",
+    "url": "https://1230thegambler.iheart.com/content/2026-12-03-wizards-vs-heat-injury-report-dec-3/"
    },
    {
-    "title": "Washington Wizards vs Miami Heat Prediction & Odds - Bang the Book",
-    "url": "https://bangthebook.com/washington-wizards-vs-miami-heat-prediction-2026-12-03/"
+    "title": "Wizards vs. Heat injury report: What's the deal with Giannis Antetokounmpo? - ClutchPoints",
+    "url": "https://clutchpoints.com/nba/miami-heat/wizards-vs-heat-injury-report-whats-the-deal-with-giannis-antetokounmpo"
    },
    {
-    "title": "How To Watch Miami Heat Vs. Washington Wizards - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/watch-miami-heat-vs-washington-200040240.html"
+    "title": "Wizards vs. Heat Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3 - SI",
+    "url": "https://si.com/betting/wizards-vs-heat-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-3-2026"
    }
   ],
   "verdict": "clear"
