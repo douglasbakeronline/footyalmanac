@@ -1315,6 +1315,16 @@ def unboarded(rows, af, start):
     return out
 
 
+def unboarded_after_confirm(c):
+    """True when league `c`'s unboarded check waits for confirm_moves
+    (3 Dec 2026): in an AF_CONFIRM league a row the TV picks moved two days is
+    "no row on the board" until confirm_moves moves it, so the 11:05 UTC build
+    warned on Hibernian v Rangers and Sporting v Marítimo, both moved a moment
+    later. confirm_moves skips AF_UNTIMED and AF_RETIME leagues, so those keep
+    the check where it was."""
+    return c in S.AF_CONFIRM and c not in S.AF_UNTIMED and c not in S.AF_RETIME
+
+
 def _utc_at(d, t):
     return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
 
@@ -1633,7 +1643,7 @@ def main():
             if moved:
                 print(f"    brought forward {c}: {moved} fixture(s) moved to API-Football's "
                       f"earlier date", file=sys.stderr)
-            if not bad:
+            if not bad and not unboarded_after_confirm(c):
                 missed = unboarded(fixtures[c], rows_af, start)
                 if missed:
                     print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
@@ -1670,6 +1680,10 @@ def main():
                       file=sys.stderr)
             for line in tried:
                 print(f"    espn {line}", file=sys.stderr)
+            missed = unboarded(fixtures[c], rows_af, start)
+            if missed:
+                print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
+                      + "; ".join(missed[:8]), file=sys.stderr)
 
     stale, stale_watch = stale_leagues(fixtures, start)
     if stale:

@@ -135,3 +135,26 @@ class ConfirmMoves(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UnboardedAfterConfirm(unittest.TestCase):
+    """3 Dec 2026, 11:05 UTC build: pt.1 and sco.1 (AF_RESCHEDULE and
+    AF_CONFIRM) warned "no row on the board" for Hibernian v Rangers before
+    confirm_moves moved it. unboarded now runs after confirm_moves for every
+    AF_CONFIRM league."""
+
+    def test_which_leagues_wait(self):
+        for c in ("pt.1", "sco.1", "fr.1", "it.2"):
+            self.assertTrue(B.unboarded_after_confirm(c), c)
+        for c in ("es.1", "en.1", "it.1", "tr.1", "br.1"):
+            self.assertFalse(B.unboarded_after_confirm(c), c)
+
+    def test_moved_row_is_on_the_board(self):
+        rows = [row("Hibernian", "Rangers", "2026-12-05", "15:00")]
+        af = [src("Hibernian", "Rangers", "2026-12-07", "12:00")]
+        espn = lambda days: [src("Hibernian", "Rangers", "2026-12-07", "12:00")]
+        self.assertEqual(B.unboarded(rows, af, START),
+                         ["Hibernian v Rangers 2026-12-07 (board 2026-12-05)"])
+        n, bad, _ = B.confirm_moves(rows, af, espn, START, END, "sco")
+        self.assertEqual((n, bad), (1, []))
+        self.assertEqual(B.unboarded(rows, af, START), [])

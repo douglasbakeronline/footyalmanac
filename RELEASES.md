@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-nordic: Brøndby's price, and no false "no row" warnings (tag pending)
+
+**For a reader:** Superliga games with Danish or Norwegian letters in a club's name (Brøndby IF v Odense, 6 Dec) can now take an API-Football price, so they can reach the Card. The build log no longer warns that a moved Scottish or Portuguese game is missing from the board when a later step has moved it.
+
+**What changed:** `groupings.norm` folds ø, æ, œ, ß, ł, đ, ð, þ, ı and ħ before NFKD, which had dropped them ("Brøndby" became "brndby" and missed API-Football's "Brondby" in the one-fixture fallback). `build.unboarded` runs after `confirm_moves` for `AF_CONFIRM` leagues (`unboarded_after_confirm`): the 11:05 UTC build warned on Hibernian v Rangers and Sporting v Marítimo, then moved both.
+
+**Checked:** two new test classes (both failed before the fix); full suite OK (1,758); `nametest.py` all clear. 61 pool legs since 30 Oct carry such letters, all priced by the bulk match, which already folded them; the miss was the one-fixture fallback only.
+
+**Files:** `groupings.py`, `build.py`, `tests/test_football_unpriced.py`, `tests/test_confirm_moves.py`, `claude/nordic-letters-unboarded-2026-12-03.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record. `norm` keys are never stored.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-troyes: Ligue 1's moved games reach their real day (tag pending)
 
 **For a reader:** Toulouse v Paris Saint-Germain (Friday) and Marseille v Nice (Sunday) now show on the day they are played, with their price, instead of sitting unpriced on openfootball's Saturday.
