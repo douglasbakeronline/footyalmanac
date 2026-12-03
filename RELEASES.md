@@ -14,6 +14,19 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Files:** `sources.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`.
 
 **Not changed:** any Card rule (`CARD_RULE` 14), the model, the record.
+
+## 2026-12-03-office-review: Office review and next week's priorities (tag pending)
+
+**What changed:** a note only, `claude/office-review-2026-12-03.md`. A report by nature: no code, model or page change.
+
+**Evidence:** `RELEASES.md` 26 Nov to 3 Dec, `record.json` and `groupings-record.json` at 3 Dec (football 16,933 graded, 67.9% v 66.7% quoted; Daily List 247 picks 81.0% v 82.0%; rule 14 12 groups, 2 won; tennis Card legs z -2.38 on 42, tripwire needs 50 at the floor).
+
+**Files:** `claude/office-review-2026-12-03.md`, `RELEASES.md`.
+
+**Not changed:** the model, any Card rule, any record file.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-grading-audit: Grading audit and a test for unplayed games (tag pending)
 
 **What changed:** Nothing a reader sees. A results audit found no grading bug; added a regression test for how postponed, abandoned, walkover and retired games are graded.
