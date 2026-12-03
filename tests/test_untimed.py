@@ -513,6 +513,21 @@ class Unboarded(unittest.TestCase):
                           date(2026, 12, 2))
         self.assertEqual(out, ["Real Sociedad de Fútbol v Real Madrid CF 2026-12-02 (board 2027-02-07)"])
 
+    def test_listing_after_the_window_says_nothing(self):
+        # 3 Dec 2026, 16:05 UTC build: API-Football is read to end + 3 days, but
+        # a league filled from ESPN holds rows only to end, so every de.2, fr.2
+        # and it.2 game of 10 to 12 Dec read "no row" (whole rounds, false).
+        rows = [row("Athletic Club", "RCD Espanyol", "2026-12-05"),
+                row("Real Sociedad de Fútbol", "Real Madrid CF", "2027-02-07")]
+        listed = [af("Athletic Club", "Espanyol", "2026-12-05", "17:30"),
+                  af("Real Sociedad", "Real Madrid", "2026-12-09", "20:00"),
+                  af("Espanyol", "Athletic Club", "2026-12-11", "20:00")]
+        start, end = date(2026, 12, 3), date(2026, 12, 9)
+        self.assertEqual(B.unboarded(rows, listed, start, end),
+                         ["Real Sociedad de Fútbol v Real Madrid CF 2026-12-09 (board 2027-02-07)"])
+        # without an end, every listing from start is read, as before
+        self.assertEqual(len(B.unboarded(rows, listed, start)), 2)
+
     def test_played_row_counts_and_bad_names_say_nothing(self):
         rows = [row("Real Sociedad de Fútbol", "Real Madrid CF", "2026-12-02", hg=0)]
         self.assertEqual(B.unboarded(rows, [af("Real Sociedad", "Real Madrid", "2026-12-02", "18:00")],

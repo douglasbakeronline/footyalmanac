@@ -1285,13 +1285,19 @@ def fill_untimed(rows, af, start, window=3, retime=None, postponed_only=False, s
     return changed, []
 
 
-def unboarded(rows, af, start):
+def unboarded(rows, af, start, end=None):
     """API-Football fixtures dated from `start` whose pair has no row on the
     board within a day of them, after fill_untimed (3 Dec 2026): the next game
     moved where no rule reaches is named in the build log, not found by a
     reader. A played row counts as on the board. Names that do not map say
     nothing (fill_untimed has already warned). Returns "Home v Away date
-    (board D)" lines, the source's spelling, the pair's board dates if any."""
+    (board D)" lines, the source's spelling, the pair's board dates if any.
+
+    `end` (3 Dec 2026): the board's last day. API-Football is read to end + 3
+    days for fill_untimed, but a league filled from ESPN holds rows only to
+    end, so the 16:05 UTC build named every de.2, fr.2 and it.2 game of 10 to
+    12 Dec "no row" and buried the real warnings. Listings after end are not
+    on the board yet by design and are left out."""
     if not af:
         return []
     mapping, bad = _map_names(rows, af)
@@ -1301,9 +1307,10 @@ def unboarded(rows, af, start):
     for r in rows:
         by_pair[(r["home"], r["away"])].append(r["date"])
     first = start.isoformat()
+    last = end.isoformat() if end else None
     out = []
     for x in sorted(af, key=lambda x: (x["date"], x.get("time") or "")):
-        if x["date"] < first:
+        if x["date"] < first or (last and x["date"] > last):
             continue
         pair = (mapping[x["home"]], mapping[x["away"]])
         d = date.fromisoformat(x["date"])
@@ -1644,7 +1651,7 @@ def main():
                 print(f"    brought forward {c}: {moved} fixture(s) moved to API-Football's "
                       f"earlier date", file=sys.stderr)
             if not bad and not unboarded_after_confirm(c):
-                missed = unboarded(fixtures[c], rows_af, start)
+                missed = unboarded(fixtures[c], rows_af, start, end)
                 if missed:
                     print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
                           + "; ".join(missed[:8]), file=sys.stderr)
@@ -1680,7 +1687,7 @@ def main():
                       file=sys.stderr)
             for line in tried:
                 print(f"    espn {line}", file=sys.stderr)
-            missed = unboarded(fixtures[c], rows_af, start)
+            missed = unboarded(fixtures[c], rows_af, start, end)
             if missed:
                 print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
                       + "; ".join(missed[:8]), file=sys.stderr)
