@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T09:27:28Z",
+ "graded": "2026-12-03T11:10:39Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -7,8 +7,8 @@
   "z": -1.41,
   "lost": 121,
   "pending": 1,
-  "legs": 653,
-  "legsWon": 477,
+  "legs": 654,
+  "legsWon": 478,
   "returned": 145.42,
   "staked": 173,
   "returnedBest": 151.36,
@@ -1319,8 +1319,8 @@
   "z": -0.55,
   "lost": 11,
   "pending": 1,
-  "legs": 59,
-  "legsWon": 44,
+  "legs": 60,
+  "legsWon": 45,
   "returned": 12.9,
   "staked": 16,
   "returnedBest": 13.33,
@@ -1691,9 +1691,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Pakhtakor",
@@ -1709,8 +1709,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7079,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-1",
        "opp": 4.8,
        "rule12Fault": null,
        "r12": false
