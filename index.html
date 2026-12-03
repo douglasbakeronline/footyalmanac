@@ -2792,10 +2792,13 @@ const dayPick = (keys, def) => DAY != null && keys.includes(DAY) ? DAY : def;
 // Landed of settled for a past day's count slot, else the plain count.
 const dayTally = (won, lost, n) => won + lost ? `${won}/${won + lost}` : String(n);
 function dayRibbon(view, days, sel){
-  const ds = days.filter(Boolean).slice().sort((a, b) => a.d === "week" ? -1 : b.d === "week" ? 1 : a.d < b.d ? -1 : a.d > b.d ? 1 : 0);
+  // 3 Dec 2026: Week sits where today is, the days behind to its left. With four weeks
+  // behind on a tab, Week first would leave Today 28 buttons away; ribbonSync brings the
+  // chosen day into view, so the ribbon opens on Yday, Week, Today.
+  const today = ukToday(), rk = x => x.d === "week" ? today : x.d;
+  const ds = days.filter(Boolean).slice().sort((a, b) => rk(a) < rk(b) ? -1 : rk(a) > rk(b) ? 1 : a.d === "week" ? -1 : b.d === "week" ? 1 : 0);
   if(!ds.length) return "";
   const at = ds.findIndex(x => x.d === sel);
-  const today = ukToday();
   const btn = (x, i) => { const on = i === at, past = x.d !== "week" && x.d < today;
     const full = x.d === "week" ? "Every day still to come" : fmtDay(x.d);
     return `<button type="button" role="tab" data-day="${x.d}" aria-selected="${on}" tabindex="${on || (at < 0 && i === 0) ? 0 : -1}" title="${fbEsc(full)}"${[past && "past", x.none && "none"].filter(Boolean).length ? ` class="${[past && "past", x.none && "none"].filter(Boolean).join(" ")}"` : ""}>${dayLabel(x.d)}${x.n != null && x.n !== "" ? `<i>${x.n}</i>` : ""}</button>`; };
@@ -2808,9 +2811,7 @@ function dayRibbon(view, days, sel){
 }
 // Redraw the open page on the chosen day; focus goes back to the ribbon when the keyboard moved it.
 let RB_FOCUS = false;
-function setDay(d, opts){
-  DAY = d;
-  RB_FOCUS = !!(opts && opts.focus);
+function redrawView(){
   const b = document.querySelector('#views button[aria-pressed="true"]'), v = b ? b.dataset.view : "list";
   if(v === "fixtures") render();
   else if(v === "list") renderList();
@@ -2821,8 +2822,38 @@ function setDay(d, opts){
   else if(v === "tennis") renderTennis();
   else if(v === "results") renderResults();
   else if(v.startsWith("sport:")) renderSport(v.slice(6));
+}
+function setDay(d, opts){
+  DAY = d;
+  if(DAY_FILE[d] === "failed") delete DAY_FILE[d];   // picking the day again asks for its file again
+  RB_FOCUS = !!(opts && opts.focus);
+  redrawView();
   ribbonSync();
   navWrite(true);   // a day turned is a page turned (UX release 4)
+}
+/* 3 Dec 2026 (Douglas: "I want to be able to search previous days of all
+   sports ... with every sport tab"): the days behind yesterday. Every started
+   game of a day is too much to send for four weeks with the first paint, so
+   daylist.py writes each day to days/<UK day>.js and an index of them in
+   daylist.js (`back`: {day: {sport: [games, won, lost]}}). A day's file is
+   fetched the first time it is opened (loadDay) and the open page redrawn
+   when it lands. DAY_FILE: "loading" or "failed" for a day not in hand. */
+const DAY_FILE = {};
+function backIndex(){
+  const D = window.__DAY_LIST__;
+  return D && D.date === ukToday() && D.back ? D.back : {};
+}
+const dayFile = d => (window.__DAYS__ && window.__DAYS__[d]) || null;
+function loadDay(d){
+  if(dayFile(d) || DAY_FILE[d]) return;
+  DAY_FILE[d] = "loading";
+  const s = document.createElement("script");
+  s.src = "days/" + d + ".js"; s.async = true;
+  // redrawn only if that day is still the one chosen: a page turned meanwhile is left as it is
+  const done = () => { DAY_FILE[d] = dayFile(d) ? "" : "failed"; if(DAY !== d) return;
+    try { redrawView(); ribbonSync(); } catch(e){ console.warn("day file redraw:", d, e); } };
+  s.onload = done; s.onerror = done;
+  document.head.appendChild(s);
 }
 // Keep the selected day in view on a ribbon that scrolls, fade the clipped edge, and
 // put focus back after a keyboard move. Runs after every draw (queued by dayRibbon).
@@ -4450,10 +4481,20 @@ function glancePast(){
   const DL = window.__DAY_LIST__;
   // 27 Nov 2026: the reserve too (daylist.py keeps it apart from 27 Nov), marked; the page's band filter
   // (default 70%+) decides how far down a day reaches, as on today
-  return (DL && DL.past || []).map(p => ({date: p.date,
+  const near = (DL && DL.past || []).map(p => ({date: p.date,
     items: [...(p.list || []).map(g => ({kind: "pinned", past: true, g: {...g, when: g.start}})),
             ...(p.reserve || []).map(g => ({kind: "pinned", past: true, reserve: true, g: {...g, when: g.start}}))]}));
+  // 3 Dec 2026: the days further back than daylist.py's week, each from its own file once
+  // fetched (loadDay), cut to the fields the week's picks carry so both draw alike.
+  // `wait` marks a day whose file is not in hand yet.
+  const have = new Set(near.map(p => p.date)), today = ukToday();
+  const slim = g => { const o = {when: g.start}; PAST_KEEP.forEach(k => { if(g[k] != null) o[k] = g[k]; }); return o; };
+  const far = Object.keys(backIndex()).filter(d => d < today && !have.has(d)).sort().map(d => { const rows = dayFile(d);
+    return {date: d, wait: !rows, items: (rows || []).filter(g => g.list || g.reserve).sort((a, b) => (b.confidence || 0) - (a.confidence || 0))
+      .map(g => ({kind: "pinned", past: true, ...(g.list ? {} : {reserve: true}), g: slim(g)}))}; });
+  return [...far, ...near];
 }
+const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px"];
 function glanceWidth(){
   const el = document.getElementById("glance");
   const w = el ? el.clientWidth - 32 : (document.documentElement.clientWidth || 400) - 56;
@@ -4529,7 +4570,7 @@ function todayGlance(sel){
   const W = glanceWidth(), today = ukToday(), date = glanceDate(sel === undefined ? GL_DATE || "week" : sel);
   const i = Math.round((Date.parse(date + "T12:00:00") - Date.parse(today + "T12:00:00")) / 864e5);
   const past = date < today ? glancePast().find(p => p.date === date) : null;
-  const d = date < today ? (past ? glanceDay(date, i, W, past.items) : null) : glanceDay(date, i, W);
+  const d = date < today ? (past && !past.wait ? glanceDay(date, i, W, past.items) : null) : glanceDay(date, i, W);
   GL_DATE = sel === undefined ? GL_DATE : (sel === "week" ? "week" : date);
   if(!d) return "";
   return `<section class="glance" id="glance" aria-label="${d.name} at a glance">
@@ -4701,13 +4742,16 @@ function renderList(){
   const today = ukToday(), past = glancePast().filter(p => p.date < today && !dates.includes(p.date));
   const pastOf = d => ((past.find(p => p.date === d) || {}).items || []);
   const sel = dayPick(["week", ...past.map(p => p.date), ...dates], "week"), one = sel !== "week";
+  // 3 Dec 2026: a day further back than a week comes from its own file, fetched when first opened
+  const selWait = one && (past.find(p => p.date === sel) || {}).wait;
+  if(selWait) loadDay(sel);
   const nDay = d => (byDay[d] || []).filter(keepIt).length;
   // a past day's reserve as today's: Leave out college picks stay off (resAny), so the rows and the glance agree
   const pastKeep = it => keepIt(it) && (!it.reserve || resAny(it));
   const pastN = d => { const xs = pastOf(d).filter(pastKeep);
     return dayTally(xs.filter(it => it.g.status === "won").length, xs.filter(it => it.g.status === "lost").length, xs.length); };
   const listRib = dayRibbon("list", [{d: "week", n: dates.reduce((a, d) => a + nDay(d), 0)},
-    ...past.map(p => ({d: p.date, n: pastN(p.date), past: true})), ...dates.map(d => ({d, n: nDay(d)}))], sel);
+    ...past.map(p => ({d: p.date, n: p.wait ? "" : pastN(p.date), past: true})), ...dates.map(d => ({d, n: nDay(d)}))], sel);
   // the bar's count follows the day in view
   const scope = !one ? allPicks : sel < today && !dates.includes(sel) ? pastOf(sel)
     : [...(byDay[sel] || []), ...(resDay[sel] || []).filter(resShown)];
@@ -4745,6 +4789,7 @@ function renderList(){
   // Order on every page: the ribbon, the filter bar, then the day (its glance first).
   host.insertAdjacentHTML("beforeend", listRib + listBar + todayGlance(sel));
   glanceSync(true);
+  if(selWait) host.insertAdjacentHTML("beforeend", dayWait({sel, wait: DAY_FILE[sel] || "failed"}, "pick"));
   if(one && pastOf(sel).length) listPastDay(host, sel, pastOf(sel).filter(pastKeep), LIST_ORDER === "time");
   (one ? dates.filter(d => d === sel) : dates).forEach(date => {
     const allItems = (byDay[date] || []).filter(keepIt), resAll = (resDay[date] || []).filter(keepIt);
@@ -4878,30 +4923,52 @@ const playedByTime = name => name === "fixtures" ? state.sort === "time" : FILT.
 const dayShift = (d, k) => new Date(Date.parse(d + "T12:00:00Z") + k * 864e5).toISOString().slice(0, 10);
 function playedOf(day, test){
   const D = window.__DAY_LIST__;
-  if(!D || !Array.isArray(D.played) || D.date !== ukToday()) return [];
-  return D.played.filter(it => (it.day || D.date) === day && test(it.sport, it))
-    .sort((a, b) => (b.confidence || 0) - (a.confidence || 0));
+  if(!D || D.date !== ukToday()) return [];
+  // today and yesterday come with the page (`played`); a day further back from its own file once fetched
+  let rows = Array.isArray(D.played) ? D.played.filter(it => (it.day || D.date) === day) : [];
+  if(!rows.length && day < D.date) rows = dayFile(day) || [];
+  return rows.filter(it => test(it.sport, it)).sort((a, b) => (b.confidence || 0) - (a.confidence || 0));
 }
 function playedTally(items){
   const st = it => pinStatus(it)[0];
   const won = items.filter(it => st(it) === "won").length, lost = items.filter(it => st(it) === "lost").length;
   return {won, lost, open: items.length - won - lost - items.filter(it => st(it) === "void").length};
 }
-/* The ribbon for a board tab (football, tennis, each sport): Week, Yday when
-   yesterday has played games, Today, then each day ahead. `dates` the days
-   with games still to come; `nOf(d)` a day's count after the filters; `base`
-   which played games belong to the tab, `test` the same after the filters. */
+/* The ribbon for a board tab (football, tennis, each sport): the days behind
+   that have played games (four weeks, 3 Dec 2026; yesterday alone before),
+   Week, Today, then each day ahead. `dates` the days with games still to come;
+   `nOf(d)` a day's count after the filters; `base` which played games belong
+   to the tab, `test` the same after the filters. A day behind shows landed of
+   settled: from its own games after the filters once they are in hand, from
+   the index (the whole day) until then. `past` says the chosen day is behind
+   today, `pd` / `pdAll` its games after and before the filters, `wait` why
+   there are none yet ("loading", "failed"). */
 function boardDays(view, dates, nOf, base, test){
-  const today = ukToday(), yday = dayShift(today, -1);
-  const pyAll = playedOf(yday, base), ptAll = playedOf(today, base);
-  const py = pyAll.filter(it => test(it.sport, it)), pt = ptAll.filter(it => test(it.sport, it));
+  const today = ukToday(), yday = dayShift(today, -1), back = backIndex();
+  const ptAll = playedOf(today, base), pt = ptAll.filter(it => test(it.sport, it));
+  const idx = d => Object.entries(back[d] || {}).filter(([sp]) => base(sp, {}))
+    .reduce((a, [, v]) => [a[0] + v[0], a[1] + v[1], a[2] + v[2]], [0, 0, 0]);
+  // a day the tab's own data still lists (a stale file just after midnight) keeps its one button, as before
+  const behind = [...new Set([...Object.keys(back), yday])].filter(d => d < today && !dates.includes(d) && (idx(d)[0] || playedOf(d, base).length)).sort();
   const ahead = [...new Set([...dates, ...(ptAll.length ? [today] : [])])].sort();
-  const sel = dayPick(["week", ...(pyAll.length ? [yday] : []), ...ahead], "week");
-  const t = playedTally(py), n = d => nOf(d) + (d === today ? pt.length : 0);
-  const html = dayRibbon(view, [{d: "week", n: ahead.reduce((a, d) => a + n(d), 0)},
-    pyAll.length && {d: yday, n: dayTally(t.won, t.lost, py.length)}, ...ahead.map(d => ({d, n: n(d)}))], sel);
-  return {html, sel, today, yday, py, pt, pyAll, ptAll, show: d => sel === "week" ? d >= today : d === sel};
+  const sel = dayPick(["week", ...behind, ...ahead], "week"), past = sel !== "week" && sel < today;
+  const pdAll = past ? playedOf(sel, base) : [], pd = pdAll.filter(it => test(it.sport, it));
+  if(past && !pdAll.length) loadDay(sel);
+  const tallyOf = d => { const all = playedOf(d, base);
+    if(!all.length){ const [n, w, l] = idx(d); return dayTally(w, l, n); }
+    const xs = all.filter(it => test(it.sport, it)), t = playedTally(xs); return dayTally(t.won, t.lost, xs.length); };
+  const n = d => nOf(d) + (d === today ? pt.length : 0);
+  const html = dayRibbon(view, [...behind.map(d => ({d, n: tallyOf(d)})),
+    {d: "week", n: ahead.reduce((a, d) => a + n(d), 0)}, ...ahead.map(d => ({d, n: n(d)}))], sel);
+  return {html, sel, today, past, pd, pdAll, pt, ptAll, wait: past && !pdAll.length && !dayFile(sel) ? (DAY_FILE[sel] || "failed") : "",
+    show: d => sel === "week" ? d >= today : d === sel};
 }
+// What a day behind says while its games are on the way, or when they cannot be had.
+const dayWait = (R3, noun) => R3.wait === "loading"
+  ? `<div class="empty" role="status"><b class="empty-t">Fetching ${fmtDay(R3.sel)}.</b> Every ${noun} that day, with its result.</div>`
+  : R3.wait ? `<div class="empty"><b class="empty-t">${fmtDay(R3.sel)} could not be fetched.</b> Check the connection and pick the day again.</div>` : "";
+// A started game with no result: still to grade for three days, then not graded (as pinStatus words the row).
+const openWord = day => dayOff(day) > -3 ? "to grade" : "not graded";
 // Started games inside a day: a label with the tally, the rows, capped like the board.
 function playedRows(sec, name, day, items, cap, redraw, label){
   if(!items.length) return 0;
@@ -4910,7 +4977,7 @@ function playedRows(sec, name, day, items, cap, redraw, label){
   const t = playedTally(items);
   if(label){
     const el = document.createElement("div"); el.className = "lgrp";
-    el.innerHTML = `<b>Started</b> ${items.length} ${name}${t.won + t.lost ? ` <span class="n">${t.won} won · ${t.lost} lost</span>` : ""}${t.open ? ` <span class="n">${t.open} to grade</span>` : ""}`;
+    el.innerHTML = `<b>Started</b> ${items.length} ${name}${t.won + t.lost ? ` <span class="n">${t.won} won · ${t.lost} lost</span>` : ""}${t.open ? ` <span class="n">${t.open} ${openWord(day)}</span>` : ""}`;
     sec.appendChild(el);
   }
   list.forEach((it, i) => sec.appendChild(pinnedRow(it, i, day)));
@@ -4930,7 +4997,7 @@ function playedDaySec(host, name, day, items, cap, redraw, ruler){
   const sec = document.createElement("section");
   sec.className = "day played";
   sec.innerHTML = `<div class="day-head"><h2>${fmtDay(day)}</h2>
-    <div class="count">${items.length} ${name} played${t.won + t.lost ? ` · ${t.won} won · ${t.lost} lost` : ""}${t.open ? ` · ${t.open} to grade` : ""}</div></div>${ruler}`;
+    <div class="count">${items.length} ${name} played${t.won + t.lost ? ` · ${t.won} won · ${t.lost} lost` : ""}${t.open ? ` · ${t.open} ${openWord(day)}` : ""}</div></div>${ruler}`;
   const n = playedRows(sec, name, day, items, cap, redraw, false);
   host.appendChild(sec);
   return n;
@@ -4957,14 +5024,15 @@ function renderTennis(){
     Elo rating on the surface, pulled toward a coin flip by the amount testing found honest.
     Under a number is how often published calls at that level have landed, once a band has
     30 of them. A match showing TBC has no order of play yet: ESPN files the round under its first
-    day, and the match may be played the day after.</p></div>${R3.html}${tabBar("tennis", scope.concat(R3.sel === R3.yday ? R3.pyAll : R3.show(R3.today) ? R3.ptAll : []), "matches")}`;
+    day, and the match may be played the day after.</p></div>${R3.html}${tabBar("tennis", scope.concat(R3.past ? R3.pdAll : R3.show(R3.today) ? R3.ptAll : []), "matches")}`;
   if(!TD.matches.length && R3.sel === "week" && !R3.pt.length)
     host.insertAdjacentHTML("beforeend", `<div class="empty">No upcoming tennis fixtures found for ${TD.from} to ${TD.to}.</div>`);
   const byDay = {};
   TD.matches.filter(keep).forEach(m => { const k = dayOf(m); (byDay[k] = byDay[k] || []).push(m); });
   const order = fOrder("tennis") === "time";
   let drawn = 0;
-  if(R3.sel === R3.yday) drawn += playedDaySec(host, "matches", R3.yday, R3.py, 50, renderTennis, TENNIS_RULER);
+  if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "match")); return; }
+  if(R3.past) drawn += playedDaySec(host, "matches", R3.sel, R3.pd, 50, renderTennis, TENNIS_RULER);
   [...new Set([...Object.keys(byDay), ...(R3.pt.length ? [R3.today] : [])])].sort().filter(R3.show).forEach(date => {
     const games = (byDay[date] || []).slice().sort(order
       ? (a,b) => (a.timeTbc ? 1 : 0) - (b.timeTbc ? 1 : 0) || tennisAsGame(a).when.localeCompare(tennisAsGame(b).when) || b.confidence - a.confidence
@@ -5029,7 +5097,7 @@ function render(){
   $("#fbDays").innerHTML = R3.html;
   const selDay = R3.sel === "week" ? null : upcoming.find(d => d.date === R3.sel);
   const cnt = R3.sel === "week" ? {shown: matched + R3.pt.length, total: every + R3.ptAll.length}
-    : R3.sel === R3.yday ? {shown: R3.py.length, total: R3.pyAll.length}
+    : R3.past ? {shown: R3.pd.length, total: R3.pdAll.length}
     : {shown: dayN(R3.sel) + (R3.sel === R3.today ? R3.pt.length : 0),
        total: (selDay ? selDay.games.length : 0) + (R3.sel === R3.today ? R3.ptAll.length : 0)};
   $("#fbBar").innerHTML = upcoming.length || R3.sel !== "week" ? filterBar("fixtures", {
@@ -5047,7 +5115,8 @@ function render(){
   const FB_RULER = `<div class="ruler">
     <div>#</div><div>UK time</div><div>Home</div><div class="r-bar"><span>Home win</span><span>Draw</span><span>Away win</span></div>
     <div style="text-align:center">Result</div><div style="text-align:right">Away</div><div style="text-align:right">Conf.</div></div>`;
-  if(R3.sel === R3.yday) shown += playedDaySec(host, "fixtures", R3.yday, R3.py, D.topPerDay || 50, render, FB_RULER);
+  if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "fixture")); return; }
+  if(R3.past) shown += playedDaySec(host, "fixtures", R3.sel, R3.pd, D.topPerDay || 50, render, FB_RULER);
   if(R3.show(R3.today) && R3.pt.length && !upcoming.some(d => d.date === R3.today))
     shown += playedDaySec(host, "fixtures", R3.today, R3.pt, PLAYED_CAP, render, FB_RULER);
   upcoming.filter(d => R3.show(d.date)).forEach(day=>{
@@ -5106,7 +5175,7 @@ function render(){
     host.appendChild(sec);
   });
 
-  if(!shown && R3.sel !== "week") host.insertAdjacentHTML("beforeend", R3.sel === R3.yday && (btts0 || state.show === "edge" || state.show === "lopsided")
+  if(!shown && R3.sel !== "week") host.insertAdjacentHTML("beforeend", R3.past && (btts0 || state.show === "edge" || state.show === "lopsided")
     ? `<div class="empty">Started games show on the Clear winner board, without Edge only or Lopsided: the archive keeps no Both to score read, Edge flag or Lopsided mark for them.</div>`
     : fbEmpty("fixtures", `No fixtures on ${fmtDay(R3.sel)} match these filters.`));
   else if(!shown) host.insertAdjacentHTML("beforeend", !upcoming.length
@@ -5693,7 +5762,8 @@ function pinStatus(g){
   if(g.result) return g.result.void ? ["void", "Void"] : g.result.ok ? ["won", "Won"] : ["lost", "Lost"];
   const t = Date.parse(g.start), now = Date.now();
   if(now < t) return ["up", "Not started"];
-  return now - t < (PLAY_HOURS[g.sport] || 3) * 36e5 ? ["live", "In play"] : ["due", "Result due"];
+  // 3 Dec 2026: three days on, a result is not on its way (a postponed or abandoned game, or one no feed scored)
+  return now - t < (PLAY_HOURS[g.sport] || 3) * 36e5 ? ["live", "In play"] : now - t < 3 * 864e5 ? ["due", "Result due"] : ["due", "Not graded"];
 }
 /* 20 Nov 2026 (Douglas: "the won or lost tab should be on every tab for each
    sport listed"): a finished row on any sport's board shows Won / Lost and the
@@ -6119,7 +6189,7 @@ function renderSport(key){
   const R3 = boardDays("sport", [...new Set(sp.games.map(g => localDay(g.when)))].sort(),
     d => sp.games.filter(g => localDay(g.when) === d && keep(g)).length, s => s === key, (s, it) => s === key && keep(it));
   const scope = (R3.sel === "week" ? sp.games : sp.games.filter(g => localDay(g.when) === R3.sel))
-    .concat(R3.sel === R3.yday ? R3.pyAll : R3.show(R3.today) ? R3.ptAll : []);
+    .concat(R3.past ? R3.pdAll : R3.show(R3.today) ? R3.ptAll : []);
   host.innerHTML = `<div class="lede"><h2>${sp.name}</h2><p>${sportEvidence(sp)}</p>${key === "ncaab" ? tierKey() : ""}</div>${R3.html}${sp.games.length || R3.sel !== "week" ? tabBar("sport", scope, "games") : ""}`;
   if(!sp.games.length && R3.sel === "week" && !R3.pt.length){
     host.insertAdjacentHTML("beforeend", `<div class="empty">No ${sp.name} games in the next seven days.</div>`);
@@ -6129,7 +6199,8 @@ function renderSport(key){
   sp.games.filter(keep).forEach(g => (byDay[localDay(g.when)] = byDay[localDay(g.when)] || []).push(g));
   const order = fOrder("sport") === "time";
   let drawn = 0;
-  if(R3.sel === R3.yday) drawn += playedDaySec(host, "games", R3.yday, R3.py, 50, redraw, sportRuler());
+  if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "game")); return; }
+  if(R3.past) drawn += playedDaySec(host, "games", R3.sel, R3.pd, 50, redraw, sportRuler());
   [...new Set([...Object.keys(byDay), ...(R3.pt.length ? [R3.today] : [])])].sort().filter(R3.show).forEach(d => {
     const games = (byDay[d] || []).slice().sort(order ? (a,b) => String(a.when).localeCompare(String(b.when)) || b.confidence - a.confidence
                                                      : (a,b) => b.confidence - a.confidence);

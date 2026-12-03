@@ -621,6 +621,10 @@ jobs:
             echo "::warning::no tennis-record.js this run — tennis results will show their empty state"
           cp daylist.js daylist.json _site/ 2>/dev/null || \
             echo "::warning::no daylist this run — started picks will not show on today's list"
+          # 3 Dec 2026: the days behind, one file a UK day (daylist.py back_days), fetched by the
+          # page when a past day is opened on a sport tab or the Daily List.
+          cp -r days _site/ 2>/dev/null || \
+            echo "::warning::no days/ this run: the tabs will reach back to yesterday only"
           cp groupings-data.js groupings.json _site/ 2>/dev/null || \
             echo "::warning::no groupings this run — the Odds tab will show its empty state"
           cp slip.js slip.json _site/ 2>/dev/null || echo "::warning::no slip files this run"

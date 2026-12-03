@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-03-past-days: every sport tab turns back four weeks (tag pending)
+
+**For a reader:** Football, Tennis and every sport tab now have the last 28 days on the day ribbon, each day with every game that was played, the pick, Won or Lost and the score. The Daily List reaches the same 28 days (it stopped at a week). The ribbon runs the days behind, then Week, then Today and the days ahead, and opens on Yday, Week, Today.
+
+**What changed:** the tabs stopped at yesterday because `daylist.js` carries every started game for two days only (a Saturday is 380 KB, read before the first paint). `daylist.back_days` now writes each of the last 28 UK days to its own file (`days/<day>.js`, gitignored, copied to the site by deploy.yml), with results from the full graded files (`record-graded.json`, `sports-graded.json`; the page's records keep 14 days), and a 4 KB index in `daylist.js` (`back`). The page fetches a day's file the first time that day is opened (`loadDay`) and redraws. `boardDays` and `glancePast` read them; `dayRibbon` puts Week at today's place. A void pick from `sports-graded.json` reads Void; a started game with no result reads "Not graded" after three days.
+
+**Evidence:** Douglas's screenshot of the Football tab (Week, Today, Tmrw, nothing behind). Note: `claude/past-days-2026-12-03.md`.
+
+**Checked:** seven new tests (`tests/test_daylist_back.py`); full suite OK; `nametest.py` all clear; in Chrome at 400 and 1280 wide off a partial local build: every sport tab, 21 Nov on Football (676 fixtures), the same day on Tennis, the NFL, the NBA and college basketball, 14 Nov on the Daily List, a direct link to a past day, a missing day file, no page errors, no sideways scroll.
+
+**Files:** `daylist.py`, `index.html`, `.github/workflows/deploy.yml`, `.gitignore`, `tests/test_daylist_back.py`, `claude/past-days-2026-12-03.md`, `CLAUDE.md`.
+
+**Not changed:** How it went (its boards already turn back 14 days a sport), Bets, Scale, Starred, racing; the model, any rule, the record, any grade. `daylist.py` takes about 20 seconds longer.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-02-mail-edge-opponent: the emails name the Edge pick's opponent, and the Mailer tab settles them (tag pending)
 
 **For a reader:** the Daily List email's Edge picks read "Fenerbahçe v BB Erzurumspor" again, not "Fenerbahçe v 9.86", and the Mailer tab shows each sent Edge pick won or lost (28 Nov 7 of 10, 29 Nov 5 of 6, 30 Nov 1 of 3) instead of leaving every one open.
