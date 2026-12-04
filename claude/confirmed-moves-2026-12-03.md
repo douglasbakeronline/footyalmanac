@@ -95,3 +95,19 @@ moved:" on the wrong day, unpriced. `ALIASES` now maps "estac troyes" to
 the live board's 18 names). The next build should print "confirmed fr.1: 2
 fixture(s) moved" and drop both from "football moved:". The alias also reaches
 the price fallback (`af_same` reads `sources._norm`).
+
+## Austria and LaLiga 2 refused on one name each (4 Dec 2026)
+
+The 21:31 UTC build of 3 Dec still refused two leagues whole: "at.1: moved
+kick-offs not checked, club names unmatched: WSG Wattens" and "es.2: ...
+Celta de Vigo II". Both are API-Football's spellings of board clubs (WSG
+Tirol, RC Celta Fortuna) that `groupings.AF_SPELLINGS` already carried for
+prices since 26 and 27 Nov, but `confirm_moves` maps names through
+`sources._map_names`, which reads `ALIASES` only. `ALIASES` now maps "wsg
+wattens" to "wsg tirol" and "celta vigo ii" to "celta fortuna"
+(`tests/test_confirm_moves.py` `test_austria_laliga2_board_names_map`, on the
+board's 12 and 22 names; Celta de Vigo and Real Sociedad II stay apart). The
+same build confirmed de.1 3, fr.1 4, gr.1 2, pt.1 5, sco.1 2, so every other
+`AF_CONFIRM` league already reads. The next build should print a "confirmed
+at.1" and a "confirmed es.2" line in place of the two warnings. No Card rule
+touched (`CARD_RULE` 14).
