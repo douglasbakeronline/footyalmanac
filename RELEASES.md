@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-apisports-misses: API-Sports misses named in the build log (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** each leg API-Sports could not match to a game (rugby, the NBA, the NFL, MLB) is named in the build log ("apiSports noGame:") and `groupings.json` with the games of its day that share a name or a kick-off, Card-reachable legs first, so a spelling can be mapped on evidence.
+
+**Evidence:** the 4 Dec 16:22 UTC build priced six of the eleven 5 Dec rugby games from API-Sports and left five Card-reachable ones as estimates (Stade Toulousain v Racing 92 89%, Gloucester v Newcastle Falcons 94%, Cardiff Blues v Ulster, Montpellier v La Rochelle, Pau v Stade Francais), with every games list cached ("calls 0"). The same clubs missed on 28 Nov. `claude/apisports-misses-named-2026-12-04.md`.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any price, leg, Card rule (`CARD_RULE` 14), the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-mlb-recheck: MLB above quote, fourth look (tag pending)
 
 **What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-04.md`. No code, no model number.
