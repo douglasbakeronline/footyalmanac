@@ -1,0 +1,1096 @@
+{
+ "date": "2026-12-04",
+ "published": "2026-12-04T12:52:00Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.08,
+   "p": 0.573,
+   "pFair": 0.3788,
+   "implied": 0.4808,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "tennis",
+     "event": "Shuai Zhang v Mina Hodzic",
+     "pick": "Shuai Zhang",
+     "tour": "WTA",
+     "tournament": "Open Angers Loire Trélazé",
+     "players": [
+      "Shuai Zhang",
+      "Mina Hodzic"
+     ],
+     "comp": "Open Angers Loire Trélazé Quarterfinal",
+     "when": "2026-12-04T12:30:00Z",
+     "timeEst": false,
+     "date": "2026-12-04",
+     "id": "186877",
+     "fx": {
+      "id": "186877",
+      "espn": [
+       "Zhang Shuai",
+       "Mina Hodzic"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-04",
+      "time": "12:30",
+      "timeTbc": false,
+      "tournament": "Open Angers Loire Trélazé",
+      "round": "Quarterfinal",
+      "surface": "Hard",
+      "playerA": "Shuai Zhang",
+      "playerB": "Mina Hodzic",
+      "ratingA": {
+       "elo": 2087,
+       "matches": 358,
+       "surfaceElo": 1941
+      },
+      "ratingB": {
+       "elo": 1826,
+       "matches": 273,
+       "surfaceElo": 1706
+      },
+      "p": {
+       "a": 0.811,
+       "b": 0.189
+      },
+      "pick": "Shuai Zhang",
+      "confidence": 0.811,
+      "tier": "Strong",
+      "rankA": 104,
+      "rankB": null,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.7857,
+       "n": 42,
+       "cumHit": 0.7857,
+       "cumN": 42,
+       "quoted": 0.8229,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.811,
+     "p": 0.811,
+     "hit": 0.7857,
+     "n": 42,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.12,
+     "best": 1.12,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 6.18,
+     "draw": null,
+     "margin": 1.0547,
+     "pricedAt": "2026-12-04T05:59:54Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8929,
+     "pTested": 0.7857,
+     "fair": 0.8466,
+     "edge": -0.12,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.12
+    },
+    {
+     "sport": "football",
+     "event": "Dibba Al Hisn v Ittifaq",
+     "home": "Dibba Al Hisn",
+     "away": "Ittifaq",
+     "side": "h",
+     "pick": "Dibba Al Hisn",
+     "code": "af.303",
+     "comp": "Division 1",
+     "country": "United Arab Emirates",
+     "when": "2026-12-04T12:40:00Z",
+     "date": "2026-12-04",
+     "pModel": 0.7715,
+     "p": 0.7715,
+     "fx": {
+      "u21Side": false,
+      "league": "af.303",
+      "leagueName": "Division 1",
+      "short": "DIV",
+      "country": "United Arab Emirates",
+      "iso": "are",
+      "tier": 2,
+      "order": 618,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-04",
+      "time": "12:40",
+      "kickoff": "2026-12-04T12:40:00Z",
+      "home": {
+       "name": "Dibba Al Hisn",
+       "att": 1.28,
+       "def": 0.779,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "DWDDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 17,
+        "D": 5,
+        "L": 6,
+        "GF": 58,
+        "GA": 25,
+        "GD": 33,
+        "Pts": 56,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 10,
+        "W": 4,
+        "D": 4,
+        "L": 2,
+        "GF": 20,
+        "GA": 12,
+        "GD": 8,
+        "Pts": 16,
+        "PPG": 1.6
+       }
+      },
+      "away": {
+       "name": "Ittifaq",
+       "att": 0.642,
+       "def": 1.126,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "WLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 7,
+        "D": 3,
+        "L": 18,
+        "GF": 37,
+        "GA": 57,
+        "GD": -20,
+        "Pts": 24,
+        "PPG": 0.857
+       },
+       "now": {
+        "P": 10,
+        "W": 1,
+        "D": 2,
+        "L": 7,
+        "GF": 4,
+        "GA": 15,
+        "GD": -11,
+        "Pts": 5,
+        "PPG": 0.5
+       }
+      },
+      "p": {
+       "h": 0.7715,
+       "d": 0.1579,
+       "a": 0.0706
+      },
+      "xg": [
+       2.47,
+       0.61
+      ],
+      "btts": 0.493,
+      "over25": 0.5504,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7715,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.595,
+        0.2249,
+        0.1801
+       ],
+       "best": [
+        1.55,
+        4.33,
+        5.25
+       ],
+       "avg": [
+        1.51,
+        3.99,
+        4.98
+       ],
+       "ev": [
+        0.1958,
+        -0.3163,
+        -0.6294
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 8,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1579,
+     "multOnly": false,
+     "odds": 1.51,
+     "best": 1.55,
+     "books": 8,
+     "opp": 4.98,
+     "draw": 3.99,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.55,
+      "Bet365": 1.44,
+      "Betfair": 1.5,
+      "BetVictor": 1.45
+     },
+     "margin": 1.1145,
+     "pricedAt": "2026-12-04T05:58:12Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.6623,
+     "pTested": 0.7715,
+     "fair": 0.5943,
+     "edge": -0.1026,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.51
+    },
+    {
+     "sport": "rugby",
+     "event": "Edinburgh v Dragons",
+     "home": "Edinburgh",
+     "away": "Dragons",
+     "pick": "Edinburgh",
+     "comp": "URC",
+     "when": "2026-12-04T19:45Z",
+     "date": "2026-12-04",
+     "id": "604073",
+     "pModel": 0.9158,
+     "p": 0.9158,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604073",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-04T19:45Z",
+      "home": "Edinburgh",
+      "away": "Dragons",
+      "neutral": false,
+      "pHome": 0.9158,
+      "pick": "Edinburgh",
+      "confidence": 0.9158,
+      "tier": "Strong",
+      "eloH": 1527,
+      "eloA": 1263,
+      "gamesH": 78,
+      "gamesA": 69,
+      "hfa": 150,
+      "eloDiff": 414.7,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "12-31",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "31-10",
+        "opp": "Lions",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "29-12",
+        "opp": "Zebre",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "17-13",
+        "opp": "Stormers",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "W",
+        "score": "34-29",
+        "opp": "Ulster",
+        "home": false,
+        "date": "2026-09-25"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "35-14",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "14-31",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "31-38",
+        "opp": "Ospreys",
+        "home": true,
+        "date": "2026-10-09"
+       },
+       {
+        "r": "W",
+        "score": "38-26",
+        "opp": "Scarlets",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "D",
+        "score": "19-19",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 1,
+       "d": 0
+      },
+      "recordA": {
+       "w": 2,
+       "l": 2,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-05-09",
+        "home": "Dragons",
+        "away": "Edinburgh",
+        "score": "15-24"
+       },
+       {
+        "date": "2025-03-28",
+        "home": "Edinburgh",
+        "away": "Dragons",
+        "score": "38-5"
+       },
+       {
+        "date": "2023-10-21",
+        "home": "Dragons",
+        "away": "Edinburgh",
+        "score": "17-22"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.23,
+     "best": 1.22,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0798,
+     "opp": 4.3,
+     "bookOdds": {
+      "Bet365": 1.22,
+      "Betfair": 1.22
+     },
+     "pricedAt": "2026-12-04T04:57:43Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.813,
+     "pTested": 0.8768,
+     "fair": 0.7529,
+     "edge": -0.0739,
+     "context": {
+      "at": "2026-12-03T13:59:39Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Edinburgh are boosted by Scotland returnees, and Dragons have a new signing; I could not find a confirmed line-up or injury list for either side.",
+      "numbers": "URC 2026-27 after 5 games: Edinburgh are 5th on 19 points (4W 1L, PF 123, PA 95, +28). Dragons are 8th on 14 points (2W 1D 2L, PF 137, PA 128, +9). Last five (all.rugby, order not confirmed): Edinburgh won 4 and lost 1, including a 31-12 loss at Benetton and a 17-13 win over the Stormers; Dragons won 2, drew 1 and lost 2, most recently beating Zebre 35-14. Edinburgh won the last two meetings in Ma",
+      "reads": 1,
+      "reason": "I found no concrete reason to go against Edinburgh, but the 92% model figure looks high next to the 1.23 price (about 81% implied), since the table gap is small: Edinburgh have 19 points to Dragons' 14, per the Edinburgh Rugby preview (https://edinburghrugby.org/news-and-features/edinburgh-return-to",
+      "sources": [
+       {
+        "title": "Edinburgh return to URC action against Dragons - Edinburgh Rugby",
+        "url": "https://edinburghrugby.org/news-and-features/edinburgh-return-to-urc-action-against-dragons/"
+       },
+       {
+        "title": "URC League Table 2026/27 - URC Match Centre",
+        "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+       },
+       {
+        "title": "URC Table 2026 / 2027 - All.Rugby",
+        "url": "https://all.rugby/tournament/urc/table"
+       },
+       {
+        "title": "Edinburgh's options bolstered by Scotland returnees and a new signing for Dragons visit (via The Offside Line)",
+        "url": "https://theoffsideline.com/james-grayson-rewarded-for-bright-start-to-season-with-edinburgh-contract-extension"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.23,
+     "lastOdds": 1.23,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-04T12:52:00Z",
+     "lastPricedAt": "2026-12-04T12:52:54Z"
+    }
+   ],
+   "tested": 0.4079,
+   "short": false,
+   "tiers": [
+    "list"
+   ],
+   "bestOdds": 2.14,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-04T05:59:31Z",
+   "checked": "2026-12-04T05:59:31Z",
+   "lockAt": "2026-12-04T12:30:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-04T12:52:00Z"
+  },
+  {
+   "name": "List 2x",
+   "risk": "On trial: the list's picks, 1.15+",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.36,
+   "p": 0.5391,
+   "pFair": 0.3361,
+   "implied": 0.424,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 2,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Dibba Al Hisn v Ittifaq",
+     "home": "Dibba Al Hisn",
+     "away": "Ittifaq",
+     "side": "h",
+     "pick": "Dibba Al Hisn",
+     "code": "af.303",
+     "comp": "Division 1",
+     "country": "United Arab Emirates",
+     "when": "2026-12-04T12:40:00Z",
+     "date": "2026-12-04",
+     "pModel": 0.7715,
+     "p": 0.7715,
+     "fx": {
+      "u21Side": false,
+      "league": "af.303",
+      "leagueName": "Division 1",
+      "short": "DIV",
+      "country": "United Arab Emirates",
+      "iso": "are",
+      "tier": 2,
+      "order": 618,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-04",
+      "time": "12:40",
+      "kickoff": "2026-12-04T12:40:00Z",
+      "home": {
+       "name": "Dibba Al Hisn",
+       "att": 1.28,
+       "def": 0.779,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "DWDDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 17,
+        "D": 5,
+        "L": 6,
+        "GF": 58,
+        "GA": 25,
+        "GD": 33,
+        "Pts": 56,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 10,
+        "W": 4,
+        "D": 4,
+        "L": 2,
+        "GF": 20,
+        "GA": 12,
+        "GD": 8,
+        "Pts": 16,
+        "PPG": 1.6
+       }
+      },
+      "away": {
+       "name": "Ittifaq",
+       "att": 0.642,
+       "def": 1.126,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "WLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 7,
+        "D": 3,
+        "L": 18,
+        "GF": 37,
+        "GA": 57,
+        "GD": -20,
+        "Pts": 24,
+        "PPG": 0.857
+       },
+       "now": {
+        "P": 10,
+        "W": 1,
+        "D": 2,
+        "L": 7,
+        "GF": 4,
+        "GA": 15,
+        "GD": -11,
+        "Pts": 5,
+        "PPG": 0.5
+       }
+      },
+      "p": {
+       "h": 0.7715,
+       "d": 0.1579,
+       "a": 0.0706
+      },
+      "xg": [
+       2.47,
+       0.61
+      ],
+      "btts": 0.493,
+      "over25": 0.5504,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7715,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.595,
+        0.2249,
+        0.1801
+       ],
+       "best": [
+        1.55,
+        4.33,
+        5.25
+       ],
+       "avg": [
+        1.51,
+        3.99,
+        4.98
+       ],
+       "ev": [
+        0.1958,
+        -0.3163,
+        -0.6294
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 8,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1579,
+     "multOnly": false,
+     "odds": 1.51,
+     "best": 1.55,
+     "books": 8,
+     "opp": 4.98,
+     "draw": 3.99,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.55,
+      "Bet365": 1.44,
+      "Betfair": 1.5,
+      "BetVictor": 1.45
+     },
+     "margin": 1.1145,
+     "pricedAt": "2026-12-04T05:58:12Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.6623,
+     "pTested": 0.7715,
+     "fair": 0.5943,
+     "edge": -0.1026,
+     "basis": "model",
+     "firstOdds": 1.51
+    },
+    {
+     "sport": "tennis",
+     "event": "Darja Semenistaja v Diletta Cherubini",
+     "pick": "Darja Semenistaja",
+     "tour": "WTA",
+     "tournament": "Quito Open",
+     "players": [
+      "Darja Semenistaja",
+      "Diletta Cherubini"
+     ],
+     "comp": "Quito Open Quarterfinal",
+     "when": "2026-12-04T15:00:00Z",
+     "timeEst": false,
+     "date": "2026-12-04",
+     "id": "186915",
+     "fx": {
+      "id": "186915",
+      "espn": [
+       "Darja Semenistaja",
+       "Diletta Cherubini"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-04",
+      "time": "15:00",
+      "timeTbc": false,
+      "tournament": "Quito Open",
+      "round": "Quarterfinal",
+      "surface": "Hard",
+      "playerA": "Darja Semenistaja",
+      "playerB": "Diletta Cherubini",
+      "ratingA": {
+       "elo": 2005,
+       "matches": 419,
+       "surfaceElo": 1786
+      },
+      "ratingB": {
+       "elo": 1795,
+       "matches": 333,
+       "surfaceElo": 1599
+      },
+      "p": {
+       "a": 0.763,
+       "b": 0.237
+      },
+      "pick": "Darja Semenistaja",
+      "confidence": 0.763,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": null,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.8267,
+       "n": 75,
+       "cumHit": 0.8267,
+       "cumN": 75,
+       "quoted": 0.7739,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.763,
+     "p": 0.763,
+     "hit": 0.8267,
+     "n": 75,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.27,
+     "best": 1.27,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 3.87,
+     "draw": null,
+     "margin": 1.0483,
+     "pricedAt": "2026-12-04T05:59:54Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.7874,
+     "pTested": 0.763,
+     "fair": 0.7511,
+     "edge": -0.0461,
+     "context": {
+      "at": "2026-12-04T04:56:48Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant on fitness, but Semenistaja has spent over four and a half hours on court in two singles matches and is also entered in doubles.",
+      "numbers": "Semenistaja (Latvia, 4th seed) is WTA 164 and Cherubini (Italy) is WTA 360 on the Flashscore listing. Semenistaja's last five results, most recent first, are W (Egorova, 6-7 6-3 6-3), L, L, L, W; at Quito she beat Egorova in three sets and then Labrana 6-3 7-6. Cherubini beat Rencheli 6-1 6-3 in the second round. Other bookmakers have Semenistaja at about 1.16-1.17, which is shorter than the 1.27 ",
+      "reads": 1,
+      "reason": "I found no injury or retirement news for either player, and Semenistaja is the higher-ranked seed. I'm flagging it because she is also playing doubles and her recent singles form is mixed. The sources also disagree on the head-to-head (Flashscore shows her winning both meetings, Tennis Explorer show",
+      "sources": [
+       {
+        "title": "Tennis: Semeņistaja reaches Quito WTA 125 quarter-finals - S Ziņas",
+        "url": "https://szinas.com/en/sports/tennis-semenistaja-reaches-quito-wta-125-quarter-finals/"
+       },
+       {
+        "title": "Fernanda Labrana vs Darja Semenistaja - Tennis Majors",
+        "url": "https://www.tennismajors.com/matches/wta/quito-open/fernanda-labrana-vs-darja-semenistaja"
+       },
+       {
+        "title": "Tennis Explorer: Quito WTA",
+        "url": "https://www.tennisexplorer.com/quito-wta/2026/wta-women/"
+       },
+       {
+        "title": "Diletta Cherubini v Darja Semenistaja - Flashscore",
+        "url": "https://www.flashscoreusa.com/game/tennis/cherubini-diletta-ltparF2J/semenistaja-darja-fLqCAoUb/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.27,
+     "lastOdds": 1.29,
+     "lastBest": 1.29,
+     "lastAt": "2026-12-04T12:52:00Z",
+     "lastPricedAt": "2026-12-04T12:53:42Z"
+    },
+    {
+     "sport": "rugby",
+     "event": "Edinburgh v Dragons",
+     "home": "Edinburgh",
+     "away": "Dragons",
+     "pick": "Edinburgh",
+     "comp": "URC",
+     "when": "2026-12-04T19:45Z",
+     "date": "2026-12-04",
+     "id": "604073",
+     "pModel": 0.9158,
+     "p": 0.9158,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604073",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-04T19:45Z",
+      "home": "Edinburgh",
+      "away": "Dragons",
+      "neutral": false,
+      "pHome": 0.9158,
+      "pick": "Edinburgh",
+      "confidence": 0.9158,
+      "tier": "Strong",
+      "eloH": 1527,
+      "eloA": 1263,
+      "gamesH": 78,
+      "gamesA": 69,
+      "hfa": 150,
+      "eloDiff": 414.7,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "12-31",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "31-10",
+        "opp": "Lions",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "29-12",
+        "opp": "Zebre",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "17-13",
+        "opp": "Stormers",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "W",
+        "score": "34-29",
+        "opp": "Ulster",
+        "home": false,
+        "date": "2026-09-25"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "35-14",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "14-31",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "31-38",
+        "opp": "Ospreys",
+        "home": true,
+        "date": "2026-10-09"
+       },
+       {
+        "r": "W",
+        "score": "38-26",
+        "opp": "Scarlets",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "D",
+        "score": "19-19",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 1,
+       "d": 0
+      },
+      "recordA": {
+       "w": 2,
+       "l": 2,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-05-09",
+        "home": "Dragons",
+        "away": "Edinburgh",
+        "score": "15-24"
+       },
+       {
+        "date": "2025-03-28",
+        "home": "Edinburgh",
+        "away": "Dragons",
+        "score": "38-5"
+       },
+       {
+        "date": "2023-10-21",
+        "home": "Dragons",
+        "away": "Edinburgh",
+        "score": "17-22"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.23,
+     "best": 1.22,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0798,
+     "opp": 4.3,
+     "bookOdds": {
+      "Bet365": 1.22,
+      "Betfair": 1.22
+     },
+     "pricedAt": "2026-12-04T04:57:43Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.813,
+     "pTested": 0.8768,
+     "fair": 0.7529,
+     "edge": -0.0739,
+     "context": {
+      "at": "2026-12-03T13:59:39Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Edinburgh are boosted by Scotland returnees, and Dragons have a new signing; I could not find a confirmed line-up or injury list for either side.",
+      "numbers": "URC 2026-27 after 5 games: Edinburgh are 5th on 19 points (4W 1L, PF 123, PA 95, +28). Dragons are 8th on 14 points (2W 1D 2L, PF 137, PA 128, +9). Last five (all.rugby, order not confirmed): Edinburgh won 4 and lost 1, including a 31-12 loss at Benetton and a 17-13 win over the Stormers; Dragons won 2, drew 1 and lost 2, most recently beating Zebre 35-14. Edinburgh won the last two meetings in Ma",
+      "reads": 1,
+      "reason": "I found no concrete reason to go against Edinburgh, but the 92% model figure looks high next to the 1.23 price (about 81% implied), since the table gap is small: Edinburgh have 19 points to Dragons' 14, per the Edinburgh Rugby preview (https://edinburghrugby.org/news-and-features/edinburgh-return-to",
+      "sources": [
+       {
+        "title": "Edinburgh return to URC action against Dragons - Edinburgh Rugby",
+        "url": "https://edinburghrugby.org/news-and-features/edinburgh-return-to-urc-action-against-dragons/"
+       },
+       {
+        "title": "URC League Table 2026/27 - URC Match Centre",
+        "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+       },
+       {
+        "title": "URC Table 2026 / 2027 - All.Rugby",
+        "url": "https://all.rugby/tournament/urc/table"
+       },
+       {
+        "title": "Edinburgh's options bolstered by Scotland returnees and a new signing for Dragons visit (via The Offside Line)",
+        "url": "https://theoffsideline.com/james-grayson-rewarded-for-bright-start-to-season-with-edinburgh-contract-extension"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.23,
+     "lastOdds": 1.23,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-04T12:52:00Z",
+     "lastPricedAt": "2026-12-04T12:52:54Z"
+    }
+   ],
+   "tested": 0.3417,
+   "bestOdds": 2.42,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-04T05:59:31Z",
+   "checked": "2026-12-04T05:59:31Z",
+   "lockAt": "2026-12-04T12:40:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-04T12:52:00Z"
+  }
+ ]
+}
