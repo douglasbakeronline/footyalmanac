@@ -2595,13 +2595,20 @@ def stale_unplayed_line(rows, start):
     rows = sorted(rows, key=lambda r: r[1], reverse=True)
     cut = (start - timedelta(days=STALE_OLD_DAYS)).isoformat()
     recent = [r for r in rows if r[1] >= cut]
+    # 4 Dec 2026: rows outside the API-Football wider set (af.*), the core
+    # leagues, cups and internationals, are named first. On the 4 Dec 01:12 UTC build the one core game, Shakhtar v
+    # Livyi Bereh (ukr.1, 20 Nov), sat eighth behind Surinamese, Trinidadian
+    # and Cameroonian rows the Card can never take.
+    core = [r for r in recent if not str(r[0]).startswith("af.")]
+    recent = core + [r for r in recent if str(r[0]).startswith("af.")]
     old = len(rows) - len(recent)
     named = "; ".join(f"{c} {d} {h} v {a}" for c, d, h, a in recent[:STALE_SHOW])
     more = len(recent) - min(len(recent), STALE_SHOW)
     tail = (f"; and {more} more" if more else "") + (
         f"; {old} more dated over {STALE_OLD_DAYS} days back (most likely a past season's file)" if old else "")
     return (f"::warning::{len(rows)} unplayed fixture(s) dated before {start} "
-            f"are not on the board; the source may hold a postponed date: "
+            f"are not on the board ({len(core)} outside the wider af.* leagues, named first); "
+            f"the source may hold a postponed date: "
             + (named or "none recent") + tail)
 
 if __name__ == "__main__":

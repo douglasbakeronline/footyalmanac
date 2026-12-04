@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-stale-core: postponed core games named first in the build warning (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** the build's warning for unplayed fixtures dated before the window (`build.stale_unplayed_line`) names rows outside the API-Football wider set (core leagues, cups, internationals) first, then the af.* rows, newest first within each, and says how many there are. On the 4 Dec 01:12 UTC build the one core row, Shakhtar Donetsk v Livyi Bereh (ukr.1, 20 Nov), was eighth of 12 named, behind Surinamese, Trinidadian and Cameroonian games the Card can never take. A session reading the log for a postponed Card-reachable game now sees it first.
+
+**Evidence:** the 4 Dec 01:12 UTC deploy log (34 rows, 1 outside af.*). Test: `tests/test_stale_unplayed_line.py` `test_core_leagues_first`; full suite 1,766 tests pass, `nametest.py` clear.
+
+**Files:** `build.py`, `tests/test_stale_unplayed_line.py`.
+
+**Not changed:** which rows are counted, the board, any price, rule or record. `CARD_RULE` stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-confirm-names: Austrian and LaLiga 2 moved games checked again (tag pending)
 
 **For a reader:** Austrian Bundesliga and LaLiga 2 games the TV picks moved a day or two can now move to their real day on the board, so they are priced and can reach the Card, as Ligue 1's did from 3 Dec.

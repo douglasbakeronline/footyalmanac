@@ -24,6 +24,17 @@ class StaleLine(unittest.TestCase):
         self.assertIn("and 3 more", s)
         self.assertNotIn("days back", s)
 
+    def test_core_leagues_first(self):
+        # 4 Dec 2026: the one core game sat eighth behind wider-league rows
+        rows = [("af.887", "2026-12-03", "Masar", "Mega Sport"),
+                ("af.568", "2026-12-03", "Broki", "Inter Moengotapoe"),
+                ("ukr.1", "2026-11-20", "Shakhtar Donetsk", "Livyi Bereh"),
+                ("af.411", "2026-12-02", "PWD Bamenda", "Stade Renard")]
+        s = build.stale_unplayed_line(rows, date(2026, 12, 4))
+        self.assertIn("(1 outside the wider af.* leagues, named first)", s)
+        self.assertLess(s.index("Shakhtar"), s.index("Masar"))
+        self.assertLess(s.index("Masar"), s.index("PWD Bamenda"))
+
     def test_only_old(self):
         s = build.stale_unplayed_line([("x", "2024-01-01", "H", "A")], date(2026, 11, 26))
         self.assertIn("none recent", s)
