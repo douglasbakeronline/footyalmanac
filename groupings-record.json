@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-04T12:53:49Z",
+ "graded": "2026-12-04T15:41:12Z",
  "overall": {
   "groups": 176,
   "settled": 174,
@@ -7,8 +7,8 @@
   "z": -1.33,
   "lost": 121,
   "pending": 2,
-  "legs": 658,
-  "legsWon": 480,
+  "legs": 661,
+  "legsWon": 483,
   "returned": 147.73,
   "staked": 174,
   "returnedBest": 153.72,
@@ -210,12 +210,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 131,
-   "won": 113,
-   "rate": 0.8626,
-   "quoted": 0.8739,
-   "returned": 125.2,
-   "ret": -0.0443
+   "n": 132,
+   "won": 114,
+   "rate": 0.8636,
+   "quoted": 0.8732,
+   "returned": 126.75,
+   "ret": -0.0398
   },
   "notAtBook": {
    "n": 290,
@@ -224,20 +224,20 @@
    "quoted": 0.9156
   },
   "unchecked": {
-   "n": 52,
-   "won": 43,
-   "rate": 0.8269,
-   "quoted": 0.8404
+   "n": 54,
+   "won": 45,
+   "rate": 0.8333,
+   "quoted": 0.842
   },
   "bySport": {
    "football": {
     "atBook": {
-     "n": 37,
-     "won": 31,
-     "rate": 0.8378,
-     "quoted": 0.8386,
-     "returned": 36.11,
-     "ret": -0.0241
+     "n": 38,
+     "won": 32,
+     "rate": 0.8421,
+     "quoted": 0.8369,
+     "returned": 37.66,
+     "ret": -0.0089
     },
     "notAtBook": {
      "n": 10,
@@ -246,10 +246,10 @@
      "quoted": 0.8434
     },
     "unchecked": {
-     "n": 31,
-     "won": 24,
-     "rate": 0.7742,
-     "quoted": 0.8046
+     "n": 32,
+     "won": 25,
+     "rate": 0.7812,
+     "quoted": 0.8093
     }
    },
    "nba": {
@@ -340,10 +340,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 6,
-     "won": 4,
-     "rate": 0.6667,
-     "quoted": 0.8442
+     "n": 7,
+     "won": 5,
+     "rate": 0.7143,
+     "quoted": 0.8395
     }
    }
   },
@@ -740,9 +740,9 @@
    "rugby|gloucester rugby|newcastle falcons|2026-12-05": -1,
    "rugby|glasgow warriors|benetton treviso|2026-12-05": 0,
    "ncaab|duke blue devils|harvard crimson|2026-12-05": 1.0,
-   "ncaab|fairfield stags|manhattan jaspers|2026-12-05": 1.29,
-   "ncaab|high point panthers|wagner seahawks|2026-12-05": 1.0,
-   "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 1.22,
+   "ncaab|fairfield stags|manhattan jaspers|2026-12-05": 0,
+   "ncaab|high point panthers|wagner seahawks|2026-12-05": 0,
+   "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 1.29,
    "ncaab|north texas mean green|bradley braves|2026-12-05": 0,
    "ncaab|florida state seminoles|dayton flyers|2026-12-05": -1,
    "ncaab|stonehill skyhawks|holy cross crusaders|2026-12-05": -1,
@@ -765,6 +765,7 @@
    "ncaab|utah state aggies|montana grizzlies|2026-12-05": -1,
    "football|defence force|san juan jabloteh|2026-12-05": 0,
    "football|johor darul takzim|kuala lumpur fa|2026-12-06": 0,
+   "football|managua|unan managua|2026-12-06": 0,
    "nba|new york knicks|washington wizards|2026-12-06": -1,
    "ncaab|lamar cardinals|northwestern state demons|2026-12-06": -1,
    "ncaab|cal state fullerton titans|long beach state beach|2026-12-06": -1,
@@ -1285,8 +1286,8 @@
   "z": 0.24,
   "lost": 2,
   "pending": 1,
-  "legs": 16,
-  "legsWon": 13,
+  "legs": 17,
+  "legsWon": 14,
   "returned": 4.52,
   "staked": 4,
   "returnedBest": 4.57,
@@ -1310,8 +1311,8 @@
   "z": -0.27,
   "lost": 11,
   "pending": 1,
-  "legs": 62,
-  "legsWon": 47,
+  "legs": 64,
+  "legsWon": 49,
   "returned": 15.21,
   "staked": 17,
   "returnedBest": 15.69,
@@ -1682,9 +1683,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Shuai Zhang",
@@ -1700,8 +1701,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.811,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(2) Zhang Shuai (CHN) bt Mina Hodzic (GER) 6-1 6-4",
        "opp": 6.18,
        "rule12Fault": null,
        "r12": false
@@ -1720,8 +1721,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7715,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-0",
        "opp": 4.98,
        "rule12Fault": null,
        "r12": false
@@ -1768,9 +1769,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Dibba Al Hisn",
@@ -1786,8 +1787,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7715,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-0",
        "opp": 4.98,
        "rule12Fault": null,
        "r12": false
