@@ -48,6 +48,31 @@ class ConfirmMoves(unittest.TestCase):
         self.assertEqual(mapping["Estac Troyes"], "ES Troyes")
         self.assertEqual(mapping["Paris Saint Germain"], "Paris Saint-Germain")
 
+    def test_austria_laliga2_board_names_map(self):
+        # 3 Dec 2026, 21:31 UTC build: at.1 refused on "WSG Wattens", es.2 on
+        # "Celta de Vigo II" (API-Football's spellings)
+        at = ["Austria Lustenau", "Austria Wien", "FC Salzburg", "Grazer AK",
+              "LASK Linz", "Rapid Wien", "SCR Altach", "SV Ried", "Sturm Graz",
+              "TSV Hartberg", "WSG Tirol", "Wolfsberger"]
+        es = ["Albacete", "Almería", "Burgos", "CD Sabadell", "Castellón", "Ceuta",
+              "Cádiz", "Córdoba", "Eibar", "Eldense", "FC Andorra", "Girona",
+              "Granada", "Las Palmas", "Leganés", "Mallorca", "RC Celta Fortuna",
+              "Real Oviedo", "Real Sociedad II", "Real Valladolid", "Sporting Gijón",
+              "Tenerife"]
+        for pool, name, want in ((at, "WSG Wattens", "WSG Tirol"),
+                                 (es, "Celta de Vigo II", "RC Celta Fortuna")):
+            rows = [row(h, a, "2026-12-05") for h, a in zip(pool[::2], pool[1::2])]
+            af = [src(name, "Sturm Graz" if pool is at else "Real Oviedo",
+                      "2026-12-05", "17:00"),
+                  src("Real Sociedad II" if pool is es else "Rapid Vienna",
+                      "Burgos" if pool is es else "Hartberg", "2026-12-06", "15:00")]
+            mapping, bad = B._map_names(rows, af)
+            self.assertEqual(bad, [])
+            self.assertEqual(mapping[name], want)
+        # the first teams keep their own names
+        self.assertNotEqual(S._norm("Celta de Vigo"), S._norm("RC Celta Fortuna"))
+        self.assertNotEqual(S._norm("Real Sociedad II"), S._norm("RC Celta Fortuna"))
+
     def test_registered(self):
         for c in ("fr.1", "pt.1", "sco.1", "it.2"):
             self.assertIn(c, S.AF_CONFIRM)

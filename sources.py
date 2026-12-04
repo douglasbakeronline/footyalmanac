@@ -2332,6 +2332,12 @@ ALIASES = {
     # Toulouse v Paris Saint-Germain and Marseille v Nice stayed on the wrong
     # day, unpriced ("fr.1: moved kick-offs not checked ... Estac Troyes")
     "estac troyes": "es troyes",
+    # 4 Dec 2026: API-Football's Austrian and LaLiga 2 spellings
+    # (groupings.AF_SPELLINGS has both for prices); the 21:31 UTC build of
+    # 3 Dec refused at.1 and es.2 whole in build.confirm_moves on them
+    # ("moved kick-offs not checked, club names unmatched: WSG Wattens" and
+    # "... Celta de Vigo II"), so no TV-moved game in either league moved
+    "wsg wattens": "wsg tirol", "celta vigo ii": "celta fortuna",
 }
 
 

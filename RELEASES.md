@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-confirm-names: Austrian and LaLiga 2 moved games checked again (tag pending)
+
+**For a reader:** Austrian Bundesliga and LaLiga 2 games the TV picks moved a day or two can now move to their real day on the board, so they are priced and can reach the Card, as Ligue 1's did from 3 Dec.
+
+**What changed:** `sources.ALIASES` maps API-Football's "WSG Wattens" to WSG Tirol and "Celta de Vigo II" to RC Celta Fortuna. The 3 Dec 21:31 UTC build refused at.1 and es.2 whole in `build.confirm_moves` on those two names ("moved kick-offs not checked, club names unmatched"); `groupings.AF_SPELLINGS` had both for prices only.
+
+**Checked:** a new test on the live boards' names (12 and 22 clubs), the first teams kept apart; full suite OK; `nametest.py` all clear. The sandbox cannot fetch, so the next CI build is the real read: it should print "confirmed at.1" and "confirmed es.2" lines in place of the two warnings.
+
+**Files:** `sources.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-03-other-unpriced: the build log names the Card's unpriced tennis, rugby and NBA legs (tag pending)
 
 **What changed:** the build log and `groupings.json` now count and name the legs of the Card's other sports (tennis at 75%+, rugby and the NBA at 60%+) that no price source priced, by sport and within 24h of the start, each saying whether The Odds API's UK slate was read for it ("Card unpriced, other sports:", `sources.otherCardUnpriced`). Football had this line since 20 Nov; the others had none. The "prices:" summary now shows ESPN's matches by sport (it printed "espn: " with nothing after it on every build) and PinnWire's event count, and a line names The Odds API keys the day's cap left unread and the tournaments it has no key for.
