@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-college-sides: the college side tripwires read in the nightly review (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** the college side mark's pre-registered tripwire (away picks at 70%+, 100 picks, z -2: away picks of that sport leave the reserve) had no row in the nightly Card review, so it could fire unseen. The decisions table now has a row per college sport for away picks and for neutral picks; the neutral line is new and counts only picks published from 29 Nov, after the 28 Nov neutral-court fix (`sports.NEUTRAL_TRIP_FROM`, `by_side` `neutralSinceFix` / `neutralTripwire`).
+
+**Evidence:** HQ's `hq-reserve-other-sports` (z -3.8): reserve, 28 days, 980 graded, 68.9% v 73.6% (z -3.39); the gap is college basketball neutral (137, 56% v 71%, z -3.96) and away (53, 53% v 71%, z -2.90); home, college football, the NBA, the NFL and rugby within 1.6 SE. Neutral picks since the fix: 7. `claude/reserve-other-sports-gap-2026-12-04.md`.
+
+**Files:** `sports.py`, `tools/card_review_post.py`, `tests/test_sports.py`, `tests/test_review_college_sides.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any pick, probability, the list or reserve, any Card rule (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-stale-core: postponed core games named first in the build warning (tag pending)
 
 **For a reader:** nothing on the page changes.

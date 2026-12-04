@@ -117,6 +117,15 @@ WARY_MIN = 0.70
 # WARY_TRIP_N on the live record and sit WARY_TRIP_Z standard errors or more
 # under quote, away picks of that sport leave the reserve (a release, a note).
 WARY_TRIP_N, WARY_TRIP_Z = 100, -2.0
+# 4 Dec 2026: neutral picks get the same tripwire, read forward only from the
+# first UK day after college basketball's neutral-court fix went live (neutral0
+# and the early neutral slope, 28 Nov 2026, claude/model-reevaluation-2026-11-28.md).
+# Before it, neutral picks at 70%+ landed 55 of 88 v 69 quoted (z -3.7): the
+# fault the fix was for, so not counted again. When a sport's neutral picks at
+# WARY_MIN published from NEUTRAL_TRIP_FROM reach WARY_TRIP_N and sit
+# WARY_TRIP_Z or more under quote, neutral picks of that sport leave the
+# reserve (a release, a note). claude/reserve-other-sports-gap-2026-12-04.md
+NEUTRAL_TRIP_FROM = "2026-11-29"
 
 
 def wary(sport, pick_home, neutral):
@@ -134,6 +143,15 @@ def wary(sport, pick_home, neutral):
     return None
 
 
+def _side_tally(xs):
+    """Landed v quoted for a set of graded picks, or None when empty."""
+    if not xs:
+        return None
+    n = len(xs); w = sum(bool(r["ok"]) for r in xs); q = sum(r["confidence"] for r in xs) / n
+    z = (w - q * n) / math.sqrt(max(q * (1 - q) * n, 1e-9))
+    return {"n": n, "landed": w, "quoted": round(q, 4), "rate": round(w / n, 4), "z": round(z, 2)}
+
+
 def by_side(graded):
     """Landed v quoted by side for the WARY_SPORTS at WARY_MIN+, with the
     tripwire read. A tally of the record, never a fit."""
@@ -146,12 +164,14 @@ def by_side(graded):
             if not xs:
                 sides[side] = None
                 continue
-            n = len(xs); w = sum(bool(r["ok"]) for r in xs); q = sum(r["confidence"] for r in xs) / n
-            z = (w - q * n) / math.sqrt(max(q * (1 - q) * n, 1e-9))
-            sides[side] = {"n": n, "landed": w, "quoted": round(q, 4), "rate": round(w / n, 4), "z": round(z, 2)}
+            sides[side] = _side_tally(xs)
         a = sides.get("away")
+        fix = [r for r in rows if r.get("neutral") and (r.get("published") or "") >= NEUTRAL_TRIP_FROM]
+        nf = _side_tally(fix)
         out[sport] = {**sides, "tripwire": bool(a and a["n"] >= WARY_TRIP_N and a["z"] <= WARY_TRIP_Z),
-                      "rule": {"min": WARY_MIN, "n": WARY_TRIP_N, "z": WARY_TRIP_Z}}
+                      "neutralSinceFix": nf,
+                      "neutralTripwire": bool(nf and nf["n"] >= WARY_TRIP_N and nf["z"] <= WARY_TRIP_Z),
+                      "rule": {"min": WARY_MIN, "n": WARY_TRIP_N, "z": WARY_TRIP_Z, "neutralFrom": NEUTRAL_TRIP_FROM}}
     return out
 
 
