@@ -144,7 +144,7 @@ class CarryLastPrice(unittest.TestCase):
     def test_empty_answer_keeps_the_last_price(self):
         with tempfile.TemporaryDirectory() as d:
             self.go(d, self.PRICED, 0)
-            l, r = self.go(d, [], 3 * 3600)              # past the odds TTL: asked again, empty
+            l, r = self.go(d, [], 5 * 3600)              # past the odds TTL (far game: AS_ODDS_TTL_FAR): asked again, empty
             self.assertEqual((l.get("odds"), r.get("carried")), (1.4, 1))
             self.assertLess(l["pricedAt"], G.iso(datetime.now(timezone.utc) - timedelta(hours=2)))
             self.assertIn("carried 1", G.price_source_line("apiSports", r))
@@ -161,13 +161,99 @@ class CarryLastPrice(unittest.TestCase):
             self.go(d, self.PRICED, 0)
             new = [{"bookmakers": [{"name": "Bet365", "bets": [{"name": "Home/Away", "values": [
                 {"value": "Home", "odd": "1.50"}, {"value": "Away", "odd": "2.60"}]}]}]}]
-            l, _ = self.go(d, new, 3 * 3600)
+            l, _ = self.go(d, new, 5 * 3600)
             self.assertEqual(l["odds"], 1.5)
 
     def test_new_spellings(self):
         self.assertTrue(G.as_same("Newcastle Red Bulls", "Newcastle Falcons"))
         self.assertTrue(G.as_same("Stade Rochelais", "La Rochelle"))
         self.assertFalse(G.as_same("Newcastle Red Bulls", "Gloucester Rugby"))
+
+
+class AllowanceSpent(unittest.TestCase):
+    """4 Dec 2026 (evening): the rugby product's AS_DAY allowance was spent by
+    the 19:41 UTC build, so every games call was skipped, read as "0 games",
+    and all eleven 5 Dec rugby legs went back to estimates although their
+    last priced copies were on disk. A spent allowance or a failed call now
+    serves the last cached copy up to ODDS_CARRY_MAX old; Card-reachable legs
+    spend the allowance first; a game 12h+ away re-reads its odds every
+    AS_ODDS_TTL_FAR."""
+
+    PRICED = CarryLastPrice.PRICED
+
+    def fetcher(self, calls):
+        def f(url):
+            calls.append(url)
+            if "/games?" in url: return {"response": GAMES}
+            return {"response": self.PRICED}
+        return f
+
+    def age(self, d, secs):
+        t = time.time() - secs
+        for f in os.listdir(d):
+            if f.startswith("apisports2-"): os.utime(os.path.join(d, f), (t, t))
+
+    def go(self, d, L, calls, cap=None, now=NOW):
+        with mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}), \
+             mock.patch.object(G, "AS_DAY", G.AS_DAY if cap is None else cap):
+            rep = {}; G.price_api_sports(L, {"2026-12-05"}, rep, cache_dir=d, now=now, fetch=self.fetcher(calls))
+        return rep["apiSports"]
+
+    def castres(self):
+        return leg("Castres Olympique", "Lyon", when="2026-12-05T15:00:00Z")
+
+    def test_spent_allowance_serves_the_last_copy(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, [self.castres()], [])
+            self.age(d, 6 * 3600)                       # past both TTLs
+            L, calls = [self.castres()], []
+            r = self.go(d, L, calls, cap=0)
+            self.assertEqual(calls, [])
+            self.assertEqual(L[0].get("odds"), 1.4)
+            self.assertGreaterEqual(r["skipped"], 1)
+            self.assertEqual(r["carried"], 2)           # the games list and the odds
+            self.assertIn("skipped", G.price_source_line("apiSports", r))
+
+    def test_no_copy_past_the_carry_limit(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, [self.castres()], [])
+            self.age(d, G.ODDS_CARRY_MAX + 3600)
+            L = [self.castres()]
+            r = self.go(d, L, [], cap=0)
+            self.assertNotIn("odds", L[0])
+            self.assertEqual(r["noGame"][0]["why"], "notRead")
+            self.assertIn("day not read", G.apisports_miss_line(r))
+
+    def test_failed_call_serves_the_last_copy(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, [self.castres()], [])
+            self.age(d, 6 * 3600)
+            L = [self.castres()]
+            with mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}):
+                rep = {}; G.price_api_sports(L, {"2026-12-05"}, rep, cache_dir=d, now=NOW, fetch=lambda u: 1 / 0)
+            self.assertEqual(L[0].get("odds"), 1.4)
+
+    def test_card_reachable_legs_spend_first(self):
+        with tempfile.TemporaryDirectory() as d:
+            weak = leg("Pau", "Stade Francais", when="2026-12-05T10:00:00Z", p=0.40)   # earlier, not Card-reachable
+            strong = leg("Toulouse", "Racing 92", when="2026-12-05T20:05:00Z", p=0.89)
+            calls = []
+            self.go(d, [weak, strong], calls, cap=2)       # one games call, one odds call
+            self.assertEqual(strong.get("odds"), 1.4)
+            self.assertNotIn("odds", weak)
+            self.assertIn("game=1", calls[-1])
+
+    def test_far_game_odds_kept_longer(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, [self.castres()], [])            # 23h before the start
+            self.age(d, 2 * 3600)                       # past AS_ODDS_TTL, inside the far TTL
+            calls = []
+            self.go(d, [self.castres()], calls)
+            self.assertFalse([u for u in calls if "/odds?" in u])
+            near = datetime(2026, 12, 5, 9, 0, tzinfo=timezone.utc)   # 6h out
+            calls = []
+            self.go(d, [self.castres()], calls, now=near)
+            self.assertTrue([u for u in calls if "/odds?" in u])
 
 
 if __name__ == "__main__":

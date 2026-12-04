@@ -1281,6 +1281,12 @@ AS_DAY = 85            # of the free 100 a day per product, leaving room for a p
 AS_SKIP = {"ncaab", "cfb"}
 AS_GAMES_TTL = 4 * 3600
 AS_ODDS_TTL = 90 * 60
+# 4 Dec 2026 (evening): eleven 5 Dec rugby games re-read their odds every 90
+# minutes on every build from the morning, and the rugby allowance (AS_DAY)
+# was spent by the 19:41 UTC build. A game more than AS_FAR_H hours from
+# its start re-reads every AS_ODDS_TTL_FAR; nearer, every AS_ODDS_TTL.
+AS_ODDS_TTL_FAR = 4 * 3600
+AS_FAR_H = 12
 AS_GAP = 6.5           # seconds between calls to one product (free plan: 10 a minute)
 AS_AHEAD = 1           # the free plan only serves yesterday to tomorrow
 AS_BETS = ("Home/Away", "Match Winner", "3Way Result", "Moneyline", "Winner")
@@ -1380,16 +1386,27 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         return None
 
     last = {}
+    def stale(name):
+        # 4 Dec 2026 (evening): with the allowance spent every games call
+        # was skipped and read as "0 games", so all eleven 5 Dec rugby legs
+        # went to estimates with their last priced copies on disk. A call
+        # not made, or failed, serves the last copy up to ODDS_CARRY_MAX
+        # old, stamped with its own read time (pricedAt), as an empty odds
+        # answer already did.
+        old = cached(name, ODDS_CARRY_MAX)
+        if old is not None: rep["carried"] = rep.get("carried", 0) + 1
+        return old
+
     def call(host, path, name, ttl, carry=False):
         c = cached(name, ttl)
         if c is not None: rep["cached"] += 1; return c
-        if led["used"].get(host, 0) >= AS_DAY: rep["skipped"] += 1; return None
+        if led["used"].get(host, 0) >= AS_DAY: rep["skipped"] += 1; return stale(name)
         # The free plan allows 10 calls a minute per product: pace them.
         wait = AS_GAP - (time.time() - last.get(host, 0))
         if wait > 0 and not stub: time.sleep(wait)
         try: d = fetch(f"https://{host}{path}")
         except Exception as e:
-            report.setdefault("errors", []).append(f"api-sports {host}{path}: {type(e).__name__}"); return None
+            report.setdefault("errors", []).append(f"api-sports {host}{path}: {type(e).__name__}"); return stale(name)
         last[host] = time.time()
         led["used"][host] = led["used"].get(host, 0) + 1; rep["calls"] += 1
         items = d.get("response") or [] if isinstance(d, dict) else []
@@ -1398,7 +1415,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             # 25 Oct 2026: a rate-limit reply was cached as "no games" for four
             # hours, so nothing matched. Errors are logged, never cached.
             rep.setdefault("errors", []).append(f"{host.split('.')[1]} {path.split('?')[0]}: {list(errs)[:2] if isinstance(errs, dict) else errs}")
-            return items or None
+            return items or stale(name)
         path_ = os.path.join(cache_dir, f"apisports2-{name}.json")
         if carry and not items:
             # 4 Dec 2026: API-Sports answered an empty odds list for games it
@@ -1415,13 +1432,16 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
     want = [l for l in want if (l.get("date") or "") <= horizon]
     rep["legs"] = len(want)
     misses = []
-    for l in sorted(want, key=lambda l: l.get("when") or "9"):
+    # 4 Dec 2026 (evening): Card-reachable legs spend the allowance first
+    for l in sorted(want, key=lambda l: (not card_reach_other(l), l.get("when") or "9")):
         host = AS_HOST[l["sport"]]
         t = parse(l.get("when"))
         days = sorted(d for d in {(t or now).date().isoformat(), l["date"]} if d <= horizon)
-        game, seen = None, []
+        game, seen, unread = None, [], False
         for dd in days:
-            games = call(host, f"/games?date={dd}", f"{host.split('.')[1]}-games-{dd}", AS_GAMES_TTL) or []
+            games = call(host, f"/games?date={dd}", f"{host.split('.')[1]}-games-{dd}", AS_GAMES_TTL)
+            if games is None: unread = True
+            games = games or []
             seen.extend(games)
             for g in games:
                 tm = g.get("teams") or {}
@@ -1434,10 +1454,15 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
                     game = g; break
             if game: break
         if not game:
-            if not books_only: misses.append(_as_miss(l, seen, t))
+            if not books_only:
+                m = _as_miss(l, seen, t)
+                if unread and not seen: m["why"] = "notRead"
+                misses.append(m)
             continue
         gid_ = game.get("id")
-        items = call(host, f"/odds?game={gid_}", f"{host.split('.')[1]}-odds-{gid_}", AS_ODDS_TTL, carry=True) or []
+        far = t and (t - now).total_seconds() > AS_FAR_H * 3600
+        items = call(host, f"/odds?game={gid_}", f"{host.split('.')[1]}-odds-{gid_}",
+                     AS_ODDS_TTL_FAR if far else AS_ODDS_TTL, carry=True) or []
         if books_only:
             bo = _as_uk_books(items[0], same(l["pick"], l["home"])) if items else {}
             if bo: l["bookOdds"] = bo; rep["matched"] += 1
@@ -1596,7 +1621,7 @@ def price_source_line(name, r):
     if isinstance(r, dict) and r and all(isinstance(v, dict) and "legs" in v for v in r.values()):
         return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
     if isinstance(r, dict):
-        bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
+        bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "skipped", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
         return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
     return f"{name}: {r}" if r else None
 
@@ -1604,12 +1629,14 @@ def price_source_line(name, r):
 def apisports_miss_line(r):
     """The build log's "apiSports noGame:" line (4 Dec 2026), or None: each
     API-Sports leg no game matched, Card-reachable first, with how many games
-    its days listed and those beside it. "0 games" is a day not read (the
-    daily cap or an error), not a spelling."""
+    its days listed and those beside it. "day not read" is a day the daily
+    cap or an error left unread with no cached copy (4 Dec 2026 evening);
+    "0 games" a day read and empty."""
     if not isinstance(r, dict) or not r.get("noGame"): return None
     return (f"  apiSports noGame: {r.get('noGameN', len(r['noGame']))}: " + "; ".join(
         f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (", Card-reachable" if m["card"] else "")
-        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" if m["why"] == "noOdds" else f", {m['games']} games")
+        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" if m["why"] == "noOdds"
+           else ", day not read (allowance spent or error, no copy kept)" if m["why"] == "notRead" else f", {m['games']} games")
         + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")"
         for m in r["noGame"]))[:2500]
 

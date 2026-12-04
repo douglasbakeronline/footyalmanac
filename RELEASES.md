@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-apisports-allowance: rugby prices kept when API-Sports' daily allowance is spent (tag pending)
+
+**For a reader:** weekend rugby (and NBA, NFL, MLB) legs keep their last bookmaker price, marked with its read time, when API-Sports' daily allowance runs out, instead of falling back to model estimates in the evening.
+
+**What changed:** `price_api_sports` serves the last cached games list and odds (up to `ODDS_CARRY_MAX`, 36h) when a call is over the allowance or fails, counted as `carried`; Card-reachable legs spend the allowance first; a game 12h+ from its start re-reads its odds every 4h (`AS_ODDS_TTL_FAR`, `AS_FAR_H`) rather than every 90 minutes; the "prices:" line prints `skipped`, and "apiSports noGame:" says "day not read" in place of "0 games" for a day never read.
+
+**Evidence:** the 4 Dec builds: API-Sports matched 9 of 14 rugby legs from 01:05 to 16:22 UTC, 6 at 17:11 and 17:28, 0 at 19:41 and 19:56 with calls 0; all eleven 5 Dec games read "0 games", Glasgow v Benetton (92%) among them, and four Card-reachable legs within 24h were estimates. `claude/apisports-allowance-spent-2026-12-04.md`.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), `AS_DAY`, the model, the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-apisports-carry: rugby prices kept through an empty API-Sports read; Newcastle and La Rochelle spellings (tag pending)
 
 **For a reader:** rugby (and NBA, NFL, MLB) legs API-Sports priced earlier keep that price, marked with its read time, when a later read comes back empty, instead of falling back to a model estimate; Gloucester v Newcastle and Montpellier v La Rochelle can price.
