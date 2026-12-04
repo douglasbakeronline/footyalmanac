@@ -3242,8 +3242,23 @@ def _same_fixture(a, b):
     if ta is None or tb is None: return (a.get("date") or "") == (b.get("date") or "")
     return abs((ta - tb).total_seconds()) <= POOL_MOVE_DAYS * 86400
 
-def pool_rows(pool_dir=None):
+def series_over(path=None):
+    """Keys ("f|league|date|home|away") of best-of-three game 3s the build
+    dropped once the series ended 2-0 (build.decided_series,
+    current/series-over.json; daylist.series_over reads the same file)."""
+    try:
+        return set(json.load(open(path or os.path.join(HERE, "current", "series-over.json"))))
+    except (OSError, ValueError, TypeError):
+        return set()
+
+
+def pool_rows(pool_dir=None, over=None):
     """[(file date, row)] over every pool file, one row a fixture (13 Nov 2026).
+    4 Dec 2026: a football row whose key is in `over` (default
+    current/series-over.json) is left out: a game 3 written to the pool before
+    its series ended 2-0 is never played, so the funnel counted it a price gap
+    on a started day and the replay could stake it (Nashville v FC Cincinnati,
+    Vancouver v Real Salt Lake, 3 Dec; claude/pool-series-over-2026-12-04.md).
     archive_pool keys rows by (event, pick) within a day's file, so a fixture
     the source moves to another day gets a second row in the new day's file
     and the old row stays where it was, with its stale start and no later
@@ -3260,6 +3275,7 @@ def pool_rows(pool_dir=None):
     files = sorted(fn for fn in os.listdir(pool_dir) if fn.startswith("pool-") and fn.endswith(".json.gz")) \
         if os.path.isdir(pool_dir) else []
     rows, by_key = [], {}
+    over = series_over() if over is None else set(over)
     for fn in files:
         try:
             with gzip.open(os.path.join(pool_dir, fn), "rt", encoding="utf-8") as f:
@@ -3267,6 +3283,9 @@ def pool_rows(pool_dir=None):
         except (OSError, ValueError):
             continue
         for row in legs:
+            if over and row.get("sport") == "football" and \
+                    f"f|{row.get('code')}|{row.get('date') or fn[5:15]}|{row.get('home')}|{row.get('away')}" in over:
+                continue
             i = len(rows); rows.append((fn[5:15], row))
             by_key.setdefault((row.get("sport"), row.get("event"), row.get("pick")), []).append(i)
     drop = set()
