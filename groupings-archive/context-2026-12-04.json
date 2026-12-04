@@ -26,6 +26,33 @@
   ],
   "verdict": "caution"
  },
+ "Darja Semenistaja v Diletta Cherubini|Darja Semenistaja": {
+  "at": "2026-12-04T04:56:48Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant on fitness, but Semenistaja has spent over four and a half hours on court in two singles matches and is also entered in doubles.",
+  "numbers": "Semenistaja (Latvia, 4th seed) is WTA 164 and Cherubini (Italy) is WTA 360 on the Flashscore listing. Semenistaja's last five results, most recent first, are W (Egorova, 6-7 6-3 6-3), L, L, L, W; at Quito she beat Egorova in three sets and then Labrana 6-3 7-6. Cherubini beat Rencheli 6-1 6-3 in the second round. Other bookmakers have Semenistaja at about 1.16-1.17, which is shorter than the 1.27 ",
+  "reads": 1,
+  "reason": "I found no injury or retirement news for either player, and Semenistaja is the higher-ranked seed. I'm flagging it because she is also playing doubles and her recent singles form is mixed. The sources also disagree on the head-to-head (Flashscore shows her winning both meetings, Tennis Explorer show",
+  "sources": [
+   {
+    "title": "Tennis: Seme\u0146istaja reaches Quito WTA 125 quarter-finals - S Zi\u0146as",
+    "url": "https://szinas.com/en/sports/tennis-semenistaja-reaches-quito-wta-125-quarter-finals/"
+   },
+   {
+    "title": "Fernanda Labrana vs Darja Semenistaja - Tennis Majors",
+    "url": "https://www.tennismajors.com/matches/wta/quito-open/fernanda-labrana-vs-darja-semenistaja"
+   },
+   {
+    "title": "Tennis Explorer: Quito WTA",
+    "url": "https://www.tennisexplorer.com/quito-wta/2026/wta-women/"
+   },
+   {
+    "title": "Diletta Cherubini v Darja Semenistaja - Flashscore",
+    "url": "https://www.flashscoreusa.com/game/tennis/cherubini-diletta-ltparF2J/semenistaja-darja-fLqCAoUb/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Edinburgh v Dragons|Edinburgh": {
   "at": "2026-12-03T13:59:39Z",
   "model": "claude-sonnet-5-5",

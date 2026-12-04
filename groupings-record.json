@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-04T01:25:39Z",
+ "graded": "2026-12-04T04:58:52Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -7,8 +7,8 @@
   "z": -1.41,
   "lost": 121,
   "pending": 1,
-  "legs": 656,
-  "legsWon": 478,
+  "legs": 657,
+  "legsWon": 479,
   "returned": 145.42,
   "staked": 173,
   "returnedBest": 151.36,
@@ -210,17 +210,17 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 128,
-   "won": 110,
-   "rate": 0.8594,
-   "quoted": 0.8738,
-   "returned": 121.78,
-   "ret": -0.0486
+   "n": 130,
+   "won": 112,
+   "rate": 0.8615,
+   "quoted": 0.8741,
+   "returned": 123.98,
+   "ret": -0.0463
   },
   "notAtBook": {
-   "n": 286,
-   "won": 268,
-   "rate": 0.9371,
+   "n": 288,
+   "won": 270,
+   "rate": 0.9375,
    "quoted": 0.9156
   },
   "unchecked": {
@@ -254,12 +254,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 21,
-     "won": 16,
-     "rate": 0.7619,
-     "quoted": 0.8424,
-     "returned": 18.33,
-     "ret": -0.1271
+     "n": 22,
+     "won": 17,
+     "rate": 0.7727,
+     "quoted": 0.8405,
+     "returned": 19.53,
+     "ret": -0.1123
     },
     "notAtBook": {
      "n": 1,
@@ -276,17 +276,17 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 65,
-     "won": 58,
-     "rate": 0.8923,
-     "quoted": 0.9074,
-     "returned": 61.66,
-     "ret": -0.0514
+     "n": 66,
+     "won": 59,
+     "rate": 0.8939,
+     "quoted": 0.9086,
+     "returned": 62.66,
+     "ret": -0.0506
     },
     "notAtBook": {
-     "n": 275,
-     "won": 257,
-     "rate": 0.9345,
+     "n": 277,
+     "won": 259,
+     "rate": 0.935,
      "quoted": 0.9186
     },
     "unchecked": {
@@ -790,12 +790,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 11,
-   "landed": 6,
-   "rate": 0.5455,
-   "model": 0.729,
-   "fair": 0.6721,
-   "zModel": -1.39
+   "legs": 12,
+   "landed": 7,
+   "rate": 0.5833,
+   "model": 0.7351,
+   "fair": 0.6833,
+   "zModel": -1.21
   },
   "caution": {
    "legs": 24,
@@ -1308,8 +1308,8 @@
   "z": -0.55,
   "lost": 11,
   "pending": 1,
-  "legs": 60,
-  "legsWon": 45,
+  "legs": 61,
+  "legsWon": 46,
   "returned": 12.9,
   "staked": 16,
   "returnedBest": 13.33,
@@ -1680,9 +1680,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Pakhtakor",
@@ -1718,8 +1718,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8212,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "125-121",
        "opp": 4.68,
        "rule12Fault": null,
        "r12": false
