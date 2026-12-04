@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-04T08:54:45Z",
+ "graded": "2026-12-04T10:45:49Z",
  "overall": {
   "groups": 174,
   "settled": 174,
@@ -739,10 +739,10 @@
    "rugby|stade toulousain|racing 92|2026-12-05": -1,
    "rugby|gloucester rugby|newcastle falcons|2026-12-05": -1,
    "rugby|glasgow warriors|benetton treviso|2026-12-05": 0,
-   "ncaab|duke blue devils|harvard crimson|2026-12-05": 0,
-   "ncaab|fairfield stags|manhattan jaspers|2026-12-05": 0,
-   "ncaab|high point panthers|wagner seahawks|2026-12-05": 0,
-   "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 0,
+   "ncaab|duke blue devils|harvard crimson|2026-12-05": 1.0,
+   "ncaab|fairfield stags|manhattan jaspers|2026-12-05": 1.29,
+   "ncaab|high point panthers|wagner seahawks|2026-12-05": 1.0,
+   "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 1.22,
    "ncaab|north texas mean green|bradley braves|2026-12-05": 0,
    "ncaab|florida state seminoles|dayton flyers|2026-12-05": -1,
    "ncaab|stonehill skyhawks|holy cross crusaders|2026-12-05": -1,

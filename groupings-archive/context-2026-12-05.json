@@ -1,4 +1,31 @@
 {
+ "Mamelodi Sundowns v Polokwane City|Mamelodi Sundowns": {
+  "at": "2026-12-04T10:42:22Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Sundowns have eight players out including Le\u00f3n, Nuno Santos, Zwane and Antonio van Wyk, plus long-term absentees Mudau and Cupido, and their FIFA Intercontinental Cup semi-final on 12 December could prompt some rotation. Polokwane have no confirmed major absentees, and I found no confirmed line-ups.",
+  "numbers": "Sundowns are 1st with 29 points from 11 games (W9 D2 L0, GF 32 GA 10), while Polokwane are 12th with 8 points from 10 games (W1 D5 L4, GF 9 GA 14), per the SuperSport table. Bets.co.za says Sundowns have won 8 of their last 9 PSL games, Polokwane have lost 4 of their last 5 and failed to score in 4 of them, and Sundowns lead the head-to-head 11-3 with 3 draws, though Sundowns only edged the MTN8 m",
+  "reads": 1,
+  "reason": "Sundowns have eight players injured, including striker Brayan Le\u00f3n, Nuno Santos and Themba Zwane, and had a run of back-to-back defeats before their 5-1 win at Kruger United (khanlist.com/Citizen), but Polokwane are weak enough that this doesn't clearly push the win chance below 77%.",
+  "sources": [
+   {
+    "title": "High praise for hat-trick hero Iqraam Rayners (Khanlist/Citizen)",
+    "url": "https://khanlist.com/story/high-praise-for-hat-trick-hero-iqraam-rayners-c20c3fe6"
+   },
+   {
+    "title": "Mamelodi Sundowns vs Polokwane City (Bets.co.za)",
+    "url": "https://www.bets.co.za/soccer/south-african-premier-division/mamelodi-sundowns-vs-polokwane-city-predictions-20261203-0002/"
+   },
+   {
+    "title": "Betway Premiership Tables - SuperSport",
+    "url": "https://supersport.com/football/tour/882fc52f-14b7-4e7c-a259-5ff5d18bde67/tables"
+   },
+   {
+    "title": "Sundowns star cautions against underestimating struggling Polokwane City (Fullview)",
+    "url": "https://fullview.co.za/sundowns-star-cautions-against-underestimating-struggling-polokwane-city/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "RB Leipzig v 1. FSV Mainz 05|RB Leipzig": {
   "at": "2026-12-04T08:52:30Z",
   "model": "claude-sonnet-5-5",
@@ -22,6 +49,60 @@
    {
     "title": "Brauchen Wettkampfgl\u00fcck: Mainz 05 bei RB Leipzig nur Au\u00dfenseiter (Sportschau)",
     "url": "https://www.sportschau.de/regional/swr/swr-brauchen-wettkampfglueck-mainz-05-bei-rb-leipzig-nur-aussenseiter-100.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "TSV Hartberg v Grazer AK|TSV Hartberg": {
+  "at": "2026-12-04T10:42:22Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Hartberg are without Komposch and Fridrikas with Wilfinger doubtful, while GAK are still without Owusu with Koch doubtful, and Hermesh returns from suspension.",
+  "numbers": "Hartberg are 4th with 21 pts from 14 games (6W 3D 5L, 24 GF, 21 GA), form D L W W W, and have been unbeaten in five home games (4 wins) per their club site; Grazer AK are 11th with 10 pts (2W 4D 8L, 11 GF, 35 GA, the league's worst defence), form L L L L D, and Hartberg beat them 4-0 on 30 Oct and are unbeaten against them since GAK's return to the Bundesliga (5W 2D).",
+  "reads": 1,
+  "reason": "Nothing found clearly cuts Hartberg's chance below 68%, but the tipsterio.de preview lists Komposch (season-ending foot fracture), Fridrikas (cruciate, out until about April) and Wilfinger (a question mark) as Hartberg absentees, and no confirmed line-ups were published.",
+  "sources": [
+   {
+    "title": "2026\u201327 Austrian Football Bundesliga (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Austrian_Football_Bundesliga"
+   },
+   {
+    "title": "Letztes Heimspiel 2026 ein Derby - TSV Hartberg",
+    "url": "https://tsv-hartberg-fussball.at/letztes-heimspiel-2026-ein-derby/"
+   },
+   {
+    "title": "Hartberg vs GAK Tipp, Prognose & Aufstellung 05.12. (tipsterio.de)",
+    "url": "https://tipsterio.de/sportwetten-tipps/tsv-hartberg-vs-grazer-ak-wett-tipp-prognose-05-12-2026"
+   },
+   {
+    "title": "Hartberg vs Grazer AK: Kick-off Time and TV Channels (ysscores)",
+    "url": "https://www.ysscores.com/en/match/5846036/TSV-Hartberg-vs-Grazer-AK-1902"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Walsall v Crawley Town|Walsall": {
+  "at": "2026-12-04T10:42:22Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Walsall's Declan Skura is 'in the balance' for Saturday and Grant admits 'a few' fresh knocks after Newport, while Crawley lost Lewis Richards to injury on Tuesday and Johnny Russell returns from suspension.",
+  "numbers": "Walsall are 5th after 16 games with 27 points (W6 D9 L1) and a goal tally of 26 for, 14 against. Crawley are 24th (bottom) with 14 points (W3 D5 L8) and 15 for, 25 against. In all competitions, Walsall scored 7 and conceded 7 in their last 5, and Crawley scored 3 and conceded 6. Walsall drew 2-2 at Newport after trailing 2-0 and beat Northampton 3-0 before that, and Crawley lost 3-0 at home to Por",
+  "reads": 1,
+  "reason": "Walsall's defender Declan Skura is a doubt and head coach Lee Grant has hinted at further enforced changes (Express & Star), but Walsall are fifth with only one league loss against a bottom-placed Crawley, so the 67% isn't clearly lowered.",
+  "sources": [
+   {
+    "title": "'In the balance' - Lee Grant explains Walsall defender Declan Skura's absence (Express & Star)",
+    "url": "https://www.expressandstar.com/sport/football/walsall-fc/in-the-balance-lee-grant-explains-walsall-defender-declan-skuras-absence-9386828"
+   },
+   {
+    "title": "'Next 24 hours' - Walsall issue Declan Skura update amid fresh injury concerns (Express & Star)",
+    "url": "https://www.expressandstar.com/sport/football/walsall-fc/next-24-hours-walsall-issue-declan-skura-update-amid-fresh-injury-concerns-9435987"
+   },
+   {
+    "title": "Walsall-Crawley - League Two 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://creativezone.whoscored.com/matches/1990175/preview/england-league-two-2026-2027-walsall-crawley"
+   },
+   {
+    "title": "Walsall vs Crawley predictions and betting tips (Squawka)",
+    "url": "https://www.squawka.com/en/news/previews/walsall-vs-crawley-predictions-betting-tips-05-12-26/"
    }
   ],
   "verdict": "caution"
