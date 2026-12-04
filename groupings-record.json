@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-03T21:34:55Z",
+ "graded": "2026-12-04T01:05:36Z",
  "overall": {
   "groups": 174,
   "settled": 173,
@@ -210,12 +210,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 127,
-   "won": 109,
-   "rate": 0.8583,
-   "quoted": 0.8729,
-   "returned": 120.78,
-   "ret": -0.049
+   "n": 128,
+   "won": 110,
+   "rate": 0.8594,
+   "quoted": 0.8738,
+   "returned": 121.78,
+   "ret": -0.0486
   },
   "notAtBook": {
    "n": 286,
@@ -276,12 +276,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 64,
-     "won": 57,
-     "rate": 0.8906,
-     "quoted": 0.9061,
-     "returned": 60.66,
-     "ret": -0.0522
+     "n": 65,
+     "won": 58,
+     "rate": 0.8923,
+     "quoted": 0.9074,
+     "returned": 61.66,
+     "ret": -0.0514
     },
     "notAtBook": {
      "n": 275,
@@ -348,23 +348,6 @@
    }
   },
   "picks": {
-   "football|ghana|somalia|2026-11-12": 1.08,
-   "football|senegal|sudan|2026-11-12": 1.1,
-   "nba|chicago bulls|san antonio spurs|2026-11-12": 1.07,
-   "ncaab|st. john's red storm|colgate raiders|2026-11-12": 0,
-   "ncaab|michigan wolverines|marquette golden eagles|2026-11-12": 1.6,
-   "ncaab|vcu rams|njit highlanders|2026-11-12": 1.0,
-   "ncaab|houston cougars|jacksonville state gamecocks|2026-11-12": 0,
-   "ncaab|arkansas razorbacks|robert morris colonials|2026-11-12": 0,
-   "ncaab|tulsa golden hurricane|oral roberts golden eagles|2026-11-12": 0,
-   "ncaab|southern miss golden eagles|jackson state tigers|2026-11-12": 0,
-   "ncaab|ucla bruins|arkansas-pine bluff golden lions|2026-11-12": 0,
-   "ncaab|boise state broncos|oakland golden grizzlies|2026-11-12": 0,
-   "ncaab|nebraska cornhuskers|lindenwood lions|2026-11-12": 0,
-   "ncaab|uc irvine anteaters|lincoln (ca) oaklanders|2026-11-12": -1,
-   "ncaab|oregon ducks|mississippi valley state delta devils|2026-11-12": 0,
-   "ncaab|seattle u redhawks|utsa roadrunners|2026-11-12": 0,
-   "ncaab|george mason patriots|kansas city roos|2026-11-12": -1,
    "football|morocco|niger|2026-11-13": 1.08,
    "ncaab|coastal carolina chanticleers|virginia lynchburg dragons|2026-11-13": -1,
    "ncaab|towson tigers|loyola maryland greyhounds|2026-11-13": 0,
@@ -754,12 +737,12 @@
    "football|al shabab|al kuwait|2026-12-05": 0,
    "rugby|stade toulousain|racing 92|2026-12-05": -1,
    "rugby|gloucester rugby|newcastle falcons|2026-12-05": -1,
-   "rugby|glasgow warriors|benetton treviso|2026-12-05": -1,
+   "rugby|glasgow warriors|benetton treviso|2026-12-05": 0,
    "ncaab|duke blue devils|harvard crimson|2026-12-05": -1,
    "ncaab|fairfield stags|manhattan jaspers|2026-12-05": 0,
    "ncaab|high point panthers|wagner seahawks|2026-12-05": -1,
    "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 0,
-   "ncaab|north texas mean green|bradley braves|2026-12-05": -1,
+   "ncaab|north texas mean green|bradley braves|2026-12-05": 0,
    "ncaab|florida state seminoles|dayton flyers|2026-12-05": -1,
    "ncaab|stonehill skyhawks|holy cross crusaders|2026-12-05": -1,
    "ncaab|lsu tigers|hofstra pride|2026-12-05": -1,
@@ -800,7 +783,9 @@
    "ncaab|north texas mean green|mississippi valley state delta devils|2026-12-06": -1,
    "ncaab|james madison dukes|longwood lancers|2026-12-06": -1,
    "ncaab|texas a&m aggies|arkansas-pine bluff golden lions|2026-12-06": -1,
-   "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": -1
+   "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": -1,
+   "nba|minnesota timberwolves|la clippers|2026-12-07": -1,
+   "nba|denver nuggets|sacramento kings|2026-12-07": -1
   }
  },
  "cardContext": {
