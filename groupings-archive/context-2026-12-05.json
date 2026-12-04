@@ -1,0 +1,29 @@
+{
+ "RB Leipzig v 1. FSV Mainz 05|RB Leipzig": {
+  "at": "2026-12-04T08:52:30Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Lukeba is out for Leipzig, Marc Guiu and Assan Ou\u00e9draogo are also sidelined, and Mainz have Potulski and Mwene injured with Sano doubtful; no confirmed line-ups were found.",
+  "numbers": "Leipzig are 4th on 22 points from 11 games (GF 34, GA 16). They have won all 5 home games 23-2 and are unbeaten in five, after a 2-2 draw at Freiburg and a 3-1 Champions League win over Lens. Mainz are 12th on 13 points (GF 21, GA 23), with 1 win from 6 at home but 3 wins from 5 away. They lost four straight before a 2-1 win over Union Berlin.",
+  "reads": 1,
+  "reason": "Leipzig are unbeaten at home this season and nine points clear of Mainz, but Castello Lukeba is out and Mainz won their last two visits to Leipzig, including the most recent one in January 2026 (Bundesliga.com, Rhein-Zeitung).",
+  "sources": [
+   {
+    "title": "RB Leipzig-Mainz 05 - Bundesliga 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://www.whoscored.com/matches/1995502/preview/germany-bundesliga-2026-2027-rb-leipzig-mainz-05"
+   },
+   {
+    "title": "RB Leipzig vs Mainz prediction, preview & betting tips (Football Whispers)",
+    "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
+   },
+   {
+    "title": "Mainz 05 will Trend in Leipzig fortsetzen - Sano fraglich (Rhein-Zeitung)",
+    "url": "https://www.rhein-zeitung.de/rheinland-pfalz/mainz-05-will-trend-in-leipzig-fortsetzen-sano-fraglich_arid-4175043.html"
+   },
+   {
+    "title": "Brauchen Wettkampfgl\u00fcck: Mainz 05 bei RB Leipzig nur Au\u00dfenseiter (Sportschau)",
+    "url": "https://www.sportschau.de/regional/swr/swr-brauchen-wettkampfglueck-mainz-05-bei-rb-leipzig-nur-aussenseiter-100.html"
+   }
+  ],
+  "verdict": "caution"
+ }
+}
