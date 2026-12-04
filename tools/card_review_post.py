@@ -571,7 +571,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None, sides=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -838,6 +838,26 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             "ahead on both football-data seasons",
             now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
             "Douglas (the payout order is his; a second, labelled group changes the Card's shape)")
+    # 18. The college side tripwires (4 Dec 2026). sports.WARY_TRIP_N /
+    # WARY_TRIP_Z (15 Nov, away picks) and NEUTRAL_TRIP_FROM (4 Dec, neutral
+    # picks published after the 28 Nov neutral-court fix) were pre-registered
+    # with "a release, a note, no further question", but no review printed
+    # them. Read from sports-record.json `bySide`, a tally of the record
+    # (Rule 1: the record is read to act on a pre-registered line, never fitted).
+    # claude/reserve-other-sports-gap-2026-12-04.md
+    for sp, t in sorted((sides or {}).items()):
+        rule = t.get("rule") or {}
+        for kind, key, fired_key, since in (("away", "away", "tripwire", None),
+                                            ("neutral", "neutralSinceFix", "neutralTripwire", rule.get("neutralFrom"))):
+            if since is None and kind == "neutral":
+                continue
+            a = t.get(key)
+            now = (f"{a['n']} picks, {a['landed']} landed ({a['rate'] * 100:.0f}% v {a['quoted'] * 100:.0f}% quoted), z {a['z']:+.2f}"
+                   if a else "no picks yet")
+            row(f"College {kind} picks off the reserve ({sp})",
+                f"{rule.get('n', 100)}+ {kind} picks at {rule.get('min', 0.7) * 100:.0f}%+"
+                + (f" published from {since}" if since else "") + f", z {rule.get('z', -2.0):g} or under",
+                now, "**fired**" if t.get(fired_key) else "waiting", "the next session, without asking (a release, a note)")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
@@ -1653,7 +1673,7 @@ def review_body():
     lines += decisions_section(load("groupings-record.json"), rep, load("card-legs-history.json"), rep_close=rep_close,
                                withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
                                bookies=bookies_tally(), leads=lead_time_tally(),
-                               bands=price_band_tally())
+                               bands=price_band_tally(), sides=load("sports-record.json").get("bySide"))
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]

@@ -389,6 +389,26 @@ class SideMark(unittest.TestCase):
         few = S.by_side([row("ncaab", False, False)] * 99)
         self.assertFalse(few["ncaab"]["tripwire"])       # under WARY_TRIP_N
 
+    def test_neutral_tripwire_reads_from_the_fix(self):
+        """4 Dec 2026: neutral picks get the away tripwire, counted only from
+        NEUTRAL_TRIP_FROM (the 28 Nov neutral-court fix)."""
+        def row(ok, published, conf=0.8):
+            return {"sport": "ncaab", "home": "H", "away": "A", "pick": "H", "neutral": True,
+                    "ok": ok, "confidence": conf, "published": published}
+        before = [row(False, "2026-11-20T10:00:00Z")] * 150
+        t = S.by_side(before)
+        self.assertEqual(t["ncaab"]["neutral"]["n"], 150)
+        self.assertIsNone(t["ncaab"]["neutralSinceFix"])
+        self.assertFalse(t["ncaab"]["neutralTripwire"])   # the fix's own fault is not counted again
+        after = before + [row(False, "2026-11-29T00:10:00Z")] * 100
+        t = S.by_side(after)
+        self.assertEqual(t["ncaab"]["neutralSinceFix"]["n"], 100)
+        self.assertTrue(t["ncaab"]["neutralTripwire"])
+        self.assertFalse(t["ncaab"]["tripwire"])           # the away line is apart
+        low = S.by_side([row(False, "2026-12-01T00:00:00Z", conf=0.65)] * 120)
+        self.assertIsNone(low["ncaab"]["neutralSinceFix"])  # under WARY_MIN
+        self.assertEqual(t["ncaab"]["rule"]["neutralFrom"], S.NEUTRAL_TRIP_FROM)
+
 
 class CollegeTier(unittest.TestCase):
     """23 Nov 2026 (Douglas: "I like the idea of signaling bankers solid and
