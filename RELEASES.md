@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-mlb-recheck: MLB above quote, fourth look (tag pending)
+
+**What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-04.md`. No code, no model number.
+
+**Evidence:** the same 40 graded MLB games (27 landed v 22.1 expected, z +1.5; last game 1 Nov, offseason). History on the check window says 61.4% landed v 64.0% quoted; K 3 / hfa 15 / regress 0 already fitted on 12 Nov. Nothing new to test.
+
+**Files:** `claude/mlb-above-quote-recheck-2026-12-04.md`, `RELEASES.md`.
+
+**Not changed:** Elo settings, calibration.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-opp-under6-reread: Card legs with the opposition under 6, read again (tag pending)
 
 **What changed:** a note only, `claude/card-opp-under6-reread-2026-12-04.md`. No code, no model number.
