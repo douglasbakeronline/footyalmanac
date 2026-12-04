@@ -1421,7 +1421,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
                 if gt is None and g.get("timestamp"):
                     gt = datetime.fromtimestamp(g["timestamp"], timezone.utc)
                 if t and gt and abs((t - gt).total_seconds()) > 3 * 3600: continue
-                if same(h, l["home"]) and same(a, l["away"]):
+                if as_same(h, l["home"]) and as_same(a, l["away"]):
                     game = g; break
             if game: break
         if not game:
@@ -1434,7 +1434,11 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             if bo: l["bookOdds"] = bo; rep["matched"] += 1
             continue
         r = _as_side(items[0], same(l["pick"], l["home"])) if items else None
-        if not r: continue
+        if not r:
+            # 4 Dec 2026: a game found with no match-winner price yet
+            # (Stade Toulousain v Racing 92, 21h out) is named too
+            misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))]))
+            continue
         avg, best, book, n, mg = r
         r2 = _as_side(items[0], not same(l["pick"], l["home"]))
         l.update(odds=avg, best=best, bestBook=book, books=n, margin=mg, opp=r2[0] if r2 else None,
@@ -1463,6 +1467,24 @@ def _as_game_time(g):
     return gt
 
 
+# 4 Dec 2026: board names API-Sports spells another way, read from the first
+# "apiSports noGame:" line (the 4 Dec 16:48 UTC build), each beside its game
+# at the board's kick-off: ESPN's "Cardiff Blues" is API-Sports' "Cardiff
+# Rugby" (URC, Cardiff v Ulster 5 Dec 15:00) and "Pau" its "Section Paloise"
+# (Top 14, v Stade Francais Paris 5 Dec 20:00). Board name -> API-Sports
+# name, compared normalised and exact; the kick-off must still agree.
+AS_SPELLINGS = {
+    "Cardiff Blues": "Cardiff Rugby",
+    "Pau": "Section Paloise",
+}
+
+
+def as_same(api, board):
+    """same(), and a board name's API-Sports spelling (AS_SPELLINGS)."""
+    alt = AS_SPELLINGS.get(board)
+    return same(api, board) or bool(alt and norm(api) == norm(alt))
+
+
 def _as_miss(l, games, t):
     """One API-Sports leg no game matched (4 Dec 2026), named with the games
     of its days that share one of its names or start within the hour (`near`,
@@ -1472,15 +1494,19 @@ def _as_miss(l, games, t):
     "calls 0" and nothing to say whether a spelling, a kick-off or an
     unlisted game was the cause. `why` is "kickoff" when both names matched a
     game more than three hours from the board's start."""
-    near, why = [], "noGame"
+    named_, timed_, why = [], [], "noGame"
     for g in games:
         h, a = _as_game_names(g)
         gt = _as_game_time(g)
-        named = same(h, l["home"]) or same(a, l["away"]) or same(h, l["away"]) or same(a, l["home"])
+        named = as_same(h, l["home"]) or as_same(a, l["away"]) or as_same(h, l["away"]) or as_same(a, l["home"])
         timed = bool(t and gt and abs((t - gt).total_seconds()) <= 3600)
-        if same(h, l["home"]) and same(a, l["away"]): why = "kickoff"
-        if named or timed:
-            near.append(f"{h} v {a}" + (f" {gt.strftime('%d %H:%M')}" if gt else ""))
+        if as_same(h, l["home"]) and as_same(a, l["away"]): why = "kickoff"
+        txt = f"{h} v {a}" + (f" {gt.strftime('%d %H:%M')}" if gt else "")
+        # a game sharing a name first: the first read's four places went to
+        # games that only shared the hour (Montpellier v La Rochelle)
+        if named: named_.append(txt)
+        elif timed: timed_.append(txt)
+    near = named_ + timed_
     return {"sport": l["sport"], "comp": l.get("comp") or "?", "event": f"{l['home']} v {l['away']}",
             "when": l.get("when") or l.get("date"), "pModel": round(l.get("pModel") or 0, 3),
             "card": card_reach_other(l), "why": why, "games": len(games), "near": near[:4]}
@@ -1569,7 +1595,7 @@ def apisports_miss_line(r):
     if not isinstance(r, dict) or not r.get("noGame"): return None
     return (f"  apiSports noGame: {r.get('noGameN', len(r['noGame']))}: " + "; ".join(
         f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (", Card-reachable" if m["card"] else "")
-        + (", kick-off differs" if m["why"] == "kickoff" else "") + f", {m['games']} games"
+        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" if m["why"] == "noOdds" else f", {m['games']} games")
         + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")"
         for m in r["noGame"]))[:2500]
 

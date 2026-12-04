@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-apisports-rugby-spellings: Cardiff and Pau priced from API-Sports (tag pending)
+
+**For a reader:** URC games of Cardiff and Top 14 games of Pau take bookmaker prices from API-Sports, where they had been model estimates; Card-grade rugby legs among them can now reach the Card on a real price.
+
+**What changed:** `groupings.AS_SPELLINGS` (ESPN's Cardiff Blues is API-Sports' Cardiff Rugby, Pau is Section Paloise), read by `as_same` when a leg is matched to an API-Sports game; normalised and exact, the kick-off must still agree within three hours. The "apiSports noGame:" line now lists games sharing a name before games sharing only the hour, and names a matched game with no price yet ("game listed, no price yet").
+
+**Evidence:** the first "apiSports noGame:" read (4 Dec 16:48 UTC build) named Cardiff Blues v Ulster beside Cardiff Rugby v Ulster 15:00 and Pau v Stade Francais Paris beside Section Paloise v Stade Francais Paris 20:00, both Card-reachable (70%, 74%). `claude/apisports-misses-named-2026-12-04.md`.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record. Gloucester, Newcastle Falcons and La Rochelle wait for a read that names their games.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-apisports-misses: API-Sports misses named in the build log (tag pending)
 
 **For a reader:** nothing on the page changes.
