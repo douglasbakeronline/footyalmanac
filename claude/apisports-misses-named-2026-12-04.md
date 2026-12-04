@@ -1,0 +1,51 @@
+# API-Sports misses named in the build log (4 Dec 2026)
+
+Build session, 4 Dec 2026 (afternoon). No Card rule touched; `CARD_RULE` stays 14.
+
+## What the 3 Dec note asked for, and what Friday's build said
+
+`claude/card-unpriced-other-sports-2026-12-03.md` said the weekend's rugby
+legs should leave "Card unpriced, other sports" on Friday's builds, once
+API-Sports' free plan (`AS_AHEAD` 1) reached 5 Dec. On the 4 Dec 16:22 UTC
+build six of the eleven 5 Dec rugby games were priced by API-Sports
+(Sharks v Stormers, Perpignan v Clermont, Castres v Lyon, Saracens v
+Northampton, Glasgow v Benetton, Zebre v Munster) and five were not, all
+Card-reachable at rugby's 60% floor, four within 24h:
+
+| game | model |
+|---|---|
+| Stade Toulousain v Racing 92 | 89% |
+| Gloucester Rugby v Newcastle Falcons | 94% |
+| Cardiff Blues v Ulster | 70% |
+| Montpellier Herault v La Rochelle | 78% |
+| Pau v Stade Francais Paris | 74% |
+
+The summary read `apiSports: matched 9, legs 14, calls 0`: every day's
+games list was cached, so the five were not a cap or an error. The pool
+archive shows the same clubs missing before (28 Nov: La Rochelle, Pau,
+Racing 92, Bordeaux Begles, Bayonne and Lyon v Stade Toulousain went to
+PinnWire or stayed estimates while Stade Francais, Castres and Clermont
+priced from API-Sports). The likely cause is spelling (ESPN's "Stade
+Toulousain", "Newcastle Falcons", "Cardiff Blues" against API-Sports' own
+names), but the sandbox has no API-Sports key, and a guessed alias is worse
+than a miss (Rule 6).
+
+## What changed
+
+- `groupings._as_miss`: each API-Sports leg no game matched is kept with the
+  number of games its days listed, the games sharing one of its names or
+  starting within the hour of it (`near`), whether both names matched a game
+  three hours or more away (`why` "kickoff"), and whether the Card could take
+  it (`card_reach_other`). Card-reachable first, up to `NOFIXTURE_KEEP`, in
+  `groupings.json` `sources.apiSports.noGame` / `noGameN`.
+- `apisports_miss_line`: the build log's "apiSports noGame:" line. "0 games"
+  means the day was not read (cap or error), not a spelling.
+
+Log and report only: no price, leg, rule or record changes.
+
+## What to read next
+
+The next CI build prints the line. Each "near" game that is plainly the same
+fixture under another spelling earns an alias in the API-Sports match (both
+names and the kick-off must still agree); a leg with no near game is a game
+API-Sports does not list.

@@ -1405,13 +1405,15 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
     horizon = (now.date() + timedelta(days=AS_AHEAD)).isoformat()
     want = [l for l in want if (l.get("date") or "") <= horizon]
     rep["legs"] = len(want)
+    misses = []
     for l in sorted(want, key=lambda l: l.get("when") or "9"):
         host = AS_HOST[l["sport"]]
         t = parse(l.get("when"))
         days = sorted(d for d in {(t or now).date().isoformat(), l["date"]} if d <= horizon)
-        game = None
+        game, seen = None, []
         for dd in days:
             games = call(host, f"/games?date={dd}", f"{host.split('.')[1]}-games-{dd}", AS_GAMES_TTL) or []
+            seen.extend(games)
             for g in games:
                 tm = g.get("teams") or {}
                 h, a = (tm.get("home") or {}).get("name", ""), (tm.get("away") or {}).get("name", "")
@@ -1422,7 +1424,9 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
                 if same(h, l["home"]) and same(a, l["away"]):
                     game = g; break
             if game: break
-        if not game: continue
+        if not game:
+            if not books_only: misses.append(_as_miss(l, seen, t))
+            continue
         gid_ = game.get("id")
         items = call(host, f"/odds?game={gid_}", f"{host.split('.')[1]}-odds-{gid_}", AS_ODDS_TTL) or []
         if books_only:
@@ -1440,7 +1444,46 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         rep["matched"] += 1
     with open(led_path, "w") as f: json.dump(led, f)
     rep["used"] = led["used"]
+    if misses:
+        misses.sort(key=lambda m: (not m["card"], m["when"] or "9"))
+        rep["noGame"] = misses[:NOFIXTURE_KEEP]
+        rep["noGameN"] = len(misses)
     report["apiSportsBooks" if books_only else "apiSports"] = rep
+
+
+def _as_game_names(g):
+    tm = g.get("teams") or {}
+    return (tm.get("home") or {}).get("name", ""), (tm.get("away") or {}).get("name", "")
+
+
+def _as_game_time(g):
+    gt = parse(g.get("date")) if isinstance(g.get("date"), str) else None
+    if gt is None and g.get("timestamp"):
+        gt = datetime.fromtimestamp(g["timestamp"], timezone.utc)
+    return gt
+
+
+def _as_miss(l, games, t):
+    """One API-Sports leg no game matched (4 Dec 2026), named with the games
+    of its days that share one of its names or start within the hour (`near`,
+    "Home v Away HH:MM"), as football's noFixture is: the 4 Dec 16:22 build
+    left five of the eleven 5 Dec rugby games unpriced (Stade Toulousain v
+    Racing 92 at 89%, Gloucester Rugby v Newcastle Falcons at 94%) with
+    "calls 0" and nothing to say whether a spelling, a kick-off or an
+    unlisted game was the cause. `why` is "kickoff" when both names matched a
+    game more than three hours from the board's start."""
+    near, why = [], "noGame"
+    for g in games:
+        h, a = _as_game_names(g)
+        gt = _as_game_time(g)
+        named = same(h, l["home"]) or same(a, l["away"]) or same(h, l["away"]) or same(a, l["home"])
+        timed = bool(t and gt and abs((t - gt).total_seconds()) <= 3600)
+        if same(h, l["home"]) and same(a, l["away"]): why = "kickoff"
+        if named or timed:
+            near.append(f"{h} v {a}" + (f" {gt.strftime('%d %H:%M')}" if gt else ""))
+    return {"sport": l["sport"], "comp": l.get("comp") or "?", "event": f"{l['home']} v {l['away']}",
+            "when": l.get("when") or l.get("date"), "pModel": round(l.get("pModel") or 0, 3),
+            "card": card_reach_other(l), "why": why, "games": len(games), "near": near[:4]}
 
 
 # ---------- PinnWire: Pinnacle prices (25 Oct 2026) ----------
@@ -1516,6 +1559,19 @@ def price_source_line(name, r):
         bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
         return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
     return f"{name}: {r}" if r else None
+
+
+def apisports_miss_line(r):
+    """The build log's "apiSports noGame:" line (4 Dec 2026), or None: each
+    API-Sports leg no game matched, Card-reachable first, with how many games
+    its days listed and those beside it. "0 games" is a day not read (the
+    daily cap or an error), not a spelling."""
+    if not isinstance(r, dict) or not r.get("noGame"): return None
+    return (f"  apiSports noGame: {r.get('noGameN', len(r['noGame']))}: " + "; ".join(
+        f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (", Card-reachable" if m["card"] else "")
+        + (", kick-off differs" if m["why"] == "kickoff" else "") + f", {m['games']} games"
+        + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")"
+        for m in r["noGame"]))[:2500]
 
 
 def price(L, dates):
@@ -4312,6 +4368,10 @@ def main():
             f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (f", {m['hours']:.0f}h out" if m.get("hours") is not None else "")
             + (", UK slate read" if m["uk"] else ", not asked of The Odds API") + ")"
             for m in ou["legs"])[:1500] if ou["legs"] else ""), file=sys.stderr)
+    # 4 Dec 2026: the API-Sports legs no game matched, with the games beside
+    # them, so a spelling can be mapped from the log (apisports_miss_line)
+    ml = apisports_miss_line(report.get("apiSports"))
+    if ml: print(ml, file=sys.stderr)
     # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
     # here maps to, and those the country fallback tried (_country_keys)
     oaf = report.get("oddsApiFootball")
