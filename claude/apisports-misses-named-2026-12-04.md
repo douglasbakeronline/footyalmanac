@@ -49,3 +49,24 @@ The next CI build prints the line. Each "near" game that is plainly the same
 fixture under another spelling earns an alias in the API-Sports match (both
 names and the kick-off must still agree); a leg with no near game is a game
 API-Sports does not list.
+
+## The first read (4 Dec 16:48 UTC build) and what followed
+
+`apiSports noGame: 4`, 71 rugby games listed for 5 Dec:
+
+- URC: Cardiff Blues v Ulster beside **Cardiff Rugby v Ulster 15:00**.
+- Top 14: Pau v Stade Francais Paris beside **Section Paloise v Stade
+  Francais Paris 20:00**.
+- Premiership: Gloucester Rugby v Newcastle Falcons and Top 14: Montpellier
+  Herault v La Rochelle beside games that only shared the hour: the four
+  places in `near` filled with same-time games before any that shared a name.
+- Stade Toulousain v Racing 92 was not named: it matched a game whose odds
+  list was empty, a case the first line left out.
+
+Shipped the same afternoon (second release): `AS_SPELLINGS` (Cardiff Blues
+-> Cardiff Rugby, Pau -> Section Paloise; normalised and exact, the kick-off
+still within three hours) read by `as_same` in the match and in `_as_miss`;
+games sharing a name listed before games sharing only the hour; a matched
+game with no match-winner price named as "game listed, no price yet"
+(`why` "noOdds"). Gloucester, Newcastle and La Rochelle wait for the next
+read; each spelling goes in only beside its game.

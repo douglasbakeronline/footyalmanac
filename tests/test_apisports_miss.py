@@ -45,9 +45,9 @@ class ApiSportsMiss(unittest.TestCase):
         r = run([leg("Pau", "Stade Francais Paris", when="2026-12-05T17:00:00Z")])
         self.assertEqual(r["noGame"][0]["why"], "kickoff")
 
-    def test_matched_leg_is_not_a_miss(self):
+    def test_matched_game_without_odds_is_no_odds_not_no_game(self):
         r = run([leg("Castres Olympique", "Lyon", when="2026-12-05T15:00:00Z")])
-        self.assertNotIn("noGame", r)
+        self.assertEqual((r["noGame"][0]["why"], r["noGame"][0]["near"]), ("noOdds", ["Castres v Lyon"]))
 
     def test_card_reachable_first_and_line(self):
         r = run([leg("Gloucester Rugby", "Newcastle Falcons", when="2026-12-05T10:00:00Z", p=0.40),
@@ -66,6 +66,57 @@ class ApiSportsMiss(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}):
             rep = {}; G.price_api_sports(L, {"2026-12-05"}, rep, cache_dir=d, now=NOW, fetch=fetch, books_only=True)
         self.assertNotIn("noGame", rep.get("apiSportsBooks") if isinstance(rep.get("apiSportsBooks"), dict) else {})
+
+
+class RugbySpellings(unittest.TestCase):
+    """4 Dec 2026: the first "apiSports noGame:" read named ESPN's Cardiff
+    Blues and Pau beside API-Sports' Cardiff Rugby and Section Paloise."""
+
+    def games(self):
+        return [{"id": 5, "date": "2026-12-05T15:00:00+00:00", "teams": {"home": {"name": "Cardiff Rugby"}, "away": {"name": "Ulster"}}},
+                {"id": 6, "date": "2026-12-05T20:00:00+00:00", "teams": {"home": {"name": "Section Paloise"}, "away": {"name": "Stade Francais Paris"}}},
+                {"id": 7, "date": "2026-12-05T20:05:00+00:00", "teams": {"home": {"name": "Toulouse"}, "away": {"name": "Racing 92"}}}]
+
+    def fetch(self, url):
+        if "/games?" in url: return {"response": self.games()}
+        if "/odds?game=7" in url: return {"response": []}            # listed, not priced yet
+        return {"response": [{"bookmakers": [{"name": "Bet365", "bets": [{"name": "Home/Away", "values": [
+            {"value": "Home", "odd": "1.30"}, {"value": "Away", "odd": "3.40"}]}]}]}]}
+
+    def run_(self, L):
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}):
+            rep = {}; G.price_api_sports(L, {"2026-12-05"}, rep, cache_dir=d, now=NOW, fetch=self.fetch)
+        return rep["apiSports"]
+
+    def test_cardiff_and_pau_price(self):
+        L = [dict(leg("Cardiff Blues", "Ulster", when="2026-12-05T15:00:00Z"), comp="URC"),
+             leg("Pau", "Stade Francais Paris", when="2026-12-05T20:00:00Z")]
+        r = self.run_(L)
+        self.assertEqual([l.get("odds") for l in L], [1.3, 1.3])
+        self.assertEqual(r["matched"], 2)
+
+    def test_spelling_needs_the_kickoff(self):
+        L = [leg("Pau", "Stade Francais Paris", when="2026-12-06T02:00:00Z")]
+        self.run_(L)
+        self.assertNotIn("odds", L[0])
+
+    def test_alias_is_exact(self):
+        self.assertTrue(G.as_same("Cardiff Rugby", "Cardiff Blues"))
+        self.assertFalse(G.as_same("Cardiff Rugby W", "Cardiff Blues"))
+        self.assertFalse(G.as_same("Section Paloise", "Stade Toulousain"))
+
+    def test_listed_game_with_no_price_is_named(self):
+        r = self.run_([leg("Toulouse", "Racing 92")])
+        self.assertEqual(r["noGame"][0]["why"], "noOdds")
+        self.assertEqual(r["noGame"][0]["near"], ["Toulouse v Racing 92"])
+        self.assertIn("(89%, Card-reachable, game listed, no price yet; near: Toulouse v Racing 92)", G.apisports_miss_line(r))
+
+    def test_a_shared_name_comes_before_a_shared_hour(self):
+        games = [{"id": i, "date": "2026-12-05T15:00:00+00:00", "teams": {"home": {"name": f"Club {i}"}, "away": {"name": f"Side {i}"}}}
+                 for i in range(5)] + [{"id": 9, "date": "2026-12-05T15:00:00+00:00", "teams": {"home": {"name": "Montpellier"}, "away": {"name": "Stade Rochelais"}}}]
+        m = G._as_miss(leg("Montpellier Herault", "La Rochelle", when="2026-12-05T15:00:00Z"), games,
+                       G.parse("2026-12-05T15:00:00Z"))
+        self.assertEqual(m["near"][0], "Montpellier v Stade Rochelais 05 15:00")
 
 
 if __name__ == "__main__":
