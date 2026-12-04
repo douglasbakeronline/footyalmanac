@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-opp-under6-reread: Card legs with the opposition under 6, read again (tag pending)
+
+**What changed:** a note only, `claude/card-opp-under6-reread-2026-12-04.md`. No code, no model number.
+
+**Evidence:** football-data legs (model 60%+, 1.15-1.90), under-6 opposition: fit 81 legs 63.0% v 64.9% modelled (-6.4% at price), check 29 legs 72.4% v 64.3% (+7.5%), pooled 110 legs 65.5% v 64.7% (-2.8%); 6+ bands land 5 to 10 points above the model. The live shortfall (36 of 55) agrees with the fit season; a floor does not pass the gate (`m7opp5` pooled 49 groups +13.1% v live 55 groups +16.5%).
+
+**Files:** `claude/card-opp-under6-reread-2026-12-04.md`, `RELEASES.md`.
+
+**Not changed:** the Card's rule, `CARD_OPP_MIN`, `CARD_MODEL_OPP_MIN`, any replay variant.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-pool-series-over: unplayed play-off game 3s out of the pool reads (tag pending)
 
 **For a reader:** nothing on the page changes.
