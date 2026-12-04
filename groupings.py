@@ -1380,7 +1380,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         return None
 
     last = {}
-    def call(host, path, name, ttl):
+    def call(host, path, name, ttl, carry=False):
         c = cached(name, ttl)
         if c is not None: rep["cached"] += 1; return c
         if led["used"].get(host, 0) >= AS_DAY: rep["skipped"] += 1; return None
@@ -1399,7 +1399,16 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             # hours, so nothing matched. Errors are logged, never cached.
             rep.setdefault("errors", []).append(f"{host.split('.')[1]} {path.split('?')[0]}: {list(errs)[:2] if isinstance(errs, dict) else errs}")
             return items or None
-        with open(os.path.join(cache_dir, f"apisports2-{name}.json"), "w") as f: json.dump(items, f)
+        path_ = os.path.join(cache_dir, f"apisports2-{name}.json")
+        if carry and not items:
+            # 4 Dec 2026: API-Sports answered an empty odds list for games it
+            # had priced that morning (Glasgow v Benetton, Zebre v Munster,
+            # Saracens v Northampton, the 17:23 UTC build), and the empty
+            # copy replaced the good one. The last priced copy is kept, up
+            # to ODDS_CARRY_MAX old, still stamped with its own read time.
+            old = cached(name, ODDS_CARRY_MAX)
+            if old: rep["carried"] = rep.get("carried", 0) + 1; return old
+        with open(path_, "w") as f: json.dump(items, f)
         return items
 
     horizon = (now.date() + timedelta(days=AS_AHEAD)).isoformat()
@@ -1428,7 +1437,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             if not books_only: misses.append(_as_miss(l, seen, t))
             continue
         gid_ = game.get("id")
-        items = call(host, f"/odds?game={gid_}", f"{host.split('.')[1]}-odds-{gid_}", AS_ODDS_TTL) or []
+        items = call(host, f"/odds?game={gid_}", f"{host.split('.')[1]}-odds-{gid_}", AS_ODDS_TTL, carry=True) or []
         if books_only:
             bo = _as_uk_books(items[0], same(l["pick"], l["home"])) if items else {}
             if bo: l["bookOdds"] = bo; rep["matched"] += 1
@@ -1476,6 +1485,11 @@ def _as_game_time(g):
 AS_SPELLINGS = {
     "Cardiff Blues": "Cardiff Rugby",
     "Pau": "Section Paloise",
+    # the second read (17:23 UTC build), each beside its game at the board's
+    # kick-off: Gloucester v Newcastle Red Bulls 15:00 (the Falcons' name
+    # since 2025), Montpellier v Stade Rochelais 15:35
+    "Newcastle Falcons": "Newcastle Red Bulls",
+    "La Rochelle": "Stade Rochelais",
 }
 
 
@@ -1582,7 +1596,7 @@ def price_source_line(name, r):
     if isinstance(r, dict) and r and all(isinstance(v, dict) and "legs" in v for v in r.values()):
         return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
     if isinstance(r, dict):
-        bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
+        bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
         return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
     return f"{name}: {r}" if r else None
 

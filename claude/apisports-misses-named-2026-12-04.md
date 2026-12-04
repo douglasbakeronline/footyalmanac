@@ -70,3 +70,31 @@ games sharing a name listed before games sharing only the hour; a matched
 game with no match-winner price named as "game listed, no price yet"
 (`why` "noOdds"). Gloucester, Newcastle and La Rochelle wait for the next
 read; each spelling goes in only beside its game.
+
+## The second read (4 Dec 17:23 UTC build) and the third release
+
+`apiSports: matched 6, legs 14, calls 7`: Cardiff Blues v Ulster priced, and
+Pau v Stade Francais Paris matched its game. The line named:
+
+- Gloucester Rugby v Newcastle Falcons beside **Gloucester v Newcastle Red
+  Bulls 15:00** (the Falcons' name since 2025), Montpellier Herault v La
+  Rochelle beside **Montpellier v Stade Rochelais 15:35**: both in
+  `AS_SPELLINGS` now.
+- Six games "listed, no price yet", four of which (Glasgow v Benetton, Zebre
+  v Munster, Castres v Lyon, Saracens v Northampton) had priced from
+  API-Sports at 01:05 that day. The games list was re-read past its four
+  hours, each odds list came back empty, and the empty copy replaced the
+  priced one, so the build sent them back to estimates. API-Football's
+  one-fixture prices carry a copy only when the feed gives no answer
+  (`_odds_for`); here the feed answered with nothing.
+
+`price_api_sports` now keeps the last priced odds copy when an odds read
+comes back empty, up to `ODDS_CARRY_MAX` (36h), stamped with its own read
+time (`pricedAt`, so the page marks it stale and `price_timing.is_carried`
+leaves it out of the first-v-last read), counted as `carried` in the
+"prices:" line. A fresh non-empty answer always replaces it.
+
+What to read next: Saturday's early builds should show the Glasgow, Zebre,
+Castres and Saracens legs priced again once API-Sports answers with prices,
+Gloucester and Montpellier priced, and "apiSports noGame:" down to games
+with no price yet.

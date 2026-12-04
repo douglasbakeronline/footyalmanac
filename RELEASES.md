@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-apisports-carry: rugby prices kept through an empty API-Sports read; Newcastle and La Rochelle spellings (tag pending)
+
+**For a reader:** rugby (and NBA, NFL, MLB) legs API-Sports priced earlier keep that price, marked with its read time, when a later read comes back empty, instead of falling back to a model estimate; Gloucester v Newcastle and Montpellier v La Rochelle can price.
+
+**What changed:** `price_api_sports` keeps the last priced odds copy when API-Sports answers an empty odds list, up to `ODDS_CARRY_MAX` (36h), stamped with its own read time, counted as `carried` in the build log's "prices:" line. `AS_SPELLINGS` adds Newcastle Falcons / Newcastle Red Bulls and La Rochelle / Stade Rochelais.
+
+**Evidence:** the 4 Dec 17:23 UTC build's "apiSports noGame:" line: four 5 Dec games priced by API-Sports at 01:05 (Glasgow v Benetton 92%, Zebre v Munster 72%, Castres v Lyon, Saracens v Northampton) "listed, no price yet" after an empty re-read; Gloucester v Newcastle Red Bulls 15:00 and Montpellier v Stade Rochelais 15:35 beside the board's games. `claude/apisports-misses-named-2026-12-04.md`.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the model, the record, football's own carry.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-apisports-rugby-spellings: Cardiff and Pau priced from API-Sports (tag pending)
 
 **For a reader:** URC games of Cardiff and Top 14 games of Pau take bookmaker prices from API-Sports, where they had been model estimates; Card-grade rugby legs among them can now reach the Card on a real price.

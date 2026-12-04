@@ -1,7 +1,7 @@
 """API-Sports legs no game matched, named in the report and the build log
 (groupings._as_miss, apisports_miss_line; 4 Dec 2026). No network."""
-import os, sys, tempfile, unittest
-from datetime import datetime, timezone
+import os, sys, tempfile, time, unittest
+from datetime import datetime, timedelta, timezone
 from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import groupings as G
@@ -117,6 +117,57 @@ class RugbySpellings(unittest.TestCase):
         m = G._as_miss(leg("Montpellier Herault", "La Rochelle", when="2026-12-05T15:00:00Z"), games,
                        G.parse("2026-12-05T15:00:00Z"))
         self.assertEqual(m["near"][0], "Montpellier v Stade Rochelais 05 15:00")
+
+
+class CarryLastPrice(unittest.TestCase):
+    """4 Dec 2026: an empty odds answer for a game priced earlier keeps the
+    last priced copy (up to ODDS_CARRY_MAX), stamped with its own read time."""
+
+    def fetcher(self, odds):
+        def f(url):
+            if "/games?" in url: return {"response": [GAMES[1]]}
+            return {"response": odds}
+        return f
+
+    PRICED = [{"bookmakers": [{"name": "Bet365", "bets": [{"name": "Home/Away", "values": [
+        {"value": "Home", "odd": "1.40"}, {"value": "Away", "odd": "2.90"}]}]}]}]
+
+    def go(self, d, odds, age):
+        for f in os.listdir(d):
+            t = time.time() - age
+            os.utime(os.path.join(d, f), (t, t))
+        L = [leg("Castres Olympique", "Lyon", when="2026-12-05T15:00:00Z")]
+        with mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}):
+            rep = {}; G.price_api_sports(L, {"2026-12-05"}, rep, cache_dir=d, now=NOW, fetch=self.fetcher(odds))
+        return L[0], rep["apiSports"]
+
+    def test_empty_answer_keeps_the_last_price(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, self.PRICED, 0)
+            l, r = self.go(d, [], 3 * 3600)              # past the odds TTL: asked again, empty
+            self.assertEqual((l.get("odds"), r.get("carried")), (1.4, 1))
+            self.assertLess(l["pricedAt"], G.iso(datetime.now(timezone.utc) - timedelta(hours=2)))
+            self.assertIn("carried 1", G.price_source_line("apiSports", r))
+
+    def test_no_carry_past_the_limit(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, self.PRICED, 0)
+            l, r = self.go(d, [], G.ODDS_CARRY_MAX + 3600)
+            self.assertNotIn("odds", l)
+            self.assertNotIn("carried", r)
+
+    def test_fresh_price_replaces_the_old(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d, self.PRICED, 0)
+            new = [{"bookmakers": [{"name": "Bet365", "bets": [{"name": "Home/Away", "values": [
+                {"value": "Home", "odd": "1.50"}, {"value": "Away", "odd": "2.60"}]}]}]}]
+            l, _ = self.go(d, new, 3 * 3600)
+            self.assertEqual(l["odds"], 1.5)
+
+    def test_new_spellings(self):
+        self.assertTrue(G.as_same("Newcastle Red Bulls", "Newcastle Falcons"))
+        self.assertTrue(G.as_same("Stade Rochelais", "La Rochelle"))
+        self.assertFalse(G.as_same("Newcastle Red Bulls", "Gloucester Rugby"))
 
 
 if __name__ == "__main__":
