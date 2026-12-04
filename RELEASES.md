@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-04-pool-series-over: unplayed play-off game 3s out of the pool reads (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** `groupings.pool_rows`, the one reader of the archived pool behind the Card funnel, the Card replay, price timing, the ledger and Scale, now leaves out a best-of-three game 3 the build dropped once the series ended 2-0 (`current/series-over.json`, `groupings.series_over`). The pool had written those rows before the series ended, so the nightly review counted two never-played MLS games (Nashville v FC Cincinnati, Vancouver v Real Salt Lake, 3 Dec) as Card legs lost to a missing price.
+
+**Evidence:** pool to 7 Dec: 3 rows left out, all estimate-only (replay and price-timing unchanged); price gaps from 20 Nov 15 (4 started) to 13 (2 started), football started-day gaps 2 to 0. `claude/pool-series-over-2026-12-04.md`.
+
+**Files:** `groupings.py`, `tests/test_pool_rows.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the board, the list, the record, the archive.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-college-sides: the college side tripwires read in the nightly review (tag pending)
 
 **For a reader:** nothing on the page changes.

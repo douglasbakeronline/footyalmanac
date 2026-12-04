@@ -74,3 +74,29 @@ class PoolRows(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SeriesOver(unittest.TestCase):
+    """4 Dec 2026: a best-of-three game 3 the build dropped once the series
+    ended 2-0 (build.decided_series, current/series-over.json) stays in the
+    pool files written before; pool_rows leaves it out, as daylist.pinned does
+    (claude/pool-series-over-2026-12-04.md)."""
+    def game3(self, **kw):
+        return row("2026-12-03", "01:00", sport="football", event="Nashville v FC Cincinnati", pick="Nashville",
+                   home="Nashville", away="FC Cincinnati", code="us.1", comp="Major League Soccer", **kw)
+
+    def test_dropped_game3_left_out(self):
+        d = pool({"2026-12-03": [self.game3(), row("2026-12-03")]})
+        out = G.pool_rows(d, over={"f|us.1|2026-12-03|Nashville|FC Cincinnati"})
+        self.assertEqual([x[1]["sport"] for x in out], ["nba"])
+
+    def test_other_date_or_order_kept(self):
+        d = pool({"2026-12-03": [self.game3()]})
+        self.assertEqual(len(G.pool_rows(d, over={"f|us.1|2026-12-04|Nashville|FC Cincinnati"})), 1)
+        self.assertEqual(len(G.pool_rows(d, over={"f|us.1|2026-12-03|FC Cincinnati|Nashville"})), 1)
+
+    def test_default_reads_current_file(self):
+        d = pool({"2026-12-03": [self.game3()]})
+        with mock.patch.object(G, "series_over", return_value={"f|us.1|2026-12-03|Nashville|FC Cincinnati"}):
+            self.assertEqual(G.pool_rows(d), [])
+        self.assertEqual(G.series_over(os.path.join(tempfile.mkdtemp(), "none.json")), set())
