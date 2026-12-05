@@ -1,4 +1,85 @@
 {
+ "Aston Villa v Crystal Palace|Aston Villa": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Villa's Kamara (knee) and Wan-Bissaka are expected to be available per the club, while Onana and Ruggeri are out; Palace are without Sarr, Riad and Tomiyasu is touch and go, with Mitchell a fitness doubt and Guessand ineligible against his parent club.",
+  "numbers": "Villa: 12th, 18 pts from 13, 18 scored and 20 conceded, 7 unbeaten at home, one win in their last eight in all competitions (ended a 7-game winless run with a 2-1 win over Everton on Wednesday). Palace: 20th, 7 pts from 13, 15 scored and 32 conceded, lost 7 straight league games (20 conceded), 16 conceded in 7 away games, lost 2-1 at Chelsea on Wednesday after two stoppage-time goals.",
+  "reads": 1,
+  "reason": "Palace are bottom with seven straight league defeats, but Villa are only 12th with 18 goals in 13 games, and Palace are unbeaten in their last five league meetings with Villa (W3 D2, 14 goals scored), so nothing clearly pushes the win chance below 63% (Yahoo Sports/BBC key stats).",
+  "sources": [
+   {
+    "title": "Team news for Crystal Palace clash (avfc.co.uk)",
+    "url": "https://www.avfc.co.uk/news/2026/december/04/prematch-team-news-for-palace-clash/"
+   },
+   {
+    "title": "Team News: Aston Villa vs. Crystal Palace injury, suspension list, predicted XIs (Sports Mole)",
+    "url": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-crystal-palace-injury-suspension-list-predicted-xis_610389.html"
+   },
+   {
+    "title": "Aston Villa v Crystal Palace: Key stats and talking points (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/soccer/articles/aston-villa-v-crystal-palace-185847437.html"
+   },
+   {
+    "title": "Aston Villa vs Crystal Palace Betting Preview (compare.bet)",
+    "url": "https://www.compare.bet/news/aston-villa-vs-crystal-palace"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Chelmsford City v Slough Town|Chelmsford City": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: I found no published injury, suspension or line-up news for either side, only a Slough preview dated 3 Dec that I couldn't read in full.",
+  "numbers": "Chelmsford City: 9th, 19 played, W6 D12 L1, 29 for and 20 against, 30 pts, and their latest result was a 1-1 draw at Torquay. Slough Town: 22nd, 19 played, W4 L14, 24 for and 46 against, 13 pts. They have won their last two (home to Farnborough and Tonbridge, the latter 1-0 on 28 Nov). Last meeting: Chelmsford won 2-0 at home on 16 Mar 2026, and Slough won 5-0 at home on 31 Jan 2026.",
+  "reads": 1,
+  "reason": "Chelmsford are 9th but very draw-heavy, with 12 draws in 19 league games and only 6 wins, so 71% looks generous even against 22nd-placed Slough (nonleaguehq.com table). I found no key injuries or suspensions that would make 'against' the right call.",
+  "sources": [
+   {
+    "title": "National League South (nonleaguehq.com)",
+    "url": "https://www.nonleaguehq.com/national-league-south-home/"
+   },
+   {
+    "title": "Slough Town FC",
+    "url": "https://www.sloughtownfc.com/"
+   },
+   {
+    "title": "Slough Town FC news",
+    "url": "https://www.sloughtownfc.com/news"
+   },
+   {
+    "title": "League table (Slough Town FC)",
+    "url": "https://www.sloughtownfc.com/tables/mens/league"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Glasgow Warriors v Benetton Treviso|Glasgow Warriors": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Glasgow are missing Gregor Brown, Alex Craig, Scott Cummings, Alex Samuel, Jamie Ritchie, Matt Fagerson and Sione Tuipulotu through injury or rest and are fielding a youthful side with Ally Miller at lock and Callum Reidy starting at scrum-half, while Benetton are also without several Italian intern",
+  "numbers": "Glasgow top the 2026/27 URC with 23 points from 5 games (W4 D1 L0, PF 148, PA 112). Benetton are 10th with 11 points (W1 D1 L3, PF 115, PA 104). Glasgow beat Benetton 24-20 away on 24 Oct and 31-10 at home in March 2026. Recent results found: Glasgow 36-19 Connacht, 24-20 at Benetton and 29-20 v Lions, and Benetton lost 27-26 at Scarlets, lost 20-24 to Glasgow and beat Edinburgh 31-12. I did not f",
+  "reads": 1,
+  "reason": "Glasgow are badly depleted, with the Scotsman reporting they could be without as many as 17 frontline players, a makeshift second row and a first-time starting scrum-half, so 91% looks too high against a Benetton side that led them 17-0 in October before losing 24-20 (https://www.scotsman.com/sport/",
+  "sources": [
+   {
+    "title": "Glasgow Warriors forced to be inventive with team as injuries pile out (Scotsman)",
+    "url": "https://www.scotsman.com/sport/rugby-union/glasgow-warriors-forced-to-be-inventive-with-team-as-injuries-pile-out-9386315"
+   },
+   {
+    "title": "Aberdeen-born, Aussie-raised scrum-half makes first Glasgow Warriors start (Scotsman)",
+    "url": "https://www.scotsman.com/sport/rugby-union/aberdeen-born-aussie-raised-scrum-half-makes-first-glasgow-warriors-start-9435600"
+   },
+   {
+    "title": "Scotland stars return as Glasgow Warriors host Benetton (Scotland Rugby News)",
+    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/news/26786302.scotland-stars-return-glasgow-warriors-host-benetton/"
+   },
+   {
+    "title": "URC League Table 2026/27",
+    "url": "https://stats.unitedrugby.com/match-centre/table/"
+   }
+  ],
+  "verdict": "against"
+ },
  "Mamelodi Sundowns v Polokwane City|Mamelodi Sundowns": {
   "at": "2026-12-04T10:42:22Z",
   "model": "claude-sonnet-5-5",
@@ -22,6 +103,33 @@
    {
     "title": "Sundowns star cautions against underestimating struggling Polokwane City (Fullview)",
     "url": "https://fullview.co.za/sundowns-star-cautions-against-underestimating-struggling-polokwane-city/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Portland Trail Blazers v Memphis Grizzlies|Portland Trail Blazers": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Portland may be without Lillard, Robert Williams III (illness), Yang Hansen, Vit Krejci and Shaedon Sharpe. Memphis is without its rookie star, Cameron Boozer, and Gregory Jackson II is out with a foot injury. This is an NBA Cup game, and Portland has less rest (1 day against Memphis's 2).",
+  "numbers": "Portland is 15-7 and Memphis 15-8, and Memphis has lost three straight. Portland is 5th in the West, averaging 113.2 points for and 107.2 against, with a last five of W W W L W and a 7-3 home record. Memphis averages 116.3 points and allows 109.3. Portland is a 4.5-point home favourite, with moneyline -205. Kalshi traders give Portland 63%.",
+  "reads": 1,
+  "reason": "Sports Mole lists Damian Lillard (calf, second on the team in scoring) as out, while Rip City Radio lists him as day-to-day. Memphis is 10-3 on the road despite a three-game losing streak, and the market price already matches the model, so this is a note of caution and not a reason to go against the",
+  "sources": [
+   {
+    "title": "Grizzlies vs. Trail Blazers Predictions, Odds & Stats \u2013 Rip City Radio",
+    "url": "https://ripcityradio.iheart.com/content/2026-12-04-grizzlies-vs-trail-blazers-predictions-odds-stats-dec-5/"
+   },
+   {
+    "title": "Preview: Memphis Grizzlies vs. Portland Trail Blazers \u2013 Sports Mole",
+    "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/memphis-grizzlies-vs-portland-trail-blazers-player-props-injury-report-and-prediction--nba-cup_610529.html"
+   },
+   {
+    "title": "Grizzlies vs Trail Blazers Prediction, Pick & Odds \u2013 Bang the Book",
+    "url": "https://bangthebook.com/memphis-grizzlies-vs-portland-trail-blazers-prediction-2026-12-05/"
+   },
+   {
+    "title": "Grizzlies vs. Trail Blazers Odds & Prediction \u2013 Kalshi",
+    "url": "https://kalshi.com/markets/kxnbagame/grizzlies-vs-trail-blazers/kxnbagame-26dec05mempor"
    }
   ],
   "verdict": "caution"
@@ -53,6 +161,33 @@
   ],
   "verdict": "caution"
  },
+ "Racing Club de Lens v Le Havre|Racing Club de Lens": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Lens are without Odsonne Edouard (groin, out until the turn of the year), Nawrocki (long-term injury) and possibly Ruben Aguilar (hamstring doubt); Le Havre reportedly have Koffi, Mwanga and Samatta suspended (The Stats Zone), and no confirmed line-ups were found.",
+  "numbers": "Lens are 9th with 17 points from 12 games (5W 2D 5L, 23 goals for, 18 against), and the sources disagree on their last five (W D L L W, V D D D V, W L L D W). Le Havre are 18th with 2 points from 12 (0W 2D 10L, 11 for, 28 against) and have lost their last five (Goal.com, Statz.ai, Besoccer); they have also changed manager, with Val\u00e9rien Isma\u00ebl replacing the sacked Didier Digard.",
+  "reads": 1,
+  "reason": "Lens host a winless bottom-of-the-table Le Havre, but they play Bod\u00f8/Glimt in the Champions League on 9 Dec (FotMob fixtures), and their own league form is patchy (5W 2D 5L, 9th, per Goal.com), so rotation is a possible risk and nothing clearly lowers the 74%.",
+  "sources": [
+   {
+    "title": "Lens-Le Havre - Ligue 1 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://www.whoscored.com/matches/1984212/preview/france-ligue-1-2026-2027-lens-le-havre"
+   },
+   {
+    "title": "Lens vs Le Havre Preview: Team News & Prediction (The Stats Zone)",
+    "url": "https://www.thestatszone.com/lens-vs-le-havre-preview-team-news-prediction-243690"
+   },
+   {
+    "title": "Ligue 1 Table 2026/2027 (Goal)",
+    "url": "https://www.goal.com/en/competition/ligue-1/table/dm5ka0os1e3dxcp3vh05kmp33"
+   },
+   {
+    "title": "Ligue 1 Table & Standings 2026/2027 (Statz.ai)",
+    "url": "https://statz.ai/competitions/ligue-1/standings"
+   }
+  ],
+  "verdict": "caution"
+ },
  "TSV Hartberg v Grazer AK|TSV Hartberg": {
   "at": "2026-12-04T10:42:22Z",
   "model": "claude-sonnet-5-5",
@@ -76,6 +211,33 @@
    {
     "title": "Hartberg vs Grazer AK: Kick-off Time and TV Channels (ysscores)",
     "url": "https://www.ysscores.com/en/match/5846036/TSV-Hartberg-vs-Grazer-AK-1902"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Villarreal v Real Sociedad de F\u00fatbol|Villarreal": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Villarreal are without Foyth, Saliba, Veiga, Diatta and Akhomach, while Sociedad's Oskarsson is fit again and Herrera (calf) is out for another couple of weeks; no confirmed line-ups were found.",
+  "numbers": "Villarreal are 10th (11th on Sky) on 18 points from 14 games, with 21 goals for and 19 against and a last five of W W W L W. Real Sociedad are 6th on 22 points from 15 games, with 25 for and 31 against and a last five of L L L L W, including 0-4 and 2-4 home defeats in the league. Villarreal did the league double over them in 2025-26.",
+  "reads": 1,
+  "reason": "Villarreal are at home against a Sociedad side on a losing run, but they are missing five players (Foyth, Saliba, Veiga, Diatta and Akhomach) per Sports Mole, and Fox Sports lists Villarreal at +114 (about 2.14), which is longer than the 1.90 you have.",
+  "sources": [
+   {
+    "title": "Preview: Villarreal vs Real Sociedad - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-real-sociedad-prediction-team-news-lineups_610461.html"
+   },
+   {
+    "title": "Villarreal vs. Real Sociedad - Fox Sports",
+    "url": "https://www.foxsports.com/soccer/la-liga-villarreal-vs-real-sociedad-dec-05-2026-game-boxscore-909100"
+   },
+   {
+    "title": "Spanish La Liga Table - Sky Sports",
+    "url": "https://www.skysports.com/la-liga-table"
+   },
+   {
+    "title": "Where to Watch Villarreal CF vs Real Sociedad - tips.gg",
+    "url": "https://tips.gg/article/where-to-watch-villarreal-cf-vs-real-sociedad-05-12-2026/"
    }
   ],
   "verdict": "caution"
@@ -106,5 +268,32 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Worksop Town v Radcliffe|Worksop Town": {
+  "at": "2026-12-05T00:53:32Z",
+  "model": "claude-sonnet-5-5",
+  "news": "No confirmed line-ups or injury news found for either side. Radcliffe defender Callum McFadzean was sent off at Harborough on 1 Dec, so he may be suspended, though I found no confirmation. Radcliffe also have a new manager, Grant Shenton, who joined in October 2026.",
+  "numbers": "Worksop Town are 13th (P18 W8 D2 L8, GF29 GA25, 26 pts) with a home record of W5 L4 from 9; their last three were W 2-1 Chorley, L 1-2 South Shields, W 6-1 at Merthyr, and I couldn't find the two results before that. Radcliffe are 21st (P19 W5 D1 L13, GF22 GA38, 16 pts) with an away record of W2 L7 from 9; their last five were L 0-3 Harborough, L 1-3 Chester, L 0-1 King's Lynn, L 2-4 Telford, D 3-",
+  "reads": 1,
+  "reason": "Radcliffe are 21st with 5 wins from 19 and lost 3-0 at Harborough on 1 Dec, a game in which they finished with 10 men. Worksop are 13th, so nothing found makes the 63% look too high (Sky Sports table, Harborough Mail report).",
+  "sources": [
+   {
+    "title": "National League North Table (Sky Sports, updated 1 Dec)",
+    "url": "https://www.skysports.com/national-league-north-table"
+   },
+   {
+    "title": "Worksop Town fixtures and results (Football Web Pages)",
+    "url": "https://www.footballwebpages.co.uk/worksop-town"
+   },
+   {
+    "title": "Harborough Town 3-0 Radcliffe report (Harborough Mail)",
+    "url": "https://www.harboroughmail.co.uk/sport/football/harborough-town-radcliffe-report-mitch-austin-quotes-national-league-north-9386982"
+   },
+   {
+    "title": "Harborough Town vs Radcliffe, team form (FotMob)",
+    "url": "https://www.fotmob.com/matches/radcliffe-vs-harborough-town-fc/hot6tc40"
+   }
+  ],
+  "verdict": "clear"
  }
 }
