@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-tennis-pre-start: tennis copies kept before the start, stuck legs settle (tag pending)
+
+**For a reader:** the List 2x of 4 Dec settles (Semenistaja won); future tennis picks re-priced after their start are still graded on the copy published in time.
+
+**What changed:** a build that saw a tennis match still "pre" after it began wrote over the only copy published in time, so `score_tennis.py` refused it as late and a staked leg sat pending (the nightly review's `pending-24h`, Semenistaja v Cherubini). `build_tennis.archive` now keeps the last copy published before the listed start (`preStart`), `score_tennis.py` grades it when it beat the recorded start, and `groupings.results_index` settles an ungraded tennis leg from `history-tennis/` by match id (pair checked, walkovers void).
+
+**Evidence:** 63 of 74 late tennis rows since 1 Nov had been first published before the start (9 Daily List, 19 reserve); one archived group leg affected. Note: `claude/tennis-pre-start-copy-2026-12-05.md`.
+
+**Files:** `build_tennis.py`, `score_tennis.py`, `groupings.py`, `tests/test_tennis_pre_start_copy.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the publish-before-start rule, any past grade, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-sgo-pause: SportsGameOdds paused on a refusal (tag pending)
 
 **For a reader:** nothing on the page changes.

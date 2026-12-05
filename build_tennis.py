@@ -483,9 +483,36 @@ def archive(matches, published, day=None):
         # row (firstPublished); "published" is the stamp of the price kept.
         prev = merged.get(pred_key(m)) or {}
         first = min(x for x in (prev.get("firstPublished"), prev.get("published"), published) if x)
-        merged[pred_key(m)] = {**m, "published": published, "firstPublished": first}
+        row = {**m, "published": published, "firstPublished": first}
+        pre = pre_start_copy(prev, row)
+        if pre:
+            row["preStart"] = pre
+        merged[pred_key(m)] = row
     with open(path, "w") as f:
         json.dump(list(merged.values()), f, separators=(",", ":"))
+
+
+def listed_start(m):
+    return f"{m['date']}T{m.get('time') or '00:00'}:00Z"
+
+
+def pre_start_copy(prev, row):
+    """The last copy of a match published before its listed start, kept when
+    a later build re-stamps the row (5 Dec 2026).
+
+    ESPN can still call a match "pre" after it began, so a build after the
+    start re-prices it and, until now, wrote over the only copy published in
+    time: Semenistaja v Cherubini (Quito, 4 Dec) was listed 15:00, began 15:05
+    by ESPN's record, re-stamped at 15:38, refused as late by score_tennis.py
+    and its List 2x leg sat pending. A copy published at or after the listed
+    start carries the earlier copy forward; one published before it needs
+    none. score_tennis.py still grades only a copy published before the start
+    ESPN recorded (claude/tennis-pre-start-copy-2026-12-05.md)."""
+    if not prev or row["published"] < listed_start(row):
+        return None
+    if prev.get("published") and prev["published"] < listed_start(row):
+        return {k: v for k, v in prev.items() if k not in ("preStart", "firstPublished")}
+    return prev.get("preStart")
 
 
 # ---------------------------------------------------------------------------
