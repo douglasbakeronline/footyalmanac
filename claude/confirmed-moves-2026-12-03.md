@@ -111,3 +111,27 @@ same build confirmed de.1 3, fr.1 4, gr.1 2, pt.1 5, sco.1 2, so every other
 `AF_CONFIRM` league already reads. The next build should print a "confirmed
 at.1" and a "confirmed es.2" line in place of the two warnings. No Card rule
 touched (`CARD_RULE` 14).
+
+## ESPN-board leagues left out (5 Dec 2026)
+
+The 11:05 UTC build of 5 Dec refused two leagues whole again: "de.2: moved
+kick-offs not checked, club names unmatched: Dynamo Dresden; Energie Cottbus;
+VfL Osnabrück" and "fr.2: ... Grenoble; Metz; Montpellier; PAU; Sochaux".
+Not spellings: every one of those names matches the board under
+`sources.match_team`. openfootball has no 2026-27 file for de.2, fr.2, es.2
+or it.2 (the build's "live fallback supplied: es.2(15), de.2(9), it.2(19),
+fr.2(8)"), so their rows are ESPN's window only, while `confirm_moves` reads
+API-Football from the day before the window: Friday's clubs with no game
+later in the window are not on the board, and the league is refused (Rule 6,
+all or nothing). It would never have moved a row in those leagues anyway: the
+board is ESPN's, so a move needs ESPN to agree with API-Football against
+ESPN's own kick-off. es.2 and it.2 had run and printed only "ESPN not listed"
+refusals for the same reason.
+
+`build.confirm_codes(fixtures, gaps)` now leaves out any `AF_CONFIRM` league
+that is a gap this build and logs it ("confirm skipped (ESPN is the board):
+de.2, es.2, fr.2, it.2"). When openfootball publishes a league's 2026-27 file
+it stops being a gap and is checked again with no change here. Tests:
+`tests/test_confirm_moves.py` `ConfirmCodes` (the skip, the no-gap case, and
+the window-only refusal itself). No board row changes: those leagues' rows
+were never moved by this step. No Card rule touched (`CARD_RULE` 14).
