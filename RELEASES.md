@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/reserve-other-sports-gap-third-read-2026-12-05.md`, reading the planner's 5 Dec task (28 days, z -4.5) on the graded record.
+
+**Evidence:** college basketball neutral (58.8% v 64.6%, 245) and away carried the gap; since the 29 Nov neutral-court fix neutral is 73.3% v 60.3% (15) and away 72% v 61.7% (25). The one slice now under quote is college basketball home since 29 Nov (58.6% v 70.0%, 99, z -2.54), a one-week slice with no fit-and-check test; Rule 3 gates cannot be met, so no exclusion.
+
+**Files:** `claude/reserve-other-sports-gap-third-read-2026-12-05.md`, `RELEASES.md`.
+
+**Not changed:** any pick, probability, reserve membership or Card rule.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-confirm-espn-board: moved kick-offs check leaves ESPN-board leagues alone (tag pending)
 
 **For a reader:** nothing on the page changes. The build log stops reporting a false club-name failure for the 2. Bundesliga and Ligue 2 on every Saturday build.
