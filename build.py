@@ -1500,7 +1500,7 @@ def main():
     if gaps:
         got, tried = [], []
         for c in gaps:
-            rows, ok = S.fetch_espn(c, start, end, log=tried)
+            rows, ok = S.fetch_espn(c, start, end, log=tried, keep=True)
             if ok:
                 fixtures[c] = rows
                 got.append(f"{c}({len(rows)})")
@@ -1553,7 +1553,7 @@ def main():
     if exhausted:
         tried = []
         for c in exhausted:
-            rows, ok = S.fetch_espn(c, start, end, log=tried)
+            rows, ok = S.fetch_espn(c, start, end, log=tried, keep=True)
             if not ok:
                 continue
             added, bad = fill_window(fixtures[c], rows)
