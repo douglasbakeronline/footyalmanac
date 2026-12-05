@@ -109,7 +109,25 @@ class RugbySpellings(unittest.TestCase):
         r = self.run_([leg("Toulouse", "Racing 92")])
         self.assertEqual(r["noGame"][0]["why"], "noOdds")
         self.assertEqual(r["noGame"][0]["near"], ["Toulouse v Racing 92"])
-        self.assertIn("(89%, Card-reachable, game listed, no price yet; near: Toulouse v Racing 92)", G.apisports_miss_line(r))
+        self.assertIn("(89%, Card-reachable, game listed, no price yet (no bookmaker lists it yet); near: Toulouse v Racing 92)", G.apisports_miss_line(r))
+
+    def test_no_price_says_why(self):
+        """5 Dec 2026: "game listed, no price yet" told apart: no bookmaker
+        lists the game, or bookmakers list it under bets AS_BETS does not
+        read (named, so a new bet name can be added)."""
+        r = self.run_([leg("Toulouse", "Racing 92")])
+        self.assertEqual(r["noGame"][0]["odds"], "noBooks")
+        self.assertIn("game listed, no price yet (no bookmaker lists it yet)", G.apisports_miss_line(r))
+        other = [{"bookmakers": [{"name": "Bet365", "bets": [{"name": "Handicap Result", "values": []},
+                                                            {"name": "Over/Under", "values": []}]},
+                                 {"name": "Unibet", "bets": [{"name": "Handicap Result", "values": []}]}]}]
+        f0 = self.fetch
+        self.fetch = lambda url: {"response": other} if "/odds?game=7" in url else f0(url)
+        r = self.run_([leg("Toulouse", "Racing 92")])
+        m = r["noGame"][0]
+        self.assertEqual((m["odds"], m["bets"]), ("noBet", ["Handicap Result", "Over/Under"]))
+        self.assertIn("game listed, no price yet (2 bookmaker(s), no match-winner bet; bets: Handicap Result, Over/Under)",
+                      G.apisports_miss_line(r))
 
     def test_a_shared_name_comes_before_a_shared_hour(self):
         games = [{"id": i, "date": "2026-12-05T15:00:00+00:00", "teams": {"home": {"name": f"Club {i}"}, "away": {"name": f"Side {i}"}}}

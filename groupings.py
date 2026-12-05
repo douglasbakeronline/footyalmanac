@@ -1471,8 +1471,12 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         r = _as_side(items[0], same(l["pick"], l["home"])) if items else None
         if not r:
             # 4 Dec 2026: a game found with no match-winner price yet
-            # (Stade Toulousain v Racing 92, 21h out) is named too
-            misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))]))
+            # (Stade Toulousain v Racing 92, 21h out) is named too; 5 Dec
+            # 2026: with why (_as_no_price), as the 03:37 UTC build left
+            # Toulouse v Racing 92 (89%) unpriced 10h out with nothing to say
+            # whether no book listed it or AS_BETS missed the bet's name
+            misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))],
+                               **_as_no_price(items)))
             continue
         avg, best, book, n, mg = r
         r2 = _as_side(items[0], not same(l["pick"], l["home"]))
@@ -1488,6 +1492,26 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         rep["noGame"] = misses[:NOFIXTURE_KEEP]
         rep["noGameN"] = len(misses)
     report["apiSportsBooks" if books_only else "apiSports"] = rep
+
+
+def _as_no_price(items):
+    """Why an API-Sports game listed for a leg carries no match-winner price
+    (5 Dec 2026): {"odds": "noBooks"} when no bookmaker lists it yet, or
+    {"odds": "noBet", "books": n, "bets": [names]} when bookmakers list it
+    under bets AS_BETS does not read, the names sorted, so a new name for the
+    match-winner market can be added to AS_BETS from the build log."""
+    books = [bk for it in (items or [])[:1] for bk in (it.get("bookmakers") or [])]
+    if not books: return {"odds": "noBooks"}
+    bets = sorted({str(b.get("name")) for bk in books for b in (bk.get("bets") or []) if b.get("name")})
+    return {"odds": "noBet", "books": len(books), "bets": bets[:8]}
+
+
+def _as_noodds_text(m):
+    if m.get("odds") == "noBooks": return " (no bookmaker lists it yet)"
+    if m.get("odds") == "noBet":
+        return (f" ({m.get('books', 0)} bookmaker(s), no match-winner bet"
+                + (f"; bets: {', '.join(m['bets'])}" if m.get("bets") else "") + ")")
+    return ""
 
 
 def _as_game_names(g):
@@ -1688,7 +1712,7 @@ def apisports_miss_line(r):
     if not isinstance(r, dict) or not r.get("noGame"): return None
     return (f"  apiSports noGame: {r.get('noGameN', len(r['noGame']))}: " + "; ".join(
         f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (", Card-reachable" if m["card"] else "")
-        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" if m["why"] == "noOdds"
+        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" + _as_noodds_text(m) if m["why"] == "noOdds"
            else ", day not read (allowance spent or error, no copy kept)" if m["why"] == "notRead" else f", {m['games']} games")
         + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")"
         for m in r["noGame"]))[:2500]

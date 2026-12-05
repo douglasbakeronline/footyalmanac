@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-apisports-noodds-why: API-Sports' "no price yet" says why (tag pending)
+
+**What changed:** the build log's "apiSports noGame:" line, for a game API-Sports lists with no match-winner price, now says whether no bookmaker lists it yet or bookmakers list it under bets the build does not read, with the bet names (`groupings._as_no_price`; `odds`, `books`, `bets` in `groupings.json` `apiSports.noGame`). The 5 Dec 03:37 UTC build left Stade Toulousain v Racing 92 (89%, Card-reachable, 10h out) and Montpellier v La Rochelle unpriced with nothing to say which; only an unread bet name is ours to fix (`AS_BETS`).
+
+**Evidence:** `tests/test_apisports_miss.py` (an empty odds answer and one with two bookmakers on handicap and totals bets only); the full suite passes (1,813 tests); `nametest.py` all clear.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, `claude/apisports-misses-named-2026-12-04.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** which legs are priced, `AS_BETS`, any Card rule (CARD_RULE stays 14), any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-espn-window-keep: ESPN fixture window kept through an outage (tag pending)
 
 **What changed:** the build's ESPN fixture fallback (`sources.fetch_espn(keep=True)`, used by `build.py` for competitions openfootball does not carry and for exhausted leagues) now keeps the last error-free window in `.afcache` (`espnwin-<code>-<slug>.json`). When ESPN then fails on a day with errors and nothing comes back, kept rows still dated inside the window are used, up to 3 days old (`ESPN_KEEP_DAYS`), with a `WARNING` on stderr and in the build's "espn" log lines. Before, such a league silently dropped off the board.
