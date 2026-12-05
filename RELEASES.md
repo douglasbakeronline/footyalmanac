@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-unpriced-legs-read: Odds tab unpriced legs read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/odds-tab-unpriced-legs-2026-12-05.md`.
+
+**Evidence:** 20 pool days, 340 legs at 60%+ (college out): 110 estimate-only. Every one in a league with UK books is a fifth-tier or reserve side no bookmaker lists; the one core miss (Stade Toulousain) is already fixed by `PW_SPELLINGS`. No spelling or date fault left to fix.
+
+**Files:** `claude/odds-tab-unpriced-legs-2026-12-05.md`, `RELEASES.md`.
+
+**Not changed:** any price source, pick, model number or Card rule.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
 
 **For a reader:** nothing on the page changes.
