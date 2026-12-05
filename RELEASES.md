@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-pinnwire-misses: rugby renames read by Pinnacle and The Odds API, and their misses named (tag pending)
+
+**For a reader:** rugby games of renamed clubs (Newcastle Red Bulls, Stade Rochelais, Section Paloise, Cardiff Rugby) can take Pinnacle's or The Odds API's price, not only API-Sports'.
+
+**What changed:** Pinnacle's matching (`pw_same`) and The Odds API's (`as_same`) read `AS_SPELLINGS`; each Card-reachable leg Pinnacle leaves unpriced is named in the build log ("pinnwire noGame:") with the events beside it and why; an unpriced rugby Card leg prints the union keys The Odds API has active.
+
+**Evidence:** the 4 Dec 23:39 UTC build: Pinnacle 1 of 112 legs, The Odds API 1 of 111, five Card-reachable rugby legs unpriced (Gloucester v Newcastle 94%, Toulouse v Racing 92 89%), four within 24h; 84 of 117 rugby predictions on the results ledger carry no price, none ever from The Odds API. `claude/pinnwire-misses-named-2026-12-05.md`.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), `AS_SPELLINGS`, the caps, the model, the record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-04-apisports-allowance: rugby prices kept when API-Sports' daily allowance is spent (tag pending)
 
 **For a reader:** weekend rugby (and NBA, NFL, MLB) legs keep their last bookmaker price, marked with its read time, when API-Sports' daily allowance runs out, instead of falling back to model estimates in the evening.
