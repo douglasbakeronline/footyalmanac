@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-tune-strengths-tests: tests for tune_strengths.py (tag pending)
+
+**What changed:** the European league-strength fit (`tune_strengths.py`, 300 lines, no tests) has a regression suite; `parse_file` now closes its file.
+
+**Evidence:** 8 new tests pass: line parser (half-time scores, pens / a.e.t. / agg ties dropped), `outcome` sums to 1 and is symmetric, `score` hit rate and loss, `paired` bootstrap determinism, `fit_strengths` keeps en.1 fixed and lifts the stronger league. No bug found beyond the unclosed file handle.
+
+**Files:** `tests/test_tune_strengths.py`, `tune_strengths.py`, `RELEASES.md`.
+
+**Not changed:** any model number, constant, fit or output.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-pinnwire-misses: rugby renames read by Pinnacle and The Odds API, and their misses named (tag pending)
 
 **For a reader:** rugby games of renamed clubs (Newcastle Red Bulls, Stade Rochelais, Section Paloise, Cardiff Rugby) can take Pinnacle's or The Odds API's price, not only API-Sports'.

@@ -105,7 +105,9 @@ TEAM_RE = re.compile(r'^(.*)\((\w{3})\)$')
 
 def parse_file(path, season):
     rows = []
-    for raw in open(path, encoding="utf-8", errors="replace"):
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        lines = fh.readlines()
+    for raw in lines:
         s = raw.rstrip("\r\n").strip()
         if " v " not in s or any(t in s.lower() for t in ("pen.", "a.e.t", "agg")):
             continue   # two-legged / shootout ties: a single Poisson score
