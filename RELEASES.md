@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-scout: Free-source check for uncovered leagues, nothing added (tag pending)
+
+**What changed:** a dated line in `claude/data-expansion-plan.md`. No code, no page change.
+
+**Evidence:** openfootball `2026-27/de.3.json` and `pt.2.json` return 404; ESPN `ger.3` and `uae.1` scoreboards return 400. Same as 27 Nov. No free, automatable source exists for the 3. Liga, Liga Portugal 2, UAE or Poland 2 (Rule 10).
+
+**Files:** `claude/data-expansion-plan.md`, `RELEASES.md`.
+
+**Not changed:** all pipeline code, the Daily List rules.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-05-espn-window-keep: ESPN fixture window kept through an outage (tag pending)
 
 **What changed:** the build's ESPN fixture fallback (`sources.fetch_espn(keep=True)`, used by `build.py` for competitions openfootball does not carry and for exhausted leagues) now keeps the last error-free window in `.afcache` (`espnwin-<code>-<slug>.json`). When ESPN then fails on a day with errors and nothing comes back, kept rows still dated inside the window are used, up to 3 days old (`ESPN_KEEP_DAYS`), with a `WARNING` on stderr and in the build's "espn" log lines. Before, such a league silently dropped off the board.
