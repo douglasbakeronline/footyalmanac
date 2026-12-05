@@ -742,7 +742,7 @@
      "firstOdds": 1.36,
      "lastOdds": 1.33,
      "lastBest": 1.33,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:07:16Z",
      "lockPrice": {
       "odds": 1.33,
@@ -1387,8 +1387,8 @@
      "firstOdds": 1.62,
      "lastOdds": 1.52,
      "lastBest": 1.52,
-     "lastAt": "2026-12-05T16:36:31Z",
-     "lastPricedAt": "2026-12-05T16:36:43Z",
+     "lastAt": "2026-12-05T16:42:23Z",
+     "lastPricedAt": "2026-12-05T16:42:45Z",
      "lockPrice": {
       "odds": 1.57,
       "best": 1.57,
@@ -1988,7 +1988,7 @@
      "firstOdds": 1.11,
      "lastOdds": 1.12,
      "lastBest": 1.17,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:07:16Z"
     },
     {
@@ -2192,7 +2192,7 @@
      "firstOdds": 1.21,
      "lastOdds": 1.21,
      "lastBest": 1.22,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:08:41Z"
     },
     {
@@ -2398,7 +2398,7 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:07:30Z"
     }
    ],
@@ -2838,7 +2838,7 @@
      "firstOdds": 1.21,
      "lastOdds": 1.21,
      "lastBest": 1.22,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:08:41Z"
     },
     {
@@ -3043,7 +3043,7 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:07:30Z"
     }
    ],
@@ -3693,7 +3693,7 @@
      "firstOdds": 1.31,
      "lastOdds": 1.31,
      "lastBest": 1.33,
-     "lastAt": "2026-12-05T16:36:31Z",
+     "lastAt": "2026-12-05T16:42:23Z",
      "lastPricedAt": "2026-12-05T16:08:47Z",
      "lockPrice": {
       "odds": 1.31,
