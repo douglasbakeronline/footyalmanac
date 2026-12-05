@@ -2126,7 +2126,7 @@ def _row(ev):
     }
 
 
-def fetch_espn(code, start, end, timeout=25, log=None, clip=True):
+def fetch_espn(code, start, end, timeout=25, log=None, clip=True, keep=False):
     """Fixtures for one competition across a date range, queried day by day.
 
     Returns the same row shape as parse_fixture_txt so callers cannot tell the
@@ -2139,6 +2139,12 @@ def fetch_espn(code, start, end, timeout=25, log=None, clip=True):
     Wednesday. clip=True keeps only rows dated inside the window, which drops
     those; a caller walking day by day (backfill.walk) passes clip=False and
     de-duplicates itself, or it loses every evening game.
+
+    keep=True (5 Dec 2026; the build's fixture window only): the last window
+    that came back without an error is kept in .afcache, and when ESPN then
+    fails (errors, nothing in the window) the kept rows still dated inside the
+    window are used with a WARNING, up to ESPN_KEEP_DAYS old, so an outage does
+    not drop a league off the board silently (Rule 9). Never for results.
     """
     slugs = ESPN_SLUGS.get(code)
     if not slugs:
@@ -2166,8 +2172,50 @@ def fetch_espn(code, start, end, timeout=25, log=None, clip=True):
             note = f"  ERROR {errs[0]}" if errs else ""
             log.append(f"{code}/{slug}: {len(rows)} returned, {len(inwin)} in window{note}")
         if inwin:
+            if keep and clip and not errs:
+                _espn_keep_write(code, slug, inwin)
             return inwin, True
+        if keep and clip and errs:
+            old = _espn_keep_read(code, slug, start, end)
+            if old:
+                if log is not None:
+                    log.append(f"{code}/{slug}: WARNING ESPN failed ({errs[0]}); "
+                               f"using {len(old)} kept fixture(s) from the last good read")
+                print(f"WARNING: ESPN failed for {code}/{slug}: using the last good "
+                      f"fixture window ({len(old)} rows)", file=sys.stderr)
+                return old, True
     return [], False
+
+
+ESPN_KEEP_DAYS = 3
+
+
+def _espn_keep_path(code, slug):
+    return os.path.join(AF_CACHE_DIR, "espnwin-" + re.sub(r"[^a-zA-Z0-9._-]", "_", f"{code}-{slug}") + ".json")
+
+
+def _espn_keep_write(code, slug, rows):
+    try:
+        os.makedirs(AF_CACHE_DIR, exist_ok=True)
+        p = _espn_keep_path(code, slug)
+        tmp = f"{p}.{os.getpid()}.{threading.get_ident()}.tmp"
+        with open(tmp, "w") as fh:
+            json.dump({"at": time.time(), "rows": rows}, fh, separators=(",", ":"))
+        os.replace(tmp, p)
+    except (OSError, TypeError, ValueError):
+        pass                          # a failed cache write never fails the build
+
+
+def _espn_keep_read(code, slug, start, end):
+    try:
+        with open(_espn_keep_path(code, slug)) as fh:
+            doc = json.load(fh)
+        if time.time() - float(doc["at"]) > ESPN_KEEP_DAYS * 86400:
+            return []
+        return [r for r in doc["rows"]
+                if start.isoformat() <= r["date"] <= end.isoformat()]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
 
 
 # --- reconciling ESPN's club names with openfootball's ---------------------

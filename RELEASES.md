@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-espn-window-keep: ESPN fixture window kept through an outage (tag pending)
+
+**What changed:** the build's ESPN fixture fallback (`sources.fetch_espn(keep=True)`, used by `build.py` for competitions openfootball does not carry and for exhausted leagues) now keeps the last error-free window in `.afcache` (`espnwin-<code>-<slug>.json`). When ESPN then fails on a day with errors and nothing comes back, kept rows still dated inside the window are used, up to 3 days old (`ESPN_KEEP_DAYS`), with a `WARNING` on stderr and in the build's "espn" log lines. Before, such a league silently dropped off the board.
+
+**Evidence:** 5 new tests with a fake failing ESPN (`tests/test_espn_keep.py`): outage serves the kept window loudly; no copy still returns empty; default (`keep=False`, used by scoring and backfill) never falls back; a 4-day-old copy is refused; a healthy empty day is not replaced. `test_source_failures` still passes. openfootball, football-data and the raw downloads already had last-good copies, so this was the largest remaining gap.
+
+**Files:** `sources.py`, `build.py`, `tests/test_espn_keep.py`, `RELEASES.md`.
+
+**Not changed:** results and scoring paths (never stale-served), openfootball/FDX handling, any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-fixture-audit: fixture audit of 5 Dec (tag pending)
 
 **What changed:** a dated note in `claude/data-integrity.md`; no code.
