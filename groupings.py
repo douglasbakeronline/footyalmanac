@@ -1656,10 +1656,24 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
 # API-Sports' does), and each Card-reachable leg it leaves unpriced is named
 # with the events beside it, as "apiSports noGame:" does, so the next
 # session can map a spelling from the log.
+# 5 Dec 2026 (morning): board names Pinnacle alone spells another way, read
+# from the first "pinnwire noGame:" line (the 5 Dec 07:31 UTC build): the
+# board's (and API-Sports') "Stade Toulousain" is Pinnacle's "Toulouse"
+# (Toulouse v Racing 92, 5 Dec 13:30, the 89% Card-reachable leg left
+# unpriced 6h out). Board name -> Pinnacle name, compared normalised and
+# exact; the kick-off must still agree. Kept apart from AS_SPELLINGS, whose
+# names are API-Sports'.
+PW_SPELLINGS = {
+    "Stade Toulousain": "Toulouse",
+}
+
+
 def pw_same(api, board):
-    """same_any(), and a board name's known other spelling (AS_SPELLINGS)."""
-    alt = AS_SPELLINGS.get(board)
-    return same_any(api, board) or bool(alt and norm(api) == norm(alt))
+    """same_any(), and a board name's known other spelling (AS_SPELLINGS,
+    PW_SPELLINGS)."""
+    if same_any(api, board): return True
+    n = norm(api)
+    return any(alt and n == norm(alt) for alt in (AS_SPELLINGS.get(board), PW_SPELLINGS.get(board)))
 
 
 PW_NEAR_H = 48   # events this close to the leg's start may be named beside it
