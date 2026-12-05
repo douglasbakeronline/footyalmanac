@@ -1387,8 +1387,8 @@
      "firstOdds": 1.62,
      "lastOdds": 1.59,
      "lastBest": 1.59,
-     "lastAt": "2026-12-05T22:45:29Z",
-     "lastPricedAt": "2026-12-05T22:46:06Z",
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:57:51Z",
      "lockPrice": {
       "odds": 1.57,
       "best": 1.57,
@@ -2398,7 +2398,7 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T22:45:29Z",
+     "lastAt": "2026-12-05T22:57:36Z",
      "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
@@ -3043,7 +3043,7 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T22:45:29Z",
+     "lastAt": "2026-12-05T22:57:36Z",
      "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
