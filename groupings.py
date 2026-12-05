@@ -1218,7 +1218,8 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             names = l.get("players") or [l.get("home"), l.get("away")]
             for ev in events:
                 h, a = ev.get("home_team", ""), ev.get("away_team", "")
-                if not (any(same(h, x) for x in names if x) and any(same(a, x) for x in names if x)): continue
+                # 5 Dec 2026: the board's club renames (AS_SPELLINGS) count here too
+                if not (any(as_same(h, x) for x in names if x) and any(as_same(a, x) for x in names if x)): continue
                 ct = parse(ev.get("commence_time"))
                 if t and ct and abs((t - ct).total_seconds()) > 6 * 3600: continue
                 untimed = football and not t
@@ -1234,7 +1235,7 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                         mg = margin_of([o.get("price") for o in m.get("outcomes") or []])
                         if mg: margins.append(mg)
                         for o in m.get("outcomes") or []:
-                            if not same(o.get("name", ""), l["pick"]):
+                            if not as_same(o.get("name", ""), l["pick"]):
                                 try: (draw_px if o.get("name") == "Draw" else opp_px).append(float(o["price"]))
                                 except (KeyError, ValueError, TypeError): pass
                             else:
@@ -1592,26 +1593,78 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
         except Exception as e:
             report["pinnwire"] = {"error": type(e).__name__}; return
     matched = 0
+    miss = []
     for l in want:
         names = l.get("players") or [l.get("home"), l.get("away")]
         if not all(names): continue
         t = parse(l.get("when"))
+        why = "noGame"
         for ev in events:
             st = parse(ev.get("starts") or ev.get("start_ts"))
-            if t and st and abs((t - st).total_seconds()) > 6 * 3600: continue
             h, a = ev.get("home", ""), ev.get("away", "")
-            if not (same_any(h, names[0]) and same_any(a, names[1])) and not (same_any(h, names[1]) and same_any(a, names[0])): continue
+            # 5 Dec 2026: the board's club renames (AS_SPELLINGS) count here too
+            if not (pw_same(h, names[0]) and pw_same(a, names[1])) and not (pw_same(h, names[1]) and pw_same(a, names[0])): continue
+            if t and st and abs((t - st).total_seconds()) > 6 * 3600:
+                why = "kickoff"; continue
             ml = ((ev.get("periods") or {}).get("num_0") or {}).get("money_line") or {}
-            side = "home" if same_any(l["pick"], h) else "away" if same_any(l["pick"], a) else None
+            side = "home" if pw_same(h, l["pick"]) else "away" if pw_same(a, l["pick"]) else None
             o = ml.get(side) if side else None
-            if not o or o <= 1: break
+            if not o or o <= 1:
+                why = "noPrice"; break
             oo = ml.get("away" if side == "home" else "home")
             l.update(odds=round(float(o), 2), best=round(float(o), 2), bestBook="Pinnacle", books=1,
                      opp=round(float(oo), 2) if oo else None, draw=round(float(ml["draw"]), 2) if ml.get("draw") else None,
                      margin=margin_of([ml.get("home"), ml.get("away"), ml.get("draw")]), pricedAt=read_at(path),
                      src="Pinnacle (PinnWire)")
             matched += 1; break
+        if not l.get("odds") and card_reach_other(l): miss.append(_pw_miss(l, events, t, why))
     report["pinnwire"] = {"calls": calls, "events": len(events), "legs": len(want), "matched": matched}
+    if miss:
+        miss.sort(key=lambda m: (m["when"] or "9", -m["pModel"]))
+        report["pinnwire"].update(noGame=miss[:NOFIXTURE_KEEP], noGameN=len(miss))
+
+
+# 5 Dec 2026: Pinnacle priced 1 of 112 non-football legs on the 4 Dec 23:39
+# build, and the eight Card-reachable rugby and NBA legs it left (Stade
+# Toulousain v Racing 92 at 89%, Gloucester v Newcastle at 94%) said nothing
+# about why: a spelling, a kick-off, or a game Pinnacle does not list. Its
+# matching now reads the board's known club renames (AS_SPELLINGS, as
+# API-Sports' does), and each Card-reachable leg it leaves unpriced is named
+# with the events beside it, as "apiSports noGame:" does, so the next
+# session can map a spelling from the log.
+def pw_same(api, board):
+    """same_any(), and a board name's known other spelling (AS_SPELLINGS)."""
+    alt = AS_SPELLINGS.get(board)
+    return same_any(api, board) or bool(alt and norm(api) == norm(alt))
+
+
+PW_NEAR_H = 48   # events this close to the leg's start may be named beside it
+
+
+def _pw_miss(l, events, t, why):
+    """One Card-reachable leg Pinnacle left unpriced: the events within
+    PW_NEAR_H of its start sharing one of its names (`near`, first four)."""
+    names = [n for n in (l.get("players") or [l.get("home"), l.get("away")]) if n]
+    near = []
+    for ev in events:
+        h, a = ev.get("home", ""), ev.get("away", "")
+        if not any(pw_same(x, n) for x in (h, a) for n in names): continue
+        st = parse(ev.get("starts") or ev.get("start_ts"))
+        if t and st and abs((t - st).total_seconds()) > PW_NEAR_H * 3600: continue
+        near.append(f"{h} v {a}" + (f" {st.strftime('%d %H:%M')}" if st else ""))
+    return {"sport": l["sport"], "comp": l.get("comp") or l.get("tournament") or "?",
+            "event": " v ".join(names), "when": l.get("when") or l.get("date"),
+            "pModel": round(l.get("pModel") or 0, 3), "why": why, "near": near[:4]}
+
+
+def pinnwire_miss_line(r):
+    """The build log's "pinnwire noGame:" line (5 Dec 2026), or None."""
+    if not isinstance(r, dict) or not r.get("noGame"): return None
+    return (f"  pinnwire noGame: {r.get('noGameN', len(r['noGame']))} Card-reachable: " + "; ".join(
+        f"{m['comp']}: {m['event']} ({m['pModel']:.0%}"
+        + (", kick-off differs" if m["why"] == "kickoff" else ", listed, no money line" if m["why"] == "noPrice" else "")
+        + (f"; near: {', '.join(m['near'])}" if m["near"] else "; nothing sharing a name") + ")"
+        for m in r["noGame"]))[:2500]
 
 def price_source_line(name, r):
     """One price source's part of the build log's "prices:" line (11 Nov
@@ -4439,6 +4492,13 @@ def main():
     # them, so a spelling can be mapped from the log (apisports_miss_line)
     ml = apisports_miss_line(report.get("apiSports"))
     if ml: print(ml, file=sys.stderr)
+    # 5 Dec 2026: the same for Pinnacle, and the union keys The Odds API
+    # carries, so "UK slate read" on a rugby leg can be told from a slate
+    # that does not hold its competition
+    pl = pinnwire_miss_line(report.get("pinnwire"))
+    if pl: print(pl, file=sys.stderr)
+    if isinstance(oa, dict) and isinstance(ou, dict) and ou.get("bySport", {}).get("rugby"):
+        print(f"  Odds API rugby keys: {', '.join(oa.get('rugbyKeys') or []) or 'none active'}"[:800], file=sys.stderr)
     # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
     # here maps to, and those the country fallback tried (_country_keys)
     oaf = report.get("oddsApiFootball")
