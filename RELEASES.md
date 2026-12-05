@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-fixture-audit: fixture audit of 5 Dec (tag pending)
+
+**What changed:** a dated note in `claude/data-integrity.md`; no code.
+
+**Evidence:** 1,414 rows, no duplicates, no date/kick-off mismatches, `nametest.py` clear. One doubtful case left alone: National 2 Group C (af.69) lists Istres and Chasselay MDA twice each on 5 Dec, in every archive since 29 Nov.
+
+**Files:** `claude/data-integrity.md`, `RELEASES.md`.
+
+**Not changed:** matcher, `LIVE_NAMES`, nothing dropped (the stale copy is unknowable offline).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-tune-strengths-tests: tests for tune_strengths.py (tag pending)
 
 **What changed:** the European league-strength fit (`tune_strengths.py`, 300 lines, no tests) has a regression suite; `parse_file` now closes its file.

@@ -338,3 +338,15 @@ rescheduled same-teams pairs in `archive_predictions`) stays open, Douglas's cal
 Same league and teams on two dates (5): SKU Amstetten v SKN St. Polten (27 to 28 Nov), Chernomorets 1919 Burgas v Lokomotiv G. Oryahovitsa (28 to 30 Nov), Sport Huancayo v Universitario (28 to 29 Nov), Yesilyurt v Agri 1970 (27 to 29 Nov), Bamboutos v FAP (28 to 29 Nov, af.813). Each is the known reschedule case: the 15:06-16:07 UTC copy carries the new API-Football date and the earlier copy the old one; no pair is a genuine two-leg fixture. Left alone (the 28 Oct suggestion to collapse them in `archive_predictions` stays Douglas's call).
 
 No matcher, `LIVE_NAMES` or `nametest.py` change: nothing real to fix. A note, not a change, because the evidence found no fault.
+
+## 5 December 2026: fixture audit of `predictions/2026-12-05.json`
+
+1,414 rows, dated 5 to 11 Dec (509 on 5 Dec). `nametest.py` all clear. Clean: no duplicate (league, teams, date) and no same teams and date under two leagues (the `af.144` / `be.1` class stays fixed), every row's date matches its kick-off UTC day.
+
+A club twice on one date (7 cases), read one by one:
+- Beerschot VA 5 Dec: Club Brugge II (af.145, Challenger Pro League, 19:00) and Genk (afc.147, 19:45). Different competitions; `afc.*` is a women's feed (Beerschot has both squads). Not a fault.
+- Aston Villa 8 Dec (es/eu.cl: Barcelona, a different club pair) and 11 Dec (af.1048, Antigua and Barbuda's Aston Villa v Green City 23:00 and v Grenades 22:00). Barcelona twice is la liga women's v Champions League; Antigua's Aston Villa is a different club from England's, kept apart by league. Not a fault.
+- Granada and Eibar 9 Dec: Segunda (es.2) v women's (es.w1). Not a fault.
+- **Doubtful, not changed:** National 2 Group C (af.69) 5 Dec lists Toulon v Istres, Istres v Chasselay MDA and Chasselay MDA v Chateauroux, so Istres and Chasselay each play twice the same day (all at 17:00 UTC). It is the same in every archive from 29 Nov, so the feed has carried it for a week. A club cannot play twice, and the sandbox cannot reach API-Football to see which listing is stale; the periods file shows both clubs in this league (and Toulon is a Group D side), so it is likely API-Football's group mixing in one league id. Which copy is right is unknowable here, so nothing is dropped (Rule 6: never force). Result of 5 Dec: whichever fixture is not played will stay ungraded; the nightly ungraded report will show it. A guard that warns when a club has two same-day rows in one `af.*` league would be worth building once the real listing can be read.
+
+No matcher, `LIVE_NAMES` or `nametest.py` change. A note, not a change, because the evidence found nothing the matcher caused.
