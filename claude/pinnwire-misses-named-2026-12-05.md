@@ -54,3 +54,21 @@ the model, the record.
 leg, and "Odds API rugby keys:". A spelling there goes into `AS_SPELLINGS`
 (and through it every source); a competition missing from the keys means The
 Odds API cannot price it and its fallback slate spends a credit for nothing.
+
+## The first read (5 Dec 2026, 07:31 UTC build)
+
+"pinnwire noGame:" named 7 Card-reachable legs. Gloucester v Newcastle and
+Montpellier v La Rochelle were gone from it: the renames above priced them.
+One was a spelling: Stade Toulousain v Racing 92 (89%, 6h out) beside
+Pinnacle's "Toulouse v Racing 92 05 13:30", the board's kick-off. API-Sports
+spells it "Stade Toulousain" (and lists no bookmaker for it yet), so the
+name went into a Pinnacle-only table, `groupings.PW_SPELLINGS`
+(`"Stade Toulousain": "Toulouse"`), read by `pw_same` beside
+`AS_SPELLINGS`. Normalised and exact, and the kick-off must still agree
+(tests: priced at the right start, "kickoff" at a week's gap).
+
+The other six are not spellings: Sale Sharks v Exeter Chiefs (31h out,
+Pinnacle lists only Sharks v Stormers) and five NBA games 40-65h out that
+Pinnacle's prematch feed does not carry yet (near events are unrelated
+names sharing "Denver", "Indiana", "Charlotte"). They are a lead-time gap,
+not a matching one; the NBA legs take ESPN's line nearer the tip.

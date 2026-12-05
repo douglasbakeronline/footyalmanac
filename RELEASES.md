@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-pinnacle-toulouse: Stade Toulousain priced by Pinnacle (tag pending)
+
+**For a reader:** Toulouse's rugby games can take Pinnacle's price; Stade Toulousain v Racing 92 (89%, Card-reachable) went unpriced on the 5 Dec 07:31 UTC build six hours before kick-off.
+
+**What changed:** a Pinnacle-only spelling table, `groupings.PW_SPELLINGS` (`"Stade Toulousain": "Toulouse"`), read by `pw_same` beside `AS_SPELLINGS`; normalised and exact, and the kick-off must still agree.
+
+**Evidence:** the first "pinnwire noGame:" read named the leg beside Pinnacle's "Toulouse v Racing 92 05 13:30", the board's own kick-off; API-Sports spells it "Stade Toulousain" and lists no bookmaker. The other six legs named are a lead-time gap (Sale v Exeter 31h out, five NBA games 40-65h out not yet in Pinnacle's feed), not spellings. Three new tests in `tests/test_pinnwire_miss.py` (priced, refused at a week's gap, the name one way only); the miss test moved to an invented pair. Full suite 1,816 tests OK; `nametest.py` all clear.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py`, `claude/pinnwire-misses-named-2026-12-05.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `AS_SPELLINGS`, any Card rule (CARD_RULE stays 14), any model number, the caps.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-apisports-noodds-why: API-Sports' "no price yet" says why (tag pending)
 
 **What changed:** the build log's "apiSports noGame:" line, for a game API-Sports lists with no match-winner price, now says whether no bookmaker lists it yet or bookmakers list it under bets the build does not read, with the bet names (`groupings._as_no_price`; `odds`, `books`, `bets` in `groupings.json` `apiSports.noGame`). The 5 Dec 03:37 UTC build left Stade Toulousain v Racing 92 (89%, Card-reachable, 10h out) and Montpellier v La Rochelle unpriced with nothing to say which; only an unread bet name is ours to fix (`AS_BETS`).
