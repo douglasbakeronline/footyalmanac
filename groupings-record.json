@@ -1,23 +1,23 @@
 {
- "graded": "2026-12-05T19:38:41Z",
+ "graded": "2026-12-05T20:58:43Z",
  "overall": {
   "groups": 182,
-  "settled": 179,
-  "won": 54,
-  "z": -1.56,
+  "settled": 180,
+  "won": 55,
+  "z": -1.48,
   "lost": 125,
-  "pending": 3,
-  "legs": 672,
-  "legsWon": 490,
-  "returned": 149.81,
-  "staked": 179,
-  "returnedBest": 155.86,
+  "pending": 2,
+  "legs": 673,
+  "legsWon": 491,
+  "returned": 152.17,
+  "staked": 180,
+  "returnedBest": 158.28,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 63.82,
-  "unitsStaked": 219,
-  "unitsReturned": 173.65,
-  "unitsReturnedBest": 180.01,
+  "expected": 64.36,
+  "unitsStaked": 220,
+  "unitsReturned": 176.01,
+  "unitsReturnedBest": 182.43,
   "clv": {
    "n": 234,
    "shortened": 89,
@@ -219,24 +219,24 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 138,
-   "won": 118,
-   "rate": 0.8551,
-   "quoted": 0.8728,
-   "returned": 131.37,
-   "ret": -0.048
+   "n": 139,
+   "won": 119,
+   "rate": 0.8561,
+   "quoted": 0.8731,
+   "returned": 132.66,
+   "ret": -0.0456
   },
   "notAtBook": {
-   "n": 296,
-   "won": 278,
-   "rate": 0.9392,
-   "quoted": 0.9155
+   "n": 299,
+   "won": 281,
+   "rate": 0.9398,
+   "quoted": 0.9157
   },
   "unchecked": {
-   "n": 54,
-   "won": 45,
-   "rate": 0.8333,
-   "quoted": 0.842
+   "n": 55,
+   "won": 46,
+   "rate": 0.8364,
+   "quoted": 0.8406
   },
   "bySport": {
    "football": {
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 69,
-     "won": 62,
-     "rate": 0.8986,
+     "n": 70,
+     "won": 63,
+     "rate": 0.9,
      "quoted": 0.9102,
-     "returned": 66.17,
-     "ret": -0.041
+     "returned": 67.46,
+     "ret": -0.0363
     },
     "notAtBook": {
-     "n": 282,
-     "won": 264,
-     "rate": 0.9362,
-     "quoted": 0.9184
+     "n": 285,
+     "won": 267,
+     "rate": 0.9368,
+     "quoted": 0.9186
     },
     "unchecked": {
      "n": 13,
@@ -351,10 +351,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 7,
-     "won": 5,
-     "rate": 0.7143,
-     "quoted": 0.8395
+     "n": 8,
+     "won": 6,
+     "rate": 0.75,
+     "quoted": 0.8299
     }
    }
   },
@@ -779,7 +779,7 @@
    "ncaab|oregon state beavers|southern miss golden eagles|2026-12-06": 0,
    "ncaab|uc santa barbara gauchos|cal poly mustangs|2026-12-06": 0,
    "ncaab|florida gators|vermont catamounts|2026-12-06": -1,
-   "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": -1,
+   "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": 0,
    "ncaab|indiana state sycamores|southern indiana screaming eagles|2026-12-06": -1,
    "ncaab|clemson tigers|le moyne dolphins|2026-12-06": -1,
    "ncaab|ucf knights|american university eagles|2026-12-06": -1,
@@ -794,7 +794,7 @@
    "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": -1,
    "football|montego bay united|treasure beach|2026-12-06": 0,
    "nba|minnesota timberwolves|la clippers|2026-12-07": -1,
-   "nba|denver nuggets|sacramento kings|2026-12-07": 1.12,
+   "nba|denver nuggets|sacramento kings|2026-12-07": 1.11,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": -1,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": -1,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": -1,
@@ -817,12 +817,12 @@
    "zModel": -0.92
   },
   "caution": {
-   "legs": 30,
-   "landed": 20,
-   "rate": 0.6667,
+   "legs": 31,
+   "landed": 21,
+   "rate": 0.6774,
    "model": 0.7612,
-   "fair": 0.6865,
-   "zModel": -1.25
+   "fair": 0.6888,
+   "zModel": -1.12
   }
  },
  "byBand": {
@@ -1297,22 +1297,22 @@
  },
  "cardList": {
   "groups": 6,
-  "settled": 5,
-  "won": 2,
-  "z": -0.32,
+  "settled": 6,
+  "won": 3,
+  "z": 0.09,
   "lost": 3,
-  "pending": 1,
-  "legs": 19,
-  "legsWon": 15,
-  "returned": 4.52,
-  "staked": 5,
-  "returnedBest": 4.57,
+  "pending": 0,
+  "legs": 20,
+  "legsWon": 16,
+  "returned": 6.88,
+  "staked": 6,
+  "returnedBest": 6.99,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 2.36,
-  "unitsStaked": 5,
-  "unitsReturned": 4.52,
-  "unitsReturnedBest": 4.57,
+  "expected": 2.89,
+  "unitsStaked": 6,
+  "unitsReturned": 6.88,
+  "unitsReturnedBest": 6.99,
   "clv": {
    "n": 15,
    "shortened": 9,
@@ -2250,7 +2250,7 @@
      "wideRule": null,
      "odds": 2.36,
      "p": 0.5391,
-     "status": "pending",
+     "status": "won",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -2258,12 +2258,12 @@
      "lockAt": "2026-12-04T12:40:00Z",
      "span": null,
      "basis": "model",
-     "paid": 0,
-     "paidBest": 0,
+     "paid": 2.36,
+     "paidBest": 2.42,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Dibba Al Hisn",
@@ -2299,8 +2299,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.763,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(4) Darja Semenistaja (LAT) bt Diletta Cherubini (ITA) 6-3 6-2",
        "opp": 3.87,
        "rule12Fault": null,
        "r12": false
