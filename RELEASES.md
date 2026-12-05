@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-tennis-legs-7: tennis group legs, seventh read, nothing to ship (tag pending)
+
+**What changed:** a note only.
+**Evidence:** `cardLegsBySport.tennis` 43 legs, 23 landed v 30.73 (z -2.64); at the 75% floor 17 legs, 11 v 13.51 (z -1.51), under the 50-leg tripwire. The planner's 67 legs include retired pre-floor kinds. No tennis price history before 30 Oct, so Rule 3 gates cannot run; cuts on the record would be fitting on it (Rule 1).
+**Files:** `claude/tennis-legs-gap-2026-12-05.md`, `RELEASES.md`.
+**Not changed:** the Card, `CARD_SPORTS_OFF`, `CARD_SPORT_MIN`, any model.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
 
 **For a reader:** nothing on the page changes.
