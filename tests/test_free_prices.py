@@ -147,6 +147,51 @@ class SgoDiagnostics(Base):
         self.assertEqual(s["events"], 1); self.assertIn("Other Team", s["teams"]); self.assertEqual(s["leg"][0], ["Boston Celtics", "Brooklyn Nets"])
 
 
+class SgoRateLimit(Base):
+    """5 Dec 2026: SportsGameOdds answered every build with HTTP 429 from
+    1 Dec; a refusal pauses the source for SGO_PAUSE_H instead of two failed
+    calls a build, and the log says so."""
+    def refuse(self, url):
+        self.urls.append(url)
+        raise RuntimeError('HTTP 429 Too Many Requests: {"success":false,"error":"Rate limit exceeded"}')
+
+    def test_a_429_pauses_and_stops_the_other_leagues(self):
+        self.urls, r = [], {}
+        legs = [nba(), nba(home="Duke Blue Devils", away="Kansas Jayhawks", pick="Duke Blue Devils", sport="ncaab")]
+        with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
+            FP.price_sgo(legs, {"2026-11-11"}, r, cache_dir=self.dir, fetch=self.refuse, now=NOW)
+        self.assertEqual(len(self.urls), 1)
+        led = json.load(open(os.path.join(self.dir, "sgo-ledger.json")))
+        self.assertEqual(led["pausedUntil"], "2026-11-12T09:00:00Z")
+        self.assertEqual(r["sgo"]["paused"], "2026-11-12T09:00:00Z")
+        self.assertEqual(len([e for e in r["errors"] if "429" in e]), 1)
+        self.assertTrue(G.price_source_line("sgo", r["sgo"]).endswith("paused until 2026-11-12T09:00:00Z"))
+
+    def test_no_call_while_paused_then_calls_again(self):
+        with open(os.path.join(self.dir, "sgo-ledger.json"), "w") as f:
+            json.dump({"month": "2026-11", "objects": 100, "pausedUntil": "2026-11-11T12:00:00Z"}, f)
+        self.urls, r = [], {}
+        with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
+            FP.price_sgo([nba()], {"2026-11-11"}, r, cache_dir=self.dir, fetch=SportsGameOdds.reply.__get__(self), now=NOW)
+        self.assertEqual(self.urls, [])
+        self.assertEqual(r["sgo"]["paused"], "2026-11-11T12:00:00Z")
+        self.assertNotIn("errors", r)
+        later, r = datetime(2026, 11, 11, 13, tzinfo=timezone.utc), {}
+        a = nba()
+        with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
+            FP.price_sgo([a], {"2026-11-11"}, r, cache_dir=self.dir, fetch=SportsGameOdds.reply.__get__(self), now=later)
+        self.assertEqual(len(self.urls), 1); self.assertEqual(r["sgo"]["matched"], 1)
+        self.assertNotIn("pausedUntil", json.load(open(os.path.join(self.dir, "sgo-ledger.json"))))
+
+    def test_a_pause_survives_the_month_turning(self):
+        with open(os.path.join(self.dir, "sgo-ledger.json"), "w") as f:
+            json.dump({"month": "2026-10", "objects": 100, "pausedUntil": "2026-11-11T12:00:00Z"}, f)
+        self.urls, r = [], {}
+        with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
+            FP.price_sgo([nba()], {"2026-11-11"}, r, cache_dir=self.dir, fetch=SportsGameOdds.reply.__get__(self), now=NOW)
+        self.assertEqual(self.urls, [])
+
+
 class BoardPrice(unittest.TestCase):
     def test_exchange_marked_on_the_board(self):
         P = G.board_prices([dict(tennis(), odds=1.52, exchange="betfair", bestBook="Betfair Exchange")])

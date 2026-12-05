@@ -1713,7 +1713,8 @@ def price_source_line(name, r):
         return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
     if isinstance(r, dict):
         bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "skipped", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
-        return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
+        return (f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
+                + (f", paused until {r['paused']}" if r.get("paused") else ""))
     return f"{name}: {r}" if r else None
 
 

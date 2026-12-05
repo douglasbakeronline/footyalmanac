@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-sgo-pause: SportsGameOdds paused on a refusal (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** SportsGameOdds had answered every build with HTTP 429 since 1 Dec (December's ledger at 100 of 2,400 objects, so its own limit), two refused calls a build and nothing priced. A 429 now pauses the source for 24 hours (`SGO_PAUSE_H`, `pausedUntil` in `sgo-ledger.json`), no call is made meanwhile, and the build log's "prices:" line says "sgo: ..., paused until <UTC>".
+
+**Evidence:** the build logs of 1 to 5 Dec; no Card leg lost to it (ESPN prices the NBA and college basketball). Note: `claude/sgo-rate-limit-pause-2026-12-05.md`.
+
+**Files:** `free_prices.py`, `groupings.py` (`price_source_line`), `tests/test_free_prices.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any other price source, price, pick, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-unpriced-legs-read: Odds tab unpriced legs read (tag pending)
 
 **For a reader:** nothing on the page changes.
