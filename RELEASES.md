@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-mu-blend: in-season league goal rate tested and rejected (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/mu-blend-2026-12-05.md`, and the harness `tools/mu_blend_eval.py`.
+
+**Evidence:** blending this season's running league goal rate into `mu` (K 200 to 2000 team-matches), paired and bootstrapped, 2025/26 fit (6,474): -0.0000 at every K (gain gate 0.0005, fails); 2026/27 check (2,656): -0.0012 to -0.0003, p(worse) 0.00. A gain on the check season alone does not meet Rule 3.
+
+**Files:** `claude/mu-blend-2026-12-05.md`, `tools/mu_blend_eval.py`, `RELEASES.md`.
+
+**Not changed:** `engine.py`, `replay.py`, any constant or calibration.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
 
 **For a reader:** nothing on the page changes.
