@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-05T20:58:43Z",
+ "graded": "2026-12-05T21:08:38Z",
  "overall": {
   "groups": 182,
   "settled": 180,
@@ -22,7 +22,7 @@
    "n": 234,
    "shortened": 89,
    "drifted": 91,
-   "mean": -0.001
+   "mean": -0.0011
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 26,
    "shortened": 7,
    "drifted": 11,
-   "mean": -0.0078
+   "mean": -0.0086
   }
  },
  "cardLiveRule": 14,
@@ -227,16 +227,16 @@
    "ret": -0.0456
   },
   "notAtBook": {
-   "n": 299,
-   "won": 281,
-   "rate": 0.9398,
+   "n": 301,
+   "won": 282,
+   "rate": 0.9369,
    "quoted": 0.9157
   },
   "unchecked": {
-   "n": 55,
-   "won": 46,
-   "rate": 0.8364,
-   "quoted": 0.8406
+   "n": 56,
+   "won": 47,
+   "rate": 0.8393,
+   "quoted": 0.8391
   },
   "bySport": {
    "football": {
@@ -255,10 +255,10 @@
      "quoted": 0.8434
     },
     "unchecked": {
-     "n": 32,
-     "won": 25,
-     "rate": 0.7812,
-     "quoted": 0.8093
+     "n": 33,
+     "won": 26,
+     "rate": 0.7879,
+     "quoted": 0.8078
     }
    },
    "nba": {
@@ -293,9 +293,9 @@
      "ret": -0.0363
     },
     "notAtBook": {
-     "n": 285,
-     "won": 267,
-     "rate": 0.9368,
+     "n": 287,
+     "won": 268,
+     "rate": 0.9338,
      "quoted": 0.9186
     },
     "unchecked": {
@@ -848,7 +848,7 @@
     "n": 110,
     "shortened": 34,
     "drifted": 43,
-    "mean": -0.0067
+    "mean": -0.0068
    }
   },
   "Card 3x": {
@@ -1165,7 +1165,7 @@
    "n": 125,
    "shortened": 42,
    "drifted": 50,
-   "mean": -0.0049
+   "mean": -0.005
   }
  },
  "cardWide": {
@@ -1543,7 +1543,7 @@
     "n": 26,
     "shortened": 7,
     "drifted": 11,
-    "mean": -0.0078
+    "mean": -0.0086
    }
   }
  },
@@ -1570,7 +1570,7 @@
     "n": 79,
     "shortened": 24,
     "drifted": 32,
-    "mean": -0.0038
+    "mean": -0.0041
    }
   },
   "Daytime": {
@@ -1837,7 +1837,7 @@
        "when": "2026-12-06T03:00Z",
        "odds": 1.57,
        "best": 1.57,
-       "lastOdds": 1.52,
+       "lastOdds": 1.55,
        "lockOdds": 1.57,
        "lockBest": 1.57,
        "lockBook": null,
