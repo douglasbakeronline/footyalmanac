@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-confirm-espn-board: moved kick-offs check leaves ESPN-board leagues alone (tag pending)
+
+**For a reader:** nothing on the page changes. The build log stops reporting a false club-name failure for the 2. Bundesliga and Ligue 2 on every Saturday build.
+
+**What changed:** `build.confirm_codes(fixtures, gaps)` picks the `sources.AF_CONFIRM` leagues `build.confirm_moves` reads, and leaves out a league whose rows come from ESPN's fixture fallback this build (openfootball has no 2026-27 file for de.2, fr.2, es.2 and it.2), logging "confirm skipped (ESPN is the board): ...".
+
+**Evidence:** the 5 Dec 11:05 UTC build warned "de.2: moved kick-offs not checked, club names unmatched: Dynamo Dresden; Energie Cottbus; VfL Osnabrück" and the same for fr.2 (Grenoble, Metz, Montpellier, PAU, Sochaux). Every name matches the board under `sources.match_team`; the clubs played on Friday 4 Dec, the day before the window, and ESPN's window rows hold no later game for them, while API-Football is read from the day before. The step could never move such a row: the board is already ESPN's kick-off. Tests in `tests/test_confirm_moves.py` (`ConfirmCodes`, 3 new); full suite 1,819 tests pass; `nametest.py` all clear; a fast build (no fetch in the sandbox) runs clean.
+
+**Files:** `build.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `AF_CONFIRM`, `ALIASES`, any board row, any Card rule (CARD_RULE stays 14), any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-pinnacle-toulouse: Stade Toulousain priced by Pinnacle (tag pending)
 
 **For a reader:** Toulouse's rugby games can take Pinnacle's price; Stade Toulousain v Racing 92 (89%, Card-reachable) went unpriced on the 5 Dec 07:31 UTC build six hours before kick-off.
