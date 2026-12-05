@@ -3382,6 +3382,7 @@ def results_index():
             # settle() looks SETTLE_NEAR_DAYS either side instead (_near_result)
     tn = {str(g.get("key")): g for g in trec.get("graded") or []} or \
          {str(g.get("key")): g for d in trec.get("days") or [] for g in d.get("games") or []}
+    tn.update({k: g for k, g in tennis_history_results().items() if k not in tn})
     try:
         import sports as SP
         graded, voids = SP.graded_games()
@@ -3391,6 +3392,36 @@ def results_index():
         srec = load("sports-record.json")
         sp = {str(g.get("id")): g for d in srec.get("days") or [] for g in d.get("games") or []}
     return fb, tn, sp
+
+def tennis_history_results():
+    """{ESPN match id: result} from history-tennis/, for a tennis leg with no
+    grade in tennis-record.json (5 Dec 2026).
+
+    tennis-record.json grades the model only on a price published before the
+    match began, so a match whose archived copy was re-stamped after its start
+    has no grade at all, and a leg of a group published hours earlier sat
+    pending for ever (Semenistaja v Cherubini, List 2x, 4 Dec). A bet settles
+    on the result, so the leg settles from the result ESPN recorded, by match
+    id; a grade, when there is one, still decides (its voids included). The
+    entry carries the two players so settle() can refuse a match the pick did
+    not play (ESPN reuses an id when a draw slot changes hands)."""
+    out = {}
+    for tour in ("atp", "wta"):
+        try:
+            rows = json.load(open(os.path.join(HERE, "history-tennis", f"{tour}.json"))).get("matches") or []
+        except Exception:
+            continue
+        for r in rows:
+            if not r.get("id") or not r.get("winner"):
+                continue
+            note = (r.get("note") or "").lower()
+            out[str(r["id"])] = {
+                "key": str(r["id"]), "date": r.get("date"), "fromHistory": True,
+                "playerA": r.get("p0"), "playerB": r.get("p1"), "winner": r["winner"],
+                "note": r.get("note"), "void": "w/o" in note or "walkover" in note,
+            }
+    return out
+
 
 def name_indexes(idx):
     """Name-keyed fallbacks for tennis and US-sport results, for pool rows
@@ -3579,6 +3610,10 @@ def settle(l, idx, dead=None):
     if l["sport"] == "tennis":
         g = tn.get(str(l.get("id")))
         if not g: return "pending", None
+        if g.get("fromHistory"):
+            pair = l.get("players") or str(l.get("event") or "").split(" v ")
+            if {norm(x) for x in pair} != {norm(g.get("playerA") or ""), norm(g.get("playerB") or "")}:
+                return "pending", None    # the id was reused: not the match the leg priced
         if g.get("void"): return "void", "void"
         return ("won" if norm(g.get("winner")) == norm(l["pick"]) else "lost"), g.get("note") or g.get("winner")
     g = sp.get(str(l.get("id")))
