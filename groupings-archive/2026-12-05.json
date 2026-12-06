@@ -742,8 +742,8 @@
      "firstOdds": 1.36,
      "lastOdds": 1.33,
      "lastBest": 1.33,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T14:23:45Z",
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:16:21Z",
      "lockPrice": {
       "odds": 1.33,
       "best": 1.33,
@@ -1385,10 +1385,10 @@
      },
      "basis": "model",
      "firstOdds": 1.62,
-     "lastOdds": 1.57,
-     "lastBest": 1.57,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T14:25:15Z",
+     "lastOdds": 1.59,
+     "lastBest": 1.59,
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:57:51Z",
      "lockPrice": {
       "odds": 1.57,
       "best": 1.57,
@@ -1988,8 +1988,8 @@
      "firstOdds": 1.11,
      "lastOdds": 1.12,
      "lastBest": 1.17,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T14:23:45Z"
+     "lastAt": "2026-12-05T16:50:49Z",
+     "lastPricedAt": "2026-12-05T16:07:16Z"
     },
     {
      "sport": "rugby",
@@ -2190,10 +2190,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.21,
-     "lastOdds": 1.21,
-     "lastBest": 1.22,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T12:58:12Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
     },
     {
      "sport": "football",
@@ -2398,8 +2398,8 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T14:23:58Z"
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
    "tested": 0.3915,
@@ -2836,10 +2836,10 @@
      },
      "basis": "model",
      "firstOdds": 1.21,
-     "lastOdds": 1.21,
-     "lastBest": 1.22,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T12:58:12Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
     },
     {
      "sport": "football",
@@ -3043,8 +3043,8 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T14:24:53Z",
-     "lastPricedAt": "2026-12-05T14:23:58Z"
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
    "tested": 0.4637,
@@ -3064,6 +3064,648 @@
    "stake": 0,
    "bookOdds": null,
    "archivedAt": "2026-12-05T14:24:53Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 2,
+   "first": "2026-12-05T00:53:32Z",
+   "lockAt": "2026-12-05T15:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [
+    {
+     "pick": "Mamelodi Sundowns",
+     "event": "Mamelodi Sundowns v Polokwane City",
+     "sport": "football",
+     "comp": "Premiership",
+     "when": "2026-12-05T16:00:00Z",
+     "date": "2026-12-05",
+     "odds": 1.27,
+     "best": 1.29,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.29,
+      "Bet365": 1.28,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "p": 0.7691,
+     "pModel": 0.7691,
+     "fair": 0.7183,
+     "hit": 0.7893,
+     "src": "API-Football, average of 9 bookmakers",
+     "pricedAt": "2026-12-05T14:23:45Z",
+     "id": null,
+     "home": "Mamelodi Sundowns",
+     "away": "Polokwane City",
+     "players": null,
+     "opp": 9.9,
+     "draw": 4.83
+    }
+   ],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.85,
+   "p": 0.3634,
+   "implied": 0.3509,
+   "bestOdds": 2.99,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Chelmsford City v Slough Town",
+     "home": "Chelmsford City",
+     "away": "Slough Town",
+     "side": "h",
+     "pick": "Chelmsford City",
+     "code": "en.6s",
+     "comp": "National League South",
+     "country": "England",
+     "when": "2026-12-05T15:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7139,
+     "p": 0.7139,
+     "fx": {
+      "u21Side": false,
+      "league": "en.6s",
+      "leagueName": "National League South",
+      "short": "NLS",
+      "country": "England",
+      "iso": "eng",
+      "tier": 6,
+      "order": 175,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "15:00",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": {
+       "name": "Chelmsford City",
+       "att": 1.037,
+       "def": 0.801,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "WDDWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 21,
+        "D": 10,
+        "L": 15,
+        "GF": 73,
+        "GA": 62,
+        "GD": 11,
+        "Pts": 73,
+        "PPG": 1.587
+       },
+       "now": {
+        "P": 19,
+        "W": 6,
+        "D": 12,
+        "L": 1,
+        "GF": 29,
+        "GA": 20,
+        "GD": 9,
+        "Pts": 30,
+        "PPG": 1.579
+       }
+      },
+      "away": {
+       "name": "Slough Town",
+       "att": 0.913,
+       "def": 1.46,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LWLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 15,
+        "D": 9,
+        "L": 22,
+        "GF": 69,
+        "GA": 87,
+        "GD": -18,
+        "Pts": 54,
+        "PPG": 1.174
+       },
+       "now": {
+        "P": 19,
+        "W": 4,
+        "D": 1,
+        "L": 14,
+        "GF": 24,
+        "GA": 46,
+        "GD": -22,
+        "Pts": 13,
+        "PPG": 0.684
+       }
+      },
+      "p": {
+       "h": 0.7139,
+       "d": 0.173,
+       "a": 0.1132
+      },
+      "xg": [
+       2.55,
+       0.91
+      ],
+      "btts": 0.5463,
+      "over25": 0.5814,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7139,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6103,
+        0.2099,
+        0.1798
+       ],
+       "best": [
+        1.5,
+        4.4,
+        5.0
+       ],
+       "avg": [
+        1.48,
+        4.31,
+        5.03
+       ],
+       "ev": [
+        0.0709,
+        -0.2388,
+        -0.434
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 25,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.173,
+     "multOnly": false,
+     "odds": 1.48,
+     "best": 1.5,
+     "books": 9,
+     "opp": 5.03,
+     "draw": 4.31,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.5
+     },
+     "margin": 1.1056,
+     "pricedAt": "2026-12-05T14:23:45Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6757,
+     "pTested": 0.7139,
+     "fair": 0.6112,
+     "edge": -0.0954,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant: I found no published injury, suspension or line-up news for either side, only a Slough preview dated 3 Dec that I couldn't read in full.",
+      "numbers": "Chelmsford City: 9th, 19 played, W6 D12 L1, 29 for and 20 against, 30 pts, and their latest result was a 1-1 draw at Torquay. Slough Town: 22nd, 19 played, W4 L14, 24 for and 46 against, 13 pts. They have won their last two (home to Farnborough and Tonbridge, the latter 1-0 on 28 Nov). Last meeting: Chelmsford won 2-0 at home on 16 Mar 2026, and Slough won 5-0 at home on 31 Jan 2026.",
+      "reads": 1,
+      "reason": "Chelmsford are 9th but very draw-heavy, with 12 draws in 19 league games and only 6 wins, so 71% looks generous even against 22nd-placed Slough (nonleaguehq.com table). I found no key injuries or suspensions that would make 'against' the right call.",
+      "sources": [
+       {
+        "title": "National League South (nonleaguehq.com)",
+        "url": "https://www.nonleaguehq.com/national-league-south-home/"
+       },
+       {
+        "title": "Slough Town FC",
+        "url": "https://www.sloughtownfc.com/"
+       },
+       {
+        "title": "Slough Town FC news",
+        "url": "https://www.sloughtownfc.com/news"
+       },
+       {
+        "title": "League table (Slough Town FC)",
+        "url": "https://www.sloughtownfc.com/tables/mens/league"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.47
+    },
+    {
+     "sport": "rugby",
+     "event": "Cardiff Blues v Ulster",
+     "home": "Cardiff Blues",
+     "away": "Ulster",
+     "pick": "Cardiff Blues",
+     "comp": "URC",
+     "when": "2026-12-05T15:00Z",
+     "date": "2026-12-05",
+     "id": "604076",
+     "pModel": 0.7032,
+     "p": 0.7032,
+     "hit": 0.8024,
+     "n": 420,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604076",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T15:00Z",
+      "home": "Cardiff Blues",
+      "away": "Ulster",
+      "neutral": false,
+      "pHome": 0.7032,
+      "pick": "Cardiff Blues",
+      "confidence": 0.7032,
+      "tier": "Strong",
+      "eloH": 1513,
+      "eloA": 1513,
+      "gamesH": 69,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 149.9,
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7321,
+       "n": 97,
+       "cumHit": 0.8024,
+       "cumN": 420
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "26-0",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "21-36",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "5-29",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "40-27",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "W",
+        "score": "21-15",
+        "opp": "Scarlets",
+        "home": false,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "7-33",
+        "opp": "Stormers",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "26-34",
+        "opp": "Bulls",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "D",
+        "score": "26-26",
+        "opp": "Munster",
+        "home": true,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "D",
+        "score": "33-33",
+        "opp": "Glasgow Warriors",
+        "home": false,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "L",
+        "score": "29-34",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 3,
+       "l": 2,
+       "d": 0
+      },
+      "recordA": {
+       "w": 0,
+       "l": 3,
+       "d": 2
+      },
+      "h2h": [
+       {
+        "date": "2026-01-31",
+        "home": "Ulster",
+        "away": "Cardiff Blues",
+        "score": "21-14"
+       },
+       {
+        "date": "2025-12-13",
+        "home": "Cardiff Blues",
+        "away": "Ulster",
+        "score": "29-26"
+       },
+       {
+        "date": "2024-10-26",
+        "home": "Cardiff Blues",
+        "away": "Ulster",
+        "score": "21-19"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.47,
+     "best": 1.5,
+     "bestBook": "Betfair",
+     "books": 4,
+     "margin": 1.0768,
+     "opp": 2.79,
+     "bookOdds": {
+      "Bet365": 1.4,
+      "Betfair": 1.5
+     },
+     "pricedAt": "2026-12-05T12:57:58Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.6803,
+     "pTested": 0.7032,
+     "fair": 0.6318,
+     "edge": -0.0713,
+     "basis": "model",
+     "firstOdds": 1.47
+    },
+    {
+     "sport": "rugby",
+     "event": "Zebre v Munster",
+     "home": "Zebre",
+     "away": "Munster",
+     "pick": "Munster",
+     "comp": "URC",
+     "when": "2026-12-05T19:45Z",
+     "date": "2026-12-05",
+     "id": "604079",
+     "pModel": 0.7238,
+     "p": 0.7238,
+     "hit": 0.8024,
+     "n": 420,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604079",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T19:45Z",
+      "home": "Zebre",
+      "away": "Munster",
+      "neutral": false,
+      "pHome": 0.2762,
+      "pick": "Munster",
+      "confidence": 0.7238,
+      "tier": "Strong",
+      "eloH": 1202,
+      "eloA": 1519,
+      "gamesH": 74,
+      "gamesA": 77,
+      "hfa": 150,
+      "eloDiff": -167.3,
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7321,
+       "n": 97,
+       "cumHit": 0.8024,
+       "cumN": 420
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "14-35",
+        "opp": "Dragons",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "27-48",
+        "opp": "Connacht",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "12-29",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "L",
+        "score": "27-40",
+        "opp": "Cardiff Blues",
+        "home": false,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "L",
+        "score": "13-47",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "3-15",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "18-24",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "D",
+        "score": "26-26",
+        "opp": "Ulster",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "26-22",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "L",
+        "score": "20-26",
+        "opp": "Glasgow Warriors",
+        "home": true,
+        "date": "2026-09-26"
+       }
+      ],
+      "recordH": {
+       "w": 0,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 1,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-02-28",
+        "home": "Munster",
+        "away": "Zebre",
+        "score": "21-7"
+       },
+       {
+        "date": "2024-09-28",
+        "home": "Zebre",
+        "away": "Munster",
+        "score": "42-33"
+       },
+       {
+        "date": "2024-03-01",
+        "home": "Munster",
+        "away": "Zebre",
+        "score": "45-29"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.31,
+     "best": 1.33,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0759,
+     "opp": 3.56,
+     "bookOdds": {
+      "Bet365": 1.33,
+      "Betfair": 1.3
+     },
+     "pricedAt": "2026-12-05T12:58:18Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.7634,
+     "pTested": 0.7238,
+     "fair": 0.7095,
+     "edge": -0.0706,
+     "basis": "model",
+     "firstOdds": 1.31,
+     "lastOdds": 1.22,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:57Z",
+     "lockPrice": {
+      "odds": 1.31,
+      "best": 1.33,
+      "book": "Bet365",
+      "at": "2026-12-05T16:08:13Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-05T14:24:53Z",
+   "archivedAt": "2026-12-05T16:08:13Z"
   }
  ]
 }

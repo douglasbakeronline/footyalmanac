@@ -11,6 +11,48 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Not changed:** the Card, `CARD_SPORTS_OFF`, `CARD_SPORT_MIN`, any model.
 **Roll back:** `git revert` the commit.
 
+## 2026-12-05-tennis-pre-start: tennis copies kept before the start, stuck legs settle (tag pending)
+
+**For a reader:** the List 2x of 4 Dec settles (Semenistaja won); future tennis picks re-priced after their start are still graded on the copy published in time.
+
+**What changed:** a build that saw a tennis match still "pre" after it began wrote over the only copy published in time, so `score_tennis.py` refused it as late and a staked leg sat pending (the nightly review's `pending-24h`, Semenistaja v Cherubini). `build_tennis.archive` now keeps the last copy published before the listed start (`preStart`), `score_tennis.py` grades it when it beat the recorded start, and `groupings.results_index` settles an ungraded tennis leg from `history-tennis/` by match id (pair checked, walkovers void).
+
+**Evidence:** 63 of 74 late tennis rows since 1 Nov had been first published before the start (9 Daily List, 19 reserve); one archived group leg affected. Note: `claude/tennis-pre-start-copy-2026-12-05.md`.
+
+**Files:** `build_tennis.py`, `score_tennis.py`, `groupings.py`, `tests/test_tennis_pre_start_copy.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the publish-before-start rule, any past grade, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-sgo-pause: SportsGameOdds paused on a refusal (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** SportsGameOdds had answered every build with HTTP 429 since 1 Dec (December's ledger at 100 of 2,400 objects, so its own limit), two refused calls a build and nothing priced. A 429 now pauses the source for 24 hours (`SGO_PAUSE_H`, `pausedUntil` in `sgo-ledger.json`), no call is made meanwhile, and the build log's "prices:" line says "sgo: ..., paused until <UTC>".
+
+**Evidence:** the build logs of 1 to 5 Dec; no Card leg lost to it (ESPN prices the NBA and college basketball). Note: `claude/sgo-rate-limit-pause-2026-12-05.md`.
+
+**Files:** `free_prices.py`, `groupings.py` (`price_source_line`), `tests/test_free_prices.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any other price source, price, pick, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-unpriced-legs-read: Odds tab unpriced legs read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/odds-tab-unpriced-legs-2026-12-05.md`.
+
+**Evidence:** 20 pool days, 340 legs at 60%+ (college out): 110 estimate-only. Every one in a league with UK books is a fifth-tier or reserve side no bookmaker lists; the one core miss (Stade Toulousain) is already fixed by `PW_SPELLINGS`. No spelling or date fault left to fix.
+
+**Files:** `claude/odds-tab-unpriced-legs-2026-12-05.md`, `RELEASES.md`.
+
+**Not changed:** any price source, pick, model number or Card rule.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
 
 **For a reader:** nothing on the page changes.

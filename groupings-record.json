@@ -1,38 +1,38 @@
 {
- "graded": "2026-12-05T14:25:17Z",
+ "graded": "2026-12-05T22:57:54Z",
  "overall": {
-  "groups": 181,
-  "settled": 176,
-  "won": 54,
-  "z": -1.34,
-  "lost": 122,
-  "pending": 5,
-  "legs": 666,
-  "legsWon": 487,
-  "returned": 149.81,
-  "staked": 176,
-  "returnedBest": 155.86,
+  "groups": 182,
+  "settled": 180,
+  "won": 55,
+  "z": -1.48,
+  "lost": 125,
+  "pending": 2,
+  "legs": 674,
+  "legsWon": 492,
+  "returned": 152.17,
+  "staked": 180,
+  "returnedBest": 158.28,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 62.35,
-  "unitsStaked": 215,
-  "unitsReturned": 173.65,
-  "unitsReturnedBest": 180.01,
+  "expected": 64.36,
+  "unitsStaked": 220,
+  "unitsReturned": 176.01,
+  "unitsReturnedBest": 182.43,
   "clv": {
-   "n": 233,
-   "shortened": 86,
-   "drifted": 91,
-   "mean": -0.0016
+   "n": 234,
+   "shortened": 88,
+   "drifted": 92,
+   "mean": -0.0012
   }
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 62,
-   "landed": 43,
-   "expected": 42.85,
-   "rate": 0.6935,
-   "quoted": 0.6911,
-   "z": 0.04,
+   "legs": 63,
+   "landed": 44,
+   "expected": 43.56,
+   "rate": 0.6984,
+   "quoted": 0.6915,
+   "z": 0.12,
    "tripwire": false
   },
   "nba": {
@@ -65,49 +65,49 @@
    "tripwireAll": false
   },
   "rugby": {
-   "legs": 8,
-   "landed": 5,
-   "expected": 6.06,
-   "rate": 0.625,
-   "quoted": 0.7577,
-   "z": -0.89,
+   "legs": 11,
+   "landed": 7,
+   "expected": 8.38,
+   "rate": 0.6364,
+   "quoted": 0.7614,
+   "z": -0.99,
    "tripwire": false
   }
  },
  "cardLive": {
-  "groups": 15,
-  "settled": 13,
+  "groups": 16,
+  "settled": 14,
   "won": 2,
-  "z": -1.94,
-  "lost": 11,
+  "z": -2.07,
+  "lost": 12,
   "pending": 2,
-  "legs": 39,
-  "legsWon": 24,
+  "legs": 43,
+  "legsWon": 27,
   "returned": 5.03,
-  "staked": 13,
+  "staked": 14,
   "returnedBest": 5.21,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 5.43,
-  "unitsStaked": 26,
+  "expected": 5.79,
+  "unitsStaked": 28,
   "unitsReturned": 10.06,
   "unitsReturnedBest": 10.42,
   "clv": {
-   "n": 25,
-   "shortened": 5,
-   "drifted": 11,
-   "mean": -0.0124
+   "n": 26,
+   "shortened": 6,
+   "drifted": 12,
+   "mean": -0.0096
   }
  },
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 22,
-   "landed": 15,
-   "expected": 15.82,
-   "rate": 0.6818,
-   "quoted": 0.7192,
-   "z": -0.39,
+   "legs": 23,
+   "landed": 16,
+   "expected": 16.54,
+   "rate": 0.6957,
+   "quoted": 0.719,
+   "z": -0.25,
    "tripwire": false
   },
   "nba": {
@@ -120,12 +120,12 @@
    "tripwire": false
   },
   "rugby": {
-   "legs": 3,
-   "landed": 2,
-   "expected": 2.47,
+   "legs": 6,
+   "landed": 4,
+   "expected": 4.78,
    "rate": 0.6667,
-   "quoted": 0.8232,
-   "z": -0.72,
+   "quoted": 0.7971,
+   "z": -0.81,
    "tripwire": false
   },
   "tennis": {
@@ -219,34 +219,34 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 135,
-   "won": 117,
-   "rate": 0.8667,
-   "quoted": 0.8748,
-   "returned": 130.26,
-   "ret": -0.0351
+   "n": 139,
+   "won": 119,
+   "rate": 0.8561,
+   "quoted": 0.8731,
+   "returned": 132.66,
+   "ret": -0.0456
   },
   "notAtBook": {
-   "n": 293,
-   "won": 275,
-   "rate": 0.9386,
-   "quoted": 0.9157
+   "n": 308,
+   "won": 289,
+   "rate": 0.9383,
+   "quoted": 0.9155
   },
   "unchecked": {
-   "n": 54,
-   "won": 45,
-   "rate": 0.8333,
-   "quoted": 0.842
+   "n": 56,
+   "won": 47,
+   "rate": 0.8393,
+   "quoted": 0.8391
   },
   "bySport": {
    "football": {
     "atBook": {
-     "n": 38,
-     "won": 32,
-     "rate": 0.8421,
-     "quoted": 0.8369,
-     "returned": 37.66,
-     "ret": -0.0089
+     "n": 41,
+     "won": 33,
+     "rate": 0.8049,
+     "quoted": 0.8331,
+     "returned": 38.77,
+     "ret": -0.0544
     },
     "notAtBook": {
      "n": 10,
@@ -255,10 +255,10 @@
      "quoted": 0.8434
     },
     "unchecked": {
-     "n": 32,
-     "won": 25,
-     "rate": 0.7812,
-     "quoted": 0.8093
+     "n": 33,
+     "won": 26,
+     "rate": 0.7879,
+     "quoted": 0.8078
     }
    },
    "nba": {
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 69,
-     "won": 62,
-     "rate": 0.8986,
+     "n": 70,
+     "won": 63,
+     "rate": 0.9,
      "quoted": 0.9102,
-     "returned": 66.17,
-     "ret": -0.041
+     "returned": 67.46,
+     "ret": -0.0363
     },
     "notAtBook": {
-     "n": 281,
-     "won": 263,
-     "rate": 0.9359,
-     "quoted": 0.9186
+     "n": 294,
+     "won": 275,
+     "rate": 0.9354,
+     "quoted": 0.9183
     },
     "unchecked": {
      "n": 13,
@@ -329,10 +329,10 @@
      "won": 0
     },
     "notAtBook": {
-     "n": 1,
-     "won": 1,
+     "n": 3,
+     "won": 3,
      "rate": 1.0,
-     "quoted": 0.9158
+     "quoted": 0.9139
     },
     "unchecked": {
      "n": 1,
@@ -351,10 +351,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 7,
-     "won": 5,
-     "rate": 0.7143,
-     "quoted": 0.8395
+     "n": 8,
+     "won": 6,
+     "rate": 0.75,
+     "quoted": 0.8299
     }
    }
   },
@@ -746,7 +746,7 @@
    "ncaab|seton hall pirates|kansas state wildcats|2026-12-05": 1.29,
    "ncaab|north texas mean green|bradley braves|2026-12-05": 0,
    "ncaab|florida state seminoles|dayton flyers|2026-12-05": 0,
-   "ncaab|stonehill skyhawks|holy cross crusaders|2026-12-05": 1.33,
+   "ncaab|stonehill skyhawks|holy cross crusaders|2026-12-05": 1.29,
    "ncaab|lsu tigers|hofstra pride|2026-12-05": 0,
    "ncaab|chattanooga mocs|brescia bearcats|2026-12-05": -1,
    "ncaab|se louisiana lions|incarnate word cardinals|2026-12-05": -1,
@@ -768,6 +768,7 @@
    "football|johor darul takzim|kuala lumpur fa|2026-12-06": 0,
    "football|virtus|murata|2026-12-06": 0,
    "football|svay rieng|life sihanoukville|2026-12-06": 0,
+   "football|covadonga|l'entregu|2026-12-06": 1.3,
    "football|managua|unan managua|2026-12-06": 1.2,
    "football|aresimi|struga|2026-12-06": 0,
    "nba|new york knicks|washington wizards|2026-12-06": 1.18,
@@ -778,7 +779,7 @@
    "ncaab|oregon state beavers|southern miss golden eagles|2026-12-06": 0,
    "ncaab|uc santa barbara gauchos|cal poly mustangs|2026-12-06": 0,
    "ncaab|florida gators|vermont catamounts|2026-12-06": -1,
-   "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": -1,
+   "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": 0,
    "ncaab|indiana state sycamores|southern indiana screaming eagles|2026-12-06": -1,
    "ncaab|clemson tigers|le moyne dolphins|2026-12-06": -1,
    "ncaab|ucf knights|american university eagles|2026-12-06": -1,
@@ -793,7 +794,7 @@
    "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": -1,
    "football|montego bay united|treasure beach|2026-12-06": 0,
    "nba|minnesota timberwolves|la clippers|2026-12-07": -1,
-   "nba|denver nuggets|sacramento kings|2026-12-07": 1.12,
+   "nba|denver nuggets|sacramento kings|2026-12-07": 1.11,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": -1,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": -1,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": -1,
@@ -808,46 +809,46 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 12,
-   "landed": 7,
-   "rate": 0.5833,
-   "model": 0.7351,
-   "fair": 0.6833,
-   "zModel": -1.21
+   "legs": 13,
+   "landed": 8,
+   "rate": 0.6154,
+   "model": 0.7269,
+   "fair": 0.6758,
+   "zModel": -0.92
   },
   "caution": {
-   "legs": 29,
-   "landed": 19,
-   "rate": 0.6552,
-   "model": 0.7628,
-   "fair": 0.6882,
-   "zModel": -1.4
+   "legs": 31,
+   "landed": 21,
+   "rate": 0.6774,
+   "model": 0.7612,
+   "fair": 0.6888,
+   "zModel": -1.12
   }
  },
  "byBand": {
   "Card 2x": {
-   "groups": 53,
-   "settled": 51,
+   "groups": 54,
+   "settled": 52,
    "won": 14,
-   "z": -1.69,
-   "lost": 37,
+   "z": -1.78,
+   "lost": 38,
    "pending": 2,
-   "legs": 152,
-   "legsWon": 103,
+   "legs": 156,
+   "legsWon": 106,
    "returned": 32.78,
-   "staked": 51,
+   "staked": 52,
    "returnedBest": 33.35,
    "returnedLock": 6.81,
    "stakedLock": 12,
-   "expected": 19.86,
-   "unitsStaked": 90,
+   "expected": 20.22,
+   "unitsStaked": 92,
    "unitsReturned": 56.62,
    "unitsReturnedBest": 57.5,
    "clv": {
-    "n": 109,
-    "shortened": 32,
-    "drifted": 43,
-    "mean": -0.0077
+    "n": 110,
+    "shortened": 33,
+    "drifted": 44,
+    "mean": -0.0071
    }
   },
   "Card 3x": {
@@ -1143,28 +1144,28 @@
   }
  },
  "card": {
-  "groups": 59,
-  "settled": 57,
+  "groups": 60,
+  "settled": 58,
   "won": 16,
-  "z": -1.25,
-  "lost": 41,
+  "z": -1.34,
+  "lost": 42,
   "pending": 2,
-  "legs": 171,
-  "legsWon": 112,
+  "legs": 175,
+  "legsWon": 115,
   "returned": 43.64,
-  "staked": 57,
+  "staked": 58,
   "returnedBest": 44.36,
   "returnedLock": 12.04,
   "stakedLock": 16,
-  "expected": 20.48,
-  "unitsStaked": 93,
+  "expected": 20.84,
+  "unitsStaked": 95,
   "unitsReturned": 65.39,
   "unitsReturnedBest": 66.42,
   "clv": {
-   "n": 124,
-   "shortened": 40,
-   "drifted": 50,
-   "mean": -0.0058
+   "n": 125,
+   "shortened": 41,
+   "drifted": 51,
+   "mean": -0.0052
   }
  },
  "cardWide": {
@@ -1296,52 +1297,52 @@
  },
  "cardList": {
   "groups": 6,
-  "settled": 4,
-  "won": 2,
-  "z": 0.24,
-  "lost": 2,
-  "pending": 2,
-  "legs": 18,
-  "legsWon": 15,
-  "returned": 4.52,
-  "staked": 4,
-  "returnedBest": 4.57,
+  "settled": 6,
+  "won": 3,
+  "z": 0.09,
+  "lost": 3,
+  "pending": 0,
+  "legs": 20,
+  "legsWon": 16,
+  "returned": 6.88,
+  "staked": 6,
+  "returnedBest": 6.99,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 1.76,
-  "unitsStaked": 4,
-  "unitsReturned": 4.52,
-  "unitsReturnedBest": 4.57,
+  "expected": 2.89,
+  "unitsStaked": 6,
+  "unitsReturned": 6.88,
+  "unitsReturnedBest": 6.99,
   "clv": {
    "n": 15,
-   "shortened": 8,
+   "shortened": 9,
    "drifted": 4,
-   "mean": 0.0182
+   "mean": 0.0199
   }
  },
  "cardDaily": {
   "groups": 19,
-  "settled": 18,
+  "settled": 19,
   "won": 7,
-  "z": -0.05,
-  "lost": 11,
-  "pending": 1,
-  "legs": 65,
-  "legsWon": 50,
+  "z": -0.29,
+  "lost": 12,
+  "pending": 0,
+  "legs": 67,
+  "legsWon": 51,
   "returned": 17.29,
-  "staked": 18,
+  "staked": 19,
   "returnedBest": 17.83,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 7.11,
-  "unitsStaked": 18,
+  "expected": 7.62,
+  "unitsStaked": 19,
   "unitsReturned": 17.29,
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 46,
-   "shortened": 19,
+   "shortened": 20,
    "drifted": 17,
-   "mean": 0.0012
+   "mean": 0.0018
   }
  },
  "cardListLong": {
@@ -1521,55 +1522,55 @@
    }
   },
   "14": {
-   "groups": 15,
-   "settled": 13,
+   "groups": 16,
+   "settled": 14,
    "won": 2,
-   "z": -1.94,
-   "lost": 11,
+   "z": -2.07,
+   "lost": 12,
    "pending": 2,
-   "legs": 39,
-   "legsWon": 24,
+   "legs": 43,
+   "legsWon": 27,
    "returned": 5.03,
-   "staked": 13,
+   "staked": 14,
    "returnedBest": 5.21,
    "returnedLock": 0,
    "stakedLock": 0,
-   "expected": 5.43,
-   "unitsStaked": 26,
+   "expected": 5.79,
+   "unitsStaked": 28,
    "unitsReturned": 10.06,
    "unitsReturnedBest": 10.42,
    "clv": {
-    "n": 25,
-    "shortened": 5,
-    "drifted": 11,
-    "mean": -0.0124
+    "n": 26,
+    "shortened": 6,
+    "drifted": 12,
+    "mean": -0.0096
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 43,
-   "settled": 41,
+   "groups": 44,
+   "settled": 42,
    "won": 12,
-   "z": -1.13,
-   "lost": 29,
+   "z": -1.23,
+   "lost": 30,
    "pending": 2,
-   "legs": 122,
-   "legsWon": 83,
+   "legs": 126,
+   "legsWon": 86,
    "returned": 31.42,
-   "staked": 41,
+   "staked": 42,
    "returnedBest": 31.92,
    "returnedLock": 0,
    "stakedLock": 1,
-   "expected": 15.46,
-   "unitsStaked": 77,
+   "expected": 15.82,
+   "unitsStaked": 79,
    "unitsReturned": 53.17,
    "unitsReturnedBest": 53.98,
    "clv": {
-    "n": 78,
-    "shortened": 22,
-    "drifted": 32,
-    "mean": -0.0052
+    "n": 79,
+    "shortened": 23,
+    "drifted": 33,
+    "mean": -0.0044
    }
   },
   "Daytime": {
@@ -1784,9 +1785,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Stade Toulousain",
@@ -1802,8 +1803,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8862,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "29-12",
        "opp": 4.53,
        "rule12Fault": null,
        "r12": false
@@ -1836,7 +1837,7 @@
        "when": "2026-12-06T03:00Z",
        "odds": 1.57,
        "best": 1.57,
-       "lastOdds": 1.57,
+       "lastOdds": 1.59,
        "lockOdds": 1.57,
        "lockBest": 1.57,
        "lockBook": null,
@@ -1859,7 +1860,7 @@
      "wideRule": null,
      "odds": 2.71,
      "p": 0.51,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1870,9 +1871,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 5,
+     "legsWon": 1,
+     "legsLost": 1,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Selangor",
@@ -1888,8 +1889,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7824,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "3-3",
        "opp": 5.36,
        "rule12Fault": null,
        "r12": false
@@ -1908,8 +1909,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.9396,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "53-21",
        "opp": 6.25,
        "rule12Fault": null,
        "r12": false
@@ -1942,14 +1943,14 @@
        "when": "2026-12-05T19:45Z",
        "odds": 1.21,
        "best": 1.22,
-       "lastOdds": 1.21,
+       "lastOdds": 1.18,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
        "est": false,
        "p": 0.9147,
-       "status": "pending",
-       "result": null,
+       "status": "void",
+       "result": "tie",
        "opp": 4.5,
        "rule12Fault": null,
        "r12": false
@@ -1985,7 +1986,7 @@
      "wideRule": null,
      "odds": 2.22,
      "p": 0.5973,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1997,8 +1998,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsLost": 1,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Selangor",
@@ -2014,8 +2015,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7824,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "3-3",
        "opp": 5.36,
        "rule12Fault": null,
        "r12": false
@@ -2028,14 +2029,14 @@
        "when": "2026-12-05T19:45Z",
        "odds": 1.21,
        "best": 1.22,
-       "lastOdds": 1.21,
+       "lastOdds": 1.18,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
        "est": false,
        "p": 0.9147,
-       "status": "pending",
-       "result": null,
+       "status": "void",
+       "result": "tie",
        "opp": 4.5,
        "rule12Fault": null,
        "r12": false
@@ -2057,6 +2058,92 @@
        "status": "pending",
        "result": null,
        "opp": 7.89,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 2,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.85,
+     "p": 0.3634,
+     "status": "lost",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-05T15:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 2,
+     "legsLost": 1,
+     "legsPending": 0,
+     "legs": [
+      {
+       "pick": "Chelmsford City",
+       "event": "Chelmsford City v Slough Town",
+       "sport": "football",
+       "comp": "National League South",
+       "when": "2026-12-05T15:00:00Z",
+       "odds": 1.48,
+       "best": 1.5,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7139,
+       "status": "won",
+       "result": "4-1",
+       "opp": 5.03,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Cardiff Blues",
+       "event": "Cardiff Blues v Ulster",
+       "sport": "rugby",
+       "comp": "URC",
+       "when": "2026-12-05T15:00Z",
+       "odds": 1.47,
+       "best": 1.5,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7032,
+       "status": "lost",
+       "result": "21-31",
+       "opp": 2.79,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Munster",
+       "event": "Zebre v Munster",
+       "sport": "rugby",
+       "comp": "URC",
+       "when": "2026-12-05T19:45Z",
+       "odds": 1.31,
+       "best": 1.33,
+       "lastOdds": 1.22,
+       "lockOdds": 1.31,
+       "lockBest": 1.33,
+       "lockBook": "Bet365",
+       "est": false,
+       "p": 0.7238,
+       "status": "won",
+       "result": "5-26",
+       "opp": 3.56,
        "rule12Fault": null,
        "r12": false
       }
@@ -2163,7 +2250,7 @@
      "wideRule": null,
      "odds": 2.36,
      "p": 0.5391,
-     "status": "pending",
+     "status": "won",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -2171,12 +2258,12 @@
      "lockAt": "2026-12-04T12:40:00Z",
      "span": null,
      "basis": "model",
-     "paid": 0,
-     "paidBest": 0,
+     "paid": 2.36,
+     "paidBest": 2.42,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Dibba Al Hisn",
@@ -2212,8 +2299,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.763,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(4) Darja Semenistaja (LAT) bt Diletta Cherubini (ITA) 6-3 6-2",
        "opp": 3.87,
        "rule12Fault": null,
        "r12": false
