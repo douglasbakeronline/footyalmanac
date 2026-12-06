@@ -106,5 +106,32 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Trabzonspor v \u00c7orum|Trabzonspor": {
+  "at": "2026-12-06T01:08:29Z",
+  "model": "claude-sonnet-5-5",
+  "news": "Trabzonspor are without the suspended Savi\u0107 and the injured Yoku\u015flu, \u015eim\u015fir and Batagov (GZT), but \u00c7orum miss the suspended Diomand\u00e9 and the injured \u00dcnder, Sazda\u011f\u0131, \u00d6zdemir and G\u00fcrl\u00fck (Milli Gazete).",
+  "numbers": "Trabzonspor are 2nd on 31 points (Karar), with 27 goals for and 8 against after 12 games (Wikipedia table to 28 Nov), eight straight league wins and a perfect home record (Sports Mole). \u00c7orum are 11th on 16 points (5W 1D 6L, 23 for and 25 against after 12 games, Wikipedia table), coming off three straight league defeats (beIN SPORTS) in which they conceded 10 goals (Sports Mole). Trabzonspor have ",
+  "reads": 1,
+  "reason": "Trabzonspor are 2nd on 31 points with eight straight league wins, while \u00c7orum (11th, 16 points) have lost three in a row and are missing five players, and nothing found argues against a home win (Karar, Sports Mole, Milli Gazete).",
+  "sources": [
+   {
+    "title": "Trabzonspor ile \u00c7orum FK 4. kez kar\u015f\u0131 kar\u015f\u0131ya - Karar",
+    "url": "https://www.karar.com/spor-haberleri/trabzonspor-ile-corum-fk-4-kez-karsi-karsiya-2088210"
+   },
+   {
+    "title": "Preview: Trabzonspor vs \u00c7orum Belediyespor - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/trabzonspor/preview/trabzonspor-vs-orum-belediyespor-prediction-team-news-lineups_610507.html"
+   },
+   {
+    "title": "Trabzonspor vs \u00c7orum FK: Kickoff Time and Where to Watch - beIN SPORTS",
+    "url": "https://www.beinsports.com/en-us/soccer/sper-lig/articles/how-and-where-to-watch-trabzonspor-vs-%C3%A7orum-fk-live-on-bein-sports-2026-12-05"
+   },
+   {
+    "title": "\u00c7orum FK, Trabzon deplasman\u0131nda \u00e7\u0131k\u0131\u015f ar\u0131yor! - Milli Gazete",
+    "url": "https://www.milligazete.com.tr/corum-fk-trabzon-deplasmaninda-cikis-ariyor-5-futbolcu-forma-giyemeyebilir"
+   }
+  ],
+  "verdict": "clear"
  }
 }

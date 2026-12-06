@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T00:53:37Z",
+ "graded": "2026-12-06T01:09:13Z",
  "overall": {
   "groups": 182,
   "settled": 182,
@@ -7,8 +7,8 @@
   "z": -1.6,
   "lost": 127,
   "pending": 0,
-  "legs": 677,
-  "legsWon": 492,
+  "legs": 678,
+  "legsWon": 493,
   "returned": 152.17,
   "staked": 182,
   "returnedBest": 158.28,
@@ -227,9 +227,9 @@
    "ret": -0.0456
   },
   "notAtBook": {
-   "n": 311,
-   "won": 292,
-   "rate": 0.9389,
+   "n": 312,
+   "won": 293,
+   "rate": 0.9391,
    "quoted": 0.9157
   },
   "unchecked": {
@@ -249,10 +249,10 @@
      "ret": -0.0544
     },
     "notAtBook": {
-     "n": 10,
-     "won": 10,
+     "n": 11,
+     "won": 11,
      "rate": 1.0,
-     "quoted": 0.8434
+     "quoted": 0.8492
     },
     "unchecked": {
      "n": 33,
@@ -746,21 +746,21 @@
    "ncaab|cincinnati bearcats|xavier musketeers|2026-12-06": 0,
    "ncaab|oregon state beavers|southern miss golden eagles|2026-12-06": 0,
    "ncaab|uc santa barbara gauchos|cal poly mustangs|2026-12-06": 0,
-   "ncaab|florida gators|vermont catamounts|2026-12-06": -1,
+   "ncaab|florida gators|vermont catamounts|2026-12-06": 0,
    "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": 0,
-   "ncaab|indiana state sycamores|southern indiana screaming eagles|2026-12-06": -1,
-   "ncaab|clemson tigers|le moyne dolphins|2026-12-06": -1,
+   "ncaab|indiana state sycamores|southern indiana screaming eagles|2026-12-06": 0,
+   "ncaab|clemson tigers|le moyne dolphins|2026-12-06": 0,
    "ncaab|ucf knights|american university eagles|2026-12-06": -1,
-   "ncaab|charlotte 49ers|north alabama lions|2026-12-06": -1,
-   "ncaab|saint louis billikens|southeast missouri state redhawks|2026-12-06": -1,
-   "ncaab|arkansas state red wolves|little rock trojans|2026-12-06": -1,
+   "ncaab|charlotte 49ers|north alabama lions|2026-12-06": 0,
+   "ncaab|saint louis billikens|southeast missouri state redhawks|2026-12-06": 0,
+   "ncaab|arkansas state red wolves|little rock trojans|2026-12-06": 0,
    "ncaab|uic flames|calumet st. joseph crimson wave|2026-12-06": -1,
-   "ncaab|washington state cougars|north dakota state bison|2026-12-06": -1,
-   "ncaab|north texas mean green|mississippi valley state delta devils|2026-12-06": -1,
-   "ncaab|james madison dukes|longwood lancers|2026-12-06": -1,
+   "ncaab|washington state cougars|north dakota state bison|2026-12-06": 0,
+   "ncaab|north texas mean green|mississippi valley state delta devils|2026-12-06": 0,
+   "ncaab|james madison dukes|longwood lancers|2026-12-06": 0,
    "ncaab|texas a&m aggies|arkansas-pine bluff golden lions|2026-12-06": -1,
-   "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": -1,
-   "football|montego bay united|treasure beach|2026-12-06": 0,
+   "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": 0,
+   "football|montego bay united|treasure beach|2026-12-06": 1.14,
    "nba|minnesota timberwolves|la clippers|2026-12-07": -1,
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.11,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": -1,
@@ -1317,8 +1317,8 @@
   "z": -0.29,
   "lost": 12,
   "pending": 0,
-  "legs": 67,
-  "legsWon": 51,
+  "legs": 68,
+  "legsWon": 52,
   "returned": 17.29,
   "staked": 19,
   "returnedBest": 17.83,
@@ -1861,9 +1861,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Selangor",
@@ -1919,8 +1919,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.9087,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-0",
        "opp": 14.67,
        "rule12Fault": null,
        "r12": false
