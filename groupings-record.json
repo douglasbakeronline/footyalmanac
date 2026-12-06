@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T01:09:13Z",
+ "graded": "2026-12-06T02:20:14Z",
  "overall": {
   "groups": 182,
   "settled": 182,
@@ -7,13 +7,13 @@
   "z": -1.6,
   "lost": 127,
   "pending": 0,
-  "legs": 678,
-  "legsWon": 493,
+  "legs": 681,
+  "legsWon": 496,
   "returned": 152.17,
   "staked": 182,
   "returnedBest": 158.28,
   "returnedLock": 16.44,
-  "stakedLock": 20,
+  "stakedLock": 19,
   "expected": 65.14,
   "unitsStaked": 224,
   "unitsReturned": 176.01,
@@ -65,12 +65,12 @@
    "tripwireAll": false
   },
   "rugby": {
-   "legs": 10,
-   "landed": 6,
-   "expected": 7.49,
-   "rate": 0.6,
-   "quoted": 0.7489,
-   "z": -1.1,
+   "legs": 11,
+   "landed": 7,
+   "expected": 8.38,
+   "rate": 0.6364,
+   "quoted": 0.7614,
+   "z": -0.99,
    "tripwire": false
   }
  },
@@ -81,13 +81,13 @@
   "z": -2.34,
   "lost": 14,
   "pending": 0,
-  "legs": 46,
-  "legsWon": 27,
+  "legs": 47,
+  "legsWon": 28,
   "returned": 5.03,
   "staked": 16,
   "returnedBest": 5.21,
   "returnedLock": 0,
-  "stakedLock": 1,
+  "stakedLock": 0,
   "expected": 6.58,
   "unitsStaked": 32,
   "unitsReturned": 10.06,
@@ -120,12 +120,12 @@
    "tripwire": false
   },
   "rugby": {
-   "legs": 5,
-   "landed": 3,
-   "expected": 3.9,
-   "rate": 0.6,
-   "quoted": 0.7793,
-   "z": -0.98,
+   "legs": 6,
+   "landed": 4,
+   "expected": 4.78,
+   "rate": 0.6667,
+   "quoted": 0.7971,
+   "z": -0.81,
    "tripwire": false
   },
   "tennis": {
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 139,
-   "won": 119,
-   "rate": 0.8561,
-   "quoted": 0.8731,
-   "returned": 132.66,
-   "ret": -0.0456
+   "n": 140,
+   "won": 120,
+   "rate": 0.8571,
+   "quoted": 0.8725,
+   "returned": 133.86,
+   "ret": -0.0439
   },
   "notAtBook": {
-   "n": 312,
-   "won": 293,
-   "rate": 0.9391,
-   "quoted": 0.9157
+   "n": 315,
+   "won": 295,
+   "rate": 0.9365,
+   "quoted": 0.9158
   },
   "unchecked": {
    "n": 56,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 41,
-     "won": 33,
-     "rate": 0.8049,
-     "quoted": 0.8331,
-     "returned": 38.77,
-     "ret": -0.0544
+     "n": 42,
+     "won": 34,
+     "rate": 0.8095,
+     "quoted": 0.8321,
+     "returned": 39.97,
+     "ret": -0.0483
     },
     "notAtBook": {
      "n": 11,
@@ -293,10 +293,10 @@
      "ret": -0.0363
     },
     "notAtBook": {
-     "n": 298,
-     "won": 279,
-     "rate": 0.9362,
-     "quoted": 0.9184
+     "n": 300,
+     "won": 280,
+     "rate": 0.9333,
+     "quoted": 0.9186
     },
     "unchecked": {
      "n": 13,
@@ -329,10 +329,10 @@
      "won": 0
     },
     "notAtBook": {
-     "n": 2,
-     "won": 2,
+     "n": 3,
+     "won": 3,
      "rate": 1.0,
-     "quoted": 0.9277
+     "quoted": 0.9139
     },
     "unchecked": {
      "n": 1,
@@ -823,13 +823,13 @@
    "z": -1.96,
    "lost": 40,
    "pending": 0,
-   "legs": 159,
-   "legsWon": 106,
+   "legs": 160,
+   "legsWon": 107,
    "returned": 32.78,
    "staked": 54,
    "returnedBest": 33.35,
    "returnedLock": 6.81,
-   "stakedLock": 13,
+   "stakedLock": 12,
    "expected": 21.0,
    "unitsStaked": 96,
    "unitsReturned": 56.62,
@@ -1140,13 +1140,13 @@
   "z": -1.53,
   "lost": 44,
   "pending": 0,
-  "legs": 178,
-  "legsWon": 115,
+  "legs": 179,
+  "legsWon": 116,
   "returned": 43.64,
   "staked": 60,
   "returnedBest": 44.36,
   "returnedLock": 12.04,
-  "stakedLock": 17,
+  "stakedLock": 16,
   "expected": 21.63,
   "unitsStaked": 99,
   "unitsReturned": 65.39,
@@ -1292,8 +1292,8 @@
   "z": 0.09,
   "lost": 3,
   "pending": 0,
-  "legs": 20,
-  "legsWon": 16,
+  "legs": 21,
+  "legsWon": 17,
   "returned": 6.88,
   "staked": 6,
   "returnedBest": 6.99,
@@ -1317,8 +1317,8 @@
   "z": -0.29,
   "lost": 12,
   "pending": 0,
-  "legs": 68,
-  "legsWon": 52,
+  "legs": 69,
+  "legsWon": 53,
   "returned": 17.29,
   "staked": 19,
   "returnedBest": 17.83,
@@ -1518,13 +1518,13 @@
    "z": -2.34,
    "lost": 14,
    "pending": 0,
-   "legs": 46,
-   "legsWon": 27,
+   "legs": 47,
+   "legsWon": 28,
    "returned": 5.03,
    "staked": 16,
    "returnedBest": 5.21,
    "returnedLock": 0,
-   "stakedLock": 1,
+   "stakedLock": 0,
    "expected": 6.58,
    "unitsStaked": 32,
    "unitsReturned": 10.06,
@@ -1545,13 +1545,13 @@
    "z": -1.44,
    "lost": 32,
    "pending": 0,
-   "legs": 129,
-   "legsWon": 86,
+   "legs": 130,
+   "legsWon": 87,
    "returned": 31.42,
    "staked": 44,
    "returnedBest": 31.92,
    "returnedLock": 0,
-   "stakedLock": 2,
+   "stakedLock": 1,
    "expected": 16.6,
    "unitsStaked": 83,
    "unitsReturned": 53.17,
@@ -1774,8 +1774,8 @@
      "basis": "model",
      "paid": 0,
      "paidBest": 0,
-     "paidLock": 0,
-     "legsWon": 0,
+     "paidLock": null,
+     "legsWon": 1,
      "legsLost": 1,
      "legsPending": 1,
      "legs": [
@@ -1793,8 +1793,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8862,
-       "status": "void",
-       "result": "tie",
+       "status": "won",
+       "result": "29-12",
        "opp": 4.53,
        "rule12Fault": null,
        "r12": false
@@ -1861,9 +1861,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Selangor",
@@ -1959,8 +1959,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8346,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 7.89,
        "rule12Fault": null,
        "r12": false
@@ -1987,9 +1987,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Selangor",
@@ -2045,8 +2045,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8346,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 7.89,
        "rule12Fault": null,
        "r12": false
