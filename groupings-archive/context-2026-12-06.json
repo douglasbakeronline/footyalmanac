@@ -26,6 +26,29 @@
   ],
   "verdict": "caution"
  },
+ "Denver Nuggets v Sacramento Kings|Denver Nuggets": {
+  "at": "2026-12-06T14:40:37Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No Denver absence found in the reports read. Kings: LaVine day-to-day, Raynaud and Simmons out.",
+  "numbers": "Nuggets 11-6 (4-4 at home), Kings 2-16 (1-6 away).",
+  "reads": 1,
+  "reason": "Denver are rested after three days off and have won seven of their last ten; Sacramento are 2-16 and have lost nine of ten.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kings at Nuggets (SportBusy)",
+    "url": "https://www.sportbusy.com/games/nba/14746275-sacramento-kings-at-denver-nuggets-2026-12-06/"
+   },
+   {
+    "title": "Nuggets play Kings (NBA.com)",
+    "url": "https://www.nba.com/nuggets/news/nuggets-play-kings-for-fourth-and-final-time-this-season"
+   }
+  ],
+  "verdict": "clear"
+ },
  "FC Midtjylland v Silkeborg IF|FC Midtjylland": {
   "at": "2026-12-06T00:51:50Z",
   "model": "claude-sonnet-5-5",
@@ -54,58 +77,58 @@
   "verdict": "caution"
  },
  "Minnesota Timberwolves v LA Clippers|Minnesota Timberwolves": {
-  "at": "2026-12-06T00:51:50Z",
-  "model": "claude-sonnet-5-5",
-  "news": "Timberwolves: Edwards (knee, out until late December), Ball (ankle, out for a fifth straight game), Jaylen Clark and DiVincenzo are out, and Gobert (foot) was day-to-day. Clippers: Beal and Jordan Miller are out, and Garland (groin), Ingram (Achilles), Hachimura and Niederhauser are day-to-day.",
-  "numbers": "Timberwolves 17-6, fourth in the West, net rating +9.4 (2nd), defensive rating 103.3 (1st), on a three-game win streak. Clippers 5-16, 13th in the West, net rating -5.7 (23rd), 1-10 on the road, 109 points scored and 115 allowed per game. I found no reliable last-five results for the Clippers beyond a win over Phoenix on Dec 1 and the Dec 2 loss in Minnesota, and the sides split their four 2026 me",
+  "at": "2026-12-06T14:40:37Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Timberwolves: Edwards (knee surgery), Ball (ankle, fifth game running), DiVincenzo and Clark out. Clippers have three players listed.",
+  "numbers": "Timberwolves 17-6, fourth in the West, three wins in a row; Clippers 5-16, 1 win in 11 away.",
   "reads": 1,
-  "reason": "Minnesota is a clear favourite (17-6 v 5-16, numberFire 78.5%, moneyline about -290), but Anthony Edwards and LaMelo Ball are both out, and the Wolves beat the Clippers by only two points four days earlier, so 82% looks a little generous (FanDuel Research, Squawka).",
+  "reason": "Minnesota are 17-6 and have kept winning without Edwards and Ball, who stay out; the Clippers are 5-16 with one road win in eleven.",
+  "rule": 2,
   "sources": [
    {
-    "title": "Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6 - FanDuel Research",
-    "url": "https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026"
+    "title": "Clippers vs Timberwolves injury report, 6 Dec (iHeart)",
+    "url": "https://sportssd.iheart.com/content/2026-12-06-clippers-vs-timberwolves-injury-report-dec-6/"
    },
    {
-    "title": "Clippers vs Timberwolves: Prediction and Odds, 6 December - Squawka",
+    "title": "Clippers vs Timberwolves prediction and team news (Squawka)",
     "url": "https://www.squawka.com/ca/news/nba/clippers-vs-timberwolves-prediction-team-news-6-december-2026/"
    },
    {
-    "title": "Timberwolves star LaMelo Ball remains out for Clippers clash as ankle injury lingers - ClutchPoints",
-    "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-remains-out-ankle-injury-clippers"
-   },
-   {
-    "title": "Clippers vs. Timberwolves Predictions, Odds & Stats - iHeart",
-    "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+    "title": "Timberwolves HC on Edwards' injury (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/nba/articles/timberwolves-hc-drops-blunt-7-190813148.html"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  },
  "New York Knicks v Washington Wizards|New York Knicks": {
-  "at": "2026-12-06T00:51:50Z",
-  "model": "claude-sonnet-5-5",
-  "news": "Knicks are without Andre Drummond (concussion), with Karl-Anthony Towns (Achilles) and OG Anunoby (hamstring) questionable and Jordan Clarkson listed as out or day-to-day depending on the source, while the Wizards are missing Vukcevic, Okpara (suspension), Champagnie and Watkins, and Ayton is questi",
-  "numbers": "Knicks 12-10, 6th in East, 7-5 at home, 109.4 PPG scored and 106.1 allowed, lost last 4; Wizards 7-15, 12th in East, 4-8 away, 109.9 scored and 116.5 allowed, also lost last 4 (BangTheBook, Sports Mole). Knicks have won 12 straight regular-season meetings and 18 of the last 20, including 145-113 on March 22 (Posting and Toasting).",
+  "at": "2026-12-06T14:40:37Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Knicks: Drummond out (concussion); Hart and Anunoby questionable; Clarkson and McBride probable on one report, out on another. Wizards: Davis day-to-day, four others out.",
+  "numbers": "Knicks 12-7, Wizards 7-13.",
   "reads": 1,
-  "reason": "Knicks are on a four-game losing streak with Towns and Anunoby questionable and Drummond out (hoopsnightly.com, ESPN), but the Wizards are 7-15, short of bigs, and market moneylines of -484 to -602 imply roughly 83-86% for New York, so nothing clearly lowers the chance below 81%.",
+  "reason": "No Knicks starter is ruled out yet, though Hart and Anunoby are questionable with calf problems; Washington are 7-13 and missing four players.",
+  "rule": 2,
   "sources": [
    {
-    "title": "Wizards vs. Knicks (Dec 6, 2026) - ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+    "title": "Wizards vs Knicks injury report (Legion Report)",
+    "url": "https://legionreport.com/wizards-vs-knicks/"
    },
    {
-    "title": "Wizards at Knicks preview: two teams on four-game losing streaks - HoopsNightly",
-    "url": "https://hoopsnightly.com/games/2026-12-06-was-at-nyk"
+    "title": "NBA injury report, Sunday 6 December (TalkBasket)",
+    "url": "https://www.talkbasket.net/232317-nba-injury-report-allen-murray-listed-on-sunday-december-6"
    },
    {
-    "title": "Wizards vs Knicks Prediction & Odds - BangTheBook",
-    "url": "https://bangthebook.com/washington-wizards-vs-new-york-knicks-prediction-2026-12-06/"
-   },
-   {
-    "title": "Preview: Wizards vs. Knicks - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview/washington-wizards-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610600.html"
+    "title": "Wizards at Knicks (SportBusy)",
+    "url": "https://www.sportbusy.com/games/nba/14746269-washington-wizards-at-new-york-knicks-2026-12-06/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  },
  "Trabzonspor v \u00c7orum|Trabzonspor": {
   "at": "2026-12-06T01:08:29Z",
