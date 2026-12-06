@@ -32,6 +32,45 @@ The log named no cause, so the three that fit were all met:
 
 If the next builds still print "unreadable reply", the reason is beside it.
 
+## The cause, from the next build's log
+
+The 21:48 UTC build, the first with `why_unread`, printed:
+
+    unreadable reply for Denver Nuggets (no text; stop max_tokens; 0 chars)
+    unreadable reply for Kansas Jayhawks (JSON cut off or not a verdict;
+    stop max_tokens; 154 chars; ends: ...coach Bill Self misses the game
+    after a heart procedure and Ty)
+
+Both ran out of room, at 2,500 tokens, one before writing a word. The models
+think before they answer whether the request asks for it or not, and that
+thinking counts against `max_tokens` with the reply and is billed as output
+(platform.claude.com/docs, Thinking and Steering thinking: adaptive and on by
+default, "prompt instructions like 'answer directly' don't reliably stop"
+it). So cause 1 it was, and asking for no working in the prompt was never
+going to be enough. As those pages advise:
+
+- **Room for both**: `MAX_TOKENS` 6,000. Only what is written is billed.
+- **Less thinking on the list's reads**: `EFFORT` `{"list": "low"}`, sent as
+  `output_config.effort`. The Card's reads keep their model's default: they
+  have been landing, and they decide a staked group. Whether the cheaper
+  model accepts "low" is not stated on the page read, so a 400 naming the
+  field is retried at once without it and the model is remembered for the
+  run (`_NO_EFFORT`). A refused request costs nothing.
+
+The Kansas reply shows what the check is for: it had found the coach missing
+the game before it was cut off.
+
+**The units are rougher than they looked.** `COST` was estimated from the
+reply and the searches, not from thinking. A list read that thinks at low
+effort may still cost more than 0.3 of a Card read in money. The Console's
+monthly limit is the hard stop and a refusal pauses the check, so the worst
+case is that the API's reads stop earlier in a month, not a bill. The desk
+(the plan, not the key) is the route that reads every pick either way.
+
+That day's list share was already spent (3.0 of 3.0, on failed reads repeated
+by the builds before the miss was stored), so the first list reads under this
+are the first build of 7 Dec. Check its context line.
+
 ## Not paid for twice
 
 A reply that cannot be read is stored. A refresh leaves the earlier call
@@ -51,8 +90,8 @@ the hard stop either way.
 
 ## Files
 
-`context_review.py` (`MAX_TOKENS`, `reply_text`, `parse`, `why_unread`, the
-prompt's last lines, `review`), `tools/context_desk.py` (the brief's wording),
+`context_review.py` (`MAX_TOKENS`, `EFFORT`, `_NO_EFFORT`, `call`, `reply_text`,
+`parse`, `why_unread`, the prompt's last lines, `review`), `tools/context_desk.py` (the brief's wording),
 `tests/test_context_unreadable.py` (new).
 
 ## Roll back

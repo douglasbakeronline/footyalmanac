@@ -268,11 +268,14 @@ def ledger_save(led):
 
 
 def call(l, key, post=None, prev=None):
-    last = None
-    for tool in TOOLS:
-        body = {"model": model_for(l), "max_tokens": MAX_TOKENS,
+    last, model, i = None, model_for(l), 0
+    effort = EFFORT.get(kind_of(l)) if model not in _NO_EFFORT else None
+    while i < len(TOOLS):
+        tool = TOOLS[i]
+        body = {"model": model, "max_tokens": MAX_TOKENS,
                 "tools": [{"type": tool, "name": "web_search", "max_uses": SEARCHES[(kind_of(l), bool(prev))]}],
                 "messages": [{"role": "user", "content": prompt(l, prev)}]}
+        if effort: body["output_config"] = {"effort": effort}
         if post: return post(body)
         req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST",
                                      headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
@@ -283,8 +286,12 @@ def call(l, key, post=None, prev=None):
             msg = e.read().decode(errors="replace")[:300]
             if e.code in (400, 402, 403, 429) and _LIMIT.search(msg):
                 raise UsageLimit(msg)
+            if e.code == 400 and effort and _EFFORT_ERR.search(msg):
+                _NO_EFFORT.add(model); effort = None       # this model takes no such level: the same request without it
+                continue
             last = RuntimeError(f"HTTP {e.code} with {tool}: {msg}")
             if e.code != 400: break
+            i += 1
     raise last
 
 
@@ -352,7 +359,21 @@ def settle(call, flags, sourced):
 # (why_unread), and a pick whose reply could not be read is not asked again
 # every build: review() stores the miss (`err`) and `due` brings it back only
 # at its next read window.
-MAX_TOKENS = 2500
+# The same night, the first build with why_unread in its log named the cause:
+# "no text; stop max_tokens; 0 chars" and a JSON cut off after 154 characters,
+# both at 2,500 tokens. The models think before they answer whether asked to
+# or not, and the thinking is counted against max_tokens with the reply
+# (platform.claude.com/docs, "Thinking": on by default, billed as output), so
+# the reader had spent its room before it wrote a word. Two changes, as that
+# page advises: room for both (MAX_TOKENS 6,000; only what is written is
+# billed), and less thinking on the list's reads (EFFORT "low", sent as
+# output_config.effort; the Card's reads keep their model's default, as they
+# have been landing). A model that refuses the field is asked again without
+# it and remembered for the run (_NO_EFFORT): a refused request costs nothing.
+MAX_TOKENS = 6000
+EFFORT = {"list": os.environ.get("CONTEXT_LIST_EFFORT", "low")}
+_NO_EFFORT = set()
+_EFFORT_ERR = re.compile(r"effort|output_config", re.I)
 
 
 def reply_text(reply):
