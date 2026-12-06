@@ -104,8 +104,15 @@ def load_predictions(starts=None):
             continue
         for m in rows:
             if not m.get("published") or m["published"] >= start_of(m, starts):
-                skipped += 1
-                continue
+                # 5 Dec 2026: a row re-stamped after its start keeps the last
+                # copy published before the listed start (build_tennis
+                # pre_start_copy); that copy is graded when it beat the start.
+                pre = m.get("preStart")
+                if pre and pre.get("published") and pre["published"] < start_of(m, starts):
+                    m = {**pre, "id": m.get("id"), "date": m["date"], "time": m.get("time")}
+                else:
+                    skipped += 1
+                    continue
             k = B.pred_key(m)
             if k not in best or m["published"] > best[k]["published"]:
                 best[k] = m

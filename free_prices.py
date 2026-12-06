@@ -249,6 +249,7 @@ SGO_LEAGUES = {"nba": "NBA", "ncaab": "NCAAB", "nfl": "NFL", "cfb": "NCAAF", "nh
 SGO_MONTH = 2400       # of the free 2,500 games ("objects") a month
 SGO_TTL = 6 * 3600
 SGO_HILL_IS_UK = False # True once its William Hill is shown to match the UK book's prices
+SGO_PAUSE_H = 24       # 5 Dec 2026: a 429 pauses the source this long (every build refused from 1 Dec)
 
 def _american(s):
     try: x = float(str(s).replace("+", ""))
@@ -266,7 +267,15 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
     now = now or datetime.now(timezone.utc)
     led_path = os.path.join(cache_dir, "sgo-ledger.json")
     led = _cached(led_path, 40 * 86400) or {}
-    if led.get("month") != now.strftime("%Y-%m"): led = {"month": now.strftime("%Y-%m"), "objects": 0}
+    if led.get("month") != now.strftime("%Y-%m"):
+        led = dict({"month": now.strftime("%Y-%m"), "objects": 0},
+                   **({"pausedUntil": led["pausedUntil"]} if led.get("pausedUntil") else {}))
+    # 5 Dec 2026: SportsGameOdds refused every build with HTTP 429 from 1 Dec
+    # (two failed calls a build, nothing priced); a refusal pauses the source
+    # until `pausedUntil`, and no call is made before then
+    paused = G.parse(led.get("pausedUntil")) if led.get("pausedUntil") else None
+    if paused and paused <= now:
+        led.pop("pausedUntil", None); paused = None
     import calendar
     days_left = calendar.monthrange(now.year, now.month)[1] - now.day + 1
     rep = {"calls": 0, "objects": 0, "legs": len(want), "matched": 0}
@@ -277,6 +286,8 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
     for lg in sorted(by_league, key=lambda k: -sum(1 for l in by_league[k] if l.get("list"))):
         path = os.path.join(cache_dir, f"sgo-{lg}.json")
         events = _cached(path, SGO_TTL)
+        if events is None and paused:
+            report.setdefault("sgoSkipped", []).append(lg); continue
         if events is None:
             share = (SGO_MONTH - led["objects"]) / days_left
             if led["objects"] >= SGO_MONTH or rep["objects"] >= share:
@@ -289,7 +300,11 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
                 rep["objects"] += len(events); led["objects"] += len(events)
                 _keep(path, events)
             except Exception as e:
-                report.setdefault("errors", []).append(f"sgo {lg}: {str(e)[:120]}"); continue
+                report.setdefault("errors", []).append(f"sgo {lg}: {str(e)[:120]}")
+                if str(e).startswith("HTTP 429"):
+                    paused = now + timedelta(hours=SGO_PAUSE_H)
+                    led["pausedUntil"] = _iso(paused)
+                continue
         for l in by_league[lg]:
             if l.get("odds"): continue
             for ev in events:
@@ -323,6 +338,7 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
                 rep["matched"] += 1; break
     _keep(led_path, led)
     rep["monthObjects"] = led["objects"]
+    if led.get("pausedUntil"): rep["paused"] = led["pausedUntil"]
     # 11 Nov 2026: the first build with a key matched none of 128 objects; when
     # nothing matches, the log shows what an event and a leg look like
     if not rep["matched"]:

@@ -742,8 +742,8 @@
      "firstOdds": 1.36,
      "lastOdds": 1.33,
      "lastBest": 1.33,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:07:16Z",
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:16:21Z",
      "lockPrice": {
       "odds": 1.33,
       "best": 1.33,
@@ -1385,10 +1385,10 @@
      },
      "basis": "model",
      "firstOdds": 1.62,
-     "lastOdds": 1.56,
-     "lastBest": 1.56,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:09:48Z",
+     "lastOdds": 1.59,
+     "lastBest": 1.59,
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:57:51Z",
      "lockPrice": {
       "odds": 1.57,
       "best": 1.57,
@@ -1988,7 +1988,7 @@
      "firstOdds": 1.11,
      "lastOdds": 1.12,
      "lastBest": 1.17,
-     "lastAt": "2026-12-05T16:08:13Z",
+     "lastAt": "2026-12-05T16:50:49Z",
      "lastPricedAt": "2026-12-05T16:07:16Z"
     },
     {
@@ -2190,10 +2190,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.21,
-     "lastOdds": 1.21,
-     "lastBest": 1.22,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:08:41Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
     },
     {
      "sport": "football",
@@ -2398,8 +2398,8 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:07:30Z"
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
    "tested": 0.3915,
@@ -2836,10 +2836,10 @@
      },
      "basis": "model",
      "firstOdds": 1.21,
-     "lastOdds": 1.21,
-     "lastBest": 1.22,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:08:41Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
     },
     {
      "sport": "football",
@@ -3043,8 +3043,8 @@
      "firstOdds": 1.29,
      "lastOdds": 1.22,
      "lastBest": 1.27,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:07:30Z"
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
     }
    ],
    "tested": 0.4637,
@@ -3691,10 +3691,10 @@
      "edge": -0.0706,
      "basis": "model",
      "firstOdds": 1.31,
-     "lastOdds": 1.31,
-     "lastBest": 1.33,
-     "lastAt": "2026-12-05T16:08:13Z",
-     "lastPricedAt": "2026-12-05T16:08:47Z",
+     "lastOdds": 1.22,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:57Z",
      "lockPrice": {
       "odds": 1.31,
       "best": 1.33,
