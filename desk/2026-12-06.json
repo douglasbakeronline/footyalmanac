@@ -1,0 +1,31 @@
+{
+ "nba|new york knicks|washington wizards": {
+  "at": "2026-12-06T14:40:37Z",
+  "away": "Washington Wizards",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "New York Knicks",
+  "news": "Knicks: Drummond out (concussion); Hart and Anunoby questionable; Clarkson and McBride probable on one report, out on another. Wizards: Davis day-to-day, four others out.",
+  "numbers": "Knicks 12-7, Wizards 7-13.",
+  "pick": "New York Knicks",
+  "reads": 1,
+  "reason": "No Knicks starter is ruled out yet, though Hart and Anunoby are questionable with calf problems; Washington are 7-13 and missing four players.",
+  "sources": [
+   {
+    "title": "Wizards vs Knicks injury report (Legion Report)",
+    "url": "https://legionreport.com/wizards-vs-knicks/"
+   },
+   {
+    "title": "NBA injury report, Sunday 6 December (TalkBasket)",
+    "url": "https://www.talkbasket.net/232317-nba-injury-report-allen-murray-listed-on-sunday-december-6"
+   },
+   {
+    "title": "Wizards at Knicks (SportBusy)",
+    "url": "https://www.sportbusy.com/games/nba/14746269-washington-wizards-at-new-york-knicks-2026-12-06/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-06T23:00:00Z"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "nba|denver nuggets|sacramento kings": {
+  "at": "2026-12-06T14:40:37Z",
+  "away": "Sacramento Kings",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Denver Nuggets",
+  "news": "No Denver absence found in the reports read. Kings: LaVine day-to-day, Raynaud and Simmons out.",
+  "numbers": "Nuggets 11-6 (4-4 at home), Kings 2-16 (1-6 away).",
+  "pick": "Denver Nuggets",
+  "reads": 1,
+  "reason": "Denver are rested after three days off and have won seven of their last ten; Sacramento are 2-16 and have lost nine of ten.",
+  "sources": [
+   {
+    "title": "Kings at Nuggets (SportBusy)",
+    "url": "https://www.sportbusy.com/games/nba/14746275-sacramento-kings-at-denver-nuggets-2026-12-06/"
+   },
+   {
+    "title": "Nuggets play Kings (NBA.com)",
+    "url": "https://www.nba.com/nuggets/news/nuggets-play-kings-for-fourth-and-final-time-this-season"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-07T02:00:00Z"
+ },
+ "nba|minnesota timberwolves|la clippers": {
+  "at": "2026-12-06T14:40:37Z",
+  "away": "LA Clippers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Minnesota Timberwolves",
+  "news": "Timberwolves: Edwards (knee surgery), Ball (ankle, fifth game running), DiVincenzo and Clark out. Clippers have three players listed.",
+  "numbers": "Timberwolves 17-6, fourth in the West, three wins in a row; Clippers 5-16, 1 win in 11 away.",
+  "pick": "Minnesota Timberwolves",
+  "reads": 1,
+  "reason": "Minnesota are 17-6 and have kept winning without Edwards and Ball, who stay out; the Clippers are 5-16 with one road win in eleven.",
+  "sources": [
+   {
+    "title": "Clippers vs Timberwolves injury report, 6 Dec (iHeart)",
+    "url": "https://sportssd.iheart.com/content/2026-12-06-clippers-vs-timberwolves-injury-report-dec-6/"
+   },
+   {
+    "title": "Clippers vs Timberwolves prediction and team news (Squawka)",
+    "url": "https://www.squawka.com/ca/news/nba/clippers-vs-timberwolves-prediction-team-news-6-december-2026/"
+   },
+   {
+    "title": "Timberwolves HC on Edwards' injury (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/nba/articles/timberwolves-hc-drops-blunt-7-190813148.html"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-07T00:00:00Z"
+ }
+}
