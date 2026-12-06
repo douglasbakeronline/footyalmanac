@@ -3,6 +3,40 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-05-mu-blend: in-season league goal rate tested and rejected (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/mu-blend-2026-12-05.md`, and the harness `tools/mu_blend_eval.py`.
+
+**Evidence:** blending this season's running league goal rate into `mu` (K 200 to 2000 team-matches), paired and bootstrapped, 2025/26 fit (6,474): -0.0000 at every K (gain gate 0.0005, fails); 2026/27 check (2,656): -0.0012 to -0.0003, p(worse) 0.00. A gain on the check season alone does not meet Rule 3.
+
+**Files:** `claude/mu-blend-2026-12-05.md`, `tools/mu_blend_eval.py`, `RELEASES.md`.
+
+**Not changed:** `engine.py`, `replay.py`, any constant or calibration.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-tennis-legs-7: tennis group legs, seventh read, nothing to ship (tag pending)
+
+**What changed:** a note only.
+**Evidence:** `cardLegsBySport.tennis` 43 legs, 23 landed v 30.73 (z -2.64); at the 75% floor 17 legs, 11 v 13.51 (z -1.51), under the 50-leg tripwire. The planner's 67 legs include retired pre-floor kinds. No tennis price history before 30 Oct, so Rule 3 gates cannot run; cuts on the record would be fitting on it (Rule 1).
+**Files:** `claude/tennis-legs-gap-2026-12-05.md`, `RELEASES.md`.
+**Not changed:** the Card, `CARD_SPORTS_OFF`, `CARD_SPORT_MIN`, any model.
+**Roll back:** `git revert` the commit.
+
+## 2026-12-05-scout: Free-source check for uncovered leagues, nothing added (tag pending)
+
+**What changed:** a dated line in `claude/data-expansion-plan.md`. No code, no page change.
+
+**Evidence:** openfootball `2026-27/de.3.json` and `pt.2.json` return 404; ESPN `ger.3` and `uae.1` scoreboards return 400. Same as 27 Nov. No free, automatable source exists for the 3. Liga, Liga Portugal 2, UAE or Poland 2 (Rule 10).
+
+**Files:** `claude/data-expansion-plan.md`, `RELEASES.md`.
+
+**Not changed:** all pipeline code, the Daily List rules.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-05-tennis-pre-start: tennis copies kept before the start, stuck legs settle (tag pending)
 
 **For a reader:** the List 2x of 4 Dec settles (Semenistaja won); future tennis picks re-priced after their start are still graded on the copy published in time.
