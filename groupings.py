@@ -1540,6 +1540,10 @@ AS_SPELLINGS = {
     # since 2025), Montpellier v Stade Rochelais 15:35
     "Newcastle Falcons": "Newcastle Red Bulls",
     "La Rochelle": "Stade Rochelais",
+    # 6 Dec 2026: ESPN's "LA Clippers" is API-Sports' "Los Angeles Clippers";
+    # the results cross-check (sports_check.py) missed all three Clippers games
+    # graded 30 Nov to 3 Dec, one a Card leg (Minnesota Timberwolves, 2 Dec)
+    "LA Clippers": "Los Angeles Clippers",
 }
 
 

@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-sports-check-spellings: the results cross-check reads the board's API-Sports spellings (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** `sports_check.py` (#472) matched each graded US sports and rugby game to API-Sports' final scores with `groupings.same` alone, so the board's known renames never matched: 8 games were given up unchecked, two of them staked Card legs (Cardiff Blues v Ulster, 5 Dec; LA Clippers v Minnesota Timberwolves, 2 Dec). It now reads `as_same` (`AS_SPELLINGS`, which gains "LA Clippers" / "Los Angeles Clippers"), names each unmatched game in the log with the games beside it ("sports check unmatched:"), and a state from the older matcher (`MATCH_V`) retries its misses once while they are in the window.
+
+**Evidence:** `periods/sports-check.json` on 6 Dec (48 agree, 0 disagree, 8 missed: 4 of the 5 rugby misses already in `AS_SPELLINGS`, 3 Clippers games). `tests/test_sports_check.py` `Spellings` (three tests) pass; full suite 1,844 tests OK, `nametest.py` clear. Note: `claude/sports-check-spellings-2026-12-06.md`.
+
+**Files:** `sports_check.py`, `groupings.py` (`AS_SPELLINGS`), `tests/test_sports_check.py`, `claude/sports-check-spellings-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any grade, price, pick, model number or Card rule; nothing is regraded from the check; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-ledger-dropped: games taken off the board before their start are not chased as ungraded (tag pending)
 
 **For a reader:** nothing on the page changes.
