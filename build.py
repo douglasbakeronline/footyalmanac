@@ -1081,7 +1081,7 @@ def fill_window(rows, espn, window=LAG_WINDOW):
 
 
 def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source="espn",
-                 forward=False):
+                 forward=False, late=False):
     """Score the primary source's unplayed fixtures from ESPN results.
 
     rows: one league's fixture rows (openfootball spelling), filled in place.
@@ -1104,6 +1104,16 @@ def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source=
     brought forward (Real Sociedad v Real Madrid, La Liga Matchday 23, played
     2 Dec, dated 7 Feb 2027): it fills that row and re-dates it to the day
     played (`rescheduledFrom`). Not for split leagues (sources.AF_SPLIT).
+    late (6 Dec 2026): the mirror of `forward`, a postponed game played more
+    than `window` days after the date the source still holds it under (Braga
+    v Gil Vicente, dated 16 Aug, played 19 Oct; Chapecoense v Vasco da Gama,
+    dated 29 Jul, played 14 Nov): when the source holds the pair once,
+    unplayed and dated before the result, the result fills that row and
+    re-dates it (`rescheduledFrom`, `playedLate`). Only a result dated on
+    or before the file's last fixture: a league that splits (Scotland,
+    Greece, Czechia, Austria, Belgium) repeats pairs after the split, and
+    those meetings are not in the file
+    (claude/postponed-played-late-2026-12-06.md).
     Returns (filled, unmatched names, results with no fixture to fill)."""
     mapping, bad = _map_names(rows, results)
     if bad:
@@ -1112,6 +1122,7 @@ def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source=
     for r in rows:
         by_pair[(r["home"], r["away"])].append(r)
     cut = before.isoformat()
+    season_end = max((r["date"] for r in rows), default="")
     filled = unplaced = 0
     for x in sorted(results, key=lambda x: x["date"]):
         if x.get("hg") is None or x["date"] >= cut:
@@ -1141,6 +1152,15 @@ def fill_lagging(rows, results, before, window=LAG_WINDOW, append=False, source=
                 r["hg"], r["ag"] = x["hg"], x["ag"]
                 r["rescheduledFrom"], r["date"] = r["date"], x["date"]
                 r["filledFrom"] = source
+                filled += 1
+                continue
+            if (late and len(only) == 1 and only[0]["hg"] is None
+                    and only[0]["date"] < x["date"]
+                    and x["date"] <= season_end):
+                r = only[0]
+                r["hg"], r["ag"] = x["hg"], x["ag"]
+                r["rescheduledFrom"], r["date"] = r["date"], x["date"]
+                r["playedLate"], r["filledFrom"] = True, source
                 filled += 1
                 continue
             if append and not only:
@@ -1615,7 +1635,8 @@ def main():
             for c, (rows, n) in got:
                 filled, bad, unplaced = fill_lagging(fixtures[c], list(rows.values()), start,
                                                      append=c in exhausted,
-                                                     forward=c not in S.AF_SPLIT)
+                                                     forward=c not in S.AF_SPLIT,
+                                                     late=True)
                 if bad:
                     print(f"::warning::{c}: ESPN results not used, club names unmatched: "
                           + "; ".join(bad[:8]), file=sys.stderr)
@@ -1645,7 +1666,8 @@ def main():
                       file=sys.stderr)
                 continue
             filled, bad, unplaced = fill_lagging(fixtures[c], res, start, source="apifootball",
-                                                 forward=c not in S.AF_SPLIT)
+                                                 forward=c not in S.AF_SPLIT,
+                                                 late=True)
             if bad:
                 print(f"::warning::{c}: API-Football results not used, club names unmatched: "
                       + "; ".join(bad[:8]), file=sys.stderr)

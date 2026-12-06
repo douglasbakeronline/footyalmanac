@@ -31,6 +31,21 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge. `groupings.CARD_CONTEXT_DOUBT = False` alone takes the doubt off the Card, the Daily 2x and the List card; `groupings.CX_LIST = False` stops the list reads.
 
+## 2026-12-06-played-late: a postponed game played weeks later fills its old row (tag pending)
+
+**For a reader:** nothing on the page changes; four core-league clubs' ratings now count a result they were missing.
+
+**What changed:** `build.fill_lagging` filled a board row only within 21 days of an ESPN result, or (since 3 Dec) a game brought forward. A postponed game played weeks after the date the source still holds matched nothing: Braga v Gil Vicente (dated 16 Aug, played 19 Oct, 1-2) and Chapecoense v Vasco da Gama (dated 29 Jul, played 14 Nov, 0-2) were left out of the ratings and named on every build's unplayed warning. `late=True` fills the pair's only row, unplayed and dated before the result, and re-dates it (`rescheduledFrom`, `playedLate`), never for a result past the file's last fixture (split leagues' later meetings are not in the file).
+
+**Evidence:** on 6 Dec's openfootball files and the committed ESPN cache, pt.1 48 filled / 1 unplaced to 49 / 0, br.1 102 / 1 to 103 / 0, the other 12 lagging core leagues unchanged (be.1 identical with `append`). Five new tests in `tests/test_lagging_results.py`; full suite 1,851 OK, `nametest.py` clear. Note: `claude/postponed-played-late-2026-12-06.md`.
+
+**Files:** `build.py`, `tests/test_lagging_results.py`, `claude/postponed-played-late-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** grading, the archive, any price, model constant or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+
 ## 2026-12-06-pool-price-carried: a moved fixture keeps its earlier copy's price in the Card replay (tag pending)
 
 **For a reader:** nothing on the page changes.
