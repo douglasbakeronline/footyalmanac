@@ -405,7 +405,9 @@ def list_items(src, day, now):
 # 27 Nov 2026: a price under 1.05 is marked Short in the email as on the page. The
 # confidence bands the email carried that morning went with the page's that
 # afternoon (Douglas: "I don't like the percentage banding"): one list again.
-SHORT_PRICE = 1.05                  # SHORT_PRICE: lands as quoted, pays too little to matter in a slip
+# 6 Dec 2026 (claude/short-legs-2026-12-06.md, Douglas: "Yes"): the line is 1.10, the
+# floor of every slip the site builds (groupings.SLIP_ODDS_MIN), and the mark says so.
+SHORT_PRICE = 1.10                  # SHORT_PRICE: lands as quoted, too short for a slip
 
 
 def is_short(it):
@@ -662,7 +664,7 @@ def welcome_emails():
 
     groups = (label_bar("One list", "strongest first") +
               _p("Every pick that cleared the Daily List's bar, the Sports Almanac model's strongest first, each with how often calls at its level landed in testing.", 14, INK2, "padding-top:8px") +
-              label_bar("Short", "a price under 1.05") +
+              label_bar("Short", f"a price under {SHORT_PRICE:.2f}") +
               _p("A short pick lands as often as quoted but pays so little it adds almost nothing to a slip.", 14, INK2, "padding-top:8px"))
     row_key = (key_row("90%", "The Sports Almanac model's chance the pick wins.") +
                key_row("tested 84%", "How often picks at this level landed in testing, on games the Sports Almanac model was never tuned on. A pick only reaches the list when that figure is 80% or better.") +
@@ -675,7 +677,7 @@ def welcome_emails():
         "subject": "How to read the Daily List", "kind": "guide",
         "html": wrap("How to read it", "Two-minute guide", "The order, the tested rate and the star, explained.", body, footer_html(links)),
         "text": "How to read the Daily List\n\nOne list, the model's strongest pick first, each with how often calls at its level landed in testing.\n"
-                "Short: a price under 1.05, which lands as quoted but adds little to a slip.\n\n" + footer_text(links)}))
+                f"Short: a price under {SHORT_PRICE:.2f}, too short for a slip: it wins often, adds pennies and is one more way to lose.\n\n" + footer_text(links)}))
     return out
 
 
@@ -703,7 +705,7 @@ def daily_email(day, src=None, with_scale=False, now=None):
             st = status_word(it)
             text.append(f"  {uk_time(it.get('start')) if it.get('timed', True) else 'TBC'}  {it.get('pick')}{' *' if it.get('star') else ''} v {opp}"
                         f" · {sport_name(src, it.get('sport'))} · {it.get('comp') or ''} · {pct(it.get('confidence'))}"
-                        f"{f' · tested {pct(t)}' if t else ''} · {price_text(it.get('px'))}{' (short)' if is_short(it) else ''}{f' · {st}' if st else ''}")
+                        f"{f' · tested {pct(t)}' if t else ''} · {price_text(it.get('px'))}{' (too short for a slip)' if is_short(it) else ''}{f' · {st}' if st else ''}")
             if it.get("cx"):
                 text.append(f"         {it['cx']['call'].upper()}, NOT FOR SLIPS: {it['cx'].get('reason') or 'see the site'}")
         nailed = next((it for it in items if it.get("star")), None)
@@ -719,7 +721,7 @@ def daily_email(day, src=None, with_scale=False, now=None):
             text.append(f"\n{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out.")
             inner.append(_p(f"{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out. On the college basketball tab.", 12, MUTE))
         inner.append(_p("Strongest first. The percentage is the Sports Almanac model's chance; tested is how often calls at that level landed on games never tuned on. "
-                        f"Prices are William Hill's where read (Avg: the bookmakers' average), shown only: the list never sees a price. Short: under {SHORT_PRICE:.2f}, it pays too little to add much to a slip.", 12, MUTE))
+                        f"Prices are William Hill's where read (Avg: the bookmakers' average), shown only: the list never sees a price. Short: priced under {SHORT_PRICE:.2f}, too short for a slip. It wins often, adds pennies to an accumulator and is still one more way to lose it.", 12, MUTE))
         rows.append(section("The Daily List", f"{len(items)} pick{'' if len(items) == 1 else 's'} clear the bar", "".join(inner)))
     else:
         msg = "Nothing clears the Daily List's bar today, in any sport, so nothing is served. No padding: a blank list is the rule working."

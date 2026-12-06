@@ -47,7 +47,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ARCHIVE = "slip-archive"
 LEDGER = "results-ledger.json.gz"
-RULE = 1                       # the leg and slip rule; bump on any change
+RULE = 2                       # the leg and slip rule; bump on any change (2, 6 Dec 2026: ODDS_MIN)
 LIVE_FROM = "2026-11-15"
 BOOK = "William Hill"
 DAYS_AHEAD = 2                 # UK days built: today and tomorrow
@@ -56,6 +56,10 @@ UK = ZoneInfo("Europe/London")
 
 PRICE_BANDS = ((1.00, 1.15), (1.15, 1.30), (1.30, 1.50), (1.50, 1.80), (1.80, 2.50), (2.50, 99.0))
 CONF_MIN = 0.62                # a leg is at least Firm on the model
+# 6 Dec 2026 (claude/short-legs-2026-12-06.md, Douglas: "Yes"): no leg priced
+# under this in any slip the site builds; groupings.SLIP_ODDS_MIN is the same
+# number (tests/test_short_legs.py keeps them equal).
+ODDS_MIN = 1.10
 RATES_MIN_N = 50               # a sport's own band rate needs this many graded picks; else the pooled band
 LEG_RET_MIN = -0.02            # a band may cost no more than the bookmaker's margin a leg
 ABOVE_MAX = 0.05               # the model no more than this above the price's implied chance
@@ -184,7 +188,8 @@ def candidates(day, rows, rates, now, off_keys=None):
         band = band_of(p)
         ch, ret, basis = leg_chance(r["sport"], band, rates)
         why = None
-        if ch is None: why = "band untested"
+        if p < ODDS_MIN: why = "too short for a slip"
+        elif ch is None: why = "band untested"
         elif ret < LEG_RET_MIN: why = "band loses"
         elif conf - 1 / p > ABOVE_MAX: why = "model above the price"
         elif r["sport"] in wary_sports and r.get("side") == "a": why = "away college pick"

@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-short-legs: no leg under 1.10 in a slip, and the Starred run reads a slip's shape (tag pending)
+
+**For a reader:** a Daily List pick priced under 1.10 is marked "Too short for a slip" (it was "Short", under 1.05). The List card no longer takes a pick under 1.10, so a day of very short favourites has no List card. On the Starred tab, Run now opens with "Before you place it": how many legs past five, which legs are too short and what they add to the payout, which are blind spots, which are not Daily List picks.
+
+**What changed:** Douglas, 6 Dec 2026, after a £100 eight-fold at 6.47 lost on Virtus 2-2 Murata at 1.07: "how can we further change the platform and model and score here!", then "Yes and merge". Three of his legs were under 1.10 and lifted the return by a fifth; two of the eight were Daily List picks; one was flagged a blind spot. `groupings.SLIP_ODDS_MIN` (1.10) is the floor of every slip the site builds: the List long starts there (`LIST_KINDS`; it took any price, and that day's held Johor at 1.04 and Virtus at 1.05), the Bets slip refuses a leg under it (`slip.ODDS_MIN`, `slip.RULE` 2), the briefing's model treble leaves one out (`notify._too_short`). The Short mark on the page and in the email moves to the same line (`slipMin()`, `mailer.SHORT_PRICE`). `runSlip` gains `slipFlags`; a short price never changes a leg's verdict.
+
+**Evidence:** Daily List picks on the results ledger, college out: under 1.10 won 49 of 54 and returned 0.96 per £1; a 2x built from such legs takes about twelve and returns 0.63, against about five legs and 0.84 from 1.10-1.20 picks and three legs and 0.99 from 1.20-1.40. A short leg loses no more per pound than a longer one; it costs legs. Small samples, and the List long's own record is four groups: the owner's call, not a gate pass. No model change: Virtus was 91% on the model and 1.07 at the bookmakers, and the one warning sign in the game (Murata had beaten the model's pick twice running) was tested on every graded football pick at 70%+ and rejected (32 of 41 won, 30.9 expected). `tests/test_short_legs.py` (9 tests: one number everywhere, every slip kind at or above it, the List long and the Bets slip leaving a short leg out, the briefing's read, and `slipFlags` run in node on that day's eight legs). Full suite passes, `nametest.py` all clear. The page checked in Chrome at 400px and 1280px.
+
+**Files:** `groupings.py`, `slip.py`, `notify.py`, `mailer.py`, `index.html`, `tests/test_short_legs.py` (new), `tests/test_mailer.py`, `claude/short-legs-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any model number, grade or price; the Card (`CARD_RULE` 14, its legs already start at 1.15); the Daily 2x (already 1.10+); how many legs the site's own slips take (Daily 2x eight, List 2x six, List long ten); a short pick's place on the Daily List and its ⭐; Scale's groups.
+
+**Roll back:** `git revert` the merge. The List long's floor back to 1.0 in `LIST_KINDS` alone restores the any-price List long.
+
 ## 2026-12-06-context-desk: every list pick at 70%+ read by a scheduled session on the plan (tag pending)
 
 **For a reader:** far more picks carry a Banker, Doubt or Avoid call: every Daily List and reserve pick at 70% or better, priced or not, as far as each run gets (up to 40 a run, three runs a day), instead of about ten a day.

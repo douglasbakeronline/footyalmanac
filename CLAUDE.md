@@ -103,6 +103,7 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/short-legs-2026-12-06.md` | No leg under 1.10 in any slip the site builds (6 Dec 2026, Douglas after Virtus 2-2 Murata at 1.07 lost him an eight-fold: "Yes and merge"): `groupings.SLIP_ODDS_MIN` (the List long had taken any price; `slip.ODDS_MIN`, `mailer.SHORT_PRICE`, the page's `slipMin()` the same number), the Short mark moved from 1.05 to 1.10 and worded "Too short for a slip", the Starred run's "Before you place it" (`slipFlags`: legs past five, short legs and what they add, blind spots, legs off the list); the ledger read behind the floor (a short leg loses no more per pound, it costs legs), the opponent-on-a-run warning tested and rejected, why no model change. Read before touching a slip's price floor, the Short mark or `runSlip`. |
 | `claude/context-desk-2026-12-06.md` | The context desk (6 Dec 2026, Douglas: "Can I have it for all list picks above 70%?"): every Daily List and reserve pick at 70%+ read by a scheduled Claude session on his plan, not the API key; `tools/context_desk.py` (`brief`, `due`, `record`), the data-only `context-desk` branch (`desk/<UK day>.json`, every commit `[skip ci]`, never merged), the build's side (`context_review.desk_load`, `desk_for`, `desk_read`: fetched, cleaned and settled again, never trusted as written; `groupings.cx_desk`, `cxNoApi`), the two calendars (a game after midnight), the scheduled task's times, the first run by hand and the `absence` flag it tightened. Read before touching the desk, its branch or how a verdict reaches a leg. |
 | `claude/context-calls-2026-12-06.md` | The context check commits to a call (6 Dec 2026, Douglas after Lens 0-1 Le Havre: "There should have been more research behind the rating", then "Yes build all"; `context_review.RULE` 2): banker, doubt or avoid from eight named flags (`FLAGS`, `settle`), no-news as unread; a doubt or an avoid is Not for slips (`off_slips`): foot of the Daily List's day, no ⭐, off the Card (`CARD_CONTEXT_DOUBT`), the Daily 2x, the List card, the slip, Scale's groups, last in the email, apart in the briefing; the reason in a line under the row (`cxNote`); a second read 8 hours before the start; bettable list and reserve picks read too on the cheaper model inside the same eight units a day (`cx_wanted`, `COST`, `LIST_SHARE`: about ten a day, not every pick); graded forward (`cardContext.rule2`, the 50-pick tripwire). Read before touching the review's prompt, its budget, what "Not for slips" does, or `cxChip` / `cxNote`. |
 | `claude/card-unpriced-other-sports-2026-12-03.md` | The Card's tennis, rugby and NBA legs no source priced, counted and named in the build log (`groupings.card_unpriced_other`, "Card unpriced, other sports:", `sources.otherCardUnpriced`), ESPN's per-sport line in the "prices:" summary (`price_source_line`), the Odds API's capped and keyless slates; the read at 3 Dec (tennis 6 of 24 Card-grade legs an estimate at the start, rugby 1 of 5, NBA 0 of 84). Read before chasing non-football price coverage. |
@@ -741,6 +742,17 @@ far, on `groupings-record.json` at 9 Nov (41 full-rule groups) and
   Bets scoreboard headlines the live rule's own groups (`cardLive`). Read at
   30 Nov beside `rule13`; no rule change before then
   (`claude/card-rule14-rule8-2026-11-19.md`).
+- **No leg under 1.10 in any slip the site builds (6 Dec 2026, Douglas after
+  Virtus 2-2 Murata at 1.07 lost him an eight-fold: "Yes and merge").**
+  `groupings.SLIP_ODDS_MIN`: the List long starts there (it took any price;
+  that day's held Johor at 1.04 and Virtus at 1.05), the Bets slip refuses a
+  leg under it (`slip.RULE` 2), the briefing's treble leaves it out, and the
+  Short mark sits at the same line. The owner's call: list picks under 1.10
+  (college out) won 49 of 54 on the ledger, and a 2x built from them takes
+  about twelve legs and returns 0.63 against 0.84 from 1.10-1.20 legs; the
+  List long's own record is four groups. `CARD_RULE` stays 14. Watch the
+  empty List card days at its 30-group read; the List long's floor back to
+  1.0 in `LIST_KINDS` rolls it back (`claude/short-legs-2026-12-06.md`).
 - **The Daily 2x (17 Nov 2026, Douglas: "we have to have one card every day ... aiming for above a 2x").** `groupings.daily_group`: one slip a day at the top of the Bets tab, the model's strongest picks at 1.10+ (list, then reserve, then football 65%+, then any sport 65%+; college out), up to eight, until 2x; a short day is still published, marked. Ledger replay 3 Oct to 16 Nov: 14 of 28 won, +22%. Since 23 Nov 2026 an unstarted slip is rebuilt on every build until 07:00 UK on its day, then held (slips had been built 1-3 days early, mostly from the reserve, `claude/daily-2x-on-its-day-2026-11-23.md`). Graded as `cardDaily`, tracked by `dailyTracker` (since 23 Nov 2026 the ledger, `ledger("daily")`); judged at 50 settled slips (`claude/daily-2x-2026-11-17.md`).
 - **No Reports page for the weekly PDF.** It adds nothing to the return;
   the Sunday email is the delivery.
@@ -784,7 +796,11 @@ far, on `groupings-record.json` at 9 Nov (41 full-rule groups) and
 - College football is off the Daily List (`sports.LIST_OFF`, 19 Oct 2026: 80%+ landed 74% v 86% quoted, z -2.1); its Firm+ picks go to the reserve. Tennis was off from 15 Oct and back on from 28 Oct (`build_tennis.LIST_ON`): the removal rested on a 1.1 standard-error shortfall, and 75%+ landed 139 of 163 (85%) over the whole record. Rule for taking a sport off: under quote by two standard errors or more on 50+ picks at the bar. Review tennis at 300 graded list picks.
 - The Starred tab's **Run** button (`runSlip` in `index.html`) gives the
   chance all starred picks land, fair odds, and a Strong / Reserve / Wary
-  verdict per leg. Site numbers only, never bookmaker prices.
+  verdict per leg. Site numbers only, never bookmaker prices. Since 6 Dec
+  2026 it opens with "Before you place it" (`slipFlags`): the leg count past
+  five, legs priced under 1.10 with what they add to the payout (the one
+  place it reads a price, display only), blind spots and legs off the Daily
+  List (`claude/short-legs-2026-12-06.md`).
 - International ratings are refitted on every match to date when
   `tune_international.py --fit` runs (before 30 Sep 2026 they stopped at the
   holdout start, 1 Jan). Nothing reruns it automatically yet; weekly in

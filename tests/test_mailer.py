@@ -95,7 +95,8 @@ class DailyList(unittest.TestCase):
 
     def test_short_price_marked(self):
         self.assertTrue(M.is_short({"px": {"price": 1.02}}))
-        self.assertFalse(M.is_short({"px": {"price": 1.08}}))
+        self.assertTrue(M.is_short({"px": {"price": 1.08}}))        # 6 Dec 2026: the line is 1.10, the slip floor
+        self.assertFalse(M.is_short({"px": {"price": 1.10}}))
         self.assertFalse(M.is_short({"px": {"price": 1.02}, "status": "won"}))
 
     def test_college_basketball_needs_a_price(self):

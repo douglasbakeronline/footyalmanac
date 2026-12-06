@@ -181,6 +181,18 @@ def _off_slips(l):
         return False
 
 
+def _too_short(l):
+    """6 Dec 2026 (claude/short-legs-2026-12-06.md): True for a leg with a real
+    bookmaker price under groupings.SLIP_ODDS_MIN, which no slip the site
+    builds takes. A leg with no price, or an estimate, is not judged."""
+    try:
+        import groupings as G
+        o = l.get("odds")
+        return bool(o and not l.get("est") and o < G.SLIP_ODDS_MIN)
+    except Exception:
+        return False
+
+
 def _short(text, n=70):
     t = " ".join(str(text or "see the site").split())
     return t if len(t) <= n else t[:n - 1].rsplit(" ", 1)[0] + "…"
@@ -226,7 +238,7 @@ def briefing(og, data, now, slot="morning", idx=None):
     if off:
         lines.append("Not for slips: " + "; ".join(f"{l['pick']} ({_short((l.get('context') or {}).get('reason'))})" for l in off[:3])
                      + (f" and {len(off) - 3} more" if len(off) > 3 else ""))
-    m = good[:3]
+    m = [l for l in good if not _too_short(l)][:3]      # 6 Dec 2026: no leg under 1.10 in the treble
     if len(m) >= 2:
         ch = 1.0
         for l in m: ch *= l.get("pModel") or 0
