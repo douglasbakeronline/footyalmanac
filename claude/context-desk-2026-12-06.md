@@ -69,6 +69,12 @@ build's day, the day after and the day before.
 
 ## The scheduled task
 
+**Not switched on when this note was written.** The session that built the
+desk was not allowed to create a scheduled task without Douglas's go-ahead in
+the conversation, so it is his to approve. Its prompt is kept word for word
+in `claude/context-desk-prompt.md`. Until it runs, the desk's branch holds
+only the three reads made by hand and the API's reads are all there is.
+
 "Almanac context desk", a claude.ai scheduled task, 06:40, 12:40 and 20:40
 London: before the 07:40, 17:00 and 22:15 UTC builds that put the reads on
 the page, the email and the briefings, which is before Douglas's morning,
