@@ -183,3 +183,39 @@ class UnboardedAfterConfirm(unittest.TestCase):
         n, bad, _ = B.confirm_moves(rows, af, espn, START, END, "sco")
         self.assertEqual((n, bad), (1, []))
         self.assertEqual(B.unboarded(rows, af, START), [])
+
+
+class ConfirmCodes(unittest.TestCase):
+    """5 Dec 2026, 11:05 UTC build: de.2 and fr.2 take their window from ESPN
+    (openfootball has no 2026-27 file), so Friday's clubs with no game later in
+    the window refused both whole ("club names unmatched: Dynamo Dresden;
+    Energie Cottbus; VfL Osnabrück"). ESPN is already their board, so
+    confirm_moves leaves them out."""
+
+    def test_espn_board_leagues_skipped(self):
+        fixtures = {c: [] for c in ("fr.1", "de.1", "de.2", "fr.2", "es.2", "it.2",
+                                    "pt.1", "en.1")}
+        checked, skipped = B.confirm_codes(fixtures, {"de.2", "fr.2", "es.2", "it.2", "en.3"})
+        self.assertEqual(skipped, ["de.2", "es.2", "fr.2", "it.2"])
+        self.assertIn("fr.1", checked)
+        self.assertIn("pt.1", checked)
+        self.assertNotIn("en.1", checked + skipped)    # AF_RETIME: fill_untimed's
+        self.assertTrue(set(checked) <= set(S.AF_CONFIRM))
+
+    def test_no_gaps_reads_every_confirm_league_on_the_board(self):
+        fixtures = {c: [] for c in S.AF_CONFIRM}
+        checked, skipped = B.confirm_codes(fixtures, [])
+        self.assertEqual(skipped, [])
+        self.assertEqual(checked, sorted(c for c in S.AF_CONFIRM
+                                         if c not in S.AF_UNTIMED and c not in S.AF_RETIME))
+
+    def test_window_only_rows_refuse_friday_clubs(self):
+        # the failure itself: rows hold the window only, API-Football reads
+        # from the day before, so a Friday club with no later game is unmatched
+        rows = [row("Hertha Berlin", "VfL Bochum", "2026-12-05", "13:00")]
+        af = [src("Dynamo Dresden", "Energie Cottbus", "2026-12-04", "17:30"),
+              src("Hertha Berlin", "VfL Bochum", "2026-12-07", "12:00")]
+        espn = lambda days: [src("Hertha Berlin", "VfL Bochum", "2026-12-05", "12:00")]
+        n, bad, _ = B.confirm_moves(rows, af, espn, START, END, "deu")
+        self.assertEqual(n, 0)
+        self.assertTrue(bad)

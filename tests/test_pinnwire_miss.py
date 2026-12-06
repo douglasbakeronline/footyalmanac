@@ -37,15 +37,36 @@ class PinnWireRenames(unittest.TestCase):
         self.assertEqual(l.get("odds"), 1.5)
 
 
+    def test_pinnacle_only_spelling_prices(self):
+        # 5 Dec 07:31 UTC build: "Stade Toulousain" (board and API-Sports) is
+        # Pinnacle's "Toulouse"; the 89% leg went unpriced 6h out
+        l = leg("Stade Toulousain", "Racing 92", when="2026-12-05T13:30:00Z", p=0.89)
+        r = run([l], [ev("Toulouse", "Racing 92", starts="2026-12-05T13:30:00Z", ml={"home": 1.25, "away": 4.2})])
+        self.assertEqual((l.get("odds"), l.get("opp"), r["matched"]), (1.25, 4.2, 1))
+        self.assertNotIn("noGame", r)
+
+    def test_pinnacle_spelling_still_needs_the_kickoff(self):
+        l = leg("Stade Toulousain", "Racing 92", when="2026-12-05T13:30:00Z", p=0.89)
+        r = run([l], [ev("Toulouse", "Racing 92", starts="2026-12-12T13:30:00Z")])
+        self.assertIsNone(l.get("odds"))
+        self.assertEqual(r["noGame"][0]["why"], "kickoff")
+
+    def test_pinnacle_spelling_is_one_way(self):
+        # the Pinnacle name stands only for its own board club
+        self.assertFalse(G.pw_same("Toulouse", "Racing 92"))
+        self.assertTrue(G.pw_same("Toulouse", "Stade Toulousain"))
+        self.assertFalse(G.pw_same("Stade Toulousain", "Racing 92"))
+
+
 class PinnWireMiss(unittest.TestCase):
     def test_unmatched_card_leg_named_with_events_beside_it(self):
-        l = leg("Stade Toulousain", "Racing 92", when="2026-12-05T20:05:00Z", p=0.89)
-        r = run([l], [ev("Toulouse", "Racing 92", starts="2026-12-05T20:05:00Z"), ev("Castres", "Lyon")])
+        l = leg("Stade Montois", "Racing 92", when="2026-12-05T20:05:00Z", p=0.89)
+        r = run([l], [ev("Mont-de-Marsan", "Racing 92", starts="2026-12-05T20:05:00Z"), ev("Castres", "Lyon")])
         self.assertEqual(r["noGameN"], 1)
         m = r["noGame"][0]
-        self.assertEqual((m["event"], m["why"], m["near"]), ("Stade Toulousain v Racing 92", "noGame", ["Toulouse v Racing 92 05 20:05"]))
+        self.assertEqual((m["event"], m["why"], m["near"]), ("Stade Montois v Racing 92", "noGame", ["Mont-de-Marsan v Racing 92 05 20:05"]))
         line = G.pinnwire_miss_line(r)
-        self.assertEqual(line, "  pinnwire noGame: 1 Card-reachable: Premiership: Stade Toulousain v Racing 92 (89%; near: Toulouse v Racing 92 05 20:05)")
+        self.assertEqual(line, "  pinnwire noGame: 1 Card-reachable: Premiership: Stade Montois v Racing 92 (89%; near: Mont-de-Marsan v Racing 92 05 20:05)")
 
     def test_kickoff_and_no_money_line_say_so(self):
         a = leg("Sale Sharks", "Exeter Chiefs", when="2026-12-06T15:00:00Z", p=0.70)

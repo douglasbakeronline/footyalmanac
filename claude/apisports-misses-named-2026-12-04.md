@@ -98,3 +98,23 @@ What to read next: Saturday's early builds should show the Glasgow, Zebre,
 Castres and Saracens legs priced again once API-Sports answers with prices,
 Gloucester and Montpellier priced, and "apiSports noGame:" down to games
 with no price yet.
+
+## 5 Dec 2026: "no price yet" says why
+
+The 03:37 UTC build of 5 Dec still had Stade Toulousain v Racing 92 (89%,
+Card-reachable, 10h out) and Montpellier Herault v La Rochelle (78%, 12h
+out) unpriced from every source: API-Sports listed both games ("game
+listed, no price yet"), Pinnacle had no Top 14 event near either, and The
+Odds API's active union keys were the NRL and the Six Nations only. The
+line could not say whether API-Sports' odds answer was empty or carried
+bookmakers under a bet `AS_BETS` does not read ("Home/Away", "Match
+Winner", "3Way Result", "Moneyline", "Winner"), and only the second is
+ours to fix.
+
+`_as_no_price` now tells them apart on every such leg: "(no bookmaker lists
+it yet)" for an empty answer, or "(n bookmaker(s), no match-winner bet;
+bets: ...)" with the bet names seen, also in `groupings.json`
+`apiSports.noGame` (`odds`, `books`, `bets`). What to read next: if a
+rugby leg shows bets with a match-winner market under another name, add
+that name to `AS_BETS` with a test; if it says no bookmaker, the supply is
+API-Sports' and nothing in the build will price it.

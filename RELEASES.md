@@ -15,6 +15,102 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge commit.
 
+## 2026-12-05-tennis-pre-start: tennis copies kept before the start, stuck legs settle (tag pending)
+
+**For a reader:** the List 2x of 4 Dec settles (Semenistaja won); future tennis picks re-priced after their start are still graded on the copy published in time.
+
+**What changed:** a build that saw a tennis match still "pre" after it began wrote over the only copy published in time, so `score_tennis.py` refused it as late and a staked leg sat pending (the nightly review's `pending-24h`, Semenistaja v Cherubini). `build_tennis.archive` now keeps the last copy published before the listed start (`preStart`), `score_tennis.py` grades it when it beat the recorded start, and `groupings.results_index` settles an ungraded tennis leg from `history-tennis/` by match id (pair checked, walkovers void).
+
+**Evidence:** 63 of 74 late tennis rows since 1 Nov had been first published before the start (9 Daily List, 19 reserve); one archived group leg affected. Note: `claude/tennis-pre-start-copy-2026-12-05.md`.
+
+**Files:** `build_tennis.py`, `score_tennis.py`, `groupings.py`, `tests/test_tennis_pre_start_copy.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the publish-before-start rule, any past grade, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-sgo-pause: SportsGameOdds paused on a refusal (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** SportsGameOdds had answered every build with HTTP 429 since 1 Dec (December's ledger at 100 of 2,400 objects, so its own limit), two refused calls a build and nothing priced. A 429 now pauses the source for 24 hours (`SGO_PAUSE_H`, `pausedUntil` in `sgo-ledger.json`), no call is made meanwhile, and the build log's "prices:" line says "sgo: ..., paused until <UTC>".
+
+**Evidence:** the build logs of 1 to 5 Dec; no Card leg lost to it (ESPN prices the NBA and college basketball). Note: `claude/sgo-rate-limit-pause-2026-12-05.md`.
+
+**Files:** `free_prices.py`, `groupings.py` (`price_source_line`), `tests/test_free_prices.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any other price source, price, pick, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-unpriced-legs-read: Odds tab unpriced legs read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/odds-tab-unpriced-legs-2026-12-05.md`.
+
+**Evidence:** 20 pool days, 340 legs at 60%+ (college out): 110 estimate-only. Every one in a league with UK books is a fifth-tier or reserve side no bookmaker lists; the one core miss (Stade Toulousain) is already fixed by `PW_SPELLINGS`. No spelling or date fault left to fix.
+
+**Files:** `claude/odds-tab-unpriced-legs-2026-12-05.md`, `RELEASES.md`.
+
+**Not changed:** any price source, pick, model number or Card rule.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-reserve-gap-third-read: other-sports reserve gap, third read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/reserve-other-sports-gap-third-read-2026-12-05.md`, reading the planner's 5 Dec task (28 days, z -4.5) on the graded record.
+
+**Evidence:** college basketball neutral (58.8% v 64.6%, 245) and away carried the gap; since the 29 Nov neutral-court fix neutral is 73.3% v 60.3% (15) and away 72% v 61.7% (25). The one slice now under quote is college basketball home since 29 Nov (58.6% v 70.0%, 99, z -2.54), a one-week slice with no fit-and-check test; Rule 3 gates cannot be met, so no exclusion.
+
+**Files:** `claude/reserve-other-sports-gap-third-read-2026-12-05.md`, `RELEASES.md`.
+
+**Not changed:** any pick, probability, reserve membership or Card rule.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-confirm-espn-board: moved kick-offs check leaves ESPN-board leagues alone (tag pending)
+
+**For a reader:** nothing on the page changes. The build log stops reporting a false club-name failure for the 2. Bundesliga and Ligue 2 on every Saturday build.
+
+**What changed:** `build.confirm_codes(fixtures, gaps)` picks the `sources.AF_CONFIRM` leagues `build.confirm_moves` reads, and leaves out a league whose rows come from ESPN's fixture fallback this build (openfootball has no 2026-27 file for de.2, fr.2, es.2 and it.2), logging "confirm skipped (ESPN is the board): ...".
+
+**Evidence:** the 5 Dec 11:05 UTC build warned "de.2: moved kick-offs not checked, club names unmatched: Dynamo Dresden; Energie Cottbus; VfL Osnabrück" and the same for fr.2 (Grenoble, Metz, Montpellier, PAU, Sochaux). Every name matches the board under `sources.match_team`; the clubs played on Friday 4 Dec, the day before the window, and ESPN's window rows hold no later game for them, while API-Football is read from the day before. The step could never move such a row: the board is already ESPN's kick-off. Tests in `tests/test_confirm_moves.py` (`ConfirmCodes`, 3 new); full suite 1,819 tests pass; `nametest.py` all clear; a fast build (no fetch in the sandbox) runs clean.
+
+**Files:** `build.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `AF_CONFIRM`, `ALIASES`, any board row, any Card rule (CARD_RULE stays 14), any model number.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-pinnacle-toulouse: Stade Toulousain priced by Pinnacle (tag pending)
+
+**For a reader:** Toulouse's rugby games can take Pinnacle's price; Stade Toulousain v Racing 92 (89%, Card-reachable) went unpriced on the 5 Dec 07:31 UTC build six hours before kick-off.
+
+**What changed:** a Pinnacle-only spelling table, `groupings.PW_SPELLINGS` (`"Stade Toulousain": "Toulouse"`), read by `pw_same` beside `AS_SPELLINGS`; normalised and exact, and the kick-off must still agree.
+
+**Evidence:** the first "pinnwire noGame:" read named the leg beside Pinnacle's "Toulouse v Racing 92 05 13:30", the board's own kick-off; API-Sports spells it "Stade Toulousain" and lists no bookmaker. The other six legs named are a lead-time gap (Sale v Exeter 31h out, five NBA games 40-65h out not yet in Pinnacle's feed), not spellings. Three new tests in `tests/test_pinnwire_miss.py` (priced, refused at a week's gap, the name one way only); the miss test moved to an invented pair. Full suite 1,816 tests OK; `nametest.py` all clear.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py`, `claude/pinnwire-misses-named-2026-12-05.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `AS_SPELLINGS`, any Card rule (CARD_RULE stays 14), any model number, the caps.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-05-apisports-noodds-why: API-Sports' "no price yet" says why (tag pending)
+
+**What changed:** the build log's "apiSports noGame:" line, for a game API-Sports lists with no match-winner price, now says whether no bookmaker lists it yet or bookmakers list it under bets the build does not read, with the bet names (`groupings._as_no_price`; `odds`, `books`, `bets` in `groupings.json` `apiSports.noGame`). The 5 Dec 03:37 UTC build left Stade Toulousain v Racing 92 (89%, Card-reachable, 10h out) and Montpellier v La Rochelle unpriced with nothing to say which; only an unread bet name is ours to fix (`AS_BETS`).
+
+**Evidence:** `tests/test_apisports_miss.py` (an empty odds answer and one with two bookmakers on handicap and totals bets only); the full suite passes (1,813 tests); `nametest.py` all clear.
+
+**Files:** `groupings.py`, `tests/test_apisports_miss.py`, `claude/apisports-misses-named-2026-12-04.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** which legs are priced, `AS_BETS`, any Card rule (CARD_RULE stays 14), any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-espn-window-keep: ESPN fixture window kept through an outage (tag pending)
 
 **What changed:** the build's ESPN fixture fallback (`sources.fetch_espn(keep=True)`, used by `build.py` for competitions openfootball does not carry and for exhausted leagues) now keeps the last error-free window in `.afcache` (`espnwin-<code>-<slug>.json`). When ESPN then fails on a day with errors and nothing comes back, kept rows still dated inside the window are used, up to 3 days old (`ESPN_KEEP_DAYS`), with a `WARNING` on stderr and in the build's "espn" log lines. Before, such a league silently dropped off the board.

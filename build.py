@@ -1332,6 +1332,30 @@ def unboarded_after_confirm(c):
     return c in S.AF_CONFIRM and c not in S.AF_UNTIMED and c not in S.AF_RETIME
 
 
+def confirm_codes(fixtures, gaps):
+    """The AF_CONFIRM leagues build.confirm_moves reads this build, and the
+    ones it leaves out because ESPN is already their board (5 Dec 2026).
+
+    A league openfootball has no file for (a `gap`: es.2, it.2, de.2 and fr.2
+    at 5 Dec 2026) takes its window from ESPN, so its kick-offs are ESPN's
+    already and confirm_moves can never move one: it needs ESPN to agree with
+    API-Football against ESPN's own row. Its rows also hold only the window,
+    while API-Football is read from the day before, so Friday's clubs with no
+    game later in the window refused de.2 and fr.2 whole on every Saturday
+    build ("club names unmatched: Dynamo Dresden; Energie Cottbus; VfL
+    Osnabrück"), a false name failure under Rule 6. AF_UNTIMED and AF_RETIME
+    leagues stay with fill_untimed, as before.
+
+    Returns (checked, skipped), both sorted."""
+    gaps = set(gaps)
+    checked, skipped = [], []
+    for c in sorted(S.AF_CONFIRM):
+        if c not in fixtures or c in S.AF_UNTIMED or c in S.AF_RETIME:
+            continue
+        (skipped if c in gaps else checked).append(c)
+    return checked, skipped
+
+
 def _utc_at(d, t):
     return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
 
@@ -1659,9 +1683,11 @@ def main():
         # 3 Dec 2026: games the leagues' TV picks moved a day or two, where the
         # board's source still has the first date and time, move when
         # API-Football and ESPN agree on the new kick-off (sources.AF_CONFIRM).
-        for c in sorted(S.AF_CONFIRM):
-            if c not in fixtures or c in S.AF_UNTIMED or c in S.AF_RETIME:
-                continue
+        confirm, espn_board = confirm_codes(fixtures, gaps)
+        if espn_board:
+            print(f"    confirm skipped (ESPN is the board): {', '.join(espn_board)}",
+                  file=sys.stderr)
+        for c in confirm:
             rows_af = S.af_untimed_rows(c, start - timedelta(days=1), end + timedelta(days=3))
             tried = []
 

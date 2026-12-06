@@ -1471,8 +1471,12 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         r = _as_side(items[0], same(l["pick"], l["home"])) if items else None
         if not r:
             # 4 Dec 2026: a game found with no match-winner price yet
-            # (Stade Toulousain v Racing 92, 21h out) is named too
-            misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))]))
+            # (Stade Toulousain v Racing 92, 21h out) is named too; 5 Dec
+            # 2026: with why (_as_no_price), as the 03:37 UTC build left
+            # Toulouse v Racing 92 (89%) unpriced 10h out with nothing to say
+            # whether no book listed it or AS_BETS missed the bet's name
+            misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))],
+                               **_as_no_price(items)))
             continue
         avg, best, book, n, mg = r
         r2 = _as_side(items[0], not same(l["pick"], l["home"]))
@@ -1488,6 +1492,26 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         rep["noGame"] = misses[:NOFIXTURE_KEEP]
         rep["noGameN"] = len(misses)
     report["apiSportsBooks" if books_only else "apiSports"] = rep
+
+
+def _as_no_price(items):
+    """Why an API-Sports game listed for a leg carries no match-winner price
+    (5 Dec 2026): {"odds": "noBooks"} when no bookmaker lists it yet, or
+    {"odds": "noBet", "books": n, "bets": [names]} when bookmakers list it
+    under bets AS_BETS does not read, the names sorted, so a new name for the
+    match-winner market can be added to AS_BETS from the build log."""
+    books = [bk for it in (items or [])[:1] for bk in (it.get("bookmakers") or [])]
+    if not books: return {"odds": "noBooks"}
+    bets = sorted({str(b.get("name")) for bk in books for b in (bk.get("bets") or []) if b.get("name")})
+    return {"odds": "noBet", "books": len(books), "bets": bets[:8]}
+
+
+def _as_noodds_text(m):
+    if m.get("odds") == "noBooks": return " (no bookmaker lists it yet)"
+    if m.get("odds") == "noBet":
+        return (f" ({m.get('books', 0)} bookmaker(s), no match-winner bet"
+                + (f"; bets: {', '.join(m['bets'])}" if m.get("bets") else "") + ")")
+    return ""
 
 
 def _as_game_names(g):
@@ -1632,10 +1656,24 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
 # API-Sports' does), and each Card-reachable leg it leaves unpriced is named
 # with the events beside it, as "apiSports noGame:" does, so the next
 # session can map a spelling from the log.
+# 5 Dec 2026 (morning): board names Pinnacle alone spells another way, read
+# from the first "pinnwire noGame:" line (the 5 Dec 07:31 UTC build): the
+# board's (and API-Sports') "Stade Toulousain" is Pinnacle's "Toulouse"
+# (Toulouse v Racing 92, 5 Dec 13:30, the 89% Card-reachable leg left
+# unpriced 6h out). Board name -> Pinnacle name, compared normalised and
+# exact; the kick-off must still agree. Kept apart from AS_SPELLINGS, whose
+# names are API-Sports'.
+PW_SPELLINGS = {
+    "Stade Toulousain": "Toulouse",
+}
+
+
 def pw_same(api, board):
-    """same_any(), and a board name's known other spelling (AS_SPELLINGS)."""
-    alt = AS_SPELLINGS.get(board)
-    return same_any(api, board) or bool(alt and norm(api) == norm(alt))
+    """same_any(), and a board name's known other spelling (AS_SPELLINGS,
+    PW_SPELLINGS)."""
+    if same_any(api, board): return True
+    n = norm(api)
+    return any(alt and n == norm(alt) for alt in (AS_SPELLINGS.get(board), PW_SPELLINGS.get(board)))
 
 
 PW_NEAR_H = 48   # events this close to the leg's start may be named beside it
@@ -1675,7 +1713,8 @@ def price_source_line(name, r):
         return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
     if isinstance(r, dict):
         bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "skipped", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
-        return f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
+        return (f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
+                + (f", paused until {r['paused']}" if r.get("paused") else ""))
     return f"{name}: {r}" if r else None
 
 
@@ -1688,7 +1727,7 @@ def apisports_miss_line(r):
     if not isinstance(r, dict) or not r.get("noGame"): return None
     return (f"  apiSports noGame: {r.get('noGameN', len(r['noGame']))}: " + "; ".join(
         f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (", Card-reachable" if m["card"] else "")
-        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" if m["why"] == "noOdds"
+        + (", kick-off differs" if m["why"] == "kickoff" else ", game listed, no price yet" + _as_noodds_text(m) if m["why"] == "noOdds"
            else ", day not read (allowance spent or error, no copy kept)" if m["why"] == "notRead" else f", {m['games']} games")
         + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")"
         for m in r["noGame"]))[:2500]
@@ -3343,6 +3382,7 @@ def results_index():
             # settle() looks SETTLE_NEAR_DAYS either side instead (_near_result)
     tn = {str(g.get("key")): g for g in trec.get("graded") or []} or \
          {str(g.get("key")): g for d in trec.get("days") or [] for g in d.get("games") or []}
+    tn.update({k: g for k, g in tennis_history_results().items() if k not in tn})
     try:
         import sports as SP
         graded, voids = SP.graded_games()
@@ -3352,6 +3392,36 @@ def results_index():
         srec = load("sports-record.json")
         sp = {str(g.get("id")): g for d in srec.get("days") or [] for g in d.get("games") or []}
     return fb, tn, sp
+
+def tennis_history_results():
+    """{ESPN match id: result} from history-tennis/, for a tennis leg with no
+    grade in tennis-record.json (5 Dec 2026).
+
+    tennis-record.json grades the model only on a price published before the
+    match began, so a match whose archived copy was re-stamped after its start
+    has no grade at all, and a leg of a group published hours earlier sat
+    pending for ever (Semenistaja v Cherubini, List 2x, 4 Dec). A bet settles
+    on the result, so the leg settles from the result ESPN recorded, by match
+    id; a grade, when there is one, still decides (its voids included). The
+    entry carries the two players so settle() can refuse a match the pick did
+    not play (ESPN reuses an id when a draw slot changes hands)."""
+    out = {}
+    for tour in ("atp", "wta"):
+        try:
+            rows = json.load(open(os.path.join(HERE, "history-tennis", f"{tour}.json"))).get("matches") or []
+        except Exception:
+            continue
+        for r in rows:
+            if not r.get("id") or not r.get("winner"):
+                continue
+            note = (r.get("note") or "").lower()
+            out[str(r["id"])] = {
+                "key": str(r["id"]), "date": r.get("date"), "fromHistory": True,
+                "playerA": r.get("p0"), "playerB": r.get("p1"), "winner": r["winner"],
+                "note": r.get("note"), "void": "w/o" in note or "walkover" in note,
+            }
+    return out
+
 
 def name_indexes(idx):
     """Name-keyed fallbacks for tennis and US-sport results, for pool rows
@@ -3540,6 +3610,10 @@ def settle(l, idx, dead=None):
     if l["sport"] == "tennis":
         g = tn.get(str(l.get("id")))
         if not g: return "pending", None
+        if g.get("fromHistory"):
+            pair = l.get("players") or str(l.get("event") or "").split(" v ")
+            if {norm(x) for x in pair} != {norm(g.get("playerA") or ""), norm(g.get("playerB") or "")}:
+                return "pending", None    # the id was reused: not the match the leg priced
         if g.get("void"): return "void", "void"
         return ("won" if norm(g.get("winner")) == norm(l["pick"]) else "lost"), g.get("note") or g.get("winner")
     g = sp.get(str(l.get("id")))

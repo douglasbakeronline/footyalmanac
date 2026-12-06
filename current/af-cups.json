@@ -1,6 +1,6 @@
 {
 "note": "Domestic cups found on API-Football by sources.af_refresh_cups; written by the build.",
-"checked": 1796236691,
+"checked": 1796497979,
 "cups": [
 {
 "code": "afc.707",
@@ -462,7 +462,7 @@
 "id": 899,
 "name": "League Cup",
 "country": "Finland",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.246",
@@ -476,7 +476,7 @@
 "id": 901,
 "name": "Ykköscup",
 "country": "Finland",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.66",

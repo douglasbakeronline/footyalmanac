@@ -1,0 +1,3711 @@
+{
+ "date": "2026-12-05",
+ "published": "2026-12-05T14:24:53Z",
+ "groups": [
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-02T00:54:27Z",
+   "lockAt": "2026-12-05T14:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [
+    {
+     "pick": "Mamelodi Sundowns",
+     "event": "Mamelodi Sundowns v Polokwane City",
+     "sport": "football",
+     "comp": "Premiership",
+     "when": "2026-12-05T16:00:00Z",
+     "date": "2026-12-05",
+     "odds": 1.26,
+     "best": 1.29,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.29,
+      "Bet365": 1.28,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "p": 0.7691,
+     "pModel": 0.7691,
+     "fair": 0.724,
+     "hit": 0.7893,
+     "src": "API-Football, average of 9 bookmakers",
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "id": null,
+     "home": "Mamelodi Sundowns",
+     "away": "Polokwane City",
+     "players": null,
+     "opp": 10.12,
+     "draw": 4.86
+    },
+    {
+     "pick": "Bayer 04 Leverkusen",
+     "event": "Bayer 04 Leverkusen v Borussia Mönchengladbach",
+     "sport": "football",
+     "comp": "Bundesliga",
+     "when": "2026-12-05T14:30:00Z",
+     "date": "2026-12-05",
+     "odds": 1.33,
+     "best": 1.33,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.33,
+      "BetVictor": 1.29
+     },
+     "p": 0.7264,
+     "pModel": 0.7264,
+     "fair": 0.7155,
+     "hit": 0.7347,
+     "src": "API-Football, average of 9 bookmakers",
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "id": null,
+     "home": "Bayer 04 Leverkusen",
+     "away": "Borussia Mönchengladbach",
+     "players": null,
+     "opp": 7.73,
+     "draw": 5.91
+    }
+   ],
+   "bookOdds": 2.65,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.78,
+   "p": 0.3812,
+   "implied": 0.3594,
+   "bestOdds": 2.86,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Modena v Arezzo",
+     "home": "Modena",
+     "away": "Arezzo",
+     "side": "h",
+     "pick": "Modena",
+     "code": "it.2",
+     "comp": "Serie B",
+     "country": "Italy",
+     "when": "2026-12-05T14:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7178,
+     "p": 0.7178,
+     "fx": {
+      "u21Side": false,
+      "league": "it.2",
+      "leagueName": "Serie B",
+      "short": "SEB",
+      "country": "Italy",
+      "iso": "ita",
+      "tier": 2,
+      "order": 11,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "14:00",
+      "kickoff": "2026-12-05T14:00:00Z",
+      "home": {
+       "name": "Modena",
+       "att": 1.228,
+       "def": 0.699,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Serie B",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWWDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 38,
+        "W": 10,
+        "D": 15,
+        "L": 13,
+        "GF": 48,
+        "GA": 50,
+        "GD": -2,
+        "Pts": 45,
+        "PPG": 1.184
+       },
+       "now": {
+        "P": 14,
+        "W": 9,
+        "D": 3,
+        "L": 2,
+        "GF": 26,
+        "GA": 11,
+        "GD": 15,
+        "Pts": 30,
+        "PPG": 2.143
+       }
+      },
+      "away": {
+       "name": "Arezzo",
+       "att": 0.777,
+       "def": 1.157,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": null,
+       "form": {
+        "pts": 5,
+        "max": 15,
+        "seq": "DLDLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": null,
+       "last": null,
+       "now": {
+        "P": 14,
+        "W": 4,
+        "D": 3,
+        "L": 7,
+        "GF": 11,
+        "GA": 24,
+        "GD": -13,
+        "Pts": 15,
+        "PPG": 1.071
+       }
+      },
+      "p": {
+       "h": 0.7178,
+       "d": 0.194,
+       "a": 0.0881
+      },
+      "xg": [
+       2.12,
+       0.58
+      ],
+      "btts": 0.4807,
+      "over25": 0.5148,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7178,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6644,
+        0.2056,
+        0.13
+       ],
+       "best": [
+        1.41,
+        4.75,
+        8.1
+       ],
+       "avg": [
+        1.38,
+        4.46,
+        7.05
+       ],
+       "ev": [
+        0.0121,
+        -0.0785,
+        -0.2864
+       ]
+      },
+      "rank": 25,
+      "list": false,
+      "why": "below",
+      "reserve": false,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": false,
+     "pDraw": 0.194,
+     "multOnly": false,
+     "odds": 1.34,
+     "best": 1.36,
+     "books": 9,
+     "opp": 8.3,
+     "draw": 4.75,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.33,
+      "Bet365": 1.36,
+      "Betfair": 1.33,
+      "BetVictor": 1.33
+     },
+     "margin": 1.0755,
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7463,
+     "pTested": 0.7178,
+     "fair": 0.6939,
+     "edge": -0.0702,
+     "basis": "model",
+     "firstOdds": 1.4
+    },
+    {
+     "sport": "football",
+     "event": "RB Leipzig v 1. FSV Mainz 05",
+     "home": "RB Leipzig",
+     "away": "1. FSV Mainz 05",
+     "side": "h",
+     "pick": "RB Leipzig",
+     "code": "de.1",
+     "comp": "Bundesliga",
+     "country": "Germany",
+     "when": "2026-12-05T14:30:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7157,
+     "p": 0.7157,
+     "fx": {
+      "u21Side": false,
+      "league": "de.1",
+      "leagueName": "Bundesliga",
+      "short": "BUN",
+      "country": "Germany",
+      "iso": "deu",
+      "tier": 1,
+      "order": 8,
+      "round": "Matchday 12",
+      "cup": false,
+      "date": "2026-12-05",
+      "time": null,
+      "kickoff": null,
+      "home": {
+       "name": "RB Leipzig",
+       "att": 1.441,
+       "def": 0.881,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Bundesliga",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WWWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 20,
+        "D": 5,
+        "L": 9,
+        "GF": 66,
+        "GA": 47,
+        "GD": 19,
+        "Pts": 65,
+        "PPG": 1.912
+       },
+       "now": {
+        "P": 11,
+        "W": 7,
+        "D": 1,
+        "L": 3,
+        "GF": 34,
+        "GA": 16,
+        "GD": 18,
+        "Pts": 22,
+        "PPG": 2.0
+       }
+      },
+      "away": {
+       "name": "1. FSV Mainz 05",
+       "att": 0.989,
+       "def": 1.091,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Bundesliga",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 10,
+        "D": 10,
+        "L": 14,
+        "GF": 44,
+        "GA": 53,
+        "GD": -9,
+        "Pts": 40,
+        "PPG": 1.176
+       },
+       "now": {
+        "P": 11,
+        "W": 4,
+        "D": 1,
+        "L": 6,
+        "GF": 21,
+        "GA": 23,
+        "GD": -2,
+        "Pts": 13,
+        "PPG": 1.182
+       }
+      },
+      "p": {
+       "h": 0.7157,
+       "d": 0.1562,
+       "a": 0.1281
+      },
+      "xg": [
+       2.98,
+       1.23
+      ],
+      "btts": 0.593,
+      "over25": 0.6282,
+      "score": [
+       2,
+       1
+      ],
+      "confidence": 0.7157,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6197,
+        0.1962,
+        0.1842
+       ],
+       "best": [
+        1.55,
+        5.0,
+        5.5
+       ],
+       "avg": [
+        1.51,
+        4.77,
+        5.08
+       ],
+       "ev": [
+        0.1093,
+        -0.219,
+        -0.2954
+       ]
+      },
+      "rank": 26,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1562,
+     "multOnly": false,
+     "whenSrc": "API-Football",
+     "odds": 1.55,
+     "best": 1.57,
+     "books": 9,
+     "opp": 5.04,
+     "draw": 4.7,
+     "bestBook": "Betfair",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.55,
+      "Betfair": 1.57,
+      "BetVictor": 1.5
+     },
+     "margin": 1.0563,
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6452,
+     "pTested": 0.7157,
+     "fair": 0.6108,
+     "edge": -0.0533,
+     "context": {
+      "at": "2026-12-04T08:52:30Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Lukeba is out for Leipzig, Marc Guiu and Assan Ouédraogo are also sidelined, and Mainz have Potulski and Mwene injured with Sano doubtful; no confirmed line-ups were found.",
+      "numbers": "Leipzig are 4th on 22 points from 11 games (GF 34, GA 16). They have won all 5 home games 23-2 and are unbeaten in five, after a 2-2 draw at Freiburg and a 3-1 Champions League win over Lens. Mainz are 12th on 13 points (GF 21, GA 23), with 1 win from 6 at home but 3 wins from 5 away. They lost four straight before a 2-1 win over Union Berlin.",
+      "reads": 1,
+      "reason": "Leipzig are unbeaten at home this season and nine points clear of Mainz, but Castello Lukeba is out and Mainz won their last two visits to Leipzig, including the most recent one in January 2026 (Bundesliga.com, Rhein-Zeitung).",
+      "sources": [
+       {
+        "title": "RB Leipzig-Mainz 05 - Bundesliga 2026/2027 Statistical Preview (WhoScored)",
+        "url": "https://www.whoscored.com/matches/1995502/preview/germany-bundesliga-2026-2027-rb-leipzig-mainz-05"
+       },
+       {
+        "title": "RB Leipzig vs Mainz prediction, preview & betting tips (Football Whispers)",
+        "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
+       },
+       {
+        "title": "Mainz 05 will Trend in Leipzig fortsetzen - Sano fraglich (Rhein-Zeitung)",
+        "url": "https://www.rhein-zeitung.de/rheinland-pfalz/mainz-05-will-trend-in-leipzig-fortsetzen-sano-fraglich_arid-4175043.html"
+       },
+       {
+        "title": "Brauchen Wettkampfglück: Mainz 05 bei RB Leipzig nur Außenseiter (Sportschau)",
+        "url": "https://www.sportschau.de/regional/swr/swr-brauchen-wettkampfglueck-mainz-05-bei-rb-leipzig-nur-aussenseiter-100.html"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.54,
+     "lastOdds": 1.55,
+     "lastBest": 1.55,
+     "lastAt": "2026-12-05T14:24:53Z",
+     "lastPricedAt": "2026-12-05T14:23:45Z",
+     "lockPrice": {
+      "odds": 1.55,
+      "best": 1.55,
+      "book": "William Hill",
+      "at": "2026-12-05T14:24:53Z"
+     }
+    },
+    {
+     "sport": "football",
+     "event": "Racing Club de Lens v Le Havre",
+     "home": "Racing Club de Lens",
+     "away": "Le Havre",
+     "side": "h",
+     "pick": "Racing Club de Lens",
+     "code": "fr.1",
+     "comp": "Ligue 1",
+     "country": "France",
+     "when": "2026-12-05T19:45:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7421,
+     "p": 0.7421,
+     "fx": {
+      "u21Side": false,
+      "league": "fr.1",
+      "leagueName": "Ligue 1",
+      "short": "FR1",
+      "country": "France",
+      "iso": "fra",
+      "tier": 1,
+      "order": 12,
+      "round": "Matchday 13",
+      "cup": false,
+      "date": "2026-12-05",
+      "time": null,
+      "kickoff": null,
+      "home": {
+       "name": "Racing Club de Lens",
+       "att": 1.25,
+       "def": 0.919,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Ligue 1",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "WLLDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 22,
+        "D": 4,
+        "L": 8,
+        "GF": 66,
+        "GA": 35,
+        "GD": 31,
+        "Pts": 70,
+        "PPG": 2.059
+       },
+       "now": {
+        "P": 12,
+        "W": 5,
+        "D": 2,
+        "L": 5,
+        "GF": 23,
+        "GA": 18,
+        "GD": 5,
+        "Pts": 17,
+        "PPG": 1.417
+       }
+      },
+      "away": {
+       "name": "Le Havre",
+       "att": 0.706,
+       "def": 1.252,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Ligue 1",
+       "form": {
+        "pts": 0,
+        "max": 15,
+        "seq": "LLLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 7,
+        "D": 14,
+        "L": 13,
+        "GF": 32,
+        "GA": 44,
+        "GD": -12,
+        "Pts": 35,
+        "PPG": 1.029
+       },
+       "now": {
+        "P": 12,
+        "W": 0,
+        "D": 2,
+        "L": 10,
+        "GF": 11,
+        "GA": 28,
+        "GD": -17,
+        "Pts": 2,
+        "PPG": 0.167
+       }
+      },
+      "p": {
+       "h": 0.7421,
+       "d": 0.1656,
+       "a": 0.0922
+      },
+      "xg": [
+       2.53,
+       0.78
+      ],
+      "btts": 0.5237,
+      "over25": 0.5686,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7421,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7131,
+        0.172,
+        0.1149
+       ],
+       "best": [
+        1.34,
+        5.75,
+        9.6
+       ],
+       "avg": [
+        1.31,
+        5.43,
+        8.13
+       ],
+       "ev": [
+        -0.0056,
+        -0.0478,
+        -0.1149
+       ]
+      },
+      "rank": 21,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.31,
+       "best": 1.34,
+       "opp": 8.13,
+       "fair": 0.7131,
+       "model": 0.7421,
+       "rule": 2
+      }
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1656,
+     "multOnly": false,
+     "whenSrc": "API-Football",
+     "odds": 1.34,
+     "best": 1.33,
+     "books": 9,
+     "opp": 8.25,
+     "draw": 5.36,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.33,
+      "Bet365": 1.33,
+      "Betfair": 1.33,
+      "BetVictor": 1.3
+     },
+     "margin": 1.0558,
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7463,
+     "pTested": 0.718,
+     "fair": 0.7069,
+     "edge": -0.0528,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Lens are without Odsonne Edouard (groin, out until the turn of the year), Nawrocki (long-term injury) and possibly Ruben Aguilar (hamstring doubt); Le Havre reportedly have Koffi, Mwanga and Samatta suspended (The Stats Zone), and no confirmed line-ups were found.",
+      "numbers": "Lens are 9th with 17 points from 12 games (5W 2D 5L, 23 goals for, 18 against), and the sources disagree on their last five (W D L L W, V D D D V, W L L D W). Le Havre are 18th with 2 points from 12 (0W 2D 10L, 11 for, 28 against) and have lost their last five (Goal.com, Statz.ai, Besoccer); they have also changed manager, with Valérien Ismaël replacing the sacked Didier Digard.",
+      "reads": 1,
+      "reason": "Lens host a winless bottom-of-the-table Le Havre, but they play Bodø/Glimt in the Champions League on 9 Dec (FotMob fixtures), and their own league form is patchy (5W 2D 5L, 9th, per Goal.com), so rotation is a possible risk and nothing clearly lowers the 74%.",
+      "sources": [
+       {
+        "title": "Lens-Le Havre - Ligue 1 2026/2027 Statistical Preview (WhoScored)",
+        "url": "https://www.whoscored.com/matches/1984212/preview/france-ligue-1-2026-2027-lens-le-havre"
+       },
+       {
+        "title": "Lens vs Le Havre Preview: Team News & Prediction (The Stats Zone)",
+        "url": "https://www.thestatszone.com/lens-vs-le-havre-preview-team-news-prediction-243690"
+       },
+       {
+        "title": "Ligue 1 Table 2026/2027 (Goal)",
+        "url": "https://www.goal.com/en/competition/ligue-1/table/dm5ka0os1e3dxcp3vh05kmp33"
+       },
+       {
+        "title": "Ligue 1 Table & Standings 2026/2027 (Statz.ai)",
+        "url": "https://statz.ai/competitions/ligue-1/standings"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.36,
+     "lastOdds": 1.33,
+     "lastBest": 1.33,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:16:21Z",
+     "lockPrice": {
+      "odds": 1.33,
+      "best": 1.33,
+      "book": "Bet365",
+      "at": "2026-12-05T14:24:53Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-05T12:56:55Z",
+   "archivedAt": "2026-12-05T14:24:53Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 3,
+   "first": "2026-12-05T08:56:34Z",
+   "lockAt": "2026-12-05T13:30:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.88,
+   "p": 0.4011,
+   "implied": 0.3476,
+   "bestOdds": 2.9,
+   "legs": [
+    {
+     "sport": "rugby",
+     "event": "Stade Toulousain v Racing 92",
+     "home": "Stade Toulousain",
+     "away": "Racing 92",
+     "pick": "Stade Toulousain",
+     "comp": "Top 14",
+     "when": "2026-12-05T13:30Z",
+     "date": "2026-12-05",
+     "id": "604437",
+     "pModel": 0.8862,
+     "p": 0.8862,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604437",
+      "sport": "rugby",
+      "label": "Top 14",
+      "feed": "rugby/270559",
+      "when": "2026-12-05T13:30Z",
+      "home": "Stade Toulousain",
+      "away": "Racing 92",
+      "neutral": false,
+      "pHome": 0.8862,
+      "pick": "Stade Toulousain",
+      "confidence": 0.8862,
+      "tier": "Strong",
+      "eloH": 1713,
+      "eloA": 1506,
+      "gamesH": 115,
+      "gamesA": 107,
+      "hfa": 150,
+      "eloDiff": 356.6,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "22-35",
+        "opp": "Lyon",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "28-18",
+        "opp": "Clermont Auvergne",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "r": "L",
+        "score": "14-34",
+        "opp": "Pau",
+        "home": false,
+        "date": "2026-11-01"
+       },
+       {
+        "r": "W",
+        "score": "38-33",
+        "opp": "Perpignan",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "45-34",
+        "opp": "Bayonne",
+        "home": true,
+        "date": "2026-10-11"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "29-27",
+        "opp": "Pau",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "30-28",
+        "opp": "Castres Olympique",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "r": "L",
+        "score": "30-37",
+        "opp": "Clermont Auvergne",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "17-20",
+        "opp": "Montpellier Herault",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "15-29",
+        "opp": "Toulon",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 82,
+       "l": 31,
+       "d": 2
+      },
+      "recordA": {
+       "w": 22,
+       "l": 18,
+       "d": 2
+      },
+      "h2h": [
+       {
+        "date": "2026-06-19",
+        "home": "Stade Toulousain",
+        "away": "Racing 92",
+        "score": "71-17"
+       },
+       {
+        "date": "2026-06-06",
+        "home": "Racing 92",
+        "away": "Stade Toulousain",
+        "score": "31-20"
+       },
+       {
+        "date": "2025-11-29",
+        "home": "Stade Toulousain",
+        "away": "Racing 92",
+        "score": "48-24"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.19,
+     "best": 1.19,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 4.53,
+     "draw": null,
+     "margin": 1.0632,
+     "pricedAt": "2026-12-05T12:58:47Z",
+     "src": "Pinnacle (PinnWire)",
+     "ukChecked": true,
+     "implied": 0.8403,
+     "pTested": 0.8768,
+     "fair": 0.7903,
+     "edge": -0.0595,
+     "basis": "model",
+     "firstOdds": 1.17
+    },
+    {
+     "sport": "football",
+     "event": "Walsall v Crawley Town",
+     "home": "Walsall",
+     "away": "Crawley Town",
+     "side": "h",
+     "pick": "Walsall",
+     "code": "en.4",
+     "comp": "League Two",
+     "country": "England",
+     "when": "2026-12-05T15:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.6672,
+     "p": 0.6672,
+     "fx": {
+      "u21Side": false,
+      "league": "en.4",
+      "leagueName": "League Two",
+      "short": "LG2",
+      "country": "England",
+      "iso": "eng",
+      "tier": 4,
+      "order": 4,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "15:00",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": {
+       "name": "Walsall",
+       "att": 1.157,
+       "def": 0.737,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League Two",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "LWDWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 46,
+        "W": 21,
+        "D": 14,
+        "L": 11,
+        "GF": 75,
+        "GA": 54,
+        "GD": 21,
+        "Pts": 77,
+        "PPG": 1.674
+       },
+       "now": {
+        "P": 16,
+        "W": 6,
+        "D": 9,
+        "L": 1,
+        "GF": 26,
+        "GA": 14,
+        "GD": 12,
+        "Pts": 27,
+        "PPG": 1.688
+       }
+      },
+      "away": {
+       "name": "Crawley Town",
+       "att": 0.736,
+       "def": 1.16,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League Two",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "WWDDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 23,
+        "W": 3,
+        "D": 4,
+        "L": 16,
+        "GF": 18,
+        "GA": 37,
+        "GD": -19,
+        "Pts": 13,
+        "PPG": 0.565
+       },
+       "now": {
+        "P": 16,
+        "W": 3,
+        "D": 5,
+        "L": 8,
+        "GF": 15,
+        "GA": 25,
+        "GD": -10,
+        "Pts": 14,
+        "PPG": 0.875
+       }
+      },
+      "p": {
+       "h": 0.6672,
+       "d": 0.2247,
+       "a": 0.1081
+      },
+      "xg": [
+       1.88,
+       0.59
+      ],
+      "btts": 0.4762,
+      "over25": 0.4911,
+      "score": [
+       1,
+       0
+      ],
+      "confidence": 0.6672,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.596,
+        0.2189,
+        0.1851
+       ],
+       "best": [
+        1.58,
+        4.35,
+        5.25
+       ],
+       "avg": [
+        1.55,
+        4.22,
+        4.99
+       ],
+       "ev": [
+        0.0542,
+        -0.0226,
+        -0.4325
+       ]
+      },
+      "rank": 45,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2247,
+     "multOnly": false,
+     "odds": 1.54,
+     "best": 1.55,
+     "books": 9,
+     "opp": 5.03,
+     "draw": 4.19,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.55,
+      "Bet365": 1.55,
+      "Betfair": 1.55,
+      "BetVictor": 1.53
+     },
+     "margin": 1.0848,
+     "pricedAt": "2026-12-05T11:07:13Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6494,
+     "pTested": 0.6672,
+     "fair": 0.5986,
+     "edge": -0.0782,
+     "context": {
+      "at": "2026-12-04T10:42:22Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Walsall's Declan Skura is 'in the balance' for Saturday and Grant admits 'a few' fresh knocks after Newport, while Crawley lost Lewis Richards to injury on Tuesday and Johnny Russell returns from suspension.",
+      "numbers": "Walsall are 5th after 16 games with 27 points (W6 D9 L1) and a goal tally of 26 for, 14 against. Crawley are 24th (bottom) with 14 points (W3 D5 L8) and 15 for, 25 against. In all competitions, Walsall scored 7 and conceded 7 in their last 5, and Crawley scored 3 and conceded 6. Walsall drew 2-2 at Newport after trailing 2-0 and beat Northampton 3-0 before that, and Crawley lost 3-0 at home to Por",
+      "reads": 1,
+      "reason": "Walsall's defender Declan Skura is a doubt and head coach Lee Grant has hinted at further enforced changes (Express & Star), but Walsall are fifth with only one league loss against a bottom-placed Crawley, so the 67% isn't clearly lowered.",
+      "sources": [
+       {
+        "title": "'In the balance' - Lee Grant explains Walsall defender Declan Skura's absence (Express & Star)",
+        "url": "https://www.expressandstar.com/sport/football/walsall-fc/in-the-balance-lee-grant-explains-walsall-defender-declan-skuras-absence-9386828"
+       },
+       {
+        "title": "'Next 24 hours' - Walsall issue Declan Skura update amid fresh injury concerns (Express & Star)",
+        "url": "https://www.expressandstar.com/sport/football/walsall-fc/next-24-hours-walsall-issue-declan-skura-update-amid-fresh-injury-concerns-9435987"
+       },
+       {
+        "title": "Walsall-Crawley - League Two 2026/2027 Statistical Preview (WhoScored)",
+        "url": "https://creativezone.whoscored.com/matches/1990175/preview/england-league-two-2026-2027-walsall-crawley"
+       },
+       {
+        "title": "Walsall vs Crawley predictions and betting tips (Squawka)",
+        "url": "https://www.squawka.com/en/news/previews/walsall-vs-crawley-predictions-betting-tips-05-12-26/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.55,
+     "lastOdds": 1.54,
+     "lastBest": 1.55,
+     "lastAt": "2026-12-05T14:24:53Z",
+     "lastPricedAt": "2026-12-05T14:23:45Z",
+     "lockPrice": {
+      "odds": 1.54,
+      "best": 1.55,
+      "book": "William Hill",
+      "at": "2026-12-05T14:24:53Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Portland Trail Blazers v Memphis Grizzlies",
+     "home": "Portland Trail Blazers",
+     "away": "Memphis Grizzlies",
+     "pick": "Portland Trail Blazers",
+     "comp": "NBA",
+     "when": "2026-12-06T03:00Z",
+     "date": "2026-12-06",
+     "id": "401909453",
+     "pModel": 0.6783,
+     "p": 0.6783,
+     "hit": 0.769,
+     "n": 658,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401909453",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-06T03:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "neutral": false,
+      "pHome": 0.6783,
+      "pick": "Portland Trail Blazers",
+      "confidence": 0.6783,
+      "tier": "Firm",
+      "eloH": 1614,
+      "eloA": 1520,
+      "gamesH": 274,
+      "gamesA": 275,
+      "hfa": 25,
+      "eloDiff": 119.3,
+      "line": {
+       "spread": -3.5,
+       "total": 223.5,
+       "mlH": -174.0,
+       "mlA": 146.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6776,
+       "n": 183,
+       "cumHit": 0.769,
+       "cumN": 658
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "118-109",
+        "opp": "Utah Jazz",
+        "home": true,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "104-113",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "112-109",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "116-94",
+        "opp": "Golden State Warriors",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "116-111",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "89-97",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "97-103",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "95-103",
+        "opp": "Los Angeles Lakers",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "114-109",
+        "opp": "Minnesota Timberwolves",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "115-97",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-11-26"
+       }
+      ],
+      "recordH": {
+       "w": 15,
+       "l": 7,
+       "d": 0
+      },
+      "recordA": {
+       "w": 15,
+       "l": 8,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-10-30",
+        "home": "Portland Trail Blazers",
+        "away": "Memphis Grizzlies",
+        "score": "103-124"
+       },
+       {
+        "date": "2026-03-05",
+        "home": "Memphis Grizzlies",
+        "away": "Portland Trail Blazers",
+        "score": "114-122"
+       },
+       {
+        "date": "2026-02-08",
+        "home": "Portland Trail Blazers",
+        "away": "Memphis Grizzlies",
+        "score": "122-115"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.57,
+     "margin": 1.0434,
+     "opp": 2.46,
+     "src": "ESPN, DraftKings moneyline",
+     "pricedAt": "2026-12-05T12:58:57Z",
+     "implied": 0.6369,
+     "pTested": 0.6776,
+     "fair": 0.6104,
+     "edge": -0.0417,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Portland may be without Lillard, Robert Williams III (illness), Yang Hansen, Vit Krejci and Shaedon Sharpe. Memphis is without its rookie star, Cameron Boozer, and Gregory Jackson II is out with a foot injury. This is an NBA Cup game, and Portland has less rest (1 day against Memphis's 2).",
+      "numbers": "Portland is 15-7 and Memphis 15-8, and Memphis has lost three straight. Portland is 5th in the West, averaging 113.2 points for and 107.2 against, with a last five of W W W L W and a 7-3 home record. Memphis averages 116.3 points and allows 109.3. Portland is a 4.5-point home favourite, with moneyline -205. Kalshi traders give Portland 63%.",
+      "reads": 1,
+      "reason": "Sports Mole lists Damian Lillard (calf, second on the team in scoring) as out, while Rip City Radio lists him as day-to-day. Memphis is 10-3 on the road despite a three-game losing streak, and the market price already matches the model, so this is a note of caution and not a reason to go against the",
+      "sources": [
+       {
+        "title": "Grizzlies vs. Trail Blazers Predictions, Odds & Stats – Rip City Radio",
+        "url": "https://ripcityradio.iheart.com/content/2026-12-04-grizzlies-vs-trail-blazers-predictions-odds-stats-dec-5/"
+       },
+       {
+        "title": "Preview: Memphis Grizzlies vs. Portland Trail Blazers – Sports Mole",
+        "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/memphis-grizzlies-vs-portland-trail-blazers-player-props-injury-report-and-prediction--nba-cup_610529.html"
+       },
+       {
+        "title": "Grizzlies vs Trail Blazers Prediction, Pick & Odds – Bang the Book",
+        "url": "https://bangthebook.com/memphis-grizzlies-vs-portland-trail-blazers-prediction-2026-12-05/"
+       },
+       {
+        "title": "Grizzlies vs. Trail Blazers Odds & Prediction – Kalshi",
+        "url": "https://kalshi.com/markets/kxnbagame/grizzlies-vs-trail-blazers/kxnbagame-26dec05mempor"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.62,
+     "lastOdds": 1.59,
+     "lastBest": 1.59,
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:57:51Z",
+     "lockPrice": {
+      "odds": 1.57,
+      "best": 1.57,
+      "book": null,
+      "at": "2026-12-05T14:24:53Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-05T12:56:55Z",
+   "archivedAt": "2026-12-05T14:24:53Z"
+  },
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.71,
+   "p": 0.51,
+   "pFair": 0.2363,
+   "implied": 0.3695,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Selangor v DPMM FC Brunei",
+     "home": "Selangor",
+     "away": "DPMM FC Brunei",
+     "side": "h",
+     "pick": "Selangor",
+     "code": "af.278",
+     "comp": "Super League",
+     "country": "Malaysia",
+     "when": "2026-12-05T13:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7824,
+     "p": 0.7824,
+     "fx": {
+      "u21Side": false,
+      "league": "af.278",
+      "leagueName": "Super League",
+      "short": "SUP",
+      "country": "Malaysia",
+      "iso": "mys",
+      "tier": 2,
+      "order": 531,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "13:00",
+      "kickoff": "2026-12-05T13:00:00Z",
+      "home": {
+       "name": "Selangor",
+       "att": 1.439,
+       "def": 0.63,
+       "played": 7,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 16,
+        "D": 4,
+        "L": 4,
+        "GF": 59,
+        "GA": 20,
+        "GD": 39,
+        "Pts": 52,
+        "PPG": 2.167
+       },
+       "now": {
+        "P": 7,
+        "W": 7,
+        "D": 0,
+        "L": 0,
+        "GF": 21,
+        "GA": 6,
+        "GD": 15,
+        "Pts": 21,
+        "PPG": 3.0
+       }
+      },
+      "away": {
+       "name": "DPMM FC Brunei",
+       "att": 0.966,
+       "def": 1.026,
+       "played": 8,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 6,
+        "D": 5,
+        "L": 13,
+        "GF": 30,
+        "GA": 57,
+        "GD": -27,
+        "Pts": 23,
+        "PPG": 0.958
+       },
+       "now": {
+        "P": 8,
+        "W": 6,
+        "D": 0,
+        "L": 2,
+        "GF": 16,
+        "GA": 9,
+        "GD": 7,
+        "Pts": 18,
+        "PPG": 2.25
+       }
+      },
+      "p": {
+       "h": 0.7824,
+       "d": 0.1358,
+       "a": 0.0818
+      },
+      "xg": [
+       2.99,
+       0.91
+      ],
+      "btts": 0.5512,
+      "over25": 0.6105,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7824,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6268,
+        0.2074,
+        0.1658
+       ],
+       "best": [
+        1.44,
+        4.5,
+        5.5
+       ],
+       "avg": [
+        1.42,
+        4.28,
+        5.36
+       ],
+       "ev": [
+        0.1267,
+        -0.3889,
+        -0.5501
+       ],
+       "src": "API-Football",
+       "books": 6
+      },
+      "rank": 11,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1358,
+     "multOnly": false,
+     "odds": 1.42,
+     "best": 1.44,
+     "books": 6,
+     "opp": 5.36,
+     "draw": 4.28,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.44,
+      "Betfair": 1.4,
+      "BetVictor": 1.36
+     },
+     "margin": 1.1258,
+     "pricedAt": "2026-12-05T03:40:43Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.7042,
+     "pTested": 0.7824,
+     "fair": 0.6255,
+     "edge": -0.1118,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.42
+    },
+    {
+     "sport": "rugby",
+     "event": "Gloucester Rugby v Newcastle Falcons",
+     "home": "Gloucester Rugby",
+     "away": "Newcastle Falcons",
+     "pick": "Gloucester Rugby",
+     "comp": "Premiership",
+     "when": "2026-12-05T15:00Z",
+     "date": "2026-12-05",
+     "id": "604640",
+     "pModel": 0.9396,
+     "p": 0.9396,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604640",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-05T15:00Z",
+      "home": "Gloucester Rugby",
+      "away": "Newcastle Falcons",
+      "neutral": false,
+      "pHome": 0.9396,
+      "pick": "Gloucester Rugby",
+      "confidence": 0.9396,
+      "tier": "Strong",
+      "eloH": 1531,
+      "eloA": 1204,
+      "gamesH": 76,
+      "gamesA": 72,
+      "hfa": 150,
+      "eloDiff": 476.7,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "14-28",
+        "opp": "Northampton Saints",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "23-5",
+        "opp": "Bath Rugby",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "31-38",
+        "opp": "Leicester Tigers",
+        "home": false,
+        "date": "2026-10-09"
+       },
+       {
+        "r": "W",
+        "score": "48-0",
+        "opp": "Harlequins",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "W",
+        "score": "45-24",
+        "opp": "Exeter Chiefs",
+        "home": false,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "31-39",
+        "opp": "Saracens",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "17-3",
+        "opp": "Sale Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "28-34",
+        "opp": "Exeter Chiefs",
+        "home": false,
+        "date": "2026-10-11"
+       },
+       {
+        "r": "L",
+        "score": "19-24",
+        "opp": "Leicester Tigers",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "L",
+        "score": "26-59",
+        "opp": "Northampton Saints",
+        "home": false,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 3,
+       "l": 2,
+       "d": 0
+      },
+      "recordA": {
+       "w": 1,
+       "l": 4,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-06-06",
+        "home": "Gloucester Rugby",
+        "away": "Newcastle Falcons",
+        "score": "54-21"
+       },
+       {
+        "date": "2026-01-02",
+        "home": "Newcastle Falcons",
+        "away": "Gloucester Rugby",
+        "score": "25-19"
+       },
+       {
+        "date": "2025-05-16",
+        "home": "Newcastle Falcons",
+        "away": "Gloucester Rugby",
+        "score": "12-26"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.1,
+     "best": 1.1,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 6.25,
+     "draw": null,
+     "margin": 1.065,
+     "pricedAt": "2026-12-05T04:54:44Z",
+     "src": "Pinnacle (PinnWire)",
+     "ukChecked": true,
+     "implied": 0.9091,
+     "pTested": 0.8768,
+     "fair": 0.8536,
+     "edge": -0.061,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.1,
+     "lastOdds": 1.09,
+     "lastBest": 1.09,
+     "lastAt": "2026-12-05T14:24:53Z",
+     "lastPricedAt": "2026-12-05T14:25:01Z"
+    },
+    {
+     "sport": "football",
+     "event": "Voorwaarts v FC Inter Wanica",
+     "home": "Voorwaarts",
+     "away": "FC Inter Wanica",
+     "side": "h",
+     "pick": "Voorwaarts",
+     "code": "af.568",
+     "comp": "Eerste Divisie",
+     "country": "Suriname",
+     "when": "2026-12-05T19:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.9087,
+     "p": 0.9087,
+     "fx": {
+      "u21Side": false,
+      "league": "af.568",
+      "leagueName": "Eerste Divisie",
+      "short": "EER",
+      "country": "Suriname",
+      "iso": "sur",
+      "tier": 2,
+      "order": 589,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "19:00",
+      "kickoff": "2026-12-05T19:00:00Z",
+      "home": {
+       "name": "Voorwaarts",
+       "att": 1.077,
+       "def": 0.829,
+       "played": 8,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Eerste Divisie",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "DDWDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 26,
+        "W": 13,
+        "D": 7,
+        "L": 6,
+        "GF": 52,
+        "GA": 31,
+        "GD": 21,
+        "Pts": 46,
+        "PPG": 1.769
+       },
+       "now": {
+        "P": 8,
+        "W": 2,
+        "D": 4,
+        "L": 2,
+        "GF": 12,
+        "GA": 10,
+        "GD": 2,
+        "Pts": 10,
+        "PPG": 1.25
+       }
+      },
+      "away": {
+       "name": "FC Inter Wanica",
+       "att": 0.542,
+       "def": 1.856,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Eerste Divisie",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 24,
+        "W": 2,
+        "D": 2,
+        "L": 20,
+        "GF": 11,
+        "GA": 75,
+        "GD": -64,
+        "Pts": 8,
+        "PPG": 0.333
+       },
+       "now": {
+        "P": 9,
+        "W": 2,
+        "D": 0,
+        "L": 7,
+        "GF": 6,
+        "GA": 32,
+        "GD": -26,
+        "Pts": 6,
+        "PPG": 0.667
+       }
+      },
+      "p": {
+       "h": 0.9087,
+       "d": 0.0668,
+       "a": 0.0245
+      },
+      "xg": [
+       3.73,
+       0.61
+      ],
+      "btts": 0.5015,
+      "over25": 0.6348,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.9087,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.8159,
+        0.1224,
+        0.0617
+       ],
+       "best": [
+        1.17,
+        7.0,
+        11.0
+       ],
+       "avg": [
+        1.11,
+        7.4,
+        14.67
+       ],
+       "ev": [
+        0.0632,
+        -0.5324,
+        -0.7305
+       ],
+       "src": "API-Football",
+       "books": 3
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8997,
+       "n": 628,
+       "cumHit": 0.8997,
+       "cumN": 628,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8997,
+     "n": 628,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.0668,
+     "multOnly": false,
+     "odds": 1.11,
+     "best": 1.17,
+     "books": 3,
+     "opp": 14.67,
+     "draw": 7.4,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.17
+     },
+     "margin": 1.1042,
+     "pricedAt": "2026-12-05T03:40:43Z",
+     "src": "API-Football, average of 3 bookmakers",
+     "implied": 0.9009,
+     "pTested": 0.8997,
+     "fair": 0.8159,
+     "edge": -0.0944,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.11,
+     "lastOdds": 1.12,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T16:50:49Z",
+     "lastPricedAt": "2026-12-05T16:07:16Z"
+    },
+    {
+     "sport": "rugby",
+     "event": "Glasgow Warriors v Benetton Treviso",
+     "home": "Glasgow Warriors",
+     "away": "Benetton Treviso",
+     "pick": "Glasgow Warriors",
+     "comp": "URC",
+     "when": "2026-12-05T19:45Z",
+     "date": "2026-12-05",
+     "id": "604078",
+     "pModel": 0.9147,
+     "p": 0.9147,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604078",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T19:45Z",
+      "home": "Glasgow Warriors",
+      "away": "Benetton Treviso",
+      "neutral": false,
+      "pHome": 0.9147,
+      "pick": "Glasgow Warriors",
+      "confidence": 0.9147,
+      "tier": "Strong",
+      "eloH": 1710,
+      "eloA": 1448,
+      "gamesH": 83,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 412.2,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "29-20",
+        "opp": "Lions",
+        "home": true,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "24-20",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "36-19",
+        "opp": "Connacht",
+        "home": true,
+        "date": "2026-10-09"
+       },
+       {
+        "r": "D",
+        "score": "33-33",
+        "opp": "Ulster",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "W",
+        "score": "26-20",
+        "opp": "Munster",
+        "home": false,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "31-12",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "20-24",
+        "opp": "Glasgow Warriors",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "26-27",
+        "opp": "Scarlets",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "L",
+        "score": "19-22",
+        "opp": "Connacht",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "D",
+        "score": "19-19",
+        "opp": "Dragons",
+        "home": true,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 0,
+       "d": 1
+      },
+      "recordA": {
+       "w": 1,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-10-24",
+        "home": "Benetton Treviso",
+        "away": "Glasgow Warriors",
+        "score": "20-24"
+       },
+       {
+        "date": "2026-03-27",
+        "home": "Glasgow Warriors",
+        "away": "Benetton Treviso",
+        "score": "31-10"
+       },
+       {
+        "date": "2025-10-04",
+        "home": "Benetton Treviso",
+        "away": "Glasgow Warriors",
+        "score": "16-14"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.21,
+     "best": 1.22,
+     "bestBook": "Betfair",
+     "books": 4,
+     "margin": 1.0798,
+     "opp": 4.5,
+     "bookOdds": {
+      "Bet365": 1.18,
+      "Betfair": 1.22
+     },
+     "pricedAt": "2026-12-05T00:54:53Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8264,
+     "pTested": 0.8768,
+     "fair": 0.7653,
+     "edge": -0.074,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Glasgow are missing Gregor Brown, Alex Craig, Scott Cummings, Alex Samuel, Jamie Ritchie, Matt Fagerson and Sione Tuipulotu through injury or rest and are fielding a youthful side with Ally Miller at lock and Callum Reidy starting at scrum-half, while Benetton are also without several Italian intern",
+      "numbers": "Glasgow top the 2026/27 URC with 23 points from 5 games (W4 D1 L0, PF 148, PA 112). Benetton are 10th with 11 points (W1 D1 L3, PF 115, PA 104). Glasgow beat Benetton 24-20 away on 24 Oct and 31-10 at home in March 2026. Recent results found: Glasgow 36-19 Connacht, 24-20 at Benetton and 29-20 v Lions, and Benetton lost 27-26 at Scarlets, lost 20-24 to Glasgow and beat Edinburgh 31-12. I did not f",
+      "reads": 1,
+      "reason": "Glasgow are badly depleted, with the Scotsman reporting they could be without as many as 17 frontline players, a makeshift second row and a first-time starting scrum-half, so 91% looks too high against a Benetton side that led them 17-0 in October before losing 24-20 (https://www.scotsman.com/sport/",
+      "sources": [
+       {
+        "title": "Glasgow Warriors forced to be inventive with team as injuries pile out (Scotsman)",
+        "url": "https://www.scotsman.com/sport/rugby-union/glasgow-warriors-forced-to-be-inventive-with-team-as-injuries-pile-out-9386315"
+       },
+       {
+        "title": "Aberdeen-born, Aussie-raised scrum-half makes first Glasgow Warriors start (Scotsman)",
+        "url": "https://www.scotsman.com/sport/rugby-union/aberdeen-born-aussie-raised-scrum-half-makes-first-glasgow-warriors-start-9435600"
+       },
+       {
+        "title": "Scotland stars return as Glasgow Warriors host Benetton (Scotland Rugby News)",
+        "url": "https://www.scotlandrugbynews.com/glasgow-warriors/news/26786302.scotland-stars-return-glasgow-warriors-host-benetton/"
+       },
+       {
+        "title": "URC League Table 2026/27",
+        "url": "https://stats.unitedrugby.com/match-centre/table/"
+       }
+      ],
+      "verdict": "against"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.21,
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
+    },
+    {
+     "sport": "football",
+     "event": "Managua v UNAN Managua",
+     "home": "Managua",
+     "away": "UNAN Managua",
+     "side": "h",
+     "pick": "Managua",
+     "code": "af.396",
+     "comp": "Primera Division",
+     "country": "Nicaragua",
+     "when": "2026-12-06T00:00:00Z",
+     "date": "2026-12-06",
+     "pModel": 0.8346,
+     "p": 0.8346,
+     "fx": {
+      "u21Side": false,
+      "league": "af.396",
+      "leagueName": "Primera Division",
+      "short": "PRI",
+      "country": "Nicaragua",
+      "iso": "nic",
+      "tier": 2,
+      "order": 538,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-06",
+      "time": "00:00",
+      "kickoff": "2026-12-06T00:00:00Z",
+      "home": {
+       "name": "Managua",
+       "att": 1.584,
+       "def": 0.693,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primera Division",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "WWWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 41,
+        "W": 20,
+        "D": 9,
+        "L": 12,
+        "GF": 59,
+        "GA": 39,
+        "GD": 20,
+        "Pts": 69,
+        "PPG": 1.683
+       },
+       "now": {
+        "P": 19,
+        "W": 15,
+        "D": 2,
+        "L": 2,
+        "GF": 55,
+        "GA": 18,
+        "GD": 37,
+        "Pts": 47,
+        "PPG": 2.474
+       }
+      },
+      "away": {
+       "name": "UNAN Managua",
+       "att": 0.808,
+       "def": 1.099,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primera Division",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "LWLWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 38,
+        "W": 9,
+        "D": 7,
+        "L": 22,
+        "GF": 44,
+        "GA": 76,
+        "GD": -32,
+        "Pts": 34,
+        "PPG": 0.895
+       },
+       "now": {
+        "P": 20,
+        "W": 9,
+        "D": 4,
+        "L": 7,
+        "GF": 23,
+        "GA": 31,
+        "GD": -8,
+        "Pts": 31,
+        "PPG": 1.55
+       }
+      },
+      "p": {
+       "h": 0.8346,
+       "d": 0.113,
+       "a": 0.0524
+      },
+      "xg": [
+       3.09,
+       0.71
+      ],
+      "btts": 0.5179,
+      "over25": 0.604,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.8346,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7066,
+        0.1775,
+        0.1159
+       ],
+       "best": [
+        1.33,
+        5.0,
+        8.0
+       ],
+       "avg": [
+        1.29,
+        5.15,
+        7.89
+       ],
+       "ev": [
+        0.11,
+        -0.435,
+        -0.5808
+       ],
+       "src": "API-Football",
+       "books": 5
+      },
+      "rank": 6,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null,
+      "tie": {
+       "leg": 2,
+       "other": "2026-12-03",
+       "first": "UNAN Managua 1-5 Managua"
+      }
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.113,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.33,
+     "books": 5,
+     "opp": 7.89,
+     "draw": 5.15,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.33,
+      "BetVictor": 1.29
+     },
+     "margin": 1.0936,
+     "pricedAt": "2026-12-05T03:40:55Z",
+     "src": "API-Football, average of 5 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.8075,
+     "fair": 0.7089,
+     "edge": -0.0855,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.29,
+     "lastOdds": 1.22,
+     "lastBest": 1.27,
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
+    }
+   ],
+   "tested": 0.3915,
+   "short": false,
+   "tiers": [
+    "list"
+   ],
+   "bestOdds": 3.01,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-05T04:53:54Z",
+   "checked": "2026-12-05T04:53:54Z",
+   "lockAt": "2026-12-05T13:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-05T14:24:53Z"
+  },
+  {
+   "name": "List 2x",
+   "risk": "On trial: the list's picks, 1.15+",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.22,
+   "p": 0.5973,
+   "pFair": 0.3393,
+   "implied": 0.4511,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 2,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Selangor v DPMM FC Brunei",
+     "home": "Selangor",
+     "away": "DPMM FC Brunei",
+     "side": "h",
+     "pick": "Selangor",
+     "code": "af.278",
+     "comp": "Super League",
+     "country": "Malaysia",
+     "when": "2026-12-05T13:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7824,
+     "p": 0.7824,
+     "fx": {
+      "u21Side": false,
+      "league": "af.278",
+      "leagueName": "Super League",
+      "short": "SUP",
+      "country": "Malaysia",
+      "iso": "mys",
+      "tier": 2,
+      "order": 531,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "13:00",
+      "kickoff": "2026-12-05T13:00:00Z",
+      "home": {
+       "name": "Selangor",
+       "att": 1.439,
+       "def": 0.63,
+       "played": 7,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 16,
+        "D": 4,
+        "L": 4,
+        "GF": 59,
+        "GA": 20,
+        "GD": 39,
+        "Pts": 52,
+        "PPG": 2.167
+       },
+       "now": {
+        "P": 7,
+        "W": 7,
+        "D": 0,
+        "L": 0,
+        "GF": 21,
+        "GA": 6,
+        "GD": 15,
+        "Pts": 21,
+        "PPG": 3.0
+       }
+      },
+      "away": {
+       "name": "DPMM FC Brunei",
+       "att": 0.966,
+       "def": 1.026,
+       "played": 8,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 6,
+        "D": 5,
+        "L": 13,
+        "GF": 30,
+        "GA": 57,
+        "GD": -27,
+        "Pts": 23,
+        "PPG": 0.958
+       },
+       "now": {
+        "P": 8,
+        "W": 6,
+        "D": 0,
+        "L": 2,
+        "GF": 16,
+        "GA": 9,
+        "GD": 7,
+        "Pts": 18,
+        "PPG": 2.25
+       }
+      },
+      "p": {
+       "h": 0.7824,
+       "d": 0.1358,
+       "a": 0.0818
+      },
+      "xg": [
+       2.99,
+       0.91
+      ],
+      "btts": 0.5512,
+      "over25": 0.6105,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7824,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6268,
+        0.2074,
+        0.1658
+       ],
+       "best": [
+        1.44,
+        4.5,
+        5.5
+       ],
+       "avg": [
+        1.42,
+        4.28,
+        5.36
+       ],
+       "ev": [
+        0.1267,
+        -0.3889,
+        -0.5501
+       ],
+       "src": "API-Football",
+       "books": 6
+      },
+      "rank": 11,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1358,
+     "multOnly": false,
+     "odds": 1.42,
+     "best": 1.44,
+     "books": 6,
+     "opp": 5.36,
+     "draw": 4.28,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.44,
+      "Betfair": 1.4,
+      "BetVictor": 1.36
+     },
+     "margin": 1.1258,
+     "pricedAt": "2026-12-05T03:40:43Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.7042,
+     "pTested": 0.7824,
+     "fair": 0.6255,
+     "edge": -0.1118,
+     "basis": "model",
+     "firstOdds": 1.42
+    },
+    {
+     "sport": "rugby",
+     "event": "Glasgow Warriors v Benetton Treviso",
+     "home": "Glasgow Warriors",
+     "away": "Benetton Treviso",
+     "pick": "Glasgow Warriors",
+     "comp": "URC",
+     "when": "2026-12-05T19:45Z",
+     "date": "2026-12-05",
+     "id": "604078",
+     "pModel": 0.9147,
+     "p": 0.9147,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604078",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T19:45Z",
+      "home": "Glasgow Warriors",
+      "away": "Benetton Treviso",
+      "neutral": false,
+      "pHome": 0.9147,
+      "pick": "Glasgow Warriors",
+      "confidence": 0.9147,
+      "tier": "Strong",
+      "eloH": 1710,
+      "eloA": 1448,
+      "gamesH": 83,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 412.2,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "29-20",
+        "opp": "Lions",
+        "home": true,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "24-20",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "36-19",
+        "opp": "Connacht",
+        "home": true,
+        "date": "2026-10-09"
+       },
+       {
+        "r": "D",
+        "score": "33-33",
+        "opp": "Ulster",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "W",
+        "score": "26-20",
+        "opp": "Munster",
+        "home": false,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "31-12",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "20-24",
+        "opp": "Glasgow Warriors",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "26-27",
+        "opp": "Scarlets",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "L",
+        "score": "19-22",
+        "opp": "Connacht",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "D",
+        "score": "19-19",
+        "opp": "Dragons",
+        "home": true,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 0,
+       "d": 1
+      },
+      "recordA": {
+       "w": 1,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-10-24",
+        "home": "Benetton Treviso",
+        "away": "Glasgow Warriors",
+        "score": "20-24"
+       },
+       {
+        "date": "2026-03-27",
+        "home": "Glasgow Warriors",
+        "away": "Benetton Treviso",
+        "score": "31-10"
+       },
+       {
+        "date": "2025-10-04",
+        "home": "Benetton Treviso",
+        "away": "Glasgow Warriors",
+        "score": "16-14"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.21,
+     "best": 1.22,
+     "bestBook": "Betfair",
+     "books": 4,
+     "margin": 1.0798,
+     "opp": 4.5,
+     "bookOdds": {
+      "Bet365": 1.18,
+      "Betfair": 1.22
+     },
+     "pricedAt": "2026-12-05T00:54:53Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8264,
+     "pTested": 0.8768,
+     "fair": 0.7653,
+     "edge": -0.074,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Glasgow are missing Gregor Brown, Alex Craig, Scott Cummings, Alex Samuel, Jamie Ritchie, Matt Fagerson and Sione Tuipulotu through injury or rest and are fielding a youthful side with Ally Miller at lock and Callum Reidy starting at scrum-half, while Benetton are also without several Italian intern",
+      "numbers": "Glasgow top the 2026/27 URC with 23 points from 5 games (W4 D1 L0, PF 148, PA 112). Benetton are 10th with 11 points (W1 D1 L3, PF 115, PA 104). Glasgow beat Benetton 24-20 away on 24 Oct and 31-10 at home in March 2026. Recent results found: Glasgow 36-19 Connacht, 24-20 at Benetton and 29-20 v Lions, and Benetton lost 27-26 at Scarlets, lost 20-24 to Glasgow and beat Edinburgh 31-12. I did not f",
+      "reads": 1,
+      "reason": "Glasgow are badly depleted, with the Scotsman reporting they could be without as many as 17 frontline players, a makeshift second row and a first-time starting scrum-half, so 91% looks too high against a Benetton side that led them 17-0 in October before losing 24-20 (https://www.scotsman.com/sport/",
+      "sources": [
+       {
+        "title": "Glasgow Warriors forced to be inventive with team as injuries pile out (Scotsman)",
+        "url": "https://www.scotsman.com/sport/rugby-union/glasgow-warriors-forced-to-be-inventive-with-team-as-injuries-pile-out-9386315"
+       },
+       {
+        "title": "Aberdeen-born, Aussie-raised scrum-half makes first Glasgow Warriors start (Scotsman)",
+        "url": "https://www.scotsman.com/sport/rugby-union/aberdeen-born-aussie-raised-scrum-half-makes-first-glasgow-warriors-start-9435600"
+       },
+       {
+        "title": "Scotland stars return as Glasgow Warriors host Benetton (Scotland Rugby News)",
+        "url": "https://www.scotlandrugbynews.com/glasgow-warriors/news/26786302.scotland-stars-return-glasgow-warriors-host-benetton/"
+       },
+       {
+        "title": "URC League Table 2026/27",
+        "url": "https://stats.unitedrugby.com/match-centre/table/"
+       }
+      ],
+      "verdict": "against"
+     },
+     "basis": "model",
+     "firstOdds": 1.21,
+     "lastOdds": 1.18,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:50Z"
+    },
+    {
+     "sport": "football",
+     "event": "Managua v UNAN Managua",
+     "home": "Managua",
+     "away": "UNAN Managua",
+     "side": "h",
+     "pick": "Managua",
+     "code": "af.396",
+     "comp": "Primera Division",
+     "country": "Nicaragua",
+     "when": "2026-12-06T00:00:00Z",
+     "date": "2026-12-06",
+     "pModel": 0.8346,
+     "p": 0.8346,
+     "fx": {
+      "u21Side": false,
+      "league": "af.396",
+      "leagueName": "Primera Division",
+      "short": "PRI",
+      "country": "Nicaragua",
+      "iso": "nic",
+      "tier": 2,
+      "order": 538,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-06",
+      "time": "00:00",
+      "kickoff": "2026-12-06T00:00:00Z",
+      "home": {
+       "name": "Managua",
+       "att": 1.584,
+       "def": 0.693,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primera Division",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "WWWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 41,
+        "W": 20,
+        "D": 9,
+        "L": 12,
+        "GF": 59,
+        "GA": 39,
+        "GD": 20,
+        "Pts": 69,
+        "PPG": 1.683
+       },
+       "now": {
+        "P": 19,
+        "W": 15,
+        "D": 2,
+        "L": 2,
+        "GF": 55,
+        "GA": 18,
+        "GD": 37,
+        "Pts": 47,
+        "PPG": 2.474
+       }
+      },
+      "away": {
+       "name": "UNAN Managua",
+       "att": 0.808,
+       "def": 1.099,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primera Division",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "LWLWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 38,
+        "W": 9,
+        "D": 7,
+        "L": 22,
+        "GF": 44,
+        "GA": 76,
+        "GD": -32,
+        "Pts": 34,
+        "PPG": 0.895
+       },
+       "now": {
+        "P": 20,
+        "W": 9,
+        "D": 4,
+        "L": 7,
+        "GF": 23,
+        "GA": 31,
+        "GD": -8,
+        "Pts": 31,
+        "PPG": 1.55
+       }
+      },
+      "p": {
+       "h": 0.8346,
+       "d": 0.113,
+       "a": 0.0524
+      },
+      "xg": [
+       3.09,
+       0.71
+      ],
+      "btts": 0.5179,
+      "over25": 0.604,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.8346,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7066,
+        0.1775,
+        0.1159
+       ],
+       "best": [
+        1.33,
+        5.0,
+        8.0
+       ],
+       "avg": [
+        1.29,
+        5.15,
+        7.89
+       ],
+       "ev": [
+        0.11,
+        -0.435,
+        -0.5808
+       ],
+       "src": "API-Football",
+       "books": 5
+      },
+      "rank": 6,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null,
+      "tie": {
+       "leg": 2,
+       "other": "2026-12-03",
+       "first": "UNAN Managua 1-5 Managua"
+      }
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.113,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.33,
+     "books": 5,
+     "opp": 7.89,
+     "draw": 5.15,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.33,
+      "BetVictor": 1.29
+     },
+     "margin": 1.0936,
+     "pricedAt": "2026-12-05T03:40:55Z",
+     "src": "API-Football, average of 5 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.8075,
+     "fair": 0.7089,
+     "edge": -0.0855,
+     "basis": "model",
+     "firstOdds": 1.29,
+     "lastOdds": 1.22,
+     "lastBest": 1.27,
+     "lastAt": "2026-12-05T22:57:36Z",
+     "lastPricedAt": "2026-12-05T22:44:26Z"
+    }
+   ],
+   "tested": 0.4637,
+   "bestOdds": 2.34,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-05T04:53:54Z",
+   "checked": "2026-12-05T04:53:54Z",
+   "lockAt": "2026-12-05T13:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-05T14:24:53Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 2,
+   "first": "2026-12-05T00:53:32Z",
+   "lockAt": "2026-12-05T15:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [
+    {
+     "pick": "Mamelodi Sundowns",
+     "event": "Mamelodi Sundowns v Polokwane City",
+     "sport": "football",
+     "comp": "Premiership",
+     "when": "2026-12-05T16:00:00Z",
+     "date": "2026-12-05",
+     "odds": 1.27,
+     "best": 1.29,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.29,
+      "Bet365": 1.28,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "p": 0.7691,
+     "pModel": 0.7691,
+     "fair": 0.7183,
+     "hit": 0.7893,
+     "src": "API-Football, average of 9 bookmakers",
+     "pricedAt": "2026-12-05T14:23:45Z",
+     "id": null,
+     "home": "Mamelodi Sundowns",
+     "away": "Polokwane City",
+     "players": null,
+     "opp": 9.9,
+     "draw": 4.83
+    }
+   ],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.85,
+   "p": 0.3634,
+   "implied": 0.3509,
+   "bestOdds": 2.99,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Chelmsford City v Slough Town",
+     "home": "Chelmsford City",
+     "away": "Slough Town",
+     "side": "h",
+     "pick": "Chelmsford City",
+     "code": "en.6s",
+     "comp": "National League South",
+     "country": "England",
+     "when": "2026-12-05T15:00:00Z",
+     "date": "2026-12-05",
+     "pModel": 0.7139,
+     "p": 0.7139,
+     "fx": {
+      "u21Side": false,
+      "league": "en.6s",
+      "leagueName": "National League South",
+      "short": "NLS",
+      "country": "England",
+      "iso": "eng",
+      "tier": 6,
+      "order": 175,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-05",
+      "time": "15:00",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": {
+       "name": "Chelmsford City",
+       "att": 1.037,
+       "def": 0.801,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "WDDWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 21,
+        "D": 10,
+        "L": 15,
+        "GF": 73,
+        "GA": 62,
+        "GD": 11,
+        "Pts": 73,
+        "PPG": 1.587
+       },
+       "now": {
+        "P": 19,
+        "W": 6,
+        "D": 12,
+        "L": 1,
+        "GF": 29,
+        "GA": 20,
+        "GD": 9,
+        "Pts": 30,
+        "PPG": 1.579
+       }
+      },
+      "away": {
+       "name": "Slough Town",
+       "att": 0.913,
+       "def": 1.46,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LWLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 15,
+        "D": 9,
+        "L": 22,
+        "GF": 69,
+        "GA": 87,
+        "GD": -18,
+        "Pts": 54,
+        "PPG": 1.174
+       },
+       "now": {
+        "P": 19,
+        "W": 4,
+        "D": 1,
+        "L": 14,
+        "GF": 24,
+        "GA": 46,
+        "GD": -22,
+        "Pts": 13,
+        "PPG": 0.684
+       }
+      },
+      "p": {
+       "h": 0.7139,
+       "d": 0.173,
+       "a": 0.1132
+      },
+      "xg": [
+       2.55,
+       0.91
+      ],
+      "btts": 0.5463,
+      "over25": 0.5814,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7139,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6103,
+        0.2099,
+        0.1798
+       ],
+       "best": [
+        1.5,
+        4.4,
+        5.0
+       ],
+       "avg": [
+        1.48,
+        4.31,
+        5.03
+       ],
+       "ev": [
+        0.0709,
+        -0.2388,
+        -0.434
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 25,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.173,
+     "multOnly": false,
+     "odds": 1.48,
+     "best": 1.5,
+     "books": 9,
+     "opp": 5.03,
+     "draw": 4.31,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.5
+     },
+     "margin": 1.1056,
+     "pricedAt": "2026-12-05T14:23:45Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6757,
+     "pTested": 0.7139,
+     "fair": 0.6112,
+     "edge": -0.0954,
+     "context": {
+      "at": "2026-12-05T00:53:32Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant: I found no published injury, suspension or line-up news for either side, only a Slough preview dated 3 Dec that I couldn't read in full.",
+      "numbers": "Chelmsford City: 9th, 19 played, W6 D12 L1, 29 for and 20 against, 30 pts, and their latest result was a 1-1 draw at Torquay. Slough Town: 22nd, 19 played, W4 L14, 24 for and 46 against, 13 pts. They have won their last two (home to Farnborough and Tonbridge, the latter 1-0 on 28 Nov). Last meeting: Chelmsford won 2-0 at home on 16 Mar 2026, and Slough won 5-0 at home on 31 Jan 2026.",
+      "reads": 1,
+      "reason": "Chelmsford are 9th but very draw-heavy, with 12 draws in 19 league games and only 6 wins, so 71% looks generous even against 22nd-placed Slough (nonleaguehq.com table). I found no key injuries or suspensions that would make 'against' the right call.",
+      "sources": [
+       {
+        "title": "National League South (nonleaguehq.com)",
+        "url": "https://www.nonleaguehq.com/national-league-south-home/"
+       },
+       {
+        "title": "Slough Town FC",
+        "url": "https://www.sloughtownfc.com/"
+       },
+       {
+        "title": "Slough Town FC news",
+        "url": "https://www.sloughtownfc.com/news"
+       },
+       {
+        "title": "League table (Slough Town FC)",
+        "url": "https://www.sloughtownfc.com/tables/mens/league"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.47
+    },
+    {
+     "sport": "rugby",
+     "event": "Cardiff Blues v Ulster",
+     "home": "Cardiff Blues",
+     "away": "Ulster",
+     "pick": "Cardiff Blues",
+     "comp": "URC",
+     "when": "2026-12-05T15:00Z",
+     "date": "2026-12-05",
+     "id": "604076",
+     "pModel": 0.7032,
+     "p": 0.7032,
+     "hit": 0.8024,
+     "n": 420,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604076",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T15:00Z",
+      "home": "Cardiff Blues",
+      "away": "Ulster",
+      "neutral": false,
+      "pHome": 0.7032,
+      "pick": "Cardiff Blues",
+      "confidence": 0.7032,
+      "tier": "Strong",
+      "eloH": 1513,
+      "eloA": 1513,
+      "gamesH": 69,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 149.9,
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7321,
+       "n": 97,
+       "cumHit": 0.8024,
+       "cumN": 420
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "26-0",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "21-36",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "5-29",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "40-27",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "W",
+        "score": "21-15",
+        "opp": "Scarlets",
+        "home": false,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "7-33",
+        "opp": "Stormers",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "26-34",
+        "opp": "Bulls",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "D",
+        "score": "26-26",
+        "opp": "Munster",
+        "home": true,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "D",
+        "score": "33-33",
+        "opp": "Glasgow Warriors",
+        "home": false,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "L",
+        "score": "29-34",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-09-25"
+       }
+      ],
+      "recordH": {
+       "w": 3,
+       "l": 2,
+       "d": 0
+      },
+      "recordA": {
+       "w": 0,
+       "l": 3,
+       "d": 2
+      },
+      "h2h": [
+       {
+        "date": "2026-01-31",
+        "home": "Ulster",
+        "away": "Cardiff Blues",
+        "score": "21-14"
+       },
+       {
+        "date": "2025-12-13",
+        "home": "Cardiff Blues",
+        "away": "Ulster",
+        "score": "29-26"
+       },
+       {
+        "date": "2024-10-26",
+        "home": "Cardiff Blues",
+        "away": "Ulster",
+        "score": "21-19"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.47,
+     "best": 1.5,
+     "bestBook": "Betfair",
+     "books": 4,
+     "margin": 1.0768,
+     "opp": 2.79,
+     "bookOdds": {
+      "Bet365": 1.4,
+      "Betfair": 1.5
+     },
+     "pricedAt": "2026-12-05T12:57:58Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.6803,
+     "pTested": 0.7032,
+     "fair": 0.6318,
+     "edge": -0.0713,
+     "basis": "model",
+     "firstOdds": 1.47
+    },
+    {
+     "sport": "rugby",
+     "event": "Zebre v Munster",
+     "home": "Zebre",
+     "away": "Munster",
+     "pick": "Munster",
+     "comp": "URC",
+     "when": "2026-12-05T19:45Z",
+     "date": "2026-12-05",
+     "id": "604079",
+     "pModel": 0.7238,
+     "p": 0.7238,
+     "hit": 0.8024,
+     "n": 420,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604079",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-05T19:45Z",
+      "home": "Zebre",
+      "away": "Munster",
+      "neutral": false,
+      "pHome": 0.2762,
+      "pick": "Munster",
+      "confidence": 0.7238,
+      "tier": "Strong",
+      "eloH": 1202,
+      "eloA": 1519,
+      "gamesH": 74,
+      "gamesA": 77,
+      "hfa": 150,
+      "eloDiff": -167.3,
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7321,
+       "n": 97,
+       "cumHit": 0.8024,
+       "cumN": 420
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "14-35",
+        "opp": "Dragons",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "27-48",
+        "opp": "Connacht",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "12-29",
+        "opp": "Edinburgh",
+        "home": true,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "L",
+        "score": "27-40",
+        "opp": "Cardiff Blues",
+        "home": false,
+        "date": "2026-10-02"
+       },
+       {
+        "r": "L",
+        "score": "13-47",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-09-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "3-15",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "18-24",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "D",
+        "score": "26-26",
+        "opp": "Ulster",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "26-22",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-10-03"
+       },
+       {
+        "r": "L",
+        "score": "20-26",
+        "opp": "Glasgow Warriors",
+        "home": true,
+        "date": "2026-09-26"
+       }
+      ],
+      "recordH": {
+       "w": 0,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 1,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-02-28",
+        "home": "Munster",
+        "away": "Zebre",
+        "score": "21-7"
+       },
+       {
+        "date": "2024-09-28",
+        "home": "Zebre",
+        "away": "Munster",
+        "score": "42-33"
+       },
+       {
+        "date": "2024-03-01",
+        "home": "Munster",
+        "away": "Zebre",
+        "score": "45-29"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.31,
+     "best": 1.33,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0759,
+     "opp": 3.56,
+     "bookOdds": {
+      "Bet365": 1.33,
+      "Betfair": 1.3
+     },
+     "pricedAt": "2026-12-05T12:58:18Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.7634,
+     "pTested": 0.7238,
+     "fair": 0.7095,
+     "edge": -0.0706,
+     "basis": "model",
+     "firstOdds": 1.31,
+     "lastOdds": 1.22,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-05T19:38:27Z",
+     "lastPricedAt": "2026-12-05T19:17:57Z",
+     "lockPrice": {
+      "odds": 1.31,
+      "best": 1.33,
+      "book": "Bet365",
+      "at": "2026-12-05T16:08:13Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-05T14:24:53Z",
+   "archivedAt": "2026-12-05T16:08:13Z"
+  }
+ ]
+}

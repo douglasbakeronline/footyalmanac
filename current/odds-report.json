@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:20:02+00:00",
+ "generated": "2026-12-05T19:14:34+00:00",
  "source": "football-data.co.uk",
  "edge": 0.05,
  "pickMin": 0.55,
@@ -18,17 +18,17 @@
    "pricedMatches": 7274
   },
   "check": {
-   "n": 1525,
-   "logLossModel": 0.9926,
-   "logLossMarket": 0.9606,
-   "bets": 53,
-   "roi": -0.2372,
-   "pRoiNotPositive": 0.966,
-   "clvBets": 53,
-   "clv": -0.0423,
+   "n": 1642,
+   "logLossModel": 0.9936,
+   "logLossMarket": 0.9632,
+   "bets": 61,
+   "roi": -0.2138,
+   "pRoiNotPositive": 0.971,
+   "clvBets": 61,
+   "clv": -0.0388,
    "pClvNotPositive": 1.0,
    "season": "2026-27",
-   "pricedMatches": 2527
+   "pricedMatches": 2743
   }
  },
  "valueGate": false,

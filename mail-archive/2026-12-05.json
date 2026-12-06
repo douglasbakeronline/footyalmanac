@@ -1,0 +1,616 @@
+{
+ "day": "2026-12-05",
+ "sentAt": "2026-12-05T07:14:09Z",
+ "subject": "The Daily List, Sat 5 Dec: 22 picks",
+ "list": [
+  {
+   "sport": "rugby",
+   "home": "Gloucester Rugby",
+   "away": "Newcastle Falcons",
+   "pick": "Gloucester Rugby",
+   "comp": "Premiership",
+   "start": "2026-12-05T15:00:00Z",
+   "timed": true,
+   "conf": 0.9396,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.1,
+    "not_hill": false
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Stephen F. Austin Lumberjacks",
+   "away": "East Texas A&M Lions",
+   "pick": "Stephen F. Austin Lumberjacks",
+   "comp": "NCAA",
+   "start": "2026-12-06T01:00:00Z",
+   "timed": true,
+   "conf": 0.9309,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.14,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Campbell Fighting Camels",
+   "away": "Norfolk State Spartans",
+   "pick": "Campbell Fighting Camels",
+   "comp": "NCAA",
+   "start": "2026-12-05T19:00:00Z",
+   "timed": true,
+   "conf": 0.9216,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.14,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Utah Valley Wolverines",
+   "away": "Sacramento State Hornets",
+   "pick": "Utah Valley Wolverines",
+   "comp": "NCAA",
+   "start": "2026-12-05T21:00:00Z",
+   "timed": true,
+   "conf": 0.9214,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.31,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Stonehill Skyhawks",
+   "away": "Holy Cross Crusaders",
+   "pick": "Stonehill Skyhawks",
+   "comp": "NCAA",
+   "start": "2026-12-05T18:00:00Z",
+   "timed": true,
+   "conf": 0.9149,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.33
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "rugby",
+   "home": "Glasgow Warriors",
+   "away": "Benetton Treviso",
+   "pick": "Glasgow Warriors",
+   "comp": "URC",
+   "start": "2026-12-05T19:45:00Z",
+   "timed": true,
+   "conf": 0.9147,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.21,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Cal State Fullerton Titans",
+   "away": "Long Beach State Beach",
+   "pick": "Cal State Fullerton Titans",
+   "comp": "NCAA",
+   "start": "2026-12-06T00:00:00Z",
+   "timed": true,
+   "conf": 0.9111,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.23,
+    "not_hill": false
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Voorwaarts",
+   "away": "FC Inter Wanica",
+   "pick": "Voorwaarts",
+   "comp": "Suriname Eerste Divisie",
+   "start": "2026-12-05T19:00:00Z",
+   "timed": true,
+   "conf": 0.9087,
+   "tested": 0.8997,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Lamar Cardinals",
+   "away": "Northwestern State Demons",
+   "pick": "Lamar Cardinals",
+   "comp": "NCAA",
+   "start": "2026-12-06T00:00:00Z",
+   "timed": true,
+   "conf": 0.8965,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.1,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "rugby",
+   "home": "Stade Toulousain",
+   "away": "Racing 92",
+   "pick": "Stade Toulousain",
+   "comp": "Top 14",
+   "start": "2026-12-05T13:30:00Z",
+   "timed": true,
+   "conf": 0.8862,
+   "tested": 0.8768,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "UC Santa Barbara Gauchos",
+   "away": "Cal Poly Mustangs",
+   "pick": "UC Santa Barbara Gauchos",
+   "comp": "NCAA",
+   "start": "2026-12-06T02:00:00Z",
+   "timed": true,
+   "conf": 0.8788,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Bellarmine Knights",
+   "away": "Eastern Illinois Panthers",
+   "pick": "Bellarmine Knights",
+   "comp": "NCAA",
+   "start": "2026-12-05T19:00:00Z",
+   "timed": true,
+   "conf": 0.8782,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.17,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "UC Irvine Anteaters",
+   "away": "UC San Diego Tritons",
+   "pick": "UC Irvine Anteaters",
+   "comp": "NCAA",
+   "start": "2026-12-06T03:00:00Z",
+   "timed": true,
+   "conf": 0.8647,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.31,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "England",
+   "away": "Ukraine",
+   "pick": "England",
+   "comp": "International International friendly",
+   "start": "2026-12-05T17:30:00Z",
+   "timed": true,
+   "conf": 0.8635,
+   "tested": 0.9394,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Fresno State Bulldogs",
+   "away": "Southern Jaguars",
+   "pick": "Fresno State Bulldogs",
+   "comp": "NCAA",
+   "start": "2026-12-05T19:30:00Z",
+   "timed": true,
+   "conf": 0.8521,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.15,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "McNeese Cowboys",
+   "away": "Houston Christian Huskies",
+   "pick": "McNeese Cowboys",
+   "comp": "NCAA",
+   "start": "2026-12-05T22:00:00Z",
+   "timed": true,
+   "conf": 0.8505,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.18,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Managua",
+   "away": "UNAN Managua",
+   "pick": "Managua",
+   "comp": "Nicaragua Primera Division",
+   "start": "2026-12-06T00:00:00Z",
+   "timed": true,
+   "conf": 0.8346,
+   "tested": 0.853,
+   "px": {
+    "label": "Avg",
+    "price": 1.29,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Beerschot VA",
+   "away": "Club Brugge II",
+   "pick": "Beerschot VA",
+   "comp": "Belgium Challenger Pro League",
+   "start": "2026-12-05T19:00:00Z",
+   "timed": true,
+   "conf": 0.8195,
+   "tested": 0.853,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Faetano",
+   "away": "Tre Penne",
+   "pick": "Tre Penne",
+   "comp": "San Marino Campionato",
+   "start": "2026-12-05T14:00:00Z",
+   "timed": true,
+   "conf": 0.7925,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Selangor",
+   "away": "DPMM FC Brunei",
+   "pick": "Selangor",
+   "comp": "Malaysia Super League",
+   "start": "2026-12-05T13:00:00Z",
+   "timed": true,
+   "conf": 0.7824,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.42,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Al Shabab",
+   "away": "Al Kuwait",
+   "pick": "Al Kuwait",
+   "comp": "Kuwait Premier League",
+   "start": "2026-12-05T14:20:00Z",
+   "timed": true,
+   "conf": 0.7811,
+   "tested": 0.8229,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Nimes",
+   "away": "Saint-Priest",
+   "pick": "Nimes",
+   "comp": "France National 2 - Group C",
+   "start": "2026-12-05T17:00:00Z",
+   "timed": true,
+   "conf": 0.7573,
+   "tested": 0.8229,
+   "px": null,
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.71,
+  "hill": null,
+  "stake": 1,
+  "p": 0.51,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Selangor",
+    "event": "Selangor v DPMM FC Brunei",
+    "sport": "football",
+    "comp": "Super League",
+    "when": "2026-12-05T13:00:00Z",
+    "p": 0.7824,
+    "odds": 1.42,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Gloucester Rugby",
+    "event": "Gloucester Rugby v Newcastle Falcons",
+    "sport": "rugby",
+    "comp": "Premiership",
+    "when": "2026-12-05T15:00Z",
+    "p": 0.9396,
+    "odds": 1.1,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Voorwaarts",
+    "event": "Voorwaarts v FC Inter Wanica",
+    "sport": "football",
+    "comp": "Eerste Divisie",
+    "when": "2026-12-05T19:00:00Z",
+    "p": 0.9087,
+    "odds": 1.11,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Glasgow Warriors",
+    "event": "Glasgow Warriors v Benetton Treviso",
+    "sport": "rugby",
+    "comp": "URC",
+    "when": "2026-12-05T19:45Z",
+    "p": 0.9147,
+    "odds": 1.21,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Managua",
+    "event": "Managua v UNAN Managua",
+    "sport": "football",
+    "comp": "Primera Division",
+    "when": "2026-12-06T00:00:00Z",
+    "p": 0.8346,
+    "odds": 1.29,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [
+  {
+   "name": "Card 2x",
+   "seq": 1,
+   "odds": 2.84,
+   "hill": 2.71,
+   "stake": 2,
+   "p": 0.3812,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Modena",
+     "event": "Modena v Arezzo",
+     "sport": "football",
+     "comp": "Serie B",
+     "when": "2026-12-05T14:00:00Z",
+     "p": 0.7178,
+     "odds": 1.38,
+     "hill": 1.36,
+     "est": false
+    },
+    {
+     "pick": "RB Leipzig",
+     "event": "RB Leipzig v 1. FSV Mainz 05",
+     "sport": "football",
+     "comp": "Bundesliga",
+     "when": "2026-12-05T14:30:00Z",
+     "p": 0.7157,
+     "odds": 1.55,
+     "hill": 1.5,
+     "est": false
+    },
+    {
+     "pick": "Racing Club de Lens",
+     "event": "Racing Club de Lens v Le Havre",
+     "sport": "football",
+     "comp": "Ligue 1",
+     "when": "2026-12-05T19:45:00Z",
+     "p": 0.7421,
+     "odds": 1.33,
+     "hill": 1.33,
+     "est": false
+    }
+   ]
+  },
+  {
+   "name": "Card 2x",
+   "seq": 2,
+   "odds": 2.85,
+   "hill": null,
+   "stake": 2,
+   "p": 0.3634,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Chelmsford City",
+     "event": "Chelmsford City v Slough Town",
+     "sport": "football",
+     "comp": "National League South",
+     "when": "2026-12-05T15:00:00Z",
+     "p": 0.7139,
+     "odds": 1.48,
+     "hill": 1.5,
+     "est": false
+    },
+    {
+     "pick": "Cardiff Blues",
+     "event": "Cardiff Blues v Ulster",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-05T15:00Z",
+     "p": 0.7032,
+     "odds": 1.47,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "Munster",
+     "event": "Zebre v Munster",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-05T19:45Z",
+     "p": 0.7238,
+     "odds": 1.31,
+     "hill": null,
+     "est": false
+    }
+   ]
+  }
+ ],
+ "cardShort": null,
+ "edge": [
+  {
+   "pick": "Racing Club de Lens",
+   "opp": "Le Havre",
+   "oppOdds": 8.13,
+   "comp": "Ligue 1",
+   "kickoff": null,
+   "odds": 1.31,
+   "best": 1.34
+  },
+  {
+   "pick": "Bayer 04 Leverkusen",
+   "opp": "Borussia Mönchengladbach",
+   "oppOdds": 7.95,
+   "comp": "Bundesliga",
+   "kickoff": null,
+   "odds": 1.29,
+   "best": 1.31
+  },
+  {
+   "pick": "AS Monaco",
+   "opp": "Angers SCO",
+   "oppOdds": 9.97,
+   "comp": "Ligue 1",
+   "kickoff": null,
+   "odds": 1.25,
+   "best": 1.28
+  },
+  {
+   "pick": "Lille OSC",
+   "opp": "AJ Auxerre",
+   "oppOdds": 6.65,
+   "comp": "Ligue 1",
+   "kickoff": null,
+   "odds": 1.45,
+   "best": 1.48
+  },
+  {
+   "pick": "Middlesbrough",
+   "opp": "Derby County",
+   "oppOdds": 10.27,
+   "comp": "Championship",
+   "kickoff": "2026-12-05T12:30:00Z",
+   "odds": 1.23,
+   "best": 1.26
+  },
+  {
+   "pick": "FC Porto",
+   "opp": "CD Santa Clara",
+   "oppOdds": 7.34,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "odds": 1.42,
+   "best": 1.45
+  },
+  {
+   "pick": "SSC Napoli",
+   "opp": "US Lecce",
+   "oppOdds": 8.08,
+   "comp": "Serie A",
+   "kickoff": "2026-12-05T19:45:00Z",
+   "odds": 1.33,
+   "best": 1.37
+  },
+  {
+   "pick": "FC Barcelona",
+   "opp": "RC Celta de Vigo",
+   "oppOdds": 13.31,
+   "comp": "La Liga",
+   "kickoff": "2026-12-05T20:00:00Z",
+   "odds": 1.15,
+   "best": 1.18
+  }
+ ]
+}
