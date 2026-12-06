@@ -75,6 +75,24 @@ class DailyList(unittest.TestCase):
         for gone in ("90%+ ·", "85-89%", "STRONGEST TODAY", "ALSO ON THE LIST"):
             self.assertNotIn(gone, t)
 
+    def test_a_doubt_is_not_for_slips_and_goes_last(self):
+        # 6 Dec 2026: the context check's committed call (context_review.RULE 2) in the email
+        S = src()
+        S["groupings"]["contexts"] = {
+            M.lb_key("football", "Home0", "Away0"): {"verdict": "caution", "rule": 2, "call": "doubt",
+                                                     "reason": "The first-choice striker is out and Europe is four days away"},
+            M.lb_key("football", "Home1", "Away1"): {"verdict": "caution", "reason": "an old hedge"}}     # before the change: no call
+        m = M.daily_email(DAY, S, now=NOW)
+        t = m["text"]
+        self.assertLess(t.index("Home11 "), t.index("Home0 "))               # the strongest pick, below the rest
+        self.assertLess(t.index("Home1 "), t.index("Home2 "))                # the old caution keeps its place
+        self.assertIn("DOUBT, NOT FOR SLIPS: The first-choice striker is out", t)
+        self.assertIn("DOUBT · NOT FOR SLIPS", m["html"]); self.assertIn("The first-choice striker is out", m["html"])
+        self.assertNotIn("an old hedge", m["html"])
+        items, _ = M.list_items(S, DAY, NOW)
+        self.assertFalse(items[-1]["star"]); self.assertEqual(items[-1]["pick"], "Home0")
+        self.assertNotIn("NOT FOR SLIPS", M.daily_email(DAY, src(), now=NOW)["html"])
+
     def test_short_price_marked(self):
         self.assertTrue(M.is_short({"px": {"price": 1.02}}))
         self.assertFalse(M.is_short({"px": {"price": 1.08}}))

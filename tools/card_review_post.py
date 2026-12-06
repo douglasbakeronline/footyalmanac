@@ -439,6 +439,48 @@ def context_section(r):
     else:
         out.append(f"The veto is judged at {CONTEXT_REVIEW_AT} settled \"against\" picks ({n} so far): if they land at or above "
                    "the model's number, `CARD_CONTEXT = False`.")
+    return out + [""] + calls_section(r.get("rule2"))
+
+
+# 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre: "Yes build all"): the check
+# commits to a call from named flags (context_review.RULE 2) and a doubt, as
+# an avoid always has, is kept off the Card, the Daily 2x and the List card
+# and marked "Not for slips" on the page. The owner's call, untested, so it is
+# graded forward here, every read pick in the pool, Card or list: the calls
+# earn their place if doubts and avoids land under the model's number and
+# bankers do not. Pre-registered: at CALLS_REVIEW_AT settled doubts and avoids
+# together, landing at or above the model's number, the next session sets
+# `groupings.CARD_CONTEXT_DOUBT = False` (the mark and the list's order go with
+# it) and tells Douglas. A tally, never a fit (Rule 1).
+# claude/context-calls-2026-12-06.md.
+CALLS_REVIEW_AT = 50
+CALL_NAMES = (("clear", "banker"), ("caution", "doubt"), ("against", "avoid"))
+
+
+def calls_section(r):
+    if not r: return []
+    out = ["## The context check's calls (since 6 Dec)", "",
+           "| call | picks settled | landed | model | bookmakers | z v model |", "|---|---|---|---|---|---|"]
+    for v, name in CALL_NAMES:
+        t = r.get(v)
+        if not t: continue
+        fair = f"{t['fair'] * 100:.0f}%" if t.get("fair") is not None else "n/a"
+        out.append(f"| {name} | {t['legs']} | {t['landed']} ({t['rate'] * 100:.0f}%) | {t['model'] * 100:.0f}% | {fair} | "
+                   f"{t['zModel'] if t.get('zModel') is not None else 'n/a'} |")
+    off = [r[v] for v in ("caution", "against") if r.get(v)]
+    n = sum(t["legs"] for t in off)
+    if n:
+        landed = sum(t["landed"] for t in off) / n
+        model = sum(t["model"] * t["legs"] for t in off) / n
+    if n >= CALLS_REVIEW_AT and landed >= model:
+        out.append(f"**Calls tripwire fired: {n} doubts and avoids landed {landed * 100:.0f}%, at or above the model's "
+                   f"{model * 100:.0f}%. The next build session sets `CARD_CONTEXT_DOUBT = False` (note, release) and tells Douglas.**")
+    elif n >= CALLS_REVIEW_AT:
+        out.append(f"Reviewed at {n} doubts and avoids: they land under the model's number ({landed * 100:.0f}% v "
+                   f"{model * 100:.0f}%), so \"Not for slips\" stays.")
+    else:
+        out.append(f"\"Not for slips\" is judged at {CALLS_REVIEW_AT} settled doubts and avoids ({n} so far): if they land at or "
+                   "above the model's number, `CARD_CONTEXT_DOUBT = False`.")
     return out + [""]
 
 

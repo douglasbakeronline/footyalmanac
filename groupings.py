@@ -2442,6 +2442,7 @@ def daily_group(L, after):
         if (t is None or l.get("est") or not l.get("odds") or l["odds"] < DAILY_ODDS_MIN
                 or l.get("sport") in DAILY_SPORTS_OFF or (parse(l.get("when")) or after) < after):
             continue
+        if slips_fault(l): continue      # 6 Dec 2026: a pick the context check marks "Not for slips"
         m = as_model(l); m["tier"] = t; cands.append(m)
     cands.sort(key=lambda l: (DAILY_TIERS.index(l["tier"]), -l["pModel"], -l["odds"], l.get("when") or "9"))
     legs_, seen, o = [], set(), 1.0
@@ -2606,6 +2607,65 @@ CARD_SPAN = False   # 19 Nov 2026 (CARD_RULE 14): rule 8 ran without two-day gro
 CARD_CONTEXT = True
 CX_LIST_MIN = None   # 12 Nov 2026: Daily List picks at 75%+ got a context read (display only); off since 15 Nov 2026
                      # (Douglas: the API allowance ran out; roll back what makes the calls): Card picks only. 0.75 restores it.
+# 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre sank an eight-fold: "There
+# should have been more research behind the rating that would suggest lens
+# might not win", then "Yes build all"): the check commits to a call (banker,
+# doubt, avoid: context_review.RULE 2) and
+#   - every Daily List pick, and every reserve pick at CX_RESERVE_MIN+, that a
+#     bookmaker prices at CX_ODDS_MIN+ is read as well as the Card's picks
+#     (cx_wanted), on the cheaper model, inside the allowance the Card's reads
+#     already had (context_review.DAILY_READS, LIST_SHARE of it): the picks he
+#     can and would bet, the strongest first, as far as the day's share goes;
+#   - a doubt, as an avoid always has, keeps a pick off the Card, and both
+#     keep it off the Daily 2x and the List card (CARD_CONTEXT_DOUBT,
+#     slips_fault): the page marks such a pick "Not for slips", and a slip the
+#     site builds itself has to agree. Only a RULE 2 verdict counts: the
+#     "caution" of before hedged (nine of 5 Dec's eleven reads), and the pool's
+#     archived rows carry no `rule`, so no replay of an earlier day changes.
+# The owner's call, untested like rule 9's veto and graded forward the same
+# way (context_record's `rule2`); CARD_RULE is not moved, as rule 9's veto is
+# not a replay variant either (card_replay.RULES). False restores the veto to
+# an avoid alone. claude/context-calls-2026-12-06.md.
+CX_LIST = True
+CX_RESERVE_MIN = 0.70
+CX_ODDS_MIN = 1.10
+CARD_CONTEXT_DOUBT = True
+
+def cx_wanted(l):
+    """Whether a pick off the Card is read by the context check: on the Daily
+    List, or the reserve at CX_RESERVE_MIN+, with a real bookmaker price of
+    CX_ODDS_MIN+ (a pick nobody prices cannot go on a slip, and one under
+    1.10 adds nothing to it)."""
+    if not CX_LIST: return False
+    if l.get("est") or not l.get("odds") or l["odds"] < CX_ODDS_MIN: return False
+    if l.get("list"): return True
+    return bool(l.get("reserve")) and (l.get("pModel") or 0) >= CX_RESERVE_MIN
+
+def cx_desk(l):
+    """6 Dec 2026 (Douglas: "Can I have it for all list picks above 70%?"):
+    whether a pick is one the desk reads (context_review.DESK_MIN): on the
+    Daily List or the reserve at 70%+, priced or not. Such a leg takes the
+    desk's read when there is one; the API is asked only for the legs
+    cx_wanted or the Card's rule admit."""
+    try:
+        import context_review as CX
+        floor = CX.DESK_MIN
+    except Exception:
+        floor = 0.70
+    return bool(l.get("list") or l.get("reserve")) and (l.get("pModel") or 0) >= floor
+
+def slips_fault(l):
+    """Why the context check keeps a pick off the site's own slips, or None:
+    an avoid always, a doubt while CARD_CONTEXT_DOUBT (both RULE 2 calls)."""
+    cx = l.get("context") or {}
+    try:
+        import context_review as CX
+        call = CX.call_of(cx)
+    except Exception:
+        call = None
+    if call == "avoid" or (call == "doubt" and CARD_CONTEXT_DOUBT):
+        return f"{l.get('pick')}: the context check calls it {'an avoid' if call == 'avoid' else 'a doubt'}: {cx.get('reason') or 'see the sources'}"
+    return None
 
 def core_league(code):
     """A core football league: in engine.LEAGUES, not the API-Football wider
@@ -2647,6 +2707,8 @@ def card_fault(l, wide=False):
         cx = l.get("context") or {}
         if CARD_CONTEXT and cx.get("verdict") == "against":
             return f"{l['pick']}: the context check reads against it: {cx.get('reason') or 'see the sources'}"
+        # 6 Dec 2026: a doubt under the committed rubric is kept off too (CARD_CONTEXT_DOUBT)
+        if CARD_CONTEXT: return slips_fault(l)
         return None
     if l.get("sport") == "football" and not (core_league(l.get("code")) if CARD_CORE_ONLY else card_league(l.get("code"))):
         return f"{l['pick']}: {l.get('comp') or l.get('code')} is outside the leagues the Card takes (cups and internationals landed under quote)"
@@ -3141,7 +3203,7 @@ def list_group(L, used, after, name=LIST_KINDS[0][0], target=LIST_KINDS[0][1], o
     model's strongest first, taken until the combined price reaches the
     target. None when the day's list cannot reach it in legs_max picks."""
     cands = [as_model(l) for l in L if l.get("list") and not l.get("est") and l.get("odds") and l["odds"] >= odds_min
-             and l.get("sport") not in LIST_SPORTS_OFF
+             and l.get("sport") not in LIST_SPORTS_OFF and not slips_fault(l)     # 6 Dec 2026: "Not for slips"
              and l["event"] not in used and (parse(l.get("when")) or after) >= after]
     cands.sort(key=lambda l: (-l["pModel"], -l["odds"], l.get("when") or "9"))
     legs_, seen, o = [], set(), 1.0
@@ -3886,7 +3948,9 @@ def context_page(L):
     for l in L:
         c = l.get("context")
         if not c or not c.get("verdict"): continue
-        out[_lb_key(l.get("sport"), *_lb_sides(l))] = {k: c.get(k) for k in ("verdict", "reason", "news", "numbers", "sources", "at")}
+        # 6 Dec 2026: the call (banker / doubt / avoid), its flags and the rubric that made it
+        out[_lb_key(l.get("sport"), *_lb_sides(l))] = {k: c.get(k) for k in ("verdict", "reason", "news", "numbers", "sources", "at",
+                                                                             "call", "flags", "rule", "reads", "by") if c.get(k) is not None}
     return out
 
 def board_prices(L):
@@ -4130,7 +4194,7 @@ def card_picks(L, date, now):
         if (parse(l.get("when") or "") or now) <= now: continue
         cx = l.get("context") or {}
         f = card_fault(l)
-        if f is not None and not (cx.get("verdict") == "against" and "context check" in f): continue
+        if f is not None and not ((cx.get("verdict") == "against" or slips_fault(l)) and "context check" in f): continue
         out.append({k: l.get(k) for k in ("pick", "event", "sport", "comp", "when", "odds", "pModel", "fair", "bookOdds", "est", "context")})
     return sorted(out, key=lambda x: x.get("when") or "9")
 
@@ -4245,6 +4309,7 @@ def context_record(idx, pool_dir=None):
     day, the last verdict before the start. A tally, nothing fitted (Rule 1)."""
     pool_dir = pool_dir or ARCHIVE
     names = name_indexes(idx); by, seen = {}, set()
+    by2 = {}     # 6 Dec 2026: the committed rubric's calls (context_review.RULE 2), tallied apart
     # 13 Nov 2026: one row a fixture (pool_rows), the last placement's verdict
     for _, row in pool_rows(pool_dir):
         v = (row.get("context") or {}).get("verdict")
@@ -4255,19 +4320,28 @@ def context_record(idx, pool_dir=None):
         st, _ = settle_pool(l, idx, names)
         if st not in ("won", "lost"): continue
         seen.add(k)
-        t = by.setdefault(v, {"legs": 0, "landed": 0, "model": 0.0, "var": 0.0, "fair": 0.0, "nFair": 0})
         pm = row.get("pModel") or 0
-        t["legs"] += 1; t["landed"] += st == "won"; t["model"] += pm; t["var"] += pm * (1 - pm)
         fr = row.get("fair") if not row.get("est") else (row.get("priced") or {}).get("fair")
-        if fr is not None: t["fair"] += fr; t["nFair"] += 1
-    out = {}
-    for v in ("clear", "caution", "against"):
-        t = by.get(v)
-        if not t: continue
-        out[v] = {"legs": t["legs"], "landed": t["landed"], "rate": round(t["landed"] / t["legs"], 4),
-                  "model": round(t["model"] / t["legs"], 4),
-                  "fair": round(t["fair"] / t["nFair"], 4) if t["nFair"] else None,
-                  "zModel": round((t["landed"] - t["model"]) / math.sqrt(t["var"]), 2) if t["var"] > 0 else None}
+        r2 = ((row.get("context") or {}).get("rule") or 1) >= 2
+        for tally in ((by, by2) if r2 else (by,)):
+            t = tally.setdefault(v, {"legs": 0, "landed": 0, "model": 0.0, "var": 0.0, "fair": 0.0, "nFair": 0})
+            t["legs"] += 1; t["landed"] += st == "won"; t["model"] += pm; t["var"] += pm * (1 - pm)
+            if fr is not None: t["fair"] += fr; t["nFair"] += 1
+    def rows(tally):
+        o = {}
+        for v in ("clear", "caution", "against"):
+            t = tally.get(v)
+            if not t: continue
+            o[v] = {"legs": t["legs"], "landed": t["landed"], "rate": round(t["landed"] / t["legs"], 4),
+                    "model": round(t["model"] / t["legs"], 4),
+                    "fair": round(t["fair"] / t["nFair"], 4) if t["nFair"] else None,
+                    "zModel": round((t["landed"] - t["model"]) / math.sqrt(t["var"]), 2) if t["var"] > 0 else None}
+        return o
+    out = rows(by)
+    # banker (clear), doubt (caution), avoid (against) since 6 Dec 2026: the test
+    # the new calls have to pass is doubts and avoids landing under the model's
+    # number and bankers at or above it
+    if by2: out["rule2"] = rows(by2)
     return out
 
 def grade(now=None):
@@ -4489,10 +4563,14 @@ def main():
             card = card_fault(l) is None
             # 12 Nov 2026 (Douglas): Daily List picks at 75%+ are read too,
             # within the daily cap, after the Card's (context_review.priority)
-            if card or (CX_LIST_MIN is not None and l.get("list") and (l.get("pModel") or 0) >= CX_LIST_MIN):
-                l["ukDate"] = s_[0]; l["cxCard"] = card; cands.append(l)
-        CX.review(cands, now, report)
-        for l in cands: l.pop("ukDate", None); l.pop("cxCard", None)
+            # 6 Dec 2026: and every list or reserve pick a bookmaker prices (cx_wanted)
+            api = card or cx_wanted(l) or (CX_LIST_MIN is not None and l.get("list") and (l.get("pModel") or 0) >= CX_LIST_MIN)
+            # 6 Dec 2026 (evening): and every list or reserve pick at 70%+ takes the desk's read (cx_desk);
+            # the API is never asked for one that is only the desk's
+            if api or cx_desk(l):
+                l["ukDate"] = s_[0]; l["cxCard"] = card; l["cxNoApi"] = not api; cands.append(l)
+        CX.review(cands, now, report, desk=CX.desk_load)
+        for l in cands: l.pop("ukDate", None); l.pop("cxCard", None); l.pop("cxNoApi", None)
     except Exception as e:
         report.setdefault("errors", []).append(f"context: {type(e).__name__}: {str(e)[:120]}")
     # 15 Nov 2026: the first day also respects the day before's two-day group
@@ -4656,7 +4734,8 @@ def main():
     if errs: print("  price errors: " + "; ".join(errs)[:800], file=sys.stderr)
     cx = report.get("context") or {}
     print(f"  context check: {('paused until ' + cx['paused'] + ' (API usage limit)') if cx.get('paused') else 'on' if cx.get('on') else 'off (no ANTHROPIC_API_KEY)'}, {cx.get('calls', 0)} reads this build, "
-          f"{cx.get('read', 0)} picks with a verdict, {cx.get('against', 0)} against; "
+          f"{cx.get('read', 0)} picks with a verdict ({cx.get('listRead', 0)} off the Card, {cx.get('desk', 0)} from the desk), {cx.get('banker', 0)} banker, {cx.get('doubt', 0)} doubt, {cx.get('against', 0)} avoid, "
+          f"{cx.get('today', 0)} of {cx.get('dailyCap', 0)} units spent today ({cx.get('listToday', 0)} of {cx.get('listShare', 0)} on list reads); "
           + "; ".join(e for e in report.get("errors", []) if e.startswith("context"))[:600], file=sys.stderr)
     for d in days:
         r = d["review"]

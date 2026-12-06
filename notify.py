@@ -171,6 +171,21 @@ def mark_sent(now, slot, path=None):
         json.dump({"date": day, "slots": slots + [slot], "at": at, "log": log}, f)
 
 
+def _off_slips(l):
+    """True for a leg whose context read is a doubt or an avoid under the
+    committed rubric (context_review.off_slips); never raises."""
+    try:
+        import context_review as CX
+        return CX.off_slips(l.get("context"))
+    except Exception:
+        return False
+
+
+def _short(text, n=70):
+    t = " ".join(str(text or "see the site").split())
+    return t if len(t) <= n else t[:n - 1].rsplit(" ", 1)[0] + "…"
+
+
 def briefing(og, data, now, slot="morning", idx=None):
     """(title, body) for one slot, or None when there is nothing to back."""
     uk = now.astimezone(UK); day = uk.date().isoformat()
@@ -198,11 +213,20 @@ def briefing(og, data, now, slot="morning", idx=None):
     if slot != "morning":
         t = _tally(today, idx)
         if t and sum(t): lines.append(f"Today so far: {t[0]} won, {t[1]} lost")
-    a = [l for l in open_ if (l.get("pModel") or 0) >= GROUP_A_MIN][:5] or open_[:3]
+    # 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre: "Yes build all"): a pick the
+    # context check marks Not for slips (a doubt or an avoid, context_review.RULE 2)
+    # is never named as strongest or put in the model treble; it gets its own line
+    # with the reason, as the push is read at the times he bets.
+    off = [l for l in open_ if _off_slips(l)]
+    good = [l for l in open_ if not _off_slips(l)]
+    a = [l for l in good if (l.get("pModel") or 0) >= GROUP_A_MIN][:5] or good[:3]
     if a:
         lines.append(("Strongest to come: " if slot != "morning" else "Group A: ")
                      + "; ".join(f"{l['pick']} {round(l['pModel'] * 100)}% {_hm(l.get('when'))}" for l in a))
-    m = open_[:3]
+    if off:
+        lines.append("Not for slips: " + "; ".join(f"{l['pick']} ({_short((l.get('context') or {}).get('reason'))})" for l in off[:3])
+                     + (f" and {len(off) - 3} more" if len(off) > 3 else ""))
+    m = good[:3]
     if len(m) >= 2:
         ch = 1.0
         for l in m: ch *= l.get("pModel") or 0

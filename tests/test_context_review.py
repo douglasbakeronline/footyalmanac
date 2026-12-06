@@ -44,10 +44,11 @@ class Due(unittest.TestCase):
     def test_first_read_then_one_near_the_start(self):
         l = leg()
         self.assertTrue(CX.due(None, l, NOW))
-        old = {"at": "2026-11-14T09:00:00Z"}
+        l["cxCard"] = True                                             # the Card keeps its line-up read
+        old = {"at": "2026-11-14T09:00:00Z", "rule": CX.RULE}
         self.assertFalse(CX.due(old, l, NOW + timedelta(hours=1)))
         self.assertTrue(CX.due(old, l, NOW + timedelta(hours=4)))      # within 3 hours of a 15:00 start
-        self.assertFalse(CX.due({"at": "2026-11-14T13:00:00Z"}, l, NOW + timedelta(hours=4, minutes=30)))
+        self.assertFalse(CX.due({"at": "2026-11-14T13:00:00Z", "rule": CX.RULE}, l, NOW + timedelta(hours=4, minutes=30)))
 
     def test_not_after_the_start_or_too_far_ahead(self):
         self.assertFalse(CX.due(None, leg(when=NOW - timedelta(minutes=5)), NOW))
@@ -58,7 +59,7 @@ class Review(unittest.TestCase):
     def test_review_attaches_and_keeps_verdicts(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(CX, "ARCHIVE", d):
             calls = []
-            def post(body): calls.append(body); return reply({"verdict": "clear", "reason": "fine", "sources": SRC})
+            def post(body): calls.append(body); return reply({"call": "banker", "flags": [], "reason": "fine", "sources": SRC})
             L = [leg("A"), leg("B")]
             rep = {}
             self.assertEqual(CX.review(L, NOW, rep, post=post), 2)
@@ -95,7 +96,7 @@ class Veto(unittest.TestCase):
         self.assertIsNone(G.card_fault(l))
         l["context"] = {"verdict": "against", "reason": "five starters rested (BBC)"}
         self.assertIn("context check reads against", G.card_fault(l))
-        l["context"] = {"verdict": "caution", "reason": "x"}
+        l["context"] = {"verdict": "caution", "reason": "x"}          # a caution from before 6 Dec 2026 hedged: no veto
         self.assertIsNone(G.card_fault(l))
         with mock.patch.object(G, "CARD_CONTEXT", False):
             l["context"] = {"verdict": "against"}
@@ -133,18 +134,21 @@ class Budget(unittest.TestCase):
         d = dict(leg("D"), sport="football", pModel=0.88)
         self.assertEqual([x["pick"] for x in sorted([a, b, c, d], key=CX.priority)], ["C", "D", "B", "A"])
 
-    def test_models_by_sport(self):
-        self.assertEqual(CX.model_for({"sport": "football"}), CX.MODEL)
-        self.assertEqual(CX.model_for({"sport": "nba"}), CX.MODEL)
+    def test_models_by_kind(self):
+        # 6 Dec 2026: the Card's picks on MODEL, every other read on CHEAP_MODEL
+        self.assertEqual(CX.model_for({"sport": "football"}), CX.CHEAP_MODEL)
         self.assertEqual(CX.model_for({"sport": "tennis"}), CX.CHEAP_MODEL)
+        self.assertEqual(CX.model_for({"sport": "football", "cxCard": True}), CX.MODEL)
         self.assertEqual(CX.model_for({"sport": "tennis", "cxCard": True}), CX.MODEL)
 
     def test_daily_cap_holds_across_builds(self):
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(CX, "ARCHIVE", d), mock.patch.object(CX, "DAILY_READS", 3):
+        card = lambda p: dict(leg(p), cxCard=True)
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(CX, "ARCHIVE", d), mock.patch.object(CX, "DAILY_READS", 3), \
+                mock.patch.object(CX, "LIST_SHARE", 0):
             post = lambda body: reply({"verdict": "clear", "reason": "ok", "sources": SRC})
-            self.assertEqual(CX.review([leg(f"P{i}") for i in range(5)], NOW, {}, post=post), 3)
-            self.assertEqual(CX.review([leg(f"Q{i}") for i in range(5)], NOW + timedelta(hours=1), {}, post=post), 0)
-            self.assertEqual(CX.review([leg(f"R{i}") for i in range(5)], NOW + timedelta(days=1), {}, post=post), 0)  # those picks have started by then
+            self.assertEqual(CX.review([card(f"P{i}") for i in range(5)], NOW, {}, post=post), 3)
+            self.assertEqual(CX.review([card(f"Q{i}") for i in range(5)], NOW + timedelta(hours=1), {}, post=post), 0)
+            self.assertEqual(CX.review([card(f"R{i}") for i in range(5)], NOW + timedelta(days=1), {}, post=post), 0)  # those picks have started by then
 
 
 MSG = ('{"type":"error","error":{"type":"invalid_request_error","message":"You have reached your specified API '
