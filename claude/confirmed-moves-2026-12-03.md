@@ -135,3 +135,22 @@ it stops being a gap and is checked again with no change here. Tests:
 `tests/test_confirm_moves.py` `ConfirmCodes` (the skip, the no-gap case, and
 the window-only refusal itself). No board row changes: those leagues' rows
 were never moved by this step. No Card rule touched (`CARD_RULE` 14).
+
+## 6 Dec 2026: a game brought into the window from past its end
+
+The 22:55 UTC build of 5 Dec warned "pt.1: API-Football fixture(s) with no
+row on the board: Académico de Viseu v FC Arouca 2026-12-11 (board
+2026-12-13)". The TV picks moved the game two days earlier; openfootball
+still dates it 13 Dec, past the board's last day (11 Dec), and
+`confirm_moves` read only rows dated up to `end`, so it never looked. The
+game would have stayed off the board until 13 Dec came into the window (the
+7 Dec build), losing a day or more of prices and Card reach for a core
+league. `confirm_moves` now also reads unplayed rows up to `close` (3) days
+past `end`, and moves one only when the agreed listing (API-Football and ESPN
+within 15 minutes, as before) falls inside the window; a row and listing both
+past the end are left alone, not on the board yet by design. Tests:
+`tests/test_confirm_moves.py` `BroughtIntoTheWindow` (fails on the old code).
+First CI read to check: the next build should print "confirmed pt.1: 1
+fixture(s) moved" and drop the pt.1 unboarded warning, unless ESPN does not
+list the game yet, which prints it under "not moved". No Card rule touched
+(`CARD_RULE` 14).
