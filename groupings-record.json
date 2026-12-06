@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T22:00:00Z",
+ "graded": "2026-12-06T22:49:00Z",
  "overall": {
   "groups": 185,
   "settled": 182,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 182.43,
   "clv": {
    "n": 236,
-   "shortened": 89,
-   "drifted": 93,
-   "mean": -0.0013
+   "shortened": 88,
+   "drifted": 94,
+   "mean": -0.0016
   }
  },
  "cardLegsBySport": {
@@ -94,9 +94,9 @@
   "unitsReturnedBest": 10.42,
   "clv": {
    "n": 28,
-   "shortened": 7,
-   "drifted": 13,
-   "mean": -0.0101
+   "shortened": 6,
+   "drifted": 14,
+   "mean": -0.0121
   }
  },
  "cardLiveRule": 14,
@@ -219,17 +219,17 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 149,
-   "won": 126,
-   "rate": 0.8456,
-   "quoted": 0.872,
-   "returned": 140.82,
-   "ret": -0.0549
+   "n": 150,
+   "won": 127,
+   "rate": 0.8467,
+   "quoted": 0.8714,
+   "returned": 142.0,
+   "ret": -0.0533
   },
   "notAtBook": {
-   "n": 324,
-   "won": 303,
-   "rate": 0.9352,
+   "n": 325,
+   "won": 304,
+   "rate": 0.9354,
    "quoted": 0.9159
   },
   "unchecked": {
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 47,
-     "won": 38,
-     "rate": 0.8085,
-     "quoted": 0.8334,
-     "returned": 44.89,
-     "ret": -0.0449
+     "n": 48,
+     "won": 39,
+     "rate": 0.8125,
+     "quoted": 0.8323,
+     "returned": 46.07,
+     "ret": -0.0402
     },
     "notAtBook": {
      "n": 11,
@@ -293,9 +293,9 @@
      "ret": -0.0608
     },
     "notAtBook": {
-     "n": 309,
-     "won": 288,
-     "rate": 0.932,
+     "n": 310,
+     "won": 289,
+     "rate": 0.9323,
      "quoted": 0.9186
     },
     "unchecked": {
@@ -838,9 +838,9 @@
    "unitsReturnedBest": 57.5,
    "clv": {
     "n": 111,
-    "shortened": 34,
-    "drifted": 44,
-    "mean": -0.0072
+    "shortened": 33,
+    "drifted": 45,
+    "mean": -0.0077
    }
   },
   "Card 3x": {
@@ -1155,9 +1155,9 @@
   "unitsReturnedBest": 66.42,
   "clv": {
    "n": 126,
-   "shortened": 42,
-   "drifted": 51,
-   "mean": -0.0053
+   "shortened": 41,
+   "drifted": 52,
+   "mean": -0.0058
   }
  },
  "cardWide": {
@@ -1307,9 +1307,9 @@
   "unitsReturnedBest": 6.99,
   "clv": {
    "n": 17,
-   "shortened": 10,
-   "drifted": 5,
-   "mean": 0.0152
+   "shortened": 9,
+   "drifted": 6,
+   "mean": 0.0117
   }
  },
  "cardDaily": {
@@ -1332,9 +1332,9 @@
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 49,
-   "shortened": 21,
-   "drifted": 19,
-   "mean": 0.0007
+   "shortened": 20,
+   "drifted": 20,
+   "mean": -0.0005
   }
  },
  "cardListLong": {
@@ -1533,9 +1533,9 @@
    "unitsReturnedBest": 10.42,
    "clv": {
     "n": 28,
-    "shortened": 7,
-    "drifted": 13,
-    "mean": -0.0101
+    "shortened": 6,
+    "drifted": 14,
+    "mean": -0.0121
    }
   }
  },
@@ -1560,9 +1560,9 @@
    "unitsReturnedBest": 53.98,
    "clv": {
     "n": 80,
-    "shortened": 24,
-    "drifted": 33,
-    "mean": -0.0046
+    "shortened": 23,
+    "drifted": 34,
+    "mean": -0.0053
    }
   },
   "Daytime": {
@@ -1743,7 +1743,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.32,
+       "lastOdds": 1.4,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1849,7 +1849,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.32,
+       "lastOdds": 1.4,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1935,7 +1935,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.32,
+       "lastOdds": 1.4,
        "lockOdds": 1.31,
        "lockBest": 1.31,
        "lockBook": null,
