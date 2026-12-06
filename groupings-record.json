@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T16:52:27Z",
+ "graded": "2026-12-06T19:18:52Z",
  "overall": {
   "groups": 185,
   "settled": 182,
@@ -22,7 +22,7 @@
    "n": 236,
    "shortened": 89,
    "drifted": 93,
-   "mean": -0.001
+   "mean": -0.0011
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 28,
    "shortened": 7,
    "drifted": 13,
-   "mean": -0.0075
+   "mean": -0.0081
   }
  },
  "cardLiveRule": 14,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 145,
+   "n": 146,
    "won": 124,
-   "rate": 0.8552,
-   "quoted": 0.8715,
+   "rate": 0.8493,
+   "quoted": 0.8718,
    "returned": 138.78,
-   "ret": -0.0429
+   "ret": -0.0495
   },
   "notAtBook": {
-   "n": 320,
-   "won": 299,
-   "rate": 0.9344,
-   "quoted": 0.9156
+   "n": 321,
+   "won": 300,
+   "rate": 0.9346,
+   "quoted": 0.9158
   },
   "unchecked": {
    "n": 56,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 70,
+     "n": 71,
      "won": 63,
-     "rate": 0.9,
+     "rate": 0.8873,
      "quoted": 0.9102,
      "returned": 67.46,
-     "ret": -0.0363
+     "ret": -0.0499
     },
     "notAtBook": {
-     "n": 305,
-     "won": 284,
-     "rate": 0.9311,
-     "quoted": 0.9183
+     "n": 306,
+     "won": 285,
+     "rate": 0.9314,
+     "quoted": 0.9186
     },
     "unchecked": {
      "n": 13,
@@ -739,7 +739,7 @@
    "football|covadonga|l'entregu|2026-12-06": 1.3,
    "football|managua|unan managua|2026-12-06": 1.2,
    "football|aresimi|struga|2026-12-06": 1.5,
-   "nba|new york knicks|washington wizards|2026-12-06": 1.2,
+   "nba|new york knicks|washington wizards|2026-12-06": 1.22,
    "ncaab|lamar cardinals|northwestern state demons|2026-12-06": 0,
    "ncaab|cal state fullerton titans|long beach state beach|2026-12-06": -1,
    "ncaab|stephen f. austin lumberjacks|east texas a&m lions|2026-12-06": 0,
@@ -760,7 +760,7 @@
    "ncaab|james madison dukes|longwood lancers|2026-12-06": 0,
    "ncaab|texas a&m aggies|arkansas-pine bluff golden lions|2026-12-06": 0,
    "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": 0,
-   "football|montego bay united|treasure beach|2026-12-06": 1.15,
+   "football|montego bay united|treasure beach|2026-12-06": 1.18,
    "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 0,
@@ -840,7 +840,7 @@
     "n": 111,
     "shortened": 34,
     "drifted": 44,
-    "mean": -0.0065
+    "mean": -0.0067
    }
   },
   "Card 3x": {
@@ -1157,7 +1157,7 @@
    "n": 126,
    "shortened": 42,
    "drifted": 51,
-   "mean": -0.0048
+   "mean": -0.0049
   }
  },
  "cardWide": {
@@ -1309,7 +1309,7 @@
    "n": 17,
    "shortened": 10,
    "drifted": 5,
-   "mean": 0.0193
+   "mean": 0.0184
   }
  },
  "cardDaily": {
@@ -1334,7 +1334,7 @@
    "n": 49,
    "shortened": 21,
    "drifted": 19,
-   "mean": 0.0021
+   "mean": 0.0018
   }
  },
  "cardListLong": {
@@ -1535,7 +1535,7 @@
     "n": 28,
     "shortened": 7,
     "drifted": 13,
-    "mean": -0.0075
+    "mean": -0.0081
    }
   }
  },
@@ -1562,7 +1562,7 @@
     "n": 80,
     "shortened": 24,
     "drifted": 33,
-    "mean": -0.0037
+    "mean": -0.0039
    }
   },
   "Daytime": {
@@ -1743,7 +1743,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.28,
+       "lastOdds": 1.3,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1849,7 +1849,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.28,
+       "lastOdds": 1.3,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1935,7 +1935,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.28,
+       "lastOdds": 1.3,
        "lockOdds": 1.31,
        "lockBest": 1.31,
        "lockBook": null,
