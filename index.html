@@ -311,6 +311,14 @@ details.how p{margin-top:8px;padding-left:22px}
 .slip-total b{display:block;font-family:var(--f-num);font-size:24px;margin:2px 0}
 .slip-total small,.slip small{display:block;font-size:12px;color:var(--mute);line-height:1.4}
 .slip-note{font-size:13.5px;color:var(--ink-2);line-height:1.5;margin:12px 0}
+/* the slip's shape, before it is placed (6 Dec 2026) */
+.slip-flags{margin:14px 0 0;border:1px solid var(--away);background:var(--surface)}
+.slip-flags h4{margin:0;padding:8px 12px 0;font:700 var(--t-xs) var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--away)}
+.slip-flags ul{list-style:none;margin:0;padding:4px 12px 8px}
+.slip-flags li{padding:6px 0;border-top:1px solid var(--rule-soft);font-size:13.5px;line-height:1.5;color:var(--ink-2)}
+.slip-flags li:first-child{border-top:0}
+.slip-flags b{color:var(--ink)}
+.slip .slip-short{color:var(--away)}
 .slip{width:100%;border-collapse:collapse;font-size:var(--t-base)}
 .slip th{font-family:var(--f-ui);font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink)}
 .slip td{padding:8px 6px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
@@ -1087,9 +1095,10 @@ button.chip:focus-visible{outline:2px solid var(--home);outline-offset:2px}
 .lgrp{display:flex;align-items:baseline;gap:10px;padding:10px 12px 4px;font:700 10.5px var(--f-ui);
   letter-spacing:.08em;text-transform:uppercase;color:var(--mute-ink,var(--mute))}
 .lgrp b{color:var(--ink)} .lgrp .n{font:600 var(--t-xs) var(--f-num);letter-spacing:0;text-transform:none;color:var(--mute-ink,var(--mute))}
-/* a price under 1.05 on a Daily List row (27 Nov 2026) */
-.shortpx{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px solid var(--away);border-radius:3px;
-  font:700 10px var(--f-ui);letter-spacing:.04em;text-transform:uppercase;color:var(--away);white-space:nowrap}
+/* a price under 1.10 on a Daily List row (27 Nov 2026; 1.05 until 6 Dec 2026) */
+.shortpx{display:table;margin:3px 0 0 auto;padding:1px 3px;border:1px solid var(--away);border-radius:3px;box-sizing:border-box;
+  font:700 9px/1.3 var(--f-ui);letter-spacing:0;text-transform:uppercase;text-align:center;color:var(--away)}
+.shortpx span{display:block;white-space:nowrap}
 .bandtab{margin:22px 0 6px;border:1px solid var(--rule);background:var(--surface);padding:14px 16px}
 .bandtab h3{font-family:var(--f-display);font-size:18px;font-weight:400;text-transform:uppercase;letter-spacing:.01em;margin:0}
 .bandtab p{margin:4px 0 10px;font-size:var(--t-sm);color:var(--ink-2)}
@@ -3820,6 +3829,13 @@ function appendFixture(sec, g, i, dayDate, btts){
    bookmaker input, by Douglas's decision), with fair odds (1 / chance) and a
    plain verdict per leg. Legs are treated as independent, which is how an
    accumulator settles. Douglas, 30 Sep 2026. */
+/* 6 Dec 2026 (claude/short-legs-2026-12-06.md, Douglas after an eight-fold
+   lost on Virtus at 1.07: "Yes"): the run also counts the legs, names the
+   ones priced under the slip floor with what they add to the payout, and
+   names the legs that are blind spots or not Daily List picks. slipMin and
+   SLIP_LEGS_MAX are function and var so they are safe whenever this runs. */
+function slipMin(){ return 1.10; }          // groupings.SLIP_ODDS_MIN
+var SLIP_LEGS_MAX = 5;                      // the Card's and the Bets slip's most legs
 function starredLegs(){
   const legs = [];
   upcoming.forEach(day => day.games.forEach(g => {
@@ -3833,6 +3849,7 @@ function starredLegs(){
     if(g.celtic) warn.push("Celtic's Law: " + g.celtic.reasons.join("; "));
     if(g.unrated) warn.push("a side has no rating on file");
     legs.push({name: `${g.home.name} v ${g.away.name}`, pick, p: g.p[k], acc: g.accuracy,
+      blind: !!(g.celtic || g.unrated), px: k === "d" ? null : itemPrice({kind: "football", g}),
       list: g.list, reserve: g.reserve, warn, where: `Football · ${g.leagueName}`, when: g.kickoff,
       cx: cxFor("football", g.home.name, g.away.name)});
   }));
@@ -3844,6 +3861,7 @@ function starredLegs(){
     const warn = [];
     if(/qualif/i.test(g.label || "")) warn.push("a qualifying round: thin ratings, and not what was tested");
     legs.push({name: `${g.home} v ${g.away}`, pick: g.pick, p: g.confidence, acc: g.accuracy,
+      px: itemPrice({kind: "sport", g}),
       list: g.list, reserve: g.reserve, warn, when: g.when, cx: cxFor(g.sport, g.home, g.away),
       where: g.sport === "tennis" ? `Tennis · ${g.label}` : `${OG_SPORT[g.sport] || g.sport} · ${g.label}`});
   });
@@ -3853,6 +3871,8 @@ function starredLegs(){
     if(l.p < 0.62) l.warn.push("under Firm (62%): close to a coin flip on the model's numbers");
     l.verdict = l.list && !l.warn.length ? "Strong" : (l.warn.length ? "Wary" : (l.reserve ? "Reserve" : "Wary"));
     if(l.verdict === "Wary" && !l.warn.length) l.warn.push("under this sport's Daily List bar");
+    // a short price is not a doubt about the pick, so it never changes the verdict
+    l.short = !!(l.px && l.px < slipMin());
   });
   return legs;
 }
@@ -3910,11 +3930,12 @@ function runSlip(){
       <td class="n">${pct(l.p)}%<small>${fairOdds(l.p)}</small></td>
       <td class="n">${l.acc ? pct(l.acc.hit) + "%" : "–"}<small>${l.acc ? (accLive(l.acc) ? "live at " : "tested at ") + bandLabel(l.acc) : ""}</small></td>
       <td><span class="verdict">${l.verdict}</span>${l.warn.length ? `<small>${l.warn.map(w => w[0].toUpperCase() + w.slice(1)).join(". ")}.</small>`
-        : `<small>${l.list ? "Clears the Daily List bar." : "Below the bar, Firm or better."}</small>`}${l.cx ? ogContext({context: l.cx}) : ""}</td>
+        : `<small>${l.list ? "Clears the Daily List bar." : "Below the bar, Firm or better."}</small>`}${l.short ? `<small class="slip-short">Too short for a slip: priced ${l.px.toFixed(2)}.</small>` : ""}${l.cx ? ogContext({context: l.cx}) : ""}</td>
     </tr>`).join("");
   const strong = legs.filter(l => l.verdict === "Strong").length;
   const wary = legs.filter(l => l.verdict === "Wary").length;
   const cxAgainst = legs.filter(l => l.cx && (l.cx.verdict === "against" || cxOff(l.cx))).length;
+  const flags = slipFlags(legs);
   return `
     <div class="slip-total">
       <div><span>All ${legs.length} land</span><b>${(all * 100).toFixed(all < 0.1 ? 1 : 0)}%</b>
@@ -3922,11 +3943,34 @@ function runSlip(){
       <div><span>Loses</span><b>${((1 - all) * 100).toFixed(0)}%</b><small>of the time, on these numbers</small></div>
       <div><span>Verdicts</span><b>${strong} strong</b><small>${wary} to be wary of${cxAgainst ? ` · ${cxAgainst} the context check marks not for slips` : ""}</small></div>
     </div>
+    ${flags.length ? `<div class="slip-flags"><h4>Before you place it</h4><ul>${flags.map(f => `<li>${f}</li>`).join("")}</ul></div>` : ""}
     <p class="slip-note">${legs.length > 1 ? `Weakest leg: <b>${weakest.pick}</b> at ${pct(weakest.p)}%.
       Without it, the rest land ${(without * 100).toFixed(0)}% of the time. ` : ""}Fair odds are 1 ÷ the site's chance,
       not a bookmaker's price; a bookmaker pays less, and the gap widens with every leg.</p>
     <div class="tscroll"><table class="slip"><thead><tr><th>Pick</th><th class="n">Chance</th><th class="n">Landed</th><th>Verdict</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
+}
+
+// What is wrong with the slip's shape, in plain lines (6 Dec 2026): too many
+// legs, legs too short to earn their place, blind spots, legs off the list.
+function slipFlags(legs){
+  const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const out = [], names = a => a.map(l => e(l.pick)).join(", ");
+  if(legs.length > SLIP_LEGS_MAX)
+    out.push(`<b>${legs.length} legs.</b> The Card and the slip on the Bets tab stop at ${SLIP_LEGS_MAX}. Every leg past that is one more way to lose the lot.`);
+  const short = legs.filter(l => l.short);
+  if(short.length){
+    const m = short.reduce((a, l) => a * l.px, 1), one = short.length === 1;
+    out.push(`<b>Too short for a slip:</b> ${short.map(l => `${e(l.pick)} (${l.px.toFixed(2)})`).join(", ")}.
+      ${one ? "It multiplies" : "Together they multiply"} the payout by ${m.toFixed(2)} and ${one ? "is one more way" : `are ${short.length} more ways`} to lose it.`);
+  }
+  const blind = legs.filter(l => l.blind);
+  if(blind.length)
+    out.push(`<b>Blind ${blind.length === 1 ? "spot" : "spots"}:</b> ${names(blind)}. The model is flagged as not seeing ${blind.length === 1 ? "this game" : "these games"} properly, so ${blind.length === 1 ? "it is" : "they are"} kept off the Daily List and the reserve.`);
+  const offl = legs.filter(l => !l.list && !l.blind);
+  if(offl.length)
+    out.push(`<b>Not Daily List ${offl.length === 1 ? "pick" : "picks"}:</b> ${offl.map(l => e(l.pick) + (l.reserve ? " (reserve)" : "")).join(", ")}. Under the bar the list is tested at.`);
+  return out;
 }
 
 // The Daily List's row for an item, shared with Starred so both draw a pick
@@ -4226,12 +4270,16 @@ function renderStarred(){
    (60%+, 70%+, 80%+, 90%+, default 70%+) sets how far down it reaches. The
    sport tabs, the football board and Starred are back to their own runs.
    LBANDS stays for How it went's table by sport and band. A price under 1.05
-   is still marked Short. Display only: no pick, flag or grade changes. */
+   is still marked Short. Display only: no pick, flag or grade changes.
+   6 Dec 2026 (claude/short-legs-2026-12-06.md, Douglas after Virtus 2-2 Murata
+   at 1.07: "Yes"): the line is 1.10, the floor of every slip the site builds
+   (groupings.SLIP_ODDS_MIN; tests/test_short_legs.py keeps the two equal), and
+   the mark reads "Too short for a slip". */
 const LBANDS = [
   {k: "90", lo: .90, label: "90%+"}, {k: "85", lo: .85, label: "85-89%"}, {k: "80", lo: .80, label: "80-84%"},
   {k: "75", lo: .75, label: "75-79%"}, {k: "70", lo: .70, label: "70-74%"}, {k: "60", lo: .60, label: "60-69%"},
   {k: "0", lo: 0, label: "Under 60%"}];
-const SHORT_PRICE = 1.05;    // under this a pick pays too little to matter in a slip
+const SHORT_PRICE = slipMin();    // under this a pick is too short for a slip: no slip the site builds takes it
 // whole percentages, as the confidence filter and the row read them (inBand)
 const lbOf = c => { const v = Math.round((c || 0) * 100); return LBANDS.find(b => v >= Math.round(b.lo * 100)) || LBANDS[LBANDS.length - 1]; };
 const lbSigned = x => (x >= 0 ? "+" : "\u2212") + Math.abs(x * 100).toFixed(1) + "%";
@@ -4252,7 +4300,7 @@ function dayRows(sec, rows, date, o){
       const c = sec.children[j].querySelector && sec.children[j].querySelector(".conf"); if(!c) continue;
       if(r.reserve) c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Reserve: just under its sport's bar for the Daily List. Graded apart from the list.">Reserve</span>`);
       const px = itemPrice(r.it);
-      if(px && px < SHORT_PRICE && !lbSettled(r.it)) c.insertAdjacentHTML("beforeend", `<span class="shortpx" title="Priced ${px.toFixed(2)}: it lands about as often as quoted, but pays too little to add much to a slip.">Short ${px.toFixed(2)}</span>`);
+      if(px && px < SHORT_PRICE && !lbSettled(r.it)) c.insertAdjacentHTML("beforeend", `<span class="shortpx" title="Priced ${px.toFixed(2)}: it wins often, but it adds pennies to an accumulator and is still one more way to lose it. No slip the site builds takes a pick under ${SHORT_PRICE.toFixed(2)}."><span>Too short</span><span>for a slip</span></span>`);
     }
   });
 }
@@ -8350,8 +8398,8 @@ function renderToday(){
     <!-- 17 Nov 2026, Douglas: "at least one or two cards a day just made up of the daily list picks ... having no cards is awful". The List card, in the open. -->
     <section class="tb-win tb-list"><h3 class="tb-h">The List card <small>the Daily List's own picks combined to 2x; on trial, each with its tested chance</small></h3>
       ${lists.length ? `<div class="og-grid">${lists.map(ogCard).join("")}</div>`
-        : listsAll.length ? betsEmpty("List card") : `<div class="empty">No List card on ${fmtDay(day.date)} yet: the Daily List's priced picks (college sports left out) don't reach 2x in ten. It is rebuilt on every build as prices and picks arrive.</div>`}
-      <p class="tb-snap"><b>How it is built.</b> The Daily List's picks with a bookmaker price, college sports left out, the model's strongest first, added one at a time until the slip pays 2x: the <b>List 2x</b> from picks at 1.15 or more (up to six), and when that cannot be made the <b>List long</b> from any price (up to ten). "Tested" is the chance it lands on the ledger's own landed rates by sport and price band; "Model" is the model's. The pattern review behind it (17 Nov): the list lands as quoted in every cut, by sport, side, band, price, day and time, so this is the list's winners combined, not a value rule, and every extra pick adds the bookmaker's margin again. Graded apart (List 2x and List long on their own lines); staking is yours.</p>
+        : listsAll.length ? betsEmpty("List card") : `<div class="empty">No List card on ${fmtDay(day.date)} yet: the Daily List's picks priced 1.10 or more (college sports left out) don't reach 2x in ten. It is rebuilt on every build as prices and picks arrive.</div>`}
+      <p class="tb-snap"><b>How it is built.</b> The Daily List's picks with a bookmaker price, college sports left out, the model's strongest first, added one at a time until the slip pays 2x: the <b>List 2x</b> from picks at 1.15 or more (up to six), and when that cannot be made the <b>List long</b> from picks at 1.10 or more (up to ten; any price until 6 Dec, when the floor every slip here now keeps went in: a pick under 1.10 adds pennies and is one more way to lose). "Tested" is the chance it lands on the ledger's own landed rates by sport and price band; "Model" is the model's. The pattern review behind it (17 Nov): the list lands as quoted in every cut, by sport, side, band, price, day and time, so this is the list's winners combined, not a value rule, and every extra pick adds the bookmaker's margin again. Graded apart (List 2x and List long on their own lines); staking is yours.</p>
       ${ledgerFold("list")}</section>
     ${slipSection(day.date)}
     ${edgeSection(day.date)}

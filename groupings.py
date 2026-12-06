@@ -2390,12 +2390,23 @@ def is_model(name): return str(name).startswith("Model")
 # and the List long, up to LIST_LONG_LEGS legs at any price, so a day whose
 # list is all short favourites still has a card. College sports are left
 # out (LIST_SPORTS_OFF): rarely priced in the UK, and under quote away.
-LIST_KINDS = [("List 2x", 2.0, 1.15, 6), ("List long", 2.0, 1.0, 10)]
+# 6 Dec 2026 (claude/short-legs-2026-12-06.md), Douglas, after Virtus 2-2
+# Murata at 1.07 lost him an eight-fold whose three legs under 1.10 had added
+# a fifth to the payout: "Yes" to no leg under 1.10 in any slip the site
+# builds. SLIP_ODDS_MIN is that floor. The List long had taken any price, and
+# that day's carried Johor at 1.04 and Virtus at 1.05; it now starts at the
+# floor, as the Daily 2x always has (DAILY_ODDS_MIN). On the results ledger
+# list picks under 1.10 won 345 of 359 and returned 353.52 for 359 staked:
+# one in twenty-six loses, and each adds pennies. The owner's call, not a
+# gate pass (the List long's own record is four groups); `LIST_KINDS` with
+# 1.0 for the List long rolls it back.
+SLIP_ODDS_MIN = 1.10
+LIST_KINDS = [("List 2x", 2.0, 1.15, 6), ("List long", 2.0, SLIP_ODDS_MIN, 10)]
 LIST_ODDS_MIN = 1.15
 LIST_LEGS_MAX = 6
 LIST_LONG_LEGS = 10
 LIST_SPORTS_OFF = {"ncaab", "cfb"}
-RISK.update({"List 2x": "On trial: the list's picks, 1.15+", "List long": "On trial: the list's picks, any price"})
+RISK.update({"List 2x": "On trial: the list's picks, 1.15+", "List long": f"On trial: the list's picks, {SLIP_ODDS_MIN:.2f}+"})
 def is_list(name): return str(name).startswith(("List", "Daily"))
 def is_list_long(name): return str(name) == "List long"
 
