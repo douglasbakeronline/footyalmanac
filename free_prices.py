@@ -92,6 +92,7 @@ BF_TYPES = {"football": "1", "tennis": "2", "rugby": "5", "nrl": "1477", "nba": 
             "wnba": "7522", "nfl": "6423", "cfb": "6423", "nhl": "7524", "mlb": "7511"}
 BF_TTL = 30 * 60            # a sport's catalogue and prices, re-read at most every 30 minutes
 BF_BOOK_BATCH = 40          # listMarketBook with best offers: weight 5 a market, 200 a call
+BF_PAUSE_H = 24             # 6 Dec 2026: a login refused with HTTP 403 pauses the source this long
 
 def _bf_session(key, user, pw, cache_dir, post):
     # Never written to disk: .afcache is an Actions cache on a public repo, and a
@@ -117,11 +118,26 @@ def price_betfair(L, dates, report, cache_dir=None, post=None, now=None):
         report["betfair"] = "no key" if not (key and user and pw) else "no legs"; return
     cache_dir = _cache_dir(cache_dir)
     post = post or (lambda u, d, h: _http(u, d, h, "POST"))
+    now = now or datetime.now(timezone.utc)
     rep = {"calls": 0, "legs": len(want), "matched": 0, "markets": 0}
+    # 6 Dec 2026: the login answered HTTP 403 (a location block on GitHub's
+    # runners) on every build from 11 Nov; a 403 pauses the source until
+    # `pausedUntil`, one login a day instead of one a build, as SportsGameOdds'
+    # 429 does (claude/betfair-403-pause-2026-12-06.md)
+    led_path = os.path.join(cache_dir, "betfair-ledger.json")
+    led = _cached(led_path, 40 * 86400) or {}
+    paused = G.parse(led.get("pausedUntil")) if led.get("pausedUntil") else None
+    if paused and paused > now:
+        report["betfair"] = dict(rep, paused=led["pausedUntil"]); return
     try:
         token = _bf_session(key, user, pw, cache_dir, post); rep["calls"] += 1
     except Exception as e:
+        rep["calls"] += 1
+        if str(e).startswith("HTTP 403"):
+            led["pausedUntil"] = rep["paused"] = _iso(now + timedelta(hours=BF_PAUSE_H))
+            _keep(led_path, led)
         report["betfair"] = dict(rep, error=str(e)[:200]); return
+    if led.pop("pausedUntil", None): _keep(led_path, led)
     lo, hi = _window(dates)
     by_type = {}
     for l in want: by_type.setdefault(BF_TYPES[l["sport"]], []).append(l)
@@ -341,7 +357,9 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
     if led.get("pausedUntil"): rep["paused"] = led["pausedUntil"]
     # 11 Nov 2026: the first build with a key matched none of 128 objects; when
     # nothing matches, the log shows what an event and a leg look like
-    if not rep["matched"]:
+    # 6 Dec 2026: not while paused, when no call was made and the sample was
+    # only the stale cache, printed on every build
+    if not rep["matched"] and not paused:
         for lg, legs in by_league.items():
             evs = _cached(os.path.join(cache_dir, f"sgo-{lg}.json"), 40 * 86400) or []
             ev = evs[0] if evs else None
