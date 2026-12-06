@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-price-band-reread: the Card's 1.30-1.60 legs re-read, no change (tag pending)
+
+**What changed:** a note only. HQ's planner again flagged group legs at 1.30-1.60 (121 of 190, z -1.6).
+**Evidence:** the live rule's pool on the results ledger from 29 Oct: 1.30-1.60 109 legs, 74 v the model's 77.1 (z -0.65, -1.4% flat), 1.15-1.30 z +0.42, 1.60-1.90 z -1.69. Under the row's trigger (150 legs, z -2); a margin fault would show in every band and does not. Gates not met, no variant.
+**Files:** `claude/card-price-band-reread-2026-12-06.md`, `RELEASES.md`.
+**Not changed:** `CARD_ODDS`, any Card constant, the model.
+**Roll back:** delete the note.
+
 ## 2026-12-06-sports-check-spellings: the results cross-check reads the board's API-Sports spellings (tag pending)
 
 **For a reader:** nothing on the page changes.
