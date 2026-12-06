@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T14:28:24Z",
+ "graded": "2026-12-06T16:07:02Z",
  "overall": {
   "groups": 185,
   "settled": 182,
@@ -22,7 +22,7 @@
    "n": 236,
    "shortened": 89,
    "drifted": 93,
-   "mean": -0.0011
+   "mean": -0.001
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 28,
    "shortened": 7,
    "drifted": 13,
-   "mean": -0.0084
+   "mean": -0.0075
   }
  },
  "cardLiveRule": 14,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 144,
+   "n": 145,
    "won": 124,
-   "rate": 0.8611,
-   "quoted": 0.8712,
+   "rate": 0.8552,
+   "quoted": 0.8715,
    "returned": 138.78,
-   "ret": -0.0363
+   "ret": -0.0429
   },
   "notAtBook": {
    "n": 320,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 46,
+     "n": 47,
      "won": 38,
-     "rate": 0.8261,
-     "quoted": 0.8315,
+     "rate": 0.8085,
+     "quoted": 0.8334,
      "returned": 44.89,
-     "ret": -0.0241
+     "ret": -0.0449
     },
     "notAtBook": {
      "n": 11,
@@ -840,7 +840,7 @@
     "n": 111,
     "shortened": 34,
     "drifted": 44,
-    "mean": -0.0067
+    "mean": -0.0065
    }
   },
   "Card 3x": {
@@ -1157,7 +1157,7 @@
    "n": 126,
    "shortened": 42,
    "drifted": 51,
-   "mean": -0.0049
+   "mean": -0.0048
   }
  },
  "cardWide": {
@@ -1309,7 +1309,7 @@
    "n": 17,
    "shortened": 10,
    "drifted": 5,
-   "mean": 0.0179
+   "mean": 0.0193
   }
  },
  "cardDaily": {
@@ -1334,7 +1334,7 @@
    "n": 49,
    "shortened": 21,
    "drifted": 19,
-   "mean": 0.0016
+   "mean": 0.0021
   }
  },
  "cardListLong": {
@@ -1535,7 +1535,7 @@
     "n": 28,
     "shortened": 7,
     "drifted": 13,
-    "mean": -0.0084
+    "mean": -0.0075
    }
   }
  },
@@ -1562,7 +1562,7 @@
     "n": 80,
     "shortened": 24,
     "drifted": 33,
-    "mean": -0.004
+    "mean": -0.0037
    }
   },
   "Daytime": {
@@ -1743,7 +1743,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.31,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1849,7 +1849,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.31,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1935,7 +1935,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.31,
+       "lastOdds": 1.28,
        "lockOdds": 1.31,
        "lockBest": 1.31,
        "lockBook": null,
