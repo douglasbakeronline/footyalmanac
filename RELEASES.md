@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-confirm-edge: a game moved into the window from past its end reaches the board (tag pending)
+
+**For a reader:** Académico de Viseu v FC Arouca (Primeira Liga, moved by the TV picks to 11 Dec) shows on its real day once ESPN lists it, instead of waiting until 13 Dec enters the window.
+
+**What changed:** `build.confirm_moves` read only board rows dated up to the window's last day, so a game moved two days earlier from just past it was never checked and sat off the board (the 5 Dec build's pt.1 "no row on the board" warning). It now also reads rows up to 3 days past the end, and moves one only when API-Football and ESPN agree on a kick-off inside the window; both dates past the end are left alone.
+
+**Evidence:** the 22:55 UTC build log of 5 Dec; `tests/test_confirm_moves.py` `BroughtIntoTheWindow` fails on the old code and passes now; full suite 1,833 tests OK, `nametest.py` clear. Note: the 6 Dec section of `claude/confirmed-moves-2026-12-03.md`.
+
+**Files:** `build.py`, `tests/test_confirm_moves.py`, `claude/confirmed-moves-2026-12-03.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the two-source agreement, the 15-minute slack, which leagues are checked, any price, pick, model number or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-05-tennis-pre-start: tennis copies kept before the start, stuck legs settle (tag pending)
 
 **For a reader:** the List 2x of 4 Dec settles (Semenistaja won); future tennis picks re-priced after their start are still graded on the copy published in time.

@@ -219,3 +219,35 @@ class ConfirmCodes(unittest.TestCase):
         n, bad, _ = B.confirm_moves(rows, af, espn, START, END, "deu")
         self.assertEqual(n, 0)
         self.assertTrue(bad)
+
+
+class BroughtIntoTheWindow(unittest.TestCase):
+    """6 Dec 2026, 22:55 UTC build of 5 Dec: Académico de Viseu v FC Arouca,
+    moved two days earlier by the TV picks (API-Football 11 Dec, openfootball
+    still 13 Dec). The board row sat past the window's last day, so
+    confirm_moves never read it and the game was off the board ("no row on the
+    board"). A row up to `close` days past the end now moves when the agreed
+    listing falls inside the window."""
+
+    START, END = date(2026, 12, 5), date(2026, 12, 11)
+
+    def test_moves_into_the_window(self):
+        rows = [row("Académico de Viseu", "FC Arouca", "2026-12-13", "18:00")]
+        af = [src("Academico Viseu", "Arouca", "2026-12-11", "19:45")]
+        espn = lambda d: [src("Académico de Viseu", "Arouca", "2026-12-11", "19:45")]
+        self.assertEqual(B.unboarded(rows, af, self.START, self.END),
+                         ["Académico de Viseu v FC Arouca 2026-12-11 (board 2026-12-13)"])
+        n, bad, refused = B.confirm_moves(rows, af, espn, self.START, self.END, "por")
+        self.assertEqual((n, bad, refused), (1, [], []))
+        self.assertEqual((rows[0]["date"], rows[0]["time"]), ("2026-12-11", "19:45"))
+        self.assertEqual(B.unboarded(rows, af, self.START, self.END), [])
+
+    def test_past_the_window_stays(self):
+        # both dates past the end: not on the board yet by design, nothing asked
+        called = []
+        rows = [row("Académico de Viseu", "FC Arouca", "2026-12-14", "18:00")]
+        af = [src("Academico Viseu", "Arouca", "2026-12-12", "19:45")]
+        n, _, refused = B.confirm_moves(rows, af, lambda d: called.append(d) or [],
+                                        self.START, self.END, "por")
+        self.assertEqual((n, refused, called), (0, [], []))
+        self.assertEqual(rows[0]["date"], "2026-12-14")
