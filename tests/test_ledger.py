@@ -133,6 +133,36 @@ class Ledger(unittest.TestCase):
         self.assertEqual(ug["chase"], {"n": 1, "list": 1, "reserve": 0})     # Fulham v Wolves only
         self.assertEqual(ug["listPicks"], ["2026-11-03 football Fulham v Wolves"])
 
+    def test_game_taken_off_the_board_before_its_start_is_not_chased(self):
+        # 6 Dec 2026: Creighton v Oral Roberts (2 Dec) last on the 28 Nov slate
+        self.r.put("predictions-sports/2026-11-03.json", [
+            sp("7", "2026-11-05T23:00Z", "Creighton Bluejays", "Oral Roberts Golden Eagles", 0.9, "2026-11-03T05:00:00Z", lst=True),
+            sp("8", "2026-11-05T23:30Z", "Utah Jazz", "Boston Celtics", 0.6, "2026-11-03T05:00:00Z")])
+        self.r.put("predictions-sports/2026-11-04.json", [
+            sp("8", "2026-11-05T23:30Z", "Utah Jazz", "Boston Celtics", 0.6, "2026-11-04T05:00:00Z")])
+        # a football league whose whole file went missing a day: a feed gap, still chased
+        self.r.put("predictions/2026-11-02.json", [])
+        out = L.write(now=self.NOW, here=self.r.dir)
+        rows = {r["key"]: r for r in out["rows"]}
+        self.assertEqual(rows["nba|id|7"]["droppedOn"], "2026-11-04")
+        self.assertNotIn("droppedOn", rows["nba|id|8"])
+        self.assertNotIn("droppedOn", rows["football|fulham|wolves|2026-11-03"])
+        ug = out["ungraded"]
+        self.assertEqual(ug["dropped"], {"n": 1, "list": 1, "reserve": 0})
+        self.assertEqual(ug["listPicks"], ["2026-11-03 football Fulham v Wolves"])
+        # back on the board under the same id: the mark goes on the next write
+        self.r.put("predictions-sports/2026-11-05.json", [
+            sp("7", "2026-11-05T23:00Z", "Creighton Bluejays", "Oral Roberts Golden Eagles", 0.9, "2026-11-05T05:00:00Z", lst=True)])
+        out = L.write(now=self.NOW, here=self.r.dir)
+        self.assertNotIn("droppedOn", {r["key"]: r for r in out["rows"]}["nba|id|7"])
+
+    def test_dropped_mark_cleared_on_merge_and_by_a_result(self):
+        old = [{"key": "nba|id|7", "sport": "nba", "start": "2026-11-06T00:00:00Z", "home": "A", "away": "B",
+                "droppedOn": "2026-11-04", "result": None, "first": None, "last": None}]
+        new = [{"key": "nba|id|7", "sport": "nba", "start": "2026-11-06T00:00:00Z", "home": "A", "away": "B",
+                "result": "won", "first": None, "last": None}]
+        self.assertNotIn("droppedOn", L.merge(old, new, now=self.NOW)[0])
+
     def test_played_fixture_with_later_meeting_is_not_marked(self):
         self.r.put("predictions/2026-11-20.json", [
             fb("2026-11-25", "Arsenal", "Leeds United", 0.8, "2026-11-20T05:00:00Z")])

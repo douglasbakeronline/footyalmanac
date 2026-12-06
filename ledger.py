@@ -151,12 +151,18 @@ def predictions(here=HERE, played=None):
             if pub and pub > xs: return True
         return False
     copies = {}          # (sport, home, away) -> [row]
+    files = {}           # folder -> {archive day: (comps, fixture keys)}, for `droppedOn`
     for folder, norm in FOLDERS:
         for path in sorted(glob.glob(os.path.join(here, folder, "*.json"))):
+            day = os.path.basename(path)[:-5]
+            comps, keys = set(), set()
+            files.setdefault(folder, {})[day] = (comps, keys)
             for g in _load(path, []) or []:
                 try: r = norm(g)
                 except Exception: r = None
                 if not r: continue
+                comps.add(r.get("comp")); keys.add(_board_key(r))
+                r["_folder"], r["_file"] = folder, day
                 pub, start = parse_utc(r.get("published")), parse_utc(r["start"])
                 if not pub or pub >= start: continue     # no proof it predates the start
                 # the US sports carry the feed's id, which a moved game keeps
@@ -204,10 +210,48 @@ def predictions(here=HERE, played=None):
             keep = max(c, key=lambda r: r["published"])
             keep = dict(keep)
             if id(c) in later: keep["movedTo"] = later[id(c)]
+            else:
+                gone = dropped_on(c, files)
+                if gone: keep["droppedOn"] = gone
             keep["_dates"] = sorted({r["date"] for r in c})
             keep["_prices"] = [r["_price"] for r in sorted(c, key=lambda r: r["published"]) if r.get("_price")]
             out.append(keep)
     return out
+
+
+def _board_key(r):
+    """How an archive day file names a fixture: the feed's id for the US
+    sports and rugby, the ordered pair otherwise."""
+    if r.get("id") and r["sport"] not in ("football", "tennis"):
+        return ("id", str(r["id"]))
+    return (low(r["home"]), low(r["away"]))
+
+
+def dropped_on(cluster, files):
+    """The first archive day, after the fixture's last copy and before the
+    day it was due to start, whose file lists other games of its competition
+    but not this one: the source took it off the board before the start
+    (6 Dec 2026: Creighton v Oral Roberts, a Daily List pick for 2 Dec, last
+    on ESPN's slate on 28 Nov; MLS game 3s a series made unneeded; Istiqlol v
+    Istaravshan postponed again). Such a game will most likely never have a
+    result, so the ungraded report counts it apart (`dropped`) rather than
+    chasing it. Only a mark: a result that arrives clears it, and nothing is
+    graded from it. Tennis is left out (a draw lists a match only once both
+    players are known). None when the fixture was on every file up to its
+    start, or its whole competition left the files (a feed gap, not a
+    postponement)."""
+    last = max(cluster, key=lambda r: r["published"])
+    if last["sport"] == "tennis": return None
+    folder = last.get("_folder")
+    seen = max((r.get("_file") or "") for r in cluster)
+    due = last["start"][:10]
+    key = _board_key(last)
+    for day in sorted(files.get(folder) or {}):
+        if not (seen < day < due): continue
+        comps, keys = files[folder][day]
+        if last.get("comp") in comps and key not in keys:
+            return day
+    return None
 
 
 # -------------------------------------------------------------------- results
@@ -371,7 +415,7 @@ def ledger_key(r):
 
 
 KEEP = ("sport", "comp", "tour", "id", "date", "start", "timed", "home", "away", "pick", "side",
-        "conf", "list", "reserve", "celtic", "why", "published", "movedTo")
+        "conf", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
 
 
 def band(conf):
@@ -416,6 +460,7 @@ def merge(old_rows, new_rows, now=None):
         if not o:
             rows[n["key"]] = n; continue
         m = {**o, **{k: v for k, v in n.items() if v is not None}}
+        if "droppedOn" not in n: m.pop("droppedOn", None)   # back on the board, or played
         start = parse_utc(n.get("start") or o.get("start"))
         if n.get("result") is None and o.get("result") is not None and not (start and start > now):
             m["result"], m["score"] = o["result"], o.get("score")
@@ -436,7 +481,7 @@ def build_rows(here=HERE):
     for r in predictions(here, played=played):
         res, score = result_of(r, look)
         first, last = attach_prices(r, pool, board)
-        if res is not None: r = {k: v for k, v in r.items() if k != "movedTo"}   # played: not moved
+        if res is not None: r = {k: v for k, v in r.items() if k not in ("movedTo", "droppedOn")}   # played: not moved
         row = {"key": ledger_key(r), **{k: r.get(k) for k in KEEP if r.get(k) is not None},
                "band": band(r.get("conf")), "result": res, "score": score, "first": first, "last": last}
         out.append(row)
@@ -500,8 +545,10 @@ def ungraded(rows, now):
     """Picks still pending UNGRADED_DAYS after their start: counted by sport
     and competition, the list picks named. Those past UNGRADED_STALE days are
     counted apart (`stale`), and a football fixture re-listed for a later
-    date (`movedTo`, postponed) apart again (`moved`, 21 Nov 2026)."""
-    chase, stale, moved = {}, {}, {}
+    date (`movedTo`, postponed) apart again (`moved`, 21 Nov 2026), and a
+    game the source took off the board before its start (`droppedOn`) apart
+    too (`dropped`, 6 Dec 2026)."""
+    chase, stale, moved, dropped = {}, {}, {}, {}
     names = []
     for r in rows:
         if r.get("result") is not None: continue
@@ -509,7 +556,8 @@ def ungraded(rows, now):
         if not start: continue
         age = (now - start).total_seconds() / 86400
         if age < UNGRADED_DAYS: continue
-        tgt = moved if r.get("movedTo") else stale if age >= UNGRADED_STALE else chase
+        tgt = (moved if r.get("movedTo") else dropped if r.get("droppedOn")
+               else stale if age >= UNGRADED_STALE else chase)
         k = f"{r['sport']}|{r.get('comp') or ''}"
         c = tgt.setdefault(k, {"n": 0, "list": 0, "reserve": 0})
         c["n"] += 1; c["list"] += bool(r.get("list")); c["reserve"] += bool(r.get("reserve"))
@@ -519,8 +567,8 @@ def ungraded(rows, now):
                      "reserve": sum(c["reserve"] for c in t.values())}
     order = lambda t: dict(sorted(t.items(), key=lambda kv: (-kv[1]["n"], kv[0])))
     return {"days": UNGRADED_DAYS, "staleDays": UNGRADED_STALE, "chase": tot(chase), "stale": tot(stale),
-            "moved": tot(moved), "byComp": order(chase), "staleByComp": order(stale),
-            "movedByComp": order(moved), "listPicks": sorted(names)}
+            "moved": tot(moved), "dropped": tot(dropped), "byComp": order(chase), "staleByComp": order(stale),
+            "movedByComp": order(moved), "droppedByComp": order(dropped), "listPicks": sorted(names)}
 
 
 def price_cover(rows):
@@ -569,7 +617,8 @@ def report(out, now=None, warn=None):
     line = (f"ungraded: {ug['chase']['n']} picks {ug['days']}+ days past their start with no result "
             f"({ug['chase']['list']} on the Daily List, {ug['chase']['reserve']} reserve); "
             f"{ug['stale']['n']} past {ug['staleDays']} days; "
-            f"{(ug.get('moved') or {}).get('n', 0)} re-listed for a later date (postponed, not chased)")
+            f"{(ug.get('moved') or {}).get('n', 0)} re-listed for a later date (postponed, not chased); "
+            f"{(ug.get('dropped') or {}).get('n', 0)} taken off the board before their start (not chased)")
     top = "; ".join(f"{k} {c['n']}" for k, c in list(ug["byComp"].items())[:8])
     print(f"{'::warning::' if warn and ug['chase']['n'] else ''}{line}" + (f". Most: {top}" if top else ""))
     if warn and ug["listPicks"]:
