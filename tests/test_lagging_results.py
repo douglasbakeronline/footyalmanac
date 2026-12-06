@@ -119,6 +119,50 @@ class FillLagging(unittest.TestCase):
         self.assertEqual((n, un), (0, 1))
         self.assertIsNone(rows[4]["hg"])
 
+    def test_played_late_fills_the_old_row(self):
+        # 6 Dec 2026: Braga v Gil Vicente, dated 16 Aug, played 19 Oct
+        # (claude/postponed-played-late-2026-12-06.md)
+        rows = self.rows()
+        rows[1]["date"] = "2026-08-16"
+        n, _, un = B.fill_lagging(rows, [res("2026-10-19", "Liverpool", "Man City", 1, 2)],
+                                  BEFORE, late=True)
+        self.assertEqual((n, un), (1, 0))
+        self.assertEqual((rows[1]["hg"], rows[1]["ag"], rows[1]["date"]), (1, 2, "2026-10-19"))
+        self.assertEqual(rows[1]["rescheduledFrom"], "2026-08-16")
+        self.assertTrue(rows[1]["playedLate"])
+
+    def test_played_late_off_by_default(self):
+        rows = self.rows()
+        rows[1]["date"] = "2026-08-16"
+        n, _, un = B.fill_lagging(rows, [res("2026-10-19", "Liverpool", "Man City", 1, 2)],
+                                  BEFORE)
+        self.assertEqual((n, un), (0, 1))
+        self.assertIsNone(rows[1]["hg"])
+
+    def test_played_late_needs_the_only_row_of_the_pair(self):
+        rows = self.rows() + [fx("2026-07-01", "Liverpool", "Manchester City")]
+        rows[1]["date"] = "2026-08-16"
+        n, _, un = B.fill_lagging(rows, [res("2026-10-19", "Liverpool", "Man City", 1, 2)],
+                                  BEFORE, late=True)
+        self.assertEqual((n, un), (0, 1))
+        self.assertIsNone(rows[1]["hg"])
+
+    def test_played_late_never_a_played_row(self):
+        rows = self.rows()
+        rows[1].update(date="2026-08-16", hg=0, ag=0)
+        n, _, un = B.fill_lagging(rows, [res("2026-10-19", "Liverpool", "Man City", 1, 2)],
+                                  BEFORE, late=True)
+        self.assertEqual((n, un), (0, 1))
+        self.assertEqual((rows[1]["hg"], rows[1]["date"]), (0, "2026-08-16"))
+
+    def test_played_late_not_past_the_files_last_fixture(self):
+        # a split league's meetings after the split are not in the file
+        rows = [fx("2026-08-16", "Celtic", "Rangers"), fx("2026-10-01", "Hibernian", "Hearts", 1, 1)]
+        n, _, un = B.fill_lagging(rows, [res("2026-11-01", "Celtic", "Rangers", 2, 0)],
+                                  BEFORE, late=True)
+        self.assertEqual((n, un), (0, 1))
+        self.assertIsNone(rows[0]["hg"])
+
     def test_row_before_window_preferred(self):
         rows = [fx("2026-11-21", "Chelsea", "Everton"), fx("2026-11-23", "Chelsea", "Everton")]
         B.fill_lagging(rows, [res("2026-11-21", "Chelsea", "Everton", 1, 0)], date(2026, 11, 22))
