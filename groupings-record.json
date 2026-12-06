@@ -1,14 +1,14 @@
 {
- "graded": "2026-12-06T12:56:09Z",
+ "graded": "2026-12-06T19:35:21Z",
  "overall": {
-  "groups": 184,
+  "groups": 185,
   "settled": 182,
   "won": 55,
   "z": -1.6,
   "lost": 127,
-  "pending": 2,
-  "legs": 682,
-  "legsWon": 496,
+  "pending": 3,
+  "legs": 684,
+  "legsWon": 498,
   "returned": 152.17,
   "staked": 182,
   "returnedBest": 158.28,
@@ -20,8 +20,8 @@
   "unitsReturnedBest": 182.43,
   "clv": {
    "n": 236,
-   "shortened": 88,
-   "drifted": 92,
+   "shortened": 89,
+   "drifted": 93,
    "mean": -0.0011
   }
  },
@@ -75,12 +75,12 @@
   }
  },
  "cardLive": {
-  "groups": 16,
+  "groups": 17,
   "settled": 16,
   "won": 2,
   "z": -2.34,
   "lost": 14,
-  "pending": 0,
+  "pending": 1,
   "legs": 48,
   "legsWon": 28,
   "returned": 5.03,
@@ -93,10 +93,10 @@
   "unitsReturned": 10.06,
   "unitsReturnedBest": 10.42,
   "clv": {
-   "n": 26,
-   "shortened": 6,
-   "drifted": 12,
-   "mean": -0.0096
+   "n": 28,
+   "shortened": 7,
+   "drifted": 13,
+   "mean": -0.0084
   }
  },
  "cardLiveRule": 14,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 140,
-   "won": 120,
-   "rate": 0.8571,
-   "quoted": 0.8725,
-   "returned": 133.86,
-   "ret": -0.0439
+   "n": 146,
+   "won": 124,
+   "rate": 0.8493,
+   "quoted": 0.8718,
+   "returned": 138.78,
+   "ret": -0.0495
   },
   "notAtBook": {
-   "n": 320,
-   "won": 299,
-   "rate": 0.9344,
-   "quoted": 0.9156
+   "n": 321,
+   "won": 300,
+   "rate": 0.9346,
+   "quoted": 0.9158
   },
   "unchecked": {
    "n": 56,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 42,
-     "won": 34,
-     "rate": 0.8095,
-     "quoted": 0.8321,
-     "returned": 39.97,
-     "ret": -0.0483
+     "n": 47,
+     "won": 38,
+     "rate": 0.8085,
+     "quoted": 0.8334,
+     "returned": 44.89,
+     "ret": -0.0449
     },
     "notAtBook": {
      "n": 11,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 70,
+     "n": 71,
      "won": 63,
-     "rate": 0.9,
+     "rate": 0.8873,
      "quoted": 0.9102,
      "returned": 67.46,
-     "ret": -0.0363
+     "ret": -0.0499
     },
     "notAtBook": {
-     "n": 305,
-     "won": 284,
-     "rate": 0.9311,
-     "quoted": 0.9183
+     "n": 306,
+     "won": 285,
+     "rate": 0.9314,
+     "quoted": 0.9186
     },
     "unchecked": {
      "n": 13,
@@ -739,7 +739,7 @@
    "football|covadonga|l'entregu|2026-12-06": 1.3,
    "football|managua|unan managua|2026-12-06": 1.2,
    "football|aresimi|struga|2026-12-06": 1.5,
-   "nba|new york knicks|washington wizards|2026-12-06": 1.2,
+   "nba|new york knicks|washington wizards|2026-12-06": 1.22,
    "ncaab|lamar cardinals|northwestern state demons|2026-12-06": 0,
    "ncaab|cal state fullerton titans|long beach state beach|2026-12-06": -1,
    "ncaab|stephen f. austin lumberjacks|east texas a&m lions|2026-12-06": 0,
@@ -760,7 +760,7 @@
    "ncaab|james madison dukes|longwood lancers|2026-12-06": 0,
    "ncaab|texas a&m aggies|arkansas-pine bluff golden lions|2026-12-06": 0,
    "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": 0,
-   "football|montego bay united|treasure beach|2026-12-06": 1.14,
+   "football|montego bay united|treasure beach|2026-12-06": 1.18,
    "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 0,
@@ -819,12 +819,12 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 54,
+   "groups": 55,
    "settled": 54,
    "won": 14,
    "z": -1.96,
    "lost": 40,
-   "pending": 0,
+   "pending": 1,
    "legs": 161,
    "legsWon": 107,
    "returned": 32.78,
@@ -837,10 +837,10 @@
    "unitsReturned": 56.62,
    "unitsReturnedBest": 57.5,
    "clv": {
-    "n": 110,
-    "shortened": 33,
+    "n": 111,
+    "shortened": 34,
     "drifted": 44,
-    "mean": -0.0071
+    "mean": -0.0067
    }
   },
   "Card 3x": {
@@ -1136,12 +1136,12 @@
   }
  },
  "card": {
-  "groups": 60,
+  "groups": 61,
   "settled": 60,
   "won": 16,
   "z": -1.53,
   "lost": 44,
-  "pending": 0,
+  "pending": 1,
   "legs": 180,
   "legsWon": 116,
   "returned": 43.64,
@@ -1154,10 +1154,10 @@
   "unitsReturned": 65.39,
   "unitsReturnedBest": 66.42,
   "clv": {
-   "n": 125,
-   "shortened": 41,
+   "n": 126,
+   "shortened": 42,
    "drifted": 51,
-   "mean": -0.0052
+   "mean": -0.0049
   }
  },
  "cardWide": {
@@ -1294,8 +1294,8 @@
   "z": 0.09,
   "lost": 3,
   "pending": 1,
-  "legs": 21,
-  "legsWon": 17,
+  "legs": 22,
+  "legsWon": 18,
   "returned": 6.88,
   "staked": 6,
   "returnedBest": 6.99,
@@ -1307,9 +1307,9 @@
   "unitsReturnedBest": 6.99,
   "clv": {
    "n": 17,
-   "shortened": 9,
+   "shortened": 10,
    "drifted": 5,
-   "mean": 0.017
+   "mean": 0.0179
   }
  },
  "cardDaily": {
@@ -1319,8 +1319,8 @@
   "z": -0.29,
   "lost": 12,
   "pending": 1,
-  "legs": 69,
-  "legsWon": 53,
+  "legs": 70,
+  "legsWon": 54,
   "returned": 17.29,
   "staked": 19,
   "returnedBest": 17.83,
@@ -1332,9 +1332,9 @@
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 49,
-   "shortened": 20,
-   "drifted": 18,
-   "mean": 0.0015
+   "shortened": 21,
+   "drifted": 19,
+   "mean": 0.0016
   }
  },
  "cardListLong": {
@@ -1514,12 +1514,12 @@
    }
   },
   "14": {
-   "groups": 16,
+   "groups": 17,
    "settled": 16,
    "won": 2,
    "z": -2.34,
    "lost": 14,
-   "pending": 0,
+   "pending": 1,
    "legs": 48,
    "legsWon": 28,
    "returned": 5.03,
@@ -1532,21 +1532,21 @@
    "unitsReturned": 10.06,
    "unitsReturnedBest": 10.42,
    "clv": {
-    "n": 26,
-    "shortened": 6,
-    "drifted": 12,
-    "mean": -0.0096
+    "n": 28,
+    "shortened": 7,
+    "drifted": 13,
+    "mean": -0.0084
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 44,
+   "groups": 45,
    "settled": 44,
    "won": 12,
    "z": -1.44,
    "lost": 32,
-   "pending": 0,
+   "pending": 1,
    "legs": 131,
    "legsWon": 87,
    "returned": 31.42,
@@ -1559,10 +1559,10 @@
    "unitsReturned": 53.17,
    "unitsReturnedBest": 53.98,
    "clv": {
-    "n": 79,
-    "shortened": 23,
+    "n": 80,
+    "shortened": 24,
     "drifted": 33,
-    "mean": -0.0044
+    "mean": -0.004
    }
   },
   "Daytime": {
@@ -1691,9 +1691,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Covadonga",
@@ -1709,8 +1709,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8063,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 8.39,
        "rule12Fault": null,
        "r12": false
@@ -1723,7 +1723,7 @@
        "when": "2026-12-06T23:00Z",
        "odds": 1.19,
        "best": 1.19,
-       "lastOdds": 1.2,
+       "lastOdds": 1.21,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1743,7 +1743,7 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.34,
+       "lastOdds": 1.31,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1763,7 +1763,7 @@
        "when": "2026-12-07T02:00Z",
        "odds": 1.1,
        "best": 1.1,
-       "lastOdds": 1.1,
+       "lastOdds": 1.11,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1797,9 +1797,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Covadonga",
@@ -1815,8 +1815,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8063,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 8.39,
        "rule12Fault": null,
        "r12": false
@@ -1829,7 +1829,7 @@
        "when": "2026-12-06T23:00Z",
        "odds": 1.19,
        "best": 1.19,
-       "lastOdds": 1.2,
+       "lastOdds": 1.21,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1849,9 +1849,95 @@
        "when": "2026-12-07T00:00Z",
        "odds": 1.34,
        "best": 1.34,
-       "lastOdds": 1.34,
+       "lastOdds": 1.31,
        "lockOdds": null,
        "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8184,
+       "status": "pending",
+       "result": null,
+       "opp": 3.41,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.06,
+     "p": 0.4971,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-06T13:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "FC Midtjylland",
+       "event": "FC Midtjylland v Silkeborg IF",
+       "sport": "football",
+       "comp": "Superliga",
+       "when": "2026-12-06T13:00:00Z",
+       "odds": 1.28,
+       "best": 1.3,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7514,
+       "status": "pending",
+       "result": null,
+       "opp": 8.89,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "New York Knicks",
+       "event": "New York Knicks v Washington Wizards",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-06T23:00Z",
+       "odds": 1.2,
+       "best": 1.2,
+       "lastOdds": 1.21,
+       "lockOdds": 1.21,
+       "lockBest": 1.21,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8084,
+       "status": "pending",
+       "result": null,
+       "opp": 4.78,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Minnesota Timberwolves",
+       "event": "Minnesota Timberwolves v LA Clippers",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-07T00:00Z",
+       "odds": 1.34,
+       "best": 1.34,
+       "lastOdds": 1.31,
+       "lockOdds": 1.31,
+       "lockBest": 1.31,
        "lockBook": null,
        "est": false,
        "p": 0.8184,

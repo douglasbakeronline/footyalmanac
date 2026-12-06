@@ -3612,7 +3612,41 @@ def pool_rows(pool_dir=None, over=None):
         for c in clusters:
             keep = max(c, key=lambda j: (rows[j][1].get("firstAt") or "", rows[j][0], j))
             drop.update(j for j in c if j != keep)
+            if len(c) > 1 and _row_price(rows[keep][1]) is None:
+                rows[keep] = (rows[keep][0], _carry_price(rows[keep][1], [rows[j] for j in c if j != keep]))
     return [r for i, r in enumerate(rows) if i not in drop]
+
+
+def _row_price(row):
+    """A pool row's first real bookmaker price as a `priced` block, or None:
+    the row's own when it was priced at first write, else its `priced` block
+    (card_replay.pool_market and card_integrity.replayable read the same)."""
+    if not row.get("est") and row.get("fair") is not None:
+        return {k: row[k] for k in PRICED_KEYS if row.get(k) is not None}
+    if row.get("priced") and row["priced"].get("fair") is not None:
+        return dict(row["priced"])
+    return None
+
+
+def _carry_price(row, others):
+    """6 Dec 2026: the kept copy of a moved fixture holds only the model's
+    estimate, so it takes the real price the latest priced earlier copy of the
+    same fixture holds, as its `priced` block (`pricedFrom`: that copy's file
+    date), and that copy's last pre-start price when it has none of its own.
+    Laura Pigossi v Tatjana Maria, a staked Card leg on 2 Dec at Pinnacle's
+    1.25, was played on 3 Dec; the 3 Dec copy was written as an estimate, so
+    the replay left the leg out as "estimate only" and the review's Fidelity
+    line could not rebuild the group. A bookmaker's price for the match is the
+    same price whichever day the board placed it on, and was taken before the
+    start. Nothing in the archive is changed."""
+    priced = [(d, r) for d, r in others if _row_price(r) is not None]
+    if not priced:
+        return row
+    d, src = max(priced, key=lambda x: (x[1].get("firstAt") or "", x[0]))
+    out = dict(row, priced=dict(_row_price(src), pricedFrom=d))
+    if not out.get("lastOdds") and src.get("lastOdds"):
+        out.update({k: v for k, v in src.items() if k.startswith("last") or k == "whenLast"})
+    return out
 
 VOID_AFTER = 72 * 3600   # a football leg with no result this long after kick-off is void (25 Oct 2026)
 

@@ -398,10 +398,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.19,
-     "lastOdds": 1.2,
-     "lastBest": 1.2,
-     "lastAt": "2026-12-06T12:55:03Z",
-     "lastPricedAt": "2026-12-06T12:56:08Z"
+     "lastOdds": 1.21,
+     "lastBest": 1.21,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z"
     },
     {
      "sport": "nba",
@@ -603,10 +603,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.34,
-     "lastOdds": 1.34,
-     "lastBest": 1.34,
-     "lastAt": "2026-12-06T12:55:03Z",
-     "lastPricedAt": "2026-12-06T12:56:08Z"
+     "lastOdds": 1.31,
+     "lastBest": 1.31,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z"
     },
     {
      "sport": "nba",
@@ -786,10 +786,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.1,
-     "lastOdds": 1.1,
-     "lastBest": 1.1,
-     "lastAt": "2026-12-06T12:55:03Z",
-     "lastPricedAt": "2026-12-06T12:56:08Z"
+     "lastOdds": 1.11,
+     "lastBest": 1.11,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z"
     }
    ],
    "tested": 0.3947,
@@ -1208,10 +1208,10 @@
      },
      "basis": "model",
      "firstOdds": 1.19,
-     "lastOdds": 1.2,
-     "lastBest": 1.2,
-     "lastAt": "2026-12-06T12:55:03Z",
-     "lastPricedAt": "2026-12-06T12:56:08Z"
+     "lastOdds": 1.21,
+     "lastBest": 1.21,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z"
     },
     {
      "sport": "nba",
@@ -1412,10 +1412,10 @@
      },
      "basis": "model",
      "firstOdds": 1.34,
-     "lastOdds": 1.34,
-     "lastBest": 1.34,
-     "lastAt": "2026-12-06T12:55:03Z",
-     "lastPricedAt": "2026-12-06T12:56:08Z"
+     "lastOdds": 1.31,
+     "lastBest": 1.31,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z"
     }
    ],
    "tested": 0.4244,
@@ -1435,6 +1435,724 @@
    "stake": 0,
    "bookOdds": null,
    "archivedAt": "2026-12-06T11:08:01Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-06T03:16:04Z",
+   "lockAt": "2026-12-06T13:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [
+    {
+     "pick": "Panathinaikos",
+     "event": "Panathinaikos v Aris Thessaloniki",
+     "sport": "football",
+     "comp": "Super League",
+     "when": "2026-12-06T15:30:00Z",
+     "date": "2026-12-06",
+     "odds": 1.35,
+     "best": 1.38,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.36,
+      "Bet365": 1.38,
+      "Betfair": 1.3,
+      "BetVictor": 1.33
+     },
+     "p": 0.6864,
+     "pModel": 0.6864,
+     "fair": 0.6864,
+     "hit": 0.7767,
+     "src": "API-Football, average of 9 bookmakers",
+     "pricedAt": "2026-12-06T11:07:14Z",
+     "id": null,
+     "home": "Panathinaikos",
+     "away": "Aris Thessaloniki",
+     "players": null,
+     "opp": 8.16,
+     "draw": 4.63
+    }
+   ],
+   "bookOdds": 2.06,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.06,
+   "p": 0.4971,
+   "implied": 0.4858,
+   "bestOdds": 2.09,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "FC Midtjylland v Silkeborg IF",
+     "home": "FC Midtjylland",
+     "away": "Silkeborg IF",
+     "side": "h",
+     "pick": "FC Midtjylland",
+     "code": "dnk.1",
+     "comp": "Superliga",
+     "country": "Denmark",
+     "when": "2026-12-06T13:00:00Z",
+     "date": "2026-12-06",
+     "pModel": 0.7514,
+     "p": 0.7514,
+     "fx": {
+      "u21Side": false,
+      "league": "dnk.1",
+      "leagueName": "Superliga",
+      "short": "DEN",
+      "country": "Denmark",
+      "iso": "dnk",
+      "tier": 1,
+      "order": 43,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-06",
+      "time": "13:00",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "home": {
+       "name": "FC Midtjylland",
+       "att": 1.273,
+       "def": 0.761,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Superliga",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "WWDWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 32,
+        "W": 16,
+        "D": 12,
+        "L": 4,
+        "GF": 72,
+        "GA": 36,
+        "GD": 36,
+        "Pts": 60,
+        "PPG": 1.875
+       },
+       "now": {
+        "P": 16,
+        "W": 10,
+        "D": 6,
+        "L": 0,
+        "GF": 31,
+        "GA": 17,
+        "GD": 14,
+        "Pts": 36,
+        "PPG": 2.25
+       }
+      },
+      "away": {
+       "name": "Silkeborg IF",
+       "att": 0.841,
+       "def": 1.22,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Superliga",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "DLWLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 33,
+        "W": 11,
+        "D": 6,
+        "L": 16,
+        "GF": 44,
+        "GA": 68,
+        "GD": -24,
+        "Pts": 39,
+        "PPG": 1.182
+       },
+       "now": {
+        "P": 16,
+        "W": 3,
+        "D": 6,
+        "L": 7,
+        "GF": 19,
+        "GA": 30,
+        "GD": -11,
+        "Pts": 15,
+        "PPG": 0.938
+       }
+      },
+      "p": {
+       "h": 0.7514,
+       "d": 0.1542,
+       "a": 0.0944
+      },
+      "xg": [
+       2.75,
+       0.89
+      ],
+      "btts": 0.5449,
+      "over25": 0.5931,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7514,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7261,
+        0.1691,
+        0.1048
+       ],
+       "best": [
+        1.3,
+        5.5,
+        9.0
+       ],
+       "avg": [
+        1.28,
+        5.51,
+        8.89
+       ],
+       "ev": [
+        -0.0232,
+        -0.1519,
+        -0.1504
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 12,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7298,
+       "n": 111,
+       "cumHit": 0.7893,
+       "cumN": 242,
+       "season": "2025-26"
+      },
+      "edge": null
+     },
+     "hit": 0.7893,
+     "n": 242,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1542,
+     "multOnly": false,
+     "odds": 1.28,
+     "best": 1.3,
+     "books": 9,
+     "opp": 8.89,
+     "draw": 5.51,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.29,
+      "Bet365": 1.3,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "margin": 1.0735,
+     "pricedAt": "2026-12-06T11:07:14Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7812,
+     "pTested": 0.7298,
+     "fair": 0.7277,
+     "edge": -0.0685,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Midtjylland are probably without Nordin Bakker, Denil Castillo and David Martinez, and Kjell Wätjen is doubtful. Silkeborg are missing the suspended William Møller and Alexander Priesborg plus several injured players. Midtjylland also play away at Red Imps on 10 Dec, so some rotation is possible, bu",
+      "numbers": "Midtjylland are 1st with 36 points from 16 games (10W 6D 0L, goals 31-17), with last five D W D W W. Silkeborg are 9th with 15 points (3W 6D 7L, goals 19-30), with last five L L W L D (365Scores). Midtjylland have won 11 of the last 13 home meetings, with one draw (Spilxperten).",
+      "reads": 1,
+      "reason": "Midtjylland lead the table and are unbeaten in 16 league games, but six of those were draws and the 1-1 at Silkeborg in August was one of them, which matters at a short 1.26 price (Tipsbladet preview, Scores24, Statz).",
+      "sources": [
+       {
+        "title": "Optakt til FC Midtjylland - Silkeborg IF (Tipsbladet)",
+        "url": "https://www.tipsbladet.dk/nyhed/superliga/fc-midtjylland-silkeborg-if-3"
+       },
+       {
+        "title": "Superliga: Table & Standings - 365Scores",
+        "url": "https://www.365scores.com/en-uk/football/league/superliga-119/standings"
+       },
+       {
+        "title": "Midtjylland Stats 2026/2027 (Statz)",
+        "url": "https://statz.ai/team/fc-midtjylland"
+       },
+       {
+        "title": "Midtjylland vs Silkeborg Prediction 6/12/2026 (Scores24)",
+        "url": "https://scores24.live/en/soccer/m-06-12-2026-midtjylland-silkeborg-prediction"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.27
+    },
+    {
+     "sport": "nba",
+     "event": "New York Knicks v Washington Wizards",
+     "home": "New York Knicks",
+     "away": "Washington Wizards",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-06T23:00Z",
+     "date": "2026-12-06",
+     "id": "401937099",
+     "pModel": 0.8084,
+     "p": 0.8084,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937099",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-06T23:00Z",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "neutral": false,
+      "pHome": 0.8084,
+      "pick": "New York Knicks",
+      "confidence": 0.8084,
+      "tier": "Strong",
+      "eloH": 1568,
+      "eloA": 1352,
+      "gamesH": 319,
+      "gamesA": 268,
+      "hfa": 25,
+      "eloDiff": 240.5,
+      "line": {
+       "spread": -10.5,
+       "total": 218.5,
+       "mlH": -494.0,
+       "mlA": 378.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "103-114",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "117-123",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "108-132",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "105-108",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "121-102",
+        "opp": "Cleveland Cavaliers",
+        "home": true,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "121-125",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "103-115",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "91-116",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "116-131",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "r": "W",
+        "score": "116-96",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-23"
+       }
+      ],
+      "recordH": {
+       "w": 12,
+       "l": 10,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 15,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-22",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "145-113"
+       },
+       {
+        "date": "2026-02-04",
+        "home": "Washington Wizards",
+        "away": "New York Knicks",
+        "score": "101-132"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "119-102"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.2,
+     "margin": 1.0425,
+     "opp": 4.78,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.2,
+      "Bet365": 1.2,
+      "Betfair": 1.2,
+      "BetVictor": 1.18
+     },
+     "pricedAt": "2026-12-06T12:56:08Z",
+     "implied": 0.8333,
+     "pTested": 0.8084,
+     "fair": 0.7993,
+     "edge": -0.0408,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Knicks are without Andre Drummond (concussion), with Karl-Anthony Towns (Achilles) and OG Anunoby (hamstring) questionable and Jordan Clarkson listed as out or day-to-day depending on the source, while the Wizards are missing Vukcevic, Okpara (suspension), Champagnie and Watkins, and Ayton is questi",
+      "numbers": "Knicks 12-10, 6th in East, 7-5 at home, 109.4 PPG scored and 106.1 allowed, lost last 4; Wizards 7-15, 12th in East, 4-8 away, 109.9 scored and 116.5 allowed, also lost last 4 (BangTheBook, Sports Mole). Knicks have won 12 straight regular-season meetings and 18 of the last 20, including 145-113 on March 22 (Posting and Toasting).",
+      "reads": 1,
+      "reason": "Knicks are on a four-game losing streak with Towns and Anunoby questionable and Drummond out (hoopsnightly.com, ESPN), but the Wizards are 7-15, short of bigs, and market moneylines of -484 to -602 imply roughly 83-86% for New York, so nothing clearly lowers the chance below 81%.",
+      "sources": [
+       {
+        "title": "Wizards vs. Knicks (Dec 6, 2026) - ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+       },
+       {
+        "title": "Wizards at Knicks preview: two teams on four-game losing streaks - HoopsNightly",
+        "url": "https://hoopsnightly.com/games/2026-12-06-was-at-nyk"
+       },
+       {
+        "title": "Wizards vs Knicks Prediction & Odds - BangTheBook",
+        "url": "https://bangthebook.com/washington-wizards-vs-new-york-knicks-prediction-2026-12-06/"
+       },
+       {
+        "title": "Preview: Wizards vs. Knicks - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview/washington-wizards-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610600.html"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.19,
+     "lastOdds": 1.21,
+     "lastBest": 1.21,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z",
+     "lockPrice": {
+      "odds": 1.21,
+      "best": 1.21,
+      "book": null,
+      "at": "2026-12-06T14:27:30Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Minnesota Timberwolves v LA Clippers",
+     "home": "Minnesota Timberwolves",
+     "away": "LA Clippers",
+     "pick": "Minnesota Timberwolves",
+     "comp": "NBA",
+     "when": "2026-12-07T00:00Z",
+     "date": "2026-12-07",
+     "id": "401937100",
+     "pModel": 0.8184,
+     "p": 0.8184,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937100",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-07T00:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "LA Clippers",
+      "neutral": false,
+      "pHome": 0.8184,
+      "pick": "Minnesota Timberwolves",
+      "confidence": 0.8184,
+      "tier": "Strong",
+      "eloH": 1637,
+      "eloA": 1410,
+      "gamesH": 312,
+      "gamesA": 281,
+      "hfa": 25,
+      "eloDiff": 252.0,
+      "line": {
+       "spread": -7.5,
+       "total": 217.5,
+       "mlH": -296.0,
+       "mlA": 241.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "124-122",
+        "opp": "LA Clippers",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "113-104",
+        "opp": "Portland Trail Blazers",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "116-98",
+        "opp": "Sacramento Kings",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "109-114",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "113-106",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "122-124",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "104-94",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "103-105",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "104-105",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "97-115",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "recordH": {
+       "w": 17,
+       "l": 6,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 16,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-12-03",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "122-124"
+       },
+       {
+        "date": "2026-10-31",
+        "home": "Minnesota Timberwolves",
+        "away": "LA Clippers",
+        "score": "127-101"
+       },
+       {
+        "date": "2026-03-12",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "153-128"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.34,
+     "margin": 1.0395,
+     "opp": 3.41,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.33,
+      "Bet365": 1.32,
+      "Betfair": 1.33,
+      "BetVictor": 1.3
+     },
+     "pricedAt": "2026-12-06T12:56:08Z",
+     "implied": 0.7463,
+     "pTested": 0.8184,
+     "fair": 0.7179,
+     "edge": -0.038,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Timberwolves: Edwards (knee, out until late December), Ball (ankle, out for a fifth straight game), Jaylen Clark and DiVincenzo are out, and Gobert (foot) was day-to-day. Clippers: Beal and Jordan Miller are out, and Garland (groin), Ingram (Achilles), Hachimura and Niederhauser are day-to-day.",
+      "numbers": "Timberwolves 17-6, fourth in the West, net rating +9.4 (2nd), defensive rating 103.3 (1st), on a three-game win streak. Clippers 5-16, 13th in the West, net rating -5.7 (23rd), 1-10 on the road, 109 points scored and 115 allowed per game. I found no reliable last-five results for the Clippers beyond a win over Phoenix on Dec 1 and the Dec 2 loss in Minnesota, and the sides split their four 2026 me",
+      "reads": 1,
+      "reason": "Minnesota is a clear favourite (17-6 v 5-16, numberFire 78.5%, moneyline about -290), but Anthony Edwards and LaMelo Ball are both out, and the Wolves beat the Clippers by only two points four days earlier, so 82% looks a little generous (FanDuel Research, Squawka).",
+      "sources": [
+       {
+        "title": "Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6 - FanDuel Research",
+        "url": "https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026"
+       },
+       {
+        "title": "Clippers vs Timberwolves: Prediction and Odds, 6 December - Squawka",
+        "url": "https://www.squawka.com/ca/news/nba/clippers-vs-timberwolves-prediction-team-news-6-december-2026/"
+       },
+       {
+        "title": "Timberwolves star LaMelo Ball remains out for Clippers clash as ankle injury lingers - ClutchPoints",
+        "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-remains-out-ankle-injury-clippers"
+       },
+       {
+        "title": "Clippers vs. Timberwolves Predictions, Odds & Stats - iHeart",
+        "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.34,
+     "lastOdds": 1.31,
+     "lastBest": 1.31,
+     "lastAt": "2026-12-06T19:35:09Z",
+     "lastPricedAt": "2026-12-06T19:35:19Z",
+     "lockPrice": {
+      "odds": 1.31,
+      "best": 1.31,
+      "book": null,
+      "at": "2026-12-06T14:27:30Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-06T12:55:03Z",
+   "archivedAt": "2026-12-06T14:27:30Z"
   }
  ]
 }

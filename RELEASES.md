@@ -31,6 +31,28 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge. `groupings.CARD_CONTEXT_DOUBT = False` alone takes the doubt off the Card, the Daily 2x and the List card; `groupings.CX_LIST = False` stops the list reads.
 
+## 2026-12-06-pool-price-carried: a moved fixture keeps its earlier copy's price in the Card replay (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** `groupings.pool_rows` keeps a moved fixture's latest pool copy; when that copy held only the model's estimate, the earlier copy's real bookmaker price was dropped with it and the replay left the leg out as "estimate only". The kept copy now takes the latest earlier copy's `priced` block (`pricedFrom`) and its last pre-start price when it has none (`_row_price`, `_carry_price`). Case: Pigossi v Maria, a staked leg of the 2 Dec Card 2x at Pinnacle's 1.25, played 3 Dec; the review's Fidelity block could not rebuild the group.
+
+**Evidence:** 2 of 5,918 kept rows affected (Pigossi v Maria, ABB v Real Tomayapo); `pool_legs` "estimate only" 2,017 to 2,015, both legs settle. `tests/test_pool_rows.py` `PriceCarried` (five tests) pass; full suite 1,846 tests OK, `nametest.py` clear. Note: `claude/pool-moved-price-carried-2026-12-06.md`.
+
+**Files:** `groupings.py`, `tests/test_pool_rows.py`, `claude/pool-moved-price-carried-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the archive, any grade, price, pick or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-06-price-band-reread: the Card's 1.30-1.60 legs re-read, no change (tag pending)
+
+**What changed:** a note only. HQ's planner again flagged group legs at 1.30-1.60 (121 of 190, z -1.6).
+**Evidence:** the live rule's pool on the results ledger from 29 Oct: 1.30-1.60 109 legs, 74 v the model's 77.1 (z -0.65, -1.4% flat), 1.15-1.30 z +0.42, 1.60-1.90 z -1.69. Under the row's trigger (150 legs, z -2); a margin fault would show in every band and does not. Gates not met, no variant.
+**Files:** `claude/card-price-band-reread-2026-12-06.md`, `RELEASES.md`.
+**Not changed:** `CARD_ODDS`, any Card constant, the model.
+**Roll back:** delete the note.
+
 ## 2026-12-06-sports-check-spellings: the results cross-check reads the board's API-Sports spellings (tag pending)
 
 **For a reader:** nothing on the page changes.
