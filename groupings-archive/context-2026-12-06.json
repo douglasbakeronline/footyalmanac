@@ -27,7 +27,7 @@
   "verdict": "caution"
  },
  "Denver Nuggets v Sacramento Kings|Denver Nuggets": {
-  "at": "2026-12-06T14:40:37Z",
+  "at": "2026-12-06T21:42:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
@@ -102,6 +102,20 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Missouri Tigers v Kansas Jayhawks|Kansas Jayhawks": {
+  "at": "2026-12-06T21:42:01Z",
+  "call": null,
+  "err": "unreadable",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "",
+  "numbers": "",
+  "reads": 0,
+  "reason": "The check's reply could not be read. It is tried again nearer the start.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
  },
  "New York Knicks v Washington Wizards|New York Knicks": {
   "at": "2026-12-06T14:40:37Z",
