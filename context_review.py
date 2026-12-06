@@ -213,7 +213,7 @@ The site's statistical model rates the pick at {round((l.get('pModel') or 0) * 1
 
 {task}
 
-Then go through these flags one by one. A flag applies only when a page you found states the fact; a feeling, a general risk or "anything can happen" is not a flag.
+Then check each of these flags, silently: do not write out your working. A flag applies only when a page you found states the fact; a feeling, a general risk or "anything can happen" is not a flag.
 {flags}
 
 The call follows from the flags:
@@ -223,7 +223,7 @@ The call follows from the flags:
 - "unread": you could not find reliable current information about this fixture. Never guess.
 Never invent facts: every claim must come from a page you found.
 
-Answer with ONLY this JSON, no other text:
+Answer with ONLY this JSON: no text before it, none after it, no notes on your searches:
 {{"call": "banker" | "doubt" | "avoid" | "unread", "flags": ["absence", ...], {'"cleared": [], ' if prev else ''}"reason": "one plain sentence of 25 words or fewer that a reader takes in on a phone: the facts that decided it, with names, no percentages, no brackets, no source names", "numbers": "one or two sentences: position, points, goals for and against, last six, for both sides", "news": "one sentence: the team news that matters, or 'nothing significant'", "sources": [{{"title": "...", "url": "https://..."}}]}}"""
 
 
@@ -270,7 +270,7 @@ def ledger_save(led):
 def call(l, key, post=None, prev=None):
     last = None
     for tool in TOOLS:
-        body = {"model": model_for(l), "max_tokens": 1500,
+        body = {"model": model_for(l), "max_tokens": MAX_TOKENS,
                 "tools": [{"type": tool, "name": "web_search", "max_uses": SEARCHES[(kind_of(l), bool(prev))]}],
                 "messages": [{"role": "user", "content": prompt(l, prev)}]}
         if post: return post(body)
@@ -339,16 +339,54 @@ def settle(call, flags, sourced):
     return "doubt"
 
 
+# 6 Dec 2026 (claude/context-unreadable-replies-2026-12-06.md): the first live
+# build under RULE 2 made five reads and could not read three of them (the
+# Nuggets' refresh and two college basketball first reads, all on the cheaper
+# model), and each would have been asked again, and paid for again, on every
+# build. Three causes were possible and the log named none, so all are met: a
+# reply cut off at 1,500 tokens (the cheaper model writes its working out
+# before the JSON; the prompt now asks for none and the room is MAX_TOKENS),
+# prose with a brace in it before the JSON (parse now reads the last object
+# in the text that is a verdict, not the first brace to the last), and a
+# reply that is simply not a verdict. The log line now says which
+# (why_unread), and a pick whose reply could not be read is not asked again
+# every build: review() stores the miss (`err`) and `due` brings it back only
+# at its next read window.
+MAX_TOKENS = 2500
+
+
+def reply_text(reply):
+    return "".join(b.get("text", "") for b in (reply or {}).get("content") or [] if b.get("type") == "text")
+
+
 def parse(reply):
     """The verdict from a Messages API reply, or None if it cannot be read.
     A RULE 2 reply carries `call` and `flags`; a reply with only the old
-    `verdict` is read as before and carries no `rule`."""
-    text = "".join(b.get("text", "") for b in (reply or {}).get("content") or [] if b.get("type") == "text")
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m: return None
-    try: v = json.loads(m.group(0))
-    except Exception: return None
-    return read_of(v)
+    `verdict` is read as before and carries no `rule`. The verdict is the
+    last JSON object in the text that reads as one, so working written out
+    before it, a code fence round it or a brace in the prose does not lose it."""
+    text, dec, best = reply_text(reply), json.JSONDecoder(), None
+    i = text.find("{")
+    while i != -1:
+        try:
+            v, end = dec.raw_decode(text, i)
+        except ValueError:
+            i = text.find("{", i + 1); continue
+        if isinstance(v, dict) and ("call" in v or "verdict" in v):
+            r = read_of(v)
+            if r: best = r
+        i = text.find("{", end)
+    return best
+
+
+def why_unread(reply):
+    """A short reason a reply could not be read, for the build log: how the
+    reply stopped, how long its text was and how it ended."""
+    text = reply_text(reply)
+    stop = (reply or {}).get("stop_reason") or "no stop reason"
+    tail = re.sub(r"\s+", " ", text[-90:]).strip()
+    what = "no text" if not text.strip() else "no JSON object" if "{" not in text else "JSON cut off or not a verdict"
+    return f"{what}; stop {stop}; {len(text)} chars" + (f"; ends: {tail}" if tail else "")
 
 
 def read_of(v):
@@ -558,7 +596,7 @@ def review(legs, now, report=None, post=None, key=None, desk=None):
             if spent[kind] + c <= cap[kind] + 1e-9:
                 try:
                     probe = False
-                    v = parse(call(l, key, post, prev)); calls += 1; spent[kind] += c
+                    reply = call(l, key, post, prev); v = parse(reply); calls += 1; spent[kind] += c
                     if stop:                     # the probe got through: the limit was raised
                         stop = None; led.pop(PAUSE_KEY, None)
                     if v:
@@ -571,7 +609,16 @@ def review(legs, now, report=None, post=None, key=None, desk=None):
                             v = merge(prev, v)
                         store[key_of(l)] = old = v
                     else:
-                        report.setdefault("errors", []).append(f"context: unreadable reply for {l.get('pick')}")
+                        report.setdefault("errors", []).append(f"context: unreadable reply for {l.get('pick')} ({why_unread(reply)})")
+                        # the read was paid for: not asked again on every build. An earlier
+                        # read stands; a first read is kept as unread, marked, and `due`
+                        # brings either back only at the pick's next read window
+                        stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+                        if prev: v = dict(prev, at=stamp)
+                        else: v = {"verdict": UNREAD, "call": None, "flags": [], "rule": RULE, "sources": [], "news": "", "numbers": "",
+                                   "reason": "The check's reply could not be read. It is tried again nearer the start.",
+                                   "err": "unreadable", "at": stamp, "model": model_for(l), "reads": (old or {}).get("reads", 0)}
+                        store[key_of(l)] = old = v
                 except UsageLimit as e:
                     stop = led[PAUSE_KEY] = limit_until(str(e), now)
                     ledger_save(led)
