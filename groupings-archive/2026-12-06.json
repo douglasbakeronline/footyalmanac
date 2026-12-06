@@ -1,0 +1,1440 @@
+{
+ "date": "2026-12-06",
+ "published": "2026-12-06T11:08:01Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.26,
+   "p": 0.4368,
+   "pFair": 0.3538,
+   "implied": 0.442,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Covadonga v L'Entregu",
+     "home": "Covadonga",
+     "away": "L'Entregu",
+     "side": "h",
+     "pick": "Covadonga",
+     "code": "af.440",
+     "comp": "Tercera División RFEF - Group 2",
+     "country": "Spain",
+     "when": "2026-12-06T11:00:00Z",
+     "date": "2026-12-06",
+     "pModel": 0.8063,
+     "p": 0.8063,
+     "fx": {
+      "u21Side": false,
+      "league": "af.440",
+      "leagueName": "Tercera División RFEF - Group 2",
+      "short": "TER",
+      "country": "Spain",
+      "iso": "esp",
+      "tier": 2,
+      "order": 581,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-06",
+      "time": "11:00",
+      "kickoff": "2026-12-06T11:00:00Z",
+      "home": {
+       "name": "Covadonga",
+       "att": 1.712,
+       "def": 0.746,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Tercera División RFEF - Group 2",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 26,
+        "D": 6,
+        "L": 6,
+        "GF": 93,
+        "GA": 31,
+        "GD": 62,
+        "Pts": 84,
+        "PPG": 2.211
+       },
+       "now": {
+        "P": 13,
+        "W": 9,
+        "D": 3,
+        "L": 1,
+        "GF": 34,
+        "GA": 13,
+        "GD": 21,
+        "Pts": 30,
+        "PPG": 2.308
+       }
+      },
+      "away": {
+       "name": "L'Entregu",
+       "att": 0.774,
+       "def": 1.041,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Tercera División RFEF - Group 2",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LLWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 13,
+        "D": 10,
+        "L": 11,
+        "GF": 41,
+        "GA": 42,
+        "GD": -1,
+        "Pts": 49,
+        "PPG": 1.441
+       },
+       "now": {
+        "P": 13,
+        "W": 4,
+        "D": 2,
+        "L": 7,
+        "GF": 11,
+        "GA": 20,
+        "GD": -9,
+        "Pts": 14,
+        "PPG": 1.077
+       }
+      },
+      "p": {
+       "h": 0.8063,
+       "d": 0.1333,
+       "a": 0.0604
+      },
+      "xg": [
+       2.78,
+       0.66
+      ],
+      "btts": 0.5053,
+      "over25": 0.5788,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8063,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "rank": 7,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1333,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.33,
+     "books": 7,
+     "opp": 8.39,
+     "draw": 4.82,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.25
+     },
+     "pricedAt": "2026-12-06T04:50:48Z",
+     "margin": 1.1044,
+     "src": "API-Football, average of 7 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.8063,
+     "fair": 0.7019,
+     "edge": -0.0945,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.29
+    },
+    {
+     "sport": "nba",
+     "event": "New York Knicks v Washington Wizards",
+     "home": "New York Knicks",
+     "away": "Washington Wizards",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-06T23:00Z",
+     "date": "2026-12-06",
+     "id": "401937099",
+     "pModel": 0.8084,
+     "p": 0.8084,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937099",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-06T23:00Z",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "neutral": false,
+      "pHome": 0.8084,
+      "pick": "New York Knicks",
+      "confidence": 0.8084,
+      "tier": "Strong",
+      "eloH": 1568,
+      "eloA": 1352,
+      "gamesH": 319,
+      "gamesA": 268,
+      "hfa": 25,
+      "eloDiff": 240.5,
+      "line": {
+       "spread": -10.5,
+       "total": 217.5,
+       "mlH": -515.0,
+       "mlA": 392.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "103-114",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "117-123",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "108-132",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "105-108",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "121-102",
+        "opp": "Cleveland Cavaliers",
+        "home": true,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "121-125",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "103-115",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "91-116",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "116-131",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "r": "W",
+        "score": "116-96",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-23"
+       }
+      ],
+      "recordH": {
+       "w": 12,
+       "l": 10,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 15,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-22",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "145-113"
+       },
+       {
+        "date": "2026-02-04",
+        "home": "Washington Wizards",
+        "away": "New York Knicks",
+        "score": "101-132"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "119-102"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.19,
+     "margin": 1.0436,
+     "opp": 4.92,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.18,
+      "Bet365": 1.17,
+      "Betfair": 1.2,
+      "BetVictor": 1.17
+     },
+     "pricedAt": "2026-12-06T04:51:24Z",
+     "implied": 0.8403,
+     "pTested": 0.8084,
+     "fair": 0.8052,
+     "edge": -0.0418,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Knicks are without Andre Drummond (concussion), with Karl-Anthony Towns (Achilles) and OG Anunoby (hamstring) questionable and Jordan Clarkson listed as out or day-to-day depending on the source, while the Wizards are missing Vukcevic, Okpara (suspension), Champagnie and Watkins, and Ayton is questi",
+      "numbers": "Knicks 12-10, 6th in East, 7-5 at home, 109.4 PPG scored and 106.1 allowed, lost last 4; Wizards 7-15, 12th in East, 4-8 away, 109.9 scored and 116.5 allowed, also lost last 4 (BangTheBook, Sports Mole). Knicks have won 12 straight regular-season meetings and 18 of the last 20, including 145-113 on March 22 (Posting and Toasting).",
+      "reads": 1,
+      "reason": "Knicks are on a four-game losing streak with Towns and Anunoby questionable and Drummond out (hoopsnightly.com, ESPN), but the Wizards are 7-15, short of bigs, and market moneylines of -484 to -602 imply roughly 83-86% for New York, so nothing clearly lowers the chance below 81%.",
+      "sources": [
+       {
+        "title": "Wizards vs. Knicks (Dec 6, 2026) - ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+       },
+       {
+        "title": "Wizards at Knicks preview: two teams on four-game losing streaks - HoopsNightly",
+        "url": "https://hoopsnightly.com/games/2026-12-06-was-at-nyk"
+       },
+       {
+        "title": "Wizards vs Knicks Prediction & Odds - BangTheBook",
+        "url": "https://bangthebook.com/washington-wizards-vs-new-york-knicks-prediction-2026-12-06/"
+       },
+       {
+        "title": "Preview: Wizards vs. Knicks - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview/washington-wizards-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610600.html"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.19,
+     "lastOdds": 1.2,
+     "lastBest": 1.2,
+     "lastAt": "2026-12-06T11:08:01Z",
+     "lastPricedAt": "2026-12-06T11:08:48Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Minnesota Timberwolves v LA Clippers",
+     "home": "Minnesota Timberwolves",
+     "away": "LA Clippers",
+     "pick": "Minnesota Timberwolves",
+     "comp": "NBA",
+     "when": "2026-12-07T00:00Z",
+     "date": "2026-12-07",
+     "id": "401937100",
+     "pModel": 0.8184,
+     "p": 0.8184,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937100",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-07T00:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "LA Clippers",
+      "neutral": false,
+      "pHome": 0.8184,
+      "pick": "Minnesota Timberwolves",
+      "confidence": 0.8184,
+      "tier": "Strong",
+      "eloH": 1637,
+      "eloA": 1410,
+      "gamesH": 312,
+      "gamesA": 281,
+      "hfa": 25,
+      "eloDiff": 252.0,
+      "line": {
+       "spread": -7.5,
+       "total": 218.5,
+       "mlH": -296.0,
+       "mlA": 241.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "124-122",
+        "opp": "LA Clippers",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "113-104",
+        "opp": "Portland Trail Blazers",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "116-98",
+        "opp": "Sacramento Kings",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "109-114",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "113-106",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "122-124",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "104-94",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "103-105",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "104-105",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "97-115",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "recordH": {
+       "w": 17,
+       "l": 6,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 16,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-12-03",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "122-124"
+       },
+       {
+        "date": "2026-10-31",
+        "home": "Minnesota Timberwolves",
+        "away": "LA Clippers",
+        "score": "127-101"
+       },
+       {
+        "date": "2026-03-12",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "153-128"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.34,
+     "margin": 1.0395,
+     "opp": 3.41,
+     "src": "ESPN, Draft Kings moneyline",
+     "ukChecked": true,
+     "pricedAt": "2026-12-06T04:51:24Z",
+     "implied": 0.7463,
+     "pTested": 0.8184,
+     "fair": 0.7179,
+     "edge": -0.038,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Timberwolves: Edwards (knee, out until late December), Ball (ankle, out for a fifth straight game), Jaylen Clark and DiVincenzo are out, and Gobert (foot) was day-to-day. Clippers: Beal and Jordan Miller are out, and Garland (groin), Ingram (Achilles), Hachimura and Niederhauser are day-to-day.",
+      "numbers": "Timberwolves 17-6, fourth in the West, net rating +9.4 (2nd), defensive rating 103.3 (1st), on a three-game win streak. Clippers 5-16, 13th in the West, net rating -5.7 (23rd), 1-10 on the road, 109 points scored and 115 allowed per game. I found no reliable last-five results for the Clippers beyond a win over Phoenix on Dec 1 and the Dec 2 loss in Minnesota, and the sides split their four 2026 me",
+      "reads": 1,
+      "reason": "Minnesota is a clear favourite (17-6 v 5-16, numberFire 78.5%, moneyline about -290), but Anthony Edwards and LaMelo Ball are both out, and the Wolves beat the Clippers by only two points four days earlier, so 82% looks a little generous (FanDuel Research, Squawka).",
+      "sources": [
+       {
+        "title": "Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6 - FanDuel Research",
+        "url": "https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026"
+       },
+       {
+        "title": "Clippers vs Timberwolves: Prediction and Odds, 6 December - Squawka",
+        "url": "https://www.squawka.com/ca/news/nba/clippers-vs-timberwolves-prediction-team-news-6-december-2026/"
+       },
+       {
+        "title": "Timberwolves star LaMelo Ball remains out for Clippers clash as ankle injury lingers - ClutchPoints",
+        "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-remains-out-ankle-injury-clippers"
+       },
+       {
+        "title": "Clippers vs. Timberwolves Predictions, Odds & Stats - iHeart",
+        "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.34,
+     "lastOdds": 1.34,
+     "lastBest": 1.34,
+     "lastAt": "2026-12-06T11:08:01Z",
+     "lastPricedAt": "2026-12-06T11:08:48Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Denver Nuggets v Sacramento Kings",
+     "home": "Denver Nuggets",
+     "away": "Sacramento Kings",
+     "pick": "Denver Nuggets",
+     "comp": "NBA",
+     "when": "2026-12-07T02:00Z",
+     "date": "2026-12-07",
+     "id": "401937102",
+     "pModel": 0.8189,
+     "p": 0.8189,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937102",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-07T02:00Z",
+      "home": "Denver Nuggets",
+      "away": "Sacramento Kings",
+      "neutral": false,
+      "pHome": 0.8189,
+      "pick": "Denver Nuggets",
+      "confidence": 0.8189,
+      "tier": "Strong",
+      "eloH": 1518,
+      "eloA": 1290,
+      "gamesH": 298,
+      "gamesA": 270,
+      "hfa": 25,
+      "eloDiff": 252.6,
+      "line": {
+       "spread": -13.5,
+       "total": 229.5,
+       "mlH": -980.0,
+       "mlA": 650.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "103-119",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "99-112",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "105-118",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "120-107",
+        "opp": "Utah Jazz",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "101-120",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-11-25"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "101-116",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "105-113",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "98-116",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "110-129",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "L",
+        "score": "107-123",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-11-24"
+       }
+      ],
+      "recordH": {
+       "w": 11,
+       "l": 9,
+       "d": 0
+      },
+      "recordA": {
+       "w": 2,
+       "l": 19,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2025-12-12",
+        "home": "Sacramento Kings",
+        "away": "Denver Nuggets",
+        "score": "105-136"
+       },
+       {
+        "date": "2025-11-23",
+        "home": "Denver Nuggets",
+        "away": "Sacramento Kings",
+        "score": "123-128"
+       },
+       {
+        "date": "2025-11-12",
+        "home": "Sacramento Kings",
+        "away": "Denver Nuggets",
+        "score": "108-122"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.1,
+     "margin": 1.0424,
+     "opp": 7.5,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.11,
+      "Bet365": 1.12,
+      "Betfair": 1.14,
+      "BetVictor": 1.1
+     },
+     "pricedAt": "2026-12-06T04:51:24Z",
+     "implied": 0.9091,
+     "pTested": 0.8189,
+     "fair": 0.8721,
+     "edge": -0.0992,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.1,
+     "lastOdds": 1.1,
+     "lastBest": 1.1,
+     "lastAt": "2026-12-06T11:08:01Z",
+     "lastPricedAt": "2026-12-06T11:08:48Z"
+    }
+   ],
+   "tested": 0.3947,
+   "short": false,
+   "tiers": [
+    "list"
+   ],
+   "bestOdds": 2.33,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-06T04:50:46Z",
+   "checked": "2026-12-06T04:50:46Z",
+   "lockAt": "2026-12-06T11:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-06T11:08:01Z"
+  },
+  {
+   "name": "List 2x",
+   "risk": "On trial: the list's picks, 1.15+",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.06,
+   "p": 0.5334,
+   "pFair": 0.4057,
+   "implied": 0.4861,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 2,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Covadonga v L'Entregu",
+     "home": "Covadonga",
+     "away": "L'Entregu",
+     "side": "h",
+     "pick": "Covadonga",
+     "code": "af.440",
+     "comp": "Tercera División RFEF - Group 2",
+     "country": "Spain",
+     "when": "2026-12-06T11:00:00Z",
+     "date": "2026-12-06",
+     "pModel": 0.8063,
+     "p": 0.8063,
+     "fx": {
+      "u21Side": false,
+      "league": "af.440",
+      "leagueName": "Tercera División RFEF - Group 2",
+      "short": "TER",
+      "country": "Spain",
+      "iso": "esp",
+      "tier": 2,
+      "order": 581,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-06",
+      "time": "11:00",
+      "kickoff": "2026-12-06T11:00:00Z",
+      "home": {
+       "name": "Covadonga",
+       "att": 1.712,
+       "def": 0.746,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Tercera División RFEF - Group 2",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 26,
+        "D": 6,
+        "L": 6,
+        "GF": 93,
+        "GA": 31,
+        "GD": 62,
+        "Pts": 84,
+        "PPG": 2.211
+       },
+       "now": {
+        "P": 13,
+        "W": 9,
+        "D": 3,
+        "L": 1,
+        "GF": 34,
+        "GA": 13,
+        "GD": 21,
+        "Pts": 30,
+        "PPG": 2.308
+       }
+      },
+      "away": {
+       "name": "L'Entregu",
+       "att": 0.774,
+       "def": 1.041,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Tercera División RFEF - Group 2",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LLWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 13,
+        "D": 10,
+        "L": 11,
+        "GF": 41,
+        "GA": 42,
+        "GD": -1,
+        "Pts": 49,
+        "PPG": 1.441
+       },
+       "now": {
+        "P": 13,
+        "W": 4,
+        "D": 2,
+        "L": 7,
+        "GF": 11,
+        "GA": 20,
+        "GD": -9,
+        "Pts": 14,
+        "PPG": 1.077
+       }
+      },
+      "p": {
+       "h": 0.8063,
+       "d": 0.1333,
+       "a": 0.0604
+      },
+      "xg": [
+       2.78,
+       0.66
+      ],
+      "btts": 0.5053,
+      "over25": 0.5788,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8063,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "rank": 7,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1333,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.33,
+     "books": 7,
+     "opp": 8.39,
+     "draw": 4.82,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.25
+     },
+     "pricedAt": "2026-12-06T04:50:48Z",
+     "margin": 1.1044,
+     "src": "API-Football, average of 7 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.8063,
+     "fair": 0.7019,
+     "edge": -0.0945,
+     "basis": "model",
+     "firstOdds": 1.29
+    },
+    {
+     "sport": "nba",
+     "event": "New York Knicks v Washington Wizards",
+     "home": "New York Knicks",
+     "away": "Washington Wizards",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-06T23:00Z",
+     "date": "2026-12-06",
+     "id": "401937099",
+     "pModel": 0.8084,
+     "p": 0.8084,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937099",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-06T23:00Z",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "neutral": false,
+      "pHome": 0.8084,
+      "pick": "New York Knicks",
+      "confidence": 0.8084,
+      "tier": "Strong",
+      "eloH": 1568,
+      "eloA": 1352,
+      "gamesH": 319,
+      "gamesA": 268,
+      "hfa": 25,
+      "eloDiff": 240.5,
+      "line": {
+       "spread": -10.5,
+       "total": 217.5,
+       "mlH": -515.0,
+       "mlA": 392.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "103-114",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "117-123",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "108-132",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "105-108",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "121-102",
+        "opp": "Cleveland Cavaliers",
+        "home": true,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "121-125",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "103-115",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "L",
+        "score": "91-116",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "116-131",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "r": "W",
+        "score": "116-96",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-11-23"
+       }
+      ],
+      "recordH": {
+       "w": 12,
+       "l": 10,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 15,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-22",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "145-113"
+       },
+       {
+        "date": "2026-02-04",
+        "home": "Washington Wizards",
+        "away": "New York Knicks",
+        "score": "101-132"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "119-102"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.19,
+     "margin": 1.0436,
+     "opp": 4.92,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.18,
+      "Bet365": 1.17,
+      "Betfair": 1.2,
+      "BetVictor": 1.17
+     },
+     "pricedAt": "2026-12-06T04:51:24Z",
+     "implied": 0.8403,
+     "pTested": 0.8084,
+     "fair": 0.8052,
+     "edge": -0.0418,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Knicks are without Andre Drummond (concussion), with Karl-Anthony Towns (Achilles) and OG Anunoby (hamstring) questionable and Jordan Clarkson listed as out or day-to-day depending on the source, while the Wizards are missing Vukcevic, Okpara (suspension), Champagnie and Watkins, and Ayton is questi",
+      "numbers": "Knicks 12-10, 6th in East, 7-5 at home, 109.4 PPG scored and 106.1 allowed, lost last 4; Wizards 7-15, 12th in East, 4-8 away, 109.9 scored and 116.5 allowed, also lost last 4 (BangTheBook, Sports Mole). Knicks have won 12 straight regular-season meetings and 18 of the last 20, including 145-113 on March 22 (Posting and Toasting).",
+      "reads": 1,
+      "reason": "Knicks are on a four-game losing streak with Towns and Anunoby questionable and Drummond out (hoopsnightly.com, ESPN), but the Wizards are 7-15, short of bigs, and market moneylines of -484 to -602 imply roughly 83-86% for New York, so nothing clearly lowers the chance below 81%.",
+      "sources": [
+       {
+        "title": "Wizards vs. Knicks (Dec 6, 2026) - ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+       },
+       {
+        "title": "Wizards at Knicks preview: two teams on four-game losing streaks - HoopsNightly",
+        "url": "https://hoopsnightly.com/games/2026-12-06-was-at-nyk"
+       },
+       {
+        "title": "Wizards vs Knicks Prediction & Odds - BangTheBook",
+        "url": "https://bangthebook.com/washington-wizards-vs-new-york-knicks-prediction-2026-12-06/"
+       },
+       {
+        "title": "Preview: Wizards vs. Knicks - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview/washington-wizards-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610600.html"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.19,
+     "lastOdds": 1.2,
+     "lastBest": 1.2,
+     "lastAt": "2026-12-06T11:08:01Z",
+     "lastPricedAt": "2026-12-06T11:08:48Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Minnesota Timberwolves v LA Clippers",
+     "home": "Minnesota Timberwolves",
+     "away": "LA Clippers",
+     "pick": "Minnesota Timberwolves",
+     "comp": "NBA",
+     "when": "2026-12-07T00:00Z",
+     "date": "2026-12-07",
+     "id": "401937100",
+     "pModel": 0.8184,
+     "p": 0.8184,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937100",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-07T00:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "LA Clippers",
+      "neutral": false,
+      "pHome": 0.8184,
+      "pick": "Minnesota Timberwolves",
+      "confidence": 0.8184,
+      "tier": "Strong",
+      "eloH": 1637,
+      "eloA": 1410,
+      "gamesH": 312,
+      "gamesA": 281,
+      "hfa": 25,
+      "eloDiff": 252.0,
+      "line": {
+       "spread": -7.5,
+       "total": 218.5,
+       "mlH": -296.0,
+       "mlA": 241.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "124-122",
+        "opp": "LA Clippers",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "113-104",
+        "opp": "Portland Trail Blazers",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "116-98",
+        "opp": "Sacramento Kings",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "109-114",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "113-106",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "122-124",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "104-94",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "103-105",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "r": "L",
+        "score": "104-105",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "97-115",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-11-26"
+       }
+      ],
+      "recordH": {
+       "w": 17,
+       "l": 6,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 16,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-12-03",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "122-124"
+       },
+       {
+        "date": "2026-10-31",
+        "home": "Minnesota Timberwolves",
+        "away": "LA Clippers",
+        "score": "127-101"
+       },
+       {
+        "date": "2026-03-12",
+        "home": "LA Clippers",
+        "away": "Minnesota Timberwolves",
+        "score": "153-128"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.34,
+     "margin": 1.0395,
+     "opp": 3.41,
+     "src": "ESPN, Draft Kings moneyline",
+     "ukChecked": true,
+     "pricedAt": "2026-12-06T04:51:24Z",
+     "implied": 0.7463,
+     "pTested": 0.8184,
+     "fair": 0.7179,
+     "edge": -0.038,
+     "context": {
+      "at": "2026-12-06T00:51:50Z",
+      "model": "claude-sonnet-5-5",
+      "news": "Timberwolves: Edwards (knee, out until late December), Ball (ankle, out for a fifth straight game), Jaylen Clark and DiVincenzo are out, and Gobert (foot) was day-to-day. Clippers: Beal and Jordan Miller are out, and Garland (groin), Ingram (Achilles), Hachimura and Niederhauser are day-to-day.",
+      "numbers": "Timberwolves 17-6, fourth in the West, net rating +9.4 (2nd), defensive rating 103.3 (1st), on a three-game win streak. Clippers 5-16, 13th in the West, net rating -5.7 (23rd), 1-10 on the road, 109 points scored and 115 allowed per game. I found no reliable last-five results for the Clippers beyond a win over Phoenix on Dec 1 and the Dec 2 loss in Minnesota, and the sides split their four 2026 me",
+      "reads": 1,
+      "reason": "Minnesota is a clear favourite (17-6 v 5-16, numberFire 78.5%, moneyline about -290), but Anthony Edwards and LaMelo Ball are both out, and the Wolves beat the Clippers by only two points four days earlier, so 82% looks a little generous (FanDuel Research, Squawka).",
+      "sources": [
+       {
+        "title": "Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6 - FanDuel Research",
+        "url": "https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026"
+       },
+       {
+        "title": "Clippers vs Timberwolves: Prediction and Odds, 6 December - Squawka",
+        "url": "https://www.squawka.com/ca/news/nba/clippers-vs-timberwolves-prediction-team-news-6-december-2026/"
+       },
+       {
+        "title": "Timberwolves star LaMelo Ball remains out for Clippers clash as ankle injury lingers - ClutchPoints",
+        "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-remains-out-ankle-injury-clippers"
+       },
+       {
+        "title": "Clippers vs. Timberwolves Predictions, Odds & Stats - iHeart",
+        "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.34,
+     "lastOdds": 1.34,
+     "lastBest": 1.34,
+     "lastAt": "2026-12-06T11:08:01Z",
+     "lastPricedAt": "2026-12-06T11:08:48Z"
+    }
+   ],
+   "tested": 0.4244,
+   "bestOdds": 2.12,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-06T04:50:46Z",
+   "checked": "2026-12-06T04:50:46Z",
+   "lockAt": "2026-12-06T11:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-06T11:08:01Z"
+  }
+ ]
+}
