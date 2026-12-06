@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T11:08:50Z",
+ "graded": "2026-12-06T12:56:09Z",
  "overall": {
   "groups": 184,
   "settled": 182,
@@ -749,7 +749,7 @@
    "ncaab|florida gators|vermont catamounts|2026-12-06": 0,
    "ncaab|ohio state buckeyes|maryland terrapins|2026-12-06": 1.29,
    "ncaab|indiana state sycamores|southern indiana screaming eagles|2026-12-06": 1.15,
-   "ncaab|clemson tigers|le moyne dolphins|2026-12-06": 1.0,
+   "ncaab|clemson tigers|le moyne dolphins|2026-12-06": 1.01,
    "ncaab|ucf knights|american university eagles|2026-12-06": -1,
    "ncaab|charlotte 49ers|north alabama lions|2026-12-06": 1.03,
    "ncaab|saint louis billikens|southeast missouri state redhawks|2026-12-06": 0,
@@ -761,9 +761,10 @@
    "ncaab|texas a&m aggies|arkansas-pine bluff golden lions|2026-12-06": 0,
    "ncaab|auburn tigers|eastern kentucky colonels|2026-12-06": 0,
    "football|montego bay united|treasure beach|2026-12-06": 1.14,
-   "nba|minnesota timberwolves|la clippers|2026-12-07": -1,
-   "nba|denver nuggets|sacramento kings|2026-12-07": 1.11,
+   "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
+   "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 0,
+   "football|ebbsfleet united|slough town|2026-12-08": 0,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": -1,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": -1,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": -1,
