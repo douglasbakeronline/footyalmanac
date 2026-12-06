@@ -163,7 +163,7 @@ For each pick, search the web as an experienced, sceptical bettor would (two or 
   3. This season's numbers: position and points, goals or points for and against, home or away
      record as relevant, the last six results of each side.
 
-Then go through the flags one by one. A flag applies only when a page you found states the fact;
+Then check each of the flags. A flag applies only when a page you found states the fact;
 a feeling, a general risk or "anything can happen" is not a flag.
 {flags}
 

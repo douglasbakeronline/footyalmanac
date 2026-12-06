@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-context-unreadable: the context check reads its replies whatever is written round them, and never pays twice for a miss (tag pending)
+
+**For a reader:** more picks get their Banker, Doubt or Avoid call. Nothing else changes on the page.
+
+**What changed:** the first live build after the committed-call rubric (the release of that name below) made five reads and could not read three: the Nuggets' refresh and two college basketball first reads, all on the cheaper model. Each stayed due, so each would have been asked and paid for again on every build. `context_review.parse` now keeps the last JSON object in the reply that reads as a verdict (working written out first, a code fence or a brace in the prose no longer loses it); the reply has `MAX_TOKENS` 2,500 (was 1,500) and the prompt asks for no working and no text round the JSON; the build log says why a reply failed (`why_unread`: the stop reason, the length, how it ended); and a failed read is stored, so `due` asks again only at the pick's next read window: an earlier call stands, a first read is kept as unread with `err` and is never a call.
+
+**Evidence:** the 21:04 UTC build's log on 6 Dec. The cause is not proven: the log named none, so the three that fit are all met and the next build's log will say if any remain. `tests/test_context_unreadable.py` (8 tests: working before the JSON, a fence and text after, the last verdict wins, a non-verdict object passed over, a cut-off reply and its reason, a failed first read waiting for its window, a failed refresh leaving the earlier call). Full suite passes, `nametest.py` all clear.
+
+**Files:** `context_review.py`, `tools/context_desk.py`, `tests/test_context_unreadable.py` (new), `claude/context-unreadable-replies-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the rubric's flags and how a call is settled; the daily allowance (`DAILY_READS` 8, `LIST_SHARE` 3); what a doubt does; any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-short-legs: no leg under 1.10 in a slip, and the Starred run reads a slip's shape (tag pending)
 
 **For a reader:** a Daily List pick priced under 1.10 is marked "Too short for a slip" (it was "Short", under 1.05). The List card no longer takes a pick under 1.10, so a day of very short favourites has no List card. On the Starred tab, Run now opens with "Before you place it": how many legs past five, which legs are too short and what they add to the payout, which are blind spots, which are not Daily List picks.
