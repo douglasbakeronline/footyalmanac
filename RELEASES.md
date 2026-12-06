@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-ledger-dropped: games taken off the board before their start are not chased as ungraded (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** the results ledger's ungraded report chased every pending pick 3+ days past its start, including games the source had taken off its slate before they started (Creighton v Oral Roberts, a Daily List pick for 2 Dec, gone from ESPN from 29 Nov; MLS game 3s; Istiqlol v Istaravshan postponed again). `ledger.dropped_on` marks such a row `droppedOn` when an archive day file after its last copy and before its day lists other games of its competition but not this one; the report counts them apart (`dropped`) and the build line says so. A result or the game's return clears the mark; tennis and whole-competition feed gaps are left out.
+
+**Evidence:** on the 6 Dec ledger 53 rows marked (chase 128 to 113, Daily List 3 to 1); summary, results and prices unchanged. `tests/test_ledger.py` (two new tests) pass; full suite OK, `nametest.py` clear. Note: `claude/ledger-dropped-before-start-2026-12-06.md`.
+
+**Files:** `ledger.py`, `tests/test_ledger.py`, `claude/ledger-dropped-before-start-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any grade, price, pick, model number or Card rule; `movedTo`; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-betfair-pause: Betfair's refused login pauses for a day (tag pending)
 
 **For a reader:** nothing on the page changes.
