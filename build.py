@@ -1372,7 +1372,9 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     API-Football rows (UTC). espn_for(dates): ESPN's rows (UTC) around those
     dates, called only when there is a disagreement to check. A row is a
     candidate when it is unplayed, dated from `close` days before `start` to
-    `end`, the only unplayed row of its ordered pair within `close` days, and
+    `end` (or up to `close` days past it, when the listing below is in the
+    window, 6 Dec 2026), the only unplayed row of its ordered pair within
+    `close` days, and
     API-Football lists that pair exactly once within `close` days, with a
     time, dated from `start`, `gap`+ minutes from the row's kick-off (or on
     another day, for a row with no time). It moves when ESPN lists the pair
@@ -1383,7 +1385,11 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     first = start.isoformat()
     lo = (start - timedelta(days=close)).isoformat()
     last = end.isoformat()
-    todo = [r for r in rows if r.get("hg") is None and lo <= r["date"] <= last]
+    # 6 Dec 2026: a row up to `close` days past the end is read too, and moves
+    # only into the window (Académico de Viseu v Arouca: API-Football and ESPN
+    # 11 Dec, openfootball 13 Dec, so the game was off the board).
+    hi = (end + timedelta(days=close)).isoformat()
+    todo = [r for r in rows if r.get("hg") is None and lo <= r["date"] <= hi]
     if not todo or not af:
         return 0, [], []
     mapping, bad = _map_names(rows, af)
@@ -1406,6 +1412,8 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
                 if abs((date.fromisoformat(x["date"]) - d).days) <= close]
         if len(near) != 1 or not near[0].get("time") or near[0]["date"] < first:
             continue
+        if r["date"] > last and near[0]["date"] > last:
+            continue        # past the end both ways: not on the board yet by design
         x = near[0]
         at = _utc_at(x["date"], x["time"])
         was = S.kickoff_utc(r, iso)
