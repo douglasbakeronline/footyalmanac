@@ -99,7 +99,9 @@ UNREAD = "unread"
 FLAGS = {
     "absence": "the pick is missing its first-choice striker or top scorer, its goalkeeper, its captain or playmaker, "
                "or three or more regular starters (tennis: the player carries an injury or retired from their last match; "
-               "basketball: a star or two starters are out)",
+               "basketball: a star or two starters are out). Count only an absence the side has not yet shown it can win "
+               "without: not a player it has already won most of its last three or more games without, and not one "
+               "listed only as doubtful or questionable",
     "rotation": "the pick has a bigger game within four days either side of this one (a European or cup tie, a derby, a "
                 "final), or it is the second night of a back-to-back, so changes or tired legs are likely",
     "form": "the pick has won two or fewer of its last six games in all competitions, or has failed to win its last "
@@ -127,6 +129,27 @@ COST = {("card", False): 1.0, ("card", True): 0.5, ("list", False): 0.3, ("list"
 SEARCHES = {("card", False): MAX_SEARCHES, ("card", True): 3, ("list", False): 3, ("list", True): 2}
 LIST_SHARE = float(os.environ.get("CONTEXT_LIST_SHARE", "3"))   # of DAILY_READS, kept for list and reserve reads
 LIST_KEY = "list"
+
+# 6 Dec 2026 (Douglas, the same afternoon: "Can I have it for all list picks
+# above 70%?"). Not on this key: a Saturday shows thirty to eighty such picks,
+# each read twice, several times the monthly limit. So the reading moves to
+# where it costs nothing: **the desk**, a scheduled Claude session on his plan
+# (as the Card build sessions are) that runs tools/context_desk.py, reads each
+# pick with web search under the same flags, and pushes its reads to the
+# `context-desk` branch as desk/<UK day>.json. That branch is data only: no
+# pull request, no merge, nothing on main touched, each commit [skip ci].
+# The build fetches the day's file (desk_load), cleans and settles every read
+# exactly as it does an API reply (read_of), and a desk read newer than the
+# stored one takes its place (desk_read), so the API's reads become the
+# backup: a pick the desk has read is not due. Keyed as the page keys a pick
+# (page_key) and refused when the pick it names is not the leg's.
+# claude/context-desk-2026-12-06.md.
+DESK_URL = os.environ.get("CONTEXT_DESK_URL",
+                          "https://raw.githubusercontent.com/douglasbakeronline/footyalmanac/context-desk/desk/{day}.json")
+DESK_BRANCH = "context-desk"
+DESK_MIN = 0.70          # the picks the desk reads: Daily List and reserve at this or better (groupings.cx_desk)
+DESK_MAX_BYTES = 2_000_000
+_DESK = {}
 
 
 def key_of(l):
@@ -325,11 +348,19 @@ def parse(reply):
     if not m: return None
     try: v = json.loads(m.group(0))
     except Exception: return None
+    return read_of(v)
+
+
+def read_of(v):
+    """A verdict from the reader's own JSON object (parse's second half; the
+    desk's reads take this path too, so both are cleaned and settled alike):
+    every field capped and typed, sources http(s) only, the call settled from
+    the flags. None when it is not a verdict."""
     if not isinstance(v, dict): return None
-    src = [{"title": str(s.get("title", ""))[:120], "url": str(s.get("url", ""))} for s in (v.get("sources") or [])
+    src = [{"title": str(s.get("title", ""))[:120], "url": str(s.get("url", ""))[:400]} for s in (v.get("sources") or [])
            if isinstance(s, dict) and str(s.get("url", "")).startswith("http")][:4]
-    out = {"reason": str(v.get("reason", ""))[:300], "numbers": str(v.get("numbers", ""))[:400],
-           "news": str(v.get("news", ""))[:300], "sources": src}
+    out = {"reason": str(v.get("reason") or "")[:300], "numbers": str(v.get("numbers") or "")[:400],
+           "news": str(v.get("news") or "")[:300], "sources": src}
     if "call" in v:
         call = str(v.get("call", "")).strip().lower()
         if call == UNREAD:
@@ -387,6 +418,72 @@ def off_slips(c):
     return call_of(c) in ("doubt", "avoid")
 
 
+def sides_of(l):
+    """(home, away) of a leg, as groupings._lb_sides reads them."""
+    if l.get("players"): return l["players"][0], l["players"][1]
+    if l.get("home") and l.get("away"): return l["home"], l["away"]
+    parts = str(l.get("event") or "").split(" v ")
+    return (parts[0], parts[1]) if len(parts) == 2 else (None, None)
+
+
+def desk_load(day, fetch=None):
+    """{page key: read} the desk has pushed for a UK day, {} when there is
+    none or it cannot be fetched. Once a process a day; never raises: the
+    desk is an extra, and a build must not wait on it or fail for it."""
+    if day in _DESK: return _DESK[day]
+    out = {}
+    try:
+        if fetch:
+            raw = fetch(day)
+        else:
+            req = urllib.request.Request(DESK_URL.format(day=day), headers={"User-Agent": "sportsalmanac-build"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                raw = r.read(DESK_MAX_BYTES + 1)
+        if raw and len(raw) <= DESK_MAX_BYTES:
+            data = json.loads(raw.decode() if isinstance(raw, bytes) else raw)
+            if isinstance(data, dict): out = {str(k): v for k, v in data.items() if isinstance(v, dict)}
+    except Exception:
+        out = {}
+    _DESK[day] = out
+    return out
+
+
+def desk_read(l, day, desk):
+    """The desk's read of a leg, cleaned and settled as an API reply is, or
+    None: no read, a read naming another pick (the model's pick changed
+    since), a read with no time, or one that is not a verdict. The file is
+    fetched from a public branch, so nothing in it is trusted as written."""
+    home, away = sides_of(l)
+    raw = (desk or {}).get(page_key(l.get("sport"), home, away))
+    if not raw or str(raw.get("pick") or "") != str(l.get("pick") or ""): return None
+    at = parse_when(raw.get("at"))
+    if not at: return None
+    # the same game, not another meeting of the pair: the read names its start
+    a, b = parse_when(raw.get("start")), parse_when(l.get("when"))
+    if a and b and abs((a - b).total_seconds()) > 36 * 3600: return None
+    v = read_of(raw)
+    if not v or v.get("rule") != RULE: return None
+    v.pop("cleared", None)
+    v["at"] = at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    v["model"] = "desk"; v["by"] = "desk"
+    try: v["reads"] = max(1, int(raw.get("reads") or 1))
+    except (TypeError, ValueError): v["reads"] = 1
+    return v
+
+
+def desk_for(l, day, desk):
+    """The desk's read of a leg from the files a game can sit in. The desk
+    files a game under the UK day it starts (daylist's day); the build's day
+    for a leg runs 07:00 to 07:00 (groupings.uk_slot), so a game after
+    midnight is the day before's here and the day after's there."""
+    try: d0 = datetime.fromisoformat(str(day)).date()
+    except ValueError: return desk_read(l, day, desk(day))
+    for k in (0, 1, -1):
+        v = desk_read(l, day, desk((d0 + timedelta(days=k)).isoformat()))
+        if v: return v
+    return None
+
+
 def off_keys(here=HERE):
     """{sport|home|away, lower case} of every pick this build's context check
     marks Not for slips, read from groupings.json's `contexts` (the page's
@@ -424,15 +521,18 @@ def due(old, l, now):
     return False
 
 
-def review(legs, now, report=None, post=None, key=None):
+def review(legs, now, report=None, post=None, key=None, desk=None):
     """Read every pick in legs that is due, attach l['context'] to each leg
     that has a verdict, and keep the verdicts by UK date. Returns the count
     of calls made. The day's allowance (DAILY_READS, in units of a full Card
     read) is split: LIST_SHARE of it for list and reserve reads, the rest for
-    the Card's, so neither starves the other."""
+    the Card's, so neither starves the other. `desk` (desk_load, the live
+    build only) gives the desk's reads for a UK day: a newer one replaces the
+    stored verdict before anything is asked of the API, and a leg marked
+    `cxNoApi` (read by the desk alone) never spends a call."""
     report = report if report is not None else {}
     key = key or os.environ.get("ANTHROPIC_API_KEY")
-    by_date, calls = {}, 0
+    by_date, calls, desk_n = {}, 0, 0
     led = ledger_load(); today = now.astimezone(timezone.utc).date().isoformat()
     lst = led.get(LIST_KEY) if isinstance(led.get(LIST_KEY), dict) else {}
     spent = {"list": float(lst.get(today, 0))}
@@ -445,7 +545,13 @@ def review(legs, now, report=None, post=None, key=None):
         d = l.get("ukDate") or l.get("date")
         store = by_date.setdefault(d, load(d))
         old = store.get(key_of(l))
-        if (key or post) and (not stop or probe) and calls < MAX_REVIEWS and due(old, l, now):
+        if desk:
+            dk = desk_for(l, d, desk)
+            # never a read stamped in the future: the file comes from a public branch
+            if dk and parse_when(dk["at"]) <= now + timedelta(minutes=10) \
+                    and (not old or rule_of(old) < RULE or parse_when(dk["at"]) > (parse_when(old.get("at")) or now)):
+                store[key_of(l)] = old = dk; desk_n += 1
+        if (key or post) and not l.get("cxNoApi") and (not stop or probe) and calls < MAX_REVIEWS and due(old, l, now):
             # a refresh, not a first read, when this rubric already read it and found something
             prev = old if old and rule_of(old) >= RULE and old.get("verdict") != UNREAD else None
             kind, c = kind_of(l), cost_of(l, prev)
@@ -485,6 +591,7 @@ def review(legs, now, report=None, post=None, key=None):
                          "doubt": sum(1 for l in read if call_of(l["context"]) == "doubt"),
                          "banker": sum(1 for l in read if call_of(l["context"]) == "banker"),
                          "listRead": sum(1 for l in read if not l.get("cxCard")),
+                         "desk": sum(1 for l in read if l["context"].get("by") == "desk"), "deskNew": desk_n,
                          "today": led.get(today, 0), "listToday": (led.get(LIST_KEY) or {}).get(today, 0),
                          "dailyCap": DAILY_READS, "listShare": LIST_SHARE, "rule": RULE, "on": bool(key or post),
                          "paused": stop or None}

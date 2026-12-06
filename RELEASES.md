@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-context-desk: every list pick at 70%+ read by a scheduled session on the plan (tag pending)
+
+**For a reader:** far more picks carry a Banker, Doubt or Avoid call: every Daily List and reserve pick at 70% or better, priced or not, as far as each run gets (up to 40 a run, three runs a day), instead of about ten a day.
+
+**What changed:** Douglas, 6 Dec 2026, told the check reads about ten list picks a day inside the API key's limit: "Can I have it for all list picks above 70%?" That afternoon 34 such picks were still to start within 16 hours; read twice each on the key that is several times the monthly limit. So the reading moves to **the context desk**, a scheduled Claude session on his plan ("Almanac context desk", 06:40, 12:40 and 20:40 London), which costs no API money. `tools/context_desk.py` tells it which picks to read (`due`), gives it the API reader's own rubric (`brief`) and takes the reads back (`record`: checked against the board, cleaned and settled by `context_review.read_of` and `settle`, laid on the earlier read by `merge`) into `desk/<UK day>.json` on a data-only branch, `context-desk` (never merged, every commit `[skip ci]`). The build fetches the day's file (`context_review.desk_load`), settles each read again and takes one newer than the stored verdict (`desk_read`, `desk_for`); every list and reserve leg at 70%+ is a candidate (`groupings.cx_desk`) and one only the desk reads never spends a call (`cxNoApi`). The API's reads stay as the backup. `parse` is split so both readers share `read_of`. The `absence` flag now counts only an absence a side has not yet shown it can win without, and never a player listed only as doubtful: the first real read (Minnesota, 17-6 with Edwards out since the fourth game) would have been a doubt under the first wording.
+
+**Evidence:** the route run end to end by hand: three NBA picks read with web search, recorded, pushed to `context-desk`, served by the branch's raw address and read back by `desk_for` as the build will. `tests/test_context_desk.py` (17 tests: which picks, the order, the limit, record then due then refresh, a refresh cannot drop a flag, a late or mismatched read refused, a read settled again by the build, a future stamp ignored, an after-midnight game found, a desk-only leg never calling the API). Full suite passes, `nametest.py` all clear. No evidence yet that the desk's calls land as called: graded forward with the API's (`cardContext.rule2`).
+
+**Files:** `tools/context_desk.py` (new), `context_review.py`, `groupings.py`, `tests/test_context_desk.py` (new), `claude/context-desk-2026-12-06.md`, `claude/context-calls-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`. The `context-desk` branch and the scheduled task are outside `main`.
+
+**Not changed:** any model number, grade, price or Card rule (`CARD_RULE` 14); the API allowance; what a doubt does (the release below). A desk read is fetched from a public branch and is never trusted as written.
+
+**Roll back:** pause or delete the scheduled task and the reads stop; `git revert` the merge removes the build's side.
+
 ## 2026-12-06-context-calls: the context check commits to banker, doubt or avoid, and a doubt is Not for slips (tag pending)
 
 **For a reader:** a pick the news check has read now carries a plain call beside its number: Banker, Doubt or Avoid. A doubt or an avoid says why in a line under the row that reads on a phone ("Doubt · Not for slips: the first-choice striker is out and they play in Europe on Wednesday"), sits at the foot of its day on the Daily List, has no ⭐, and is left out of the Card, the Daily 2x, the List card, the slip and Scale's groups. The daily email lists it last with the reason, and the briefing pushes name it apart. An opened row shows the whole read with its sources. More picks are read: bettable Daily List and reserve picks as well as the Card's, each again on the day.

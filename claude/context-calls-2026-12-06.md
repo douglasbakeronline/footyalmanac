@@ -164,12 +164,13 @@ The old tripwire on "against" picks (30 settled) stands beside it.
   doubts land no worse than its bankers at the review, the model is the
   first thing to change, before the rubric.
 
-## Not built
+## Reading every pick
 
-Reading every bettable pick. On this key and this limit it is about ten a
-day. The route that costs no API money is a scheduled Claude task on
-Douglas's plan (as the Card build sessions are) that reads the day's picks
-with web search and lands its verdicts; offered to him on 6 Dec, his call.
+On this key and this limit the API reads about ten list picks a day. The
+same afternoon Douglas asked for every list pick at 70%+, and that is the
+context desk: a scheduled Claude task on his plan reads them with web search
+and the build takes its reads, with the API as the backup
+(`claude/context-desk-2026-12-06.md`).
 
 ## Files
 

@@ -2641,6 +2641,19 @@ def cx_wanted(l):
     if l.get("list"): return True
     return bool(l.get("reserve")) and (l.get("pModel") or 0) >= CX_RESERVE_MIN
 
+def cx_desk(l):
+    """6 Dec 2026 (Douglas: "Can I have it for all list picks above 70%?"):
+    whether a pick is one the desk reads (context_review.DESK_MIN): on the
+    Daily List or the reserve at 70%+, priced or not. Such a leg takes the
+    desk's read when there is one; the API is asked only for the legs
+    cx_wanted or the Card's rule admit."""
+    try:
+        import context_review as CX
+        floor = CX.DESK_MIN
+    except Exception:
+        floor = 0.70
+    return bool(l.get("list") or l.get("reserve")) and (l.get("pModel") or 0) >= floor
+
 def slips_fault(l):
     """Why the context check keeps a pick off the site's own slips, or None:
     an avoid always, a doubt while CARD_CONTEXT_DOUBT (both RULE 2 calls)."""
@@ -3903,7 +3916,7 @@ def context_page(L):
         if not c or not c.get("verdict"): continue
         # 6 Dec 2026: the call (banker / doubt / avoid), its flags and the rubric that made it
         out[_lb_key(l.get("sport"), *_lb_sides(l))] = {k: c.get(k) for k in ("verdict", "reason", "news", "numbers", "sources", "at",
-                                                                             "call", "flags", "rule", "reads") if c.get(k) is not None}
+                                                                             "call", "flags", "rule", "reads", "by") if c.get(k) is not None}
     return out
 
 def board_prices(L):
@@ -4517,10 +4530,13 @@ def main():
             # 12 Nov 2026 (Douglas): Daily List picks at 75%+ are read too,
             # within the daily cap, after the Card's (context_review.priority)
             # 6 Dec 2026: and every list or reserve pick a bookmaker prices (cx_wanted)
-            if card or cx_wanted(l) or (CX_LIST_MIN is not None and l.get("list") and (l.get("pModel") or 0) >= CX_LIST_MIN):
-                l["ukDate"] = s_[0]; l["cxCard"] = card; cands.append(l)
-        CX.review(cands, now, report)
-        for l in cands: l.pop("ukDate", None); l.pop("cxCard", None)
+            api = card or cx_wanted(l) or (CX_LIST_MIN is not None and l.get("list") and (l.get("pModel") or 0) >= CX_LIST_MIN)
+            # 6 Dec 2026 (evening): and every list or reserve pick at 70%+ takes the desk's read (cx_desk);
+            # the API is never asked for one that is only the desk's
+            if api or cx_desk(l):
+                l["ukDate"] = s_[0]; l["cxCard"] = card; l["cxNoApi"] = not api; cands.append(l)
+        CX.review(cands, now, report, desk=CX.desk_load)
+        for l in cands: l.pop("ukDate", None); l.pop("cxCard", None); l.pop("cxNoApi", None)
     except Exception as e:
         report.setdefault("errors", []).append(f"context: {type(e).__name__}: {str(e)[:120]}")
     # 15 Nov 2026: the first day also respects the day before's two-day group
@@ -4684,7 +4700,7 @@ def main():
     if errs: print("  price errors: " + "; ".join(errs)[:800], file=sys.stderr)
     cx = report.get("context") or {}
     print(f"  context check: {('paused until ' + cx['paused'] + ' (API usage limit)') if cx.get('paused') else 'on' if cx.get('on') else 'off (no ANTHROPIC_API_KEY)'}, {cx.get('calls', 0)} reads this build, "
-          f"{cx.get('read', 0)} picks with a verdict ({cx.get('listRead', 0)} off the Card), {cx.get('banker', 0)} banker, {cx.get('doubt', 0)} doubt, {cx.get('against', 0)} avoid, "
+          f"{cx.get('read', 0)} picks with a verdict ({cx.get('listRead', 0)} off the Card, {cx.get('desk', 0)} from the desk), {cx.get('banker', 0)} banker, {cx.get('doubt', 0)} doubt, {cx.get('against', 0)} avoid, "
           f"{cx.get('today', 0)} of {cx.get('dailyCap', 0)} units spent today ({cx.get('listToday', 0)} of {cx.get('listShare', 0)} on list reads); "
           + "; ".join(e for e in report.get("errors", []) if e.startswith("context"))[:600], file=sys.stderr)
     for d in days:
