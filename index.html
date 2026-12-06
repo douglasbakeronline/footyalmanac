@@ -1591,6 +1591,25 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .cxchip.clear{color:var(--edge)}
 .cxchip.caution{color:#7a5a12}
 .cxchip.against{color:#fff;background:var(--away);border-color:var(--away)}
+/* 6 Dec 2026: the committed calls. A banker is quiet (green outline, as Clear was),
+   a doubt is filled so it reads before the number does, an avoid is the red it was. */
+.cxchip.call.caution{color:#4a3712;background:var(--draw-soft);border-color:#b8a06a}
+/* The reason under the row: one line of plain words across the full width of the
+   row, on the paper tone of the page's other notes, with a 3px rule in the call's
+   colour (the border tokens allow no dark border thicker than 1px: these are the
+   gold and the red, not ink). Wraps freely on a phone; never truncated. */
+.cxnote{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:2px 0 0;padding:7px 10px;
+  background:var(--draw-soft);border-left:3px solid var(--gold);font:400 var(--t-sm)/1.45 var(--f-ui);color:var(--ink);text-align:left;white-space:normal}
+.cxnote.avoid{border-left-color:var(--away);background:#f3ddd6}
+.cxnote .cx-k{font-weight:700;font-size:var(--t-xs);letter-spacing:.06em;text-transform:uppercase;color:#4a3712;white-space:nowrap}
+.cxnote.avoid .cx-k{color:var(--away)}
+.cxnote .cx-k i{font-style:normal;font-weight:600}
+.cxnote .cx-r{flex:1 1 24ch;min-width:0}
+.cxnote .cx-t{font-size:var(--t-xs);color:var(--mute);white-space:nowrap}
+.cxfull{margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid var(--rule)}
+.cxfull .og-cx{font-size:var(--t-sm);margin-top:0}
+.row:hover .cxnote{background:#eadbb6}
+.row:hover .cxnote.avoid{background:#efd3ca}
 .flagged.gap{white-space:nowrap}
 .flagged.tie{line-height:1.35;text-align:right}   /* the Bookies mark (bookGapChip), one line on a phone */
 .slip .og-cx{margin-top:6px}
@@ -3461,10 +3480,56 @@ function cxFor(sport, home, away){
   const G = window.__GROUPINGS__;
   return G && G.contexts && G.contexts[lbKey(sport, home, away)] || null;
 }
-function cxChip(sport, home, away){
+/* 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre sank an eight-fold: "There
+   should have been more research behind the rating that would suggest lens
+   might not win", then "Yes build all"): the check commits to a call
+   (context_review.RULE 2): banker, doubt or avoid, from named flags. A doubt
+   or an avoid is "Not for slips": it drops to the foot of the day's list
+   (dayRows), loses the ⭐ (likelyWinner) and says why in a line under the row
+   that reads on a phone (cxNote), where the old chip kept its reason in a
+   hover title. A verdict from before the change (no `rule`) hedged, so it
+   keeps its old chip and is never marked. Display only: the model's number
+   never moves. claude/context-calls-2026-12-06.md. */
+function cxCall(c){
+  if(!c || (c.rule || 1) < 2) return null;
+  return {clear: "banker", caution: "doubt", against: "avoid"}[c.verdict] || null;
+}
+// function declarations, not consts: rows can draw while the page is still loading
+function cxOff(c){ const k = cxCall(c); return k === "doubt" || k === "avoid"; }
+// A banker is the word for a Daily List pick; off the list a clean read is only "Clear".
+function cxLabel(c, list){
+  const k = cxCall(c);
+  if(k) return k === "banker" ? (list ? "Banker" : "Clear") : k === "doubt" ? "Doubt" : "Avoid";
+  return {clear: "Clear", caution: "Caution", against: "Against"}[c && c.verdict] || "";
+}
+function cxWhen(c){
+  const t = c && c.at ? new Date(c.at) : null; if(!t || isNaN(t)) return "";
+  return t.toLocaleString("en-GB", {weekday: "short", hour: "2-digit", minute: "2-digit"});
+}
+function cxChip(sport, home, away, list){
   const c = cxFor(sport, home, away); if(!c) return "";
-  const lab = {clear: "Clear", caution: "Caution", against: "Against"}[c.verdict] || "";
-  return lab ? `<span class="cxchip ${ogEsc(c.verdict)}" title="Context check: ${ogEsc(c.reason || "")}">${lab}</span>` : "";
+  const lab = cxLabel(c, list), k = cxCall(c);
+  return lab ? `<span class="cxchip ${ogEsc(c.verdict)}${k ? " call" : ""}" title="Context check: ${ogEsc(c.reason || "")}">${lab}</span>` : "";
+}
+// The reason, in the row itself: a doubt or an avoid always, so nobody has to
+// hover or open anything to see why a pick is marked.
+function cxNote(sport, home, away){
+  const c = cxFor(sport, home, away); if(!cxOff(c)) return "";
+  const k = cxCall(c), when = cxWhen(c);
+  return `<div class="cxnote ${k}"><span class="cx-k">${k === "avoid" ? "Avoid" : "Doubt"}<i> · Not for slips</i></span>`
+    + `<span class="cx-r">${ogEsc(c.reason || "See the row for the news.")}</span>`
+    + (when ? `<span class="cx-t">Checked ${ogEsc(when)}${(c.reads || 1) > 1 ? ", twice" : ""}</span>` : "") + `</div>`;
+}
+// The whole read in an open row (6 Dec 2026): the call, its reason, the news,
+// the season's numbers and the sources, for a banker as well as a doubt.
+function cxDetail(sport, home, away){
+  const c = cxFor(sport, home, away); if(!c || !c.verdict) return "";
+  return `<div class="cxfull">${ogContext({context: c}).replace("<details ", "<details open ")}</div>`;
+}
+function cxOffGame(g, sport){
+  if(!g) return false;
+  const fb = !!(g.home && typeof g.home === "object");
+  return cxOff(cxFor(sport || g.sport, fb ? g.home.name : g.home, fb ? g.away.name : g.away));
 }
 function hillChip(sport, home, away){
   const G = window.__GROUPINGS__, k = lbKey(sport, home, away), m = G && G.listBooks && G.listBooks[k];
@@ -3606,7 +3671,7 @@ function detail(g){
         <em>54%</em> base rate across all fixtures. Goals markets are much harder to call from
         season averages than the result is, so treat this as a nudge rather than a read.
       </div>`;
-    return `<div class="detail">${research}${bv}
+    return `<div class="detail">${research}${cxDetail("football", g.home.name, g.away.name)}${bv}
       <div class="detail-grid" style="margin-top:16px">${teamSheet(g.home,"Home")}${teamSheet(g.away,"Away")}</div>
       ${teamRecBlock("football", g.league, g.home.name, g.away.name)}
     </div>`;
@@ -3666,6 +3731,7 @@ function detail(g){
 
   return `<div class="detail">
     ${research}
+    ${cxDetail("football", g.home.name, g.away.name)}
     ${verdict}
     ${ew}
     ${mk}
@@ -3724,7 +3790,7 @@ function appendFixture(sec, g, i, dayDate, btts){
     <div class="barcell">${btts ? bttsBar(g) : bar(g) + mktLine(g)}</div>
     <div class="pred"><b>${g.score[0]}–${g.score[1]}</b><small>${g.xg[0].toFixed(2)}–${g.xg[1].toFixed(2)}</small></div>
     <div class="side away"><div class="club">${flag(g.iso,g.country)}<span>${g.away.name}</span>${btts ? "" : winStar(g, "football", "a")}</div>${sideStats(g.away, g.cup)}</div>
-    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "") : rowChips(g, "football")}</div>`;
+    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "") : rowChips(g, "football")}</div>${btts ? "" : cxNote("football", g.home.name, g.away.name)}`;
   btn.dataset.oid = id;
   btn.addEventListener("click", ()=> holdPlace(btn, id, () => {
     state.open = state.open===id ? null : id;
@@ -3782,6 +3848,8 @@ function starredLegs(){
       where: g.sport === "tennis" ? `Tennis · ${g.label}` : `${OG_SPORT[g.sport] || g.sport} · ${g.label}`});
   });
   legs.forEach(l => {
+    // 6 Dec 2026: a doubt or an avoid from the context check is a reason to be wary of a leg
+    if(cxOff(l.cx)) l.warn.push(`the context check calls it ${cxCall(l.cx) === "avoid" ? "an avoid" : "a doubt"}: not for slips`);
     if(l.p < 0.62) l.warn.push("under Firm (62%): close to a coin flip on the model's numbers");
     l.verdict = l.list && !l.warn.length ? "Strong" : (l.warn.length ? "Wary" : (l.reserve ? "Reserve" : "Wary"));
     if(l.verdict === "Wary" && !l.warn.length) l.warn.push("under this sport's Daily List bar");
@@ -3846,13 +3914,13 @@ function runSlip(){
     </tr>`).join("");
   const strong = legs.filter(l => l.verdict === "Strong").length;
   const wary = legs.filter(l => l.verdict === "Wary").length;
-  const cxAgainst = legs.filter(l => l.cx && l.cx.verdict === "against").length;
+  const cxAgainst = legs.filter(l => l.cx && (l.cx.verdict === "against" || cxOff(l.cx))).length;
   return `
     <div class="slip-total">
       <div><span>All ${legs.length} land</span><b>${(all * 100).toFixed(all < 0.1 ? 1 : 0)}%</b>
         <small>about 1 in ${Math.max(1, Math.round(1 / all))} · fair odds ${fairOdds(all)}</small></div>
       <div><span>Loses</span><b>${((1 - all) * 100).toFixed(0)}%</b><small>of the time, on these numbers</small></div>
-      <div><span>Verdicts</span><b>${strong} strong</b><small>${wary} to be wary of${cxAgainst ? ` · ${cxAgainst} the context check reads against` : ""}</small></div>
+      <div><span>Verdicts</span><b>${strong} strong</b><small>${wary} to be wary of${cxAgainst ? ` · ${cxAgainst} the context check marks not for slips` : ""}</small></div>
     </div>
     <p class="slip-note">${legs.length > 1 ? `Weakest leg: <b>${weakest.pick}</b> at ${pct(weakest.p)}%.
       Without it, the rest land ${(without * 100).toFixed(0)}% of the time. ` : ""}Fair odds are 1 ÷ the site's chance,
@@ -3998,7 +4066,7 @@ function tieChip(g){
 function rowChips(g, sport){
   const fb = !!(g.home && typeof g.home === "object");
   const h = fb ? g.home.name : g.home, a = fb ? g.away.name : g.away;
-  return hillChip(sport, h, a) + bookGapChip(g, sport) + cxChip(sport, h, a)
+  return hillChip(sport, h, a) + bookGapChip(g, sport) + cxChip(sport, h, a, !!g.list)
     + (fb ? edgeFlag(g) + tieChip(g) : "")
     + (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "")
     + tennisWary(g) + sideWaryChip(g);
@@ -4170,7 +4238,11 @@ const lbSigned = x => (x >= 0 ? "+" : "\u2212") + Math.abs(x * 100).toFixed(1) +
 const lbSettled = it => it.kind === "pinned" && ["won", "lost", "void"].includes(it.g.status);
 // one day of the Daily List (or Starred): rows [{it, reserve}] in one run
 function dayRows(sec, rows, date, o){
-  const all = rows.slice().sort((a, b) => o.byStrength(a.it, b.it));
+  // 6 Dec 2026: a pick the context check marks Not for slips (a doubt or an
+  // avoid) sits below every other pick of the day, strongest first among
+  // themselves, whatever its confidence; ordered by time it keeps its place.
+  const off = r => { const x = itemGame(r.it); return x && cxOffGame(x.g, x.sport) ? 1 : 0; };
+  const all = rows.slice().sort((a, b) => off(a) - off(b) || o.byStrength(a.it, b.it));
   const rank = new Map(all.map((r, i) => [r.it, i]));
   const run = o.time ? rows.slice().sort((p, q) => o.byTime(p.it, q.it)) : all;
   run.forEach(r => {
@@ -5611,7 +5683,7 @@ function likelyWinner(g, sport){
   const ct = collegeTier(g); if(ct === "caution" || ct === "leave") return false;   // 23 Nov 2026
   const home = g.home && g.home.name || g.home, away = g.away && g.away.name || g.away;
   const c = cxFor(sport, home, away);
-  return !(c && c.verdict === "against");
+  return !(c && (c.verdict === "against" || cxOff(c)));     // 6 Dec 2026: nor on a doubt
 }
 // Each UK day's Most nailed on: the strongest likely winner of the day's
 // Daily List, the same on every tab and whatever filter is on. Keys (lbKey)
@@ -5750,7 +5822,7 @@ function sportDetail(g){
       <div><h3>${g.away} · ${rec(g.recordA)}</h3>${formLines(g.formA)}</div></div>` : "";
   const h2h = g.h2h && g.h2h.length ? `<div class="why"><b>Last meetings.</b> ${g.h2h.map(m =>
       `${m.home} ${m.score} ${m.away} <em>${m.date}</em>`).join(" · ")}</div>` : "";
-  return `<div class="detail">${research}${verdict}${why}${sheets}${teamRecBlock(g.sport, "", g.home, g.away)}${h2h}</div>`;
+  return `<div class="detail">${research}${cxDetail(g.sport, g.home, g.away)}${verdict}${why}${sheets}${teamRecBlock(g.sport, "", g.home, g.away)}${h2h}</div>`;
 }
 
 // A Daily List pick that has started: frozen as published before the start,
@@ -6021,7 +6093,7 @@ function pinnedRow(g, i, date){
     <div class="pred"><span class="pin-st ${cls}">${label}</span>${detail ? `<small>${detail}</small>` : ""}${g.sport === "tennis" && tennisSets(r.note) ? `<small class="sets">${tennisSets(r.note)}</small>` : ""}</div>
     <div class="side away"><div class="club${g.side === "a" ? " pick" : ""}"><span>${g.away}</span></div>
       <div class="stat">${r.note || (cls === "live" || cls === "due" ? "Frozen at the pre-start price" : "")}</div></div>
-    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div></button>`;
+    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}</button>`;
   liveWatch(line.querySelector(".pred"), g, g.date);
   // 21 Nov 2026 (Douglas: "Why do some cards not clickable to reveal further
   // info and links"): a started game is drawn from its pre-start copy, which
@@ -6104,7 +6176,7 @@ function sportRow(g, i, showSport, host){
     <div class="pred" aria-hidden="true"></div>
     <div class="side away"><div class="club${!homePick?" pick":""}"><span>${g.away}</span>${winStar(g, g.sport, "a")}</div>
       <div class="stat">${g.statA || ratingStat(g.eloA, g.gamesA, "games")}</div></div>
-    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div>`;
+    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}`;
   btn.dataset.oid = id;
   btn.addEventListener("click", () => holdPlace(btn, id, () => { state.open = state.open === id ? null : id; rerenderOpen(); }));
   line.appendChild(star); line.appendChild(btn);
@@ -6856,7 +6928,9 @@ function ogOpp(l){
 // a verdict, its one-line reason, the season's numbers and its sources.
 function ogContext(l){
   const c = l.context; if(!c || !c.verdict) return "";
-  const lab = {clear: "Context clear", caution: "Context: caution", against: "Context against"}[c.verdict] || "Context";
+  const k = cxCall(c);     // 6 Dec 2026: the committed call, when the read made one
+  const lab = k ? {banker: "Checked: clear", doubt: "Doubt · not for slips", avoid: "Avoid · not for slips"}[k]
+    : {clear: "Context clear", caution: "Context: caution", against: "Context against", unread: "No news found"}[c.verdict] || "Context";
   const src = (c.sources || []).filter(s => /^https?:/.test(s.url || "")).map(s => `<a href="${ogEsc(s.url)}" target="_blank" rel="noopener">${ogEsc(s.title || s.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</a>`).join(" · ");
   return `<details class="og-cx ${ogEsc(c.verdict)}"><summary><span class="cx-v">${lab}</span> ${ogEsc(c.reason || "")}</summary>
     ${c.news ? `<p><b>News</b> ${ogEsc(c.news)}</p>` : ""}${c.numbers ? `<p><b>Numbers</b> ${ogEsc(c.numbers)}</p>` : ""}
@@ -8118,7 +8192,7 @@ function cardPicksHtml(day, gs){
   const ps = (day.cardPicks || []).filter(p => !used.has(p.event + "|" + p.pick) && betsOk({legs: [p]}));
   if(!ps.length) return "";
   const B = ((OG.rules || {}).card || {}).book || "William Hill";
-  const rows = ps.map(l => { const hill = (l.bookOdds || {})[B]; const off = (l.context || {}).verdict === "against";
+  const rows = ps.map(l => { const hill = (l.bookOdds || {})[B]; const off = (l.context || {}).verdict === "against" || cxOff(l.context);
     return `<div class="og-l st${off ? " cx-off" : ""}">${legStar(l)}<span class="t">${ogTime(l)}</span>
       <span class="m"><b>${ogEsc(l.pick)}</b><small>${ogEsc(l.event)} · ${ogEsc(l.comp || OG_SPORT[l.sport] || l.sport)}${off ? " · kept off by the context check" : ""}</small>${ogContext(l)}</span>
       <span class="o">${l.est ? "est. " : ""}${(+l.odds).toFixed(2)}${hill ? `<small class="read">Hill ${(+hill).toFixed(2)}</small>` : ""}</span><span class="c">${pct(l.pModel)}%</span></div>`; }).join("");

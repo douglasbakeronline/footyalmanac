@@ -162,8 +162,11 @@ def comp_name(r):
         return r.get("comp")
 
 
-def candidates(day, rows, rates, now):
-    """The day's admissible legs and the reasons the rest were left out."""
+def candidates(day, rows, rates, now, off_keys=None):
+    """The day's admissible legs and the reasons the rest were left out.
+    6 Dec 2026: `off_keys` (context_review.off_keys, the live build only) are
+    the picks the context check marks Not for slips; the replay passes none,
+    as no past day was read under that rubric."""
     try:
         import sports as SP
         wary_sports = SP.WARY_SPORTS
@@ -185,6 +188,8 @@ def candidates(day, rows, rates, now):
         elif ret < LEG_RET_MIN: why = "band loses"
         elif conf - 1 / p > ABOVE_MAX: why = "model above the price"
         elif r["sport"] in wary_sports and r.get("side") == "a": why = "away college pick"
+        elif off_keys and f"{r['sport']}|{str(r.get('home') or '').lower()}|{str(r.get('away') or '').lower()}" in off_keys:
+            why = "not for slips (context check)"
         if why:
             off[why] = off.get(why, 0) + 1; continue
         legs.append({"key": r["key"], "sport": r["sport"], "comp": comp_name(r), "home": r["home"], "away": r["away"],
@@ -331,10 +336,15 @@ def build(now=None, here=HERE):
     adir = os.path.join(here, ARCHIVE)
     os.makedirs(adir, exist_ok=True)
     today = date.fromisoformat(uk_day(now))
+    try:      # 6 Dec 2026: the picks the context check marks Not for slips never go on the slip
+        import context_review as CX
+        cx_off = CX.off_keys(here)
+    except Exception:
+        cx_off = set()
     for k in range(0, DAYS_AHEAD):
         day = (today + timedelta(days=k)).isoformat()
         path = os.path.join(adir, f"{day}.json")
-        legs, off = candidates(day, rows, rates, now)
+        legs, off = candidates(day, rows, rates, now, off_keys=cx_off)
         slip, why = best_slip(legs)
         merged = merge_day(_load(path, {}) or {}, slip, why, len(legs), off, now, stamp, day)
         with open(path + ".tmp", "w", encoding="utf-8") as f:

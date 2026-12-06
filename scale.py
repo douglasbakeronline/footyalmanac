@@ -399,23 +399,27 @@ def choose(cands, old, now):
     return top + opened[:need]
 
 
-def with_group_legs(picks, cands, now):
+def with_group_legs(picks, cands, now, off_keys=None):
     """The day's picks and groups when a group may take a candidate the day's
     top-up left out (GROUP_ANY_TIER): groups are built from the picks plus
     those candidates, and any leg chosen from outside the picks joins them."""
     have = {p["key"] for p in picks}
     extra = [c for c in cands if c["key"] not in have and c.get("sport") in GROUP_ANY_TIER]
-    groups = build_groups(picks + extra, now)
+    groups = build_groups(picks + extra, now, off_keys)
     legs = {k for g in groups for k in g["legs"]}
     return picks + [c for c in extra if c["key"] in legs], groups
 
 
-def build_groups(picks, now):
+def build_groups(picks, now, off_keys=None):
     """The day's groups from the Daily List picks still to start (GROUP_TIERS),
     most likely to land first: a double, threefold, fourfold and fivefold,
     each as far as those picks go. A day with fewer than two has no group;
-    the reserve and the rest never fill one."""
+    the reserve and the rest never fill one. 6 Dec 2026: a pick the context
+    check marks Not for slips (`off_keys`, context_review.off_keys, the live
+    build only) is never a group's leg; it stays among the day's picks."""
+    off_keys = off_keys or ()
     cand = sorted([p for p in picks if parse_utc(p["start"]) > now and p.get("chance")
+                   and f"{p.get('sport')}|{str(p.get('home') or '').lower()}|{str(p.get('away') or '').lower()}" not in off_keys
                    and ((p.get("tier") or "list") in GROUP_TIERS or p.get("sport") in GROUP_ANY_TIER)],
                   key=lambda p: (-p["chance"], p["start"], p["key"]))
     out = []
@@ -696,6 +700,11 @@ def build(now=None, here=HERE):
     os.makedirs(adir, exist_ok=True)
     today = date.fromisoformat(uk_day(now))
     proxy = None
+    try:      # 6 Dec 2026: the picks the context check marks Not for slips are never a group's leg
+        import context_review as CX
+        cx_off = CX.off_keys(here)
+    except Exception:
+        cx_off = set()
     for k in range(-GLANCE_DAYS, DAYS_AHEAD):
         day = (today + timedelta(days=k)).isoformat()
         path = os.path.join(adir, f"{day}.json")
@@ -713,7 +722,7 @@ def build(now=None, here=HERE):
                 merged = replay_day(day, here, sample, proxy)
             else:
                 cands, off = day_picks(day, now, here, market_rows, sample)
-                picks, groups = with_group_legs(choose(cands, old, now), cands, now)
+                picks, groups = with_group_legs(choose(cands, old, now), cands, now, cx_off)
                 merged = merge_day(old, picks, off, groups, now, stamp, pool=cands)
                 merged["date"] = day
         except Exception as e:      # a bad archive never stops the days already on file
