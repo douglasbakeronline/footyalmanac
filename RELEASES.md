@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-betfair-pause: Betfair's refused login pauses for a day (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** Betfair's login answered HTTP 403 (GitHub's runners are location-blocked) on every build since 11 Nov, sending the account's credentials to a refusing endpoint seven or more times a day. A 403 now pauses Betfair for 24h (`free_prices.BF_PAUSE_H`, `betfair-ledger.json`), as SportsGameOdds' 429 does since 5 Dec; the log says "paused until". A wrong password still reports without pausing. The "sgo miss:" diagnostic no longer dumps a stale cached sample while SportsGameOdds is paused.
+
+**Evidence:** six builds sampled 4 to 6 Dec, all `betfair: matched 0 ... error HTTP 403`. `tests/test_free_prices.py` `BetfairBlocked` and the paused SGO test fail on the old code and pass now; full suite 1,836 tests OK, `nametest.py` clear. Note: `claude/betfair-403-pause-2026-12-06.md`.
+
+**Files:** `free_prices.py`, `tests/test_free_prices.py`, `claude/betfair-403-pause-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any price, pick, model number or Card rule; Matchbook and SportsGameOdds' own pause; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-confirm-edge: a game moved into the window from past its end reaches the board (tag pending)
 
 **For a reader:** Académico de Viseu v FC Arouca (Primeira Liga, moved by the TV picks to 11 Dec) shows on its real day once ESPN lists it, instead of waiting until 13 Dec enters the window.

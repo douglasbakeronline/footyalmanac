@@ -75,6 +75,54 @@ class Betfair(Base):
         self.assertIn("INVALID_USERNAME_OR_PASSWORD", r["betfair"]["error"])
 
 
+class BetfairBlocked(Base):
+    """6 Dec 2026: Betfair's login answered HTTP 403 (a location block on
+    GitHub's runners) on every build from 11 Nov; a 403 pauses the source for
+    BF_PAUSE_H instead of one refused login a build, as SportsGameOdds' 429
+    does (5 Dec 2026)."""
+    ENV = Betfair.ENV
+
+    def refuse(self, url, data, headers):
+        self.urls.append(url)
+        raise RuntimeError("HTTP 403 Forbidden: <!DOCTYPE html>")
+
+    def test_a_403_login_pauses(self):
+        self.urls, r = [], {}
+        with mock.patch.dict(os.environ, self.ENV):
+            FP.price_betfair([tennis()], {"2026-11-11"}, r, cache_dir=self.dir, post=self.refuse, now=NOW)
+        self.assertEqual(len(self.urls), 1)
+        led = json.load(open(os.path.join(self.dir, "betfair-ledger.json")))
+        self.assertEqual(led["pausedUntil"], "2026-11-12T09:00:00Z")
+        self.assertEqual(r["betfair"]["paused"], "2026-11-12T09:00:00Z")
+        self.assertIn("HTTP 403", r["betfair"]["error"])
+        self.assertTrue(G.price_source_line("betfair", r["betfair"]).endswith("paused until 2026-11-12T09:00:00Z"))
+
+    def test_no_login_while_paused_then_logs_in_again(self):
+        with open(os.path.join(self.dir, "betfair-ledger.json"), "w") as f:
+            json.dump({"pausedUntil": "2026-11-11T12:00:00Z"}, f)
+        self.urls, r = [], {}
+        with mock.patch.dict(os.environ, self.ENV):
+            FP.price_betfair([tennis()], {"2026-11-11"}, r, cache_dir=self.dir, post=self.refuse, now=NOW)
+        self.assertEqual(self.urls, [])
+        self.assertEqual(r["betfair"]["paused"], "2026-11-11T12:00:00Z")
+        self.assertNotIn("error", r["betfair"])
+        later, r, a = datetime(2026, 11, 11, 13, tzinfo=timezone.utc), {}, tennis()
+        ok = Betfair(); ok.calls = []
+        with mock.patch.dict(os.environ, self.ENV):
+            FP.price_betfair([a], {"2026-11-11"}, r, cache_dir=self.dir, post=ok.post, now=later)
+        self.assertEqual(r["betfair"]["matched"], 1)
+        self.assertNotIn("pausedUntil", json.load(open(os.path.join(self.dir, "betfair-ledger.json"))))
+
+    def test_a_refused_password_does_not_pause(self):
+        r = {}
+        with mock.patch.dict(os.environ, self.ENV):
+            FP.price_betfair([tennis()], {"2026-11-11"}, r, cache_dir=self.dir, now=NOW,
+                             post=lambda u, d, h: {"status": "FAIL", "error": "INVALID_USERNAME_OR_PASSWORD"})
+        self.assertNotIn("paused", r["betfair"])
+        self.assertFalse(os.path.exists(os.path.join(self.dir, "betfair-ledger.json"))
+                         and json.load(open(os.path.join(self.dir, "betfair-ledger.json"))).get("pausedUntil"))
+
+
 class Matchbook(Base):
     def http(self, url, data=None, headers=None, method=None):
         if "security/session" in url: return {"session-token": "S"}
@@ -176,6 +224,8 @@ class SgoRateLimit(Base):
         self.assertEqual(self.urls, [])
         self.assertEqual(r["sgo"]["paused"], "2026-11-11T12:00:00Z")
         self.assertNotIn("errors", r)
+        # 6 Dec 2026: no call was made, so no stale sample of the cache is dumped
+        self.assertNotIn("sample", r["sgo"])
         later, r = datetime(2026, 11, 11, 13, tzinfo=timezone.utc), {}
         a = nba()
         with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
