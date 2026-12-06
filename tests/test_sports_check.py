@@ -145,5 +145,45 @@ class Integrity(unittest.TestCase):
         self.assertEqual(CI.result_disagrees(self.rec(date="2026-11-29"), self.dis()), [])  # before the check began
 
 
+class Spellings(unittest.TestCase):
+    """6 Dec 2026: the matcher reads AS_SPELLINGS; an unmatched game is named
+    with the games beside it; a state from the older matcher retries its misses."""
+    def run_once(self, here, fetch, log=None):
+        return SC.build(here, now=NOW, cache_dir=os.path.join(here, ".afcache"), fetch=fetch, log=log)
+
+    def test_board_renames_match(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row("604076", "rugby", "Cardiff Blues", "Ulster", (21, 31), "2026-11-30T15:00Z"),
+                          row("401910084", "nba", "LA Clippers", "Minnesota Timberwolves", (122, 124))])
+            rugby = bball("Cardiff Rugby", "Ulster", 21, 31, t="2026-11-30T15:00:00+00:00", gid=5)
+            f = Fetcher({"v1.rugby.api-sports.io": [rugby],
+                         "v1.basketball.api-sports.io": [bball("Los Angeles Clippers", "Minnesota Timberwolves", 122, 124)]})
+            self.assertEqual(self.run_once(here, f), (2, 2, 0))
+
+    def test_unmatched_named_with_near_games(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row("9", "rugby", "Vannes", "Bayonne", (38, 22), "2026-11-30T15:35Z")])
+            other = bball("RC Vannes", "Aviron Bayonnais", 38, 22, t="2026-11-30T15:35:00+00:00", gid=6)
+            log = []
+            self.assertEqual(self.run_once(here, Fetcher({"v1.rugby.api-sports.io": [other]}), log), (1, 0, 0))
+            line = next(l for l in log if "unmatched" in l)
+            self.assertIn("rugby: Vannes v Bayonne 2026-11-30 (no game; near: RC Vannes v Aviron Bayonnais 15:35)", line)
+            self.assertEqual(SC.near_games(row(home="Nobody", away="Else"), [other]), [])
+
+    def test_old_state_misses_retried(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            os.makedirs(os.path.join(here, "periods"))
+            json.dump({"agree": {}, "missed": {"1": SC.MAX_TRIES}, "disagree": {}},
+                      open(os.path.join(here, "periods", SC.STATE), "w"))
+            f = Fetcher({"v1.basketball.api-sports.io": [bball()]})
+            self.assertEqual(self.run_once(here, f), (1, 1, 0))
+            st = json.load(open(os.path.join(here, "periods", SC.STATE)))
+            self.assertEqual((st["v"], st["missed"]), (SC.MATCH_V, {}))
+            json.dump(dict(st, missed={"2": SC.MAX_TRIES}), open(os.path.join(here, "periods", SC.STATE), "w"))
+            graded(here, [row("2")])
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))        # same matcher: left alone
+
+
 if __name__ == "__main__":
     unittest.main()

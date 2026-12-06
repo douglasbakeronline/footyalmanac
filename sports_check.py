@@ -10,7 +10,8 @@ final score, for basketball, American football, baseball and rugby.
 This reads that list for the graded games of the Elo sports the Card can take
 (SPORTS: the NBA, the WNBA, the NFL, MLB and rugby; the college sports are left
 out, AS_SKIP, their names are too loose to match safely), matches each graded
-game by both names (groupings.same) and the start (within 3 hours), and keeps:
+game by both names (groupings.as_same: same(), and the board's API-Sports
+spellings, 6 Dec 2026) and the start (within 3 hours), and keeps:
 
     periods/sports-check.json
       {"agree": {espn id: date}, "missed": {espn id: tries},
@@ -44,6 +45,10 @@ SPORTS = ("nba", "wnba", "nfl", "mlb", "rugby")
 STATE = "sports-check.json"
 FINISHED = {"FT", "AOT", "AET", "AP", "POST", "AW", "Final"}
 MAX_TRIES = 2          # runs a game is looked for and not matched before it is left alone
+# 6 Dec 2026: the matcher reads the board's API-Sports spellings (AS_SPELLINGS).
+# A state written by an older matcher has its "missed" tries cleared once, so
+# games given up under the old names are looked for again while in the window.
+MATCH_V = 2
 CACHE_TTL = 2 * 3600
 NEAR_H = 3             # hours between the graded start and API-Sports' start
 KEEP_DAYS = 60         # agreeing games remembered this long
@@ -98,11 +103,33 @@ def match(row, games):
         gid, gt, st, h, a, sh, sa = game_of(g)
         if t and gt and abs((t - gt).total_seconds()) > NEAR_H * 3600:
             continue
-        if G.same(h, row["home"]) and G.same(a, row["away"]):
+        # 6 Dec 2026: as_same, not same: the board's club renames (AS_SPELLINGS)
+        # had left 5 Dec's Cardiff Blues v Ulster (a staked Card leg) and
+        # Gloucester v Newcastle Falcons unchecked, and "LA Clippers" three NBA games
+        if G.as_same(h, row["home"]) and G.as_same(a, row["away"]):
             return gid, st, h, a, [sh, sa]
-        if G.same(a, row["home"]) and G.same(h, row["away"]):      # a neutral ground listed the other way
+        if G.as_same(a, row["home"]) and G.as_same(h, row["away"]):      # a neutral ground listed the other way
             return gid, st, a, h, [sa, sh]
     return None
+
+
+NEAR_KEEP = 3          # games named beside a missed one
+
+
+def near_games(row, games):
+    """The listed games beside one graded game no listing matched (6 Dec
+    2026), as the price logs name theirs: games sharing one of its names
+    first, then games starting within the hour; "Home v Away HH:MM"."""
+    t = G.parse(row.get("when"))
+    named, timed = [], []
+    for g in games or []:
+        _, gt, _, h, a, _, _ = game_of(g)
+        txt = f"{h} v {a}" + (f" {gt.strftime('%H:%M')}" if gt else "")
+        if any(G.as_same(x, n) for x in (h, a) for n in (row["home"], row["away"])):
+            named.append(txt)
+        elif t and gt and abs((t - gt).total_seconds()) <= 3600:
+            timed.append(txt)
+    return (named + timed)[:NEAR_KEEP]
 
 
 def _sim(a, b):
@@ -119,6 +146,8 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
     path = os.path.join(here, "periods", STATE)
     st = _load(path, {}) or {}
     agree, missed, dis = st.get("agree") or {}, st.get("missed") or {}, st.get("disagree") or {}
+    if st.get("v") != MATCH_V:
+        missed = {}
     by_id = {str(r["id"]): r for r in rows}
     # a regrade drops the disagreement; the game is out of the window by then, so it is not looked for again
     dis = {k: v for k, v in dis.items() if k in by_id and list(by_id[k]["score"]) == v.get("graded")}
@@ -130,11 +159,11 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
     key = os.environ.get("API_FOOTBALL_KEY")
     frugal = bool(os.environ.get("AF_FRUGAL"))
     if not want:
-        _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+        _write(path, {"agree": agree, "missed": missed, "disagree": dis, "v": MATCH_V})
         return 0, 0, 0
     if fetch is None and (not key or frugal):
         log.append(f"sports check: {len(want)} graded game(s) to check, " + ("no key" if not key else "push build, no calls"))
-        _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+        _write(path, {"agree": agree, "missed": missed, "disagree": dis, "v": MATCH_V})
         return len(want), 0, 0
     stub = fetch is not None
     fetch = fetch or (lambda url: G.get(url, {"x-apisports-key": key}))
@@ -182,7 +211,7 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         return out
 
     ok = bad = 0
-    named = []
+    named, unmatched = [], []
     for r in sorted(want, key=lambda r: r["when"]):
         rid = str(r["id"])
         gl = games(G.AS_HOST[r["sport"]], str(r["when"])[:10])
@@ -191,6 +220,9 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         m = match(r, gl)
         if not m or m[1] not in FINISHED or None in m[4]:
             missed[rid] = missed.get(rid, 0) + 1
+            why = "not finished" if m else "no game"
+            unmatched.append(f"{r['sport']}: {r['home']} v {r['away']} {str(r['when'])[:10]} ({why}"
+                             + (f"; near: {', '.join(near_games(r, gl))}" if not m and near_games(r, gl) else "") + ")")
             continue
         missed.pop(rid, None)
         gid, _, h, a, score = m
@@ -203,9 +235,12 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
             bad += 1; named.append(rid)
     if calls:
         _write(led_path, led)
-    _write(path, {"agree": agree, "missed": missed, "disagree": dis})
+    _write(path, {"agree": agree, "missed": missed, "disagree": dis, "v": MATCH_V})
     log.append(f"sports check: {len(want)} graded game(s) looked for, {ok} agree, {bad} scored another way"
                f" by API-Sports, {calls} call(s)")
+    if unmatched:
+        # 6 Dec 2026: named, so a spelling can be mapped from the log (AS_SPELLINGS)
+        log.append(f"  sports check unmatched: {len(unmatched)}: " + "; ".join(unmatched[:LOG_NAMES]))
     for rid in named[:LOG_NAMES]:
         e = dis[rid]
         log.append(f"  {e['home']} v {e['away']} {e['date']} graded {e['graded'][0]}-{e['graded'][1]}, "
