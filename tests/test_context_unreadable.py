@@ -64,6 +64,54 @@ class Parse(unittest.TestCase):
         self.assertIn("no text before it, none after it", p)
 
 
+class RoomToThink(unittest.TestCase):
+    """The log's own reason, the same night: stop max_tokens with no text. The
+    models' thinking counts against max_tokens, so the reply has room for
+    both and the list's reads ask for less of it."""
+    def bodies(self, l):
+        out = []
+        CX.call(l, "k", post=lambda b: out.append(b) or text_reply(json.dumps(BANKER)))
+        return out
+
+    def test_room_and_a_low_effort_on_list_reads_only(self):
+        self.assertGreaterEqual(CX.MAX_TOKENS, 6000)
+        b = self.bodies(leg())[0]
+        self.assertEqual((b["max_tokens"], b["output_config"]), (CX.MAX_TOKENS, {"effort": "low"}))
+        c = self.bodies(leg(cxCard=True))[0]
+        self.assertEqual(c["max_tokens"], CX.MAX_TOKENS)
+        self.assertNotIn("output_config", c)                                  # the Card's reads keep their model's default
+
+    def test_a_model_that_refuses_the_field_is_asked_again_without_it(self):
+        import io, urllib.error
+        sent = []
+        class Ok:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return json.dumps(text_reply(json.dumps(DOUBT))).encode()
+        def urlopen(req, timeout=0):
+            body = json.loads(req.data.decode()); sent.append(body)
+            if "output_config" in body:
+                raise urllib.error.HTTPError(req.full_url, 400, "Bad Request", {}, io.BytesIO(b'{"error": {"message": "output_config.effort: low is not supported on this model"}}'))
+            return Ok()
+        with mock.patch.object(CX, "_NO_EFFORT", set()), mock.patch.object(CX.urllib.request, "urlopen", urlopen):
+            v = CX.parse(CX.call(leg(), "k"))
+            self.assertEqual(v["call"], "doubt")
+            self.assertEqual(["output_config" in b for b in sent], [True, False])
+            self.assertEqual(sent[0]["tools"], sent[1]["tools"])                  # the same request, less the field
+            self.assertIn(CX.CHEAP_MODEL, CX._NO_EFFORT)
+            CX.call(leg("Tennessee Volunteers"), "k")                             # remembered for the run
+            self.assertNotIn("output_config", sent[2]); self.assertEqual(len(sent), 3)
+
+    def test_another_400_still_moves_to_the_next_tool_version_and_then_raises(self):
+        import io, urllib.error
+        def urlopen(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 400, "Bad Request", {}, io.BytesIO(b'{"error": {"message": "tools.0.type: unknown tool"}}'))
+        with mock.patch.object(CX, "_NO_EFFORT", set()), mock.patch.object(CX.urllib.request, "urlopen", urlopen):
+            with self.assertRaises(RuntimeError) as e: CX.call(leg(), "k")
+            self.assertIn("HTTP 400", str(e.exception))
+            self.assertEqual(CX._NO_EFFORT, set())
+
+
 class NotPaidForTwice(unittest.TestCase):
     def review(self, l, now, post):
         rep = {}

@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-context-thinking-room: the context check's replies have room for the model's thinking (tag pending)
+
+**For a reader:** more picks get their Banker, Doubt or Avoid call. Nothing else changes on the page.
+
+**What changed:** the release below made the build log say why a reply could not be read, and the next build said it: "no text; stop max_tokens; 0 chars" for the Nuggets and a JSON cut off after 154 characters for Kansas, both at 2,500 tokens. The models think before they answer by default, and the thinking counts against `max_tokens` with the reply. `context_review.MAX_TOKENS` is 6,000 (only what is written is billed), and the list's reads ask for less thinking (`EFFORT` low, sent as `output_config.effort`); the Card's reads keep their model's default. A model that refuses the field is asked again without it and remembered for the run (`_NO_EFFORT`).
+
+**Evidence:** the 21:48 UTC build's log on 6 Dec; Anthropic's API pages on thinking (it is on by default, counts toward `max_tokens`, and a prompt does not reliably stop it; raise the limit or lower the effort). Three tests added to `tests/test_context_unreadable.py` (the request's room and effort by kind, the refused field retried without it and remembered, another 400 still raising). Full suite passes, `nametest.py` all clear. Not yet seen live: that day's list share was spent, so the first list reads under this are the first build of 7 Dec. `COST`'s units did not count thinking and are rougher than they looked; the Console's monthly limit remains the hard stop.
+
+**Files:** `context_review.py`, `tests/test_context_unreadable.py`, `claude/context-unreadable-replies-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the rubric, the allowance in units, the Card's reads, what a doubt does, any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-context-unreadable: the context check reads its replies whatever is written round them, and never pays twice for a miss (tag pending)
 
 **For a reader:** more picks get their Banker, Doubt or Avoid call. Nothing else changes on the page.
