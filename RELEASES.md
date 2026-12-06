@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-06-pool-price-carried: a moved fixture keeps its earlier copy's price in the Card replay (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** `groupings.pool_rows` keeps a moved fixture's latest pool copy; when that copy held only the model's estimate, the earlier copy's real bookmaker price was dropped with it and the replay left the leg out as "estimate only". The kept copy now takes the latest earlier copy's `priced` block (`pricedFrom`) and its last pre-start price when it has none (`_row_price`, `_carry_price`). Case: Pigossi v Maria, a staked leg of the 2 Dec Card 2x at Pinnacle's 1.25, played 3 Dec; the review's Fidelity block could not rebuild the group.
+
+**Evidence:** 2 of 5,918 kept rows affected (Pigossi v Maria, ABB v Real Tomayapo); `pool_legs` "estimate only" 2,017 to 2,015, both legs settle. `tests/test_pool_rows.py` `PriceCarried` (five tests) pass; full suite 1,846 tests OK, `nametest.py` clear. Note: `claude/pool-moved-price-carried-2026-12-06.md`.
+
+**Files:** `groupings.py`, `tests/test_pool_rows.py`, `claude/pool-moved-price-carried-2026-12-06.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the archive, any grade, price, pick or Card rule; CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-price-band-reread: the Card's 1.30-1.60 legs re-read, no change (tag pending)
 
 **What changed:** a note only. HQ's planner again flagged group legs at 1.30-1.60 (121 of 190, z -1.6).

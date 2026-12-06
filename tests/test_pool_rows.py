@@ -100,3 +100,57 @@ class SeriesOver(unittest.TestCase):
         with mock.patch.object(G, "series_over", return_value={"f|us.1|2026-12-03|Nashville|FC Cincinnati"}):
             self.assertEqual(G.pool_rows(d), [])
         self.assertEqual(G.series_over(os.path.join(tempfile.mkdtemp(), "none.json")), set())
+
+
+class PriceCarried(unittest.TestCase):
+    """6 Dec 2026: a moved fixture whose latest copy holds only the model's
+    estimate takes the real price an earlier copy of it holds (Pigossi v
+    Maria, a staked Card leg on 2 Dec, played 3 Dec: the 3 Dec copy was an
+    estimate, so the replay dropped the leg as "estimate only")."""
+    SPORT = dict(sport="tennis", event="Laura Pigossi v Tatjana Maria", pick="Tatjana Maria", id="186914")
+    PRICED = {"odds": 1.25, "best": 1.25, "fair": 0.7633, "src": "Pinnacle (PinnWire)",
+              "pricedAt": "2026-12-02T08:55:11Z", "opp": 4.0}
+
+    def test_estimate_copy_takes_earlier_price(self):
+        d = pool({"2026-12-02": [row("2026-12-02", "17:00", first="2026-12-01T20:52:11Z", priced=dict(self.PRICED),
+                                     lastOdds=1.28, lastBest=1.28, lastFair=0.7481, lastAt="2026-12-02T16:48:24Z",
+                                     **self.SPORT)],
+                  "2026-12-03": [row("2026-12-03", "16:30", first="2026-12-03T00:45:10Z", **self.SPORT)]})
+        out = G.pool_rows(d)
+        self.assertEqual([x[0] for x in out], ["2026-12-03"])        # still the latest placement
+        r = out[0][1]
+        self.assertEqual(r["when"], "2026-12-03T16:30:00Z")
+        self.assertEqual(r["priced"]["odds"], 1.25)
+        self.assertEqual(r["priced"]["pricedFrom"], "2026-12-02")
+        self.assertEqual((r["lastOdds"], r["lastFair"]), (1.28, 0.7481))
+        import card_replay as CR
+        self.assertEqual(CR.pool_market(r)["odds"], 1.25)
+        self.assertEqual(CR.pool_market(r, closing=True)["odds"], 1.28)
+
+    def test_top_level_price_carried_as_block(self):
+        d = pool({"2026-12-02": [row("2026-12-02", first="2026-12-01T00:00:00Z", est=False, odds=1.4, best=1.42,
+                                     fair=0.69, opp=3.1, **self.SPORT)],
+                  "2026-12-03": [row("2026-12-03", first="2026-12-02T00:00:00Z", **self.SPORT)]})
+        r = G.pool_rows(d)[0][1]
+        self.assertTrue(r["est"])
+        self.assertEqual((r["priced"]["odds"], r["priced"]["fair"], r["priced"]["opp"]), (1.4, 0.69, 3.1))
+
+    def test_own_price_and_own_last_kept(self):
+        d = pool({"2026-12-02": [row("2026-12-02", first="2026-12-01T00:00:00Z", priced=dict(self.PRICED),
+                                     lastOdds=1.3, **self.SPORT)],
+                  "2026-12-03": [row("2026-12-03", first="2026-12-02T00:00:00Z", est=False, odds=1.2, fair=0.8,
+                                     lastOdds=1.22, **self.SPORT)]})
+        r = G.pool_rows(d)[0][1]
+        self.assertNotIn("priced", r)
+        self.assertEqual((r["odds"], r["lastOdds"]), (1.2, 1.22))
+
+    def test_no_priced_copy_stays_estimate(self):
+        d = pool({"2026-12-02": [row("2026-12-02", first="2026-12-01T00:00:00Z", **self.SPORT)],
+                  "2026-12-03": [row("2026-12-03", first="2026-12-02T00:00:00Z", **self.SPORT)]})
+        r = G.pool_rows(d)[0][1]
+        self.assertNotIn("priced", r)
+
+    def test_rematch_never_lends_a_price(self):
+        d = pool({"2026-11-20": [row("2026-11-20", priced=dict(self.PRICED), sport="nba")],
+                  "2026-12-03": [row("2026-12-03", first="2026-12-02T00:00:00Z", sport="nba")]})
+        self.assertTrue(all("priced" not in r or r["date"] == "2026-11-20" for _, r in G.pool_rows(d)))
