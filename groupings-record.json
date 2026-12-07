@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-07T03:29:12Z",
+ "graded": "2026-12-07T04:51:38Z",
  "overall": {
   "groups": 185,
   "settled": 185,
@@ -7,8 +7,8 @@
   "z": -1.81,
   "lost": 130,
   "pending": 0,
-  "legs": 691,
-  "legsWon": 502,
+  "legs": 692,
+  "legsWon": 503,
   "returned": 152.17,
   "staked": 185,
   "returnedBest": 158.28,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 152,
-   "won": 128,
-   "rate": 0.8421,
-   "quoted": 0.8708,
-   "returned": 143.33,
-   "ret": -0.057
+   "n": 153,
+   "won": 129,
+   "rate": 0.8431,
+   "quoted": 0.8704,
+   "returned": 144.43,
+   "ret": -0.056
   },
   "notAtBook": {
    "n": 330,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 25,
-     "won": 19,
-     "rate": 0.76,
-     "quoted": 0.8396,
-     "returned": 22.08,
-     "ret": -0.1168
+     "n": 26,
+     "won": 20,
+     "rate": 0.7692,
+     "quoted": 0.8388,
+     "returned": 23.18,
+     "ret": -0.1085
     },
     "notAtBook": {
      "n": 1,
@@ -797,12 +797,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 16,
-   "landed": 10,
-   "rate": 0.625,
-   "model": 0.737,
-   "fair": 0.6866,
-   "zModel": -1.03
+   "legs": 17,
+   "landed": 11,
+   "rate": 0.6471,
+   "model": 0.7418,
+   "fair": 0.697,
+   "zModel": -0.91
   },
   "caution": {
    "legs": 41,
@@ -814,12 +814,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 2,
-    "landed": 1,
-    "rate": 0.5,
-    "model": 0.8229,
-    "fair": 0.7624,
-    "zModel": -1.2
+    "legs": 3,
+    "landed": 2,
+    "rate": 0.6667,
+    "model": 0.8215,
+    "fair": 0.7925,
+    "zModel": -0.7
    }
   }
  },
@@ -1325,8 +1325,8 @@
   "z": -0.49,
   "lost": 13,
   "pending": 0,
-  "legs": 72,
-  "legsWon": 55,
+  "legs": 73,
+  "legsWon": 56,
   "returned": 17.29,
   "staked": 20,
   "returnedBest": 17.83,
@@ -1697,9 +1697,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Covadonga",
@@ -1775,8 +1775,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8189,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "115-102",
        "opp": 7.5,
        "rule12Fault": null,
        "r12": false
