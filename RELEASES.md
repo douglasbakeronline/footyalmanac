@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-price-band-reread: the Card's 1.30-1.60 band re-read, no change (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** a dated note only.
+
+**Evidence:** on the results ledger the live rule's 1.30-1.60 legs landed 78 of 113 against 80.1 expected (z -0.43, flat return -0.1%); 1.15-1.30 z +0.20, 1.60-1.90 z -1.73. `m7cap160` / `m7short` were already rejected. The planner's z -2.0 is the Card's own 86 legs against the bookmakers' chance.
+
+**Files:** `claude/card-price-band-reread-2026-12-07.md` (new), `RELEASES.md`.
+
+**Not changed:** `CARD_ODDS`, `CARD_RULE` 14, any record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-pinnwire-misses: the build log says why Pinnacle prices nothing (tag pending)
 
 **For a reader:** nothing changes on the page.
