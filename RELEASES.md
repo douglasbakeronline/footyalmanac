@@ -30,6 +30,17 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Not changed:** any Card rule (`CARD_RULE` 14), the value demand, any model number, the page.
 
 **Roll back:** `git revert` the merge.
+## 2026-12-07-list-bar-replay: Daily List bar replay rerun, no change (tag pending)
+
+**What changed:** nothing for a reader. Findings only.
+
+**Evidence:** `tools/list_bar_replay.py`, fit season 6,451 win picks, n=334/183/141/97/61/36 at 70/75/77.5/80/82.5/85%, hit 78.4/80.9/82.3/80.4/80.3/66.7%; only 85% differs from 80% (-13.6, -24.1 to -4.6). Check season 2,706 picks, n=102/47/30/19/10/5; every interval spans zero. No league has 30 calls at 80%.
+
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+
+**Not changed:** the 80% league bar, per-league bars, any code.
+
+**Roll back:** `git revert` the commit.
 
 ## 2026-12-07-calibration-rerun: calibration by band and sport, rerun (tag pending)
 

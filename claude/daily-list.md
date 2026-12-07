@@ -244,3 +244,11 @@ Verdict: 80% stays, no per-league bars. Fails the gates, so a write-up, not a ch
 Check season (2026/27): 2,549 win picks; n=93/43/28/17/9/4, hit 79.6/79.1/85.7/82.4/66.7/75.0%. Every interval spans zero (70% -3.4, -17.0 to +10.9; 75% -3.2, -16.2 to +8.4; 77.5% +3.0, -5.2 to +11.9). 77.5% is positive on both seasons but neither interval excludes zero, so it fails the gate. Per league at 80%: fit pt.1 17/23, de.1 12/15, es.1 8/8, fr.1 6/7, nl.1 5/7, lva.1 5/7; check at most 4 calls in any league. No league has the 30 calls a per-league bar needs. Reopen condition (100 calls at 80% on 2026/27): 17 calls, not met.
 
 Verdict: 80% stays, no per-league bars. Fails the gates, so a write-up, not a change.
+
+## Replay of the league bar rerun, 7 Dec 2026 (Nina): no change
+
+`tools/list_bar_replay.py` rerun unchanged (check season filled with 1,077 results from the ESPN cache). Fit season (2025/26): 6,451 win picks; n=334/183/141/97/61/36 at 70/75/77.5/80/82.5/85%, hit 78.4/80.9/82.3/80.4/80.3/66.7%. Paired bootstrap against the 80% list (5th to 95th percentile): 70% -2.1 (-7.6 to +3.8), 75% +0.4 (-3.9 to +5.0), 77.5% +1.9 (-1.5 to +5.3), 82.5% -0.1 (-5.3 to +4.9), 85% -13.6 (-24.1 to -4.6). Only 85% differs, and it is worse.
+
+Check season (2026/27): 2,706 win picks; n=102/47/30/19/10/5, hit 78.4/78.7/83.3/78.9/60.0/60.0%. Every interval spans zero (70% -0.7, -14.1 to +14.1; 75% -0.1, -12.3 to +12.4; 77.5% +4.4, -4.1 to +13.5). 77.5% is positive on both seasons but neither interval excludes zero. Per league at 80%: fit pt.1 17/23, de.1 12/15, es.1 8/8, fr.1 6/7; check at most 5 calls in a league (pt.1 5/5). No league has the 30 calls a per-league bar needs. Reopen condition (100 calls at 80% on 2026/27): 19 calls, not met.
+
+Verdict: 80% stays, no per-league bars. Fails the gates, so a write-up, not a change.
