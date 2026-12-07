@@ -1,6 +1,6 @@
 {
  "ncaab|fordham rams|fairleigh dickinson knights": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "Fairleigh Dickinson Knights",
   "by": "desk",
   "call": "banker",
@@ -9,7 +9,7 @@
   "news": "Nothing significant: no player statuses reported for either side; Lateef Patrick Jr. leads Fordham's scoring.",
   "numbers": "Fordham 9-2, 6-0 at home, beat St. Francis 92-43 on Thursday. Fairleigh Dickinson 7-3, 2-3 away.",
   "pick": "Fordham Rams",
-  "reads": 1,
+  "reads": 2,
   "reason": "Fordham have won four straight and all six home games; Fairleigh Dickinson arrive on a five-game winning run but have lost three of five away.",
   "sources": [
    {
@@ -29,7 +29,7 @@
   "start": "2026-12-08T00:00:00Z"
  },
  "ncaab|lamar cardinals|east texas a&m lions": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "East Texas A&M Lions",
   "by": "desk",
   "call": "doubt",
@@ -40,7 +40,7 @@
   "news": "No player statuses reported for either side; Quante Berry leads Lamar's scoring.",
   "numbers": "Lamar 5-3, 3-1 at home, three wins in their last five. East Texas A&M 4-5, beaten at Stephen F. Austin and Marshall in their last two.",
   "pick": "Lamar Cardinals",
-  "reads": 1,
+  "reads": 2,
   "reason": "Lamar lost at home to Northwestern State by a point on Saturday and play again two days later; East Texas A&M have lost two straight.",
   "sources": [
    {
@@ -60,7 +60,7 @@
   "start": "2026-12-08T00:00:00Z"
  },
  "ncaab|loyola marymount lions|florida gulf coast eagles": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "Florida Gulf Coast Eagles",
   "by": "desk",
   "call": "doubt",
@@ -71,7 +71,7 @@
   "news": "Nothing significant: no player statuses reported; Jevon Porter leads Loyola Marymount's scoring.",
   "numbers": "Loyola Marymount 5-5, 3-2 at home, lost to Hawaii and UC San Diego after three wins. Florida Gulf Coast 4-6, 1-4 away, lost at Pepperdine on Saturday.",
   "pick": "Loyola Marymount Lions",
-  "reads": 1,
+  "reads": 2,
   "reason": "Loyola Marymount lost at home to Hawaii on Friday, their second straight defeat, and play again on two days' rest with a level record.",
   "sources": [
    {
@@ -91,7 +91,7 @@
   "start": "2026-12-08T00:30:00Z"
  },
  "ncaab|mcneese cowboys|incarnate word cardinals": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "Incarnate Word Cardinals",
   "by": "desk",
   "call": "banker",
@@ -100,7 +100,7 @@
   "news": "Nothing significant: no absences reported; Larry Johnson leads McNeese's scoring.",
   "numbers": "McNeese 5-2, 1-0 in the Southland, last beat Houston Christian 92-72. Incarnate Word 1-8, winless away, three straight defeats.",
   "pick": "McNeese Cowboys",
-  "reads": 1,
+  "reads": 2,
   "reason": "McNeese have won three straight and are unbeaten at home; Incarnate Word have one win all season and none on the road.",
   "sources": [
    {
@@ -184,7 +184,7 @@
   "start": "2026-12-08T02:00:00Z"
  },
  "ncaab|ole miss rebels|william & mary tribe": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "William & Mary Tribe",
   "by": "desk",
   "call": "banker",
@@ -193,7 +193,7 @@
   "news": "Nothing significant: no absences reported; centre Micah Handlogten has yet to make his debut.",
   "numbers": "Ole Miss 7-1, 4-0 at home, won at Virginia Tech last Tuesday. William & Mary 7-3, 1-3 away, four wins in their last five.",
   "pick": "Ole Miss Rebels",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ole Miss are ranked, unbeaten at home and have lost only to Arizona; William & Mary have won once in four road games.",
   "sources": [
    {
@@ -213,7 +213,7 @@
   "start": "2026-12-08T01:00:00Z"
  },
  "ncaab|seton hall pirates|njit highlanders": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "NJIT Highlanders",
   "by": "desk",
   "call": "doubt",
@@ -224,7 +224,7 @@
   "news": "Nothing significant: no absences mentioned in any preview read; Elijah Fisher leads Seton Hall's scoring.",
   "numbers": "Seton Hall 8-1, 5-0 at home, five straight wins since losing at Alabama. NJIT 2-9, winless away, five defeats in their last six.",
   "pick": "Seton Hall Pirates",
-  "reads": 2,
+  "reads": 3,
   "reason": "Seton Hall beat Kansas State on Friday and play again on two days' rest, though they are unbeaten at home and NJIT have lost every away game.",
   "sources": [
    {
@@ -248,7 +248,7 @@
   "start": "2026-12-08T00:00:00Z"
  },
  "ncaab|vcu rams|north carolina central eagles": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "away": "North Carolina Central Eagles",
   "by": "desk",
   "call": "banker",
@@ -257,7 +257,7 @@
   "news": "Nothing significant: no VCU absence mentioned in any preview read.",
   "numbers": "VCU 6-2, beat Coppin State 93-55 at home on Thursday, their only recent defeat to Providence. North Carolina Central 3-7, 0-6 away.",
   "pick": "VCU Rams",
-  "reads": 1,
+  "reads": 2,
   "reason": "VCU have won five of their last six and every home game; North Carolina Central have lost all six away from home.",
   "sources": [
    {
