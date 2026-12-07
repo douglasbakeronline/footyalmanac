@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:18:48+00:00",
+ "generated": "2026-12-07T16:21:57+00:00",
  "market": "over/under 2.5",
  "source": "football-data.co.uk",
  "edge": 0.05,
@@ -76,9 +76,9 @@
    "pricedMatches": 7274
   },
   "check": {
-   "n": 1629,
-   "logLossModel": 0.6801,
-   "logLossMarket": 0.6595,
+   "n": 1642,
+   "logLossModel": 0.6798,
+   "logLossMarket": 0.6592,
    "bands": {
     "0-40": {
      "n": 0,
@@ -87,14 +87,14 @@
      "market": null
     },
     "40-45": {
-     "n": 45,
-     "landed": 0.556,
+     "n": 46,
+     "landed": 0.543,
      "model": 0.437,
-     "market": 0.443
+     "market": 0.441
     },
     "45-50": {
-     "n": 448,
-     "landed": 0.538,
+     "n": 455,
+     "landed": 0.53,
      "model": 0.48,
      "market": 0.516
     },
@@ -105,8 +105,8 @@
      "market": 0.562
     },
     "55-60": {
-     "n": 344,
-     "landed": 0.695,
+     "n": 349,
+     "landed": 0.693,
      "model": 0.569,
      "market": 0.635
     },
@@ -123,28 +123,28 @@
      "market": 0.773
     }
    },
-   "bets": 973,
-   "hit": 0.342,
+   "bets": 989,
+   "hit": 0.343,
    "quoted": 0.384,
-   "roi": -0.1359,
+   "roi": -0.1366,
    "pRoiNotPositive": 0.999,
-   "clvBets": 973,
-   "clv": -0.0326,
+   "clvBets": 989,
+   "clv": -0.032,
    "pClvNotPositive": 1.0,
    "bySide": {
     "over": {
-     "bets": 140,
+     "bets": 141,
      "won": 62,
-     "roi": -0.0239
+     "roi": -0.0308
     },
     "under": {
-     "bets": 833,
-     "won": 271,
-     "roi": -0.1548
+     "bets": 848,
+     "won": 277,
+     "roi": -0.1542
     }
    },
    "season": "2026-27",
-   "pricedMatches": 2692
+   "pricedMatches": 2743
   }
  },
  "valueGate": false,
