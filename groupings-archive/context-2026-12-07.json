@@ -92,6 +92,68 @@
   ],
   "verdict": "caution"
  },
+ "Lamar Cardinals v East Texas A&M Lions|Lamar Cardinals": {
+  "at": "2026-12-07T11:08:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Covers lists no Lamar injuries, and I found no absences, suspensions or rotation concerns for East Texas A&M.",
+  "numbers": "Lamar is 5-3 overall and 3-1 at home, averaging 95.4 points, and is 0-1 in Southland play. East Texas A&M is 4-5, averaging 71.0 points while allowing 78.9. I could not verify either side's full last six results.",
+  "reads": 1,
+  "reason": "Lamar is 5-3 with no reported injuries, facing a 4-5 East Texas A&M side, and the recent loss was a 70-69 defeat to Northwestern State.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "East Texas A&M vs Lamar Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/east-texas-a-m-lions-vs-lamar-cardinals-prediction-2026-12-07/"
+   },
+   {
+    "title": "Doc's Sports East Texas A&M vs Lamar Prediction 12/7/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/east-texas-a-m-lions-vs-lamar-cardinals-prediction-12-7-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Simpson's 15 lead Northwestern State past Lamar 70-69 - ABC News",
+    "url": "https://abcnews.com/Sports/wireStory/simpsons-15-lead-northwestern-state-past-lamar-70-138698499"
+   },
+   {
+    "title": "Lamar Cardinals Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/lamar-cardinals/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Loyola Marymount Lions v Florida Gulf Coast Eagles|Loyola Marymount Lions": {
+  "at": "2026-12-07T11:08:03Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Covers lists no Loyola Marymount injuries, while a projection lists AJ Thomas as an expected out, which is unconfirmed.",
+  "numbers": "Loyola Marymount is 5-5 overall and 7th in the WCC at 5-4 in conference play. Florida Gulf Coast is 4-6 on CBS Sports but 3-5 on Sports-Reference, and I found no last-six results for either side.",
+  "reads": 1,
+  "reason": "Lions sit 7th in the WCC, bottom half, and no injury is confirmed, though a projection lists AJ Thomas as an expected out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Loyola Marymount Lions News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/LOYMRY/loyola-marymount-lions/"
+   },
+   {
+    "title": "Loyola Marymount Lions Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/loyola-marymount-lions/injuries"
+   },
+   {
+    "title": "Florida Gulf Coast vs Loyola Marymount Basketball Prediction",
+    "url": "https://bangthebook.com/florida-gulf-coast-eagles-vs-loyola-marymount-lions-prediction-2026-12-07/"
+   },
+   {
+    "title": "College Basketball Schedule, Dec 7: Games and Predictions",
+    "url": "https://getthebreakdown.com/games/2026-12-07/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Viborg FF v S\u00f8nderjyske Fodbold|Viborg FF": {
   "at": "2026-12-07T01:06:35Z",
   "call": "avoid",
