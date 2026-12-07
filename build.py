@@ -1380,7 +1380,8 @@ def _utc_at(d, t):
     return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
 
 
-def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90):
+def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90,
+                  split=False):
     """Move an unplayed row to the kick-off API-Football lists only when ESPN
     lists the same pair at the same kick-off (3 Dec 2026, sources.AF_CONFIRM:
     TV picks moved Ligue 1, Primeira Liga and Scottish games a day or two off
@@ -1401,6 +1402,14 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     once within a day of that listing, `slack` minutes or less from it. All or
     nothing on names for each source (Rule 6).
 
+    Brought forward (7 Dec 2026): a row dated further ahead than that, whose
+    ordered pair the file holds once (played or not), is a candidate when
+    API-Football lists the pair exactly once, with a time, dated inside the
+    window; ESPN must agree as above, and it is marked `broughtForward` with
+    `rescheduledFrom`. Never in a split league (`split`, sources.AF_SPLIT),
+    whose post-split meetings are not in the file
+    (claude/brought-forward-confirmed-2026-12-07.md).
+
     Returns (moved, unmatched names, refused lines)."""
     first = start.isoformat()
     lo = (start - timedelta(days=close)).isoformat()
@@ -1410,7 +1419,15 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     # 11 Dec, openfootball 13 Dec, so the game was off the board).
     hi = (end + timedelta(days=close)).isoformat()
     todo = [r for r in rows if r.get("hg") is None and lo <= r["date"] <= hi]
-    if not todo or not af:
+    # 7 Dec 2026: FC Twente '65 v Sparta Rotterdam, listed 13 Dec by
+    # API-Football, held by openfootball on 6 Feb 2027: a game brought forward
+    # by weeks was never read, so a core-league game sat off the board.
+    held = defaultdict(int)
+    for r in rows:
+        held[(r["home"], r["away"])] += 1
+    far = [] if split else [r for r in rows if r.get("hg") is None and r["date"] > hi
+                            and held[(r["home"], r["away"])] == 1]
+    if not (todo or far) or not af:
         return 0, [], []
     mapping, bad = _map_names(rows, af)
     if bad:
@@ -1443,6 +1460,12 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
         elif x["date"] == r["date"]:
             continue
         cands.append((r, x, at, was))
+    for r in far:
+        pair = by_pair.get((r["home"], r["away"]), [])
+        if len(pair) != 1 or not pair[0].get("time") or not first <= pair[0]["date"] <= last:
+            continue
+        x = pair[0]
+        cands.append((r, x, _utc_at(x["date"], x["time"]), S.kickoff_utc(r, iso)))
     if not cands:
         return 0, [], []
     espn = espn_for(sorted({x["date"] for _, x, _, _ in cands})) or []
@@ -1466,6 +1489,8 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
                               ("listed twice" if es else "not listed")))
             continue
         r["movedFrom"] = board
+        if any(r is f for f in far):
+            r["broughtForward"], r["rescheduledFrom"] = True, r["date"]
         r["date"], r["time"], r["utc"] = x["date"], x["time"][:5], True
         r["timeFrom"], r["confirmedBy"] = "apifootball", "espn"
         moved += 1
@@ -1728,7 +1753,8 @@ def main():
 
             try:
                 n, bad, refused = confirm_moves(fixtures[c], rows_af, espn_for, start, end,
-                                                E.LEAGUES[c].get("iso"))
+                                                E.LEAGUES[c].get("iso"),
+                                                split=c in S.AF_SPLIT)
             except Exception as e:      # a check, never a reason to lose the build
                 print(f"::warning::{c}: moved kick-offs not checked: {type(e).__name__} {e}",
                       file=sys.stderr)

@@ -251,3 +251,84 @@ class BroughtIntoTheWindow(unittest.TestCase):
                                         self.START, self.END, "por")
         self.assertEqual((n, refused, called), (0, [], []))
         self.assertEqual(rows[0]["date"], "2026-12-14")
+
+
+class BroughtForwardConfirmed(unittest.TestCase):
+    """7 Dec 2026, 03:24 UTC build: "nl.1: API-Football fixture(s) with no row
+    on the board: FC Twente '65 v Sparta Rotterdam 2026-12-13 (board
+    2027-02-06)". A game brought forward by weeks in an AF_CONFIRM league
+    (openfootball's Eredivisie, a core, Card-reachable league) was never read:
+    confirm_moves looked only at rows within `close` days of the window. A row
+    dated past that whose pair the file holds once moves to API-Football's one
+    listing of the pair, in the window, only when ESPN lists the same kick-off
+    (`broughtForward`, `confirmedBy`). Split leagues are left out, as their
+    post-split meetings are not in the file."""
+
+    START, END = date(2026, 12, 7), date(2026, 12, 13)
+
+    def rows(self):
+        return [row("FC Twente '65", "Sparta Rotterdam", "2027-02-06", "20:00"),
+                row("AFC Ajax", "PSV", "2026-12-13", "14:30")]
+
+    AF = [src("Twente", "Sparta Rotterdam", "2026-12-13", "13:15"),
+          src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")]
+
+    def test_moves_when_espn_agrees(self):
+        rows, asked = self.rows(), []
+
+        def espn(days):
+            asked.append(days)
+            return [src("FC Twente", "Sparta Rotterdam", "2026-12-13", "13:15")]
+
+        self.assertEqual(B.unboarded(rows, self.AF, self.START, self.END),
+                         ["FC Twente '65 v Sparta Rotterdam 2026-12-13 (board 2027-02-06)"])
+        n, bad, refused = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld")
+        self.assertEqual((n, bad, refused), (1, [], []))
+        self.assertEqual(asked, [["2026-12-13"]])
+        t = rows[0]
+        self.assertEqual((t["date"], t["time"], t["utc"]), ("2026-12-13", "13:15", True))
+        self.assertEqual((t["timeFrom"], t["confirmedBy"], t["rescheduledFrom"]),
+                         ("apifootball", "espn", "2027-02-06"))
+        self.assertTrue(t["broughtForward"])
+        self.assertEqual(B.unboarded(rows, self.AF, self.START, self.END), [])
+
+    def test_espn_silent_refuses(self):
+        rows = self.rows()
+        n, _, refused = B.confirm_moves(rows, self.AF, lambda d: [], self.START, self.END, "nld")
+        self.assertEqual(n, 0)
+        self.assertEqual(rows[0]["date"], "2027-02-06")
+        self.assertEqual(len(refused), 1)
+        self.assertIn("board 2027-02-06", refused[0])
+        self.assertIn("ESPN not listed", refused[0])
+
+    def test_guards(self):
+        espn = lambda d: [src("FC Twente", "Sparta Rotterdam", "2026-12-13", "13:15")]
+        # the pair held twice in the file (a split league's repeat, or a second row)
+        rows = self.rows() + [row("FC Twente '65", "Sparta Rotterdam", "2027-04-10")]
+        n, _, _ = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld")
+        self.assertEqual(n, 0)
+        # the pair already played this season
+        rows = self.rows() + [row("FC Twente '65", "Sparta Rotterdam", "2026-09-01", hg=2)]
+        n, _, _ = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld")
+        self.assertEqual(n, 0)
+        # API-Football lists the pair twice
+        rows = self.rows()
+        af = self.AF + [src("Twente", "Sparta Rotterdam", "2026-12-08", "19:00")]
+        n, _, _ = B.confirm_moves(rows, af, espn, self.START, self.END, "nld")
+        self.assertEqual(rows[0]["date"], "2027-02-06")
+        # a split league: never brought forward
+        rows = self.rows()
+        n, _, refused = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld",
+                                        split=True)
+        self.assertEqual((n, refused), (0, []))
+        # the listing past the window's end: not on the board yet by design
+        rows = self.rows()
+        af = [src("Twente", "Sparta Rotterdam", "2026-12-15", "13:15"),
+              src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")]
+        n, _, refused = B.confirm_moves(rows, af, espn, self.START, self.END, "nld")
+        self.assertEqual((n, refused), (0, []))
+        # a listing with no time
+        rows = self.rows()
+        af = [dict(self.AF[0], time=None), self.AF[1]]
+        n, _, refused = B.confirm_moves(rows, af, espn, self.START, self.END, "nld")
+        self.assertEqual((n, refused), (0, []))
