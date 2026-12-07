@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-calibration-rerun: calibration by band and sport, rerun (tag pending)
+
+**What changed:** a dated note only; the weekly calibration read re-run on the live football curve (a 1.085, b -0.2).
+**Evidence:** football check season 2,708 calls: 55%+ +4.0 [+0.9,+7.1], 62%+ +2.7 [-1.6,+7.0], span 60-70% +4.5 [-0.1,+9.1]; under-confident, the safe side. 85%+ pooled -22.7 [-34.9,-11.0] on 41 calls but only 5 out of sample. Hockey (-6.1 at 55%+) and college basketball (-1.9) still under quote on the check window only; rugby union calibrated. Report by nature, gates n/a. `claude/calibration-rerun-2026-12-07.md`.
+**Files:** `claude/calibration-rerun-2026-12-07.md`, `RELEASES.md`.
+**Not changed:** `calibration.json`, `sports.json`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-06-context-thinking-room: the context check's replies have room for the model's thinking (tag pending)
 
 **For a reader:** more picks get their Banker, Doubt or Avoid call. Nothing else changes on the page.
