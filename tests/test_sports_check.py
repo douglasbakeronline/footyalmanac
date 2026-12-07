@@ -138,6 +138,21 @@ class Integrity(unittest.TestCase):
         self.assertEqual(len(out), 1)
         self.assertEqual((out[0]["graded"], out[0]["apiSports"], out[0]["asId"]), ("123-132", "132-123", 77))
 
+    def test_merged_with_football(self):
+        """7 Dec 2026: main() merged with dict(sports, **football), which raises
+        TypeError on football's tuple keys, so whenever football had any
+        disagreement the sports entries never reached the check."""
+        football = {("2026-12-06", "FC Obermais", "Altavilla"): {"graded": [1, 0], "af": [0, 1], "sim": [1.0, 1.0]}}
+        merged = CI.merge_disagreements(football, self.dis())
+        self.assertEqual(len(merged), 2)
+        out = CI.result_disagrees(self.rec(), merged)
+        self.assertEqual([f["asId"] for f in out], [77])
+
+    def test_football_wins_a_shared_key(self):
+        key = ("2026-11-30", "Utah Jazz", "Los Angeles Lakers")
+        merged = CI.merge_disagreements({key: {"graded": [1, 0]}}, self.dis())
+        self.assertNotIn("sport", merged[key])
+
     def test_not_raised(self):
         self.assertEqual(CI.result_disagrees(self.rec(sport="nfl"), self.dis()), [])        # another sport's entry
         self.assertEqual(CI.result_disagrees(self.rec(name="Model 2x"), self.dis()), [])

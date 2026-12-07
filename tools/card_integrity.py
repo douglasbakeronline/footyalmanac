@@ -179,6 +179,16 @@ def result_disagrees(rec_days, dis, since=DISAGREE_FROM, sports_since=SPORTS_FRO
     return out
 
 
+def merge_disagreements(football, sports):
+    """Football's and the other sports' second-source disagreements in one
+    map, football's entry kept on a shared key (7 Dec 2026). Both are keyed by
+    (date, home, away) tuples, so they are merged as mappings: main() had used
+    dict(sports, **football), which raises TypeError on tuple keys, so on every
+    review with a football disagreement (most) the US sports and rugby check
+    never reached result_disagrees."""
+    return {**(sports or {}), **(football or {})}
+
+
 _ARCH = {}
 
 
@@ -252,9 +262,9 @@ def main():
     dis = periods.disagreements()
     try:
         import sports_check
-        dis = dict(sports_check.disagreements(), **dis)
+        dis = merge_disagreements(dis, sports_check.disagreements())
     except Exception as e:   # the football check never waits on the sports one
-        print(f"sports check unreadable: {type(e).__name__}", file=sys.stderr)
+        print(f"sports check unreadable: {type(e).__name__}: {e}", file=sys.stderr)
     findings += result_disagrees(rec.get("days", []), dis)
     # 26 Nov 2026: a group the page published that started and never reached
     # the archive (publog.py; five were lost from 28 Oct to 25 Nov)

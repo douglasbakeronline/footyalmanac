@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-integrity-sports: the nightly integrity check reads the US sports and rugby cross-check again (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** since 1 Dec the integrity check was meant to flag a staked US sports or rugby leg whose graded score API-Sports gives another way. It merged that check with football's using `dict(sports, **football)`; both are keyed by tuples, so the merge raised `TypeError` whenever football had any disagreement (every review since 30 Nov) and the sports half was skipped with only "sports check unreadable: TypeError" in the log. `card_integrity.merge_disagreements` merges them as mappings, football kept on a shared key, and the skip message now names the error.
+
+**Evidence:** the 7 Dec review's log line; `periods/disagree.json` held 2 to 5 entries on every commit since 30 Nov. `periods/sports-check.json` has never held a disagreement, so nothing was missed; the guard was dead, not fooled. Two new tests in `tests/test_sports_check.py`; the check run on today's files: 0 findings, no skip line.
+
+**Files:** `tools/card_integrity.py`, `tests/test_sports_check.py`, `claude/integrity-sports-merge-2026-12-07.md` (new), `CLAUDE.md` (the note's row), `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), any record or grade.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-value-singles: Tony Bloom's value-singles rule tested on the site's own record and rejected (tool and note, tag pending)
 
 **For a reader:** nothing changes on the page.
