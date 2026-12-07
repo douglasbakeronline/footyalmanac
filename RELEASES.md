@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-brought-forward-confirmed: a game brought forward by weeks in Ligue 1, the Eredivisie, the Bundesliga and the other confirm leagues reaches the board (tag pending)
+
+**For a reader:** FC Twente v Sparta Rotterdam (Eredivisie, 13 Dec) shows on its day, with its rating and price, once ESPN agrees with API-Football on the kick-off.
+
+**What changed:** the 03:24 UTC build of 7 Dec warned "nl.1: API-Football fixture(s) with no row on the board: FC Twente '65 v Sparta Rotterdam 2026-12-13 (board 2027-02-06)". The confirm leagues (`sources.AF_CONFIRM`) are moved only by `build.confirm_moves`, which read rows near the window; the brought-forward step of 3 Dec lives in `fill_untimed`, which these leagues never run. `confirm_moves` now also reads a row dated further ahead whose pair the file holds once, when API-Football lists the pair once, timed, inside the window, and moves it only when ESPN lists the same kick-off (`broughtForward`, `rescheduledFrom`, `confirmedBy`). Split leagues (`AF_SPLIT`) are left out.
+
+**Evidence:** the build log above; Twente v Sparta is a core-league, Card-reachable game off the board. `tests/test_confirm_moves.py` `BroughtForwardConfirmed` (3 tests: the case, ESPN silent, six guards). Full suite 1,934 tests; nametest clear. The sandbox cannot reach ESPN or API-Football, so the next CI build is the live check: it should print "confirmed nl.1: 1 fixture(s) moved", or name ESPN's answer on the "not moved:" line.
+
+**Files:** `build.py`, `tests/test_confirm_moves.py`, `claude/brought-forward-confirmed-2026-12-07.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), any model number, `fill_untimed`, the leagues in `AF_CONFIRM`.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-card-near-market: a ceiling on the model's lead over the bookmakers, pre-registered for the Card (tag pending)
 
 **For a reader:** nothing changes on the page. The nightly Card review gains two rows.
