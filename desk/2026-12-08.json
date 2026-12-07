@@ -124,7 +124,7 @@
   "start": "2026-12-08T00:30:00Z"
  },
  "ncaab|mississippi state bulldogs|alabama a&m bulldogs": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:51:03Z",
   "away": "Alabama A&M Bulldogs",
   "by": "desk",
   "call": "banker",
@@ -133,7 +133,7 @@
   "news": "Nothing significant: neither side has a player on the injury report; Josh Hubbard leads Mississippi State's scoring.",
   "numbers": "Mississippi State 6-3, 4-0 at home, three wins in their last six. Alabama A&M 5-3, 1-2 away, lost 84-47 at DePaul.",
   "pick": "Mississippi State Bulldogs",
-  "reads": 2,
+  "reads": 3,
   "reason": "Mississippi State are unbeaten in four home games, beat Georgia Tech last Wednesday and have nobody on the injury report; Alabama A&M lost heavily at DePaul.",
   "sources": [
    {
@@ -153,7 +153,7 @@
   "start": "2026-12-08T00:00:00Z"
  },
  "ncaab|oklahoma sooners|alabama state hornets": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:51:03Z",
   "away": "Alabama State Hornets",
   "by": "desk",
   "call": "doubt",
@@ -161,23 +161,27 @@
    "travel"
   ],
   "home": "Oklahoma Sooners",
-  "news": "Duke Brennan has a broken ankle and Tae Davis has not played this season; leading scorer Xzayvier Brown has a foot injury, status not stated.",
-  "numbers": "Oklahoma 5-4, beaten by Syracuse and Arizona State in their last two. Alabama State 3-5, last beat Division II Arkansas-Monticello on 29 November.",
+  "news": "Xzayvier Brown played through turf toe on Saturday and scored 12; Duke Brennan has a broken ankle and Tae Davis has yet to play. Porter Moser stays as coach, the athletic director saying he is not ready to make changes.",
+  "numbers": "Oklahoma 5-4, beaten 66-62 by Syracuse and 59-54 by Arizona State in their last two. Alabama State 3-5, one win over a Division I side, last beat Division II Arkansas-Monticello on 29 November.",
   "pick": "Oklahoma Sooners",
-  "reads": 2,
+  "reads": 3,
   "reason": "Oklahoma lost to Arizona State on Saturday, a third defeat in four, and play again two days later with Duke Brennan out and Xzayvier Brown nursing a foot.",
   "sources": [
    {
-    "title": "Oklahoma hosts Alabama State after brutal schedule stretch (Southern Sports Today)",
-    "url": "https://www.southernsportstoday.com/2026/12/07/oklahoma-hosts-alabama-state-after-brutal-schedule-stretch/"
+    "title": "Oklahoma hosts Alabama State after tough schedule stretch",
+    "url": "https://www.yardbarker.com/college_basketball/articles/oklahoma_hosts_alabama_state_after_tough_schedule_stretch/s1_17048_44675695"
    },
    {
-    "title": "Oklahoma AD Roger Denny disappointed with hoops start (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-ad-roger-denny-disappointed-013211155.html"
+    "title": "Oklahoma AD Roger Denny Disappointed With Hoops Start, but not Ready to Make Changes",
+    "url": "https://si.com/college/oklahoma/men-s-basketball/oklahoma-ad-roger-denny-disappointed-with-hoops-start-but-not-ready-to-make-changes-01m96r6pg20q"
    },
    {
-    "title": "Alabama State vs Oklahoma prediction (Doc's Sports)",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/alabama-state-hornets-vs-oklahoma-sooners-prediction-12-7-2026-college-basketball-picks-best-bets-odds.html"
+    "title": "OU basketball doomed by slow start in loss to Arizona State in Tulsa",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ou-basketball-vs-arizona-state-150126825.html"
+   },
+   {
+    "title": "Alabama State Hornets at Oklahoma Sooners",
+    "url": "https://www.sportbusy.com/games/ncaam/14464169-alabama-state-hornets-at-oklahoma-sooners-2026-12-07/"
    }
   ],
   "sport": "ncaab",
@@ -277,7 +281,7 @@
   "start": "2026-12-08T00:00:00Z"
  },
  "nfl|seattle seahawks|dallas cowboys": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:51:03Z",
   "away": "Dallas Cowboys",
   "by": "desk",
   "call": "doubt",
@@ -285,27 +289,27 @@
    "standing"
   ],
   "home": "Seattle Seahawks",
-  "news": "Seattle are without Lucas, Reed, Anthony Bradford and Jadarian Price, the last two for the season; Quenton Nelson returns. Dallas miss Ferguson, Turpin, Mingo, Bass and Overton.",
-  "numbers": "Seattle 6-5, third in the NFC West and ninth in the NFC, 4-2 at home, two straight defeats. Dallas 5-7, third in the NFC East, 3-2 on the road, three losses in five.",
+  "news": "No change since Saturday's final report: Seattle are without Lucas, Reed, Anthony Bradford and Jadarian Price, nobody is questionable and Cooper Kupp has no designation. Dallas miss Ferguson, Turpin, Mingo, Bass and Overton; Tyler Booker is questionable. Inactives were not yet published.",
+  "numbers": "Seattle 6-5, third in the NFC West, lost 20-17 at San Francisco last time, three wins in their last five. Dallas 5-7, third in the NFC East, lost 39-38 to Philadelphia, two wins in their last five.",
   "pick": "Seattle Seahawks",
-  "reads": 2,
+  "reads": 3,
   "reason": "Seattle sit ninth in the conference after losing to Chicago and San Francisco, with Abraham Lucas and Jarran Reed out again; Dallas are without Jake Ferguson.",
   "sources": [
    {
-    "title": "Week 13 injury report: Seahawks vs Cowboys (Seahawks.com)",
-    "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+    "title": "Week 13: Dallas Cowboys vs Seattle Seahawks, 7 Dec 2026",
+    "url": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310"
    },
    {
-    "title": "Do the Seattle Seahawks play today? What's at stake vs Dallas (Yardbarker)",
-    "url": "https://www.yardbarker.com/nfl/articles/do_the_seattle_seahawks_play_today_week_13_status_and_whats_at_stake_vs_dallas_cowboys/s1_17615_44671708"
+    "title": "NFL Week 13 injury report: Player statuses for all 14 games",
+    "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
    },
    {
-    "title": "Cowboys vs Seahawks MNF preview (Bettors Insider)",
-    "url": "https://bettorsinsider.com/sports-betting/2026/12/06/cowboys-vs-seahawks-mnf-preview-odds-prediction-best-bet/"
+    "title": "Final Cowboys injury report: Tyler Booker, key rookie defender could return vs. Seahawks",
+    "url": "https://sports.yahoo.com/nfl/articles/final-cowboys-injury-report-tyler-004938929.html"
    },
    {
-    "title": "Seahawks vs Cowboys Week 13 preview (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/nfl/articles/seahawks-vs-cowboys-week-13-165137952.html"
+    "title": "2026 Week 13 NFL Games: Cowboys Seahawks Injury Report",
+    "url": "https://www.teamrankings.com/nfl/matchup/cowboys-seahawks-week-13-2026/injuries"
    }
   ],
   "sport": "nfl",
