@@ -93,14 +93,14 @@
   "verdict": "caution"
  },
  "Fordham Rams v Fairleigh Dickinson Knights|Fordham Rams": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Nothing significant: no player statuses reported for either side; Lateef Patrick Jr. leads Fordham's scoring.",
   "numbers": "Fordham 9-2, 6-0 at home, beat St. Francis 92-43 on Thursday. Fairleigh Dickinson 7-3, 2-3 away.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Fordham have won four straight and all six home games; Fairleigh Dickinson arrive on a five-game winning run but have lost three of five away.",
   "rule": 2,
   "sources": [
@@ -120,78 +120,72 @@
   "verdict": "clear"
  },
  "Lamar Cardinals v East Texas A&M Lions|Lamar Cardinals": {
-  "at": "2026-12-07T16:08:29Z",
+  "at": "2026-12-07T20:48:16Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "travel"
   ],
-  "model": "claude-haiku-5-5",
+  "model": "desk",
   "news": "No player statuses reported for either side; Quante Berry leads Lamar's scoring.",
-  "numbers": "Lamar is 5-3 and East Texas A&M is 4-5 in the preview. Last-six results, goals and standings positions were not confirmed for either side.",
+  "numbers": "Lamar 5-3, 3-1 at home, three wins in their last five. East Texas A&M 4-5, beaten at Stephen F. Austin and Marshall in their last two.",
   "reads": 2,
   "reason": "Lamar lost at home to Northwestern State by a point on Saturday and play again two days later; East Texas A&M have lost two straight.",
   "rule": 2,
   "sources": [
    {
-    "title": "East Texas A&M Lions vs Lamar Cardinals Prediction, 12/7/2026 College Basketball Picks",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/east-texas-a-m-lions-vs-lamar-cardinals-prediction-12-7-2026-college-basketball-picks-best-bets-odds.html"
-   },
-   {
-    "title": "East Texas A&M vs. Lamar prediction favors Lamar on Dec. 7, 2026",
-    "url": "https://www.dimers.com/cbb/news/east-texas-am-vs-lamar-prediction-12-07-2026-ac"
-   },
-   {
-    "title": "East Texas A&M vs Lamar Betting Prediction",
-    "url": "https://blog.youwager.lv/2026/12/06/east-texas-a-m-vs-lamar-betting-prediction-december-7-2026/"
-   },
-   {
-    "title": "East Texas A&M vs Lamar Basketball Prediction & Pick",
+    "title": "East Texas A&M vs Lamar prediction (BangTheBook)",
     "url": "https://bangthebook.com/east-texas-a-m-lions-vs-lamar-cardinals-prediction-2026-12-07/"
+   },
+   {
+    "title": "East Texas A&M vs Lamar prediction (Pick Dawgz)",
+    "url": "https://pickdawgz.com/college-basketball-picks/east-texas-am-vs-lamar-prediction-12-7-2026-todays-college-basketball-picks/"
+   },
+   {
+    "title": "East Texas A&M at Lamar (SportBusy)",
+    "url": "https://www.sportbusy.com/games/ncaam/14464164-east-texas-a-m-lions-at-lamar-cardinals-2026-12-07/"
    }
   ],
   "verdict": "caution"
  },
  "Loyola Marymount Lions v Florida Gulf Coast Eagles|Loyola Marymount Lions": {
-  "at": "2026-12-07T17:07:38Z",
+  "at": "2026-12-07T20:48:16Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "travel"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no current injuries are reported for Loyola Marymount, and no suspensions or line-up news was found.",
-  "numbers": "Loyola Marymount is 5-5 overall, coming off losses to UC San Diego (84-77) and Hawaii (61-56) after a four-game win streak. FGCU is 4-6, having lost to Pepperdine on Saturday. Goals for and against and the standings positions were not found in current sources.",
+  "model": "desk",
+  "news": "Nothing significant: no player statuses reported; Jevon Porter leads Loyola Marymount's scoring.",
+  "numbers": "Loyola Marymount 5-5, 3-2 at home, lost to Hawaii and UC San Diego after three wins. Florida Gulf Coast 4-6, 1-4 away, lost at Pepperdine on Saturday.",
   "reads": 2,
   "reason": "Loyola Marymount lost at home to Hawaii on Friday, their second straight defeat, and play again on two days' rest with a level record.",
   "rule": 2,
   "sources": [
    {
-    "title": "FGCU wraps up cross-country road trip at Loyola Marymount on Monday - FGCU Athletics",
-    "url": "https://fgcuathletics.com/news/2026/12/6/mens-basketball-fgcu-wraps-up-cross-country-road-trip-at-loyola-marymount-on-monday"
+    "title": "Florida Gulf Coast vs Loyola Marymount prediction (BangTheBook)",
+    "url": "https://bangthebook.com/florida-gulf-coast-eagles-vs-loyola-marymount-lions-prediction-2026-12-07/"
    },
    {
-    "title": "Loyola Marymount take on FGCU in non-conference action - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/loyola-marymount-fgcu-non-conference-092426459.html"
+    "title": "Florida Gulf Coast vs Loyola Marymount picks (Picks and Parlays)",
+    "url": "https://picksandparlays.net/free-picks/ncaab/florida-gulf-coast-vs-loyola-marymount-predictions-and-picks-for-monday-december-7-2026"
    },
    {
-    "title": "Lions Set for First-Ever Matchup Against FGCU with Afternoon Start - Loyola Marymount University Athletics",
-    "url": "https://lmulions.com/news/2026/12/7/mens-basketball-lions-set-for-first-ever-matchup-against-fgcu-with-afternoon-start.aspx"
-   },
-   {
-    "title": "Loyola Marymount Lions Injuries 2026-2027 - Updated NCAAB Injury Report",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/loyola-marymount-lions/injuries"
+    "title": "Florida Gulf Coast vs Loyola Marymount prediction (Pick Dawgz)",
+    "url": "https://pickdawgz.com/college-basketball-picks/florida-gulf-coast-vs-loyola-marymount-prediction-12-7-2026-todays-college-basketball-picks/"
    }
   ],
   "verdict": "caution"
  },
  "McNeese Cowboys v Incarnate Word Cardinals|McNeese Cowboys": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Nothing significant: no absences reported; Larry Johnson leads McNeese's scoring.",
   "numbers": "McNeese 5-2, 1-0 in the Southland, last beat Houston Christian 92-72. Incarnate Word 1-8, winless away, three straight defeats.",
-  "reads": 1,
+  "reads": 2,
   "reason": "McNeese have won three straight and are unbeaten at home; Incarnate Word have one win all season and none on the road.",
   "rule": 2,
   "sources": [
@@ -215,14 +209,14 @@
   "verdict": "clear"
  },
  "Mississippi State Bulldogs v Alabama A&M Bulldogs|Mississippi State Bulldogs": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:51:03Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Nothing significant: neither side has a player on the injury report; Josh Hubbard leads Mississippi State's scoring.",
   "numbers": "Mississippi State 6-3, 4-0 at home, three wins in their last six. Alabama A&M 5-3, 1-2 away, lost 84-47 at DePaul.",
-  "reads": 2,
+  "reads": 3,
   "reason": "Mississippi State are unbeaten in four home games, beat Georgia Tech last Wednesday and have nobody on the injury report; Alabama A&M lost heavily at DePaul.",
   "rule": 2,
   "sources": [
@@ -242,43 +236,47 @@
   "verdict": "clear"
  },
  "Oklahoma Sooners v Alabama State Hornets|Oklahoma Sooners": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:51:03Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "travel"
   ],
   "model": "desk",
-  "news": "Duke Brennan has a broken ankle and Tae Davis has not played this season; leading scorer Xzayvier Brown has a foot injury, status not stated.",
-  "numbers": "Oklahoma 5-4, beaten by Syracuse and Arizona State in their last two. Alabama State 3-5, last beat Division II Arkansas-Monticello on 29 November.",
-  "reads": 2,
+  "news": "Xzayvier Brown played through turf toe on Saturday and scored 12; Duke Brennan has a broken ankle and Tae Davis has yet to play. Porter Moser stays as coach, the athletic director saying he is not ready to make changes.",
+  "numbers": "Oklahoma 5-4, beaten 66-62 by Syracuse and 59-54 by Arizona State in their last two. Alabama State 3-5, one win over a Division I side, last beat Division II Arkansas-Monticello on 29 November.",
+  "reads": 3,
   "reason": "Oklahoma lost to Arizona State on Saturday, a third defeat in four, and play again two days later with Duke Brennan out and Xzayvier Brown nursing a foot.",
   "rule": 2,
   "sources": [
    {
-    "title": "Oklahoma hosts Alabama State after brutal schedule stretch (Southern Sports Today)",
-    "url": "https://www.southernsportstoday.com/2026/12/07/oklahoma-hosts-alabama-state-after-brutal-schedule-stretch/"
+    "title": "Oklahoma hosts Alabama State after tough schedule stretch",
+    "url": "https://www.yardbarker.com/college_basketball/articles/oklahoma_hosts_alabama_state_after_tough_schedule_stretch/s1_17048_44675695"
    },
    {
-    "title": "Oklahoma AD Roger Denny disappointed with hoops start (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-ad-roger-denny-disappointed-013211155.html"
+    "title": "Oklahoma AD Roger Denny Disappointed With Hoops Start, but not Ready to Make Changes",
+    "url": "https://si.com/college/oklahoma/men-s-basketball/oklahoma-ad-roger-denny-disappointed-with-hoops-start-but-not-ready-to-make-changes-01m96r6pg20q"
    },
    {
-    "title": "Alabama State vs Oklahoma prediction (Doc's Sports)",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/alabama-state-hornets-vs-oklahoma-sooners-prediction-12-7-2026-college-basketball-picks-best-bets-odds.html"
+    "title": "OU basketball doomed by slow start in loss to Arizona State in Tulsa",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ou-basketball-vs-arizona-state-150126825.html"
+   },
+   {
+    "title": "Alabama State Hornets at Oklahoma Sooners",
+    "url": "https://www.sportbusy.com/games/ncaam/14464169-alabama-state-hornets-at-oklahoma-sooners-2026-12-07/"
    }
   ],
   "verdict": "caution"
  },
  "Ole Miss Rebels v William & Mary Tribe|Ole Miss Rebels": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Nothing significant: no absences reported; centre Micah Handlogten has yet to make his debut.",
   "numbers": "Ole Miss 7-1, 4-0 at home, won at Virginia Tech last Tuesday. William & Mary 7-3, 1-3 away, four wins in their last five.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ole Miss are ranked, unbeaten at home and have lost only to Arizona; William & Mary have won once in four road games.",
   "rule": 2,
   "sources": [
@@ -298,40 +296,40 @@
   "verdict": "clear"
  },
  "Seattle Seahawks v Dallas Cowboys|Seattle Seahawks": {
-  "at": "2026-12-07T20:38:18Z",
-  "call": "avoid",
+  "at": "2026-12-07T20:51:03Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "standing",
-   "absence"
+   "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Lucas, Reed, Bradford and Price are out for Seattle and Quenton Nelson returns at left guard; Dallas miss Ferguson, Mingo, Overton, Bass and Turpin.",
-  "numbers": "Seattle are 6-5 and ninth in the conference, per the earlier check; Dallas are 5-7. Goals for and against and last-six form were not found.",
+  "model": "desk",
+  "news": "No change since Saturday's final report: Seattle are without Lucas, Reed, Anthony Bradford and Jadarian Price, nobody is questionable and Cooper Kupp has no designation. Dallas miss Ferguson, Turpin, Mingo, Bass and Overton; Tyler Booker is questionable. Inactives were not yet published.",
+  "numbers": "Seattle 6-5, third in the NFC West, lost 20-17 at San Francisco last time, three wins in their last five. Dallas 5-7, third in the NFC East, lost 39-38 to Philadelphia, two wins in their last five.",
   "reads": 3,
-  "reason": "Seattle are without Abraham Lucas, Jarran Reed, Anthony Bradford and Jadarian Price, two for the season, and sit ninth in the conference.",
+  "reason": "Seattle sit ninth in the conference after losing to Chicago and San Francisco, with Abraham Lucas and Jarran Reed out again; Dallas are without Jake Ferguson.",
   "rule": 2,
   "sources": [
    {
-    "title": "Final Cowboys vs Seahawks Injury Reports: Updates on Ferguson, Turpin, Mingo, Price & More",
-    "url": "https://www.sportsbettingdime.com/news/nfl/final-cowboys-vs-seahawks-injury-reports-updates-on-ferguson-turpin-mingo-price-more/"
+    "title": "Week 13: Dallas Cowboys vs Seattle Seahawks, 7 Dec 2026",
+    "url": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310"
    },
    {
-    "title": "Cowboys vs. Seahawks (Dec 7, 2026) Live Score - ESPN",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks"
+    "title": "NFL Week 13 injury report: Player statuses for all 14 games",
+    "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
    },
    {
-    "title": "Week 13 Injury Report: Seahawks vs. Cowboys",
-    "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+    "title": "Final Cowboys injury report: Tyler Booker, key rookie defender could return vs. Seahawks",
+    "url": "https://sports.yahoo.com/nfl/articles/final-cowboys-injury-report-tyler-004938929.html"
    },
    {
-    "title": "NFL Week 13 inactives: See who's in and out",
-    "url": "https://www.thescore.com/nfl/news/3675421/nfl-week-13-inactives-see-whos-in-and-out"
+    "title": "2026 Week 13 NFL Games: Cowboys Seahawks Injury Report",
+    "url": "https://www.teamrankings.com/nfl/matchup/cowboys-seahawks-week-13-2026/injuries"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Seton Hall Pirates v NJIT Highlanders|Seton Hall Pirates": {
-  "at": "2026-12-07T12:49:17Z",
+  "at": "2026-12-07T20:48:16Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -340,7 +338,7 @@
   "model": "desk",
   "news": "Nothing significant: no absences mentioned in any preview read; Elijah Fisher leads Seton Hall's scoring.",
   "numbers": "Seton Hall 8-1, 5-0 at home, five straight wins since losing at Alabama. NJIT 2-9, winless away, five defeats in their last six.",
-  "reads": 2,
+  "reads": 3,
   "reason": "Seton Hall beat Kansas State on Friday and play again on two days' rest, though they are unbeaten at home and NJIT have lost every away game.",
   "rule": 2,
   "sources": [
@@ -364,14 +362,14 @@
   "verdict": "caution"
  },
  "VCU Rams v North Carolina Central Eagles|VCU Rams": {
-  "at": "2026-12-07T12:48:57Z",
+  "at": "2026-12-07T20:48:16Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Nothing significant: no VCU absence mentioned in any preview read.",
   "numbers": "VCU 6-2, beat Coppin State 93-55 at home on Thursday, their only recent defeat to Providence. North Carolina Central 3-7, 0-6 away.",
-  "reads": 1,
+  "reads": 2,
   "reason": "VCU have won five of their last six and every home game; North Carolina Central have lost all six away from home.",
   "rule": 2,
   "sources": [

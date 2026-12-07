@@ -1,32 +1,43 @@
 {
- "BKMA II v Pyunik II|BKMA II": {
-  "at": "2026-12-07T20:38:18Z",
-  "call": null,
+ "Al Jabalain v Al Jandal|Al Jabalain": {
+  "at": "2026-12-07T20:52:54Z",
+  "by": "desk",
+  "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant could be verified, because no page confirmed line-ups, injuries or rotation for either reserve side.",
-  "numbers": "One kickoffedge table shows BKMA II 2nd on 71 points and Pyunik II 6th on 44, with Pyunik II's last five as W W W L W. FootyStats has BKMA II 4th and Pyunik II 10th, and Forebet has Pyunik-2 8th with one win in its last eight.",
+  "model": "desk",
+  "news": "No injury or suspension news found for either side; Filipe Gouveia has coached Al Jabalain all season and they last played on 1 December.",
+  "numbers": "Al Jabalain 2nd, 30 points from 13, goals 17-7, won their last five including all three at home. Al Jandal 17th of 18, 8 points from 12, goals 11-17, two draws and three defeats in their last five.",
   "reads": 1,
-  "reason": "No reliable current team news exists for this Dec 8 fixture; sources conflict on standings and dates, and some list this pairing for November.",
+  "reason": "Al Jabalain are second with five straight wins and a week's rest; Al Jandal are second from bottom with one win all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "BKMA II vs Pyunik II Stats, H2H, xG",
-    "url": "https://footystats.org/armenia/pyunik-fc-ii-vs-banaki-kentronakan-marzakan-akumb-ii-h2h-stats"
+    "title": "Al Jabalain - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/1115133/overview/al-jabalain"
    },
    {
-    "title": "First League (Armenia)",
-    "url": "https://www.kickoffedge.com/league/343/first-league"
+    "title": "Al-Jandal - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/1652183/overview/al-jandal"
    },
    {
-    "title": "Pyunik-2 - Statistics and Predictions",
-    "url": "https://www.forebet.com/en/teams/pyunik-2"
-   },
-   {
-    "title": "Next matches from BKMA II - The Football Finder",
-    "url": "https://www.thefootballfinder.com/team/bkma-ii-armenia"
+    "title": "Al Jabalain: Live Scores, Matches and Fixtures",
+    "url": "https://www.365scores.com/football/team/al-jabalain-28905"
    }
   ],
+  "verdict": "clear"
+ },
+ "BKMA II v Pyunik II|BKMA II": {
+  "at": "2026-12-07T20:52:54Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "",
+  "numbers": "",
+  "reads": 1,
+  "reason": "No current table, recent results or team news could be found for either reserve side.",
+  "rule": 2,
+  "sources": [],
   "verdict": "unread"
  },
  "Ebbsfleet United v Slough Town|Ebbsfleet United": {
