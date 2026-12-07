@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-card-nba-legs: Card NBA legs read, no change (tag pending)
+
+**What changed:** a note only. 42 of 61 NBA Card legs v 44.6 expected (z -0.76), under the tripwire.
+**Evidence:** `claude/card-nba-legs-read-2026-12-07.md`: the gap sits in home picks (26 of 43 v 31.8) but the wider NBA ledger shows only 78 of 112 v 84.0 at 65%+ home, and the cut is post hoc.
+**Files:** `claude/card-nba-legs-read-2026-12-07.md`, `RELEASES.md`.
+**Not changed:** `CARD_SPORTS_OFF`, any Card rule or probability.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-07-ncaab-list-gap: College basketball Daily List gap read, no change (tag pending)
 
 **What changed:** a note only. The 28-day shortfall (191 of 213 v 196.2, z -1.3) is noise; since 9 Nov the list's college basketball picks landed 390 of 426 (91.5%) v 391.2 expected.
