@@ -1622,6 +1622,13 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
             report["pinnwire"] = {"error": type(e).__name__}; return
     matched = 0
     miss = []
+    # 7 Dec 2026: every unmatched leg's reason by sport, not only the
+    # Card-reachable ones (`missBy`), and the shape of the first event that
+    # had the game but no money line (`noPriceShape`): Pinnacle matched 0 of
+    # 68 to 95 legs on every build from 6 Dec 19:30 UTC while its events fell
+    # from about 2,000 to 1,000, and the Card-only line said nothing about
+    # the college basketball legs that make up most of what it is asked.
+    miss_by, shape = defaultdict(Counter), None
     for l in want:
         names = l.get("players") or [l.get("home"), l.get("away")]
         if not all(names): continue
@@ -1638,15 +1645,24 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
             side = "home" if pw_same(h, l["pick"]) else "away" if pw_same(a, l["pick"]) else None
             o = ml.get(side) if side else None
             if not o or o <= 1:
-                why = "noPrice"; break
+                why = "noPrice"
+                if shape is None: shape = _pw_shape(ev)
+                break
             oo = ml.get("away" if side == "home" else "home")
             l.update(odds=round(float(o), 2), best=round(float(o), 2), bestBook="Pinnacle", books=1,
                      opp=round(float(oo), 2) if oo else None, draw=round(float(ml["draw"]), 2) if ml.get("draw") else None,
                      margin=margin_of([ml.get("home"), ml.get("away"), ml.get("draw")]), pricedAt=read_at(path),
                      src="Pinnacle (PinnWire)")
             matched += 1; break
-        if not l.get("odds") and card_reach_other(l): miss.append(_pw_miss(l, events, t, why))
+        if not l.get("odds"):
+            miss_by[l.get("sport") or "?"][why] += 1
+            if card_reach_other(l): miss.append(_pw_miss(l, events, t, why))
     report["pinnwire"] = {"calls": calls, "events": len(events), "legs": len(want), "matched": matched}
+    if miss_by:
+        report["pinnwire"]["missBy"] = {sp: dict(c) for sp, c in sorted(miss_by.items())}
+        report["pinnwire"]["eventSports"] = _pw_event_sports(events)
+    if shape is not None:
+        report["pinnwire"]["noPriceShape"] = shape
     if miss:
         miss.sort(key=lambda m: (m["when"] or "9", -m["pModel"]))
         report["pinnwire"].update(noGame=miss[:NOFIXTURE_KEEP], noGameN=len(miss))
@@ -1697,6 +1713,46 @@ def _pw_miss(l, events, t, why):
     return {"sport": l["sport"], "comp": l.get("comp") or l.get("tournament") or "?",
             "event": " v ".join(names), "when": l.get("when") or l.get("date"),
             "pModel": round(l.get("pModel") or 0, 3), "why": why, "near": near[:4]}
+
+
+def _pw_shape(ev):
+    """The keys of an event Pinnacle listed with no money line for the pick
+    (7 Dec 2026): the event's own, its periods', and full time's markets, so
+    a changed feed shape can be read from one log line."""
+    per = ev.get("periods") if isinstance(ev.get("periods"), dict) else {}
+    num0 = per.get("num_0") if isinstance(per.get("num_0"), dict) else {}
+    ml = num0.get("money_line")
+    return {"event": sorted(ev)[:20], "periods": sorted(per)[:12], "num_0": sorted(num0)[:20],
+            "money_line": sorted(ml)[:8] if isinstance(ml, dict) else type(ml).__name__}
+
+
+PW_SPORT_KEYS = ("sport_name", "sport", "sport_id")
+
+
+def _pw_event_sports(events, top=6):
+    """Pinnacle's events counted by sport, the first sport field the feed
+    carries (7 Dec 2026), most first; {} when no event names its sport."""
+    c = Counter()
+    for ev in events:
+        k = next((ev.get(f) for f in PW_SPORT_KEYS if ev.get(f) not in (None, "")), None)
+        if k is not None: c[str(k)] += 1
+    return dict(c.most_common(top))
+
+
+def pinnwire_why_line(r):
+    """The build log's "pinnwire misses:" line (7 Dec 2026): every leg
+    Pinnacle left unpriced, by sport and reason, Pinnacle's events by sport,
+    and the feed's shape where a listed game had no money line; or None."""
+    if not isinstance(r, dict) or not r.get("missBy"): return None
+    label = {"noGame": "not listed", "kickoff": "kick-off differs", "noPrice": "no money line"}
+    line = "  pinnwire misses: " + "; ".join(
+        f"{sp} " + ", ".join(f"{label.get(w, w)} {n}" for w, n in sorted(ws.items(), key=lambda x: -x[1]))
+        for sp, ws in r["missBy"].items())
+    es = r.get("eventSports")
+    line += " | events by sport: " + (", ".join(f"{k} {v}" for k, v in es.items()) if es else "no sport field")
+    if r.get("noPriceShape"):
+        line += f" | no money line, feed shape: {json.dumps(r['noPriceShape'], separators=(',', ':'))}"
+    return line[:2500]
 
 
 def pinnwire_miss_line(r):
@@ -4713,6 +4769,8 @@ def main():
     # that does not hold its competition
     pl = pinnwire_miss_line(report.get("pinnwire"))
     if pl: print(pl, file=sys.stderr)
+    pw = pinnwire_why_line(report.get("pinnwire"))
+    if pw: print(pw, file=sys.stderr)
     if isinstance(oa, dict) and isinstance(ou, dict) and ou.get("bySport", {}).get("rugby"):
         print(f"  Odds API rugby keys: {', '.join(oa.get('rugbyKeys') or []) or 'none active'}"[:800], file=sys.stderr)
     # 1 Dec 2026 (night): the soccer keys The Odds API carries that no league
