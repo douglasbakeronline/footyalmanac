@@ -2334,6 +2334,19 @@ CARD_MODEL_EDGE = 0.0
 # ("I'm obviously still going to win if we are high confidence"); the floor
 # lived one day. `rule12` replays it at 5.0.
 CARD_MODEL_OPP_MIN = {}
+# 7 Dec 2026 (claude/card-near-market-2026-12-07.md): a ceiling on how far the
+# model may sit above the bookmakers' chance. The value demand (CARD_MODEL_EDGE)
+# asks the model to be at or above them and sets no top, so a pick the model
+# rates 15 points over the price reaches the Card. On the site's own record
+# such picks land at the bookmakers' rate, not the model's: 60%+ football
+# picks 0 to 5 points above landed 75.0% (192, +3.2% at the best price), 5 to
+# 10 above 66.5% v the model's 70.3% (194, -2.9%), 10 to 15 above 60.0% v
+# 68.8% (85; claude/model-above-market-2026-11-30.md); the Bookies mark's 495
+# picks 10+ above landed 54.9% v the model's 73.0% (z -9.0). None: live
+# unchanged. The variants m7near5 (0.05, the Edge flag's MULT_ABOVE_BOOK) and
+# m7near10 (0.10, the Bookies mark's line) set it, pre-registered before any
+# group replay; a live change needs the gate.
+CARD_MODEL_ABOVE_MAX = None
 # 11 Nov 2026 (CARD_RULE 8), Douglas: "Just do better on the groups." The
 # kinds the Card builds. Six pre-registered shapes of the rule 7 Card were
 # replayed (tools/card_replay.py m7*, tools/card_legs_history.py cardM7):
@@ -2823,6 +2836,8 @@ def model_fault(l):
     if l["pModel"] < CARD_FAIR_MIN: return f"{l['pick']}: the model ({pct(l['pModel'])}) is under {pct(CARD_FAIR_MIN)}"
     if CARD_MODEL_EDGE is not None and l.get("fair") is not None and l["pModel"] < l["fair"] + CARD_MODEL_EDGE:
         return f"{l['pick']}: the model ({pct(l['pModel'])}) sees no value at the bookmakers' {pct(l['fair'])}"
+    if CARD_MODEL_ABOVE_MAX is not None and l.get("fair") is not None and l["pModel"] > l["fair"] + CARD_MODEL_ABOVE_MAX:
+        return f"{l['pick']}: the model ({pct(l['pModel'])}) is more than {round(CARD_MODEL_ABOVE_MAX * 100)} points above the bookmakers' {pct(l['fair'])}"
     omin = CARD_MODEL_OPP_MIN.get(l.get("sport"))
     if omin:
         if not l.get("opp"): return f"{l['pick']}: no bookmaker price for the opposition"
