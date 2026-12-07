@@ -1,0 +1,62 @@
+{
+ "Ebbsfleet United v Slough Town|Ebbsfleet United": {
+  "at": "2026-12-07T16:08:29Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: a month-old report had Ebbsfleet short of players with five injured and three suspended, yet they still won, and no current absences or Slough news was found.",
+  "numbers": "Ebbsfleet United: 1st, 43 points from 20 games, 45 scored and 16 conceded, last five W-D-D-W-W including a 2-1 home win over Torquay United. Slough Town: 22nd, 13 points from 20 games (4W 1D 15L), 25 scored and 50 conceded, last result a 4-1 loss at Chelmsford City.",
+  "reads": 1,
+  "reason": "League leaders Ebbsfleet United sit 1st on 43 points and unbeaten in five, hosting 22nd-placed Slough Town, who have won four of 20 and lost 4-1 at Chelmsford City.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National League South Table - Sky Sports",
+    "url": "https://www.skysports.com/national-league-south-table"
+   },
+   {
+    "title": "Enterprise National League South - Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/national-league-south"
+   },
+   {
+    "title": "Ebbsfleet United vs Slough Town, 2026-12-08 - Telefootball",
+    "url": "https://www.telefootball.net/US/Ebbsfleet-United-Slough-Town-2026-12-08-686014.html"
+   },
+   {
+    "title": "Slough Town FC",
+    "url": "https://www.sloughtownfc.com/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Hereford v Buxton|Hereford": {
+  "at": "2026-12-07T16:08:29Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: Hereford named an unchanged-looking side against Hebburn, with Aaron Skinner only a pre-match doubt that game, and Buxton's manager Jordan Broadbent has been in post since the summer.",
+  "numbers": "Hereford are 2nd with 33 points from 17, goals 30 for and 14 against, and their last six in all competitions read W W W L D W. Buxton were 12th on 27 points from 19 (35 for, 34 against) at the last full table, then lost 3-1 at Spalding to make it four straight defeats.",
+  "reads": 1,
+  "reason": "Second-placed Hereford have won their last three, including 2-0 over Hebburn on Saturday, and face a Buxton side that has lost four in a row.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "REPORT | Hereford FC 2-0 Hebburn Town",
+    "url": "https://herefordfc.co.uk/2026/12/report-hereford-fc-2-0-hebburn-town/"
+   },
+   {
+    "title": "Hereford FC Standings, Matches and Scores - Futbol24",
+    "url": "https://www.futbol24.com/team/England/Hereford-FC"
+   },
+   {
+    "title": "Bulls News: December 2026",
+    "url": "https://bullsnews.blogspot.com/2026/12/"
+   },
+   {
+    "title": "NEWS | Harborough Home Game Brought Forward",
+    "url": "https://herefordfc.co.uk/2026/11/news-harborough-home-game-brought-forward/"
+   }
+  ],
+  "verdict": "clear"
+ }
+}

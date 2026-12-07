@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-07T11:08:54Z",
+ "graded": "2026-12-07T16:10:03Z",
  "overall": {
   "groups": 185,
   "settled": 185,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 153,
-   "won": 129,
-   "rate": 0.8431,
-   "quoted": 0.8704,
-   "returned": 144.43,
-   "ret": -0.056
+   "n": 154,
+   "won": 130,
+   "rate": 0.8442,
+   "quoted": 0.8705,
+   "returned": 145.51,
+   "ret": -0.0551
   },
   "notAtBook": {
    "n": 330,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 48,
-     "won": 39,
-     "rate": 0.8125,
-     "quoted": 0.8323,
-     "returned": 46.07,
-     "ret": -0.0402
+     "n": 49,
+     "won": 40,
+     "rate": 0.8163,
+     "quoted": 0.8333,
+     "returned": 47.15,
+     "ret": -0.0378
     },
     "notAtBook": {
      "n": 11,
@@ -747,13 +747,13 @@
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 1.08,
    "football|ebbsfleet united|slough town|2026-12-08": 1.2,
-   "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": 0,
+   "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": 1.12,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": 1.0,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": 1.0,
-   "ncaab|fordham rams|fairleigh dickinson knights|2026-12-08": 1.05,
+   "ncaab|fordham rams|fairleigh dickinson knights|2026-12-08": 1.03,
    "ncaab|mcneese cowboys|incarnate word cardinals|2026-12-08": 1.02,
-   "ncaab|ole miss rebels|william & mary tribe|2026-12-08": 1.01,
-   "ncaab|oklahoma sooners|alabama state hornets|2026-12-08": 1.0,
+   "ncaab|ole miss rebels|william & mary tribe|2026-12-08": 1.02,
+   "ncaab|oklahoma sooners|alabama state hornets|2026-12-08": 1.01,
    "ncaab|umbc retrievers|bucknell bison|2026-12-08": -1,
    "ncaab|st. john's red storm|wagner seahawks|2026-12-08": -1,
    "ncaab|winthrop eagles|bob jones bruins|2026-12-08": -1,
@@ -797,12 +797,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 17,
-   "landed": 11,
-   "rate": 0.6471,
-   "model": 0.7418,
-   "fair": 0.697,
-   "zModel": -0.91
+   "legs": 18,
+   "landed": 12,
+   "rate": 0.6667,
+   "model": 0.7494,
+   "fair": 0.7067,
+   "zModel": -0.83
   },
   "caution": {
    "legs": 41,
@@ -814,12 +814,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 3,
-    "landed": 2,
-    "rate": 0.6667,
-    "model": 0.8215,
-    "fair": 0.7925,
-    "zModel": -0.7
+    "legs": 4,
+    "landed": 3,
+    "rate": 0.75,
+    "model": 0.8359,
+    "fair": 0.8098,
+    "zModel": -0.46
    }
   }
  },
