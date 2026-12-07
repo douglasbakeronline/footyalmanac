@@ -56,6 +56,19 @@ Ahead at the first price, behind at the last: by the agenda's reading that is
 not ahead. Both are well under 100 legs. Nothing to act on; the gate decides.
 `m7near5` builds about half live's groups, so even a pass costs volume.
 
+Football-data seasons (this pull request's `card-legs-history.yml` run):
+
+| season | live | `m7near5` | `m7near10` |
+|---|---|---|---|
+| 2025-26 | 49 groups, 23 won v 20.1, +15.6% | 23 groups, 12 won v 8.2, +27.3%; v live -0.06 a day, p(worse) 0.56, 69 legs | 44 groups, 20 won v 18.0, +7.5%; v live -0.20 a day, p(worse) 0.85, 132 legs |
+| 2026-27 | 6 groups, 3 won, +23.8% | 3 groups, 0 won; -1.48 a day, 9 legs | 5 groups, 2 won, -5.4%; -0.57 a day, 15 legs |
+
+A higher return per group for `m7near5` on 2025-26, but fewer groups, so
+fewer units won: behind live per day on both seasons. The single-leg finding
+(picks well above the price land at the price's rate) does not carry into
+the group: the live 2x already takes the strongest picks first, and the
+extra legs a wider lead admits still win more units than they lose here.
+
 ## What would change this
 
 The row turns **due** on the gate above. Watch `m7near10` in particular: it
