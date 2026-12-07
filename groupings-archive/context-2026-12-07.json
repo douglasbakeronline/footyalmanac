@@ -298,37 +298,37 @@
   "verdict": "clear"
  },
  "Seattle Seahawks v Dallas Cowboys|Seattle Seahawks": {
-  "at": "2026-12-07T12:49:17Z",
-  "by": "desk",
-  "call": "doubt",
+  "at": "2026-12-07T20:38:18Z",
+  "call": "avoid",
   "flags": [
-   "standing"
+   "standing",
+   "absence"
   ],
-  "model": "desk",
-  "news": "Seattle are without Lucas, Reed, Anthony Bradford and Jadarian Price, the last two for the season; Quenton Nelson returns. Dallas miss Ferguson, Turpin, Mingo, Bass and Overton.",
-  "numbers": "Seattle 6-5, third in the NFC West and ninth in the NFC, 4-2 at home, two straight defeats. Dallas 5-7, third in the NFC East, 3-2 on the road, three losses in five.",
-  "reads": 2,
-  "reason": "Seattle sit ninth in the conference after losing to Chicago and San Francisco, with Abraham Lucas and Jarran Reed out again; Dallas are without Jake Ferguson.",
+  "model": "claude-haiku-5-5",
+  "news": "Lucas, Reed, Bradford and Price are out for Seattle and Quenton Nelson returns at left guard; Dallas miss Ferguson, Mingo, Overton, Bass and Turpin.",
+  "numbers": "Seattle are 6-5 and ninth in the conference, per the earlier check; Dallas are 5-7. Goals for and against and last-six form were not found.",
+  "reads": 3,
+  "reason": "Seattle are without Abraham Lucas, Jarran Reed, Anthony Bradford and Jadarian Price, two for the season, and sit ninth in the conference.",
   "rule": 2,
   "sources": [
    {
-    "title": "Week 13 injury report: Seahawks vs Cowboys (Seahawks.com)",
+    "title": "Final Cowboys vs Seahawks Injury Reports: Updates on Ferguson, Turpin, Mingo, Price & More",
+    "url": "https://www.sportsbettingdime.com/news/nfl/final-cowboys-vs-seahawks-injury-reports-updates-on-ferguson-turpin-mingo-price-more/"
+   },
+   {
+    "title": "Cowboys vs. Seahawks (Dec 7, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks"
+   },
+   {
+    "title": "Week 13 Injury Report: Seahawks vs. Cowboys",
     "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
    },
    {
-    "title": "Do the Seattle Seahawks play today? What's at stake vs Dallas (Yardbarker)",
-    "url": "https://www.yardbarker.com/nfl/articles/do_the_seattle_seahawks_play_today_week_13_status_and_whats_at_stake_vs_dallas_cowboys/s1_17615_44671708"
-   },
-   {
-    "title": "Cowboys vs Seahawks MNF preview (Bettors Insider)",
-    "url": "https://bettorsinsider.com/sports-betting/2026/12/06/cowboys-vs-seahawks-mnf-preview-odds-prediction-best-bet/"
-   },
-   {
-    "title": "Seahawks vs Cowboys Week 13 preview (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/nfl/articles/seahawks-vs-cowboys-week-13-165137952.html"
+    "title": "NFL Week 13 inactives: See who's in and out",
+    "url": "https://www.thescore.com/nfl/news/3675421/nfl-week-13-inactives-see-whos-in-and-out"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  },
  "Seton Hall Pirates v NJIT Highlanders|Seton Hall Pirates": {
   "at": "2026-12-07T12:49:17Z",
