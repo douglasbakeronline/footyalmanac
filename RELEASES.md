@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-ncaab-list-gap: College basketball Daily List gap read, no change (tag pending)
+
+**What changed:** a note only. The 28-day shortfall (191 of 213 v 196.2, z -1.3) is noise; since 9 Nov the list's college basketball picks landed 390 of 426 (91.5%) v 391.2 expected.
+**Evidence:** `claude/ncaab-list-gap-2026-12-07.md`: by band, side and week, none under quote by more than 0.9 SE except a single away pick.
+**Files:** `claude/ncaab-list-gap-2026-12-07.md`, `RELEASES.md`.
+**Not changed:** any pick, probability, bar or list membership.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-07-price-band-reread: the Card's 1.30-1.60 band re-read, no change (tag pending)
 
 **For a reader:** nothing changes on the page.
