@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-pinnwire-misses: the build log says why Pinnacle prices nothing (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** Pinnacle (PinnWire) has matched 0 of 68 to 95 legs on every build since 6 Dec 19:30 UTC, while its events fell from about 2,000 to 1,000; the log named only Card-reachable misses, so the college basketball legs that make up most of what it is asked went unexplained. `groupings.price_pinnwire` now counts every unpriced leg by sport and reason (`missBy`), Pinnacle's events by sport (`eventSports`) and the key names of an event listed with no money line (`noPriceShape`), printed as "pinnwire misses:" in the build log and kept in `groupings.json` `sources.pinnwire`.
+
+**Evidence:** the "prices:" line on the deploy logs, 4 to 7 Dec (7, 20, 3, 2, 2, then 0 matched on 12 builds). College list picks with no price are kept off the Daily List: 116 of 364 since 20 Nov on the results ledger.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py` (3 tests), `claude/pinnwire-misses-by-sport-2026-12-07.md` (new), `CLAUDE.md` (the note's row), `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), how a leg is matched or priced, any record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-integrity-sports: the nightly integrity check reads the US sports and rugby cross-check again (tag pending)
 
 **For a reader:** nothing changes on the page.

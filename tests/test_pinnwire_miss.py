@@ -106,3 +106,44 @@ class OddsApiRenames(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PinnWireWhy(unittest.TestCase):
+    """7 Dec 2026: every leg Pinnacle leaves unpriced counted by sport and
+    reason, its events by sport, and the shape of an event listed with no
+    money line (groupings.pinnwire_why_line)."""
+
+    def ncaab(self, home, away, when="2026-12-08T00:00:00Z"):
+        return dict(leg(home, away, when=when, p=0.70), sport="ncaab", comp="NCAA")
+
+    def test_every_sport_counted_not_only_card_legs(self):
+        a = self.ncaab("Iowa Hawkeyes", "Indiana Hoosiers")
+        b = self.ncaab("Duke Blue Devils", "Army Black Knights")
+        c = leg("Bath", "Bristol", p=0.80)
+        evs = [dict(ev("Iowa", "Indiana", starts="2026-12-08T00:00:00Z", ml={}), sport_name="Basketball"),
+               dict(ev("Castres", "Lyon"), sport_name="Rugby Union")]
+        r = run([a, b, c], evs)
+        self.assertEqual(r["missBy"], {"ncaab": {"noPrice": 1, "noGame": 1}, "rugby": {"noGame": 1}})
+        self.assertEqual(r["eventSports"], {"Basketball": 1, "Rugby Union": 1})
+        self.assertEqual(r["noPriceShape"]["money_line"], [])
+        line = G.pinnwire_why_line(r)
+        self.assertTrue(line.startswith("  pinnwire misses: ncaab "))
+        self.assertIn("no money line 1", line)
+        self.assertIn("rugby not listed 1", line)
+        self.assertIn("events by sport: Basketball 1, Rugby Union 1", line)
+        self.assertIn('"num_0":["money_line"]', line)
+
+    def test_changed_shape_named(self):
+        a = self.ncaab("Iowa Hawkeyes", "Indiana Hoosiers")
+        r = run([a], [{"home": "Iowa", "away": "Indiana", "starts": "2026-12-08T00:00:00Z",
+                       "periods": {"0": {"moneyline": {"home": 1.4}}}}])
+        self.assertEqual(r["noPriceShape"], {"event": ["away", "home", "periods", "starts"],
+                                             "periods": ["0"], "num_0": [], "money_line": "NoneType"})
+        self.assertIn("no sport field", G.pinnwire_why_line(r))
+
+    def test_nothing_missed_no_line(self):
+        l = leg("Gloucester Rugby", "Newcastle Falcons")
+        r = run([l], [ev("Gloucester", "Newcastle Red Bulls")])
+        self.assertNotIn("missBy", r)
+        self.assertIsNone(G.pinnwire_why_line(r))
+        self.assertIsNone(G.pinnwire_why_line("no key"))
