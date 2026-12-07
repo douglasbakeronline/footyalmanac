@@ -38,6 +38,20 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Files:** `claude/calibration-rerun-2026-12-07.md`, `RELEASES.md`.
 **Not changed:** `calibration.json`, `sports.json`, any code.
 
+## 2026-12-07-context-desk-on: the context desk is switched on (notes only, tag pending)
+
+**For a reader:** nothing changes on the page from this entry. Since the 07:05 UTC build on 7 Dec the picks the desk reads carry its call.
+
+**What changed:** the notes said the desk's scheduled task was awaiting Douglas's go-ahead. He gave it on 6 Dec ("Schedule it") and the task was created that night for 06:40, 12:40 and 20:40 London. `CLAUDE.md`, `claude/context-desk-2026-12-06.md` and `claude/context-desk-prompt.md` now say so, with the first run.
+
+**Evidence:** the `context-desk` branch's commit of 7 Dec 06:47 UTC (one pick owed, CSKA Sofia II, a banker with four sources); the 07:05 UTC build's log, "1 from the desk"; `groupings-archive/context-2026-12-07.json`, where that verdict carries `by: "desk"`. The same file shows the committed calls working on the Card's reads: a banker, a doubt and an avoid. No list read has run on the API since the room for thinking went in (none was owed), so that fix is still unseen live.
+
+**Files:** `CLAUDE.md`, `claude/context-desk-2026-12-06.md`, `claude/context-desk-prompt.md`, `RELEASES.md`.
+
+**Not changed:** any code.
+
+**Roll back:** `git revert` the merge; pause or delete the task in the Claude app to stop the desk.
+
 ## 2026-12-06-context-thinking-room: the context check's replies have room for the model's thinking (tag pending)
 
 **For a reader:** more picks get their Banker, Doubt or Avoid call. Nothing else changes on the page.

@@ -1,9 +1,9 @@
 # The context desk's scheduled-task prompt (6 Dec 2026)
 
 The prompt for the claude.ai scheduled task "Almanac context desk"
-(`claude/context-desk-2026-12-06.md`). Proposed times: 06:40, 12:40 and 20:40
-London (`CRON_TZ=Europe/London 40 6,12,20 * * *`), completion pushes off. Kept
-here so the task can be created, or recreated, word for word.
+(`claude/context-desk-2026-12-06.md`), created 6 Dec 2026: 06:40, 12:40 and
+20:40 London (`CRON_TZ=Europe/London 40 6,12,20 * * *`), completion pushes
+off. Kept here so the task can be recreated word for word.
 
 ---
 
