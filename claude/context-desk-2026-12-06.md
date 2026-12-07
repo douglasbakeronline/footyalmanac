@@ -69,11 +69,18 @@ build's day, the day after and the day before.
 
 ## The scheduled task
 
-**Not switched on when this note was written.** The session that built the
-desk was not allowed to create a scheduled task without Douglas's go-ahead in
-the conversation, so it is his to approve. Its prompt is kept word for word
-in `claude/context-desk-prompt.md`. Until it runs, the desk's branch holds
-only the three reads made by hand and the API's reads are all there is.
+**Switched on 6 Dec 2026 at 22:44 UTC**, on Douglas's "Schedule it" (the
+session that built the desk was not allowed to create a scheduled task
+without his word in the conversation). Its prompt is kept word for word in
+`claude/context-desk-prompt.md`. Completion pushes are off: three a day would
+be noise.
+
+**The first run, 7 Dec 06:40.** One pick was owed (a Monday: 59 football
+fixtures, three list picks in all, two of them NBA games already played):
+CSKA Sofia II, read as a banker with four sources and pushed at 06:47. The
+07:05 UTC build's context line counted it ("1 from the desk") and the stored
+verdict carries `by: "desk"`. Nothing was refused and nothing touched `main`.
+A busy day's run, 40 picks, is still to be seen: watch the plan's usage then.
 
 "Almanac context desk", a claude.ai scheduled task, 06:40, 12:40 and 20:40
 London: before the 07:40, 17:00 and 22:15 UTC builds that put the reads on
