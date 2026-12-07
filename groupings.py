@@ -1628,7 +1628,7 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
     # 68 to 95 legs on every build from 6 Dec 19:30 UTC while its events fell
     # from about 2,000 to 1,000, and the Card-only line said nothing about
     # the college basketball legs that make up most of what it is asked.
-    miss_by, shape = defaultdict(Counter), None
+    miss_by, shape, not_listed = defaultdict(Counter), None, []
     for l in want:
         names = l.get("players") or [l.get("home"), l.get("away")]
         if not all(names): continue
@@ -1656,6 +1656,7 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
             matched += 1; break
         if not l.get("odds"):
             miss_by[l.get("sport") or "?"][why] += 1
+            if why == "noGame": not_listed.append((l, names, t))
             if card_reach_other(l): miss.append(_pw_miss(l, events, t, why))
     report["pinnwire"] = {"calls": calls, "events": len(events), "legs": len(want), "matched": matched}
     if miss_by:
@@ -1663,6 +1664,8 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
         report["pinnwire"]["eventSports"] = _pw_event_sports(events)
     if shape is not None:
         report["pinnwire"]["noPriceShape"] = shape
+    if not_listed:
+        report["pinnwire"]["noGameAt"] = _pw_same_time(not_listed, events)
     if miss:
         miss.sort(key=lambda m: (m["when"] or "9", -m["pModel"]))
         report["pinnwire"].update(noGame=miss[:NOFIXTURE_KEEP], noGameN=len(miss))
@@ -1726,6 +1729,37 @@ def _pw_shape(ev):
             "money_line": sorted(ml)[:8] if isinstance(ml, dict) else type(ml).__name__}
 
 
+PW_SAME_MIN = 15      # an event this close to a leg's start counts as "at the same time"
+PW_SAME_SAMPLE = 4    # not-listed legs named with their same-time events
+
+
+def _pw_same_time(not_listed, events):
+    """The legs Pinnacle does not list by name, read against the events that
+    start at the same time whatever their names (7 Dec 2026, evening): the
+    17:08 UTC build left 80 college basketball legs "not listed" with 139
+    basketball events on the feed. `leagues` counts the same-time events'
+    league names over every such leg, `after` the legs starting past the
+    feed's last event, `sample` the soonest few with up to three events each.
+    A college league among `leagues` means a spelling; nothing there and the
+    games are not on the feed."""
+    starts = []
+    for ev in events:
+        st = parse(ev.get("starts") or ev.get("start_ts"))
+        if st: starts.append((st, ev))
+    last = max((st for st, _ in starts), default=None)
+    leagues, after, sample = Counter(), 0, []
+    for l, names, t in sorted(not_listed, key=lambda x: x[0].get("when") or "9"):
+        if not t: continue
+        if last and t > last: after += 1; continue
+        same = [ev for st, ev in starts if abs((st - t).total_seconds()) <= PW_SAME_MIN * 60]
+        for ev in same: leagues[str(ev.get("league_name") or "?")] += 1
+        if len(sample) < PW_SAME_SAMPLE:
+            sample.append({"sport": l.get("sport"), "event": " v ".join(names), "when": t.strftime("%d %H:%M"),
+                           "same": [f"{ev.get('home', '')} v {ev.get('away', '')} [{ev.get('league_name') or '?'}]" for ev in same[:3]]})
+    return {"leagues": dict(leagues.most_common(6)), "after": after,
+            "lastStart": last.strftime("%Y-%m-%dT%H:%M") if last else None, "sample": sample}
+
+
 PW_SPORT_KEYS = ("sport_name", "sport", "sport_id")
 
 
@@ -1750,6 +1784,14 @@ def pinnwire_why_line(r):
         for sp, ws in r["missBy"].items())
     es = r.get("eventSports")
     line += " | events by sport: " + (", ".join(f"{k} {v}" for k, v in es.items()) if es else "no sport field")
+    at = r.get("noGameAt")
+    if at:
+        lg = at.get("leagues") or {}
+        line += " | not listed, same start: " + (", ".join(f"{k} {v}" for k, v in lg.items()) if lg else "nothing")
+        if at.get("after"):
+            line += f"; {at['after']} after the feed's last start {at.get('lastStart')}"
+        for m in at.get("sample") or []:
+            line += f"; {m['event']} {m['when']} = " + (" / ".join(m["same"]) if m["same"] else "nothing")
     if r.get("noPriceShape"):
         line += f" | no money line, feed shape: {json.dumps(r['noPriceShape'], separators=(',', ':'))}"
     return line[:2500]

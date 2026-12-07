@@ -147,3 +147,43 @@ class PinnWireWhy(unittest.TestCase):
         self.assertNotIn("missBy", r)
         self.assertIsNone(G.pinnwire_why_line(r))
         self.assertIsNone(G.pinnwire_why_line("no key"))
+
+
+class PinnWireSameTime(unittest.TestCase):
+    """7 Dec 2026 (evening): a leg Pinnacle does not list by name is read
+    against the events starting at the same time, whatever their names
+    (`noGameAt`): the 17:08 UTC build left 80 college basketball legs "not
+    listed" with 139 basketball events on the feed, so the line says whether
+    those games are there under other names, past the feed's last start, or
+    absent."""
+
+    def ncaab(self, home, away, when):
+        return dict(leg(home, away, when=when, p=0.70), sport="ncaab", comp="NCAA")
+
+    def test_same_time_events_and_leagues_named(self):
+        a = self.ncaab("Iowa Hawkeyes", "Indiana Hoosiers", "2026-12-08T00:00:00Z")
+        evs = [dict(ev("Iowa St", "Indiana U", starts="2026-12-08T00:05:00Z"), league_name="NCAA"),
+               dict(ev("Ajax", "PSV", starts="2026-12-08T00:00:00Z"), league_name="Eredivisie"),
+               dict(ev("Kent", "Akron", starts="2026-12-08T03:00:00Z"), league_name="NCAA")]
+        r = run([a], evs)
+        at = r["noGameAt"]
+        self.assertEqual(at["leagues"], {"NCAA": 1, "Eredivisie": 1})
+        self.assertEqual(at["after"], 0)
+        self.assertEqual(at["lastStart"], "2026-12-08T03:00")
+        self.assertEqual(at["sample"][0]["event"], "Iowa Hawkeyes v Indiana Hoosiers")
+        self.assertIn("Iowa St v Indiana U [NCAA]", at["sample"][0]["same"])
+        line = G.pinnwire_why_line(r)
+        self.assertIn("not listed, same start: NCAA 1, Eredivisie 1", line)
+        self.assertIn("Iowa Hawkeyes v Indiana Hoosiers 08 00:00 = Iowa St v Indiana U [NCAA]", line)
+
+    def test_legs_past_the_feeds_last_start_counted(self):
+        a = self.ncaab("Iowa Hawkeyes", "Indiana Hoosiers", "2026-12-10T00:00:00Z")
+        r = run([a], [dict(ev("Kent", "Akron", starts="2026-12-08T03:00:00Z"), league_name="NCAA")])
+        at = r["noGameAt"]
+        self.assertEqual((at["after"], at["leagues"]), (1, {}))
+        self.assertIn("1 after the feed's last start 2026-12-08T03:00", G.pinnwire_why_line(r))
+
+    def test_no_not_listed_no_field(self):
+        l = leg("Bath", "Bristol", p=0.80)
+        r = run([l], [ev("Bath", "Bristol", ml={})])
+        self.assertNotIn("noGameAt", r)

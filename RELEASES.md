@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-pinnwire-same-time: Pinnacle's not-listed legs read against the events at the same start (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** the first "pinnwire misses:" line (7 Dec 17:08 UTC) said the feed's shape is unchanged and 80 of 90 legs, all college basketball, are "not listed" by name while the feed holds 139 basketball events. `groupings.price_pinnwire` now reads each not-listed leg against the events starting within 15 minutes of it whatever their names (`_pw_same_time`, `noGameAt`): their league names, the legs past the feed's last start, and the soonest four with the events beside them, printed on the same line. The next build says whether it is a spelling, a horizon, or games Pinnacle no longer lists.
+
+**Evidence:** `claude/pinnwire-same-time-2026-12-07.md`.
+
+**Tests:** `tests/test_pinnwire_miss.py` `PinnWireSameTime` (3). Full suite green, `nametest.py` clear.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py`, `claude/pinnwire-same-time-2026-12-07.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, how a leg is matched or priced, any record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-card-nba-legs: Card NBA legs read, no change (tag pending)
 
 **What changed:** a note only. 42 of 61 NBA Card legs v 44.6 expected (z -0.76), under the tripwire.
