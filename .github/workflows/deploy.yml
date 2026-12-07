@@ -167,27 +167,27 @@ jobs:
       # blocks the request the way it briefly did testing this by hand,
       # must NOT overwrite a working file with an empty one. Whatever was
       # last committed is already sitting in the checkout when this runs,
-      # so that's the fallback — compare match counts, keep the higher one.
+      # so that's the fallback when this build priced nothing and the feed
+      # did not answer cleanly. A clean answer with nothing ahead (the tours'
+      # December off-season) publishes the empty board (7 Dec 2026).
       - name: Build this week's tennis
         run: |
           cp tennis-data.js /tmp/tennis-data.js.prev 2>/dev/null || true
           python3 build_tennis.py --days 7 || true
           python3 - <<'PY'
-          import json, os
+          import os
+          import build_tennis as T
 
-          def count(path):
-              try:
-                  text = open(path).read()
-                  i = text.index("{")
-                  return json.loads(text[i:-1]).get("count", 0)
-              except Exception:
-                  return 0
-
-          new_n = count("tennis-data.js")
-          old_n = count("/tmp/tennis-data.js.prev")
-          if new_n == 0 and old_n > 0:
+          # 7 Dec 2026: an empty board is kept out only when the feed failed;
+          # a clean answer with nothing ahead (the December off-season) is
+          # published as empty (build_tennis.keep_previous).
+          new, old = T.read_board("tennis-data.js"), T.read_board("/tmp/tennis-data.js.prev")
+          new_n, old_n = (new or {}).get("count", 0), (old or {}).get("count", 0)
+          if T.keep_previous(new, old):
               print(f"today's tennis fetch returned 0 matches — keeping yesterday's {old_n} instead")
               os.replace("/tmp/tennis-data.js.prev", "tennis-data.js")
+          elif not new_n and (new or {}).get("fetchOk"):
+              print("today's tennis feed answered with no matches ahead (a quiet week): publishing the empty board")
           else:
               print(f"today's tennis fetch: {new_n} matches")
           PY

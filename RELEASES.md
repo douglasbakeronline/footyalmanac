@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-tennis-quiet-week: an empty tennis week is published as empty, not as last week's board (tag pending)
+
+**For a reader:** in the tours' December off-season the Tennis tab says there are no upcoming matches, rather than holding a board from the day before.
+
+**What changed:** deploy.yml kept the last tennis board whenever a build priced no match, a guard written for days ESPN blocks the request. On 7 Dec ESPN answered every day cleanly with nothing left to start (ATP 0 matches, WTA 0 still to play), so the 6 Dec board (one match, played) was kept and every build warned "coverage gap: tennis: board last rebuilt 06 Dec 16:06 UTC". `build_tennis.py` now writes `fetchOk` (every tour's window fetched with no error) and `keep_previous` keeps the last board only when this build priced nothing and the feed did not answer cleanly; deploy.yml calls it and names a quiet week in the log.
+
+**Evidence:** the 07:53 UTC deploy log of 7 Dec (lines above). `tests/test_tennis_quiet_week.py` (10 tests: a failed feed keeps the board, a clean empty answer publishes, an old file without `fetchOk` keeps, priced matches always publish, the file reader, the workflow wiring). Tennis tab rendered empty at 1280 and 400 wide, no console errors. Full suite 1,944 tests; nametest clear.
+
+**Files:** `build_tennis.py`, `.github/workflows/deploy.yml`, `tests/test_tennis_quiet_week.py` (new), `claude/tennis-quiet-week-2026-12-07.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), any tennis rating or price, the guard's behaviour when the feed fails.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-brought-forward-confirmed: a game brought forward by weeks in Ligue 1, the Eredivisie, the Bundesliga and the other confirm leagues reaches the board (tag pending)
 
 **For a reader:** FC Twente v Sparta Rotterdam (Eredivisie, 13 Dec) shows on its day, with its rating and price, once ESPN agrees with API-Football on the kick-off.
