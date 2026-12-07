@@ -743,6 +743,7 @@ def main():
 
     log = []
     matches = []
+    feed_ok = True      # every tour's window answered without an error
     for tour in ("atp", "wta"):
         pool = ratings[tour]["ratings"]
         k_base = ratings[tour]["constants"]["kBase"]
@@ -775,6 +776,7 @@ def main():
         catchup_rows, window_ok = fetch_ok(tour, catchup_start, end, log)
         add_results(games, catchup_rows)
         ok = ok and window_ok
+        feed_ok = feed_ok and window_ok
         if boundary:
             save_history(tour, games, (start - timedelta(days=1)) if ok else walked)
         else:
@@ -873,12 +875,35 @@ def main():
     payload = {"generated": generated,
                "list": {"min": {t: LIST_MIN[t] for t, on in LIST_ON.items() if on} or None, "off": not any(LIST_ON.values()), "backtest": LIST_BACKTEST},
                "from": start.isoformat(), "to": end.isoformat(),
-               "count": len(matches), "matches": matches}
+               "count": len(matches), "fetchOk": feed_ok, "matches": matches}
     archive(matches, generated)
     blob = json.dumps(payload, separators=(",", ":"))
     with open(args.out, "w") as f:
         f.write("window.__TENNIS_DATA__=" + blob + ";")
     print(f"wrote {args.out}: {len(matches)} priced matches", file=sys.stderr)
+
+
+def read_board(path):
+    """A tennis-data.js file as its payload, or None."""
+    try:
+        text = open(path).read()
+        return json.loads(text[text.index("{"):text.rstrip().rstrip(";").rindex("}") + 1])
+    except Exception:
+        return None
+
+
+def keep_previous(new, old):
+    """Whether the deploy should publish the last board in place of this
+    build's (7 Dec 2026). Only when this build priced nothing, the last board
+    had matches, and the feed did not answer cleanly: a fetch that failed must
+    not empty a working board. A feed that answered every day without an
+    error and found nothing ahead is a quiet week (the tours' December
+    off-season), published as empty; before this the last board was kept and
+    daylist warned "tennis: board last rebuilt" on every build of the
+    off-season. A file from before `fetchOk` existed counts as not clean."""
+    new_n = (new or {}).get("count", 0) or 0
+    old_n = (old or {}).get("count", 0) or 0
+    return not new_n and old_n > 0 and not (new or {}).get("fetchOk")
 
 
 if __name__ == "__main__":
