@@ -71,8 +71,9 @@ extra legs a wider lead admits still win more units than they lose here.
 
 ## What would change this
 
-The row turns **due** on the gate above. Watch `m7near10` in particular: it
-keeps most of live's days.
+The row turns **due** on the gate above. On the evidence at registration
+neither is close: behind on both football-data seasons, and on the pool
+behind at the last pre-start price. Expect both to stay waiting.
 
 ## Files
 
