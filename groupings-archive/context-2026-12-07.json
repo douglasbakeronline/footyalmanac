@@ -152,27 +152,18 @@
   "verdict": "caution"
  },
  "Loyola Marymount Lions v Florida Gulf Coast Eagles|Loyola Marymount Lions": {
-  "at": "2026-12-07T17:00:10Z",
-  "call": "avoid",
+  "at": "2026-12-07T17:07:38Z",
+  "call": "doubt",
   "flags": [
-   "travel",
-   "absence"
+   "travel"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Jevon Porter (F) is out with a lower-leg injury, and FGCU's George Washington III is questionable with a shin problem.",
-  "numbers": "LMU is 5-5 overall and 7th in the WCC at 5-4; FGCU is 4-6. Last six results and points or goals for and against were not confirmed for either side.",
+  "news": "Nothing significant: no current injuries are reported for Loyola Marymount, and no suspensions or line-up news was found.",
+  "numbers": "Loyola Marymount is 5-5 overall, coming off losses to UC San Diego (84-77) and Hawaii (61-56) after a four-game win streak. FGCU is 4-6, having lost to Pepperdine on Saturday. Goals for and against and the standings positions were not found in current sources.",
   "reads": 2,
-  "reason": "Jevon Porter is listed out with a lower-leg injury, and LMU plays its second game in three days after a Friday loss.",
+  "reason": "Loyola Marymount lost at home to Hawaii on Friday, their second straight defeat, and play again on two days' rest with a level record.",
   "rule": 2,
   "sources": [
-   {
-    "title": "Florida Gulf Coast Eagles at Loyola Marymount Lions AI Computer Pick & NCAA Basketball Prediction 12/7/26",
-    "url": "https://www.capperspicks.com/free-picks/ai/florida-gulf-coast-eagles-vs-loyola-marymount-lions-pick-ncaa-basketball-prediction-preview-odds-12-7-2026/"
-   },
-   {
-    "title": "Loyola Marymount Lions Injuries 2026-2027 - Updated NCAAB Injury Report",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/loyola-marymount-lions/injuries"
-   },
    {
     "title": "FGCU wraps up cross-country road trip at Loyola Marymount on Monday - FGCU Athletics",
     "url": "https://fgcuathletics.com/news/2026/12/6/mens-basketball-fgcu-wraps-up-cross-country-road-trip-at-loyola-marymount-on-monday"
@@ -180,9 +171,17 @@
    {
     "title": "Loyola Marymount take on FGCU in non-conference action - Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/loyola-marymount-fgcu-non-conference-092426459.html"
+   },
+   {
+    "title": "Lions Set for First-Ever Matchup Against FGCU with Afternoon Start - Loyola Marymount University Athletics",
+    "url": "https://lmulions.com/news/2026/12/7/mens-basketball-lions-set-for-first-ever-matchup-against-fgcu-with-afternoon-start.aspx"
+   },
+   {
+    "title": "Loyola Marymount Lions Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/loyola-marymount-lions/injuries"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "McNeese Cowboys v Incarnate Word Cardinals|McNeese Cowboys": {
   "at": "2026-12-07T12:48:57Z",
