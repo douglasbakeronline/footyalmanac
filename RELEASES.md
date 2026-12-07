@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-value-singles: Tony Bloom's value-singles rule tested on the site's own record and rejected (tool and note, tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** Douglas asked how Tony Bloom's syndicate bets (its own price for every game, a single wherever that price and the market's disagree, no accumulators) and said "Yes" to testing that rule on the record. `tools/value_singles.py` backs any outcome, home, draw or away, where the model's chance times the best price on file is 1.05 or more, as level-stake singles on every graded football fixture with a bookmaker line, and reads the other sports' picks from the results ledger and the handicap stand-ins (draw no bet, double chance) from `markets-record.json`.
+
+**Evidence:** 6,453 priced, graded fixtures, 11 Sep to 7 Dec. The bookmakers are the better forecaster on them (log loss 0.9756 v the model's 1.0005). The rule: 5,409 bets, 1,349 won v 1,796 the model expected, -12.1% a bet at the best price and -15.9% at the average, p(loss) 1.00; worse the bigger the value (20%+: -17.6%); draws -13.0%, aways -16.7%, outcomes that are not the bookmakers' favourite -14.2% on 4,501. College basketball value picks 404 bets -15.2%. Draw no bet -3.9% (1,417 bets), double chance -2.6% (1,163). The one band not behind is the model's 60%+ pick no more than 5 points above the bookmakers (226 bets, +3.0%, p(loss) 0.21: the Edge flag's zone, unproven here). `tests/test_value_singles.py` (9 tests: one row a fixture from its latest pre-kick-off copy, unpriced, ungraded and late rows out, which outcomes are backed and at which price, the favourite and price cuts, the mirror, the tally, the ledger read). Full suite and `nametest.py` clear.
+
+**Files:** `tools/value_singles.py` (new), `tests/test_value_singles.py` (new), `claude/value-singles-2026-12-07.md` (new), `CLAUDE.md` (the note's row, the tool, a line under Tested and rejected), `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), any model number, the page, any record. No bookmaker input to any model.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-tennis-quiet-week: an empty tennis week is published as empty, not as last week's board (tag pending)
 
 **For a reader:** in the tours' December off-season the Tennis tab says there are no upcoming matches, rather than holding a board from the day before.
