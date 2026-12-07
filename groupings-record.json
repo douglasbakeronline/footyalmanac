@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-06T23:09:12Z",
+ "graded": "2026-12-07T01:08:26Z",
  "overall": {
   "groups": 185,
   "settled": 182,
@@ -7,8 +7,8 @@
   "z": -1.6,
   "lost": 127,
   "pending": 3,
-  "legs": 684,
-  "legsWon": 498,
+  "legs": 685,
+  "legsWon": 499,
   "returned": 152.17,
   "staked": 182,
   "returnedBest": 158.28,
@@ -27,12 +27,12 @@
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 67,
-   "landed": 45,
-   "expected": 46.41,
-   "rate": 0.6716,
-   "quoted": 0.6926,
-   "z": -0.38,
+   "legs": 68,
+   "landed": 46,
+   "expected": 47.16,
+   "rate": 0.6765,
+   "quoted": 0.6935,
+   "z": -0.31,
    "tripwire": false
   },
   "nba": {
@@ -81,8 +81,8 @@
   "z": -2.34,
   "lost": 14,
   "pending": 1,
-  "legs": 48,
-  "legsWon": 28,
+  "legs": 49,
+  "legsWon": 29,
   "returned": 5.03,
   "staked": 16,
   "returnedBest": 5.21,
@@ -102,12 +102,12 @@
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 27,
-   "landed": 17,
-   "expected": 19.38,
-   "rate": 0.6296,
-   "quoted": 0.7178,
-   "z": -1.02,
+   "legs": 28,
+   "landed": 18,
+   "expected": 20.13,
+   "rate": 0.6429,
+   "quoted": 0.719,
+   "z": -0.9,
    "tripwire": false
   },
   "nba": {
@@ -227,10 +227,10 @@
    "ret": -0.0533
   },
   "notAtBook": {
-   "n": 327,
-   "won": 305,
-   "rate": 0.9327,
-   "quoted": 0.9161
+   "n": 330,
+   "won": 307,
+   "rate": 0.9303,
+   "quoted": 0.9163
   },
   "unchecked": {
    "n": 56,
@@ -293,10 +293,10 @@
      "ret": -0.0608
     },
     "notAtBook": {
-     "n": 312,
-     "won": 290,
-     "rate": 0.9295,
-     "quoted": 0.9188
+     "n": 315,
+     "won": 292,
+     "rate": 0.927,
+     "quoted": 0.919
     },
     "unchecked": {
      "n": 13,
@@ -359,24 +359,6 @@
    }
   },
   "picks": {
-   "football|finland|san marino|2026-11-15": 1.03,
-   "football|inter moengotapoe|flora|2026-11-15": 0,
-   "football|new zealand|india|2026-11-15": 1.17,
-   "football|diósgyőr ii|nyiregyhaza ii|2026-11-15": 0,
-   "football|tatabánya|gyori eto ii|2026-11-15": 0,
-   "nfl|tennessee titans|jacksonville jaguars|2026-11-15": 1.15,
-   "nba|minnesota timberwolves|chicago bulls|2026-11-15": 1.1,
-   "nba|utah jazz|san antonio spurs|2026-11-15": 1.07,
-   "ncaab|unc wilmington seahawks|louisiana ragin' cajuns|2026-11-15": -1,
-   "ncaab|villanova wildcats|rider broncs|2026-11-15": 0,
-   "ncaab|siena saints|brown bears|2026-11-15": 0,
-   "ncaab|duquesne dukes|binghamton bearcats|2026-11-15": -1,
-   "ncaab|grand canyon lopes|ul monroe warhawks|2026-11-15": 0,
-   "ncaab|seattle u redhawks|idaho state bengals|2026-11-15": 0,
-   "ncaab|iowa state cyclones|niagara purple eagles|2026-11-15": 0,
-   "ncaab|boston college eagles|new hampshire wildcats|2026-11-15": 1.01,
-   "ncaab|michigan wolverines|william & mary tribe|2026-11-15": 1.0,
-   "ncaab|ut martin skyhawks|ecclesia royals|2026-11-15": -1,
    "ncaab|st. john's red storm|syracuse orange|2026-11-16": 0,
    "ncaab|usc trojans|arkansas-pine bluff golden lions|2026-11-16": 0,
    "ncaab|wisconsin badgers|coastal carolina chanticleers|2026-11-16": 0,
@@ -770,7 +752,7 @@
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": -1,
    "ncaab|fordham rams|fairleigh dickinson knights|2026-12-08": -1,
    "ncaab|mcneese cowboys|incarnate word cardinals|2026-12-08": -1,
-   "ncaab|ole miss rebels|william & mary tribe|2026-12-08": -1,
+   "ncaab|ole miss rebels|william & mary tribe|2026-12-08": 1.01,
    "ncaab|oklahoma sooners|alabama state hornets|2026-12-08": -1,
    "ncaab|umbc retrievers|bucknell bison|2026-12-08": -1,
    "ncaab|st. john's red storm|wagner seahawks|2026-12-08": -1,
@@ -796,26 +778,41 @@
    "ncaab|arizona state sun devils|mercer bears|2026-12-09": -1,
    "ncaab|san josé state spartans|long beach state beach|2026-12-09": -1,
    "ncaab|temple owls|cheyney (pa) wolves|2026-12-09": -1,
-   "ncaab|georgetown hoyas|rider broncs|2026-12-09": -1
+   "ncaab|georgetown hoyas|rider broncs|2026-12-09": -1,
+   "ncaab|new haven chargers|njit highlanders|2026-12-10": -1,
+   "ncaab|south florida bulls|jacksonville dolphins|2026-12-10": -1,
+   "ncaab|george washington revolutionaries|american university eagles|2026-12-10": -1,
+   "ncaab|xavier musketeers|purdue fort wayne mastodons|2026-12-10": -1,
+   "ncaab|louisiana tech bulldogs|arkansas baptist buffaloes|2026-12-10": -1,
+   "ncaab|davidson wildcats|campbell fighting camels|2026-12-10": -1,
+   "ncaab|marquette golden eagles|new hampshire wildcats|2026-12-10": -1,
+   "ncaab|murray state racers|arkansas-pine bluff golden lions|2026-12-10": -1,
+   "ncaab|baylor bears|queens university royals|2026-12-10": -1,
+   "ncaab|gonzaga bulldogs|incarnate word cardinals|2026-12-10": -1,
+   "ncaab|boston college eagles|northeastern huskies|2026-12-10": -1,
+   "ncaab|sacramento state hornets|bethesda flames|2026-12-10": -1,
+   "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": -1,
+   "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": -1
   }
  },
  "cardContext": {
   "clear": {
-   "legs": 13,
-   "landed": 8,
-   "rate": 0.6154,
-   "model": 0.7269,
-   "fair": 0.6758,
-   "zModel": -0.92
+   "legs": 14,
+   "landed": 9,
+   "rate": 0.6429,
+   "model": 0.7247,
+   "fair": 0.675,
+   "zModel": -0.7
   },
   "caution": {
-   "legs": 39,
-   "landed": 23,
-   "rate": 0.5897,
+   "legs": 41,
+   "landed": 25,
+   "rate": 0.6098,
    "model": 0.7437,
-   "fair": 0.6715,
-   "zModel": -2.26
-  }
+   "fair": 0.6734,
+   "zModel": -2.01
+  },
+  "rule2": {}
  },
  "byBand": {
   "Card 2x": {
@@ -825,8 +822,8 @@
    "z": -1.96,
    "lost": 40,
    "pending": 1,
-   "legs": 161,
-   "legsWon": 107,
+   "legs": 162,
+   "legsWon": 108,
    "returned": 32.78,
    "staked": 54,
    "returnedBest": 33.35,
@@ -1142,8 +1139,8 @@
   "z": -1.53,
   "lost": 44,
   "pending": 1,
-  "legs": 180,
-  "legsWon": 116,
+  "legs": 181,
+  "legsWon": 117,
   "returned": 43.64,
   "staked": 60,
   "returnedBest": 44.36,
@@ -1520,8 +1517,8 @@
    "z": -2.34,
    "lost": 14,
    "pending": 1,
-   "legs": 48,
-   "legsWon": 28,
+   "legs": 49,
+   "legsWon": 29,
    "returned": 5.03,
    "staked": 16,
    "returnedBest": 5.21,
@@ -1547,8 +1544,8 @@
    "z": -1.44,
    "lost": 32,
    "pending": 1,
-   "legs": 131,
-   "legsWon": 87,
+   "legs": 132,
+   "legsWon": 88,
    "returned": 31.42,
    "staked": 44,
    "returnedBest": 31.92,
@@ -1883,9 +1880,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "FC Midtjylland",
@@ -1901,8 +1898,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7514,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-1",
        "opp": 8.89,
        "rule12Fault": null,
        "r12": false

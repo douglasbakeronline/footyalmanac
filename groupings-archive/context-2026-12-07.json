@@ -1,0 +1,97 @@
+{
+ "Chelmsford City v Hemel Hempstead Town|Chelmsford City": {
+  "at": "2026-12-07T01:06:35Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: no injury or suspension reports found for either side, and Hemel's trip to Dover on 5 December was postponed so they have had a rest.",
+  "numbers": "Chelmsford are 8th with 33 points from 20 games (7W 12D 1L, 33 for, 21 against) and their last six were W D W D D W. Hemel are 20th with 19 goals for and 34 against, and their last result was a 4-4 draw with Walton & Hersham.",
+  "reads": 1,
+  "reason": "Chelmsford are 8th and unbeaten at home, fresh from a 4-1 win over Slough, and host 20th-placed Hemel, who conceded five at Billericay; no flags found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National League South Table - Sky Sports",
+    "url": "https://www.skysports.com/national-league-south-table"
+   },
+   {
+    "title": "Chelmsford City 4-1 Slough Town - Chelmsford City FC",
+    "url": "https://chelmsfordcityfc.com/news/chelmsford-city-4-1-slough-town/"
+   },
+   {
+    "title": "Chelmsford vs Hemel Hempstead Town, 2026-12-07 - Telefootball",
+    "url": "https://www.telefootball.net/US/Chelmsford-Hemel-Hempstead-Town-2026-12-07-685907.html"
+   },
+   {
+    "title": "Dover Athletic vs Hemel Hempstead Town, 2026-12-05 - Telefootball",
+    "url": "https://www.telefootball.net/IN/Dover-Athletic-Hemel-Hempstead-Town-2026-12-05-685327.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Chicago Bulls v Brooklyn Nets|Chicago Bulls": {
+  "at": "2026-12-07T01:06:35Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Bulls are without Norman Powell (hamstring, out for the last six games) and Caleb Wilson (hand); Nets are without Moritz Wagner and Nolan Traore, and Egor Demin is probable.",
+  "numbers": "Bulls are 8-13 and 10th in the East, scoring 115.7 a game, and have won 6 of their last 10 after a 1-9 start. Nets are 6-15 and 13th, allowing 121.2 a game, and won their last game 119-111 at Oklahoma City.",
+  "reads": 1,
+  "reason": "Bulls are only 10th in the East, three places above 13th-placed Brooklyn, and are without Norman Powell and Caleb Wilson, so 1.44 is too short for an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bulls Change Norman Powell's Status Before Nets Game - Athlon",
+    "url": "https://athlonsports.com/nba/chicago-bulls/brooklyn-nets-vs-chicago-bulls-injury-report-december-7-2026"
+   },
+   {
+    "title": "Nets at Bulls Monday, December 7: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-07-bkn-at-chi"
+   },
+   {
+    "title": "Brooklyn Nets visit United Center on Monday - Archynewsy",
+    "url": "https://www.archynewsy.com/brooklyn-nets-visit-united-center-on-monday/"
+   },
+   {
+    "title": "Bulls news: Matas Buzelis defends Caleb Wilson as Chicago finds ways to win without him - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/bulls-news-matas-buzelis-defends-205746739.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Viborg FF v S\u00f8nderjyske Fodbold|Viborg FF": {
+  "at": "2026-12-07T01:06:35Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "manager"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Viborg are missing captain Jeppe Gr\u00f8nning (operated on for a chest injury, and suspended), plus Riahi, Njoh, Freriks and Mitchell. S\u00f8nderjyske are without Ebube Duru and are being run by an interim coaching duo.",
+  "numbers": "Viborg are 3rd with 30 points from 16 games (9W 3D 4L, 26 scored, 15 conceded). Their last six were W 4-2 Lyngby, D 0-0 Randers, W 2-1 OB, W 1-0 Horsens, L 1-2 AGF, L 1-2 Midtjylland. S\u00f8nderjyske are 12th with 10 points from 16 (2W 4D 10L, 21 scored, 36 conceded). Their last six were D 1-1 Br\u00f8ndby, L 1-2 OB, D 2-2 Midtjylland, L 0-2 Copenhagen, L 1-5 Horsens, W 4-0 Silkeborg.",
+  "reads": 1,
+  "reason": "Viborg are without captain Jeppe Gr\u00f8nning, injured after a chest operation and suspended, and S\u00f8nderjyske now have an interim coaching duo, Poulsen and Pearce, in charge.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kan Viborg i form spolere S\u00f8nderjyskes julehum\u00f8r? (Spilxperten)",
+    "url": "https://www.spilxperten.com/fodbold/superliga/kan-viborg-i-form-spolere-soenderjyskes-julehumoer/"
+   },
+   {
+    "title": "Optakt til Viborg FF - S\u00f8nderjyske (Tipsbladet)",
+    "url": "https://www.tipsbladet.dk/nyhed/superliga/viborg-ff-soenderjyske-5"
+   },
+   {
+    "title": "S\u00f8nderjyske (Fotmob)",
+    "url": "https://www.fotmob.com/teams/8487/overview/sonderjyske"
+   },
+   {
+    "title": "Lyngby Boldklub vs Viborg FF (2-4) (Bold.dk)",
+    "url": "https://bold.dk/fodbold/kamp/lyngby-vs-viborg/2026-11-29/16354370/kampinfo"
+   }
+  ],
+  "verdict": "against"
+ }
+}
