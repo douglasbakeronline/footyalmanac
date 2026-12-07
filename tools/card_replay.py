@@ -383,6 +383,15 @@ VARIANTS = {
     # demand is off. Pre-registered before any group replay: the Card's price
     # range capped at 1.60. m7short (1.50) is the existing tighter cap.
     "m7cap160": {"CARD_ODDS": (1.15, 1.60)},
+    # 7 Dec 2026 (claude/card-near-market-2026-12-07.md): a ceiling on the
+    # model's lead over the bookmakers' chance. Picks the model rates well
+    # above the price land at the price's rate (60%+ football picks, 0 to 5
+    # above 75.0% of 192, 5 to 10 above 66.5% v 70.3%, 10 to 15 above 60.0% v
+    # 68.8%; the Bookies mark 54.9% v 73.0% on 495), and the value demand sets
+    # no top. Pre-registered before any group replay: the model 0 to 5 points
+    # above (the Edge flag's line) and 0 to 10 (the Bookies mark's).
+    "m7near5": {"CARD_MODEL_ABOVE_MAX": 0.05},
+    "m7near10": {"CARD_MODEL_ABOVE_MAX": 0.10},
 }
 
 # 11 Nov 2026 (claude/card-replay-rule6-family-2026-11-11.md): the variants

@@ -880,6 +880,34 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             "ahead on both football-data seasons",
             now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
             "Douglas (the payout order is his; a second, labelled group changes the Card's shape)")
+    # 19. A ceiling on the model's lead over the bookmakers (`m7near5`,
+    # `m7near10`, 7 Dec 2026, claude/card-near-market-2026-12-07.md). Read by
+    # CLAUDE.md's whole gate as for `pay15`: the pool at the first and the
+    # last pre-start price, GATE_LEGS+ legs and p(worse) GATE_P or under at
+    # each, ahead on every football-data season. A pass sets
+    # CARD_MODEL_ABOVE_MAX with a CARD_RULE bump; the leg rule was Douglas's
+    # own choice (rule 14), so a pass goes to him with the numbers.
+    for v, line in (("m7near5", 5), ("m7near10", 10)):
+        r = vs.get(v)
+        if not r:
+            continue
+        rc = ((rep_close or {}).get("variants") or {}).get(v) or {}
+        fd = fd_side(hist, v)
+        n_ahead = sum(1 for _, x, _ in fd if fd_beats(x))
+        both = _ahead(rep, v) and _ahead(rep_close, v)
+        legs_ok = (r.get("legs") or 0) >= GATE_LEGS and (rc.get("legs") or 0) >= GATE_LEGS
+        fd_ok = len(fd) >= 2 and n_ahead == len(fd)
+        now = _pool(rep, v)
+        if r.get("daysDiffer") is not None:
+            now += f", differs on {r['daysDiffer']} day(s), {r['legsDiffer']} leg(s)"
+        now += (f"; at the last pre-start price {rc.get('vsLivePerDay', 0):+.2f} a day, p(worse) {rc['pWorse']}, {rc.get('legs', 0)} legs"
+                if rc.get("pWorse") is not None else "; no last-price read tonight")
+        now += (f"; football-data ahead in {n_ahead} of {len(fd)} season(s)" if fd else "; no football-data read on file")
+        row(f"The model at most {line} points above the bookmakers (`{v}`)",
+            f"ahead of live on the pool at the first and last price, {GATE_LEGS}+ legs, p(worse) {GATE_P:.2f} or under at each; "
+            "ahead on both football-data seasons",
+            now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
+            "Douglas (a Card rule change; rule 14 was his call)")
     # 18. The college side tripwires (4 Dec 2026). sports.WARY_TRIP_N /
     # WARY_TRIP_Z (15 Nov, away picks) and NEUTRAL_TRIP_FROM (4 Dec, neutral
     # picks published after the 28 Nov neutral-court fix) were pre-registered

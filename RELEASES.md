@@ -3,13 +3,26 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-07-card-near-market: a ceiling on the model's lead over the bookmakers, pre-registered for the Card (tag pending)
+
+**For a reader:** nothing changes on the page. The nightly Card review gains two rows.
+
+**What changed:** rule 14's value demand asks the model to sit at or above the bookmakers' chance and sets no top, so a pick the model rates 15 points over the price reaches the Card like one it rates 2 over. A new constant, `groupings.CARD_MODEL_ABOVE_MAX` (None live, so the Card is unchanged), lets a replay refuse a leg more than that above the fair chance. Two variants are pre-registered before any group replay: `m7near5` (0.05, the Edge flag's line) and `m7near10` (0.10, the Bookies mark's), on the pool (`tools/card_replay.py`) and the football-data seasons (`tools/card_legs_history.py` `cardM7`), each with a row in the decisions table under the whole gate (both prices on the pool, 100+ legs, p(worse) 0.30 or under, both football-data seasons ahead; a pass goes to Douglas).
+
+**Evidence:** 60%+ football picks 0 to 5 points above the bookmakers landed 75.0% of 192 (+3.2% at the best price); 5 to 10 above 66.5% v the model's 70.3%; 10 to 15 above 60.0% v 68.8% (claude/model-above-market-2026-11-30.md). The Bookies mark's 495 picks (10+ above) 54.9% v 73.0%, z -9.0. First pool read, after registration: `m7near10` ahead of live at the first price (+0.44 a day, p(worse) 0.13, 75 legs) and behind at the last (-0.50, p(worse) 0.84): not ahead. Football-data (this pull request's replay): both behind live on both seasons, `m7near5` -0.06 units a day on 2025-26 (p(worse) 0.56, 69 legs) and -1.48 on 2026-27 (9 legs), `m7near10` -0.20 (p(worse) 0.85, 132 legs) and -0.57 (15 legs). The gate is not near; the rows stay waiting. `tests/test_card_near_market.py` (6 tests: live inert, the refusal at each line, a leg with no fair chance, the patch restored, the football-data list, the decisions row and its gate). Full suite 1,931 tests pass; `nametest.py` clear.
+
+**Files:** `groupings.py`, `tools/card_replay.py`, `tools/card_legs_history.py`, `tools/card_review_post.py`, `tests/test_card_near_market.py` (new), `claude/card-near-market-2026-12-07.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any Card rule (`CARD_RULE` 14), the value demand, any model number, the page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-calibration-rerun: calibration by band and sport, rerun (tag pending)
 
 **What changed:** a dated note only; the weekly calibration read re-run on the live football curve (a 1.085, b -0.2).
 **Evidence:** football check season 2,708 calls: 55%+ +4.0 [+0.9,+7.1], 62%+ +2.7 [-1.6,+7.0], span 60-70% +4.5 [-0.1,+9.1]; under-confident, the safe side. 85%+ pooled -22.7 [-34.9,-11.0] on 41 calls but only 5 out of sample. Hockey (-6.1 at 55%+) and college basketball (-1.9) still under quote on the check window only; rugby union calibrated. Report by nature, gates n/a. `claude/calibration-rerun-2026-12-07.md`.
 **Files:** `claude/calibration-rerun-2026-12-07.md`, `RELEASES.md`.
 **Not changed:** `calibration.json`, `sports.json`, any code.
-**Roll back:** `git revert` the merge.
 
 ## 2026-12-06-context-thinking-room: the context check's replies have room for the model's thinking (tag pending)
 

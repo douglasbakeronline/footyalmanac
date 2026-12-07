@@ -549,7 +549,10 @@ def replay_split(split, splits_fn, log):
                                           "nospan",
                                           # 18 Nov 2026: the price range capped at 1.60
                                           # (claude/card-m7cap160-2026-11-18.md)
-                                          "m7cap160")}
+                                          "m7cap160",
+                                          # 7 Dec 2026: a ceiling on the model's lead over the
+                                          # bookmakers (claude/card-near-market-2026-12-07.md)
+                                          "m7near5", "m7near10")}
     res["cardM7Paired"] = m7_paired(res["cardM7"])
     res["edgeAccas"] = edge_accas(L)   # 10 Nov 2026: the Edge flag's legs as accumulators
     # 11 Nov 2026 (#224): Douglas's mismatch rule, judged against the price
