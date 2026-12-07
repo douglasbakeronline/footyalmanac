@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-07T02:32:15Z",
+ "graded": "2026-12-07T03:29:12Z",
  "overall": {
   "groups": 185,
   "settled": 185,
@@ -7,8 +7,8 @@
   "z": -1.81,
   "lost": 130,
   "pending": 0,
-  "legs": 688,
-  "legsWon": 499,
+  "legs": 691,
+  "legsWon": 502,
   "returned": 152.17,
   "staked": 185,
   "returnedBest": 158.28,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 60,
-   "landed": 41,
-   "expected": 43.77,
-   "rate": 0.6833,
-   "quoted": 0.7296,
-   "z": -0.81,
+   "legs": 61,
+   "landed": 42,
+   "expected": 44.59,
+   "rate": 0.6885,
+   "quoted": 0.731,
+   "z": -0.76,
    "tripwire": false
   },
   "tennis": {
@@ -81,8 +81,8 @@
   "z": -2.51,
   "lost": 15,
   "pending": 0,
-  "legs": 50,
-  "legsWon": 29,
+  "legs": 51,
+  "legsWon": 30,
   "returned": 5.03,
   "staked": 17,
   "returnedBest": 5.21,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 14,
-   "landed": 7,
-   "expected": 10.76,
-   "rate": 0.5,
-   "quoted": 0.7688,
-   "z": -2.41,
+   "legs": 15,
+   "landed": 8,
+   "expected": 11.58,
+   "rate": 0.5333,
+   "quoted": 0.7721,
+   "z": -2.22,
    "tripwire": false
   },
   "rugby": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 151,
-   "won": 127,
-   "rate": 0.8411,
-   "quoted": 0.8711,
-   "returned": 142.0,
-   "ret": -0.0596
+   "n": 152,
+   "won": 128,
+   "rate": 0.8421,
+   "quoted": 0.8708,
+   "returned": 143.33,
+   "ret": -0.057
   },
   "notAtBook": {
    "n": 330,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 24,
-     "won": 18,
-     "rate": 0.75,
-     "quoted": 0.8405,
-     "returned": 20.75,
-     "ret": -0.1354
+     "n": 25,
+     "won": 19,
+     "rate": 0.76,
+     "quoted": 0.8396,
+     "returned": 22.08,
+     "ret": -0.1168
     },
     "notAtBook": {
      "n": 1,
@@ -746,7 +746,7 @@
    "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 0,
-   "football|ebbsfleet united|slough town|2026-12-08": 0,
+   "football|ebbsfleet united|slough town|2026-12-08": 1.2,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": -1,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": -1,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": -1,
@@ -797,12 +797,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 15,
-   "landed": 9,
-   "rate": 0.6,
-   "model": 0.7315,
-   "fair": 0.6848,
-   "zModel": -1.17
+   "legs": 16,
+   "landed": 10,
+   "rate": 0.625,
+   "model": 0.737,
+   "fair": 0.6866,
+   "zModel": -1.03
   },
   "caution": {
    "legs": 41,
@@ -814,12 +814,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 1,
-    "landed": 0,
-    "rate": 0.0,
-    "model": 0.8273,
-    "fair": 0.8127,
-    "zModel": -2.19
+    "legs": 2,
+    "landed": 1,
+    "rate": 0.5,
+    "model": 0.8229,
+    "fair": 0.7624,
+    "zModel": -1.2
    }
   }
  },
@@ -831,8 +831,8 @@
    "z": -2.08,
    "lost": 41,
    "pending": 0,
-   "legs": 163,
-   "legsWon": 108,
+   "legs": 164,
+   "legsWon": 109,
    "returned": 32.78,
    "staked": 55,
    "returnedBest": 33.35,
@@ -1148,8 +1148,8 @@
   "z": -1.65,
   "lost": 45,
   "pending": 0,
-  "legs": 182,
-  "legsWon": 117,
+  "legs": 183,
+  "legsWon": 118,
   "returned": 43.64,
   "staked": 61,
   "returnedBest": 44.36,
@@ -1300,8 +1300,8 @@
   "z": -0.33,
   "lost": 4,
   "pending": 0,
-  "legs": 23,
-  "legsWon": 18,
+  "legs": 24,
+  "legsWon": 19,
   "returned": 6.88,
   "staked": 7,
   "returnedBest": 6.99,
@@ -1325,8 +1325,8 @@
   "z": -0.49,
   "lost": 13,
   "pending": 0,
-  "legs": 71,
-  "legsWon": 54,
+  "legs": 72,
+  "legsWon": 55,
   "returned": 17.29,
   "staked": 20,
   "returnedBest": 17.83,
@@ -1526,8 +1526,8 @@
    "z": -2.51,
    "lost": 15,
    "pending": 0,
-   "legs": 50,
-   "legsWon": 29,
+   "legs": 51,
+   "legsWon": 30,
    "returned": 5.03,
    "staked": 17,
    "returnedBest": 5.21,
@@ -1553,8 +1553,8 @@
    "z": -1.58,
    "lost": 33,
    "pending": 0,
-   "legs": 133,
-   "legsWon": 88,
+   "legs": 134,
+   "legsWon": 89,
    "returned": 31.42,
    "staked": 45,
    "returnedBest": 31.92,
@@ -1697,9 +1697,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Covadonga",
@@ -1755,8 +1755,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8184,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "105-104",
        "opp": 3.41,
        "rule12Fault": null,
        "r12": false
@@ -1803,9 +1803,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Covadonga",
@@ -1861,8 +1861,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8184,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "105-104",
        "opp": 3.41,
        "rule12Fault": null,
        "r12": false
@@ -1889,9 +1889,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "FC Midtjylland",
@@ -1947,8 +1947,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8184,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "105-104",
        "opp": 3.41,
        "rule12Fault": null,
        "r12": false
