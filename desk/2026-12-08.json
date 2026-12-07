@@ -1,4 +1,49 @@
 {
+ "football|al jabalain|al jandal": {
+  "at": "2026-12-07T20:52:54Z",
+  "away": "Al Jandal",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Al Jabalain",
+  "news": "No injury or suspension news found for either side; Filipe Gouveia has coached Al Jabalain all season and they last played on 1 December.",
+  "numbers": "Al Jabalain 2nd, 30 points from 13, goals 17-7, won their last five including all three at home. Al Jandal 17th of 18, 8 points from 12, goals 11-17, two draws and three defeats in their last five.",
+  "pick": "Al Jabalain",
+  "reads": 1,
+  "reason": "Al Jabalain are second with five straight wins and a week's rest; Al Jandal are second from bottom with one win all season.",
+  "sources": [
+   {
+    "title": "Al Jabalain - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/1115133/overview/al-jabalain"
+   },
+   {
+    "title": "Al-Jandal - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/1652183/overview/al-jandal"
+   },
+   {
+    "title": "Al Jabalain: Live Scores, Matches and Fixtures",
+    "url": "https://www.365scores.com/football/team/al-jabalain-28905"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T12:20:00Z"
+ },
+ "football|bkma ii|pyunik ii": {
+  "at": "2026-12-07T20:52:54Z",
+  "away": "Pyunik II",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "BKMA II",
+  "news": "",
+  "numbers": "",
+  "pick": "BKMA II",
+  "reads": 1,
+  "reason": "No current table, recent results or team news could be found for either reserve side.",
+  "sources": [],
+  "sport": "football",
+  "start": "2026-12-08T10:00:00Z"
+ },
  "ncaab|fordham rams|fairleigh dickinson knights": {
   "at": "2026-12-07T20:48:16Z",
   "away": "Fairleigh Dickinson Knights",
