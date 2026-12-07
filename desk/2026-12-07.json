@@ -1,4 +1,37 @@
 {
+ "football|cska sofia ii|pirin blagoevgrad": {
+  "at": "2026-12-07T06:47:51Z",
+  "away": "Pirin Blagoevgrad",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "CSKA Sofia II",
+  "news": "No injuries or suspensions reported for either side; the game was moved 24 hours to Monday at the clubs' request because of the cold.",
+  "numbers": "CSKA Sofia II are level with the top four on 35 points from 17 games, 35 scored and 14 conceded, with three wins and two draws in their last five listed. Pirin Blagoevgrad are 18th of 18 with 3 points from 18, 10 scored and 49 conceded, two draws and four defeats in their last six.",
+  "pick": "CSKA Sofia II",
+  "reads": 1,
+  "reason": "CSKA Sofia II have 35 points from 17 games; Pirin Blagoevgrad are bottom, winless in 18 games, and lost 6-1 at Vihren Sandanski last month.",
+  "sources": [
+   {
+    "title": "BTA: CSKA II v Pirin moved because of the weather",
+    "url": "https://www.bta.bg/bg/news/sport/1260254-machat-ot-vtora-liga-mezhdu-tsska-ii-i-pirin-be-premesten-s-ogled-na-meteorologi"
+   },
+   {
+    "title": "Bulgarian 2nd Division standings",
+    "url": "https://en.yenisafak.com/sports/football/bulgarian-2nd-division/standings"
+   },
+   {
+    "title": "Pirin Blagoevgrad: fixtures and results",
+    "url": "https://www.fotmob.com/teams/4488/overview/pirin-blagoevgrad"
+   },
+   {
+    "title": "CSKA Sofia II v Pirin Blagoevgrad: fixture and head to head",
+    "url": "https://starting11.com/fixtures/cska-sofia-bulgaria-vs-pirin-blagoevgrad"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-07T12:00:00Z"
+ },
  "nba|denver nuggets|sacramento kings": {
   "at": "2026-12-06T14:40:37Z",
   "away": "Sacramento Kings",
