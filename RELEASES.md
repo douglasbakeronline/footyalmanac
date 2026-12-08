@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-odds-edge-7: no edge over the price, seventh run (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** a dated note recording the seventh edge-over-price test. Docs only.
+
+**Evidence:** football-data.co.uk prices, fit 2025-26 (12,510 legs), check 2026-27 (4,476). Legs 2 / 4 / 6 points above fair landed -1.5 / -2.1 / -1.5 on fit and -1.6 / -1.4 / -1.1 on check; no 250+ cell positive on both; control +2.3 / +1.7. Gates failed.
+
+**Files:** `claude/odds-edge-retest-2026-12-08.md` (new), `claude/odds-groupings.md`, `RELEASES.md`.
+
+**Not changed:** any rule, model, record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-builder-fair: the Card's group chosen on the bookmakers' chance, pre-registered (tag pending)
 
 **For a reader:** nothing changes on the page.

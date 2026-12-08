@@ -312,3 +312,7 @@ Changes since 18 Nov: only the Card 2x grew (36 to 41 settled, 31% v 38% stated,
 ## Leg properties, sixth look (1 Dec 2026)
 
 No new rule. Pool holds 131 eligible real-priced football 65%+ legs (36 daily files), under the 250 the Rule 3 gates need; no outcomes read. Rescan at 250 settled. See `claude/leg-property-sixth-2026-12-01.md`.
+
+## Edge over the price, seventh run (8 Dec 2026)
+
+Check season 4,476 legs. Legs 2, 4 and 6 points above fair landed -1.5 / -2.1 / -1.5 on fit and -1.6 / -1.4 / -1.1 on check (n 1,766 / 1,154 / 757); no cell with 250+ legs positive on both seasons; control +2.3 / +1.7. There is no edge and no value-leg rule. See `claude/odds-edge-retest-2026-12-08.md`.
