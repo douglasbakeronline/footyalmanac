@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-pinnwire-competition: Pinnacle's misses read against their competition (tag pending)
+
+**For a reader:** nothing changes on the page. One more college basketball game can take a Pinnacle price (Kansas City Roos, which Pinnacle calls UMKC).
+
+**What changed:** a Card-reachable leg Pinnacle lists under no name of its own is now read against its competition's events on the feed (`groupings._pw_in_comp`, `inComp` / `inCompN`), so the "pinnwire noGame:" line says "its competition: ..." (a spelling) or "competition not on the feed". The same-start sample (`_pw_same_time`) takes one leg of each sport first, so the tennis and rugby legs the Card can take show beside the college ones. `PW_SPELLINGS` maps "Kansas City Roos" to Pinnacle's "UMKC".
+
+**Evidence:** `claude/pinnwire-competition-2026-12-08.md`. The 8 Dec 11:05 UTC build: a 76% Next Gen ATP Finals leg (Sakamoto v Kouame) "nothing sharing a name" with no Odds API key for the event; the same-start read found NCAA 42 and "UMKC v Denver [NCAA]" at the board's Denver at Kansas City, 8 Dec 23:30, which corrects the 7 Dec note's first read.
+
+**Tests:** `tests/test_pinnwire_miss.py` (7 new). Full suite green (1,985), `nametest.py` clear.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_miss.py`, `claude/pinnwire-competition-2026-12-08.md` (new), `claude/pinnwire-same-time-2026-12-07.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, any other matching, price or record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-withdrawn-margin: how far a withdrawn Card group missed the rule (tag pending)
 
 **For a reader:** nothing changes on the page.
