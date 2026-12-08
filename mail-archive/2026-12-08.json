@@ -1,0 +1,218 @@
+{
+ "day": "2026-12-08",
+ "sentAt": "2026-12-08T07:12:59Z",
+ "subject": "The Daily List, Tue 8 Dec: 5 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Cornell Big Red",
+   "away": "UAlbany Great Danes",
+   "pick": "Cornell Big Red",
+   "comp": "NCAA",
+   "start": "2026-12-09T00:00:00Z",
+   "timed": true,
+   "conf": 0.946,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "pick": "Villarreal",
+   "comp": "Europe Champions League",
+   "start": "2026-12-08T17:45:00Z",
+   "timed": true,
+   "conf": 0.9246,
+   "tested": null,
+   "px": null,
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Texas State Bobcats",
+   "away": "UT Rio Grande Valley Vaqueros",
+   "pick": "Texas State Bobcats",
+   "comp": "NCAA",
+   "start": "2026-12-09T01:00:00Z",
+   "timed": true,
+   "conf": 0.9009,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.08,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Bentonit Ijevan",
+   "away": "Noah II",
+   "pick": "Bentonit Ijevan",
+   "comp": "Armenia First League",
+   "start": "2026-12-08T14:00:00Z",
+   "timed": true,
+   "conf": 0.7542,
+   "tested": 0.8229,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Ebbsfleet United",
+   "away": "Slough Town",
+   "pick": "Ebbsfleet United",
+   "comp": "England National League South",
+   "start": "2026-12-08T19:45:00Z",
+   "timed": true,
+   "conf": 0.8567,
+   "tested": 0.8397,
+   "px": {
+    "label": "Hill",
+    "price": 1.2
+   },
+   "star": false,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.61,
+  "hill": null,
+  "stake": 1,
+  "p": 0.3191,
+  "short": false,
+  "legs": [
+   {
+    "pick": "BKMA II",
+    "event": "BKMA II v Pyunik II",
+    "sport": "football",
+    "comp": "First League",
+    "when": "2026-12-08T10:00:00Z",
+    "p": 0.7021,
+    "odds": 1.31,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Al Jabalain",
+    "event": "Al Jabalain v Al Jandal",
+    "sport": "football",
+    "comp": "Division 1",
+    "when": "2026-12-08T12:20:00Z",
+    "p": 0.7181,
+    "odds": 1.31,
+    "hill": 1.3,
+    "est": false
+   },
+   {
+    "pick": "Boreham Wood",
+    "event": "Boreham Wood v Sutton Utd",
+    "sport": "football",
+    "comp": "National League",
+    "when": "2026-12-08T19:00:00Z",
+    "p": 0.7388,
+    "odds": 1.29,
+    "hill": 1.3,
+    "est": false
+   },
+   {
+    "pick": "Ebbsfleet United",
+    "event": "Ebbsfleet United v Slough Town",
+    "sport": "football",
+    "comp": "National League South",
+    "when": "2026-12-08T19:45:00Z",
+    "p": 0.8567,
+    "odds": 1.18,
+    "hill": 1.2,
+    "est": false
+   }
+  ]
+ },
+ "cards": [
+  {
+   "name": "Card 2x",
+   "seq": 1,
+   "odds": 2.73,
+   "hill": 2.82,
+   "stake": 2,
+   "p": 0.3476,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Boreham Wood",
+     "event": "Boreham Wood v Sutton Utd",
+     "sport": "football",
+     "comp": "National League",
+     "when": "2026-12-08T19:00:00Z",
+     "p": 0.7388,
+     "odds": 1.29,
+     "hill": 1.3,
+     "est": false
+    },
+    {
+     "pick": "South Shields",
+     "event": "South Shields v Scarborough Athletic",
+     "sport": "football",
+     "comp": "National League North",
+     "when": "2026-12-08T19:45:00Z",
+     "p": 0.6732,
+     "odds": 1.5,
+     "hill": 1.55,
+     "est": false
+    },
+    {
+     "pick": "Southend",
+     "event": "Southend v Boston United",
+     "sport": "football",
+     "comp": "National League",
+     "when": "2026-12-08T19:45:00Z",
+     "p": 0.6988,
+     "odds": 1.41,
+     "hill": 1.4,
+     "est": false
+    }
+   ]
+  }
+ ],
+ "cardShort": null,
+ "edge": [
+  {
+   "pick": "Benevento",
+   "opp": "Padova",
+   "oppOdds": 6.27,
+   "comp": "Serie B",
+   "kickoff": "2026-12-08T11:30:00Z",
+   "odds": 1.49,
+   "best": 1.53
+  },
+  {
+   "pick": "Boreham Wood",
+   "opp": "Sutton Utd",
+   "oppOdds": 7.83,
+   "comp": "National League",
+   "kickoff": "2026-12-08T19:00:00Z",
+   "odds": 1.29,
+   "best": 1.3
+  },
+  {
+   "pick": "Birmingham City",
+   "opp": "Watford",
+   "oppOdds": 6.33,
+   "comp": "Championship",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "odds": 1.45,
+   "best": 1.45
+  }
+ ]
+}
