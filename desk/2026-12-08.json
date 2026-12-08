@@ -1,48 +1,248 @@
 {
  "football|al jabalain|al jandal": {
-  "at": "2026-12-07T20:52:54Z",
+  "at": "2026-12-08T06:52:45Z",
   "away": "Al Jandal",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Al Jabalain",
-  "news": "No injury or suspension news found for either side; Filipe Gouveia has coached Al Jabalain all season and they last played on 1 December.",
-  "numbers": "Al Jabalain 2nd, 30 points from 13, goals 17-7, won their last five including all three at home. Al Jandal 17th of 18, 8 points from 12, goals 11-17, two draws and three defeats in their last five.",
+  "news": "Nothing new since the earlier read: no line-ups, injuries or suspensions published; Filipe Gouveia remains Al Jabalain's coach and they last played on 1 December.",
+  "numbers": "Al Jabalain are 2nd of 18 with 30 points from 13 games, nine wins, three draws and one defeat, and have won their last five. Al Jandal are 17th with 8 points from 12, one win, five draws and six defeats, and have not won in five.",
   "pick": "Al Jabalain",
-  "reads": 1,
+  "reads": 2,
   "reason": "Al Jabalain are second with five straight wins and a week's rest; Al Jandal are second from bottom with one win all season.",
   "sources": [
    {
-    "title": "Al Jabalain - fixtures, team info and top players",
-    "url": "https://www.fotmob.com/teams/1115133/overview/al-jabalain"
+    "title": "Al Jabalain: fixtures, table and form",
+    "url": "https://www.fotmob.com/teams/1115133/overview/android-app:/com.mobilefootie.wc2010/http"
    },
    {
-    "title": "Al-Jandal - fixtures, team info and top players",
+    "title": "Al-Jandal: fixtures, table and form",
     "url": "https://www.fotmob.com/teams/1652183/overview/al-jandal"
-   },
-   {
-    "title": "Al Jabalain: Live Scores, Matches and Fixtures",
-    "url": "https://www.365scores.com/football/team/al-jabalain-28905"
    }
   ],
   "sport": "football",
   "start": "2026-12-08T12:20:00Z"
  },
- "football|bkma ii|pyunik ii": {
-  "at": "2026-12-07T20:52:54Z",
-  "away": "Pyunik II",
+ "football|araks ararat|shirak ii": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Shirak II",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Araks Ararat",
+  "news": "The game is shown as postponed, with Araks Ararat listed away to Sardarapat II on 9 December; no team news found.",
+  "numbers": "Araks Ararat are 5th of 14 with 22 points from 14 games, six wins, four draws and four defeats, 22 scored and 17 conceded; last six won two, drew one, lost three. Shirak II are 13th with 11 points, 12 scored and 35 conceded, and lost 6-0 at Bentonit on 26 November.",
+  "pick": "Araks Ararat",
+  "reads": 1,
+  "reason": "Two results services list this game as postponed, and Araks Ararat have won only two of their last six.",
+  "sources": [
+   {
+    "title": "Araks Ararat vs Shirak II: status, table and form",
+    "url": "https://footballpredictions.ai/football-predictions/araks-ararat-vs-shirak-ii-predictions-tips-08-dec-2026/"
+   },
+   {
+    "title": "Avshar Ararat: fixtures and results",
+    "url": "https://www.futbol24.com/team/Armenia/Araks-Ararat/"
+   },
+   {
+    "title": "Armenia 2026/27: First League table and results",
+    "url": "https://rsssf.org/tablesa/arme2027.html"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T14:00:00Z"
+ },
+ "football|as roma|sporting cp": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Sporting CP",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "AS Roma",
+  "news": "Wesley, Pellegrini and Rensch are out and Malen is doubtful with a foot problem; Sporting appointed Paulo Fonseca as coach on 4 November and are without Ioannidis.",
+  "numbers": "Roma are 25th in the league phase with 5 points from five games, 12 scored and 10 conceded, and 2nd in Serie A with 33 points from 14; their last five brought three wins, a draw and a 1-0 defeat at Bologna on 4 December. Sporting are 9th with 10 points, 10 scored and 6 conceded.",
+  "pick": "AS Roma",
+  "reads": 1,
+  "reason": "Roma sit 25th in the Champions League table with one win in five; Sporting are ninth, and Wesley is out with Malen doubtful.",
+  "sources": [
+   {
+    "title": "Roma vs Sporting CP: squads, availability and predicted line-ups",
+    "url": "https://starting11.com/fixtures/roma-vs-sporting-cp"
+   },
+   {
+    "title": "Roma vs Sporting CP: matchday 6 line-up and table",
+    "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/as-rom-vs-sporting-clube-de-portugal/lineup"
+   },
+   {
+    "title": "Roma vs Sporting CP: squads",
+    "url": "https://www.uefa.com/uefachampionsleague/match/2049645--roma-vs-sporting-cp/lineups/"
+   },
+   {
+    "title": "Oficial: Paulo Fonseca é o novo treinador do Sporting",
+    "url": "https://www.abola.pt/noticias/oficial-paulo-fonseca-e-o-novo-treinador-do-sporting-2026110419541615724"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T20:00:00Z"
+ },
+ "football|bentonit ijevan|noah ii": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Noah II",
   "by": "desk",
   "call": "unread",
   "flags": [],
-  "home": "BKMA II",
-  "news": "",
-  "numbers": "",
-  "pick": "BKMA II",
+  "home": "Bentonit Ijevan",
+  "news": "No team news found; only an out-of-date fixture list gives this game for 8 December, and the day's other listed game involving Araks Ararat is marked postponed.",
+  "numbers": "Bentonit Ijevan have 27 points from 14 games, seven wins, six draws and one defeat, 40 scored and 22 conceded. Noah II are 11th of 14 with 14 points, 16 scored and 30 conceded.",
+  "pick": "Bentonit Ijevan",
   "reads": 1,
-  "reason": "No current table, recent results or team news could be found for either reserve side.",
-  "sources": [],
+  "reason": "Current fixture lists show Bentonit away to Mika on 9 December instead, so this game could not be confirmed as going ahead today.",
+  "sources": [
+   {
+    "title": "Armenia 2026/27: First League table, results and rounds",
+    "url": "https://rsssf.org/tablesa/arme2027.html"
+   },
+   {
+    "title": "Armenia First League 2026/2027 next matches",
+    "url": "https://www.betexplorer.com/football/armenia/first-league/"
+   },
+   {
+    "title": "FC Bentonit: fixtures and results",
+    "url": "https://www.futbol24.com/team/Armenia/FC-Bentonit/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T14:00:00Z"
+ },
+ "football|bkma ii|pyunik ii": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Pyunik II",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "BKMA II",
+  "news": "No team news is published for either reserve side; BKMA II beat Ararat-Armenia II 4-2 at home on 1 December and won 1-0 at Pyunik II on 23 November.",
+  "numbers": "BKMA II have 27 points from 14 games, eight wins, three draws and three defeats, 29 scored and 16 conceded; last six won three, drew two, lost one. Pyunik II are 12th of 14 with 13 points, 16 scored and 22 conceded; last six drew two and lost four.",
+  "pick": "BKMA II",
+  "reads": 2,
+  "reason": "BKMA II are joint second on 27 points and won at Pyunik II two weeks ago; Pyunik II are twelfth of fourteen and winless in six.",
+  "sources": [
+   {
+    "title": "Armenia 2026/27: First League table and results",
+    "url": "https://rsssf.org/tablesa/arme2027.html"
+   },
+   {
+    "title": "Armenia First League 2026/2027 results and fixtures",
+    "url": "https://www.betexplorer.com/football/armenia/first-league/"
+   },
+   {
+    "title": "First League 26/27 standings and fixtures",
+    "url": "https://scores24.live/de/soccer/l-armenia-first-league"
+   }
+  ],
   "sport": "football",
   "start": "2026-12-08T10:00:00Z"
+ },
+ "football|boreham wood|sutton utd": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Sutton Utd",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boreham Wood",
+  "news": "The club's preview reports no injuries under Luke Garrard; centre-back Callum Reynolds joined Bedford Town on loan on 4 December, and an FA Trophy tie with Salisbury follows.",
+  "numbers": "Boreham Wood are 1st with 54 points from 20 games, 17 wins and three draws, 56 scored and 23 conceded; last six won four, drew one and lost one, the defeat to Wigan in the FA Cup. Sutton are 11th with 28 points, 21 scored and 26 conceded, and lost 3-0 at Carlisle last time out.",
+  "pick": "Boreham Wood",
+  "reads": 1,
+  "reason": "Boreham Wood are top and unbeaten in twenty league games, fresh from a ten-day break; Sutton are eleventh with one win in four.",
+  "sources": [
+   {
+    "title": "Match preview: Sutton United (H)",
+    "url": "https://www.borehamwoodfootballclub.co.uk/match-preview-sutton-united-h-3/"
+   },
+   {
+    "title": "Chairman's notes: Sutton United (H)",
+    "url": "https://www.borehamwoodfootballclub.co.uk/chairmans-notes-sutton-united-h-2/"
+   },
+   {
+    "title": "Callum Reynolds joins Bedford Town on loan",
+    "url": "https://www.borehamwoodfootballclub.co.uk/callum-reynolds-joins-bedford-town-on-loan/"
+   },
+   {
+    "title": "Boreham Wood vs Sutton Utd: table and form",
+    "url": "https://footballpredictions.ai/football-predictions/boreham-wood-vs-sutton-utd-predictions-tips-08-dec-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T19:00:00Z"
+ },
+ "football|ebbsfleet united|slough town": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Slough Town",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Ebbsfleet United",
+  "news": "No injuries or suspensions reported by the club under manager Josh Wright; Ebbsfleet beat Torquay 2-1 at home on 5 December.",
+  "numbers": "Ebbsfleet are 1st with 43 points from 20 games, 12 wins, seven draws and one defeat, 45 scored and 16 conceded; last six won four and drew two. Slough are 22nd of 24 with 13 points, 25 scored and 50 conceded, and lost 4-1 at Chelmsford on Saturday.",
+  "pick": "Ebbsfleet United",
+  "reads": 1,
+  "reason": "Ebbsfleet are top and unbeaten in six but beat Torquay on Saturday and play again on two days' rest; Slough are third from bottom.",
+  "sources": [
+   {
+    "title": "Ebbsfleet United vs Slough Town: table, form and head to head",
+    "url": "https://footballpredictions.ai/football-predictions/ebbsfleet-united-vs-slough-town-predictions-tips-08-dec-2026/"
+   },
+   {
+    "title": "Look ahead: Torquay United (H)",
+    "url": "https://ebbsfleetunited.co.uk/look-ahead-torquay-united-h/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T19:45:00Z"
+ },
+ "football|villarreal|sabah fk": {
+  "at": "2026-12-08T06:52:45Z",
+  "away": "Sabah FK",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "standing",
+   "travel"
+  ],
+  "home": "Villarreal",
+  "news": "Renato Veiga, Diatta, Foyth, Ilias Akhomach and Saliba are reported out and rotation is expected after Saturday's league game; Sabah defender McCarthy is suspended.",
+  "numbers": "Villarreal are 24th of 36 in the league phase with 6 points from five games, 9 scored and 14 conceded, though they have won their last four in all competitions, the latest 3-1 at home to Real Sociedad on 5 December. Sabah are 33rd with 3 points, one win and four defeats.",
+  "pick": "Villarreal",
+  "reads": 1,
+  "reason": "Villarreal sit 24th of 36 after three defeats in five and play a fourth game in ten days on two days' rest.",
+  "sources": [
+   {
+    "title": "Villarreal vs Sabah: squads, availability and predicted line-ups",
+    "url": "https://starting11.com/fixtures/villarreal-vs-sabah-fa"
+   },
+   {
+    "title": "Villarreal vs Sabah: league-phase table and recent results",
+    "url": "https://futboltotal.futbol/partido/villarreal-vs-sabah-fa-uefa-champions-league-2026-12-08"
+   },
+   {
+    "title": "Villarreal vs Sabah: match info",
+    "url": "https://www.uefa.com/uefachampionsleague/match/2049649--villarreal-vs-sabah/matchinfo/"
+   },
+   {
+    "title": "Villarreal vs Sabah: squads",
+    "url": "https://www.uefa.com/uefachampionsleague/match/2049649--villarreal-vs-sabah/lineups/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-08T17:45:00Z"
  },
  "ncaab|fordham rams|fairleigh dickinson knights": {
   "at": "2026-12-07T20:48:16Z",
