@@ -1167,15 +1167,50 @@ def _pool_held(day, archive="groupings-archive"):
         idx = CI.pool_index(day, archive)
     except Exception:
         return {}
-    return {pick: ("no result on file yet" if CI.replayable(row) else "at the model's estimate only")
-            for (_, pick), row in idx.items()}
+    out = {}
+    for (_, pick), row in idx.items():
+        moved = _moved_to(day, row, archive)
+        out[pick] = (f"moved to {moved[5:]} (replayed there)" if moved else
+                     "no result on file yet" if CI.replayable(row) else "at the model's estimate only")
+    return out
+
+
+_KEPT = {}
+
+
+def _moved_to(day, row, archive):
+    """8 Dec 2026: the Card day a pool row's fixture was last placed on, when
+    that is not `day`, else None. The replay keeps a moved fixture on its
+    latest placement (groupings.pool_rows), so a pick the page grouped on its
+    first day is read on the day it moved to; the review had called such a
+    pick "no result on file yet" (Tatjana Maria, 2 Dec's Card, played 3 Dec,
+    graded; claude/card-review-fidelity-moved-2026-12-08.md)."""
+    try:
+        import groupings as G
+        own = G.uk_slot(row)
+        if not own or own[0] != day:
+            return None     # a game of the day before or after, read in its own file
+        if archive not in _KEPT:
+            kept = {}
+            for _, r in G.pool_rows(archive):
+                kept.setdefault((r.get("sport"), r.get("event"), r.get("pick")), []).append(r)
+            _KEPT[archive] = kept
+        for k in _KEPT[archive].get((row.get("sport"), row.get("event"), row.get("pick")), []):
+            if G._same_fixture(row, k):
+                slot = G.uk_slot(k)
+                return slot[0] if slot and slot[0] != day else None
+    except Exception:
+        return None
+    return None
 
 
 def _why_group(picks, faults, held=None):
     """One group's picks read against one price's leg faults: (kind, words).
     kind is "missing" (a pick not in the pool), "held" (in the pool but not
     replayed: no result on file yet, or an estimate only; 29 Nov 2026, UPNFM
-    on 28 Nov had been called "not in the pool"), "price" (a pick refused at
+    on 28 Nov had been called "not in the pool"), "moved" (every such pick's
+    game moved to another day, where the replay reads it; 8 Dec 2026),
+    "price" (a pick refused at
     this price) or "choice" (every pick clear: the same legs grouped another
     way)."""
     held = held or {}
@@ -1185,11 +1220,13 @@ def _why_group(picks, faults, held=None):
     if kept:
         whys = {}
         for p in kept: whys.setdefault(held[p], []).append(p)
-        words = "; ".join(f"in the pool, {w}: " + ", ".join(ps) if w.startswith("no ") else f"in the pool {w}: " + ", ".join(ps)
+        words = "; ".join(f"in the pool, {w}: " + ", ".join(ps) if w.startswith(("no ", "moved ")) else f"in the pool {w}: " + ", ".join(ps)
                           for w, ps in whys.items())
         lost = [p for p in gone if p not in held]
         if lost: words += "; not in the pool: " + ", ".join(lost)
-        return "held", words
+        # 8 Dec 2026: a pick read on the day its fixture moved to is not a gap
+        moved = not lost and all(held[p].startswith("moved ") for p in kept)
+        return ("moved" if moved else "held"), words
     if gone: return "missing", "not in the pool: " + ", ".join(gone)
     if bad: return "price", "; ".join(f"{p} {why}" for p, why in bad)
     return "choice", "every pick clear"
@@ -1269,6 +1306,7 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
                    f"{tally['price']} a pick refused at that price, {tally['choice']} every pick clear (the replay grouped the same legs "
                    f"another way; the page holds a group from the build that first published it), "
                    + (f"{tally['held']} a pick in the pool the replay could not settle or price, " if tally["held"] else "")
+                   + (f"{tally['moved']} a pick whose game moved to another day (the replay reads it there), " if tally["moved"] else "")
                    + f"{tally['missing']} a pick not in the pool.")
         out += [f"- page: {x}" for x in page_lines]
     out += [f"- replay at first prices, not on the page: {x}" for x in rep_lines]

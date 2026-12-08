@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-fidelity-moved: the review names a Card pick whose game moved (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** the nightly Card review's Fidelity block now says a pick's game moved to another day, where the replay reads it, instead of "no result on file yet" (`card_review_post._pool_held`, `_moved_to`; a "moved" kind in the summary line). Tatjana Maria on 2 Dec's Card had been called unsettled for six reviews while her result sat graded: Pigossi v Maria moved to 3 Dec and `groupings.pool_rows` keeps a fixture on its latest placement.
+
+**Evidence:** `claude/card-review-fidelity-moved-2026-12-08.md`. On the archive, 5 of 272 pool picks around 2 Dec read as moved, 15 of 689 around 28 Nov, 13 of 632 around 5 Dec.
+
+**Tests:** `tests/test_review_fidelity_why.py` (2 new). Full suite green, `nametest.py` clear.
+
+**Files:** `tools/card_review_post.py`, `tests/test_review_fidelity_why.py`, `claude/card-review-fidelity-moved-2026-12-08.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, the replay, `pool_rows`, any record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-leg-property-seventh: Which legs land at their quote, seventh look (tag pending)
 
 **What changed:** nothing on the site. A dated note records a seventh look: no leg-selection rule, evidence under the Rule 3 gates.
