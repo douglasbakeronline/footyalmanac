@@ -166,56 +166,51 @@
   "verdict": "clear"
  },
  "Ebbsfleet United v Slough Town|Ebbsfleet United": {
-  "at": "2026-12-08T06:52:45Z",
-  "by": "desk",
+  "at": "2026-12-08T12:56:57Z",
   "call": "doubt",
   "flags": [
    "travel"
   ],
-  "model": "desk",
-  "news": "No injuries or suspensions reported by the club under manager Josh Wright; Ebbsfleet beat Torquay 2-1 at home on 5 December.",
-  "numbers": "Ebbsfleet are 1st with 43 points from 20 games, 12 wins, seven draws and one defeat, 45 scored and 16 conceded; last six won four and drew two. Slough are 22nd of 24 with 13 points, 25 scored and 50 conceded, and lost 4-1 at Chelmsford on Saturday.",
-  "reads": 1,
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: I found no confirmed line-ups or new injuries, and Slough's new manager Steve McKimm was appointed in late October.",
+  "numbers": "Ebbsfleet are 1st with 43 points from 20 games (12 wins, 7 draws, 1 loss, goals 45-16) and are unbeaten in six. Slough are 22nd with 13 points from 20 games (4 wins, 1 draw, 15 losses, goals 25-50).",
+  "reads": 2,
   "reason": "Ebbsfleet are top and unbeaten in six but beat Torquay on Saturday and play again on two days' rest; Slough are third from bottom.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ebbsfleet United vs Slough Town: table, form and head to head",
-    "url": "https://footballpredictions.ai/football-predictions/ebbsfleet-united-vs-slough-town-predictions-tips-08-dec-2026/"
+    "title": "Look ahead: Slough Town (H)",
+    "url": "https://ebbsfleetunited.co.uk/look-ahead-slough-town-h/"
    },
    {
-    "title": "Look ahead: Torquay United (H)",
-    "url": "https://ebbsfleetunited.co.uk/look-ahead-torquay-united-h/"
+    "title": "Enterprise National League South",
+    "url": "https://www.footballwebpages.co.uk/national-league-south"
+   },
+   {
+    "title": "Ebbsfleet United vs Slough Town, 2026-12-08 - National League South",
+    "url": "https://www.telefootball.net/US/Ebbsfleet-United-Slough-Town-2026-12-08-686014.html"
    }
   ],
   "verdict": "caution"
  },
  "Hereford v Buxton|Hereford": {
-  "at": "2026-12-07T16:08:29Z",
+  "at": "2026-12-08T12:56:57Z",
   "call": "banker",
   "flags": [],
   "model": "claude-sonnet-5-5",
-  "news": "Nothing significant: Hereford named an unchanged-looking side against Hebburn, with Aaron Skinner only a pre-match doubt that game, and Buxton's manager Jordan Broadbent has been in post since the summer.",
-  "numbers": "Hereford are 2nd with 33 points from 17, goals 30 for and 14 against, and their last six in all competitions read W W W L D W. Buxton were 12th on 27 points from 19 (35 for, 34 against) at the last full table, then lost 3-1 at Spalding to make it four straight defeats.",
-  "reads": 1,
+  "news": "Nothing significant: defender Kyle Howkins missed the Hebburn game but should be available for Buxton, and I found no confirmed line-ups or new absences.",
+  "numbers": "Hereford are 2nd with 39 points from 20 games, goal difference +20, and their last six are W D W L W W. Buxton are 14th with 27 points from 20 games, goal difference -1, and their last six are W D L L L L.",
+  "reads": 2,
   "reason": "Second-placed Hereford have won their last three, including 2-0 over Hebburn on Saturday, and face a Buxton side that has lost four in a row.",
   "rule": 2,
   "sources": [
    {
-    "title": "REPORT | Hereford FC 2-0 Hebburn Town",
-    "url": "https://herefordfc.co.uk/2026/12/report-hereford-fc-2-0-hebburn-town/"
+    "title": "Bulls News",
+    "url": "https://bullsnews.blogspot.com/"
    },
    {
-    "title": "Hereford FC Standings, Matches and Scores - Futbol24",
-    "url": "https://www.futbol24.com/team/England/Hereford-FC"
-   },
-   {
-    "title": "Bulls News: December 2026",
-    "url": "https://bullsnews.blogspot.com/2026/12/"
-   },
-   {
-    "title": "NEWS | Harborough Home Game Brought Forward",
-    "url": "https://herefordfc.co.uk/2026/11/news-harborough-home-game-brought-forward/"
+    "title": "Hereford Utd vs Buxton FC Prediction, Stats, H2H - 08 Dec 2026",
+    "url": "https://www.forebet.com/en/football/matches/hereford-utd-buxton-fc-2500102"
    }
   ],
   "verdict": "clear"
@@ -367,31 +362,31 @@
   "verdict": "clear"
  },
  "Southend v Boston United|Southend": {
-  "at": "2026-12-08T00:31:52Z",
+  "at": "2026-12-08T12:56:57Z",
   "call": "banker",
   "flags": [],
   "model": "claude-sonnet-5-5",
-  "news": "Nothing significant: a Southend fan hub lists no injured players, and Southend's next match is the FA Trophy home tie with Dartford on 12 December.",
-  "numbers": "Southend were fourth after beating Forest Green and have since won at Hartlepool and drawn 1-1 with Harrogate. Their last six are L W L W W D, with 42 scored and 31 conceded after 18 games. Boston are 21st with 18 points from 18 games, 21 scored and 32 conceded, and a recent run of L L W W L.",
-  "reads": 1,
+  "news": "Nothing significant: Sahid Kamara spoke to the press before the game and no injuries or suspensions were reported, though I found no confirmed line-ups.",
+  "numbers": "Southend are 3rd with 25 points from 13 games (7 won, 4 drawn, 2 lost, 30 scored, 19 conceded); their last five, newest first, are D W D L W. Boston's last six, newest first, are L L L L D D, and they sit near the foot of the table; I found no current points or goals-against figure for them.",
+  "reads": 2,
   "reason": "Southend are among the top four with Dyer's side unbeaten in three, while 21st-placed Boston United have lost 10 of 18. No injuries or suspensions are reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "Southend vs Boston United: Live Scores, Lineups, H2H & Odds (365Scores)",
-    "url": "https://www.365scores.com/football/match/national-league-4/boston-united-southend-34-10020-4"
+    "title": "Pre-Match: Sahid Kamara Speaks Ahead Of Boston Visit",
+    "url": "https://www.southendunited.co.uk/news/2026/december/07/pre-match--sahid-kamara-speaks-ahead-of-boston-visit/"
    },
    {
-    "title": "Blues return to winning ways at Rovers (Yellow Advertiser)",
-    "url": "https://www.yellowad.co.uk/blues-return-to-winning-ways-at-rovers/"
+    "title": "Southend United vs Boston United - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/national-league/southend-united-vs-boston-united_game_270252.html"
    },
    {
-    "title": "Southend stalemate (Yellow Advertiser)",
+    "title": "Southend United Tables & Standings - Goal",
+    "url": "https://www.goal.com/en/team/southend-united/table/3gzm3yebdvvub99yk0zh3b5s1"
+   },
+   {
+    "title": "Southend stalemate - Yellow Advertiser",
     "url": "https://www.yellowad.co.uk/southend-stalemate-6/"
-   },
-   {
-    "title": "Southend News, Fixtures & England National League Table",
-    "url": "https://southendunitednews.co.uk/"
    }
   ],
   "verdict": "clear"
