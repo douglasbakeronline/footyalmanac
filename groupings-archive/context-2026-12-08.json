@@ -50,32 +50,31 @@
   "verdict": "clear"
  },
  "Boreham Wood v Sutton Utd|Boreham Wood": {
-  "at": "2026-12-08T06:52:45Z",
-  "by": "desk",
+  "at": "2026-12-08T11:08:36Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "The club's preview reports no injuries under Luke Garrard; centre-back Callum Reynolds joined Bedford Town on loan on 4 December, and an FA Trophy tie with Salisbury follows.",
-  "numbers": "Boreham Wood are 1st with 54 points from 20 games, 17 wins and three draws, 56 scored and 23 conceded; last six won four, drew one and lost one, the defeat to Wigan in the FA Cup. Sutton are 11th with 28 points, 21 scored and 26 conceded, and lost 3-0 at Carlisle last time out.",
-  "reads": 1,
+  "model": "claude-sonnet-5-5",
+  "news": "Sutton get Brandon Njoku and Joe Knight back from suspension and Omar Mussa back from illness. Boreham Wood have no reported injuries, and Callum Reynolds has left on loan to Bedford Town.",
+  "numbers": "Boreham Wood are 1st, unbeaten with 17 wins and 3 draws, 15 points clear, and have scored 56 league goals (the division's best). Sutton are 11th, six points off the play-offs, with two defeats in their last four league games. I found no goals-against figures or full last-six results for either side.",
+  "reads": 2,
   "reason": "Boreham Wood are top and unbeaten in twenty league games, fresh from a ten-day break; Sutton are eleventh with one win in four.",
   "rule": 2,
   "sources": [
    {
-    "title": "Match preview: Sutton United (H)",
-    "url": "https://www.borehamwoodfootballclub.co.uk/match-preview-sutton-united-h-3/"
+    "title": "Team News: Boreham Wood (A) - Sutton United Football Club",
+    "url": "https://www.suttonunited.net/team-news-boreham-wood-away/"
    },
    {
-    "title": "Chairman's notes: Sutton United (H)",
-    "url": "https://www.borehamwoodfootballclub.co.uk/chairmans-notes-sutton-united-h-2/"
+    "title": "National League Predictions & Betting Tips: Tuesday 8th December",
+    "url": "https://news.williamhill.com/football/national-league/national-league-predictions-and-betting-tips-for-tuesday-8th-december-2026/"
    },
    {
-    "title": "Callum Reynolds joins Bedford Town on loan",
-    "url": "https://www.borehamwoodfootballclub.co.uk/callum-reynolds-joins-bedford-town-on-loan/"
+    "title": "Boreham Wood Football Club Official Website",
+    "url": "https://www.borehamwoodfootballclub.co.uk/"
    },
    {
-    "title": "Boreham Wood vs Sutton Utd: table and form",
-    "url": "https://footballpredictions.ai/football-predictions/boreham-wood-vs-sutton-utd-predictions-tips-08-dec-2026/"
+    "title": "Ticket Information: Sutton United (H) - Boreham Wood Football Club",
+    "url": "https://www.borehamwoodfootballclub.co.uk/ticket-information-sutton-united-h/"
    }
   ],
   "verdict": "clear"
