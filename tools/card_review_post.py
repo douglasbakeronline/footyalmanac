@@ -492,6 +492,13 @@ def calls_section(r):
 REVIEW_DAY = "2026-11-30"
 WITHDRAWN_FROM = "2026-11-26"   # the publication log records withdrawals from here (publog.py)
 HOLD_REVIEW_AT = 10             # settled withdrawn groups before a hold band is pre-registered
+# 8 Dec 2026: the hold band named before it is read (claude/card-withdrawn-margin-2026-12-08.md).
+# `hold1` would hold a published group whose only failure at a re-check is the
+# value demand missed by under HOLD1_POINTS points. The build keeps each
+# withdrawal's margin from 8 Dec (publog `goneMiss`); the row reads those
+# groups alone, due at HOLD_REVIEW_AT settled landing at or above the model.
+HOLD1_POINTS = 1.0
+MARGIN_FROM = "2026-12-08"      # the first day the publication log keeps a withdrawal's margin
 
 
 def _settled(t): return (t or {}).get("settled", 0) or 0
@@ -745,6 +752,17 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             f"{HOLD_REVIEW_AT} settled withdrawn groups (the publication log, from {WITHDRAWN_FROM}) landing at or above the model's number",
             f"{withdrawn.get('groups', 0)} withdrawn; " + (f"{won} of {n} won v {exp:.2f} expected, {_ret(withdrawn)}" if n else "none settled"),
             st, "the next session pre-registers the variant; a rule change is Douglas's")
+        # 10b. `hold1`, named 8 Dec 2026 (claude/card-withdrawn-margin-2026-12-08.md):
+        # the withdrawn groups whose only failure was the value demand missed by
+        # under HOLD1_POINTS, read from the margins the build keeps from MARGIN_FROM.
+        h = withdrawn.get("sub1") or {}
+        hn, hw, he = _settled(h), h.get("won", 0), h.get("expected", 0) or 0
+        hst = ("**due**" if hw >= he else "reviewed, no hold band") if hn >= HOLD_REVIEW_AT else "waiting"
+        row(f"Hold band `hold1` (value demand missed by under {HOLD1_POINTS:g} point)",
+            f"{HOLD_REVIEW_AT} settled such withdrawn groups (margins kept from {MARGIN_FROM}) landing at or above the model's number",
+            f"{withdrawn.get('margined', 0)} withdrawal(s) with a margin, {h.get('groups', 0)} under {HOLD1_POINTS:g} point; "
+            + (f"{hw} of {hn} won v {he:.2f} expected, {_ret(h)}" if hn else "none settled"),
+            hst, "Douglas (a Card rule change the pool replay cannot test)")
     # 11. The Bookies mark (29 Nov 2026). claude/bookies-mark-2026-11-20.md
     # asked for `tools/market_gap.py` at the 30 Nov review: "if marked picks
     # stop landing under the model, the mark goes". Display only, so the next
@@ -1656,8 +1674,10 @@ def withdrawn_card_groups(archive, span, now=None):
             seen = _instant(e.get("lastSeen"))
             reads = [x for x in short.get(d) or [] if isinstance(x, dict) and _instant(x.get("at"))
                      and (seen is None or _instant(x.get("at")) > seen) and _instant(x.get("at")) <= gone]
-            why = None
-            if reads:
+            why, miss = None, [m for m in e.get("goneMiss") or [] if isinstance(m, dict)]
+            if miss:
+                why = "; ".join(_miss_text(m) for m in miss)
+            elif reads:
                 r = reads[-1]
                 clear = {c[0] for c in r.get("clear") or [] if isinstance(c, (list, tuple)) and c}
                 off = [str(l.get("pick")) for l in legs if l.get("pick") not in clear]
@@ -1666,8 +1686,35 @@ def withdrawn_card_groups(archive, span, now=None):
             out.append({"day": d, "name": name, "first": e.get("firstSeen"), "gone": e.get("gone"), "builds": e.get("builds"),
                         "picks": [(str(l.get("pick")), l.get("when")) if l.get("when") else str(l.get("pick")) for l in legs],
                         "price": last.get("bookOdds") or last.get("odds"), "book": last.get("book"),
-                        "stake": last.get("stake") or 1, "p": last.get("p"), "why": why})
+                        "stake": last.get("stake") or 1, "p": last.get("p"), "why": why,
+                        "band": hold_band(miss)})
     return out
+
+
+def _miss_text(m):
+    """One failing leg in words, with the margin where the build kept it."""
+    pk = m.get("pick")
+    if m.get("cond") == "value" and m.get("gap") is not None:
+        out = f"{pk} missed the value demand by {abs(m['gap']):.1f} point(s)"
+        if m.get("model") is not None and m.get("fair") is not None:
+            out += f" (model {m['model'] * 100:.1f}% v the bookmakers' {m['fair'] * 100:.1f}%)"
+        return out
+    if m.get("cond") == "board": return f"{pk} no longer on the board"
+    if m.get("cond") in ("price", "chance", "rule"):
+        return {"price": "the combined price left its band", "chance": "the combined chance fell under its floor",
+                "rule": "the Card rule changed"}[m["cond"]]
+    return str(m.get("fault") or f"{pk} failed the rule")
+
+
+def hold_band(miss):
+    """8 Dec 2026: "sub1" when every failure is the value demand missed by
+    under HOLD1_POINTS points (what `hold1` would have held), "other" when
+    anything else failed, None when the build kept no margin (before
+    MARGIN_FROM)."""
+    miss = [m for m in miss or [] if isinstance(m, dict)]
+    if not miss: return None
+    ok = all(m.get("cond") == "value" and m.get("gap") is not None and m["gap"] > -HOLD1_POINTS for m in miss)
+    return "sub1" if ok else "other"
 
 
 def _withdrawn_settled(w, rows):
@@ -1696,8 +1743,13 @@ def withdrawn_tally(archive="groupings-archive", today_=None, now=None, ledger=N
     w = withdrawn_card_groups(archive, span, now)
     rows = (_ledger_rows() if ledger is None else ledger) if w else []
     _, tally, staked, back, exp = _withdrawn_settled(w, rows)
+    sub = [g for g in w if g.get("band") == "sub1"]
+    _, t1, s1, b1, e1 = _withdrawn_settled(sub, rows)
     return {"groups": len(w), "settled": tally["won"] + tally["lost"], "won": tally["won"], "expected": round(exp, 4),
-            "unitsStaked": staked, "unitsReturned": back}
+            "unitsStaked": staked, "unitsReturned": back,
+            "margined": sum(1 for g in w if g.get("band")),
+            "sub1": {"groups": len(sub), "settled": t1["won"] + t1["lost"], "won": t1["won"], "expected": round(e1, 4),
+                     "unitsStaked": s1, "unitsReturned": b1}}
 
 
 def withdrawn_lines(span, archive="groupings-archive", now=None, ledger=None):
