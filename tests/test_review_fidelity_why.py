@@ -85,6 +85,38 @@ class TestUnsettledInPool(unittest.TestCase):
         self.assertIn("- page: 11-28 A, B, E: at first prices in the pool at the model's estimate only: E", out)
 
 
+class TestMovedInPool(unittest.TestCase):
+    """8 Dec 2026: Tatjana Maria (2 Dec's Card) moved to 3 Dec; the pool keeps
+    the fixture on its latest placement (groupings.pool_rows), so the replay
+    reads it on 3 Dec. The review had said "no result on file yet" for six
+    days while the result sat graded; it now names the day it moved to."""
+    def test_moved_pick_names_its_day(self):
+        import gzip
+        r = rep([], {"2026-12-02": {"A": "", "B": ""}})
+        rec = {"cardLiveRule": 14, "days": [{"date": "2026-12-02", "groups": [grp(["A", "B", "M"], status="lost")]}]}
+        r["to"] = "2026-12-03"
+        row = {"sport": "tennis", "event": "P v M", "pick": "M", "id": "186914", "priced": {"fair": 0.75, "odds": 1.25}}
+        with tempfile.TemporaryDirectory() as t:
+            with gzip.open(os.path.join(t, "pool-2026-12-02.json.gz"), "wt") as f:
+                json.dump({"legs": [dict(row, when="2026-12-02T15:05:00Z", firstAt="2026-12-01T20:52:11Z")]}, f)
+            with gzip.open(os.path.join(t, "pool-2026-12-03.json.gz"), "wt") as f:
+                json.dump({"legs": [dict(row, when="2026-12-03T16:30:00Z", firstAt="2026-12-03T00:45:10Z")]}, f)
+            out = C.fidelity_why(rec, r, None, today_="2026-12-04", archive=t)
+        self.assertIn("- page: 12-02 A, B, M: at first prices in the pool, moved to 12-03 (replayed there): M", out)
+
+    def test_unmoved_pick_keeps_old_words(self):
+        import gzip
+        r = rep([], {"2026-11-28": {"A": "", "B": ""}})
+        rec = {"cardLiveRule": 14, "days": [{"date": "2026-11-28", "groups": [grp(["A", "B", "U"], status="lost")]}]}
+        r["to"] = "2026-11-29"
+        with tempfile.TemporaryDirectory() as t:
+            with gzip.open(os.path.join(t, "pool-2026-11-29.json.gz"), "wt") as f:
+                json.dump({"legs": [{"sport": "football", "event": "U v X", "pick": "U", "when": "2026-11-29T01:00:00Z",
+                                     "priced": {"fair": 0.645, "odds": 1.4}}]}, f)
+            out = C.fidelity_why(rec, r, None, today_="2026-11-29", archive=t)
+        self.assertIn("- page: 11-28 A, B, U: at first prices in the pool, no result on file yet: U", out)
+
+
 class TestLegFaults(unittest.TestCase):
     def test_reason_without_the_name_and_sport_off_left_out(self):
         G = R.G
