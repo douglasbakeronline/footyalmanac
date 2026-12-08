@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-07",
+ "published": "2026-12-08T00:31:52Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.6,
+   "p": 0.5371,
+   "pFair": 0.3539,
+   "implied": 0.3846,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "nba",
+     "event": "Indiana Pacers v Miami Heat",
+     "home": "Indiana Pacers",
+     "away": "Miami Heat",
+     "pick": "Miami Heat",
+     "comp": "NBA",
+     "when": "2026-12-08T00:00Z",
+     "date": "2026-12-08",
+     "id": "401937103",
+     "pModel": 0.6812,
+     "p": 0.6812,
+     "hit": 0.769,
+     "n": 658,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401937103",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-08T00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "neutral": false,
+      "pHome": 0.3188,
+      "pick": "Miami Heat",
+      "confidence": 0.6812,
+      "tier": "Firm",
+      "eloH": 1420,
+      "eloA": 1589,
+      "gamesH": 309,
+      "gamesA": 281,
+      "hfa": 25,
+      "eloDiff": -143.9,
+      "line": {
+       "spread": -1.5,
+       "total": 236.5,
+       "mlH": -115.0,
+       "mlA": -103.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6776,
+       "n": 183,
+       "cumHit": 0.769,
+       "cumN": 658
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "127-119",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "124-107",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "L",
+        "score": "107-108",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "87-111",
+        "opp": "Philadelphia 76ers",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "W",
+        "score": "125-120",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-11-24"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "125-121",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "W",
+        "score": "105-100",
+        "opp": "Atlanta Hawks",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "124-119",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "108-105",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "104-111",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-11-25"
+       }
+      ],
+      "recordH": {
+       "w": 8,
+       "l": 14,
+       "d": 0
+      },
+      "recordA": {
+       "w": 14,
+       "l": 7,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-10-31",
+        "home": "Miami Heat",
+        "away": "Indiana Pacers",
+        "score": "145-125"
+       },
+       {
+        "date": "2026-03-29",
+        "home": "Indiana Pacers",
+        "away": "Miami Heat",
+        "score": "135-118"
+       },
+       {
+        "date": "2026-01-11",
+        "home": "Indiana Pacers",
+        "away": "Miami Heat",
+        "score": "123-99"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.97,
+     "margin": 1.0424,
+     "opp": 1.87,
+     "src": "ESPN, Draft Kings moneyline",
+     "pricedAt": "2026-12-07T04:51:36Z",
+     "implied": 0.5076,
+     "pTested": 0.6776,
+     "fair": 0.487,
+     "edge": -0.0406,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.97
+    },
+    {
+     "sport": "nfl",
+     "event": "Seattle Seahawks v Dallas Cowboys",
+     "home": "Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "pick": "Seattle Seahawks",
+     "comp": "NFL",
+     "when": "2026-12-08T01:15Z",
+     "date": "2026-12-08",
+     "id": "401873108",
+     "pModel": 0.7885,
+     "p": 0.7885,
+     "hit": 0.7727,
+     "n": 66,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401873108",
+      "sport": "nfl",
+      "label": "NFL",
+      "feed": "football/nfl",
+      "when": "2026-12-08T01:15Z",
+      "home": "Seattle Seahawks",
+      "away": "Dallas Cowboys",
+      "neutral": false,
+      "pHome": 0.7885,
+      "pick": "Seattle Seahawks",
+      "confidence": 0.7885,
+      "tier": "Strong",
+      "eloH": 1632,
+      "eloA": 1454,
+      "gamesH": 65,
+      "gamesA": 64,
+      "hfa": 50,
+      "eloDiff": 228.6,
+      "line": {
+       "spread": -6.5,
+       "total": 51.5,
+       "mlH": -308.0,
+       "mlA": 251.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7428,
+       "n": 35,
+       "cumHit": 0.7727,
+       "cumN": 66
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "17-20",
+        "opp": "San Francisco 49ers",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "21-13",
+        "opp": "Las Vegas Raiders",
+        "home": false,
+        "date": "2026-11-15"
+       },
+       {
+        "r": "W",
+        "score": "17-3",
+        "opp": "Arizona Cardinals",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "r": "L",
+        "score": "17-34",
+        "opp": "Chicago Bears",
+        "home": true,
+        "date": "2026-11-03"
+       },
+       {
+        "r": "W",
+        "score": "20-3",
+        "opp": "Kansas City Chiefs",
+        "home": true,
+        "date": "2026-10-26"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "38-39",
+        "opp": "Philadelphia Eagles",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "51-30",
+        "opp": "Tennessee Titans",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "L",
+        "score": "40-46",
+        "opp": "San Francisco 49ers",
+        "home": true,
+        "date": "2026-11-15"
+       },
+       {
+        "r": "W",
+        "score": "27-23",
+        "opp": "Indianapolis Colts",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "r": "L",
+        "score": "30-33",
+        "opp": "Arizona Cardinals",
+        "home": true,
+        "date": "2026-11-01"
+       }
+      ],
+      "recordH": {
+       "w": 6,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 7,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2023-12-01",
+        "home": "Dallas Cowboys",
+        "away": "Seattle Seahawks",
+        "score": "41-35"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.32,
+     "margin": 1.0425,
+     "opp": 3.51,
+     "src": "ESPN, Draft Kings moneyline",
+     "pricedAt": "2026-12-07T04:51:36Z",
+     "implied": 0.7576,
+     "pTested": 0.7428,
+     "fair": 0.7267,
+     "edge": -0.0408,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.32
+    }
+   ],
+   "tested": 0.3495,
+   "short": false,
+   "tiers": [
+    "reserve"
+   ],
+   "bestOdds": 2.6,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-07T04:51:28Z",
+   "checked": "2026-12-07T04:51:28Z",
+   "lockAt": "2026-12-08T00:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-08T00:31:52Z"
+  }
+ ]
+}

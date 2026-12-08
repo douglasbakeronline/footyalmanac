@@ -40,6 +40,36 @@
   "sources": [],
   "verdict": "unread"
  },
+ "Boreham Wood v Sutton Utd|Boreham Wood": {
+  "at": "2026-12-08T00:31:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Sutton get back Brandon Njoku and Joe Knight from suspension and Omar Mussa from illness, while no Boreham Wood absences are reported.",
+  "numbers": "Boreham Wood: 1st, 54 points from 20 games (17 wins, 3 draws, no defeats), goals 56 for and 23 against, league form W W W D W. Sutton: 11th, 28 points from 20 (8 wins, 4 draws, 8 defeats), goals 21 for and 26 against, league form L D W L W.",
+  "reads": 1,
+  "reason": "Unbeaten league leaders Boreham Wood host 11th-placed Sutton, who return Njoku, Knight and Mussa but have won only eight of 20. No Wood absences reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National League Table - Sky Sports",
+    "url": "https://www.skysports.com/national-league-table"
+   },
+   {
+    "title": "Team News: Boreham Wood (A) - Sutton United Football Club",
+    "url": "https://www.suttonunited.net/team-news-boreham-wood-away/"
+   },
+   {
+    "title": "Boreham Wood Tables & Standings - Goal",
+    "url": "https://www.goal.com/en/team/boreham-wood/table/445y92nkbkin98swvnc76k318"
+   },
+   {
+    "title": "Boreham Wood Football Club Official Website",
+    "url": "https://www.borehamwoodfootballclub.co.uk/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Ebbsfleet United v Slough Town|Ebbsfleet United": {
   "at": "2026-12-07T16:08:29Z",
   "call": "banker",
@@ -96,6 +126,66 @@
    {
     "title": "NEWS | Harborough Home Game Brought Forward",
     "url": "https://herefordfc.co.uk/2026/11/news-harborough-home-game-brought-forward/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "South Shields v Scarborough Athletic|South Shields": {
+  "at": "2026-12-08T00:31:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: no injury, suspension or rotation news found for either side, and Shields' next game is the FA Trophy at Bridlington Town on Saturday.",
+  "numbers": "South Shields: 1st, 42 points from 19, 40 scored and 25 conceded; last six W W W W D W (3-1 King's Lynn, 1-1 Telford, 2-1 Worksop, 4-2 Bedford, 1-0 Worksop in the Trophy, 5-1 Southport). Scarborough Athletic: 20th, 20 points from 20, W5 D5 L10, GD -5; recent results include a 1-1 draw at Harborough, a 0-0 draw at Spennymoor (won on penalties in the Trophy) and a 2-1 loss at Oxford City.",
+  "reads": 1,
+  "reason": "Leaders South Shields are unbeaten in ten, with five wins in their last six, and host 20th-placed Scarborough, who have won five of 20 and lost 10.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National League North Table - Sky Sports",
+    "url": "https://www.skysports.com/national-league-north-table"
+   },
+   {
+    "title": "South Shields fixtures and results - Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/south-shields/fixtures-results"
+   },
+   {
+    "title": "Match Report South Shields 3-1 King's Lynn Town",
+    "url": "https://kltown.co.uk/news/2026/12/05/match-report-south-shields-3-1-king-s-lynn-town"
+   },
+   {
+    "title": "Harborough Town 1-1 Scarborough Athletic - Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/match/2026-2027/national-league-north/harborough-town/scarborough-athletic/573210"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Southend v Boston United|Southend": {
+  "at": "2026-12-08T00:31:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: a Southend fan hub lists no injured players, and Southend's next match is the FA Trophy home tie with Dartford on 12 December.",
+  "numbers": "Southend were fourth after beating Forest Green and have since won at Hartlepool and drawn 1-1 with Harrogate. Their last six are L W L W W D, with 42 scored and 31 conceded after 18 games. Boston are 21st with 18 points from 18 games, 21 scored and 32 conceded, and a recent run of L L W W L.",
+  "reads": 1,
+  "reason": "Southend are among the top four with Dyer's side unbeaten in three, while 21st-placed Boston United have lost 10 of 18. No injuries or suspensions are reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southend vs Boston United: Live Scores, Lineups, H2H & Odds (365Scores)",
+    "url": "https://www.365scores.com/football/match/national-league-4/boston-united-southend-34-10020-4"
+   },
+   {
+    "title": "Blues return to winning ways at Rovers (Yellow Advertiser)",
+    "url": "https://www.yellowad.co.uk/blues-return-to-winning-ways-at-rovers/"
+   },
+   {
+    "title": "Southend stalemate (Yellow Advertiser)",
+    "url": "https://www.yellowad.co.uk/southend-stalemate-6/"
+   },
+   {
+    "title": "Southend News, Fixtures & England National League Table",
+    "url": "https://southendunitednews.co.uk/"
    }
   ],
   "verdict": "clear"
