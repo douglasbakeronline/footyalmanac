@@ -187,3 +187,65 @@ class PinnWireSameTime(unittest.TestCase):
         l = leg("Bath", "Bristol", p=0.80)
         r = run([l], [ev("Bath", "Bristol", ml={})])
         self.assertNotIn("noGameAt", r)
+
+
+class PinnWireCompetitionRead(unittest.TestCase):
+    """8 Dec 2026: a Card-reachable leg Pinnacle lists under no name of its
+    own is read against its competition's events on the feed (`inComp`), so
+    the log tells a spelling from a tournament the feed does not carry; and
+    the same-time sample takes one leg of each sport first."""
+
+    def tennis(self, when="2026-12-09T13:00:00Z", p=0.76):
+        return {"sport": "tennis", "comp": "Next Gen ATP Finals Group Stage", "players": ["Rei Sakamoto", "Moise Kouame"],
+                "pick": "Rei Sakamoto", "event": "Rei Sakamoto v Moise Kouame", "date": when[:10], "when": when, "pModel": p, "p": p}
+
+    def test_competition_on_the_feed_under_other_names(self):
+        l = self.tennis()
+        evs = [dict(ev("Sakamoto R", "Kouame M", starts="2026-12-09T13:00:00Z"), league_name="ATP Next Gen Finals - Jeddah"),
+               dict(ev("Fonseca J", "Tien L", starts="2026-12-09T17:00:00Z"), league_name="ATP Next Gen Finals - Jeddah"),
+               dict(ev("A Player", "B Player", starts="2026-12-09T13:00:00Z"), league_name="ITF Men Hamilton - R1")]
+        r = run([l], evs)
+        m = r["noGame"][0]
+        self.assertEqual(m["near"], [])
+        self.assertEqual(m["inCompN"], 2)
+        self.assertEqual(m["inComp"][0], "Sakamoto R v Kouame M [ATP Next Gen Finals - Jeddah]")
+        self.assertIn("nothing sharing a name; its competition: Sakamoto R v Kouame M [ATP Next Gen Finals - Jeddah], "
+                      "Fonseca J v Tien L [ATP Next Gen Finals - Jeddah])", G.pinnwire_miss_line(r))
+
+    def test_competition_not_on_the_feed(self):
+        l = self.tennis()
+        r = run([l], [dict(ev("A Player", "B Player", starts="2026-12-09T13:00:00Z"), league_name="ITF Men Hamilton - R1")])
+        self.assertEqual((r["noGame"][0]["inComp"], r["noGame"][0]["inCompN"]), ([], 0))
+        self.assertIn("nothing sharing a name; competition not on the feed)", G.pinnwire_miss_line(r))
+
+    def test_generic_words_do_not_match(self):
+        # "Group Stage", "ATP", "Finals" alone are not the competition
+        self.assertEqual(G._pw_in_comp("ATP Finals Group Stage", [dict(ev("X", "Y"), league_name="WTA Finals Group Stage")], None), ([], 0))
+
+    def test_far_events_left_out(self):
+        l = self.tennis()
+        r = run([l], [dict(ev("Sakamoto R", "Kouame M", starts="2026-12-20T13:00:00Z"), league_name="ATP Next Gen Finals")])
+        self.assertEqual(r["noGame"][0]["inCompN"], 0)
+
+    def test_leg_with_a_near_name_gets_no_competition_read(self):
+        l = leg("Stade Montois", "Racing 92", when="2026-12-05T20:00:00Z", p=0.89)
+        r = run([l], [dict(ev("Mont-de-Marsan", "Racing 92", starts="2026-12-05T20:05:00Z"), league_name="Pro D2")])
+        self.assertNotIn("inComp", r["noGame"][0])
+
+    def test_same_time_sample_takes_each_sport_first(self):
+        evs = [dict(ev("Kent", "Akron", starts="2026-12-09T03:00:00Z"), league_name="NCAA")]
+        L = [dict(leg(f"Home {i}", f"Away {i}", when=f"2026-12-08T2{i}:00:00Z", p=0.70), sport="ncaab", comp="NCAA") for i in range(5)]
+        L.append(self.tennis(when="2026-12-09T01:00:00Z"))
+        at = run(L, evs)["noGameAt"]
+        self.assertEqual([m["sport"] for m in at["sample"]], ["ncaab", "tennis", "ncaab", "ncaab"])
+        self.assertIn("; tennis Rei Sakamoto v Moise Kouame 09 01:00 = nothing", G.pinnwire_why_line(run(L, evs)))
+
+
+class PinnWireCollegeSpelling(unittest.TestCase):
+    def test_umkc_prices_kansas_city(self):
+        # 8 Dec 2026 11:05 UTC build: "UMKC v Denver [NCAA]" at the board's 23:30 start
+        l = dict(leg("Kansas City Roos", "Denver Pioneers", when="2026-12-08T23:30:00Z", p=0.775, pick="Denver Pioneers"),
+                 sport="ncaab", comp="NCAA")
+        r = run([l], [dict(ev("UMKC", "Denver", starts="2026-12-08T23:30:00Z", ml={"home": 3.1, "away": 1.38}), league_name="NCAA")])
+        self.assertEqual((l.get("odds"), l.get("opp"), r["matched"]), (1.38, 3.1, 1))
+        self.assertFalse(G.pw_same("UMKC", "Denver Pioneers"))

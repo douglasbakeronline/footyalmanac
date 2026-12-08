@@ -78,3 +78,11 @@ build for every sport, so the college legs cost no call, and the line keeps
 saying so if the feed adds them back. The tennis legs (8, the Next Gen ATP
 Finals among them) were not in the sample; the next lines will show them once
 the college legs have started.
+
+## Second read (8 Dec 2026, the 11:05 UTC build)
+
+The first read does not hold. The same-start leagues now include NCAA 42 and
+the sample set "UMKC v Denver [NCAA]" beside the board's Denver Pioneers at
+Kansas City Roos (8 Dec 23:30): Pinnacle lists college games under short
+school names. "UMKC" is mapped; the rest is in
+`claude/pinnwire-competition-2026-12-08.md`.

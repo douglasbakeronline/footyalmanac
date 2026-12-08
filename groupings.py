@@ -1688,6 +1688,10 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
 # names are API-Sports'.
 PW_SPELLINGS = {
     "Stade Toulousain": "Toulouse",
+    # 8 Dec 2026: the 11:05 UTC build's same-start read set Pinnacle's
+    # "UMKC v Denver [NCAA]" beside the board's Denver Pioneers at Kansas City
+    # Roos (8 Dec 23:30); "Denver" already matches by name
+    "Kansas City Roos": "UMKC",
 }
 
 
@@ -1713,9 +1717,43 @@ def _pw_miss(l, events, t, why):
         st = parse(ev.get("starts") or ev.get("start_ts"))
         if t and st and abs((t - st).total_seconds()) > PW_NEAR_H * 3600: continue
         near.append(f"{h} v {a}" + (f" {st.strftime('%d %H:%M')}" if st else ""))
-    return {"sport": l["sport"], "comp": l.get("comp") or l.get("tournament") or "?",
-            "event": " v ".join(names), "when": l.get("when") or l.get("date"),
-            "pModel": round(l.get("pModel") or 0, 3), "why": why, "near": near[:4]}
+    comp = l.get("comp") or l.get("tournament") or "?"
+    out = {"sport": l["sport"], "comp": comp,
+           "event": " v ".join(names), "when": l.get("when") or l.get("date"),
+           "pModel": round(l.get("pModel") or 0, 3), "why": why, "near": near[:4]}
+    if why == "noGame" and not near:
+        out["inComp"], out["inCompN"] = _pw_in_comp(comp, events, t)
+    return out
+
+
+# 8 Dec 2026: words a competition name shares with many others, left out when
+# a Card-reachable leg's competition is looked for on Pinnacle's feed by the
+# league name of its events (_pw_in_comp).
+PW_COMP_STOP = {"group", "stage", "round", "r1", "r2", "r3", "qualifying", "qualification",
+                "men", "mens", "women", "womens", "singles", "doubles", "league", "cup", "of",
+                "and", "final", "finals", "day", "week", "atp", "wta", "itf", "challenger",
+                "ncaa", "division", "regular", "season", "s", "1", "2", "3"}
+
+
+def _pw_in_comp(comp, events, t):
+    """The events within PW_NEAR_H of a leg's start whose league name shares a
+    distinctive word with the leg's competition (8 Dec 2026): a Card-reachable
+    tennis leg (Rei Sakamoto v Moise Kouame, Next Gen ATP Finals, 76%) sat
+    "nothing sharing a name" build after build, which cannot tell a spelling
+    (the tournament is there, the players named another way) from a
+    tournament the feed does not carry. Up to three as "home v away [league]",
+    and how many there are in all."""
+    words = set(norm(comp).split()) - PW_COMP_STOP
+    if not words: return [], 0
+    hits = []
+    for ev in events:
+        lg = str(ev.get("league_name") or "")
+        if not lg or not (words & set(norm(lg).split())): continue
+        st = parse(ev.get("starts") or ev.get("start_ts"))
+        if t and st and abs((t - st).total_seconds()) > PW_NEAR_H * 3600: continue
+        hits.append((st.isoformat() if st else "9", f"{ev.get('home', '')} v {ev.get('away', '')} [{lg}]"))
+    hits.sort()
+    return [h for _, h in hits[:3]], len(hits)
 
 
 def _pw_shape(ev):
@@ -1747,15 +1785,21 @@ def _pw_same_time(not_listed, events):
         st = parse(ev.get("starts") or ev.get("start_ts"))
         if st: starts.append((st, ev))
     last = max((st for st, _ in starts), default=None)
-    leagues, after, sample = Counter(), 0, []
+    leagues, after, read = Counter(), 0, []
     for l, names, t in sorted(not_listed, key=lambda x: x[0].get("when") or "9"):
         if not t: continue
         if last and t > last: after += 1; continue
         same = [ev for st, ev in starts if abs((st - t).total_seconds()) <= PW_SAME_MIN * 60]
         for ev in same: leagues[str(ev.get("league_name") or "?")] += 1
-        if len(sample) < PW_SAME_SAMPLE:
-            sample.append({"sport": l.get("sport"), "event": " v ".join(names), "when": t.strftime("%d %H:%M"),
-                           "same": [f"{ev.get('home', '')} v {ev.get('away', '')} [{ev.get('league_name') or '?'}]" for ev in same[:3]]})
+        read.append({"sport": l.get("sport"), "event": " v ".join(names), "when": t.strftime("%d %H:%M"),
+                     "same": [f"{ev.get('home', '')} v {ev.get('away', '')} [{ev.get('league_name') or '?'}]" for ev in same[:3]]})
+    # 8 Dec 2026: the soonest leg of each sport first, then the soonest of the
+    # rest. The sample had been the soonest four, all college basketball, so
+    # the tennis and rugby legs the Card can take never showed.
+    first, seen = [], set()
+    for m in read:
+        if m["sport"] not in seen: seen.add(m["sport"]); first.append(m)
+    sample = (first + [m for m in read if m not in first])[:max(PW_SAME_SAMPLE, len(first))]
     return {"leagues": dict(leagues.most_common(6)), "after": after,
             "lastStart": last.strftime("%Y-%m-%dT%H:%M") if last else None, "sample": sample}
 
@@ -1791,7 +1835,7 @@ def pinnwire_why_line(r):
         if at.get("after"):
             line += f"; {at['after']} after the feed's last start {at.get('lastStart')}"
         for m in at.get("sample") or []:
-            line += f"; {m['event']} {m['when']} = " + (" / ".join(m["same"]) if m["same"] else "nothing")
+            line += f"; {m.get('sport') or '?'} {m['event']} {m['when']} = " + (" / ".join(m["same"]) if m["same"] else "nothing")
     if r.get("noPriceShape"):
         line += f" | no money line, feed shape: {json.dumps(r['noPriceShape'], separators=(',', ':'))}"
     return line[:2500]
@@ -1803,8 +1847,17 @@ def pinnwire_miss_line(r):
     return (f"  pinnwire noGame: {r.get('noGameN', len(r['noGame']))} Card-reachable: " + "; ".join(
         f"{m['comp']}: {m['event']} ({m['pModel']:.0%}"
         + (", kick-off differs" if m["why"] == "kickoff" else ", listed, no money line" if m["why"] == "noPrice" else "")
-        + (f"; near: {', '.join(m['near'])}" if m["near"] else "; nothing sharing a name") + ")"
+        + (f"; near: {', '.join(m['near'])}" if m["near"] else "; nothing sharing a name") + _pw_comp_bit(m) + ")"
         for m in r["noGame"]))[:2500]
+
+
+def _pw_comp_bit(m):
+    """The competition read on a "pinnwire noGame:" leg (8 Dec 2026): its
+    competition's events on the feed, or that none is there."""
+    if "inComp" not in m: return ""
+    if not m["inComp"]: return "; competition not on the feed"
+    more = m.get("inCompN", 0) - len(m["inComp"])
+    return "; its competition: " + ", ".join(m["inComp"]) + (f" (+{more})" if more > 0 else "")
 
 def price_source_line(name, r):
     """One price source's part of the build log's "prices:" line (11 Nov
