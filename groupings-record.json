@@ -1,21 +1,21 @@
 {
- "graded": "2026-12-08T00:54:13Z",
+ "graded": "2026-12-08T04:53:02Z",
  "overall": {
   "groups": 186,
-  "settled": 185,
+  "settled": 186,
   "won": 55,
-  "z": -1.81,
-  "lost": 130,
-  "pending": 1,
-  "legs": 692,
-  "legsWon": 503,
+  "z": -1.89,
+  "lost": 131,
+  "pending": 0,
+  "legs": 694,
+  "legsWon": 504,
   "returned": 152.17,
-  "staked": 185,
+  "staked": 186,
   "returnedBest": 158.28,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 66.61,
-  "unitsStaked": 228,
+  "expected": 67.15,
+  "unitsStaked": 229,
   "unitsReturned": 176.01,
   "unitsReturnedBest": 182.43,
   "clv": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 154,
-   "won": 130,
-   "rate": 0.8442,
-   "quoted": 0.8705,
-   "returned": 145.51,
-   "ret": -0.0551
+   "n": 161,
+   "won": 137,
+   "rate": 0.8509,
+   "quoted": 0.8731,
+   "returned": 152.71,
+   "ret": -0.0515
   },
   "notAtBook": {
    "n": 330,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 74,
-     "won": 65,
-     "rate": 0.8784,
-     "quoted": 0.9091,
-     "returned": 69.5,
-     "ret": -0.0608
+     "n": 81,
+     "won": 72,
+     "rate": 0.8889,
+     "quoted": 0.911,
+     "returned": 76.7,
+     "ret": -0.0531
     },
     "notAtBook": {
      "n": 315,
@@ -803,20 +803,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 19,
-   "landed": 13,
-   "rate": 0.6842,
-   "model": 0.7429,
-   "fair": 0.6992,
-   "zModel": -0.6
+   "legs": 24,
+   "landed": 18,
+   "rate": 0.75,
+   "model": 0.7775,
+   "fair": 0.7513,
+   "zModel": -0.33
   },
   "caution": {
-   "legs": 41,
-   "landed": 25,
-   "rate": 0.6098,
-   "model": 0.7437,
-   "fair": 0.6734,
-   "zModel": -2.01
+   "legs": 47,
+   "landed": 30,
+   "rate": 0.6383,
+   "model": 0.7551,
+   "fair": 0.6939,
+   "zModel": -1.92
   },
   "against": {
    "legs": 1,
@@ -828,12 +828,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 5,
-    "landed": 4,
-    "rate": 0.8,
-    "model": 0.794,
-    "fair": 0.7621,
-    "zModel": 0.03
+    "legs": 10,
+    "landed": 9,
+    "rate": 0.9,
+    "model": 0.8513,
+    "fair": 0.8505,
+    "zModel": 0.45
+   },
+   "caution": {
+    "legs": 6,
+    "landed": 5,
+    "rate": 0.8333,
+    "model": 0.8329,
+    "fair": 0.8234,
+    "zModel": 0.0
    },
    "against": {
     "legs": 1,
@@ -1342,20 +1350,20 @@
  },
  "cardDaily": {
   "groups": 21,
-  "settled": 20,
+  "settled": 21,
   "won": 7,
-  "z": -0.49,
-  "lost": 13,
-  "pending": 1,
-  "legs": 73,
-  "legsWon": 56,
+  "z": -0.72,
+  "lost": 14,
+  "pending": 0,
+  "legs": 75,
+  "legsWon": 57,
   "returned": 17.29,
-  "staked": 20,
+  "staked": 21,
   "returnedBest": 17.83,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 8.06,
-  "unitsStaked": 20,
+  "expected": 8.59,
+  "unitsStaked": 21,
   "unitsReturned": 17.29,
   "unitsReturnedBest": 17.83,
   "clv": {
@@ -1708,7 +1716,7 @@
      "wideRule": null,
      "odds": 2.6,
      "p": 0.5371,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1719,9 +1727,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 2,
+     "legsWon": 1,
+     "legsLost": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Miami Heat",
@@ -1737,8 +1745,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.6812,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "138-110",
        "opp": 1.87,
        "rule12Fault": null,
        "r12": false
@@ -1757,8 +1765,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7885,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "36-10",
        "opp": 3.51,
        "rule12Fault": null,
        "r12": false
