@@ -3061,16 +3061,33 @@ def best_card(L, used, after, name, wide=False, need=None):
             "rule": CARD_RULE, "wide": wide, "legs": legs_,
             "bestOdds": round(math.prod(max(l.get("best") or l["odds"], l["odds"]) for l in legs_), 2)}
 
-def recheck_card(g, L):
+def miss_of(l, f):
+    """8 Dec 2026: what a published leg failed by, kept with the re-check
+    log so a withdrawal says how far outside the rule the pick fell (the hold
+    band, claude/card-withdrawn-margin-2026-12-08.md). `gap` is the value
+    demand's margin in points: the model less the bookmakers' fair chance less
+    CARD_MODEL_EDGE, negative when it failed."""
+    m = {"pick": l.get("pick"), "fault": f}
+    for k_, k in (("model", "pModel"), ("fair", "fair"), ("odds", "odds")):
+        if l.get(k) is not None: m[k_] = l[k]
+    if "sees no value" in f and l.get("pModel") is not None and l.get("fair") is not None:
+        m["cond"] = "value"; m["gap"] = round((l["pModel"] - l["fair"] - (CARD_MODEL_EDGE or 0)) * 100, 2)
+    return m
+
+def recheck_card(g, L, detail=None):
     """An unlocked Card group against this build: every leg still on the
     board on the same side and passing card_fault, the group in range and
-    above its floor. (group at today's prices, []) or (None, reasons)."""
-    if g.get("rule") != CARD_RULE: return None, ["rebuilt under the current Card rule"]
+    above its floor. (group at today's prices, []) or (None, reasons).
+    `detail`, when a list, takes one miss_of entry a failing leg (8 Dec 2026)."""
+    if detail is None: detail = []
+    if g.get("rule") != CARD_RULE:
+        detail.append({"cond": "rule"}); return None, ["rebuilt under the current Card rule"]
     by = {(l["event"], l["pick"]): l for l in L}
     legs_, why = [], []
     for old in g["legs"]:
         cur = by.get((old["event"], old["pick"]))
         if cur is None:
+            detail.append({"pick": old["pick"], "cond": "board"})
             why.append(f"{old['pick']}: no longer on the board for this day (moved, postponed, flagged or the model's side changed)"); continue
         if cur.get("est") and not old.get("est") and old.get("odds"):
             # 25 Oct 2026 (review bug 8): a price source that failed this build
@@ -3083,7 +3100,7 @@ def recheck_card(g, L):
             # when this build could not read it again, as the price does
             cur = dict(cur, when=old["when"], whenSrc=old.get("whenSrc"))
         f = card_fault(cur, bool(g.get("wide")))
-        if f: why.append(f); continue
+        if f: why.append(f); detail.append(miss_of(cur, f)); continue
         nl = dict(as_card(cur, bool(g.get("wide"))), firstOdds=old.get("firstOdds", old.get("odds")))
         # 18 Nov 2026: the leg is rebuilt from this build's board, so what rule
         # 12 says of it is asked again here; until today it was dropped on the
@@ -3097,8 +3114,12 @@ def recheck_card(g, L):
     # was replaced at 05:40 after its price slipped 3.00 -> 2.86 overnight,
     # hours after Douglas had placed it. It holds within CARD_DRIFT of the band.
     o = mult_combo(legs_, lo * (1 - CARD_DRIFT), hi * (1 + CARD_DRIFT)); p = math.prod(l["p"] for l in legs_)
-    if o is None: return None, [f"combined price {math.prod(l['odds'] for l in legs_):.2f}, outside {lo:.2f} to {hi:.2f} by more than {int(CARD_DRIFT * 100)}%"]
-    if p < MIN_CHANCE[g["name"]]: return None, [f"combined chance now {pct(p)}, under the {pct(MIN_CHANCE[g['name']])} floor"]
+    if o is None:
+        detail.append({"cond": "price"})
+        return None, [f"combined price {math.prod(l['odds'] for l in legs_):.2f}, outside {lo:.2f} to {hi:.2f} by more than {int(CARD_DRIFT * 100)}%"]
+    if p < MIN_CHANCE[g["name"]]:
+        detail.append({"cond": "chance"})
+        return None, [f"combined chance now {pct(p)}, under the {pct(MIN_CHANCE[g['name']])} floor"]
     legs_.sort(key=lambda l: l.get("when") or "9")
     return {**{k: v for k, v in g.items() if k not in ("legs", "odds", "p", "implied", "status", "checked", "bestOdds")},
             "odds": round(o, 2), "p": round(p, 4), "implied": round(math.prod(l["implied"] for l in legs_), 4),
@@ -3218,13 +3239,15 @@ def build_card(L, date, now, prev=None, log=None, archived=None, taken=None):
                 log.append({"at": stamp, "name": g["name"], "rank": g["window"], "odds": g.get("odds"), "first": g.get("first"),
                             "picks": [l["pick"] for l in g["legs"]], "why": ["a pick is held by the day before's two-day group"]})
             continue
-        ng, why = recheck_card(g, by_win[g["window"]] + (nxt if g.get("span") else []))
+        miss = []
+        ng, why = recheck_card(g, by_win[g["window"]] + (nxt if g.get("span") else []), miss)
         if ng is None:
             if log is not None:
                 # 28 Nov 2026: "first" (when the page first showed the group) lets
-                # an empty day say a published group was withdrawn (cardWithdrawnHtml)
+                # an empty day say a published group was withdrawn (cardWithdrawnHtml);
+                # 8 Dec 2026: "miss" says by how much (publog keeps it with `gone`)
                 log.append({"at": stamp, "name": g["name"], "rank": g["window"], "odds": g.get("odds"), "first": g.get("first"),
-                            "picks": [l["pick"] for l in g["legs"]], "why": why})
+                            "picks": [l["pick"] for l in g["legs"]], "why": why, "miss": miss})
             continue
         ng["checked"] = stamp; ng["bench"] = []; ng["lockAt"] = iso(first_kick(ng) or lock)
         groups.append(ng); used |= {l["event"] for l in ng["legs"]}; filled.add(slot)

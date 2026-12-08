@@ -156,10 +156,28 @@ def changed(a, b):
     return {k: [a.get(k), b.get(k)] for k in WATCH if a.get(k) != b.get(k)}
 
 
-def merge(doc, seen, covered, at, source="build"):
+def _reason_key(name, picks):
+    return (str(name or ""), tuple(sorted(str(p) for p in picks or [])))
+
+
+def withdrawals(og):
+    """8 Dec 2026: {day: {(name, picks): log entry}} for the groups this build
+    withdrew (the day's re-check log stamped with its `checked` time), so the
+    log keeps why each went and by how much (`goneWhy`, `goneMiss`;
+    claude/card-withdrawn-margin-2026-12-08.md)."""
+    out = {}
+    for d in (og or {}).get("days") or []:
+        for e in d.get("log") or []:
+            if not isinstance(e, dict) or not d.get("checked") or e.get("at") != d.get("checked"): continue
+            out.setdefault(d.get("date"), {})[_reason_key(e.get("name"), e.get("picks"))] = e
+    return out
+
+
+def merge(doc, seen, covered, at, source="build", reasons=None):
     """Fold one build's items for one day into the day's log. `covered` is
     the set of kinds this build read for the day: an item of a covered kind
-    not seen is marked gone (withdrawn or replaced), never deleted."""
+    not seen is marked gone (withdrawn or replaced), never deleted. `reasons`
+    (withdrawals' entries for the day) names why and by how much."""
     items = doc.setdefault("items", {})
     for key, (kind, snap) in seen.items():
         e = items.get(key)
@@ -180,6 +198,11 @@ def merge(doc, seen, covered, at, source="build"):
     for key, e in items.items():
         if key not in seen and e["kind"] in covered and not e.get("gone") and e.get("source") == "build":
             e["gone"] = at
+            r = (reasons or {}).get(_reason_key((e.get("last") or {}).get("name"),
+                                                [l.get("pick") for l in (e.get("last") or {}).get("legs") or [] if isinstance(l, dict)]))
+            if r:
+                if r.get("why"): e["goneWhy"] = list(r["why"])
+                if r.get("miss"): e["goneMiss"] = list(r["miss"])
     return doc
 
 
@@ -205,6 +228,7 @@ def record_build(now=None, here=HERE):
     now = now or datetime.now(timezone.utc); at = iso(now)
     per_day, covered = {}, {}
     og = _load(os.path.join(here, "groupings.json"))
+    why = withdrawals(og)
     if og:
         items, days = from_groupings(og)
         for d in days: covered.setdefault(d, set()).update({"card", "daily", "list", "model", "group"})
@@ -229,7 +253,7 @@ def record_build(now=None, here=HERE):
     for day in sorted(set(per_day) | set(covered)):
         if not day: continue
         doc = load_day(day)
-        merge(doc, per_day.get(day, {}), covered.get(day, set()), at)
+        merge(doc, per_day.get(day, {}), covered.get(day, set()), at, reasons=why.get(day))
         doc["updated"] = at
         save_day(doc)
     return {d: len(v) for d, v in per_day.items()}

@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-withdrawn-margin: how far a withdrawn Card group missed the rule (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** when a build withdraws a published Card group, the margin each failing pick missed the rule by is now kept: `groupings.recheck_card` fills a `miss` list (`miss_of`: model, bookmakers' fair chance, price and the value demand's `gap` in points) on the day's re-check log, `publog.py` keeps it on the publication log item as `goneWhy` / `goneMiss`, and the nightly Card review names each withdrawal with its margin and reads a new decisions row, **Hold band `hold1`**: withdrawals whose only failure was the value demand missed by under 1 point, due at 10 settled at or above the model's number, then Douglas's call.
+
+**Evidence:** `claude/card-withdrawn-margin-2026-12-08.md`. 8 withdrawn Card groups from 26 Nov (3 of 7 settled won v 2.95 expected), some held for 20 to 64 builds; the 28 Nov hold-band note asked for the band to be named before it is read, and nothing kept the margin.
+
+**Tests:** `tests/test_withdrawn_margin.py` (5). Full suite green (1,978), `nametest.py` clear.
+
+**Files:** `groupings.py`, `publog.py`, `tools/card_review_post.py`, `tests/test_withdrawn_margin.py` (new), `claude/card-withdrawn-margin-2026-12-08.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, when a group is withdrawn, any record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-withdrawn-push: a push when a Card group is withdrawn (tag pending)
 
 **For a reader:** a Card group the page showed and then took off before its first start now sends its own push, "WITHDRAWN: ...", with its picks, the reason and that a bet already placed stands but is not graded in the record.
