@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-08T21:08:57Z",
+ "graded": "2026-12-08T22:23:24Z",
  "overall": {
   "groups": 188,
   "settled": 188,
@@ -7,8 +7,8 @@
   "z": -1.98,
   "lost": 133,
   "pending": 0,
-  "legs": 697,
-  "legsWon": 505,
+  "legs": 700,
+  "legsWon": 507,
   "returned": 152.17,
   "staked": 188,
   "returnedBest": 158.28,
@@ -27,12 +27,12 @@
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 69,
-   "landed": 46,
-   "expected": 47.9,
-   "rate": 0.6667,
-   "quoted": 0.6941,
-   "z": -0.5,
+   "legs": 71,
+   "landed": 47,
+   "expected": 49.27,
+   "rate": 0.662,
+   "quoted": 0.6939,
+   "z": -0.59,
    "tripwire": false
   },
   "nba": {
@@ -81,8 +81,8 @@
   "z": -2.61,
   "lost": 16,
   "pending": 0,
-  "legs": 52,
-  "legsWon": 30,
+  "legs": 54,
+  "legsWon": 31,
   "returned": 5.03,
   "staked": 18,
   "returnedBest": 5.21,
@@ -102,12 +102,12 @@
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 29,
-   "landed": 18,
-   "expected": 20.87,
-   "rate": 0.6207,
-   "quoted": 0.7197,
-   "z": -1.19,
+   "legs": 31,
+   "landed": 19,
+   "expected": 22.24,
+   "rate": 0.6129,
+   "quoted": 0.7175,
+   "z": -1.3,
    "tripwire": false
   },
   "nba": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 161,
-   "won": 137,
-   "rate": 0.8509,
-   "quoted": 0.8731,
-   "returned": 152.71,
-   "ret": -0.0515
+   "n": 162,
+   "won": 138,
+   "rate": 0.8519,
+   "quoted": 0.873,
+   "returned": 153.93,
+   "ret": -0.0498
   },
   "notAtBook": {
    "n": 330,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 49,
-     "won": 40,
-     "rate": 0.8163,
-     "quoted": 0.8333,
-     "returned": 47.15,
-     "ret": -0.0378
+     "n": 50,
+     "won": 41,
+     "rate": 0.82,
+     "quoted": 0.8336,
+     "returned": 48.37,
+     "ret": -0.0326
     },
     "notAtBook": {
      "n": 11,
@@ -804,20 +804,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 26,
-   "landed": 19,
-   "rate": 0.7308,
-   "model": 0.7738,
-   "fair": 0.7475,
-   "zModel": -0.54
+   "legs": 29,
+   "landed": 20,
+   "rate": 0.6897,
+   "model": 0.7606,
+   "fair": 0.7297,
+   "zModel": -0.92
   },
   "caution": {
-   "legs": 47,
-   "landed": 30,
-   "rate": 0.6383,
-   "model": 0.7551,
-   "fair": 0.6939,
-   "zModel": -1.92
+   "legs": 48,
+   "landed": 31,
+   "rate": 0.6458,
+   "model": 0.757,
+   "fair": 0.6955,
+   "zModel": -1.85
   },
   "against": {
    "legs": 1,
@@ -829,20 +829,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 12,
-    "landed": 10,
-    "rate": 0.8333,
-    "model": 0.831,
-    "fair": 0.826,
-    "zModel": 0.02
+    "legs": 15,
+    "landed": 11,
+    "rate": 0.7333,
+    "model": 0.7941,
+    "fair": 0.7772,
+    "zModel": -0.61
    },
    "caution": {
-    "legs": 6,
-    "landed": 5,
-    "rate": 0.8333,
-    "model": 0.8329,
-    "fair": 0.8234,
-    "zModel": 0.0
+    "legs": 7,
+    "landed": 6,
+    "rate": 0.8571,
+    "model": 0.8353,
+    "fair": 0.8153,
+    "zModel": 0.16
    },
    "against": {
     "legs": 1,
@@ -862,8 +862,8 @@
    "z": -2.16,
    "lost": 42,
    "pending": 0,
-   "legs": 165,
-   "legsWon": 109,
+   "legs": 167,
+   "legsWon": 110,
    "returned": 32.78,
    "staked": 56,
    "returnedBest": 33.35,
@@ -1179,8 +1179,8 @@
   "z": -1.73,
   "lost": 46,
   "pending": 0,
-  "legs": 184,
-  "legsWon": 118,
+  "legs": 186,
+  "legsWon": 119,
   "returned": 43.64,
   "staked": 62,
   "returnedBest": 44.36,
@@ -1356,8 +1356,8 @@
   "z": -0.84,
   "lost": 15,
   "pending": 0,
-  "legs": 77,
-  "legsWon": 58,
+  "legs": 78,
+  "legsWon": 59,
   "returned": 17.29,
   "staked": 22,
   "returnedBest": 17.83,
@@ -1557,8 +1557,8 @@
    "z": -2.61,
    "lost": 16,
    "pending": 0,
-   "legs": 52,
-   "legsWon": 30,
+   "legs": 54,
+   "legsWon": 31,
    "returned": 5.03,
    "staked": 18,
    "returnedBest": 5.21,
@@ -1584,8 +1584,8 @@
    "z": -1.67,
    "lost": 34,
    "pending": 0,
-   "legs": 135,
-   "legsWon": 89,
+   "legs": 137,
+   "legsWon": 90,
    "returned": 31.42,
    "staked": 46,
    "returnedBest": 31.92,
@@ -1728,9 +1728,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "BKMA II",
@@ -1806,8 +1806,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8567,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 9.79,
        "rule12Fault": null,
        "r12": false
@@ -1834,9 +1834,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
-     "legsLost": 1,
-     "legsPending": 2,
+     "legsWon": 1,
+     "legsLost": 2,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Boreham Wood",
@@ -1872,8 +1872,8 @@
        "lockBook": "William Hill",
        "est": false,
        "p": 0.6732,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "0-1",
        "opp": 6.45,
        "rule12Fault": null,
        "r12": false
@@ -1892,8 +1892,8 @@
        "lockBook": "Bet365",
        "est": false,
        "p": 0.6988,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-2",
        "opp": 5.71,
        "rule12Fault": null,
        "r12": false
