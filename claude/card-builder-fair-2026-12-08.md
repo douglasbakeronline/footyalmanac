@@ -53,8 +53,21 @@ admitting one the model refuses.
 | | m7pickhalf | 21 | 8 | 43% | -12% | +0.42 | 0.24 | 63 |
 
 Ahead at the first price, behind at the last, under 100 legs: the same
-split that kept `rule13` and the `m7near` pair waiting. Nothing to act on.
-The football-data read lands with the CI run on this pull request.
+split that kept `rule13` and the `m7near` pair waiting.
+
+## Football-data (CI, `card-legs-history.yml` on #713)
+
+| season | live | m7pickfair | m7pickhalf |
+|---|---|---|---|
+| 2025-26 (43 days) | 49 groups, 23 won v 20.1, +15.6% | 46, 20 v 18.9, +1.6%; v live -0.32 a day, p(worse) 0.89, 138 legs | 46, 22 v 19.0, +13.9%; -0.06 a day, p(worse) 0.60 |
+| 2026-27 (7 days) | 7 groups, 4 won | identical | identical |
+
+On the one full season the fair-chance builder is behind live, and halfway is
+level at best. So the winner's-curse reading does not carry to football-data's
+legs, where the model and the market agree more closely, and the pool's
+first-price lead is the pool's alone. Both variants fail the gate tonight
+(football-data 2025-26 behind, 2026-27 identical) and keep replaying; the
+builder's-choice row stays the forward test. Nothing to act on.
 
 ## Not changed
 

@@ -9,7 +9,7 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **What changed:** the Card's builder can be told which chance to maximise among the legs the rule admits (`groupings.CARD_CHOOSE_BY`, `choose_p`; live `"model"`, unchanged). Two variants pre-registered before any group replay: `m7pickfair` (the group chosen on the bookmakers' fair chance) and `m7pickhalf` (halfway), on the pool replay, the football-data seasons (`cardM7`) and the nightly decisions table under the whole gate. Every leg's quoted chance and the group's floor stay the model's.
 
-**Evidence:** `claude/card-builder-fair-2026-12-08.md`. The morning's read had the Card's chosen legs 33 of 56 v the model's 41.9 while the rule's other 168 landed on the model; the builder maximises the model's chance, so it takes the legs the model rates furthest over the price. First pool read: `m7pickfair` +0.54 units a day at the first price (p(worse) 0.05, 84 legs), -0.42 at the last (p 0.91): waiting.
+**Evidence:** `claude/card-builder-fair-2026-12-08.md`. The morning's read had the Card's chosen legs 33 of 56 v the model's 41.9 while the rule's other 168 landed on the model; the builder maximises the model's chance, so it takes the legs the model rates furthest over the price. First pool read: `m7pickfair` +0.54 units a day at the first price (p(worse) 0.05, 84 legs), -0.42 at the last (p 0.91); football-data 2025-26 behind (-0.32 a day, p(worse) 0.89, 138 legs), 2026-27 identical: fails the gate, keeps replaying.
 
 **Tests:** `tests/test_card_builder_fair.py` (5). Full suite green, `nametest.py` clear.
 
