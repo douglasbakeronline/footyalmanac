@@ -1,12 +1,12 @@
 {
- "graded": "2026-12-08T08:56:01Z",
+ "graded": "2026-12-08T10:55:45Z",
  "overall": {
-  "groups": 186,
+  "groups": 187,
   "settled": 186,
   "won": 55,
   "z": -1.89,
   "lost": 131,
-  "pending": 0,
+  "pending": 1,
   "legs": 694,
   "legsWon": 504,
   "returned": 152.17,
@@ -19,10 +19,10 @@
   "unitsReturned": 176.01,
   "unitsReturnedBest": 182.43,
   "clv": {
-   "n": 236,
+   "n": 239,
    "shortened": 88,
-   "drifted": 94,
-   "mean": -0.0016
+   "drifted": 97,
+   "mean": -0.0018
   }
  },
  "cardLegsBySport": {
@@ -742,7 +742,7 @@
    "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
    "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
    "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 1.08,
-   "football|ebbsfleet united|slough town|2026-12-08": 1.2,
+   "football|ebbsfleet united|slough town|2026-12-08": 1.22,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": 1.12,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": 1.0,
    "ncaab|vcu rams|north carolina central eagles|2026-12-08": 1.0,
@@ -754,10 +754,10 @@
    "ncaab|st. john's red storm|wagner seahawks|2026-12-08": 0,
    "ncaab|winthrop eagles|bob jones bruins|2026-12-08": -1,
    "ncaab|virginia cavaliers|bethune-cookman wildcats|2026-12-09": 0,
-   "ncaab|uconn huskies|mississippi valley state delta devils|2026-12-09": 0,
+   "ncaab|uconn huskies|mississippi valley state delta devils|2026-12-09": 1.0,
    "ncaab|northern kentucky norse|defiance yellow jackets|2026-12-09": -1,
    "ncaab|columbia lions|hofstra pride|2026-12-09": 1.4,
-   "ncaab|cornell big red|ualbany great danes|2026-12-09": 1.12,
+   "ncaab|cornell big red|ualbany great danes|2026-12-09": 1.15,
    "ncaab|george mason patriots|morgan state bears|2026-12-09": 0,
    "ncaab|notre dame fighting irish|long island university sharks|2026-12-09": -1,
    "ncaab|wake forest demon deacons|hampton pirates|2026-12-09": 1.01,
@@ -1349,12 +1349,12 @@
   }
  },
  "cardDaily": {
-  "groups": 21,
+  "groups": 22,
   "settled": 21,
   "won": 7,
   "z": -0.72,
   "lost": 14,
-  "pending": 0,
+  "pending": 1,
   "legs": 75,
   "legsWon": 57,
   "returned": 17.29,
@@ -1367,10 +1367,10 @@
   "unitsReturned": 17.29,
   "unitsReturnedBest": 17.83,
   "clv": {
-   "n": 49,
+   "n": 52,
    "shortened": 20,
-   "drifted": 20,
-   "mean": -0.0005
+   "drifted": 23,
+   "mean": -0.0015
   }
  },
  "cardListLong": {
@@ -1703,6 +1703,118 @@
   }
  },
  "days": [
+  {
+   "date": "2026-12-08",
+   "published": "2026-12-08T10:53:47Z",
+   "groups": [
+    {
+     "name": "Daily 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 1,
+     "wideRule": null,
+     "odds": 2.61,
+     "p": 0.3191,
+     "status": "pending",
+     "stake": 1,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-08T10:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 4,
+     "legs": [
+      {
+       "pick": "BKMA II",
+       "event": "BKMA II v Pyunik II",
+       "sport": "football",
+       "comp": "First League",
+       "when": "2026-12-08T10:00:00Z",
+       "odds": 1.31,
+       "best": 1.31,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7021,
+       "status": "pending",
+       "result": null,
+       "opp": 6.93,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Al Jabalain",
+       "event": "Al Jabalain v Al Jandal",
+       "sport": "football",
+       "comp": "Division 1",
+       "when": "2026-12-08T12:20:00Z",
+       "odds": 1.31,
+       "best": 1.36,
+       "lastOdds": 1.36,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7181,
+       "status": "pending",
+       "result": null,
+       "opp": 8.02,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Boreham Wood",
+       "event": "Boreham Wood v Sutton Utd",
+       "sport": "football",
+       "comp": "National League",
+       "when": "2026-12-08T19:00:00Z",
+       "odds": 1.29,
+       "best": 1.3,
+       "lastOdds": 1.3,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7388,
+       "status": "pending",
+       "result": null,
+       "opp": 7.83,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Ebbsfleet United",
+       "event": "Ebbsfleet United v Slough Town",
+       "sport": "football",
+       "comp": "National League South",
+       "when": "2026-12-08T19:45:00Z",
+       "odds": 1.18,
+       "best": 1.2,
+       "lastOdds": 1.19,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8567,
+       "status": "pending",
+       "result": null,
+       "opp": 9.79,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "published": "2026-12-08T00:31:52Z",

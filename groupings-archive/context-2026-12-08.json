@@ -80,6 +80,92 @@
   ],
   "verdict": "clear"
  },
+ "Columbia Lions v Hofstra Pride|Columbia Lions": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Columbia will be without Miles Franklin, a single rotation player, while Hofstra's team news was not reported as significant.",
+  "numbers": "Columbia are 7-3 overall, 3-2 over their last five, averaging 78.8 points and allowing 67.3. Hofstra are 3-7, have dropped four of their last five, and average 66.5 scored and 70.8 allowed. Exact last-six results and league table positions were not confirmed.",
+  "reads": 1,
+  "reason": "Columbia 7-3 hosts Hofstra 3-7; the only reported absence is Miles Franklin, which is not enough to flag.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hofstra vs Columbia Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/hofstra-pride-vs-columbia-lions-prediction-2026-12-08/"
+   },
+   {
+    "title": "Columbia Lions Favored by 4.4 Points Over Hofstra Pride in Dec. 8 Matchup",
+    "url": "https://bytewire.news/columbia-lions-favored-by-4-4-points-over-hofstra-pride-in-dec-8-matchup/"
+   },
+   {
+    "title": "Hofstra visits Columbia, looks to end road slide",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/hofstra-visits-columbia-looks-end-092452946.html"
+   },
+   {
+    "title": "Hofstra Pride 2026-27 Regular Season NCAAM Schedule",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2275/hofstra-pride"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Cornell Big Red v UAlbany Great Danes|Cornell Big Red": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Cornell had no injuries to report in the latest listing, and no changes were reported for UAlbany's roster or coach.",
+  "numbers": "Cornell is 6-4 overall and 4-0 at home, having lost 82-74 to Colgate on December 5 after a four-game win streak. UAlbany is on a five-game losing streak; I found no reliable current table position, goals for or against, or last-six record for either side.",
+  "reads": 1,
+  "reason": "Cornell is at home with no reported injuries, unbeaten at Newman Arena this season, and facing a UAlbany side on a five-game losing streak.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UAlbany Great Danes vs Cornell Big Red Prediction & Odds, December 8, 2026",
+    "url": "https://bangthebook.com/ualbany-great-danes-vs-cornell-big-red-prediction-2026-12-08/"
+   },
+   {
+    "title": "Colgate Pulls Away Late To Top Men's Basketball, 82-74",
+    "url": "https://cornellbigred.com/news/2026/12/5/colgate-pulls-away-late-to-top-mens-basketball-82-74.aspx"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027, Full Report for Dec 03, 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "East Tennessee State Buccaneers v Presbyterian Blue Hose|East Tennessee State Buccaneers": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, suspension or rotation news was reported for either side, and the Bucs' leading scorers are BJ Ward and Brooks Savage's squad under no coaching change.",
+  "numbers": "East Tennessee State is 6-4 (1-0 SoCon), 5-1 at home, allowing 68.3 points per game; I found no points-scored average or table position for them. Presbyterian is 3-6, 0-5 on the road, averaging 77.7 points per game while allowing 79.3 in the Big South; its last-six sequence is not stated, beyond a five-game road skid.",
+  "reads": 1,
+  "reason": "East Tennessee State is at home, unbeaten at Freedom Hall, on a three-game win streak, against a Presbyterian side that has lost all five road games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Presbyterian plays East Tennessee State on 5-game road skid - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/presbyterian-plays-east-tennessee-state-092430056.html"
+   },
+   {
+    "title": "Presbyterian vs East Tennessee State Basketball Prediction - Bang the Book",
+    "url": "https://bangthebook.com/presbyterian-blue-hose-vs-east-tennessee-state-buccaneers-prediction-2026-12-08/"
+   },
+   {
+    "title": "Presbyterian College vs East Tennessee State Prediction 12/8/2026 - Pick Dawgz",
+    "url": "https://pickdawgz.com/college-basketball-picks/presbyterian-college-vs-east-tennessee-state-prediction-12-8-2026-todays-college-basketball-picks/"
+   },
+   {
+    "title": "Presbyterian vs. East Tennessee State Prediction, Picks & Odds - Dimers",
+    "url": "https://www.dimers.com/cbb/predictions/2026_38_etsu_pre"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Ebbsfleet United v Slough Town|Ebbsfleet United": {
   "at": "2026-12-08T06:52:45Z",
   "by": "desk",
@@ -131,6 +217,122 @@
    {
     "title": "NEWS | Harborough Home Game Brought Forward",
     "url": "https://herefordfc.co.uk/2026/11/news-harborough-home-game-brought-forward/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Houston Cougars v Alabama Crimson Tide|Houston Cougars": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "London Jemison is doubtful and Brandon Garrison was questionable for Alabama, while no current Houston injury for this game was confirmed.",
+  "numbers": "Houston is 10-0 and 1-0 in the Big 12, and Alabama is 6-3. I did not find Houston's points scored or conceded or its last six results, and Alabama's recent losses were 101-68 and 87-81 to Miami.",
+  "reads": 1,
+  "reason": "Houston is unbeaten at 10-0 and no current Houston absence is confirmed; Alabama's doubtful and questionable forwards do not weaken the pick.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 24 Alabama Crimson Tide square off against the No. 1 Houston Cougars",
+    "url": "https://www.foxsports.com/articles/cbk/no-24-alabama-crimson-tide-square-off-against-the-no-1-houston-cougars"
+   },
+   {
+    "title": "Alabama Crimson Tide vs Houston Cougars Prediction & Odds \u2013 December 8, 2026",
+    "url": "https://bangthebook.com/alabama-crimson-tide-vs-houston-cougars-prediction-2026-12-08/"
+   },
+   {
+    "title": "Injury updates on four Alabama basketball players before game at Miami",
+    "url": "https://www.on3.com/teams/alabama-crimson-tide/news/injury-updates-on-four-alabama-basketball-players-before-game-at-miami/"
+   },
+   {
+    "title": "Alabama basketball injury updates on London Jemison, Tarris Bouie",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-injury-updates-london-193916184.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kansas City Roos v Denver Pioneers|Kansas City Roos": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no 2026 injury, suspension or coaching report for either side.",
+  "numbers": "Kansas City are 6-5 overall, scoring 77.0 and conceding 73.0 per game, and have won four of their last five at home. Denver are 2-7, scoring 68.2 and conceding 70.0 per game; I could not confirm either side's exact league table position or full last six.",
+  "reads": 1,
+  "reason": "Kansas City are the stronger side at home; Denver are 2-7 with no 2026 injury or coaching news found, so the pick stands.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Denver Pioneers vs Kansas City Roos Prediction & Odds \u2013 December 8, 2026",
+    "url": "https://bangthebook.com/denver-pioneers-vs-kansas-city-roos-prediction-2026-12-08/"
+   },
+   {
+    "title": "Denver Pioneers vs Kansas City Roos \u00b7 Dec 8, 2026: Schedule, TV & Score",
+    "url": "https://thesideline.co/games/basketball/401921012"
+   },
+   {
+    "title": "Kansas City Roos News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/umkc/kansas-city-roos/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Minnesota Golden Gophers v Illinois Fighting Illini|Illinois Fighting Illini": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Zvonimir Ivisic is listed out with a shoulder injury, Jake Davis is out indefinitely, and David Mirkovic is back from a foot injury but may play limited minutes.",
+  "numbers": "Illinois is 8-1 overall and averages 107.8 points and 71.3 allowed; Minnesota is 7-2 overall, 0-1 in Big Ten, averages 77.4 scored and 64.0 allowed, and is unbeaten at home. Last-six results and league table positions were not confirmed in the sources I found.",
+  "reads": 1,
+  "reason": "Illinois is 8-1 with Zvonimir Ivisic listed out, but it won 90-68 at UConn after his injury and has won most games without Jake Davis.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "3 Things to Know Heading Into Illinois Basketball's Big Ten Opener at Minnesota",
+    "url": "https://www.si.com/college/illinois/basketball/3-things-to-know-illinois-basketball-big-ten-opener-minnesota"
+   },
+   {
+    "title": "Illinois Fighting Illini Injuries 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/illinois-fighting-illini/injuries"
+   },
+   {
+    "title": "What we know about Illinois center Zvonimir Ivisic's shoulder injury vs. UConn basketball",
+    "url": "https://www.thetelegraph.com/sports/article/zvonimir-ivisic-shoulder-injury-update-illinois-22565873.php"
+   },
+   {
+    "title": "Illinois vs Minnesota Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-2026-12-08/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Saint Joseph's Hawks v Boston University Terriers|Saint Joseph's Hawks": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No current injury report was found for either side; the only listed absences are from older seasons, so nothing significant is reported.",
+  "numbers": "Saint Joseph's is 7-2 overall, scoring 79.3 and conceding 68.6 per game; its listed recent results are a 74-68 loss at Villanova, a 79-68 win at Monmouth and a 104-48 win over Penn State-Abington. Boston University is 7-3 overall, scoring 76.2 and conceding 72.7 per game; its recent results are an 80-77 win over New Hampshire, a 65-55 loss at Fordham, an 81-72 win at Harvard and an 80-71 overtime ",
+  "reads": 1,
+  "reason": "Saint Joseph's, 7-2 and unbeaten in five home games, hosts 7-3 Boston University; no current injury, rotation or form flags found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boston University plays Saint Joseph's (PA) following Alexander's 25-point game - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/boston-university-plays-saint-josephs-092534385.html"
+   },
+   {
+    "title": "Saint Joseph's Hawks News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/STJOES/saint-josephs-hawks/"
+   },
+   {
+    "title": "Boston University Terriers News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/BU/boston-university-terriers/"
+   },
+   {
+    "title": "Saint Joseph's Hawks Mens Basketball Schedule 2026-2027",
+    "url": "https://seatgeek.com/saint-joseph-s-hawks-mens-basketball-tickets/schedule"
    }
   ],
   "verdict": "clear"
@@ -191,6 +393,28 @@
    {
     "title": "Southend News, Fixtures & England National League Table",
     "url": "https://southendunitednews.co.uk/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UMBC Retrievers v Bucknell Bison|UMBC Retrievers": {
+  "at": "2026-12-08T10:53:47Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found for either side.",
+  "numbers": "UMBC is 6-6 overall and 4-0 at home, but I found no league position, points total, goals for/against or last six for them. Bucknell is 2-9 and 0-5 on the road, scoring 67.9 points per game and allowing 82.2.",
+  "reads": 1,
+  "reason": "No flags found: UMBC is 6-6 and unbeaten at home, Bucknell is 2-9 and winless on the road, with no UMBC injury reports found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bucknell vs UMBC Basketball Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/bucknell-bison-vs-umbc-retrievers-prediction-2026-12-08/"
+   },
+   {
+    "title": "UMBC Retrievers Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2378/umbc-retrievers"
    }
   ],
   "verdict": "clear"

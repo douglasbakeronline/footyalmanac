@@ -1,0 +1,966 @@
+{
+ "date": "2026-12-08",
+ "published": "2026-12-08T10:53:47Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.61,
+   "p": 0.3191,
+   "pFair": 0.2589,
+   "implied": 0.3829,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "BKMA II v Pyunik II",
+     "home": "BKMA II",
+     "away": "Pyunik II",
+     "side": "h",
+     "pick": "BKMA II",
+     "code": "af.343",
+     "comp": "First League",
+     "country": "Armenia",
+     "when": "2026-12-08T10:00:00Z",
+     "date": "2026-12-08",
+     "pModel": 0.7021,
+     "p": 0.7021,
+     "fx": {
+      "u21Side": false,
+      "league": "af.343",
+      "leagueName": "First League",
+      "short": "FIR",
+      "country": "Armenia",
+      "iso": "arm",
+      "tier": 2,
+      "order": 411,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-08",
+      "time": "10:00",
+      "kickoff": "2026-12-08T10:00:00Z",
+      "home": {
+       "name": "BKMA II",
+       "att": 1.277,
+       "def": 0.728,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "LDDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 30,
+        "W": 22,
+        "D": 5,
+        "L": 3,
+        "GF": 77,
+        "GA": 31,
+        "GD": 46,
+        "Pts": 71,
+        "PPG": 2.367
+       },
+       "now": {
+        "P": 14,
+        "W": 8,
+        "D": 3,
+        "L": 3,
+        "GF": 29,
+        "GA": 16,
+        "GD": 13,
+        "Pts": 27,
+        "PPG": 1.929
+       }
+      },
+      "away": {
+       "name": "Pyunik II",
+       "att": 0.816,
+       "def": 0.955,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 2,
+        "max": 15,
+        "seq": "DLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 30,
+        "W": 12,
+        "D": 8,
+        "L": 10,
+        "GF": 43,
+        "GA": 43,
+        "GD": 0,
+        "Pts": 44,
+        "PPG": 1.467
+       },
+       "now": {
+        "P": 14,
+        "W": 3,
+        "D": 4,
+        "L": 7,
+        "GF": 17,
+        "GA": 23,
+        "GD": -6,
+        "Pts": 13,
+        "PPG": 0.929
+       }
+      },
+      "p": {
+       "h": 0.7021,
+       "d": 0.1857,
+       "a": 0.1122
+      },
+      "xg": [
+       2.35,
+       0.81
+      ],
+      "btts": 0.527,
+      "over25": 0.5573,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7021,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6879,
+        0.1821,
+        0.13
+       ],
+       "best": [
+        1.31,
+        4.95,
+        6.93
+       ],
+       "avg": [
+        1.31,
+        4.95,
+        6.93
+       ],
+       "ev": [
+        -0.0802,
+        -0.0808,
+        -0.2225
+       ],
+       "src": "API-Football",
+       "books": 1
+      },
+      "rank": 8,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1857,
+     "multOnly": false,
+     "odds": 1.31,
+     "best": 1.31,
+     "books": 1,
+     "opp": 6.93,
+     "draw": 4.95,
+     "bestBook": null,
+     "bookOdds": {},
+     "margin": 1.1097,
+     "pricedAt": "2026-12-08T06:32:39Z",
+     "src": "API-Football, average of 1 bookmaker",
+     "implied": 0.7634,
+     "pTested": 0.7021,
+     "fair": 0.6879,
+     "edge": -0.0989,
+     "context": {
+      "at": "2026-12-08T04:52:06Z",
+      "call": null,
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing reliable found on injuries, suspensions, rotation or line-ups for this fixture.",
+      "numbers": "An Oddspedia snapshot from Round 14 has BKMA II 4th with 21 points from 12 games (6 wins, 3 draws, 3 losses, 24 goals for, 14 against) and Pyunik II 11th with 12 points from 11 games (16 for, 19 against). Last-six results for either side were not found, and the snapshot's date is unclear.",
+      "reads": 2,
+      "reason": "No reliable current team news found for this 8 December fixture; the standings snapshots conflict, so I cannot back the pick.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Pyunik Yerevan II - BKMA Yerevan II Live Score, Odds, Stats & Stream",
+        "url": "https://oddspedia.com/football/pyunik-yerevan-ii-bkma-yerevan-ii-845461"
+       },
+       {
+        "title": "BKMA II vs Pyunik II Stats, H2H, xG",
+        "url": "https://footystats.org/armenia/pyunik-fc-ii-vs-banaki-kentronakan-marzakan-akumb-ii-h2h-stats"
+       }
+      ],
+      "verdict": "unread"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.31
+    },
+    {
+     "sport": "football",
+     "event": "Al Jabalain v Al Jandal",
+     "home": "Al Jabalain",
+     "away": "Al Jandal",
+     "side": "h",
+     "pick": "Al Jabalain",
+     "code": "af.308",
+     "comp": "Division 1",
+     "country": "Saudi Arabia",
+     "when": "2026-12-08T12:20:00Z",
+     "date": "2026-12-08",
+     "pModel": 0.7181,
+     "p": 0.7181,
+     "fx": {
+      "u21Side": false,
+      "league": "af.308",
+      "leagueName": "Division 1",
+      "short": "DIV",
+      "country": "Saudi Arabia",
+      "iso": "sau",
+      "tier": 2,
+      "order": 552,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-08",
+      "time": "12:20",
+      "kickoff": "2026-12-08T12:20:00Z",
+      "home": {
+       "name": "Al Jabalain",
+       "att": 1.061,
+       "def": 0.642,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 35,
+        "W": 17,
+        "D": 8,
+        "L": 10,
+        "GF": 59,
+        "GA": 41,
+        "GD": 18,
+        "Pts": 59,
+        "PPG": 1.686
+       },
+       "now": {
+        "P": 13,
+        "W": 9,
+        "D": 3,
+        "L": 1,
+        "GF": 17,
+        "GA": 7,
+        "GD": 10,
+        "Pts": 30,
+        "PPG": 2.308
+       }
+      },
+      "away": {
+       "name": "Al Jandal",
+       "att": 0.768,
+       "def": 1.121,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Division 1",
+       "form": {
+        "pts": 2,
+        "max": 15,
+        "seq": "LLDLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 8,
+        "D": 8,
+        "L": 18,
+        "GF": 34,
+        "GA": 60,
+        "GD": -26,
+        "Pts": 32,
+        "PPG": 0.941
+       },
+       "now": {
+        "P": 12,
+        "W": 1,
+        "D": 5,
+        "L": 6,
+        "GF": 11,
+        "GA": 17,
+        "GD": -6,
+        "Pts": 8,
+        "PPG": 0.667
+       }
+      },
+      "p": {
+       "h": 0.7181,
+       "d": 0.1915,
+       "a": 0.0904
+      },
+      "xg": [
+       2.16,
+       0.61
+      ],
+      "btts": 0.4872,
+      "over25": 0.5216,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7181,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6916,
+        0.1951,
+        0.1133
+       ],
+       "best": [
+        1.36,
+        4.8,
+        8.5
+       ],
+       "avg": [
+        1.31,
+        4.66,
+        8.02
+       ],
+       "ev": [
+        -0.0234,
+        -0.0808,
+        -0.2316
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1915,
+     "multOnly": false,
+     "odds": 1.31,
+     "best": 1.36,
+     "books": 9,
+     "opp": 8.02,
+     "draw": 4.66,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.36,
+      "Betfair": 1.3,
+      "BetVictor": 1.3
+     },
+     "margin": 1.1004,
+     "pricedAt": "2026-12-08T06:32:39Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7634,
+     "pTested": 0.7181,
+     "fair": 0.6937,
+     "edge": -0.0913,
+     "context": {
+      "at": "2026-12-08T04:52:06Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "No injury or suspension news found for either side; Filipe Gouveia has coached Al Jabalain all season and they last played on 1 December.",
+      "numbers": "Al Jabalain: five straight wins, five of five on FotMob, last played 1 December. Al Jandal: 14th-placed in the latest table found, with recent losses at Zulfi and Al Anwar. Current goals for and against could not be confirmed from the latest pages.",
+      "reads": 2,
+      "reason": "Al Jabalain are second with five straight wins and a week's rest; Al Jandal are second from bottom with one win all season.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Al Jabalain - fixtures, team info and top players",
+        "url": "https://www.fotmob.com/teams/1115133/overview/al-jabalain"
+       },
+       {
+        "title": "Al Jabalain vs Al-Jandal: Kick-off Time and TV Channels",
+        "url": "https://www.ysscores.com/en/match/21325663/Al-Jabalain-FC-vs-Al-Jandal-SC"
+       },
+       {
+        "title": "Al Jandal SC Standings, Matches and Scores - Futbol24",
+        "url": "https://www.futbol24.com/team/Saudi-Arabia/Al-Jandal-SC"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.31,
+     "lastOdds": 1.36,
+     "lastBest": 1.36,
+     "lastAt": "2026-12-08T10:53:47Z",
+     "lastPricedAt": "2026-12-08T10:52:24Z"
+    },
+    {
+     "sport": "football",
+     "event": "Boreham Wood v Sutton Utd",
+     "home": "Boreham Wood",
+     "away": "Sutton Utd",
+     "side": "h",
+     "pick": "Boreham Wood",
+     "code": "en.5",
+     "comp": "National League",
+     "country": "England",
+     "when": "2026-12-08T19:00:00Z",
+     "date": "2026-12-08",
+     "pModel": 0.7388,
+     "p": 0.7388,
+     "fx": {
+      "u21Side": false,
+      "league": "en.5",
+      "leagueName": "National League",
+      "short": "NLG",
+      "country": "England",
+      "iso": "eng",
+      "tier": 5,
+      "order": 4.5,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-08",
+      "time": "19:00",
+      "kickoff": "2026-12-08T19:00:00Z",
+      "home": {
+       "name": "Boreham Wood",
+       "att": 1.577,
+       "def": 0.796,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WDWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 49,
+        "W": 27,
+        "D": 12,
+        "L": 10,
+        "GF": 98,
+        "GA": 61,
+        "GD": 37,
+        "Pts": 93,
+        "PPG": 1.898
+       },
+       "now": {
+        "P": 20,
+        "W": 17,
+        "D": 3,
+        "L": 0,
+        "GF": 56,
+        "GA": 23,
+        "GD": 33,
+        "Pts": 54,
+        "PPG": 2.7
+       }
+      },
+      "away": {
+       "name": "Sutton Utd",
+       "att": 0.761,
+       "def": 0.926,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "WLWDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 11,
+        "D": 14,
+        "L": 21,
+        "GF": 59,
+        "GA": 79,
+        "GD": -20,
+        "Pts": 47,
+        "PPG": 1.022
+       },
+       "now": {
+        "P": 20,
+        "W": 8,
+        "D": 4,
+        "L": 8,
+        "GF": 21,
+        "GA": 26,
+        "GD": -5,
+        "Pts": 28,
+        "PPG": 1.4
+       }
+      },
+      "p": {
+       "h": 0.7388,
+       "d": 0.1673,
+       "a": 0.0939
+      },
+      "xg": [
+       2.52,
+       0.78
+      ],
+      "btts": 0.5241,
+      "over25": 0.5678,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7388,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7064,
+        0.1771,
+        0.1165
+       ],
+       "best": [
+        1.3,
+        5.5,
+        8.5
+       ],
+       "avg": [
+        1.29,
+        5.15,
+        7.83
+       ],
+       "ev": [
+        -0.0396,
+        -0.0798,
+        -0.2018
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 3,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.29,
+       "best": 1.3,
+       "opp": 7.83,
+       "fair": 0.7064,
+       "model": 0.7388,
+       "rule": 2
+      }
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1673,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.3,
+     "books": 9,
+     "opp": 7.83,
+     "draw": 5.15,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.3,
+      "Betfair": 1.29,
+      "BetVictor": 1.29
+     },
+     "margin": 1.0965,
+     "pricedAt": "2026-12-08T06:32:39Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.718,
+     "fair": 0.707,
+     "edge": -0.088,
+     "context": {
+      "at": "2026-12-08T00:31:52Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Sutton get back Brandon Njoku and Joe Knight from suspension and Omar Mussa from illness, while no Boreham Wood absences are reported.",
+      "numbers": "Boreham Wood: 1st, 54 points from 20 games (17 wins, 3 draws, no defeats), goals 56 for and 23 against, league form W W W D W. Sutton: 11th, 28 points from 20 (8 wins, 4 draws, 8 defeats), goals 21 for and 26 against, league form L D W L W.",
+      "reads": 1,
+      "reason": "Unbeaten league leaders Boreham Wood host 11th-placed Sutton, who return Njoku, Knight and Mussa but have won only eight of 20. No Wood absences reported.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "National League Table - Sky Sports",
+        "url": "https://www.skysports.com/national-league-table"
+       },
+       {
+        "title": "Team News: Boreham Wood (A) - Sutton United Football Club",
+        "url": "https://www.suttonunited.net/team-news-boreham-wood-away/"
+       },
+       {
+        "title": "Boreham Wood Tables & Standings - Goal",
+        "url": "https://www.goal.com/en/team/boreham-wood/table/445y92nkbkin98swvnc76k318"
+       },
+       {
+        "title": "Boreham Wood Football Club Official Website",
+        "url": "https://www.borehamwoodfootballclub.co.uk/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.29,
+     "lastOdds": 1.3,
+     "lastBest": 1.3,
+     "lastAt": "2026-12-08T10:53:47Z",
+     "lastPricedAt": "2026-12-08T10:52:24Z"
+    },
+    {
+     "sport": "football",
+     "event": "Ebbsfleet United v Slough Town",
+     "home": "Ebbsfleet United",
+     "away": "Slough Town",
+     "side": "h",
+     "pick": "Ebbsfleet United",
+     "code": "en.6s",
+     "comp": "National League South",
+     "country": "England",
+     "when": "2026-12-08T19:45:00Z",
+     "date": "2026-12-08",
+     "pModel": 0.8567,
+     "p": 0.8567,
+     "fx": {
+      "u21Side": false,
+      "league": "en.6s",
+      "leagueName": "National League South",
+      "short": "NLS",
+      "country": "England",
+      "iso": "eng",
+      "tier": 6,
+      "order": 175,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-08",
+      "time": "19:45",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "home": {
+       "name": "Ebbsfleet United",
+       "att": 1.337,
+       "def": 0.66,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "DDDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 22,
+        "D": 11,
+        "L": 13,
+        "GF": 73,
+        "GA": 54,
+        "GD": 19,
+        "Pts": 77,
+        "PPG": 1.674
+       },
+       "now": {
+        "P": 20,
+        "W": 12,
+        "D": 7,
+        "L": 1,
+        "GF": 45,
+        "GA": 16,
+        "GD": 29,
+        "Pts": 43,
+        "PPG": 2.15
+       }
+      },
+      "away": {
+       "name": "Slough Town",
+       "att": 0.9,
+       "def": 1.488,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "WLWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 15,
+        "D": 9,
+        "L": 22,
+        "GF": 69,
+        "GA": 87,
+        "GD": -18,
+        "Pts": 54,
+        "PPG": 1.174
+       },
+       "now": {
+        "P": 20,
+        "W": 4,
+        "D": 1,
+        "L": 15,
+        "GF": 25,
+        "GA": 50,
+        "GD": -25,
+        "Pts": 13,
+        "PPG": 0.65
+       }
+      },
+      "p": {
+       "h": 0.8567,
+       "d": 0.0976,
+       "a": 0.0457
+      },
+      "xg": [
+       3.36,
+       0.74
+      ],
+      "btts": 0.5268,
+      "over25": 0.6225,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.8567,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.766,
+        0.1415,
+        0.0925
+       ],
+       "best": [
+        1.2,
+        7.0,
+        10.5
+       ],
+       "avg": [
+        1.18,
+        6.4,
+        9.79
+       ],
+       "ev": [
+        0.028,
+        -0.3168,
+        -0.5202
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 2,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8397,
+       "n": 131,
+       "cumHit": 0.8397,
+       "cumN": 131,
+       "season": "2025-26"
+      },
+      "edge": null
+     },
+     "hit": 0.8397,
+     "n": 131,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.0976,
+     "multOnly": false,
+     "odds": 1.18,
+     "best": 1.2,
+     "books": 9,
+     "opp": 9.79,
+     "draw": 6.4,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.2,
+      "Bet365": 1.18,
+      "Betfair": 1.17,
+      "BetVictor": 1.18
+     },
+     "margin": 1.1045,
+     "pricedAt": "2026-12-08T06:32:39Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.8475,
+     "pTested": 0.8397,
+     "fair": 0.7673,
+     "edge": -0.0946,
+     "context": {
+      "at": "2026-12-07T16:08:29Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant: a month-old report had Ebbsfleet short of players with five injured and three suspended, yet they still won, and no current absences or Slough news was found.",
+      "numbers": "Ebbsfleet United: 1st, 43 points from 20 games, 45 scored and 16 conceded, last five W-D-D-W-W including a 2-1 home win over Torquay United. Slough Town: 22nd, 13 points from 20 games (4W 1D 15L), 25 scored and 50 conceded, last result a 4-1 loss at Chelmsford City.",
+      "reads": 1,
+      "reason": "League leaders Ebbsfleet United sit 1st on 43 points and unbeaten in five, hosting 22nd-placed Slough Town, who have won four of 20 and lost 4-1 at Chelmsford City.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "National League South Table - Sky Sports",
+        "url": "https://www.skysports.com/national-league-south-table"
+       },
+       {
+        "title": "Enterprise National League South - Football Web Pages",
+        "url": "https://www.footballwebpages.co.uk/national-league-south"
+       },
+       {
+        "title": "Ebbsfleet United vs Slough Town, 2026-12-08 - Telefootball",
+        "url": "https://www.telefootball.net/US/Ebbsfleet-United-Slough-Town-2026-12-08-686014.html"
+       },
+       {
+        "title": "Slough Town FC",
+        "url": "https://www.sloughtownfc.com/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.18,
+     "lastOdds": 1.19,
+     "lastBest": 1.22,
+     "lastAt": "2026-12-08T10:53:47Z",
+     "lastPricedAt": "2026-12-08T10:52:24Z"
+    }
+   ],
+   "tested": 0.3432,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.78,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-08T06:33:30Z",
+   "checked": "2026-12-08T06:33:30Z",
+   "lockAt": "2026-12-08T10:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-08T10:53:47Z"
+  }
+ ]
+}
