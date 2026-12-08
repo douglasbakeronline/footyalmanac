@@ -2498,6 +2498,17 @@ CARD_MODEL_OPP_MIN = {}
 # m7near10 (0.10, the Bookies mark's line) set it, pre-registered before any
 # group replay; a live change needs the gate.
 CARD_MODEL_ABOVE_MAX = None
+# 8 Dec 2026 (claude/card-builder-fair-2026-12-08.md): which chance the Card's
+# builder maximises when it chooses among the legs the rule admits. "model"
+# (live): the model's own, so of two admitted legs at one price the one the
+# model rates higher wins, and with it the leg where the model is most likely
+# to be wrong (the chosen legs landed 33 of 56 v the model's 41.9 while the
+# rule's 168 others landed on the model, claude/card-builder-choice-2026-12-08.md).
+# "fair": the bookmakers' fair chance; "half": halfway between the two. The
+# group's quoted chance, its floor and every leg's `p` stay the model's: this
+# changes only which admitted group is chosen. Pre-registered as the replay
+# variants m7pickfair and m7pickhalf; a live change needs the gate and Douglas.
+CARD_CHOOSE_BY = "model"
 # 11 Nov 2026 (CARD_RULE 8), Douglas: "Just do better on the groups." The
 # kinds the Card builds. Six pre-registered shapes of the rule 7 Card were
 # replayed (tools/card_replay.py m7*, tools/card_legs_history.py cardM7):
@@ -3070,6 +3081,15 @@ def as_card(l, wide=False):
     wider-rule filler, which is still chosen on the bookmakers' numbers."""
     return as_model(l) if CARD_MODEL_RULE and not wide else as_mult(l)
 
+def choose_p(l):
+    """The chance the Card's builder maximises for a leg (CARD_CHOOSE_BY,
+    8 Dec 2026): the model's own (live), the bookmakers' fair chance, or
+    halfway between. A leg with no fair chance is chosen on the model's."""
+    f = l.get("fair")
+    if CARD_CHOOSE_BY == "fair" and f: return f
+    if CARD_CHOOSE_BY == "half" and f: return (l["p"] + f) / 2
+    return l["p"]
+
 def best_card(L, used, after, name, wide=False, need=None):
     """The CARD_LEGS picks with the highest combined chance (bookmakers'
     fair; the model's own on a Model kind) whose combined price falls in
@@ -3083,13 +3103,14 @@ def best_card(L, used, after, name, wide=False, need=None):
     else:
         cands = [as_card(l, wide) for l in L if l["event"] not in used and card_fault(l, wide) is None
                  and (parse(l["when"]) or after) >= after]
-    ranked = sorted(cands, key=lambda l: (-math.log(l["p"]) / math.log(l["odds"]), -l["p"]))
+    cp = choose_p if CARD_MODEL_RULE and not wide and not is_model(name) else (lambda l: l["p"])
+    ranked = sorted(cands, key=lambda l: (-math.log(cp(l)) / math.log(l["odds"]), -cp(l)))
     cands = ranked[:CARD_POOL]
     if need is not None:   # a needed pick ranked past the pool still competes
         cands += [l for l in ranked[CARD_POOL:] if need(l)][:CARD_POOL // 4]
     # 29 Oct 2026: core-league picks first at an equal chance (the nudge is for
     # choosing only; the quoted chance is still the bookmakers')
-    nudge = lambda l: l["p"] + (CARD_CORE_NUDGE if l.get("sport") == "football" and core_league(l.get("code")) else 0)
+    nudge = lambda l: cp(l) + (CARD_CORE_NUDGE if l.get("sport") == "football" and core_league(l.get("code")) else 0)
     top = None
     for k in (CARD_WIDE_LEGS if wide else CARD_LEGS):
         for c in itertools.combinations(cands, k):
