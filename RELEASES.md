@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-leg-property-seventh: Which legs land at their quote, seventh look (tag pending)
+
+**What changed:** nothing on the site. A dated note records a seventh look: no leg-selection rule, evidence under the Rule 3 gates.
+
+**Evidence:** the pool (30 Oct to 8 Dec, 43 files) holds about 115 real-priced football legs at 65%+ by a rough count, under the 250 a fit / check split needs. The football-data scans and the edge retests (latest 8 Dec) show no cell positive on both seasons with 250+ legs. No outcomes read.
+
+**Files:** `claude/leg-property-seventh-2026-12-08.md`, `RELEASES.md`.
+
+**Not changed:** groupings.py, the Card, any constant.
+
+**Roll back:** `git revert` the merge; docs only.
+
 ## 2026-12-08-odds-edge-7: no edge over the price, seventh run (tag pending)
 
 **For a reader:** nothing changes on the page.
