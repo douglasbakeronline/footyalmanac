@@ -15,6 +15,9 @@ apps; the topic name is the only secret, so it is read from NTFY_TOPIC and
 never printed. Nothing is sent when the variable is unset, so a fork or a
 local run is silent. Standard library only.
 
+A Card group the page showed and withdrew at this build gets its own push
+too ("WITHDRAWN: ...", 8 Dec 2026), replacement or not.
+
 Message: "Card 2x · Fri 30 Oct · 2.18 (2.26 best)" then one line a pick
 with its kick-off, price at the card's bookmaker (or best), and the group's
 first kick-off, which is when it freezes.
@@ -57,6 +60,33 @@ def message(g, date):
         title = "REPLACEMENT: " + title
         lines.append("Replaces a group that failed its re-check. If you placed the earlier version, your bet stands; the record grades this one.")
     return title, "\n".join(lines)
+
+
+def withdrawn_message(e, date):
+    """8 Dec 2026: a Card group the page showed and took off before its first
+    start (the day's log entry from groupings.build_card, `first` set). The 8
+    Dec group Birmingham City, Boreham Wood, Southend was shown from 5 Dec and
+    withdrawn on 7 Dec 20:38 UTC with no replacement, so no push said so; a
+    reader who backed it from the first push holds a bet the record does not
+    grade (claude/card-withdrawn-push-2026-12-08.md)."""
+    d = when(date + "T12:00:00Z")
+    odds = e.get("odds")
+    title = (f"WITHDRAWN: {e.get('name') or 'Card'}, {d.strftime('%a %d %b') if d else date}"
+             + (f", {float(odds):.2f}" if odds else ""))
+    shown = when(e.get("first") or "")
+    lines = [", ".join(e.get("picks") or []),
+             "Taken off before its first start" + (f" (shown from {shown.strftime('%a %H:%M')})" if shown else "") + ": "
+             + ". ".join(e.get("why") or ["a pick no longer clears the rule"]) + ".",
+             "A bet already placed stands as placed; a withdrawn group is not graded in the record."]
+    return title.encode("ascii", "ignore").decode(), "\n".join(lines)
+
+
+def withdrawn_now(day):
+    """The day's Card groups withdrawn at this build: log entries stamped with
+    the day's `checked` time that the page had shown (`first`)."""
+    return [e for e in day.get("log") or []
+            if str(e.get("name", "")).startswith("Card") and e.get("first")
+            and day.get("checked") and e.get("at") == day.get("checked")]
 
 
 def send(topic, title, body, tags="soccer", priority="high", click=None):
@@ -269,6 +299,12 @@ def main():
     stamp = og.get("generated")
     sent = 0
     for day in og.get("days") or []:
+        for e in withdrawn_now(day):
+            title, body = withdrawn_message(e, day["date"])
+            try:
+                send(topic, title, body, "no_entry"); sent += 1
+            except Exception as ex:
+                print(f"notify: send failed ({type(ex).__name__})")
         for g in day.get("groups") or []:
             if not str(g.get("name", "")).startswith("Card"): continue
             if g.get("status") not in ("new", "replacement") or g.get("first") != stamp: continue

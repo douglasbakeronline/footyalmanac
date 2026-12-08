@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-withdrawn-push: a push when a Card group is withdrawn (tag pending)
+
+**For a reader:** a Card group the page showed and then took off before its first start now sends its own push, "WITHDRAWN: ...", with its picks, the reason and that a bet already placed stands but is not graded in the record.
+
+**What changed:** `notify.py` (`withdrawn_now`, `withdrawn_message`) reads the day's log in `groupings.json` for Card groups withdrawn at this build that the page had shown. Before, only a same-build replacement said anything: the 8 Dec group Birmingham City, Boreham Wood, Southend, pushed on 5 Dec, was withdrawn on 7 Dec 20:38 UTC with no replacement and no push.
+
+**Evidence:** `claude/card-withdrawn-push-2026-12-08.md`; 7 withdrawn Card groups from 26 Nov on the 7 Dec review.
+
+**Tests:** `tests/test_notify.py` `Withdrawn` (3). Full suite green (1,973), `nametest.py` clear.
+
+**Files:** `notify.py`, `tests/test_notify.py`, `claude/card-withdrawn-push-2026-12-08.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, re-checks and holds, any record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-builder-choice: the Card's chosen legs read against the rule's other legs (tag pending)
 
 **For a reader:** nothing changes on the page.
