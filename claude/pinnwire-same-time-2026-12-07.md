@@ -65,3 +65,16 @@ nothing is "not listed". Full suite green, `nametest.py` clear.
 ## Not changed
 
 Any Card rule (`CARD_RULE` 14), how a leg is matched or priced, any record.
+
+## First read (8 Dec 2026, the 7 Dec 20:59 UTC build)
+
+Neither a spelling nor a horizon. The events starting with the 80 not-listed
+college basketball legs are ice hockey (the AHL 46, OHL 43, WHL 25, QMJHL 17),
+Colombian and Peruvian football and Brazil's NBB basketball; not one is a
+college game (UMBC v Bucknell at 23:00 sits beside Universitario v Alianza
+Lima and Basket Osasco v Corinthians). The feed covers the hour and does not
+carry college basketball. Recorded, nothing changed: Pinnacle is read once a
+build for every sport, so the college legs cost no call, and the line keeps
+saying so if the feed adds them back. The tennis legs (8, the Next Gen ATP
+Finals among them) were not in the sample; the next lines will show them once
+the college legs have started.

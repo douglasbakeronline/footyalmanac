@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-builder-choice: the Card's chosen legs read against the rule's other legs (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** the nightly Card review's decisions table has a row 20, "The builder's choice": the legs the Card put in a group against a same-day random draw from the other legs the live rule admitted, on the results ledger (`card_review_post.builder_tally`, `builder_read`, `card_chosen_keys`), counted forward from 8 Dec (`BUILDER_FROM`), **due** at 100 settled chosen legs under the model with a random draw as bad 10% of the time or less (`BUILDER_AT`, `BUILDER_P`), when the next session pre-registers a builder variant. Also recorded: the first "same start" Pinnacle read says the feed does not carry college basketball at all (neither a spelling nor a horizon), nothing to fix.
+
+**Evidence:** `claude/card-builder-choice-2026-12-08.md`. Rule 14's 51 legs landed 30 v the model's 38.1 and the bookmakers' 37.1. From 29 Oct the Card's chosen Card-rule legs landed 33 of 56 v 41.9 (z -2.78, -19.6% flat) while the 168 the rule admitted and left out landed 118 v 116.9 (+3.8%); no confidence band, price or model lead separates them, and a same-day random draw does as badly 12% of the time (10% from 19 Nov). Mostly the days; the builder's part not shown, and found after the fact.
+
+**Tests:** `tests/test_review_builder.py` (9). Full suite green, `nametest.py` clear.
+
+**Files:** `tools/card_review_post.py`, `tests/test_review_builder.py` (new), `claude/card-builder-choice-2026-12-08.md` (new), `claude/pinnwire-same-time-2026-12-07.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, the leg rule, how groups are built, any record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-07-pinnwire-same-time: Pinnacle's not-listed legs read against the events at the same start (tag pending)
 
 **For a reader:** nothing changes on the page.

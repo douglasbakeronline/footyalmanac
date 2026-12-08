@@ -613,7 +613,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None, sides=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None, sides=None, builder=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -928,6 +928,29 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
                 f"{rule.get('n', 100)}+ {kind} picks at {rule.get('min', 0.7) * 100:.0f}%+"
                 + (f" published from {since}" if since else "") + f", z {rule.get('z', -2.0):g} or under",
                 now, "**fired**" if t.get(fired_key) else "waiting", "the next session, without asking (a release, a note)")
+    # 20. The builder's choice (8 Dec 2026, claude/card-builder-choice-2026-12-08.md):
+    # the legs the Card chose against a same-day random draw from the rule's
+    # own admitted legs, counted from BUILDER_FROM; the read from
+    # PRICE_BAND_FROM that set the line is shown beside it.
+    if builder and (builder.get("forward") or builder.get("window")):
+        fw, wn = builder.get("forward") or {}, builder.get("window") or {}
+
+        def says(b):
+            c, o = b["chosen"], b["other"]
+            return (f"chosen {c['n']} legs landed {c['landed']} v the model's {c['model']:.1f} (z {c['z']:+.2f}), "
+                    f"{c['ret'] * 100:+.1f}% flat; the rule's other {o['n']} landed {o['landed']} v {o['model']:.1f}"
+                    + (f" (z {o['z']:+.2f})" if o.get("z") is not None else "")
+                    + f"; same-day random draws as bad {b['p']:.2f} of the time")
+        n = (fw.get("chosen") or {}).get("n", 0)
+        due = n >= BUILDER_AT and fw.get("p") is not None and fw["p"] <= BUILDER_P and fw["chosen"]["landed"] < fw["chosen"]["model"]
+        now = (f"from {BUILDER_FROM}: {says(fw)}" if fw else f"from {BUILDER_FROM}: none settled")
+        if wn:
+            now += f"; the read that set the line, from {wn.get('since')}: {says(wn)}"
+        row("The builder's choice (chosen legs v the rule's other legs)",
+            f"{BUILDER_AT}+ settled chosen legs from {BUILDER_FROM}, under the model, a same-day random draw "
+            f"from the rule's admitted legs as bad {BUILDER_P:.2f} of the time or less",
+            now, "**due**" if due else "waiting",
+            "the next session pre-registers a builder variant on the replay; a rule change takes the gate")
     fill_off = ["Settled at Douglas's call (11 Nov, `CARD_FILLER` False): the wider-rule filler `fillwide` is off, "
                                    "so its pre-registered drop has nothing left to drop; it keeps replaying (claude/card-filler-off-2026-11-11.md)."]
     head = [f"## Pre-registered decisions ({REVIEW_DAY} review in {days_left} day(s))" if days_left > 0
@@ -1499,6 +1522,86 @@ def price_band_tally(rows=None, since=PRICE_BAND_FROM, G=None):
                 "ret": round(ret / n, 4) if n else None} for k, (n, w, m, v, ret) in acc.items()}
 
 
+# 8 Dec 2026: the builder's choice, a decisions-table row. Rule 14's own
+# groups stood at 2 of 17 won v 7.07 expected on the 7 Dec review. On the
+# results ledger the Card-rule legs the Card put in a group (29 Oct to 7 Dec)
+# landed 33 of 56 v the model's 41.9 (z -2.78) and under the bookmakers' fair
+# chance too, while the 168 the same rule admitted and the Card left out
+# landed 118 v 116.9. No confidence band, price or model lead separates the
+# two; within each day a random draw of as many admitted legs does as badly
+# about one time in eight (p 0.12; 0.10 from 19 Nov). Read after the fact, so
+# the line is drawn forward from BUILDER_FROM: the chosen legs against a
+# same-day random draw from the rule's own admitted legs. A tally, never a
+# fit (Rule 1). claude/card-builder-choice-2026-12-08.md
+BUILDER_FROM = "2026-12-08"
+BUILDER_AT, BUILDER_P = 100, 0.10
+BUILDER_PERMS = 2000
+
+
+def card_chosen_keys(rec):
+    """(event, pick) of every leg of a full-rule Card group in the record
+    (not the wider rule, not late), any CARD_RULE."""
+    out = set()
+    for d in (rec or {}).get("days") or []:
+        for g in d.get("groups") or []:
+            if not str(g.get("name", "")).startswith("Card") or g.get("wide") or g.get("late"): continue
+            for l in g.get("legs") or []:
+                out.add((l.get("event"), l.get("pick")))
+    return out
+
+
+def _ledger_key(r):
+    """A ledger row as the record's (event, pick)."""
+    pick = r.get("pick")
+    if pick in ("h", "a"): pick = r.get("home") if pick == "h" else r.get("away")
+    return (f"{r.get('home')} v {r.get('away')}", pick)
+
+
+def builder_tally(rows=None, rec=None, since=PRICE_BAND_FROM, perms=BUILDER_PERMS, seed=1, G=None):
+    """The Card's chosen legs against the other legs the live rule admitted
+    on the same days, on the results ledger from `since`: {"chosen": {n,
+    landed, model, z, ret}, "other": {...}, "days": days with a chosen leg,
+    "p": the share of same-day random draws (as many admitted legs a day as
+    the Card chose) landing as far or further under the model}; {} when the
+    ledger or the record is missing or nothing was chosen."""
+    import random
+    rows = _ledger_rows() if rows is None else rows
+    rec = load("groupings-record.json") if rec is None else rec
+    chosen = card_chosen_keys(rec)
+    if not rows or not chosen: return {}
+    adm = [r for r in rows if (r.get("date") or "") >= since and card_rule_leg(r, G)]
+    inn = [r for r in adm if _ledger_key(r) in chosen]
+    if not inn: return {}
+    out = [r for r in adm if _ledger_key(r) not in chosen]
+
+    def t(rs):
+        n = len(rs); w = sum(r["result"] == "won" for r in rs)
+        m = sum(r["conf"] for r in rs); v = sum(r["conf"] * (1 - r["conf"]) for r in rs)
+        ret = sum((r["first"]["o"] - 1) if r["result"] == "won" else -1 for r in rs)
+        return {"n": n, "landed": w, "model": round(m, 2), "z": round((w - m) / v ** 0.5, 2) if v > 0 else None,
+                "ret": round(ret / n, 4) if n else None}
+    byday = {}
+    for r in adm: byday.setdefault(r["date"], []).append(r)
+    resid = lambda r: (r["result"] == "won") - r["conf"]
+    obs = sum(resid(r) for r in inn)
+    k = {d: sum(_ledger_key(r) in chosen for r in rs) for d, rs in byday.items()}
+    rng, worse = random.Random(seed), 0
+    for _ in range(perms):
+        s = sum(resid(r) for d, rs in byday.items() if k[d] for r in rng.sample(rs, k[d]))
+        worse += s <= obs + 1e-9
+    return {"chosen": t(inn), "other": t(out), "days": sum(1 for v in k.values() if v),
+            "p": round(worse / perms, 3), "since": since}
+
+
+def builder_read(rows=None, rec=None):
+    """The builder row's two reads: `forward` from BUILDER_FROM (the line)
+    and `window` from PRICE_BAND_FROM (the read that drew it)."""
+    rows = _ledger_rows() if rows is None else rows
+    rec = load("groupings-record.json") if rec is None else rec
+    return {"forward": builder_tally(rows, rec, since=BUILDER_FROM),
+            "window": builder_tally(rows, rec, since=PRICE_BAND_FROM)}
+
+
 def _ledger_rows(path="results-ledger.json.gz"):
     """The results ledger's rows (ledger.py), or [] when it is not on disk."""
     import gzip
@@ -1743,7 +1846,8 @@ def review_body():
     lines += decisions_section(load("groupings-record.json"), rep, load("card-legs-history.json"), rep_close=rep_close,
                                withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
                                bookies=bookies_tally(), leads=lead_time_tally(),
-                               bands=price_band_tally(), sides=load("sports-record.json").get("bySide"))
+                               bands=price_band_tally(), sides=load("sports-record.json").get("bySide"),
+                               builder=builder_read())
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]
