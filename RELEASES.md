@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-08-builder-fair: the Card's group chosen on the bookmakers' chance, pre-registered (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** the Card's builder can be told which chance to maximise among the legs the rule admits (`groupings.CARD_CHOOSE_BY`, `choose_p`; live `"model"`, unchanged). Two variants pre-registered before any group replay: `m7pickfair` (the group chosen on the bookmakers' fair chance) and `m7pickhalf` (halfway), on the pool replay, the football-data seasons (`cardM7`) and the nightly decisions table under the whole gate. Every leg's quoted chance and the group's floor stay the model's.
+
+**Evidence:** `claude/card-builder-fair-2026-12-08.md`. The morning's read had the Card's chosen legs 33 of 56 v the model's 41.9 while the rule's other 168 landed on the model; the builder maximises the model's chance, so it takes the legs the model rates furthest over the price. First pool read: `m7pickfair` +0.54 units a day at the first price (p(worse) 0.05, 84 legs), -0.42 at the last (p 0.91); football-data 2025-26 behind (-0.32 a day, p(worse) 0.89, 138 legs), 2026-27 identical: fails the gate, keeps replaying.
+
+**Tests:** `tests/test_card_builder_fair.py` (5). Full suite green, `nametest.py` clear.
+
+**Files:** `groupings.py`, `tools/card_replay.py`, `tools/card_legs_history.py`, `tools/card_review_post.py`, `tests/test_card_builder_fair.py` (new), `claude/card-builder-fair-2026-12-08.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, the leg rule, the live builder, any record.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-pinnwire-competition: Pinnacle's misses read against their competition (tag pending)
 
 **For a reader:** nothing changes on the page. One more college basketball game can take a Pinnacle price (Kansas City Roos, which Pinnacle calls UMKC).

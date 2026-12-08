@@ -905,7 +905,12 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # each, ahead on every football-data season. A pass sets
     # CARD_MODEL_ABOVE_MAX with a CARD_RULE bump; the leg rule was Douglas's
     # own choice (rule 14), so a pass goes to him with the numbers.
-    for v, line in (("m7near5", 5), ("m7near10", 10)):
+    # 8 Dec 2026: the builder variants (`m7pickfair`, `m7pickhalf`,
+    # claude/card-builder-fair-2026-12-08.md) read by the same whole gate;
+    # a pass sets groupings.CARD_CHOOSE_BY with a CARD_RULE bump, Douglas's.
+    named = {"m7pickfair": "The group chosen on the bookmakers' fair chance (`m7pickfair`)",
+             "m7pickhalf": "The group chosen halfway between the model and the bookmakers (`m7pickhalf`)"}
+    for v, line in (("m7near5", 5), ("m7near10", 10), ("m7pickfair", None), ("m7pickhalf", None)):
         r = vs.get(v)
         if not r:
             continue
@@ -921,11 +926,12 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         now += (f"; at the last pre-start price {rc.get('vsLivePerDay', 0):+.2f} a day, p(worse) {rc['pWorse']}, {rc.get('legs', 0)} legs"
                 if rc.get("pWorse") is not None else "; no last-price read tonight")
         now += (f"; football-data ahead in {n_ahead} of {len(fd)} season(s)" if fd else "; no football-data read on file")
-        row(f"The model at most {line} points above the bookmakers (`{v}`)",
+        row(named.get(v) or f"The model at most {line} points above the bookmakers (`{v}`)",
             f"ahead of live on the pool at the first and last price, {GATE_LEGS}+ legs, p(worse) {GATE_P:.2f} or under at each; "
             "ahead on both football-data seasons",
             now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
-            "Douglas (a Card rule change; rule 14 was his call)")
+            "Douglas (a Card rule change; rule 14 was his call)" if line else
+            "Douglas (how the Card chooses; the model as the source of truth was his call)")
     # 18. The college side tripwires (4 Dec 2026). sports.WARY_TRIP_N /
     # WARY_TRIP_Z (15 Nov, away picks) and NEUTRAL_TRIP_FROM (4 Dec, neutral
     # picks published after the 28 Nov neutral-court fix) were pre-registered

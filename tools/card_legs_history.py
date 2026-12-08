@@ -552,7 +552,11 @@ def replay_split(split, splits_fn, log):
                                           "m7cap160",
                                           # 7 Dec 2026: a ceiling on the model's lead over the
                                           # bookmakers (claude/card-near-market-2026-12-07.md)
-                                          "m7near5", "m7near10")}
+                                          "m7near5", "m7near10",
+                                          # 8 Dec 2026: the group chosen on the bookmakers'
+                                          # fair chance, or halfway to it, among the same legs
+                                          # (claude/card-builder-fair-2026-12-08.md)
+                                          "m7pickfair", "m7pickhalf")}
     res["cardM7Paired"] = m7_paired(res["cardM7"])
     res["edgeAccas"] = edge_accas(L)   # 10 Nov 2026: the Edge flag's legs as accumulators
     # 11 Nov 2026 (#224): Douglas's mismatch rule, judged against the price

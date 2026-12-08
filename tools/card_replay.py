@@ -392,6 +392,15 @@ VARIANTS = {
     # above (the Edge flag's line) and 0 to 10 (the Bookies mark's).
     "m7near5": {"CARD_MODEL_ABOVE_MAX": 0.05},
     "m7near10": {"CARD_MODEL_ABOVE_MAX": 0.10},
+    # 8 Dec 2026 (claude/card-builder-fair-2026-12-08.md): the builder, not the
+    # leg rule. Live chooses among admitted legs by the model's own chance, so
+    # it picks the legs the model rates furthest over the price; the chosen
+    # legs landed 33 of 56 v 41.9 while the rule's other 168 landed on the
+    # model (claude/card-builder-choice-2026-12-08.md). Pre-registered before
+    # any group replay: the same legs, the group chosen on the bookmakers' fair
+    # chance, and halfway between the two. Gated like the rest.
+    "m7pickfair": {"CARD_CHOOSE_BY": "fair"},
+    "m7pickhalf": {"CARD_CHOOSE_BY": "half"},
 }
 
 # 11 Nov 2026 (claude/card-replay-rule6-family-2026-11-11.md): the variants
