@@ -112,5 +112,35 @@
    }
   ],
   "verdict": "unread"
+ },
+ "Wofford Terriers v Georgia Southern Eagles|Wofford Terriers": {
+  "at": "2026-12-09T09:06:54Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no current injury report was found for either side, and Wofford's last-five losses were away games.",
+  "numbers": "Wofford is 5-6 overall and 0-1 in the Southern Conference, averaging 70.0 points and allowing 74.0, with a last five of W, W, L, L, L. Georgia Southern is 4-7 overall; its scoring, conceding, last six and table position were not found.",
+  "reads": 1,
+  "reason": "Home favourite Wofford lost three straight but faces 4-7 Georgia Southern; no injury, rotation or coaching flags found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Wofford Terriers News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/WOFF/wofford-terriers/"
+   },
+   {
+    "title": "Wofford Men's Basketball Comeback Falls Short at La Salle",
+    "url": "https://www.foxcarolina.com/2026/12/02/wofford-mens-basketball-comeback-falls-short-la-salle/"
+   },
+   {
+    "title": "Wofford late rally comes up short as Terriers fall at Mercer, 74-70",
+    "url": "https://www.wspa.com/sports/college-basketball-ncaam/wofford-late-rally-comes-up-short-as-terriers-fall-at-mercer-74-70/"
+   },
+   {
+    "title": "Men's Basketball - Wofford College Athletics",
+    "url": "https://woffordterriers.com/sports/mens-basketball"
+   }
+  ],
+  "verdict": "clear"
  }
 }
