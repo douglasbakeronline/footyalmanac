@@ -1,84 +1,108 @@
 {
  "Baylor Bears v Queens University Royals|Baylor Bears": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Baylor are 6-3 overall and 5-0 at home. Queens are 5-5 overall and 2-5 away. No betting line was posted.",
-  "reads": 1,
+  "news": "No injuries listed for Queens and no Baylor item on the day's injury wire.",
+  "numbers": "Baylor 6-3, 5-0 at home. Queens 5-5, 2-5 away.",
+  "reads": 2,
   "reason": "Baylor are 6-3 and unbeaten in five at home; Queens are 5-5 and have lost five of seven away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Queens at Baylor, 9 Dec 2026: records",
+    "title": "Queens at Baylor, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464211-queens-royals-at-baylor-bears-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Boston College Eagles v Northeastern Huskies|Boston College Eagles": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries listed for either side on the matchup pages; no betting line posted yet.",
-  "numbers": "Boston College's last six: beat Harvard, NJIT and UCF, lost to Cincinnati and Georgia, beat UMass Lowell 75-59. Northeastern have won three in a row, beating Princeton 77-72 on 6 December.",
-  "reads": 1,
+  "news": "No injuries listed for either side; the game is on as scheduled.",
+  "numbers": "Boston College 8-2, 5-0 at home. Northeastern 4-6, 0-6 away. The spread has gone out from 14.5 to 16.",
+  "reads": 2,
   "reason": "Boston College have won four of their last six and all of their last three at home, most recently UMass Lowell by sixteen.",
   "rule": 2,
   "sources": [
    {
-    "title": "Northeastern at Boston College, 9 Dec 2026: point spread analysis and results",
+    "title": "Northeastern at Boston College, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464213-northeastern-huskies-at-boston-college-eagles-2026-12-09/"
+   },
+   {
+    "title": "Northeastern at Boston College: point spread analysis",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/huskies-eagles-2026-12-09/ats-analysis"
    },
    {
-    "title": "Northeastern at Boston College, 9 Dec 2026: over/under analysis and scores",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/huskies-eagles-2026-12-09/over-under-analysis"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Davidson Wildcats v Campbell Fighting Camels|Davidson Wildcats": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Davidson are 8-2 overall, 3-2 at home. Campbell are 4-5 overall and 2-5 away. Davidson are 11.5-point favourites.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Davidson 8-2, 3-2 at home. Campbell 4-5, 2-5 away. The spread has come in from 12.5 to 10.5.",
+  "reads": 2,
   "reason": "Davidson have won eight of ten and are favoured by eleven and a half points; Campbell are 4-5 and have lost five of seven away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Campbell at Davidson, 9 Dec 2026: records and line",
+    "title": "Campbell at Davidson, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464202-campbell-fighting-camels-at-davidson-wildcats-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Fresno State Bulldogs v Cal State Northridge Matadors|Fresno State Bulldogs": {
-  "at": "2026-12-09T13:00:35Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report or team news found; Fresno State host San Francisco three days later.",
-  "numbers": "Fresno State are 7-3; last six: lost at San Jose State, beat Alabama State, South Alabama and South Dakota State, lost 101-76 at Santa Clara, beat Southern 87-69. No current record found for Cal State Northridge.",
-  "reads": 1,
+  "news": "The student paper's preview names no injuries; Nathan Zulemie has been out since October. Fresno State host San Francisco on 12 December.",
+  "numbers": "Fresno State 7-3, 5-0 at home, four wins in a row. Cal State Northridge have won three in a row, scoring 89 or more in their last four.",
+  "reads": 2,
   "reason": "Fresno State are 7-3, have won four of their last six and their last three at home, beating Southern 87-69 on Saturday.",
   "rule": 2,
   "sources": [
    {
-    "title": "Fresno State Bulldogs 2026-27 schedule and results",
-    "url": "https://www.bettoredge.com/printable-schedule/college-basketball/fresno-state-bulldogs"
+    "title": "Bulldogs look to extend home dominance against CSUN",
+    "url": "https://fscollegian.com/2026/12/bulldogs-look-to-extend-home-dominance-against-csun-after-87-point-victory/"
    },
    {
-    "title": "Fresno State Bulldogs schedule",
-    "url": "https://www.foxsports.com/college-basketball/fresno-state-bulldogs-team-schedule"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
@@ -112,278 +136,323 @@
   "verdict": "caution"
  },
  "George Washington Revolutionaries v American University Eagles|George Washington Revolutionaries": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report found; George Washington's next game is at Boston College on 12 December.",
-  "numbers": "George Washington are 8-2 overall and 8-0 at home, beating UMBC 91-51, Southeastern Louisiana 78-61 and Long Island 88-57 since losing to Western Kentucky. American are 6-5 overall and 1-4 away.",
-  "reads": 1,
+  "news": "Neither preview names an injury; George Washington start four straight road games after this one.",
+  "numbers": "George Washington 8-2, beat LIU 88-57 on Saturday. American 6-5, lost at Maryland and 86-58 at UCF. George Washington are 13.5-point favourites.",
+  "reads": 2,
   "reason": "George Washington are 8-2, unbeaten in eight at home and have won three in a row; American are 6-5 with one win in five away.",
   "rule": 2,
   "sources": [
    {
-    "title": "American at George Washington, 9 Dec 2026: records",
-    "url": "https://www.sportbusy.com/games/ncaam/14464210-american-eagles-at-george-washington-revolutionaries-2026-12-09/"
+    "title": "George Washington host American, looking for a 9-0 home start",
+    "url": "https://gwsports.com/news/2026/12/8/mens-basketball-mens-basketball-hosts-american-looks-for-9-0-record-at-home"
    },
    {
-    "title": "George Washington men's basketball: schedule and recent results",
-    "url": "https://gwsports.com/news/2026/6/30/mens-basketball-to-tip-off-season-vs-navy-host-american"
+    "title": "American at George Washington preview, 9 December 2026",
+    "url": "https://athlonsports.com/college-basketball/american-eagles-at-george-washington-revolutionaries-ncaab-prediction-picks-odds-dec9-2026"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Georgetown Hoyas v Rider Broncs|Georgetown Hoyas": {
-  "at": "2026-12-09T12:53:48Z",
-  "by": "desk",
-  "call": "banker",
-  "flags": [],
-  "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Georgetown are 7-2 overall and 6-0 at home. Rider are 3-9 overall and 1-8 away. Georgetown are 28-point favourites.",
-  "reads": 1,
-  "reason": "Georgetown are 7-2 and unbeaten in six at home; Rider are 3-9 with one win in nine away, and Georgetown are 28-point favourites.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Rider at Georgetown, 9 Dec 2026: records and line",
-    "url": "https://www.sportbusy.com/games/ncaam/14464216-rider-broncs-at-georgetown-hoyas-2026-12-09/"
-   }
-  ],
-  "verdict": "clear"
- },
- "Georgia Tech Yellow Jackets v The Citadel Bulldogs|Georgia Tech Yellow Jackets": {
-  "at": "2026-12-09T12:53:48Z",
-  "by": "desk",
-  "call": "banker",
-  "flags": [],
-  "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Georgia Tech are 6-4 overall and 6-2 at home. The Citadel are 5-5 overall and 1-5 away. Georgia Tech are 14.5-point favourites.",
-  "reads": 1,
-  "reason": "Georgia Tech are 6-4 with six home wins and 14.5-point favourites; The Citadel are 5-5 and have lost five of six away.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "The Citadel at Georgia Tech, 9 Dec 2026: records and line",
-    "url": "https://www.sportbusy.com/games/ncaam/14464204-the-citadel-bulldogs-at-georgia-tech-yellow-jackets-2026-12-09/"
-   }
-  ],
-  "verdict": "clear"
- },
- "Gonzaga Bulldogs v Incarnate Word Cardinals|Gonzaga Bulldogs": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
   "model": "desk",
-  "news": "No current injury report found; early November reports had Izan Almansa out of one game and Braden Huff returning from a knee injury.",
-  "numbers": "Gonzaga are 6-3; last six: beat Montana State, Kansas State and Baylor, lost 97-89 to Creighton, beat Eastern Oregon 113-70, lost 89-81 to UCLA. Gonzaga are 34.5-point favourites; no record found for Incarnate Word.",
-  "reads": 1,
+  "news": "Vyctorius Miller is out with a hand injury and no return date; Georgetown won their last game without him.",
+  "numbers": "Georgetown 7-2, 6-0 at home, beat UMass Lowell 93-82 last time out. Rider 3-9, 1-8 away, four defeats in five.",
+  "reads": 2,
+  "reason": "Georgetown play North Carolina three days later and guard Vyctorius Miller remains out with a hand injury, though they are 28.5-point favourites over Rider.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rider at Georgetown preview, 9 December 2026",
+    "url": "https://athlonsports.com/college-basketball/rider-broncs-at-georgetown-hoyas-ncaab-prediction-picks-odds-dec9-2026"
+   },
+   {
+    "title": "Game thread: Georgetown v Rider",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Georgia Tech Yellow Jackets v The Citadel Bulldogs|Georgia Tech Yellow Jackets": {
+  "at": "2026-12-09T20:49:41Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "No injuries listed for Georgia Tech; their next game is at Florida on 12 December.",
+  "numbers": "Georgia Tech 6-4, 6-2 at home. The Citadel 5-5, 1-5 away, three defeats in a row. The spread has gone out from 14.5 to 15.5.",
+  "reads": 2,
+  "reason": "Georgia Tech go to Florida three days later; they are 6-4 with six home wins and 15.5-point favourites over The Citadel.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "The Citadel at Georgia Tech, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464204-the-citadel-bulldogs-at-georgia-tech-yellow-jackets-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Gonzaga Bulldogs v Incarnate Word Cardinals|Gonzaga Bulldogs": {
+  "at": "2026-12-09T20:46:01Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "Javon Bennett, a starting guard, has been out since 23 November with a knee sprain; Isiah Harwell returned from a back injury against UCLA.",
+  "numbers": "Gonzaga 6-3 after the 89-81 overtime loss to UCLA. Incarnate Word have no injuries listed.",
+  "reads": 2,
   "reason": "Gonzaga lost to UCLA four days ago and go to Creighton three days later, with Incarnate Word in between as 34.5-point underdogs.",
   "rule": 2,
   "sources": [
    {
-    "title": "Gonzaga Bulldogs: 2026-27 results, schedule and line",
-    "url": "https://www.teamrankings.com/ncaa-basketball/team/gonzaga-bulldogs"
+    "title": "Three takeaways from Gonzaga's overtime loss to UCLA",
+    "url": "https://www.si.com/college/gonzaga/basketball/3-takeaways-from-gonzaga-heartbreaking-overtime-loss-ucla"
    },
    {
-    "title": "Gonzaga Bulldogs schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2250/gonzaga-bulldogs"
+    "title": "Gonzaga lose starting guard Javon Bennett for multiple weeks",
+    "url": "https://www.si.com/college/gonzaga/basketball/gonzaga-loses-starting-guard-multiple-weeks-knee-sprain-javon-bennett"
    },
    {
-    "title": "Gonzaga Bulldogs news",
-    "url": "https://www.si.com/college/college-basketball/team/gonzaga-bulldogs"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "caution"
  },
  "Kansas City Roos v Eastern Illinois Panthers|Kansas City Roos": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Kansas City are 6-5 overall and 4-1 at home. Eastern Illinois are 2-9 overall and 0-6 away. Kansas City are 10.5-point favourites.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Kansas City 6-5, 4-1 at home. Eastern Illinois 2-9, 0-6 away. Kansas City are 10.5-point favourites, in from 11.5.",
+  "reads": 2,
   "reason": "Kansas City are 6-5 and have won four of five at home; Eastern Illinois are 2-9 and have lost all six away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Eastern Illinois at Kansas City, 9 Dec 2026: records and line",
+    "title": "Eastern Illinois at Kansas City, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464200-eastern-illinois-panthers-at-kansas-city-roos-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Louisiana Tech Bulldogs v Arkansas Baptist Buffaloes|Louisiana Tech Bulldogs": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "travel"
   ],
   "model": "desk",
-  "news": "No injury report or team news found; Louisiana Tech host Stephen F. Austin three days later.",
-  "numbers": "Louisiana Tech's listed results give six wins and four defeats; last six: beat Jacksonville State, Tulane and Alcorn State, lost twice to Texas State, then won 74-55 at Jacksonville State. No record found for Arkansas Baptist.",
-  "reads": 1,
+  "news": "The club's preview names no injuries; Louisiana Tech host Stephen F. Austin on 12 December.",
+  "numbers": "Louisiana Tech 6-4, beat Jacksonville State 74-55 on 6 December after losing twice to Texas State. Arkansas Baptist 6-3.",
+  "reads": 2,
   "reason": "Louisiana Tech played at Jacksonville State on Sunday and have two days' rest; they have won four of their last six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Louisiana Tech Bulldogs 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/louisiana-tech-bulldogs-schedule"
+    "title": "Preview: LA Tech v Arkansas Baptist",
+    "url": "https://latechsports.com/news/2026/12/8/mens-basketball-preview-la-tech-vs-arkansas-baptist"
    },
    {
-    "title": "Louisiana Tech Bulldogs schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2348"
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "caution"
  },
  "Marquette Golden Eagles v New Hampshire Wildcats|Marquette Golden Eagles": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Marquette are 6-4 overall and 6-0 at home. New Hampshire are 6-5 overall and 4-4 away. Marquette are 32.5-point favourites.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Marquette 6-4, 6-0 at home. New Hampshire 6-5, 4-4 away. The spread opened at 31.5.",
+  "reads": 2,
   "reason": "Marquette are unbeaten in six at home and 32.5-point favourites over a New Hampshire side that is 6-5.",
   "rule": 2,
   "sources": [
    {
-    "title": "New Hampshire at Marquette, 9 Dec 2026: records and line",
+    "title": "New Hampshire at Marquette, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464215-new-hampshire-wildcats-at-marquette-golden-eagles-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Maryland Terrapins v Michigan State Spartans|Michigan State Spartans": {
-  "at": "2026-12-09T13:00:35Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "No current injury report found for either side; Michigan State host Merrimack three days later.",
-  "numbers": "Michigan State are 8-1, listed third in the Big Ten, with four straight wins since losing by 15 at Tennessee. Maryland are 5-5 and sixth, beating American and winning 66-65 at Ohio State after three defeats.",
-  "reads": 1,
+  "news": "Reserve forward Jesse McCulloch is out with a sprained knee ligament; Maryland list guard Lukas Sotell as out.",
+  "numbers": "Michigan State 8-1, four wins in a row, the one defeat at Tennessee. Maryland 5-5, two wins in a row. Michigan State favoured by 3.5 to 4.5 points.",
+  "reads": 2,
   "reason": "Michigan State are 8-1 but only 4.5-point favourites away to Maryland, who sit sixth in the Big Ten and won at Ohio State on Sunday.",
   "rule": 2,
   "sources": [
    {
-    "title": "Michigan State Spartans schedule and results",
-    "url": "https://www.espn.co.uk/mens-college-basketball/team/schedule/_/id/127"
+    "title": "Spartans resume Big Ten play at Maryland",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/spartans-resume-big-ten-play-170000238.html"
    },
    {
-    "title": "Maryland Terrapins 2026-27 schedule, results and line",
-    "url": "https://www.foxsports.com/college-basketball/maryland-terrapins-team-schedule"
+    "title": "Michigan State v Maryland prediction, 9 December 2026",
+    "url": "https://dknetwork.draftkings.com/2026/12/09/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-for-ncaam-on-wednesday-12-9-26/"
    },
    {
-    "title": "Michigan State Spartans 2026-27 schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/michigan-state-spartans-schedule"
+    "title": "Maryland v Michigan State, 9 December 2026",
+    "url": "https://bleacherreport.com/game/michigan-state-basketball-vs-maryland-terrapins-basketball-2026-12-9-20-30"
    },
    {
-    "title": "Michigan State Spartans: record, results and line",
-    "url": "https://www.teamrankings.com/ncaa-basketball/team/michigan-st-spartans"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
    }
   ],
   "verdict": "caution"
  },
  "Murray State Racers v Arkansas-Pine Bluff Golden Lions|Murray State Racers": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Murray State are 9-1 overall and 5-0 at home. Arkansas-Pine Bluff are 0-10, all away. Murray State are 42.5-point favourites.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Murray State 9-1, 5-0 at home. Arkansas-Pine Bluff 0-10, all away. Murray State are 44.5-point favourites.",
+  "reads": 2,
   "reason": "Murray State are 9-1 and unbeaten in five at home; Arkansas-Pine Bluff have lost all ten games, every one away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Arkansas-Pine Bluff at Murray State, 9 Dec 2026: records and line",
+    "title": "Arkansas-Pine Bluff at Murray State, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14525219-arkansas-pine-bluff-golden-lions-at-murray-state-racers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Nevada Wolf Pack v Loyola Marymount Lions|Nevada Wolf Pack": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Nevada are 7-2 overall and 4-1 at home. Loyola Marymount are 6-5 overall and 0-2 away. No betting line was posted.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Nevada 7-2, 4-1 at home. Loyola Marymount 6-5, 0-2 away.",
+  "reads": 2,
   "reason": "Nevada have won seven of nine and four of five at home; Loyola Marymount have lost both away games, and no team news was found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Loyola Marymount at Nevada, 9 Dec 2026: records",
+    "title": "Loyola Marymount at Nevada, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464208-loyola-marymount-lions-at-nevada-reno-wolfpack-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "New Haven Chargers v NJIT Highlanders|New Haven Chargers": {
-  "at": "2026-12-09T16:09:35Z",
+  "at": "2026-12-09T20:46:01Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no injury or line-up news for either side, and the NJIT injury report lists no injuries.",
-  "numbers": "New Haven are 6-5 overall, 5-1 at home, and allow 63.5 points a game; NJIT are 2-10 overall, 0-9 away, and average 61.6 points. Current last-six records and league standings for both sides were not confirmed.",
+  "model": "desk",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "New Haven 6-5, 5-1 at home. NJIT 2-10, 0-9 away.",
   "reads": 2,
   "reason": "New Haven are 6-5 and have won five of six at home; NJIT are 2-10 and have lost all nine away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "NJIT visits New Haven on 9-game road skid - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/njit-visits-haven-9-game-092410479.html"
+    "title": "NJIT at New Haven, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464201-new-jersey-tech-highlanders-at-new-haven-chargers-2026-12-09/"
    },
    {
-    "title": "NJIT Highlanders vs. New Haven Chargers Live Score - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920872/njit-new-haven"
-   },
-   {
-    "title": "NJIT Highlanders Injuries 2026-2027 - Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/njit-highlanders/injuries"
-   },
-   {
-    "title": "NJIT vs New Haven Basketball Prediction, Pick & Odds - BangTheBook",
-    "url": "https://bangthebook.com/njit-highlanders-vs-new-haven-chargers-prediction-2026-12-09/"
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Pepperdine Waves v Prairie View A&M Panthers|Pepperdine Waves": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries listed for either side on the matchup page.",
-  "numbers": "Pepperdine are 7-4 overall and 6-1 at home, scoring 78.3 points a game. Prairie View A&M are 3-6 overall and 0-6 away, scoring 58.7. Pepperdine are 16.5-point favourites.",
-  "reads": 1,
+  "news": "No injuries listed for either side; the game is on as scheduled.",
+  "numbers": "Pepperdine 7-4, 6-1 at home. Prairie View A&M 3-6, 0-6 away. Pepperdine are 18.5-point favourites, out from 16.5.",
+  "reads": 2,
   "reason": "Pepperdine are 7-4 and have won six of seven at home; Prairie View are 3-6 and have lost all six away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Prairie View A&M at Pepperdine, 9 Dec 2026: records and line",
+    "title": "Prairie View A&M at Pepperdine, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14522543-prairie-view-a-m-panthers-at-pepperdine-waves-2026-12-09/"
    },
    {
     "title": "Prairie View at Pepperdine: matchup stats",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/panthers-waves-2026-12-09/stats"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
@@ -451,16 +520,16 @@
   "verdict": "caution"
  },
  "Sacramento State Hornets v Bethesda Flames|Sacramento State Hornets": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "form"
   ],
   "model": "desk",
-  "news": "No injury report or team news found.",
+  "news": "No Sacramento State item on the day's injury wire; nothing newer found.",
   "numbers": "Sacramento State are 1-6, losing to Santa Clara, UC Davis, Stanford, Presbyterian, Cal State Fullerton and Utah Valley since beating Jessup 90-74. Bethesda are listed at 0-7.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Sacramento State are 1-6 and have lost their last six, though Bethesda arrive without a win in seven.",
   "rule": 2,
   "sources": [
@@ -472,20 +541,28 @@
   "verdict": "caution"
  },
  "Saint Mary's Gaels v New Mexico State Aggies|Saint Mary's Gaels": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Saint Mary's are 8-3 overall and 7-0 at home. New Mexico State are 2-7 overall and 0-3 away. Saint Mary's are 17.5-point favourites.",
-  "reads": 1,
+  "news": "No Saint Mary's injury listed; New Mexico State guard Gabe Warren is out with a knee injury.",
+  "numbers": "Saint Mary's 8-3, 7-0 at home. New Mexico State 2-7, 0-3 away. Saint Mary's are 17.5-point favourites.",
+  "reads": 2,
   "reason": "Saint Mary's are 8-3 and unbeaten in seven at home; New Mexico State are 2-7 and winless in three away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "New Mexico State at Saint Mary's, 9 Dec 2026: records and line",
+    "title": "New Mexico State at Saint Mary's, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464207-new-mexico-state-aggies-at-saint-mary-s-gaels-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
@@ -513,167 +590,195 @@
   "verdict": "unread"
  },
  "South Florida Bulls v Jacksonville Dolphins|South Florida Bulls": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "South Florida are 6-3 overall and 5-0 at home. Jacksonville are 3-7 overall and 0-4 away. South Florida are 18.5-point favourites.",
-  "reads": 1,
+  "news": "AJ Dancler has been out since August and Joshua Lewis is questionable with a knee injury; nothing new on the day.",
+  "numbers": "South Florida 6-3, 5-0 at home. Jacksonville 3-7, 0-4 away. South Florida are 18.5-point favourites, in from 20.5.",
+  "reads": 2,
   "reason": "South Florida are 6-3 and unbeaten in five at home; Jacksonville are 3-7 and have lost all four away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Jacksonville at South Florida, 9 Dec 2026: records and line",
+    "title": "Jacksonville at South Florida, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464206-jacksonville-dolphins-at-south-florida-bulls-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Southern Illinois Salukis v Southeast Missouri State Redhawks|Southern Illinois Salukis": {
-  "at": "2026-12-09T13:00:35Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "form"
   ],
   "model": "desk",
-  "news": "No injury report or team news found; Southern Illinois last played on 3 December.",
-  "numbers": "Southern Illinois are 4-5 and ninth in the Missouri Valley; last six: two wins and four defeats, most recently beating Washington State 84-69. Southeast Missouri State are 4-7. Southern Illinois are 11.5-point favourites.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Southern Illinois 4-5, 3-1 at home. Southeast Missouri State 4-7, 0-6 away. Southern Illinois are 10.5-point favourites, in from 11.5.",
+  "reads": 2,
   "reason": "Southern Illinois are 4-5 and have won only two of their last six, losing to Liberty, UT Martin, Middle Tennessee and Portland State.",
   "rule": 2,
   "sources": [
    {
-    "title": "Southern Illinois Salukis 2026-27 schedule, results and line",
-    "url": "https://www.foxsports.com/college-basketball/southern-illinois-salukis-team-schedule"
+    "title": "Southeast Missouri State at Southern Illinois, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464219-southeast-missouri-state-redhawks-at-southern-illinois-salukis-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "caution"
  },
  "Stephen F. Austin Lumberjacks v UT Arlington Mavericks|Stephen F. Austin Lumberjacks": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report or team news found; Stephen F. Austin go to Louisiana Tech three days later.",
-  "numbers": "Stephen F. Austin are 7-2; last six: lost to Rice in overtime, beat Indiana State, Temple and Utah Valley, lost 98-92 at SMU, beat East Texas A&M 73-66. UT Arlington are 6-3. Stephen F. Austin are 7.5-point favourites.",
-  "reads": 1,
+  "news": "UT Arlington's preview names no injuries for either side.",
+  "numbers": "Stephen F. Austin 7-2, won 73-66 against East Texas A&M on 5 December. UT Arlington 6-3, lost 95-74 at Colorado State and 84-80 to Oral Roberts.",
+  "reads": 2,
   "reason": "Stephen F. Austin are 7-2, have won four of their last six and are 7.5-point favourites over a UT Arlington side that is 6-3.",
   "rule": 2,
   "sources": [
    {
-    "title": "Stephen F. Austin Lumberjacks 2026-27 schedule, results and line",
-    "url": "https://www.foxsports.com/college-basketball/stephen-f-austin-lumberjacks-team-schedule"
+    "title": "UT Arlington renew rivalry at Stephen F. Austin",
+    "url": "https://utamavs.com/news/2026/12/8/mens-basketball-ut-arlington-renews-rivalry-at-stephen-f-austin"
    },
    {
-    "title": "Stephen F. Austin Lumberjacks schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2617/stephen-f-austin-lumberjacks"
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Temple Owls v Cheyney (PA) Wolves|Temple Owls": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "form"
   ],
   "model": "desk",
-  "news": "No injury report or team news found; Temple play St. Bonaventure three days later.",
+  "news": "No Temple item on the day's injury wire; nothing newer found.",
   "numbers": "Temple's listed results give three wins and six defeats; last six: beat La Salle and Middle Tennessee, then lost 72-70, 90-81, 82-76 and 94-88. No record or results found for Cheyney.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Temple have lost their last four, to Stephen F. Austin, UT Martin, Villanova and Penn, and have not won their last three home games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Temple Owls 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/temple-owls-schedule"
-   },
-   {
-    "title": "Temple Owls schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/218/temple-owls"
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "caution"
  },
  "Toledo Rockets v Eastern Michigan Eagles|Toledo Rockets": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "other"
   ],
   "model": "desk",
-  "news": "No injury report or team news found; Toledo go to Western Michigan three days later.",
-  "numbers": "Toledo's listed results give four wins and five defeats; last six: lost to Wright State, beat Detroit and Robert Morris, lost at Valparaiso, won 85-82 at Ohio, lost 72-56 to Kent State. No record found for Eastern Michigan.",
-  "reads": 1,
+  "news": "The club's preview names no injuries; Toledo go to Western Michigan on 12 December.",
+  "numbers": "Toledo 4-5, 1-1 in the conference, won 85-82 at Ohio before losing to Kent State. Eastern Michigan 6-3, 1-1 in the conference.",
+  "reads": 2,
   "reason": "Toledo have a losing record and lost 72-56 at home to Kent State on Saturday, their second defeat in three home games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Toledo Rockets 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/toledo-rockets-schedule"
+    "title": "Toledo to host Eastern Michigan on Wednesday night",
+    "url": "https://utrockets.com/news/2026/12/8/mens-basketball-toledo-to-host-eastern-michigan-on-wednesday-night"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "caution"
  },
  "Utah Utes v California Baptist Lancers|Utah Utes": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:49:41Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Utah are 4-4 overall and 4-2 at home. California Baptist are 4-5 overall and 2-1 away. Utah are 13.5-point favourites.",
-  "reads": 1,
+  "news": "Guard David Katoa is listed as questionable; no other injury listed for either side.",
+  "numbers": "Utah 4-4, 4-2 at home. California Baptist 4-5, three wins in a row. The spread has come in from 14.5 to 12.5.",
+  "reads": 2,
   "reason": "Utah are 4-4 with all four wins at home and 13.5-point favourites over a California Baptist side that is 4-5.",
   "rule": 2,
   "sources": [
    {
-    "title": "California Baptist at Utah, 9 Dec 2026: records and line",
+    "title": "California Baptist at Utah, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464203-california-baptist-lancers-at-utah-utes-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Wofford Terriers v Georgia Southern Eagles|Wofford Terriers": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report or team news found.",
-  "numbers": "Wofford's listed results give five wins and six defeats, four wins from four at home; last six: three wins, then defeats of 92-87, 93-86 and 74-70 away. No record found for Georgia Southern.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Wofford 5-6, 4-0 at home, three defeats in a row. Georgia Southern 4-7, 2-4 away. Wofford are 5.5-point favourites.",
+  "reads": 2,
   "reason": "Wofford have won all four home games but lost their last three, all away, at Purdue Fort Wayne, La Salle and Mercer.",
   "rule": 2,
   "sources": [
    {
-    "title": "Wofford Terriers 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/wofford-terriers-schedule"
+    "title": "Georgia Southern at Wofford, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464199-georgia-southern-eagles-at-wofford-terriers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
  },
  "Xavier Musketeers v Purdue Fort Wayne Mastodons|Xavier Musketeers": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Xavier are 7-3 overall and 5-1 at home. Purdue Fort Wayne are 6-4 overall and 3-1 away. No betting line was posted.",
-  "reads": 1,
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Xavier 7-3, 5-1 at home. Purdue Fort Wayne 6-4, 3-1 away.",
+  "reads": 2,
   "reason": "Xavier are 7-3 and have won five of six at home; Purdue Fort Wayne are 6-4, and no team news was found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Purdue Fort Wayne at Xavier, 9 Dec 2026: records",
+    "title": "Purdue Fort Wayne at Xavier, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464214-indiana-purdue-fort-wayne-mastodons-at-xavier-musketeers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "verdict": "clear"
