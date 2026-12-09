@@ -107,9 +107,57 @@ class FootballUnpriced(unittest.TestCase):
              leg(t, "Zzyzx Town", "Qwerty Rovers", "Liga X")]   # not listed at all
         r = self.run_price(L, day, {})
         named = {(m["home"], m["away"]): m for m in r["noFixture"]}
-        self.assertEqual(named[("Internazionale", "AC Milan")]["near"], ["Qqx Inter v AC Milan"])
+        self.assertEqual(named[("Internazionale", "AC Milan")]["near"], ["Qqx Inter v AC Milan 19:00"])
         self.assertEqual(named[("Internazionale", "AC Milan")]["comp"], "Serie A")
         self.assertEqual(named[("Zzyzx Town", "Qwerty Rovers")]["near"], [])
+
+    def test_near_puts_the_closest_spelling_first(self):
+        """9 Dec 2026: Saint Johnstone v Rangers showed three fixtures of other Rangers (sorted by name, cut at
+        three); a fixture of Rangers itself now comes first, whatever its name sorts as."""
+        t = date.today().isoformat()
+        day = [fx(51, t, "Bo'ness United", "Berwick Rangers", 15), fx(52, t, "Ordino", "Ranger's", 14),
+               fx(53, t, "Sirens", "Zebbug Rangers", 16), fx(54, t, "Stirling Albion", "Rangers", 12)]
+        r = self.run_price([leg(t, "Saint Johnstone", "Rangers", "Premiership")], day, {})
+        near = r["noFixture"][0]["near"]
+        self.assertEqual(len(near), G.NEAR_KEEP)
+        self.assertEqual(near[0], "Stirling Albion v Rangers 12:00")
+
+    def test_last_day_leg_listed_the_day_after_is_moved(self):
+        """9 Dec 2026: a leg on the window's last day that API-Football lists the day after (a TV move past the
+        window) is `moved`, read from that one extra day, never priced; other days never read it."""
+        t0, t1 = "2026-12-11", "2026-12-12"
+        t2 = "2026-12-13"
+        pools = {t0: [fx(81, t0, "Leeds", "Hull")], t1: [fx(82, t1, "Bo'ness United", "Berwick Rangers")],
+                 t2: [fx(83, t2, "St Johnstone", "Rangers")]}
+        asked = []
+        def day(dd):
+            asked.append(dd.isoformat()); return pools[dd.isoformat()]
+        L = [leg(t1, "Saint Johnstone", "Rangers", "Premiership"), leg(t0, "Zzyzx Town", "Qwerty Rovers", "Liga X")]
+        rep = {}
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "x"}), \
+             mock.patch.object(S, "AF_CACHE_DIR", d), mock.patch.object(S, "_af_day", day), \
+             mock.patch.object(O, "af_prices", lambda dates: {}):
+            G.price_football(L, {t0, t1}, rep)
+        r = rep["football"]
+        self.assertEqual(r["miss"], {"moved": 1, "noFixture": 1})
+        self.assertEqual(r["moved"][0]["afDate"], t2)
+        self.assertEqual([m["home"] for m in r["noFixture"]], ["Zzyzx Town"])
+        self.assertEqual(asked.count(t2), 1)
+        self.assertNotIn("odds", L[0])
+
+    def test_day_after_unreadable_stays_nofixture(self):
+        t1 = "2026-12-12"
+        def day(dd):
+            if dd.isoformat() != t1: raise OSError("down")
+            return [fx(91, t1, "Leeds", "Hull")]
+        rep = {}
+        L = [leg(t1, "Saint Johnstone", "Rangers", "Premiership")]
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "x"}), \
+             mock.patch.object(S, "AF_CACHE_DIR", d), mock.patch.object(S, "_af_day", day), \
+             mock.patch.object(O, "af_prices", lambda dates: {}):
+            G.price_football(L, {t1}, rep)
+        self.assertEqual(rep["football"]["miss"], {"noFixture": 1})
+        self.assertIn("fixtures 2026-12-13: OSError", rep["errors"])
 
     def test_nofixture_list_is_capped(self):
         t = date.today().isoformat()

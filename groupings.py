@@ -551,6 +551,35 @@ def af_same(af_name, board_name):
     na, nb = S._norm(af_name or ""), S._norm(board_name or "")
     return bool(na) and na == nb and not S._bare_place(na)
 
+def _next_day(d):
+    from datetime import date as _date
+    return (_date.fromisoformat(d) + timedelta(days=1)).isoformat()
+
+
+NEAR_KEEP = 3
+
+
+def nofix_near(l, teams):
+    """The day's API-Football fixtures sharing one of a noFixture leg's names,
+    closest spelling first, NEAR_KEEP of them, each with its kick-off.
+    9 Dec 2026: the list had been sorted by name and cut at three, so
+    Saint Johnstone v Rangers showed "Bo'ness United v Berwick Rangers",
+    "Ordino v Ranger's" and "Sirens v Zebbug Rangers" (same() reads a name
+    inside a longer one) and a fixture of Rangers itself would have sorted
+    out of sight. Ranked by the better of the two names' likeness to the
+    board's (norm(), SequenceMatcher), then by name."""
+    def like(x, y):
+        x, y = norm(x), norm(y)
+        return SequenceMatcher(None, x, y).ratio() if x and y else 0.0
+    found = []
+    for h, a, ft in teams.values():
+        if af_same(h, l["home"]) or af_same(a, l["away"]):
+            score = max(like(h, l["home"]) if af_same(h, l["home"]) else 0.0,
+                        like(a, l["away"]) if af_same(a, l["away"]) else 0.0)
+            found.append((-score, f"{h} v {a}" + (f" {ft.strftime('%H:%M')}" if ft else "")))
+    return [n for _, n in sorted(found)[:NEAR_KEEP]]
+
+
 def card_reach(l):
     """True when a football leg could reach the Card once priced: the model
     at CARD_FAIR_MIN or over, in a league the Card takes, clean of the Daily
@@ -693,6 +722,7 @@ def price_football(L, dates, report):
     # API-Football does not list without the paid feed. Each noFixture leg is
     # now named with the day's fixtures sharing one of its names (`near`).
     nofix, moved_legs, timed, kick = [], [], [], []
+    beyond = {}           # API-Football's day after the window, read only for a noFixture leg on its last day
     def _miss(l, why):
         miss[why] += 1
         miss_comps[why][comp_label(l)] += 1
@@ -743,6 +773,23 @@ def price_football(L, dates, report):
             moved = None if named else next(
                 (od for od in sorted(pools) if od != d
                  and any(af_same(h, l["home"]) and af_same(a, l["away"]) for h, a, _ in pools[od].values())), None)
+            # 9 Dec 2026: Saint Johnstone v Rangers (Premiership, 12 Dec, the
+            # window's last day) read noFixture with no fixture of either club
+            # in `near`: a weekend game moved a day by TV picks past the
+            # window's end can only be `moved` if the day after is read too.
+            # Read once a build, only for such a leg, from the cached day file.
+            if not named and not moved and d == max(pools):
+                od = _next_day(d)
+                if od not in beyond:
+                    try:
+                        fx_ = S._af_day(_date.fromisoformat(od))
+                        beyond[od] = {f["fixture"]["id"]: (f["teams"]["home"]["name"], f["teams"]["away"]["name"],
+                                                           parse(f["fixture"]["date"])) for f in fx_}
+                    except Exception as e:
+                        beyond[od] = {}
+                        report.setdefault("errors", []).append(f"fixtures {od}: {type(e).__name__}")
+                if any(af_same(h, l["home"]) and af_same(a, l["away"]) for h, a, _ in beyond[od].values()):
+                    moved = od
             _miss(l, "kickoff" if named else "moved" if moved else "noFixture")
             # 20 Nov 2026: `kickoff` legs named with both times, as noFixture
             # legs are, so a league whose board times are nominal (as the
@@ -758,8 +805,7 @@ def price_football(L, dates, report):
                                    "home": l["home"], "away": l["away"]})
             if not named and not moved and len(nofix) < NOFIXTURE_KEEP:
                 nofix.append({"date": d, "comp": l.get("comp") or l.get("code"), "home": l["home"], "away": l["away"],
-                              "near": sorted(f"{h} v {a}" for h, a, _ in teams.values()
-                                             if af_same(h, l["home"]) or af_same(a, l["away"]))[:3]})
+                              "near": nofix_near(l, teams)})
             continue
         # 19 Nov 2026: La Liga, the Süper Lig and Brazil's Serie A reach the
         # board with no kick-off time (openfootball's round dates), and a leg
