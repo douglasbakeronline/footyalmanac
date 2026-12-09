@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-09",
+ "published": "2026-12-09T11:08:10Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.78,
+   "p": 0.3577,
+   "pFair": 0.3009,
+   "implied": 0.3602,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Shirak II v Andranik",
+     "home": "Shirak II",
+     "away": "Andranik",
+     "side": "a",
+     "pick": "Andranik",
+     "code": "af.343",
+     "comp": "First League",
+     "country": "Armenia",
+     "when": "2026-12-09T10:00:00Z",
+     "date": "2026-12-09",
+     "pModel": 0.7448,
+     "p": 0.7448,
+     "fx": {
+      "u21Side": false,
+      "league": "af.343",
+      "leagueName": "First League",
+      "short": "FIR",
+      "country": "Armenia",
+      "iso": "arm",
+      "tier": 2,
+      "order": 411,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-09",
+      "time": "10:00",
+      "kickoff": "2026-12-09T10:00:00Z",
+      "home": {
+       "name": "Shirak II",
+       "att": 0.652,
+       "def": 1.481,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "LLDLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 30,
+        "W": 4,
+        "D": 6,
+        "L": 20,
+        "GF": 34,
+        "GA": 89,
+        "GD": -55,
+        "Pts": 18,
+        "PPG": 0.6
+       },
+       "now": {
+        "P": 14,
+        "W": 3,
+        "D": 2,
+        "L": 9,
+        "GF": 12,
+        "GA": 35,
+        "GD": -23,
+        "Pts": 11,
+        "PPG": 0.786
+       }
+      },
+      "away": {
+       "name": "Andranik",
+       "att": 1.268,
+       "def": 0.696,
+       "played": 15,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "WLLWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 30,
+        "W": 21,
+        "D": 3,
+        "L": 6,
+        "GF": 76,
+        "GA": 30,
+        "GD": 46,
+        "Pts": 66,
+        "PPG": 2.2
+       },
+       "now": {
+        "P": 15,
+        "W": 9,
+        "D": 1,
+        "L": 5,
+        "GF": 31,
+        "GA": 16,
+        "GD": 15,
+        "Pts": 28,
+        "PPG": 1.867
+       }
+      },
+      "p": {
+       "h": 0.0948,
+       "d": 0.1604,
+       "a": 0.7448
+      },
+      "xg": [
+       0.84,
+       2.64
+      ],
+      "btts": 0.5358,
+      "over25": 0.5818,
+      "score": [
+       0,
+       2
+      ],
+      "confidence": 0.7448,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.0757,
+        0.1343,
+        0.7901
+       ],
+       "best": [
+        11.8,
+        6.65,
+        1.13
+       ],
+       "avg": [
+        11.8,
+        6.65,
+        1.13
+       ],
+       "ev": [
+        0.1186,
+        0.0667,
+        -0.1584
+       ],
+       "src": "API-Football",
+       "books": 1
+      },
+      "rank": 3,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1604,
+     "multOnly": false,
+     "odds": 1.13,
+     "best": 1.13,
+     "books": 1,
+     "opp": 11.8,
+     "draw": 6.65,
+     "bestBook": null,
+     "bookOdds": {},
+     "margin": 1.1201,
+     "pricedAt": "2026-12-09T06:44:51Z",
+     "src": "API-Football, average of 1 bookmaker",
+     "implied": 0.885,
+     "pTested": 0.7405,
+     "fair": 0.7901,
+     "edge": -0.1632,
+     "context": {
+      "at": "2026-12-09T02:21:06Z",
+      "call": null,
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant was found, but no current team news page for this fixture was located.",
+      "numbers": "Andranik are 2nd with 22 points from 10 games, 25 scored and 11 conceded. Shirak II are 9th with 10 points from 9 games, 10 scored and 21 conceded. Reliable last-six results for both sides were not found.",
+      "reads": 2,
+      "reason": "I found current standings but no confirmed team news, line-ups, or fixture-specific reports for this match, so I cannot call it reliably.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "First League 2026/2027, Armenia - table and standings",
+        "url": "https://soccer365.net/competitions/461/"
+       },
+       {
+        "title": "First League (Armenia) Live Scores, Fixtures & Standings",
+        "url": "https://www.xtra-stats.com/en/soccer/league/first-league-343"
+       }
+      ],
+      "verdict": "unread"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.13
+    },
+    {
+     "sport": "tennis",
+     "event": "Pierluigi Basile v Moise Kouame",
+     "pick": "Moise Kouame",
+     "tour": "ATP",
+     "tournament": "Next Gen ATP Finals",
+     "players": [
+      "Pierluigi Basile",
+      "Moise Kouame"
+     ],
+     "comp": "Next Gen ATP Finals Group Stage",
+     "when": "2026-12-09T13:00:00Z",
+     "timeEst": false,
+     "date": "2026-12-09",
+     "id": "187758",
+     "fx": {
+      "id": "187758",
+      "espn": [
+       "Pierluigi Basile",
+       "Moise Kouame"
+      ],
+      "tour": "ATP",
+      "date": "2026-12-09",
+      "time": "13:00",
+      "timeTbc": false,
+      "tournament": "Next Gen ATP Finals",
+      "round": "Group Stage",
+      "surface": "Hard",
+      "playerA": "Pierluigi Basile",
+      "playerB": "Moise Kouame",
+      "ratingA": {
+       "elo": 1500,
+       "matches": 27,
+       "surfaceElo": 1433
+      },
+      "ratingB": {
+       "elo": 1667,
+       "matches": 33,
+       "surfaceElo": 1615
+      },
+      "p": {
+       "a": 0.2947,
+       "b": 0.7053
+      },
+      "pick": "Moise Kouame",
+      "confidence": 0.7053,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": 135,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7679,
+       "n": 56,
+       "cumHit": 0.7679,
+       "cumN": 56,
+       "quoted": 0.724,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": false,
+      "reserve": true
+     },
+     "pModel": 0.7053,
+     "p": 0.7053,
+     "hit": 0.7679,
+     "n": 56,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.26,
+     "best": 1.26,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 4.12,
+     "draw": null,
+     "margin": 1.0339,
+     "pricedAt": "2026-12-09T06:47:02Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.7937,
+     "pTested": 0.7053,
+     "fair": 0.7677,
+     "edge": -0.1113,
+     "context": {
+      "at": "2026-12-09T05:40:37Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant: no new injury, illness or withdrawal reported for either player; Kouame's elbow problem dates from June.",
+      "numbers": "Kouame is ranked 135 and Basile 453 per the Next Gen preview. Basile is a wild card making his Next Gen debut. I found no current league table, goals or last-six form for either player.",
+      "reads": 2,
+      "reason": "Kouame, ranked 135 against Basile's 453, has no reported injury or fatigue issue, and the pick has a 38-23 record this season.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "17-year-old Moise Kouame & top seed Martin Landaluce headline Day 1 at Next Gen ATP Finals",
+        "url": "https://www.atptour.com/en/news/kouame-basile-landaluce-schwarzler-next-gen-atp-finals-2026-day-1-preview"
+       },
+       {
+        "title": "What is the Next Gen ATP Finals schedule?",
+        "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+       },
+       {
+        "title": "Martin Landaluce, Moise Kouame, Rei Sakamoto headline 2026 Next Gen ATP Finals",
+        "url": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-scouting-report"
+       },
+       {
+        "title": "Moïse Kouame Stumbles in Braunschweig Return, Sets Sights on Bastad ATP 250",
+        "url": "https://en.tennistemple.com/actu/moise-kouame-stumbles-in-braunschweig-return-sets/C6Sf"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.26,
+     "lastOdds": 1.25,
+     "lastBest": 1.25,
+     "lastAt": "2026-12-09T11:08:10Z",
+     "lastPricedAt": "2026-12-09T11:08:47Z"
+    },
+    {
+     "sport": "tennis",
+     "event": "Darwin Blanch v Federico Cina",
+     "pick": "Federico Cina",
+     "tour": "ATP",
+     "tournament": "Next Gen ATP Finals",
+     "players": [
+      "Darwin Blanch",
+      "Federico Cina"
+     ],
+     "comp": "Next Gen ATP Finals Group Stage",
+     "when": "2026-12-09T18:30:00Z",
+     "timeEst": false,
+     "date": "2026-12-09",
+     "id": "187753",
+     "fx": {
+      "id": "187753",
+      "espn": [
+       "Darwin Blanch",
+       "Federico Cina"
+      ],
+      "tour": "ATP",
+      "date": "2026-12-09",
+      "time": "18:30",
+      "timeTbc": false,
+      "tournament": "Next Gen ATP Finals",
+      "round": "Group Stage",
+      "surface": "Hard",
+      "playerA": "Darwin Blanch",
+      "playerB": "Federico Cina",
+      "ratingA": {
+       "elo": 1650,
+       "matches": 74,
+       "surfaceElo": 1550
+      },
+      "ratingB": {
+       "elo": 1789,
+       "matches": 112,
+       "surfaceElo": 1718
+      },
+      "p": {
+       "a": 0.3191,
+       "b": 0.6809
+      },
+      "pick": "Federico Cina",
+      "confidence": 0.6809,
+      "tier": "Firm",
+      "rankA": 150,
+      "rankB": 142,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6486,
+       "n": 74,
+       "cumHit": 0.6486,
+       "cumN": 74,
+       "quoted": 0.6733,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": false,
+      "reserve": true
+     },
+     "pModel": 0.6809,
+     "p": 0.6809,
+     "hit": 0.6486,
+     "n": 74,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.95,
+     "best": 1.95,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 1.92,
+     "draw": null,
+     "margin": 1.0339,
+     "pricedAt": "2026-12-09T06:47:02Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.5128,
+     "pTested": 0.6486,
+     "fair": 0.496,
+     "edge": -0.0328,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.95,
+     "lastOdds": 1.96,
+     "lastBest": 1.96,
+     "lastAt": "2026-12-09T11:08:10Z",
+     "lastPricedAt": "2026-12-09T11:08:47Z"
+    }
+   ],
+   "tested": 0.3458,
+   "short": false,
+   "tiers": [
+    "reserve"
+   ],
+   "bestOdds": 2.78,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-09T06:46:20Z",
+   "checked": "2026-12-09T06:46:20Z",
+   "lockAt": "2026-12-09T10:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-09T11:08:10Z"
+  }
+ ]
+}

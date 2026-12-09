@@ -1,4 +1,30 @@
 {
+ "Davidson Wildcats v Campbell Fighting Camels|Davidson Wildcats": {
+  "at": "2026-12-09T11:08:10Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Davidson 8-2 with a 3-2 home record; Campbell 4-5 with a 2-5 road record, allowing 76.6 points per game and being outscored by 2.3. Last six results and goals for and against were not found for either side.",
+  "reads": 1,
+  "reason": "Davidson are 8-2 at home with no injuries listed, while Campbell are 4-5 and 2-5 on the road; no flag found, though recent form is unverified.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Davidson hosts Campbell following Inglemon's 24-point performance - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/davidson-hosts-campbell-following-inglemons-092432539.html"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   },
+   {
+    "title": "Davidson knocks down 18 3-pointers to beat College of Charleston - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/davidson-knocks-down-18-3-005200726.html"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Gateshead v FC Halifax Town|FC Halifax Town": {
   "at": "2026-12-09T01:52:37Z",
   "call": "banker",
@@ -28,6 +54,32 @@
    }
   ],
   "verdict": "clear"
+ },
+ "New Haven Chargers v NJIT Highlanders|New Haven Chargers": {
+  "at": "2026-12-09T11:08:10Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No significant team news was found: the prediction page reports no player statuses for either side, and the NJIT injury report lists no injuries.",
+  "numbers": "Current league position, points, goals for and against, and last-six results were not found for either side. The only 2026-27 items are a prediction page saying New Haven's latest result was an 88-45 home win over Medgar Evers and that NJIT is winless on the road, plus NJIT's 70-33 loss at Seton Hall. Other results cited are from the 2025 season.",
+  "reads": 1,
+  "reason": "No reliable current 2026-27 data found for this fixture: no standings, recent form or confirmed team news for either side, so no pick.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "NJIT Highlanders vs New Haven Chargers Prediction & Odds \u2013 December 9, 2026",
+    "url": "https://bangthebook.com/njit-highlanders-vs-new-haven-chargers-prediction-2026-12-09/"
+   },
+   {
+    "title": "NJIT Highlanders Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/njit-highlanders/injuries"
+   },
+   {
+    "title": "Seton Hall men's basketball shuts down NJIT behind breakout performances from Moore and Dolinski",
+    "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-shuts-down-njit-behind-breakout-performances-from-moore-and-dolinski"
+   }
+  ],
+  "verdict": "unread"
  },
  "Pierluigi Basile v Moise Kouame|Moise Kouame": {
   "at": "2026-12-09T05:40:37Z",
@@ -109,6 +161,36 @@
    {
     "title": "First League (Armenia) Live Scores, Fixtures & Standings",
     "url": "https://www.xtra-stats.com/en/soccer/league/first-league-343"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Southern Illinois Salukis v Southeast Missouri State Redhawks|Southern Illinois Salukis": {
+  "at": "2026-12-09T11:08:10Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was found: no injury, suspension or line-up reports for either side were located.",
+  "numbers": "Southern Illinois is reported as 2-1 in the ESPN and CBS schedules, though one Covers page lists 3-5 with stale results. Southeast Missouri State was 3-5 after its loss at Kansas City on November 28 (ESPN), and no current league table or last-six run was found for either side.",
+  "reads": 1,
+  "reason": "No reliable current team news found, and the sources disagree on Southern Illinois's record, so this pick cannot be assessed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Illinois Salukis 2026-27 Regular Season NCAAM Schedule - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/79/southern-illinois-salukis"
+   },
+   {
+    "title": "Southeast Missouri State Redhawks 2026-27 Regular Season NCAAM Schedule - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2546/southeast-missouri-state-redhawks"
+   },
+   {
+    "title": "Southern Illinois Salukis Schedule 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/SILL/southern-illinois-salukis/schedule/"
+   },
+   {
+    "title": "Southern Illinois Salukis Schedule, Results, Records, Wins & Losses - NCAAB 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis"
    }
   ],
   "verdict": "unread"
