@@ -163,9 +163,10 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
         out.append("Ahead of live at both prices: " + ", ".join(
             f"{v} (differs on {fv[v]['daysDiffer']} day(s) and {fv[v]['legsDiffer']} legs at the first price, {lv[v].get('daysDiffer')} and {lv[v].get('legsDiffer')} at the last; "
             f"{'at' if min(fv[v].get('legsDiffer') or 0, lv[v].get('legsDiffer') or 0) >= GATE_LEGS else 'under'} the {GATE_LEGS}-leg gate)" for v in both) + ".")
+        out += lead_split_line(fv, both, " (first price)")
     else:
         out.append("No variant is ahead of live at both prices in this window.")
-    beh = [v for v in rules if (fv.get(v) or {}).get("vsLivePerDay") is not None and (lv.get(v) or {}).get("vsLivePerDay") is not None
+    beh =[v for v in rules if (fv.get(v) or {}).get("vsLivePerDay") is not None and (lv.get(v) or {}).get("vsLivePerDay") is not None
            and fv[v]["vsLivePerDay"] < 0 and lv[v]["vsLivePerDay"] < 0]
     if beh: out.append("Behind live at both prices: " + ", ".join(beh) + ".")
     # 29 Nov 2026: after the review day the footer no longer says a read is to
@@ -173,6 +174,25 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
     held = (today_ or today) > REVIEW_DAY
     return out + ["Advisory: a rule change still needs the gate on the whole archive and both football-data seasons; "
                   + ("the 30 Nov read is held; a change goes to Douglas with the numbers." if held else "no Card rule changes before the 30 Nov read."), ""]
+
+
+def lead_split_line(variants, names, label=""):
+    """9 Dec 2026 (night): where each named variant's lead over live comes
+    from (card_replay.lead_split): the days it built nothing while live built
+    (live's loss turned round, not a better pick) and the days it built its
+    own groups. One line, or [] when no named variant carries the split."""
+    parts = []
+    for v in names:
+        r = variants.get(v) or {}
+        if r.get("leadAbstain") is None or r.get("vsLivePerDay") is None: continue
+        if not r.get("abstainDays"):
+            parts.append(f"`{v}` {r['vsLivePerDay']:+.2f}, all from its own groups"); continue
+        parts.append(f"`{v}` {r['vsLivePerDay']:+.2f}: {r['leadAbstain']:+.2f} from {r['abstainDays']} day(s) it built nothing,"
+                     f" {r['leadBuilt']:+.2f} from its own groups")
+    if not parts: return []
+    return [f"Where each lead comes from{label}, a unit a day: " + "; ".join(parts) + ". "
+            "Live loses, so a day a variant sits out scores live's loss back as a lead; only the own-groups part says the variant picks better "
+            "(claude/card-lead-split-2026-12-09.md)."]
 
 
 HELD_FROM = "2026-10-29"   # the archive table's window (card-review.yml's --since)
@@ -2043,6 +2063,8 @@ def review_body():
             lines += ["Ahead of live but under the 100-leg gate (watch, do not act): " + ", ".join(f"{v} ({gate_legs(rep['variants'][v])} legs" + (f", differs on {rep['variants'][v]['daysDiffer']} day(s), {rep['variants'][v]['legsDiffer']} legs" if rep['variants'][v].get('daysDiffer') is not None else "") + ")" for v in near) + ".", ""]
         if empty:
             lines += ["Built nothing on these days, so ahead of live only by live's losses (not a read): " + ", ".join(empty) + ".", ""]
+        split = lead_split_line(rep["variants"], [v for v, _ in cands] + near)
+        if split: lines += split + [""]
         lines += fd_gate_lines(rep, load("card-legs-history.json"))
     if pt.get("timing"):
         t = pt["timing"]

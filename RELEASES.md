@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-lead-split: each Card variant's lead over live split into days it sat out and its own groups (tag pending)
+
+**For a reader:** nothing changes on the page. The nightly Card review says where each watched variant's lead over live comes from.
+
+**Why:** live has lost on the pool, so a variant scores live's loss back as a lead on every day it builds nothing. `m7opp5`'s p(worse) 0.015 is +0.30 a day from three days it sat out and +0.06 from its own groups; `m7near5`'s +1.00 is +0.90 sitting out; `m7opp9`'s own groups are behind live at every window. `comp3`, `pay15`, `m7pickfair` and `m7near10` lead on their own groups. `claude/card-lead-split-2026-12-09.md`.
+
+**Files:** `tools/card_replay.py` (`lead_split`; `leadAbstain`, `leadBuilt`, `abstainDays` on every variant paired with live), `tools/card_review_post.py` (`lead_split_line`, under the archive table and the real-price window), `tests/test_card_lead_split.py`, the note, `CLAUDE.md`.
+
+**Not changed:** `CARD_RULE` 14, every Card constant and variant, `pair_days`, `vsLivePerDay`, `pWorse`, the decisions table's gates and verdicts, any record or page.
+
+**Roll back:** `git revert` the merge; the review loses the two lines and the replay's JSON the three keys.
+
 ## 2026-12-09-nofixture-near: a noFixture leg names the closest spelling first, and a move past the window reads as moved (tag pending)
 
 **For a reader:** nothing changes on the page.
