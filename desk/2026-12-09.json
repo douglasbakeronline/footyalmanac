@@ -26,6 +26,75 @@
   "sport": "football",
   "start": "2026-12-09T13:30:00Z"
  },
+ "ncaab|georgetown hoyas|rider broncs": {
+  "at": "2026-12-09T12:53:48Z",
+  "away": "Rider Broncs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgetown Hoyas",
+  "news": "No injury report, line-up or other team news found for either side.",
+  "numbers": "Georgetown are 7-2 overall and 6-0 at home. Rider are 3-9 overall and 1-8 away. Georgetown are 28-point favourites.",
+  "pick": "Georgetown Hoyas",
+  "reads": 1,
+  "reason": "Georgetown are 7-2 and unbeaten in six at home; Rider are 3-9 with one win in nine away, and Georgetown are 28-point favourites.",
+  "sources": [
+   {
+    "title": "Rider at Georgetown, 9 Dec 2026: records and line",
+    "url": "https://www.sportbusy.com/games/ncaam/14464216-rider-broncs-at-georgetown-hoyas-2026-12-09/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-09T23:30:00Z"
+ },
+ "ncaab|kansas city roos|eastern illinois panthers": {
+  "at": "2026-12-09T12:53:48Z",
+  "away": "Eastern Illinois Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Kansas City Roos",
+  "news": "No injury report, line-up or other team news found for either side.",
+  "numbers": "Kansas City are 6-5 overall and 4-1 at home. Eastern Illinois are 2-9 overall and 0-6 away. Kansas City are 10.5-point favourites.",
+  "pick": "Kansas City Roos",
+  "reads": 1,
+  "reason": "Kansas City are 6-5 and have won four of five at home; Eastern Illinois are 2-9 and have lost all six away games.",
+  "sources": [
+   {
+    "title": "Eastern Illinois at Kansas City, 9 Dec 2026: records and line",
+    "url": "https://www.sportbusy.com/games/ncaam/14464200-eastern-illinois-panthers-at-kansas-city-roos-2026-12-09/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-09T23:30:00Z"
+ },
+ "ncaab|temple owls|cheyney (pa) wolves": {
+  "at": "2026-12-09T12:53:48Z",
+  "away": "Cheyney (PA) Wolves",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Temple Owls",
+  "news": "No injury report or team news found; Temple play St. Bonaventure three days later.",
+  "numbers": "Temple's listed results give three wins and six defeats; last six: beat La Salle and Middle Tennessee, then lost 72-70, 90-81, 82-76 and 94-88. No record or results found for Cheyney.",
+  "pick": "Temple Owls",
+  "reads": 1,
+  "reason": "Temple have lost their last four, to Stephen F. Austin, UT Martin, Villanova and Penn, and have not won their last three home games.",
+  "sources": [
+   {
+    "title": "Temple Owls 2026-27 schedule and results",
+    "url": "https://fantasydata.com/ncaa-basketball/temple-owls-schedule"
+   },
+   {
+    "title": "Temple Owls schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/218/temple-owls"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-09T23:30:00Z"
+ },
  "tennis|jan kumstat|rei sakamoto": {
   "at": "2026-12-09T12:52:15Z",
   "away": "Rei Sakamoto",
