@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-floor130: Card 1.30 floor replayed, not adopted (tag pending)
+
+**What changed:** nothing for readers. Added the `m7floor130` replay variant (Card price range 1.30-1.90) and a note.
+**Evidence:** the band is 1.15-1.30 (floor already 1.15). Ledger: 45 legs, 37 landed v 36.5 model, z +0.20. Pool replay: live 31 groups +4% (93 legs); `m7floor130` 13 groups +5% (39 legs), under the 100-leg gate. `claude/card-floor130-2026-12-09.md`.
+**Files:** tools/card_replay.py, tools/card_legs_history.py, claude/card-floor130-2026-12-09.md, RELEASES.md.
+**Not changed:** `CARD_ODDS`, `CARD_RULE`.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-lead-split: each Card variant's lead over live split into days it sat out and its own groups (tag pending)
 
 **For a reader:** nothing changes on the page. The nightly Card review says where each watched variant's lead over live comes from.
