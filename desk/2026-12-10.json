@@ -112,6 +112,64 @@
   "sport": "ncaab",
   "start": "2026-12-10T00:00:00Z"
  },
+ "ncaab|gonzaga bulldogs|incarnate word cardinals": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "Incarnate Word Cardinals",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Gonzaga Bulldogs",
+  "news": "No current injury report found; early November reports had Izan Almansa out of one game and Braden Huff returning from a knee injury.",
+  "numbers": "Gonzaga are 6-3; last six: beat Montana State, Kansas State and Baylor, lost 97-89 to Creighton, beat Eastern Oregon 113-70, lost 89-81 to UCLA. Gonzaga are 34.5-point favourites; no record found for Incarnate Word.",
+  "pick": "Gonzaga Bulldogs",
+  "reads": 1,
+  "reason": "Gonzaga lost to UCLA four days ago and go to Creighton three days later, with Incarnate Word in between as 34.5-point underdogs.",
+  "sources": [
+   {
+    "title": "Gonzaga Bulldogs: 2026-27 results, schedule and line",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/gonzaga-bulldogs"
+   },
+   {
+    "title": "Gonzaga Bulldogs schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2250/gonzaga-bulldogs"
+   },
+   {
+    "title": "Gonzaga Bulldogs news",
+    "url": "https://www.si.com/college/college-basketball/team/gonzaga-bulldogs"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T02:00:00Z"
+ },
+ "ncaab|louisiana tech bulldogs|arkansas baptist buffaloes": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "Arkansas Baptist Buffaloes",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Louisiana Tech Bulldogs",
+  "news": "No injury report or team news found; Louisiana Tech host Stephen F. Austin three days later.",
+  "numbers": "Louisiana Tech's listed results give six wins and four defeats; last six: beat Jacksonville State, Tulane and Alcorn State, lost twice to Texas State, then won 74-55 at Jacksonville State. No record found for Arkansas Baptist.",
+  "pick": "Louisiana Tech Bulldogs",
+  "reads": 1,
+  "reason": "Louisiana Tech played at Jacksonville State on Sunday and have two days' rest; they have won four of their last six.",
+  "sources": [
+   {
+    "title": "Louisiana Tech Bulldogs 2026-27 schedule and results",
+    "url": "https://fantasydata.com/ncaa-basketball/louisiana-tech-bulldogs-schedule"
+   },
+   {
+    "title": "Louisiana Tech Bulldogs schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2348"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T00:30:00Z"
+ },
  "ncaab|marquette golden eagles|new hampshire wildcats": {
   "at": "2026-12-09T12:53:48Z",
   "away": "New Hampshire Wildcats",
@@ -221,6 +279,29 @@
   "sport": "ncaab",
   "start": "2026-12-10T02:30:00Z"
  },
+ "ncaab|sacramento state hornets|bethesda flames": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "Bethesda Flames",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Sacramento State Hornets",
+  "news": "No injury report or team news found.",
+  "numbers": "Sacramento State are 1-6, losing to Santa Clara, UC Davis, Stanford, Presbyterian, Cal State Fullerton and Utah Valley since beating Jessup 90-74. Bethesda are listed at 0-7.",
+  "pick": "Sacramento State Hornets",
+  "reads": 1,
+  "reason": "Sacramento State are 1-6 and have lost their last six, though Bethesda arrive without a win in seven.",
+  "sources": [
+   {
+    "title": "Sacramento State Hornets 2026-27 schedule and results",
+    "url": "https://www.foxsports.com/college-basketball/sacramento-state-hornets-team-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T03:00:00Z"
+ },
  "ncaab|saint mary's gaels|new mexico state aggies": {
   "at": "2026-12-09T12:53:48Z",
   "away": "New Mexico State Aggies",
@@ -258,6 +339,54 @@
    {
     "title": "Jacksonville at South Florida, 9 Dec 2026: records and line",
     "url": "https://www.sportbusy.com/games/ncaam/14464206-jacksonville-dolphins-at-south-florida-bulls-2026-12-09/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T00:00:00Z"
+ },
+ "ncaab|stephen f. austin lumberjacks|ut arlington mavericks": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "UT Arlington Mavericks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Stephen F. Austin Lumberjacks",
+  "news": "No injury report or team news found; Stephen F. Austin go to Louisiana Tech three days later.",
+  "numbers": "Stephen F. Austin are 7-2; last six: lost to Rice in overtime, beat Indiana State, Temple and Utah Valley, lost 98-92 at SMU, beat East Texas A&M 73-66. UT Arlington are 6-3. Stephen F. Austin are 7.5-point favourites.",
+  "pick": "Stephen F. Austin Lumberjacks",
+  "reads": 1,
+  "reason": "Stephen F. Austin are 7-2, have won four of their last six and are 7.5-point favourites over a UT Arlington side that is 6-3.",
+  "sources": [
+   {
+    "title": "Stephen F. Austin Lumberjacks 2026-27 schedule, results and line",
+    "url": "https://www.foxsports.com/college-basketball/stephen-f-austin-lumberjacks-team-schedule"
+   },
+   {
+    "title": "Stephen F. Austin Lumberjacks schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2617/stephen-f-austin-lumberjacks"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T00:30:00Z"
+ },
+ "ncaab|toledo rockets|eastern michigan eagles": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "Eastern Michigan Eagles",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "home": "Toledo Rockets",
+  "news": "No injury report or team news found; Toledo go to Western Michigan three days later.",
+  "numbers": "Toledo's listed results give four wins and five defeats; last six: lost to Wright State, beat Detroit and Robert Morris, lost at Valparaiso, won 85-82 at Ohio, lost 72-56 to Kent State. No record found for Eastern Michigan.",
+  "pick": "Toledo Rockets",
+  "reads": 1,
+  "reason": "Toledo have a losing record and lost 72-56 at home to Kent State on Saturday, their second defeat in three home games.",
+  "sources": [
+   {
+    "title": "Toledo Rockets 2026-27 schedule and results",
+    "url": "https://fantasydata.com/ncaa-basketball/toledo-rockets-schedule"
    }
   ],
   "sport": "ncaab",

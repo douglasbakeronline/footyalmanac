@@ -95,6 +95,27 @@
   "sport": "ncaab",
   "start": "2026-12-09T23:30:00Z"
  },
+ "ncaab|wofford terriers|georgia southern eagles": {
+  "at": "2026-12-09T12:56:49Z",
+  "away": "Georgia Southern Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wofford Terriers",
+  "news": "No injury report or team news found.",
+  "numbers": "Wofford's listed results give five wins and six defeats, four wins from four at home; last six: three wins, then defeats of 92-87, 93-86 and 74-70 away. No record found for Georgia Southern.",
+  "pick": "Wofford Terriers",
+  "reads": 1,
+  "reason": "Wofford have won all four home games but lost their last three, all away, at Purdue Fort Wayne, La Salle and Mercer.",
+  "sources": [
+   {
+    "title": "Wofford Terriers 2026-27 schedule and results",
+    "url": "https://fantasydata.com/ncaa-basketball/wofford-terriers-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-09T23:00:00Z"
+ },
  "tennis|jan kumstat|rei sakamoto": {
   "at": "2026-12-09T12:52:15Z",
   "away": "Rei Sakamoto",
