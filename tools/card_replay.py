@@ -678,6 +678,10 @@ def main(argv=None):
             # p(worse) 0.0 on 27 legs from the few days it differs
             # (claude/card-replay-differs-2026-11-25.md)
             report["variants"][v].update({"daysDiffer": ddays, "legsDiffer": dlegs})
+            # 9 Dec 2026 (night): the lead split by where it comes from. Live
+            # loses, so a day the variant builds nothing scores live's loss
+            # back as a lead (claude/card-lead-split-2026-12-09.md)
+            report["variants"][v].update(lead_split(out[base], out[v]))
         if not any(diffs):
             print(f"paired {v} - {base} on {len(alld)} days: identical to {base}")
             report["variants"][v].update({keys[0]: 0.0, keys[1]: None}); continue
@@ -717,6 +721,27 @@ def pair_days(a, b):
         if sig(ga) != sig(gb):
             ddays += 1; dlegs += sum(len(g["legs"]) for g in gb)
     return alld, diffs, ddays, dlegs
+
+
+def lead_split(a, b):
+    """9 Dec 2026 (night): a variant's lead over its base (b - a, a unit a
+    stake, a day, over the days either built on, as pair_days) split in two:
+    `leadAbstain`, the days the base built and the variant built nothing (the
+    lead there is only the base's loss turned round), and `leadBuilt`, the
+    days the variant built groups of its own. The two add up to the lead.
+    `abstainDays` counts the first kind. A lead that is mostly abstaining says
+    the base lost on those days, not that the variant picks better."""
+    def pnl(gl): return sum(g["stake"] * g["odds"] for g in gl if g["won"]) - sum(g["stake"] for g in gl)
+    alld = sorted(set(a) | set(b))
+    if not alld: return {"leadAbstain": 0.0, "leadBuilt": 0.0, "abstainDays": 0}
+    ab, bu, n = 0.0, 0.0, 0
+    for d in alld:
+        ga, gb = a.get(d, []), b.get(d, [])
+        if ga and not gb:
+            ab -= pnl(ga); n += 1
+        else:
+            bu += pnl(gb) - pnl(ga)
+    return {"leadAbstain": round(ab / len(alld), 3), "leadBuilt": round(bu / len(alld), 3), "abstainDays": n}
 
 
 def leg_faults(by, dates, since=None):
