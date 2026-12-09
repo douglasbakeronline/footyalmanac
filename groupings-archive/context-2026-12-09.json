@@ -30,64 +30,66 @@
   "verdict": "clear"
  },
  "Pierluigi Basile v Moise Kouame|Moise Kouame": {
-  "at": "2026-12-09T01:52:37Z",
+  "at": "2026-12-09T05:40:37Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant: I found no injury, illness, withdrawal or schedule problem for either player, and Kouame's last reported match was a loss on 21 October.",
-  "numbers": "Kouame is ranked No. 135 with 425-429 points, a career high of No. 132, and a 38-23 record in 2026. Basile is ranked No. 453 (career high 496 in October) and won his first ITF title this year. I found no goals-type or last-six data for either player.",
-  "reads": 1,
+  "news": "Nothing significant: no new injury, illness or withdrawal reported for either player; Kouame's elbow problem dates from June.",
+  "numbers": "Kouame is ranked 135 and Basile 453 per the Next Gen preview. Basile is a wild card making his Next Gen debut. I found no current league table, goals or last-six form for either player.",
+  "reads": 2,
   "reason": "Kouame, ranked 135 against Basile's 453, has no reported injury or fatigue issue, and the pick has a 38-23 record this season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Next Gen ATP Finals 2026 order of play (ATP Tour)",
+    "title": "17-year-old Moise Kouame & top seed Martin Landaluce headline Day 1 at Next Gen ATP Finals",
+    "url": "https://www.atptour.com/en/news/kouame-basile-landaluce-schwarzler-next-gen-atp-finals-2026-day-1-preview"
+   },
+   {
+    "title": "What is the Next Gen ATP Finals schedule?",
     "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
    },
    {
-    "title": "Moise Kouame ATP ranking and 2026 record (TennisLive)",
-    "url": "https://www.tennislive.co.uk/atp/moise-kouame/"
+    "title": "Martin Landaluce, Moise Kouame, Rei Sakamoto headline 2026 Next Gen ATP Finals",
+    "url": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-scouting-report"
    },
    {
-    "title": "Moise Kouame: Everything you always wanted to know (Tennis Majors)",
-    "url": "https://www.tennismajors.com/atp/roland-garros-brest-next-gen-atp-finals-everything-you-always-wanted-to-know-about-moise-kouame-but-never-had-time-to-find-out-865195.html"
-   },
-   {
-    "title": "Basile wild card for Next Gen ATP Finals (ATP Tour)",
-    "url": "https://www.atptour.com/en/news/cina-next-gen-atp-finals-2026-qualification"
+    "title": "Mo\u00efse Kouame Stumbles in Braunschweig Return, Sets Sights on Bastad ATP 250",
+    "url": "https://en.tennistemple.com/actu/moise-kouame-stumbles-in-braunschweig-return-sets/C6Sf"
    }
   ],
   "verdict": "clear"
  },
  "Pistoiese v Coriano|Pistoiese": {
-  "at": "2026-12-09T01:52:37Z",
-  "call": "banker",
-  "flags": [],
+  "at": "2026-12-09T05:40:37Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant: I found no confirmed line-ups or current injury or suspension reports for either side for this fixture.",
-  "numbers": "Pistoiese: 1st, 29 points from 12 games, 25 scored, 6 conceded, last five D-W-L-W-W (most recent first). Coriano: 15th, 9 points from 12, 10 scored, 17 conceded, last five W-D-L-L-L (most recent first).",
-  "reads": 1,
-  "reason": "Pistoiese lead Girone D at home; Coriano sit 15th on nine points and their Nations League call-ups caused this fixture's postponement.",
+  "news": "Coriano asked for the fixture to move because ten players were called up for San Marino's Nations League squad; the rearranged match is Wednesday 9 December at 14:30 with no confirmed line-ups yet.",
+  "numbers": "Pistoiese are top of Girone D with 28 points (9 wins, 1 draw, 1 defeat), 24 goals for and 5 against. Tropical Coriano are 15th with 9 points (2 wins, 3 draws, 6 defeats), 10 goals for and 15 against. One source gives Pistoiese 31 points with a game in hand.",
+  "reads": 2,
+  "reason": "Pistoiese have drawn their last four games, so form is a flag; they may still win, but keep this off accumulators.",
   "rule": 2,
   "sources": [
    {
-    "title": "Classifica Serie D Girone D 2026/27 \u00b7 iamcalcio Italia",
-    "url": "https://www.iamcalcio.it/campionato/23-serie-d-girone-d"
+    "title": "Serie D: due recuperi mercoled\u00ec, fischio d'inizio alle 14:30 - SerieD.it",
+    "url": "https://www.seried.it/2026/12/serie-d-due-recuperi-mercoledi-fischio-dinizio-alle-1430/"
    },
    {
-    "title": "Risultati Serie D Girone D - Italia - Tuttocampo.it",
-    "url": "https://www.tuttocampo.it/Italia/SerieD/GironeD/Risultati"
+    "title": "Pistoiese-Tropical Coriano: dove vedere il recupero - SerieD.it",
+    "url": "https://www.seried.it/2026/12/pistoiese-tropical-coriano-dove-vedere-il-recupero/"
    },
    {
-    "title": "Pistoiese vs Coriano - Serie D",
-    "url": "https://onefootball.com/en/match/2727628"
+    "title": "Pistoiese - Tropical Coriano: risultato e marcatori - TuttoCampo",
+    "url": "https://www.tuttocampo.it/Italia/SerieD/GironeD/Partita/12.6/pistoiese-tropical-coriano"
    },
    {
-    "title": "Serie D: due recuperi in programma il 9 dicembre - SerieD.it",
-    "url": "https://www.seried.it/2026/12/serie-d-due-recuperi-in-programma-il-9-dicembre/"
+    "title": "Pistoiese-Tropical Coriano, il testacoda slitta a dicembre: la nazionale chiama - Notiziario Calcio",
+    "url": "https://www.notiziariocalcio.com/serie-d/pistoiese-tropical-coriano-testacoda-slitta-dicembre-nazionale-chiama-381791"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Shirak II v Andranik|Andranik": {
   "at": "2026-12-09T02:21:06Z",
