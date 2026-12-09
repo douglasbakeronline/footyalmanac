@@ -1,26 +1,30 @@
 {
  "Davidson Wildcats v Campbell Fighting Camels|Davidson Wildcats": {
-  "at": "2026-12-09T11:08:10Z",
+  "at": "2026-12-09T11:15:43Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "nothing significant",
-  "numbers": "Davidson 8-2 with a 3-2 home record; Campbell 4-5 with a 2-5 road record, allowing 76.6 points per game and being outscored by 2.3. Last six results and goals for and against were not found for either side.",
+  "news": "Nothing significant: the Covers injury report lists no Davidson injuries, dated December 3, and no Campbell absences were reported.",
+  "numbers": "Davidson 8-2 overall, won their last five, allowing 62.4 points per game; Davidson's 3-2 home record was listed in one preview, though the 8-2 record is more recent. Campbell 4-5, 2-5 on the road, scoring 74.3 per game, and won three of their last four. League table positions and exact last-six results were not confirmed in the sources.",
   "reads": 1,
-  "reason": "Davidson are 8-2 at home with no injuries listed, while Campbell are 4-5 and 2-5 on the road; no flag found, though recent form is unverified.",
+  "reason": "Davidson are 8-2 on a five-game winning streak, with no injuries listed and no flagged schedule, rest, or coaching issues against a 4-5 Campbell side.",
   "rule": 2,
   "sources": [
    {
-    "title": "Davidson hosts Campbell following Inglemon's 24-point performance - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/davidson-hosts-campbell-following-inglemons-092432539.html"
+    "title": "Brown and Davidson host Campbell - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/brown-davidson-host-campbell-092319269.html"
    },
    {
-    "title": "College Basketball Injuries 2026-2027 - Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+    "title": "Campbell Visits Davidson Seeking Fourth Win in Five Games - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/08/campbell-visits-davidson-seeking-fourth-win-in-five-games/"
    },
    {
-    "title": "Davidson knocks down 18 3-pointers to beat College of Charleston - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/davidson-knocks-down-18-3-005200726.html"
+    "title": "Campbell vs Davidson Prediction 12/9/2026 - Pick Dawgz",
+    "url": "https://pickdawgz.com/college-basketball-picks/campbell-vs-davidson-prediction-12-9-2026-todays-college-basketball-picks/"
+   },
+   {
+    "title": "Davidson Wildcats Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/davidson-wildcats/injuries"
    }
   ],
   "verdict": "clear"
@@ -56,27 +60,23 @@
   "verdict": "clear"
  },
  "New Haven Chargers v NJIT Highlanders|New Haven Chargers": {
-  "at": "2026-12-09T11:08:10Z",
+  "at": "2026-12-09T11:15:43Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "No significant team news was found: the prediction page reports no player statuses for either side, and the NJIT injury report lists no injuries.",
-  "numbers": "Current league position, points, goals for and against, and last-six results were not found for either side. The only 2026-27 items are a prediction page saying New Haven's latest result was an 88-45 home win over Medgar Evers and that NJIT is winless on the road, plus NJIT's 70-33 loss at Seton Hall. Other results cited are from the 2025 season.",
+  "news": "No New Haven injuries are listed on the team's injury page, and the prediction page reports no player statuses for either side.",
+  "numbers": "New Haven is 3-3 and third in the Northeast Conference, averaging about 67.3 points and allowing 63.5, with five wins in six home games. NJIT's 2026-27 record, goals and last six results were not found.",
   "reads": 1,
-  "reason": "No reliable current 2026-27 data found for this fixture: no standings, recent form or confirmed team news for either side, so no pick.",
+  "reason": "Current 2026-27 data is thin: no NJIT injury or record information was found, and New Haven's last six results could not be confirmed, so no reliable call is possible.",
   "rule": 2,
   "sources": [
    {
+    "title": "New Haven Chargers Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/new-haven-chargers/injuries"
+   },
+   {
     "title": "NJIT Highlanders vs New Haven Chargers Prediction & Odds \u2013 December 9, 2026",
     "url": "https://bangthebook.com/njit-highlanders-vs-new-haven-chargers-prediction-2026-12-09/"
-   },
-   {
-    "title": "NJIT Highlanders Injuries 2026-2027 - Updated NCAAB Injury Report",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/njit-highlanders/injuries"
-   },
-   {
-    "title": "Seton Hall men's basketball shuts down NJIT behind breakout performances from Moore and Dolinski",
-    "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-shuts-down-njit-behind-breakout-performances-from-moore-and-dolinski"
    }
   ],
   "verdict": "unread"
@@ -166,14 +166,16 @@
   "verdict": "unread"
  },
  "Southern Illinois Salukis v Southeast Missouri State Redhawks|Southern Illinois Salukis": {
-  "at": "2026-12-09T11:08:10Z",
-  "call": null,
-  "flags": [],
+  "at": "2026-12-09T11:15:43Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant was found: no injury, suspension or line-up reports for either side were located.",
-  "numbers": "Southern Illinois is reported as 2-1 in the ESPN and CBS schedules, though one Covers page lists 3-5 with stale results. Southeast Missouri State was 3-5 after its loss at Kansas City on November 28 (ESPN), and no current league table or last-six run was found for either side.",
+  "news": "Nothing significant found: no injury, suspension or absence report was located for either side.",
+  "numbers": "Southern Illinois is 4-5 with 731 points scored and 673 conceded in nine games, and has won two of its last six (Dec 3 win over Washington State, Nov 21 win over East Carolina). Southeast Missouri State is 3-5 and its last six results weren't found; its only confirmed recent result is a 91-83 loss at Kansas City on Nov 28. Conference table positions for both sides weren't found.",
   "reads": 1,
-  "reason": "No reliable current team news found, and the sources disagree on Southern Illinois's record, so this pick cannot be assessed.",
+  "reason": "Salukis have won only two of their last six and are 4-5 this season, so the 1.15 price isn't safe enough for an accumulator.",
   "rule": 2,
   "sources": [
    {
@@ -181,19 +183,19 @@
     "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/79/southern-illinois-salukis"
    },
    {
+    "title": "Southern Illinois Salukis Schedule, Results, Records - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis"
+   },
+   {
     "title": "Southeast Missouri State Redhawks 2026-27 Regular Season NCAAM Schedule - ESPN",
     "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2546/southeast-missouri-state-redhawks"
    },
    {
-    "title": "Southern Illinois Salukis Schedule 2026-27 - CBS Sports",
-    "url": "https://www.cbssports.com/college-basketball/teams/SILL/southern-illinois-salukis/schedule/"
-   },
-   {
-    "title": "Southern Illinois Salukis Schedule, Results, Records, Wins & Losses - NCAAB 2026-2027",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis"
+    "title": "2026-27 Men's Basketball Schedule - Southern Illinois University Athletics",
+    "url": "https://siusalukis.com/sports/mens-basketball/schedule"
    }
   ],
-  "verdict": "unread"
+  "verdict": "caution"
  },
  "Wofford Terriers v Georgia Southern Eagles|Wofford Terriers": {
   "at": "2026-12-09T09:06:54Z",

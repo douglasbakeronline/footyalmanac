@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-09T11:09:35Z",
+ "graded": "2026-12-09T11:16:52Z",
  "overall": {
   "groups": 183,
   "settled": 182,
@@ -1721,7 +1721,7 @@
  "days": [
   {
    "date": "2026-12-09",
-   "published": "2026-12-09T11:08:10Z",
+   "published": "2026-12-09T11:15:43Z",
    "groups": [
     {
      "name": "Daily 2x",
