@@ -1,0 +1,122 @@
+{
+ "Gateshead v FC Halifax Town|FC Halifax Town": {
+  "at": "2026-12-09T01:52:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: no injury or suspension reports found for either side, and no line-ups were published when I checked.",
+  "numbers": "Halifax are 10th with 31 points from 20 games, scoring 37 and conceding 24; their last league results were a 3-1 loss at Eastleigh, then wins 2-0 at Fylde and 5-0 v Woking. Gateshead are bottom, with 6 points from their last 24 available, though they have won two of their last three including 3-2 v Hornchurch; I could not confirm a full six-game run for either side.",
+  "reads": 1,
+  "reason": "Tenth-placed Halifax face bottom-of-the-table Gateshead, have no reported absences or manager change, and beat them 4-1 earlier this season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Gateshead: Match Preview - FC Halifax Town (8 Dec 2026)",
+    "url": "https://fchalifaxtown.com/news/gateshead-match-preview-19/"
+   },
+   {
+    "title": "National League Table - Sky Sports",
+    "url": "https://www.skysports.com/football/carlisle-united-vs-hartlepool-united/table/566641"
+   },
+   {
+    "title": "National League table, fixtures & results",
+    "url": "https://football-live-score.com/en/league/151"
+   },
+   {
+    "title": "Eastleigh: Match Report - FC Halifax Town",
+    "url": "https://fchalifaxtown.com/news/eastleigh-match-report-18/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Pierluigi Basile v Moise Kouame|Moise Kouame": {
+  "at": "2026-12-09T01:52:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no injury, illness, withdrawal or schedule problem for either player, and Kouame's last reported match was a loss on 21 October.",
+  "numbers": "Kouame is ranked No. 135 with 425-429 points, a career high of No. 132, and a 38-23 record in 2026. Basile is ranked No. 453 (career high 496 in October) and won his first ITF title this year. I found no goals-type or last-six data for either player.",
+  "reads": 1,
+  "reason": "Kouame, ranked 135 against Basile's 453, has no reported injury or fatigue issue, and the pick has a 38-23 record this season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Next Gen ATP Finals 2026 order of play (ATP Tour)",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+   },
+   {
+    "title": "Moise Kouame ATP ranking and 2026 record (TennisLive)",
+    "url": "https://www.tennislive.co.uk/atp/moise-kouame/"
+   },
+   {
+    "title": "Moise Kouame: Everything you always wanted to know (Tennis Majors)",
+    "url": "https://www.tennismajors.com/atp/roland-garros-brest-next-gen-atp-finals-everything-you-always-wanted-to-know-about-moise-kouame-but-never-had-time-to-find-out-865195.html"
+   },
+   {
+    "title": "Basile wild card for Next Gen ATP Finals (ATP Tour)",
+    "url": "https://www.atptour.com/en/news/cina-next-gen-atp-finals-2026-qualification"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Pistoiese v Coriano|Pistoiese": {
+  "at": "2026-12-09T01:52:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no confirmed line-ups or current injury or suspension reports for either side for this fixture.",
+  "numbers": "Pistoiese: 1st, 29 points from 12 games, 25 scored, 6 conceded, last five D-W-L-W-W (most recent first). Coriano: 15th, 9 points from 12, 10 scored, 17 conceded, last five W-D-L-L-L (most recent first).",
+  "reads": 1,
+  "reason": "Pistoiese lead Girone D at home; Coriano sit 15th on nine points and their Nations League call-ups caused this fixture's postponement.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Classifica Serie D Girone D 2026/27 \u00b7 iamcalcio Italia",
+    "url": "https://www.iamcalcio.it/campionato/23-serie-d-girone-d"
+   },
+   {
+    "title": "Risultati Serie D Girone D - Italia - Tuttocampo.it",
+    "url": "https://www.tuttocampo.it/Italia/SerieD/GironeD/Risultati"
+   },
+   {
+    "title": "Pistoiese vs Coriano - Serie D",
+    "url": "https://onefootball.com/en/match/2727628"
+   },
+   {
+    "title": "Serie D: due recuperi in programma il 9 dicembre - SerieD.it",
+    "url": "https://www.seried.it/2026/12/serie-d-due-recuperi-in-programma-il-9-dicembre/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Shirak II v Andranik|Andranik": {
+  "at": "2026-12-09T01:52:37Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "One table lists Andranik 5th with 66 points from 30 games (76 scored, 30 conceded) and Shirak-2 16th with 18 points (34 scored, 89 conceded). A mid-season table lists Andranik 9th on 23 points and Shirak-2 8th on 24 points, and the last-six records found are for earlier 2026 meetings.",
+  "reads": 1,
+  "reason": "No reliable current team news found for this fixture, and the sources give conflicting dates and standings, so no pick can be backed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ranking Table - FC Ararat",
+    "url": "https://fcararat.am/en/teams/second-team/ranking-table.html"
+   },
+   {
+    "title": "Andranik vs Shirak-2 (9 November 2026): Stats & Prediction",
+    "url": "https://primecaptain.com/football/predictions/andranik-vs-shirak-2/"
+   },
+   {
+    "title": "Shirak-2 vs Andranik Prediction, Stats, H2H - 08 Apr 2026",
+    "url": "https://www.forebet.com/en/football/matches/shirak-2-andranik-2446698"
+   },
+   {
+    "title": "Shirak II vs Andranik Stats, H2H, xG",
+    "url": "https://footystats.org/armenia/shirak-fc-ii-vs-fc-andranik-h2h-stats"
+   }
+  ],
+  "verdict": "unread"
+ }
+}
