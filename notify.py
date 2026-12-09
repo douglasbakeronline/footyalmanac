@@ -124,13 +124,20 @@ def _uk_day(l, filed):
     return t.date().isoformat() if t else filed
 
 
+def _rated(l):
+    """A list pick's rating as the page shows it (9 Dec 2026: the learning
+    loop may re-rate a sports row, and the leg then carries pRated beside the
+    model's own pModel)."""
+    return l.get("pRated") if l.get("pRated") is not None else (l.get("pModel") or 0)
+
+
 def _list_picks(og, day):
     """The day's list picks, each once, strongest first. The pool is filed by
     board date (UTC for the US sports); a pick belongs to the UK day it starts
     on, as on the Daily List."""
     seen, out = set(), []
     legs = [l for d, ls in (og.get("pool") or {}).items() for l in ls if l.get("list") and _uk_day(l, d) == day]
-    for l in sorted(legs, key=lambda l: -(l.get("pModel") or 0)):
+    for l in sorted(legs, key=lambda l: -_rated(l)):
         k = (l.get("event"), l.get("pick"))
         if k not in seen: seen.add(k); out.append(l)
     return out
@@ -261,17 +268,17 @@ def briefing(og, data, now, slot="morning", idx=None):
     # with the reason, as the push is read at the times he bets.
     off = [l for l in open_ if _off_slips(l)]
     good = [l for l in open_ if not _off_slips(l)]
-    a = [l for l in good if (l.get("pModel") or 0) >= GROUP_A_MIN][:5] or good[:3]
+    a = [l for l in good if _rated(l) >= GROUP_A_MIN][:5] or good[:3]
     if a:
         lines.append(("Strongest to come: " if slot != "morning" else "Group A: ")
-                     + "; ".join(f"{l['pick']} {round(l['pModel'] * 100)}% {_hm(l.get('when'))}" for l in a))
+                     + "; ".join(f"{l['pick']} {round(_rated(l) * 100)}% {_hm(l.get('when'))}" for l in a))
     if off:
         lines.append("Not for slips: " + "; ".join(f"{l['pick']} ({_short((l.get('context') or {}).get('reason'))})" for l in off[:3])
                      + (f" and {len(off) - 3} more" if len(off) > 3 else ""))
     m = [l for l in good if not _too_short(l)][:3]      # 6 Dec 2026: no leg under 1.10 in the treble
     if len(m) >= 2:
         ch = 1.0
-        for l in m: ch *= l.get("pModel") or 0
+        for l in m: ch *= _rated(l)
         lines.append(f"Model {'treble' if len(m) == 3 else 'double'} {round(ch * 100)}%: " + ", ".join(l["pick"] for l in m))
     if edge:
         lines.append(f"Edge: {len(edge)} football pick{'s' if len(edge) != 1 else ''} (" + ", ".join(

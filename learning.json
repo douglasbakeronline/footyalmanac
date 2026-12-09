@@ -11,6 +11,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -32,6 +33,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -55,6 +57,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -76,6 +79,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -99,6 +103,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -120,6 +125,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -143,6 +149,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -164,6 +171,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -187,6 +195,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -208,6 +217,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -231,6 +241,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -252,6 +263,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -275,6 +287,7 @@
      "pass": true
     },
     "applied": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -296,6 +309,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -319,6 +333,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -340,6 +355,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -363,6 +379,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -384,6 +401,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -407,6 +425,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -428,6 +447,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -451,6 +471,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -472,6 +493,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -495,6 +517,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -516,6 +539,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -539,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-09T21:33:47Z",
+ "generated": "2026-12-09T21:56:13Z",
  "rule": 1,
  "tags": [
   {

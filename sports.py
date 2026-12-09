@@ -1015,6 +1015,7 @@ def tune_sport(sport, verbose=True, fit=None, check=None):
 # its windows are unchanged. tune.yml runs it on Mondays.
 REFIT_PENDING = os.path.join(HERE, "sports-pending.json")
 REFIT_PASSES = 2
+REFIT_DAYS = 5         # a second pass counts only this many days after the first: a re-run is not a second week
 REFIT_GAP = 0.01       # at 65%+, quoted minus landed may not widen by more than a point
 
 
@@ -1063,7 +1064,13 @@ def refit_sport(sport, live, today=None):
         return cand, {"n": 0, "gain": 0.0, "pWorse": None, "pass": False, "why": "the fit is what is live"}
     ll_live, rows_live = losses(replay(games, live["params"])[1], check, live.get("cal"))
     ll_cand, rows_cand = losses(replay(games, cand["params"])[1], check, cand.get("cal"))
-    return cand, refit_verdict(ll_cand, ll_live, rows_cand, rows_live, cand.get("publish"))
+    v = refit_verdict(ll_cand, ll_live, rows_cand, rows_live, cand.get("publish"))
+    # The gate judges the numbers; the Daily List bar is a product decision.
+    # A candidate whose own backtest would move the sport's bar (or take the
+    # sport off the list) is reported and left to a by-hand --tune.
+    if v["pass"] and cand.get("listMin") != live.get("listMin"):
+        v = dict(v, **{"pass": False, "why": f"the Daily List bar would move {live.get('listMin')} to {cand.get('listMin')}: left to --tune"})
+    return cand, v
 
 
 def consecutive_passes(key, candidate, passed, pending, today):
@@ -1074,7 +1081,14 @@ def consecutive_passes(key, candidate, passed, pending, today):
         state.pop(key, None)
         return False, state
     prev = state.get(key) or {}
-    run = (prev.get("passes") or 0) + 1 if prev.get("candidate") == candidate else 1
+    same = prev.get("candidate") == candidate
+    if same and prev.get("last"):
+        try:
+            if (date.fromisoformat(today) - date.fromisoformat(prev["last"])).days < REFIT_DAYS:
+                return False, state      # the same week read again: the run neither grows nor resets
+        except ValueError:
+            pass
+    run = (prev.get("passes") or 0) + 1 if same else 1
     if run >= REFIT_PASSES:
         state.pop(key, None)
         return True, state
@@ -1294,7 +1308,7 @@ def build(start=None):
     if moved:
         flips = sum(1 for r in moved if r["model"]["pick"] != r["pick"])
         print(f"sports: {len(moved)} games rated by the learning loop "
-              f"({sum(1 for r in moved if r['rated'].get('by') == 'bookmakers')} from the bookmakers' line, "
+              f"({sum(1 for r in moved if r['rated'].get('w'))} with the bookmakers' line, "
               f"{flips} with the pick turned round)", file=sys.stderr)
     print(f"sports: {n} games priced, " + ", ".join(
         f"{e['name']} {len(e['games'])}{'' if e['published'] else ' (not published)'}"

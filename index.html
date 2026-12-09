@@ -5698,7 +5698,9 @@ function ratedChip(g){
   const r = ratedOf(g);
   if(!r || !(r.turned || Math.abs(r.model - (g.confidence || 0)) >= RATED_GAP)) return "";
   const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
-  const src = r.by === "bookmakers" ? "the bookmakers' line" : "this sport's live record";
+  const src = r.by === "bookmakers" ? "the bookmakers' line"
+    : r.by === "blend" ? `a blend of the model and the bookmakers' line (${Math.round((r.w || 0) * 100)}% the line)`
+    : "the model's number corrected from this sport's live record";
   const tip = r.turned
     ? `The model alone picked ${ogEsc(r.pick)} (${100 - m}%). The rating is taken from ${src}, which makes ${ogEsc(g.pick)} ${c}%.`
     : `The model alone gives ${ogEsc(g.pick)} ${m}%. The rating, ${c}%, is taken from ${src}.`;
@@ -5708,11 +5710,12 @@ function ratedLine(g){
   const r = ratedOf(g);
   if(!r) return "";
   const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
-  const from = r.by === "bookmakers"
-    ? `the bookmakers' line${r.fair == null ? "" : ` (their fair chance for ${ogEsc(g.pick)} is ${Math.round(r.fair * 100)}%)`}`
+  const fairTxt = r.fair == null ? "" : ` (their fair chance for ${ogEsc(g.pick)} is ${Math.round(r.fair * 100)}%)`;
+  const from = r.by === "bookmakers" ? `the bookmakers' line${fairTxt}`
+    : r.by === "blend" ? `a blend of the model and the bookmakers' line, ${Math.round((r.w || 0) * 100)}% the line${fairTxt}`
     : "the model's number, corrected from this sport's own graded record";
   return ` <b>Rated from ${from}.</b> The model alone ${r.turned ? `picked ${ogEsc(r.pick)} at ${100 - m}%` : `makes it ${m}%`}. `
-    + `The site re-rates a sport only while its own results show the other number has been the better forecast, and checks that every night.`;
+    + `The site re-rates a sport only while its own results show the other number has been the better forecast, and checks that on every build.`;
 }
 function bookGapChip(g, sport){
   const b = bookGap(g, sport), conf = b && b.conf;

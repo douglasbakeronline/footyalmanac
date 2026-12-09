@@ -14,8 +14,11 @@ worth: "Build all and merge and push live."
 | Live correction | `learn.py` `learn_offset` | One number per family in the log-odds of the model's pick, damped (`RIDGE` 60), learnt from the family's own graded picks. |
 | Bookmakers' weight | `learn.py` `learn_weight` | One weight per family on the bookmakers' fair chance where a game had one before the start (football: the archive's `market`; the Elo sports: ESPN's two money lines). |
 | The gate | `learn.py` `gate` | Each correction is replayed walk-forward on the family's own record: every past day is rated from the days before it and scored beside the model's own number. On only when the replay passes the site's gates (250+ judged, gain 0.0005+, day-resampled p(worse) 0.30 or less) on every pick AND on picks the model rates 60%+, today AND as the record stood a week ago (rule 5's two passes, read from the record itself). It switches itself off the same way. |
-| The hook | `learn.rate`, `sports.rated` | `sports.py` rates every Elo-sport game through it. A row the loop re-rates keeps the model's call (`model`) and what moved it (`rated`); `groupings.model_p` gives every card the model's own number, so the Card's value demand never compares the bookmakers with themselves. |
-| Weekly refit | `sports.py --refit` | Football's Monday rule for the Elo sports: fitted on the last completed season, judged against the live `sports.json` on this season's games, same gates and honesty guard, written only on a second pass running (`sports-pending.json`). `tune.yml` runs it. |
+| The hook | `learn.rate`, `sports.rated` | `sports.py` rates every Elo-sport game through it. A row the loop re-rates keeps the model's call (`model`) and what moved it (`rated`: `by` is `bookmakers` at full weight, `blend` at a part weight, `model` for the correction alone). |
+| The cards | `groupings.model_p`, `rated_bits`, `rated_p` | A leg is the published pick with the model's own chance for it (`pModel`), so the Card's value demand never compares the bookmakers with themselves; it also carries the page's rating (`pRated`: what the briefing prints and the context check's floors read) and `turned` when the model backs the other side, and no card takes a turned leg. |
+| The ledger | `ledger._model_conf`, `slip.py` | A re-rated row keeps the model's chance for its pick (`model`); the slip's "model above the price" veto reads that, not the rating. |
+| Fail-safes | `learn.load`, `learn.hold` | A `learning.json` older than `STALE_DAYS` (3) is not applied, so the loop stopping hands every rating back to the model; the file is written whole or not at all; what the first build of a day decides (on or off, the offset, the weight) stands for that day. |
+| Weekly refit | `sports.py --refit` | Football's Monday rule for the Elo sports: fitted on the last completed season, judged against the live `sports.json` on this season's games, same gates and honesty guard, written only on a second pass at least `REFIT_DAYS` (5) after the first (`sports-pending.json`). A candidate that would move the sport's Daily List bar, and a sport the site does not publish, are left to `--tune`. `tune.yml` runs it. |
 | The page | `ratedChip`, `ratedLine` | A re-rated row shows "Model NN" (what the model alone made the pick) when the two differ by 5+ points or the pick turned round; the open row says where the rating came from. |
 
 `learning.json` is written every build after `ledger.py` and committed with
@@ -74,8 +77,31 @@ and its windows are unchanged.
   reader sees may take the bookmakers' number where the record shows it is
   the better forecast. `learn.MARKET = False` turns it off.
 - **Rule 5**: `sports.json` may now move on its own, on two Monday passes.
-- Deleting `learning.json` (or bumping `learn.RULE`) hands every number back
-  to the model at the next build.
+- Those two constants, or a revert, are the roll-back. Deleting
+  `learning.json` is not: the next build writes it again.
+
+## What a reader will notice, beyond the number
+
+- **The rating arrives late.** ESPN shows a money line close to the start:
+  graded college rows with one were last published a median 1.3 hours
+  before tip-off, and on 9 Dec 6 of 200 games twelve hours or more away had
+  one against 32 of 38 inside six hours. So the 07:00 email and the morning
+  briefing still carry the model's college numbers, the page re-rates each
+  game during the day as its line appears, and the record grades the last
+  copy before the start. A college pick can leave or join the list in the
+  afternoon. The evidence is for exactly that late line; it says nothing
+  about an early one.
+- **The Bookies mark and Upset watch go quiet on a re-rated row.** They show
+  the model's lead over the bookmakers, and a row rated at the bookmakers'
+  number has none left; "Model NN" says the same thing from the other side.
+  On a blended row the lead that is left is smaller than the model's.
+- **Tallies that read the published number now read the rating** for
+  re-rated rows from 10 Dec: `sports.by_side` and its away and neutral
+  tripwires, `collegeTiers`, the trust map, the team record, the Bookies
+  row of the nightly review. Each is still "what the site published against
+  what happened"; none is the model alone any more for college basketball.
+  The college tier and Away chips' tooltips still say the model's number is
+  unchanged, which is no longer true of a re-rated row.
 
 ## Not built, and why
 
@@ -109,14 +135,20 @@ and its windows are unchanged.
   200 picks rated this way.
 - The NBA reaches 250 judged priced games in about a month at seven a day;
   its weight is 0.55 so far.
-- A family switching on and off week to week means the gate is too loose
+- A family switching on and off from day to day means the gate is too loose
   for it: raise `WEEK` before touching anything else.
+- The refit picks fitted-against-defaults and whether to use a calibration
+  curve on the same season's games it is then judged on. Two passes and the
+  gates stand between that and `sports.json`, but a candidate that passes
+  narrowly deserves a look before trusting it.
 
 ## Files
 
 `learn.py` (new), `sports.py` (`rated`, `build`, `tune_sport(fit, check)`,
 `season_windows`, `refit_verdict`, `refit_sport`, `consecutive_passes`,
-`refit`, `--refit`, `--dry-run`), `groupings.py` (`model_p`), `daylist.py`
+`refit`, `--refit`, `--dry-run`), `groupings.py` (`model_p`, `rated_bits`,
+`rated_p`), `notify.py` (`_rated`), `ledger.py` (`_model_conf`, `model` in
+`KEEP`), `slip.py` (the veto), `daylist.py`
 (pinned rows keep `model`, `rated`), `index.html` (`ratedOf`, `ratedChip`,
 `ratedLine`, `.flagged.rated`), `.github/workflows/deploy.yml`,
 `.github/workflows/tune.yml`, `learning.json` (the first read, committed so

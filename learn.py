@@ -75,6 +75,7 @@ WARM = 100             # picks a family needs on file before its replay starts j
 WEEK = 7               # the second pass is the same read as the record stood this many days ago
 RIDGE = 60.0           # damping on the live correction, in units of sum p(1-p): about 300 picks
 TOP_GAP = 0.01         # at 65%+, quoted minus landed may not widen by more than a point
+STALE_DAYS = 3         # a learning.json this old is not applied: the loop has stopped running
 WEIGHTS = [i / 20 for i in range(21)]
 # The model alone holds the rating until the bookmakers' number has beaten it
 # by this much summed log loss, scaled by the weight squared: a head start.
@@ -298,7 +299,7 @@ def learn_offset(rows, until=None, seed=""):
             off = a / (b + RIDGE)
             for r in group:
                 q = shift(r["p"], off)
-                judged.append((d, -math.log(r["p"] if r["y"] else 1 - r["p"]),
+                judged.append((d, -math.log(max(r["p"] if r["y"] else 1 - r["p"], 1e-9)),
                                -math.log(max(q if r["y"] else 1 - q, 1e-9)), r["p"]))
                 if r["p"] >= 0.65: top_rows.append((r["p"], q, r["y"]))
         for r in group:
@@ -442,10 +443,20 @@ def learn(today=None, ledger=None, sports_graded=None, pred_dir=None, groups_rec
 # the hook: what a pipeline calls
 # ---------------------------------------------------------------------------
 
-def load(path=None):
-    """learning.json, or {} (then `rate` hands every number back unchanged)."""
+def load(path=None, now=None):
+    """learning.json, or {} (then `rate` hands every number back unchanged):
+    {} for another RULE's file, an unreadable one, or one older than
+    STALE_DAYS. The loop switches a correction off by rewriting this file, so
+    a file nothing has rewritten is not trusted: if learn.py stops running,
+    every rating goes back to the model."""
     d = _load(path or OUT)
-    return d if isinstance(d, dict) and d.get("rule") == RULE else {}
+    if not isinstance(d, dict) or d.get("rule") != RULE: return {}
+    try:
+        made = datetime.strptime(d.get("generated") or "", "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return {}
+    if (now or datetime.now(timezone.utc)) - made > timedelta(days=STALE_DAYS): return {}
+    return d
 
 
 def rate(fam, p_home, fair=None, cfg=None):
@@ -457,7 +468,9 @@ def rate(fam, p_home, fair=None, cfg=None):
     q, how = p_home, {}
     off = f.get("offset") or {}
     if LIVE and off.get("applied") and off.get("value"):
-        conf = shift(max(q, 1 - q), off["value"])
+        # the correction re-rates the model's pick and never hands it to the
+        # other side: an away pick cut to evens stays a shade under 50% home
+        conf = max(shift(max(q, 1 - q), off["value"]), 0.5 + 1e-6)
         q = conf if q >= 0.5 else 1 - conf
         how["offset"] = off["value"]
     mk = f.get("market") or {}
@@ -467,11 +480,35 @@ def rate(fam, p_home, fair=None, cfg=None):
     if not how or abs(q - p_home) < 5e-5:
         return p_home, None
     how["model"] = round(p_home, 4)
-    how["by"] = "bookmakers" if how.get("w", 0) >= 0.5 else "model"
+    # what the rating is: the bookmakers' number outright, a blend of the two, or the model's corrected
+    how["by"] = "bookmakers" if how.get("w", 0) >= 0.995 else "blend" if how.get("w") else "model"
     return q, how
 
 
 # ---------------------------------------------------------------------------
+
+HELD = ("on", "applied")
+
+
+def hold(out, prev):
+    """One decision a day. The site builds about seven times a day and the
+    record moves a little each time; a family near a gate could switch on and
+    off between builds, and a weight step moves every lined game's rating.
+    So what the first build of a day decided (on or off, the offset, the
+    weight) stands for that day: later builds refresh the evidence beside it
+    and say `held`. A new day, a new RULE or no earlier file decides afresh."""
+    if not isinstance(prev, dict) or prev.get("rule") != out["rule"] or prev.get("asOf") != out["asOf"]:
+        return out
+    for fam, f in out["families"].items():
+        p = (prev.get("families") or {}).get(fam)
+        if not p: continue
+        for part, value in (("offset", "value"), ("market", "w")):
+            if part not in p: continue
+            for k in HELD + (value,):
+                if k in p[part]: f[part][k] = p[part][k]
+            f[part]["held"] = True
+    return out
+
 
 def lines(out):
     """The read as text: the build log and the nightly review."""
@@ -494,14 +531,17 @@ def lines(out):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    out = learn()
+    out = hold(learn(), _load(OUT))
     for line in lines(out):
         print(line)
     if "--print" in argv:
         return 0
-    with open(OUT, "w", encoding="utf-8") as f:
+    # written whole or not at all: a half-written file would read as "no learning"
+    tmp = OUT + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, sort_keys=True)
         f.write("\n")
+    os.replace(tmp, OUT)
     return 0
 
 

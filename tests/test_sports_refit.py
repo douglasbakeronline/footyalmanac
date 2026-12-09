@@ -75,6 +75,18 @@ class TwoPasses(unittest.TestCase):
         self.assertTrue(apply)
         self.assertNotIn("nba", st)
 
+    def test_the_same_week_read_again_is_not_a_second_pass(self):
+        c = {"params": {"k": 20}, "cal": None}
+        _, st = sports.consecutive_passes("nba", c, True, {}, "2026-12-07")
+        apply, st2 = sports.consecutive_passes("nba", c, True, st, "2026-12-07")     # a re-run the same day
+        self.assertFalse(apply)
+        self.assertEqual(st2["nba"]["passes"], 1)
+        apply, st3 = sports.consecutive_passes("nba", c, True, st2, "2026-12-10")    # three days on
+        self.assertFalse(apply)
+        self.assertEqual(st3["nba"], st["nba"])
+        apply, _ = sports.consecutive_passes("nba", c, True, st3, "2026-12-14")
+        self.assertTrue(apply)
+
     def test_a_failed_week_or_a_new_candidate_starts_again(self):
         c = {"params": {"k": 20}, "cal": None}
         _, st = sports.consecutive_passes("nba", c, True, {}, "2026-12-07")
@@ -83,6 +95,32 @@ class TwoPasses(unittest.TestCase):
         apply, st3 = sports.consecutive_passes("nba", {"params": {"k": 25}, "cal": None}, True, st, "2026-12-14")
         self.assertFalse(apply)
         self.assertEqual((st3["nba"]["passes"], st3["nba"]["since"]), (1, "2026-12-14"))
+
+
+class ListBar(unittest.TestCase):
+    """A candidate that would move the sport's Daily List bar is never applied by the refit."""
+    def setUp(self):
+        self.old = (sports.history_for, sports.tune_sport, sports.replay, sports.losses)
+        sports.history_for = lambda s: [{"final": True}]
+        sports.replay = lambda games, p: (None, [])
+        sports.losses = lambda preds, win, cal=None: ([0.60] * 400 if cal == "cand" else [0.62] * 400, _rows(400, 0.7, 4))
+
+    def tearDown(self):
+        sports.history_for, sports.tune_sport, sports.replay, sports.losses = self.old
+
+    def _run(self, cand_bar):
+        sports.tune_sport = lambda sport, verbose=True, fit=None, check=None: {
+            "params": {"k": 16}, "cal": "cand", "publish": True, "listMin": cand_bar}
+        return sports.refit_sport("nba", {"params": {"k": 12}, "cal": None, "listMin": 0.8}, date(2026, 12, 9))[1]
+
+    def test_same_bar_passes(self):
+        self.assertTrue(self._run(0.8)["pass"])
+
+    def test_a_moved_or_lost_bar_is_left_to_tune(self):
+        for bar in (0.75, None):
+            v = self._run(bar)
+            self.assertFalse(v["pass"])
+            self.assertIn("Daily List bar would move", v["why"])
 
 
 class Refit(unittest.TestCase):

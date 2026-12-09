@@ -104,6 +104,46 @@ class SportsHook(unittest.TestCase):
         self.assertAlmostEqual(groupings.model_p(turned), 0.45)
         self.assertEqual(groupings.model_p({"home": "A", "away": "B", "pick": "A", "confidence": 0.7}), 0.7)
 
+    def test_a_leg_carries_the_page_rating_and_says_when_the_model_backs_the_other_side(self):
+        import groupings
+        same = {"home": "A", "away": "B", "pick": "A", "confidence": 0.51, "rated": {"by": "bookmakers"},
+                "model": {"pHome": 0.86, "pick": "A"}}
+        self.assertEqual(groupings.rated_bits(same), {"pRated": 0.51})
+        turned = {"home": "A", "away": "B", "pick": "B", "confidence": 0.92, "rated": {"by": "bookmakers"},
+                  "model": {"pHome": 0.70, "pick": "A"}}
+        self.assertEqual(groupings.rated_bits(turned), {"pRated": 0.92, "turned": True})
+        self.assertEqual(groupings.rated_bits({"home": "A", "away": "B", "pick": "A", "confidence": 0.7}), {})
+
+    def test_no_card_takes_a_leg_the_model_does_not_back(self):
+        import groupings
+        leg = {"sport": "nba", "list": True, "reserve": False, "pModel": 0.30, "pRated": 0.92, "turned": True,
+               "event": "A v B", "pick": "B", "odds": 1.3, "when": "2099-01-01T00:00:00Z"}
+        self.assertIsNone(groupings.daily_tier(leg))
+        self.assertEqual(groupings.daily_tier(dict(leg, turned=False)), "list")
+        from datetime import datetime, timezone
+        after = datetime(2026, 12, 9, tzinfo=timezone.utc)
+        legs = [dict(leg, event=f"E{i}", pick=f"P{i}") for i in range(6)]
+        self.assertIsNone(groupings.list_group(legs, set(), after))
+
+    def test_the_context_floors_and_the_briefing_read_the_page_rating(self):
+        import groupings, notify
+        leg = {"reserve": True, "pModel": 0.55, "pRated": 0.78, "odds": 1.4}
+        self.assertEqual(groupings.rated_p(leg), 0.78)
+        self.assertTrue(groupings.cx_wanted(leg))
+        self.assertTrue(groupings.cx_desk(leg))
+        self.assertFalse(groupings.cx_desk({"reserve": True, "pModel": 0.55}))
+        self.assertEqual(notify._rated(leg), 0.78)
+        self.assertEqual(notify._rated({"pModel": 0.66}), 0.66)
+
+    def test_the_ledger_keeps_the_models_chance_for_a_re_rated_pick(self):
+        import ledger
+        g = {"sport": "ncaab", "when": "2026-12-10T00:00Z", "id": "1", "home": "A", "away": "B", "pick": "B",
+             "confidence": 0.92, "rated": {"by": "bookmakers"}, "model": {"pHome": 0.70, "pick": "A"}}
+        row = ledger._sport(g)
+        self.assertEqual((row["conf"], row["model"]), (0.92, 0.30))
+        self.assertNotIn("model", ledger._sport({k: v for k, v in g.items() if k not in ("rated", "model")}))
+        self.assertIn("model", ledger.KEEP)
+
 
 class Gate(unittest.TestCase):
     def test_too_few_picks_never_pass(self):
@@ -264,7 +304,15 @@ class Hook(unittest.TestCase):
         q, how = learn.rate("cfb", 0.70, 0.60, self.CFG)
         lifted = learn.shift(0.70, 0.3)
         self.assertTrue(0.60 < q < lifted)
-        self.assertEqual(how["by"], "bookmakers")
+        self.assertEqual(how["by"], "blend")       # half the line, half the model: not "the bookmakers' line"
+
+    def test_a_cut_never_hands_the_pick_to_the_other_side(self):
+        # an away pick at 52% cut hard: it stops a shade short of evens, still the away side
+        q, how = learn.rate("nba", 0.48, None, self.CFG)
+        self.assertLess(q, 0.5)
+        self.assertGreater(q, 0.499)
+        q2, _ = learn.rate("nba", 0.52, None, self.CFG)
+        self.assertGreater(q2, 0.5)
 
     def test_the_switches(self):
         old = learn.MARKET, learn.LIVE
@@ -282,9 +330,73 @@ class Hook(unittest.TestCase):
             p = os.path.join(d, "learning.json")
             with open(p, "w") as f: json.dump({"rule": learn.RULE + 1, "families": {}}, f)
             self.assertEqual(learn.load(p), {})
-            with open(p, "w") as f: json.dump(self.CFG, f)
-            self.assertEqual(learn.load(p)["families"]["ncaab"]["market"]["w"], 1.0)
-            self.assertEqual(learn.load(os.path.join(d, "missing.json")), {})
+            from datetime import datetime, timezone
+            now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+            with open(p, "w") as f: json.dump(dict(self.CFG, generated="2026-12-09T05:00:00Z"), f)
+            self.assertEqual(learn.load(p, now)["families"]["ncaab"]["market"]["w"], 1.0)
+            self.assertEqual(learn.load(os.path.join(d, "missing.json"), now), {})
+            # a file nothing has rewritten for days is the loop stopped: every rating goes back to the model
+            with open(p, "w") as f: json.dump(dict(self.CFG, generated="2026-12-05T05:00:00Z"), f)
+            self.assertEqual(learn.load(p, now), {})
+            with open(p, "w") as f: json.dump(self.CFG, f)                # no stamp at all
+            self.assertEqual(learn.load(p, now), {})
+            with open(p, "w") as f: f.write('{"rule": 1, "families": {"ncaab"')   # cut short
+            self.assertEqual(learn.load(p, now), {})
+
+
+class NoLookAhead(unittest.TestCase):
+    """A day is rated from the days before it and nothing else."""
+    def test_changing_later_results_changes_nothing_earlier(self):
+        rng = random.Random(21)
+        days = _days(40)
+        rows = _picks(days, 30, 0.3, rng)
+        cut = days[24]
+        flipped = [dict(r, y=1 - r["y"]) if r["date"] > cut else r for r in rows]
+        a, b = learn.learn_offset(rows, until=cut, seed="t"), learn.learn_offset(flipped, until=cut, seed="t")
+        self.assertEqual(a, b)
+        self.assertEqual(a, learn.learn_offset([r for r in rows if r["date"] <= cut], seed="t"))
+
+    def test_the_weight_too(self):
+        rng = random.Random(22)
+        days = _days(40)
+        rows = _priced(days, 30, rng)
+        cut = days[24]
+        flipped = [dict(r, out=1 - r["out"]) if r["date"] > cut else r for r in rows]
+        self.assertEqual(learn.learn_weight(rows, until=cut, seed="t"), learn.learn_weight(flipped, until=cut, seed="t"))
+
+    def test_a_days_own_results_do_not_rate_it(self):
+        # one day only: nothing before it, so nothing is judged however clear its results
+        rows = _picks(_days(1), 400, 0.8, random.Random(23))
+        o = learn.learn_offset(rows, seed="t")
+        self.assertEqual(o["all"]["n"], 0)
+        self.assertFalse(o["pass"])
+
+    def test_a_certain_pick_that_lost_does_not_crash_the_read(self):
+        rows = _picks(_days(10), 30, 0.0, random.Random(24)) + [{"date": _days(10)[-1], "fam": "x", "p": 1.0, "y": 0}]
+        self.assertIn("value", learn.learn_offset(rows, seed="t"))
+
+
+class Hold(unittest.TestCase):
+    def _out(self, on, w, as_of="2026-12-09"):
+        return {"rule": learn.RULE, "asOf": as_of, "families": {"ncaab": {
+            "offset": {"value": 0.1, "on": False, "applied": False},
+            "market": {"w": w, "on": on, "applied": on}}}}
+
+    def test_the_days_first_decision_stands(self):
+        out = learn.hold(self._out(False, 0.95), self._out(True, 1.0))
+        m = out["families"]["ncaab"]["market"]
+        self.assertEqual((m["on"], m["applied"], m["w"], m["held"]), (True, True, 1.0, True))
+
+    def test_a_new_day_decides_afresh(self):
+        out = learn.hold(self._out(False, 0.95), self._out(True, 1.0, "2026-12-08"))
+        m = out["families"]["ncaab"]["market"]
+        self.assertEqual((m["on"], m["w"]), (False, 0.95))
+        self.assertNotIn("held", m)
+
+    def test_no_earlier_file_or_another_rule(self):
+        self.assertFalse(learn.hold(self._out(False, 0.9), {})["families"]["ncaab"]["market"]["on"])
+        other = dict(self._out(True, 1.0), rule=learn.RULE + 1)
+        self.assertFalse(learn.hold(self._out(False, 0.9), other)["families"]["ncaab"]["market"]["on"])
 
 
 class Tags(unittest.TestCase):
