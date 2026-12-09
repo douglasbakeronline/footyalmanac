@@ -1,0 +1,87 @@
+{
+ "football|pistoiese|coriano": {
+  "at": "2026-12-09T12:42:56Z",
+  "away": "Coriano",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Pistoiese",
+  "news": "No current team news, line-ups or injury list found for either side; Coriano won 1-0 at Pistoiese in April.",
+  "numbers": "Pistoiese are 1st with 31 points from 14 games, nine wins, four draws and one defeat, 26 scored and 7 conceded, league form four draws and a win. Coriano are 15th with 10 points from 14, two wins, four draws and eight defeats, 11 scored and 19 conceded.",
+  "pick": "Pistoiese",
+  "reads": 1,
+  "reason": "Pistoiese are top but have drawn four of their last five league games; Coriano are fifteenth with two wins all season.",
+  "sources": [
+   {
+    "title": "Pistoiese vs Coriano: Serie D Group D table, form and head to head",
+    "url": "https://www.livesoccertv.com/match/pistoiese-vs-coriano/96n8b3"
+   },
+   {
+    "title": "Pistoiese 0-1 Tropical Coriano, April 2026",
+    "url": "https://www.lanazione.it/pistoia/sport/pistoiese-tropical-coriano-dda8c5a8"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-09T13:30:00Z"
+ },
+ "tennis|jan kumstat|rei sakamoto": {
+  "at": "2026-12-09T12:42:56Z",
+  "away": "Rei Sakamoto",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Jan Kumstat",
+  "news": "Nothing significant: no injury, illness or retirement reported for either player before their opening group match.",
+  "numbers": "Sakamoto is seeded third with his first five tour-level wins this season, including third rounds at the US Open and Shanghai; Kumstat, 19, is seeded sixth and won three Challenger titles in a row in July and August. Sakamoto won their 2024 Australian Open boys' final.",
+  "pick": "Rei Sakamoto",
+  "reads": 1,
+  "reason": "Third seed Sakamoto beat Rublev and Nishikori this season and has no reported injury; Kumstat is seeded sixth.",
+  "sources": [
+   {
+    "title": "Next Gen ATP Finals 2026: scouting report",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-scouting-report"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: Wednesday schedule",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: draw",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-draw"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-09T14:30:00Z"
+ },
+ "tennis|pierluigi basile|moise kouame": {
+  "at": "2026-12-09T12:42:56Z",
+  "away": "Moise Kouame",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pierluigi Basile",
+  "news": "Nothing significant: no injury, illness or withdrawal reported for either player before the opening match in Reggio Calabria.",
+  "numbers": "Kouame is 17, ranked 135 and reached the third round at Roland Garros; Basile, 19, is in the field as a wild card on debut. Indoor hard court, first to four games, best of five sets.",
+  "pick": "Moise Kouame",
+  "reads": 1,
+  "reason": "Kouame, world number 135 and top seed in his group, opens against wild card Basile with no injury or fitness concern reported.",
+  "sources": [
+   {
+    "title": "Next Gen ATP Finals 2026: scouting report",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-scouting-report"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: Wednesday schedule",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+   },
+   {
+    "title": "Landaluce headlines ninth edition of Next Gen ATP Finals",
+    "url": "https://tennistourtalk.com/139696/landaluce-headlines-ninth-edition-of-next-gen-atp-finals"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-09T13:00:00Z"
+ }
+}
