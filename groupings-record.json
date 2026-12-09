@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-09T11:16:52Z",
+ "graded": "2026-12-09T16:10:58Z",
  "overall": {
   "groups": 183,
   "settled": 182,
@@ -7,8 +7,8 @@
   "z": -1.91,
   "lost": 128,
   "pending": 1,
-  "legs": 672,
-  "legsWon": 489,
+  "legs": 673,
+  "legsWon": 490,
   "returned": 149.4,
   "staked": 182,
   "returnedBest": 155.35,
@@ -20,8 +20,8 @@
   "unitsReturnedBest": 179.5,
   "clv": {
    "n": 243,
-   "shortened": 89,
-   "drifted": 98,
+   "shortened": 90,
+   "drifted": 97,
    "mean": -0.0018
   }
  },
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 167,
+   "n": 168,
    "won": 141,
-   "rate": 0.8443,
-   "quoted": 0.8752,
+   "rate": 0.8393,
+   "quoted": 0.8745,
    "returned": 157.06,
-   "ret": -0.0595
+   "ret": -0.0651
   },
   "notAtBook": {
    "n": 348,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 50,
+     "n": 51,
      "won": 41,
-     "rate": 0.82,
-     "quoted": 0.8336,
+     "rate": 0.8039,
+     "quoted": 0.8322,
      "returned": 48.37,
-     "ret": -0.0326
+     "ret": -0.0516
     },
     "notAtBook": {
      "n": 11,
@@ -759,7 +759,7 @@
    "ncaab|temple owls|cheyney (pa) wolves|2026-12-09": -1,
    "ncaab|georgetown hoyas|rider broncs|2026-12-09": 1.0,
    "ncaab|new haven chargers|njit highlanders|2026-12-10": 0,
-   "ncaab|south florida bulls|jacksonville dolphins|2026-12-10": 1.02,
+   "ncaab|south florida bulls|jacksonville dolphins|2026-12-10": 1.03,
    "ncaab|george washington revolutionaries|american university eagles|2026-12-10": -1,
    "ncaab|xavier musketeers|purdue fort wayne mastodons|2026-12-10": 0,
    "ncaab|louisiana tech bulldogs|arkansas baptist buffaloes|2026-12-10": -1,
@@ -819,20 +819,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 37,
-   "landed": 25,
-   "rate": 0.6757,
-   "model": 0.7761,
-   "fair": 0.7297,
-   "zModel": -1.51
+   "legs": 38,
+   "landed": 26,
+   "rate": 0.6842,
+   "model": 0.7743,
+   "fair": 0.7304,
+   "zModel": -1.37
   },
   "caution": {
-   "legs": 48,
+   "legs": 49,
    "landed": 31,
-   "rate": 0.6458,
-   "model": 0.757,
-   "fair": 0.6955,
-   "zModel": -1.85
+   "rate": 0.6327,
+   "model": 0.7572,
+   "fair": 0.6967,
+   "zModel": -2.09
   },
   "against": {
    "legs": 1,
@@ -844,20 +844,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 23,
-    "landed": 16,
-    "rate": 0.6957,
-    "model": 0.8075,
-    "fair": 0.7607,
-    "zModel": -1.41
+    "legs": 24,
+    "landed": 17,
+    "rate": 0.7083,
+    "model": 0.8032,
+    "fair": 0.7605,
+    "zModel": -1.21
    },
    "caution": {
-    "legs": 7,
+    "legs": 8,
     "landed": 6,
-    "rate": 0.8571,
-    "model": 0.8353,
-    "fair": 0.8153,
-    "zModel": 0.16
+    "rate": 0.75,
+    "model": 0.8265,
+    "fair": 0.8075,
+    "zModel": -0.59
    },
    "against": {
     "legs": 1,
@@ -1371,8 +1371,8 @@
   "z": -0.84,
   "lost": 15,
   "pending": 1,
-  "legs": 78,
-  "legsWon": 59,
+  "legs": 79,
+  "legsWon": 60,
   "returned": 17.29,
   "staked": 22,
   "returnedBest": 17.83,
@@ -1384,9 +1384,9 @@
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 54,
-   "shortened": 21,
-   "drifted": 23,
-   "mean": -0.0015
+   "shortened": 22,
+   "drifted": 22,
+   "mean": -0.0014
   }
  },
  "cardListLong": {
@@ -1743,9 +1743,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Andranik",
@@ -1781,8 +1781,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7053,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(2) Moise Kouame (FRA) bt (8) Pierluigi Basile (ITA) 2-4 2-4 4-1 4-3 (11-9) 4-3 (9-7)",
        "opp": 4.12,
        "rule12Fault": null,
        "r12": false
@@ -1795,7 +1795,7 @@
        "when": "2026-12-09T18:30:00Z",
        "odds": 1.95,
        "best": 1.95,
-       "lastOdds": 1.96,
+       "lastOdds": 1.94,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
