@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-card-football-segments: Card football legs by segment, no rule change (tag pending)
+
+**What changed:** nothing on the page. A dated note records why the football Card legs' shortfall is not a segment.
+
+**Evidence:** 55 of 80 football Card legs landed v 55.6 expected on the record's own legs (record tally 47 of 71, z -0.59; planner 39 of 61, z -1.0). Price, side and opposition cuts all within a leg or two of chance; no competition above six legs. Under the 2 SE tripwire.
+
+**Files:** `claude/card-football-legs-segments-2026-12-09.md`.
+
+**Not changed:** every Card constant, `CARD_SPORTS_OFF`.
+
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-09-lead-split: each Card variant's lead over live split into days it sat out and its own groups (tag pending)
 
 **For a reader:** nothing changes on the page. The nightly Card review says where each watched variant's lead over live comes from.
