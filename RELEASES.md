@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-hold-variants: the gated Card variants read as the page holds the Card (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** `tools/card_hold_replay.py` builds any variant the way the page builds the Card (at each moment a leg's first real price lands, each group held once made), through `card_replay.build` itself, and pairs each variant on the nightly decisions table with live held (`variants_held`, `--variants`). The nightly Card review prints it under the real-price window ("Gated variants as the page holds the Card", `card_review_post.held_section`, run in-process; the workflow is unchanged), naming variants ahead both ways and those ahead on the whole-day read only.
+
+**Evidence:** `claude/card-hold-variants-2026-12-09.md`. The whole-day read pairs each variant with a live Card that did worse than the held one on the same legs (-20.1% v -8.3%), so ten of twelve leads shrink held: `m7cap160` (p(worse) 0.0 to 0.61) and `m7near10` (0.0 to 0.34) are hindsight; `pay15`, `m7opp5`, `m7short` fall to about 0.30 to 0.36. Ahead both ways: `comp3` (+0.37 a day, p 0.09), `m7near5` (+0.76, 0.07), `m7pickfair` (+0.28, 0.11), `m7pickhalf` (+0.42, 0.12), `m7opp9` (8 groups); all under 100 differing legs.
+
+**Tests:** `tests/test_card_hold_replay.py` (4 new: a variant's constant in force while held and restored, the cap beside held groups, spanning and filler variants left out, the pairing), `tests/test_card_review_post.py` (2 new). The live held read is unchanged (31 groups, 11 won v 11.95). Full suite green, `nametest.py` clear.
+
+**Files:** `tools/card_hold_replay.py`, `tools/card_review_post.py`, `tests/test_card_hold_replay.py`, `tests/test_card_review_post.py`, `claude/card-hold-variants-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, every Card constant, the decisions table's gate and verdicts, any record, archive or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-withdrawn-beside: a withdrawn Card group is named beside a standing one (tag pending)
 
 **For a reader:** on the Bets tab, a Card group the page showed and then withdrew before its first start is now named under the day's remaining group, not only when the Card box is empty. A bet already placed on it stands; it is not graded in the record.

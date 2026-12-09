@@ -11,6 +11,8 @@ import card_review_post as P
 # off the real archive. The section itself is tested in CleanWindow below.
 _REAL_CLEAN_WINDOW = P.clean_window_reports
 P.clean_window_reports = lambda *a, **k: ({}, {})
+# 9 Dec 2026 (evening): and the held read of the gated variants (held_reports)
+P.held_reports = lambda *a, **k: {}
 
 
 def post_with(record):
@@ -364,3 +366,25 @@ class CloseOlder(unittest.TestCase):
 
     def test_nothing_closed_when_the_post_failed(self):
         self.assertEqual(self.run_main([{"number": 476, "title": "Card review 2026-11-22"}], created=None), [])
+
+
+class HeldSection(unittest.TestCase):
+    """9 Dec 2026 (evening): the gated variants as the page holds the Card."""
+    def _x(self, held, day):
+        t = {"groups": 4, "won": 2, "expected": 1.7, "return": 0.1}
+        return {"held": t, "heldVsLive": dict(held, daysDiffer=3, legsDiffer=9),
+                "day": t, "dayVsLive": dict(day, daysDiffer=3, legsDiffer=9)}
+
+    def test_names_leads_that_only_the_day_read_shows(self):
+        res = {"from": "2026-10-30", "to": "2026-12-08", "variants": {
+            "pay15": self._x({"perDay": 0.3, "pWorse": 0.32}, {"perDay": 0.77, "pWorse": 0.02}),
+            "comp3": self._x({"perDay": 0.37, "pWorse": 0.09}, {"perDay": 0.56, "pWorse": 0.05}),
+            "rule13": {"skipped": "two-day groups"}}}
+        body = "\n".join(P.held_section(res))
+        self.assertIn("| pay15 | 4 | 2 / 1.7 | +10.0% | +0.30 | 0.32 | 3 / 9 | +0.77 | 0.02 |", body)
+        self.assertIn("Ahead of live both ways (p(worse) 0.30 or under): comp3.", body)
+        self.assertIn("Ahead on the day read only, not as the page holds the Card: pay15.", body)
+        self.assertIn("Read on the day replay only: rule13 (two-day groups).", body)
+
+    def test_nothing_without_a_read(self):
+        self.assertEqual(P.held_section({}), [])

@@ -27,7 +27,11 @@ their first real price:
 groups first shown 48h+ ahead. Advisory: writes nothing unless --json, no
 Card rule moves on it (a variant would be pre-registered first).
 
-    python3 tools/card_hold_replay.py [--since YYYY-MM-DD] [--json FILE]
+    python3 tools/card_hold_replay.py [--since YYYY-MM-DD] [--variants [a,b,...]] [--json FILE]
+
+--variants (9 Dec 2026 (evening)) reads each variant the decisions table gates (or
+those named) the same way, paired by day against live held: the first-price
+half of the gate as the page builds, not with hindsight of the day.
 """
 import json
 import os
@@ -53,21 +57,34 @@ def _iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def _groups_from(legs, used, after, have):
-    """Groups the live machinery adds from `legs` beside `have` held ones."""
-    out = []
-    for seq in (1, 2, 3):
-        for name, _, _, _ in G.built_kinds():
-            if len(have) + len(out) >= G.CARD_MAX_GROUPS: return out
-            g = G.best_card(legs, used, after, name)
-            if not g: continue
-            used |= {l["event"] for l in g["legs"]}
-            g["won"] = all(l["won"] for l in g["legs"]); g["stake"] = G.CARD_STAKE.get(name, 1); g["seq"] = seq
-            out.append(g)
+def _cap(variant):
+    """The most groups a day under a variant (its own CARD_MAX_GROUPS, else live's)."""
+    return CR.patch_of(variant).get("CARD_MAX_GROUPS", G.CARD_MAX_GROUPS)
+
+
+def _groups_from(legs, used, after, have, variant="live", date=None):
+    """Groups the variant's machinery adds from `legs` beside `have` held ones.
+    9 Dec 2026 (evening): built by card_replay.build itself, so a payout, leg-rule or
+    builder variant is held exactly as the replay builds it; `legs` already
+    leaves out every leg a held group holds, and the build is greedy in
+    order, so its first `room` groups are the ones the page would add."""
+    room = _cap(variant) - len(have)
+    if room <= 0: return []
+    free = [l for l in legs if l["event"] not in used]
+    out = CR.build(free, date, variant)[:room] if free else []
+    for g in out: used |= {l["event"] for l in g["legs"]}
     return out
 
 
-def build_held(day_legs, date, until=None):
+def holdable(variant):
+    """A variant the held read can rebuild: not a filler (it builds only on a
+    day live leaves empty, which a held day may not be at the moment it
+    would) and not one built with two-day groups (a span holds a leg of the
+    next day, which this per-day read cannot)."""
+    return variant in CR.VARIANTS and "_FILL" not in CR.patch_of(variant) and not CR.spans(variant)
+
+
+def build_held(day_legs, date, until=None, variant="live"):
     """One day's Card as the page holds it: built at each moment a leg becomes
     known (up to `until`, an ISO time, if given), each group held once made."""
     after = G.lock_time(date, "Day")
@@ -76,22 +93,22 @@ def build_held(day_legs, date, until=None):
     if until: moments = [m for m in moments if m <= until] or []
     held, used = [], set()
     for m in moments:
-        if len(held) >= G.CARD_MAX_GROUPS: break
+        if len(held) >= _cap(variant): break
         # a leg already started at this build is not offered (the page shows
         # only unstarted picks); the lock time keeps the day's own window
         now = [l for l in legs if known_at(l) <= m and (l.get("when") or "") > m and l["event"] not in used]
         if not now: continue
-        for g in _groups_from(now, used, after, held):
+        for g in _groups_from(now, used, after, held, variant, date):
             g["madeAt"] = m; held.append(g)
     return held
 
 
-def build_onday(day_legs, date):
+def build_onday(day_legs, date, variant="live"):
     """One day's Card built once, from the legs known by 07:00 UK that day."""
     lock = _iso(G.lock_time(date, "Day"))
     after = G.lock_time(date, "Day")
     now = [l for l in day_legs if known_at(l) and known_at(l) <= lock]
-    gs = _groups_from(now, set(), after, [])
+    gs = _groups_from(now, set(), after, [], variant, date)
     for g in gs: g["madeAt"] = lock
     return gs
 
@@ -151,6 +168,40 @@ def run(by, dates):
             "_days": reads}
 
 
+# 9 Dec 2026 (evening): the variants the nightly decisions table gates, read as the
+# page holds the Card (claude/card-hold-variants-2026-12-09.md). Spanning
+# variants (rule12, rule13, span2) and fillers are left to the day read.
+GATED = ("comp3", "pay15", "m7near5", "m7near10", "m7opp5", "m7opp9", "m7pickfair", "m7pickhalf",
+         "modelcard", "m7short", "m7edge3", "m7cap160")
+
+
+def variants_held(by, dates, variants=GATED):
+    """Each holdable variant's Card held as the page holds it, at the first
+    real price, paired by day against live held, beside the same pairing on
+    the whole-day read (`day`, card_replay.build). A variant ahead on the
+    day read and not held is ahead by hindsight of the whole day's legs,
+    which the page never has. Returns {variant: {...}}; a variant that
+    cannot be held reads {"skipped": why}."""
+    live_h, live_d = {}, {}
+    for d in dates:
+        gh, gd = build_held(by[d], d), CR.build(by[d], d, "live")
+        if gh: live_h[d] = gh
+        if gd: live_d[d] = gd
+    out = {}
+    for v in variants:
+        if v not in CR.VARIANTS:
+            continue
+        if not holdable(v):
+            out[v] = {"skipped": "two-day groups" if CR.spans(v) else "an empty-day filler"}; continue
+        vh, vd = {}, {}
+        for d in dates:
+            gh, gd = build_held(by[d], d, variant=v), CR.build(by[d], d, v)
+            if gh: vh[d] = gh
+            if gd: vd[d] = gd
+        out[v] = {"held": tally(vh), "heldVsLive": paired(live_h, vh), "day": tally(vd), "dayVsLive": paired(live_d, vd)}
+    return out
+
+
 def main(argv=None):
     argv = sys.argv if argv is None else argv
     since = argv[argv.index("--since") + 1] if "--since" in argv else None
@@ -173,6 +224,19 @@ def main(argv=None):
         v = r["heldByLead"].get(k)
         if v: print(f"    {k:<9} {v['groups']} groups, {v['won']} won v {v['expected']} expected, "
                     f"{(v['return'] or 0) * 100:+.1f}%")
+    if "--variants" in argv:
+        arg = argv[argv.index("--variants") + 1] if argv.index("--variants") + 1 < len(argv) else ""
+        names = tuple(x for x in arg.split(",") if x and not x.startswith("--")) or GATED
+        r["variants"] = variants_held(pool, dates, names)
+        print("  variants held as the page holds the Card, paired with live held (the whole-day read beside):")
+        for v, x in r["variants"].items():
+            if "skipped" in x:
+                print(f"    {v:<11} not held ({x['skipped']}); the day read only"); continue
+            t, p, q = x["held"], x["heldVsLive"], x["dayVsLive"]
+            ret = f"{t['return'] * 100:+.1f}%" if t["return"] is not None else "n/a"
+            print(f"    {v:<11} {t['groups']:>2} groups, {t['won']:>2} won v {t['expected']:5.2f}, {ret}; "
+                  f"held {p['perDay']:+.2f} a day, p(worse) {p['pWorse']}, differs {p['daysDiffer']} days / {p['legsDiffer']} legs; "
+                  f"day {q['perDay']:+.2f}, p(worse) {q['pWorse']}")
     if "--json" in argv:
         with open(argv[argv.index("--json") + 1], "w") as f:
             json.dump({k: v for k, v in r.items() if not k.startswith("_")}, f, indent=1)
