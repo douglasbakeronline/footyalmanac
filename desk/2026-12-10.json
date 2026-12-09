@@ -1,45 +1,61 @@
 {
  "ncaab|baylor bears|queens university royals": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Queens University Royals",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Baylor Bears",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Baylor are 6-3 overall and 5-0 at home. Queens are 5-5 overall and 2-5 away. No betting line was posted.",
+  "news": "No injuries listed for Queens and no Baylor item on the day's injury wire.",
+  "numbers": "Baylor 6-3, 5-0 at home. Queens 5-5, 2-5 away.",
   "pick": "Baylor Bears",
-  "reads": 1,
+  "reads": 2,
   "reason": "Baylor are 6-3 and unbeaten in five at home; Queens are 5-5 and have lost five of seven away.",
   "sources": [
    {
-    "title": "Queens at Baylor, 9 Dec 2026: records",
+    "title": "Queens at Baylor, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464211-queens-royals-at-baylor-bears-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-10T01:00:00Z"
  },
  "ncaab|boston college eagles|northeastern huskies": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Northeastern Huskies",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Boston College Eagles",
-  "news": "No injuries listed for either side on the matchup pages; no betting line posted yet.",
-  "numbers": "Boston College's last six: beat Harvard, NJIT and UCF, lost to Cincinnati and Georgia, beat UMass Lowell 75-59. Northeastern have won three in a row, beating Princeton 77-72 on 6 December.",
+  "news": "No injuries listed for either side; the game is on as scheduled.",
+  "numbers": "Boston College 8-2, 5-0 at home. Northeastern 4-6, 0-6 away. The spread has gone out from 14.5 to 16.",
   "pick": "Boston College Eagles",
-  "reads": 1,
+  "reads": 2,
   "reason": "Boston College have won four of their last six and all of their last three at home, most recently UMass Lowell by sixteen.",
   "sources": [
    {
-    "title": "Northeastern at Boston College, 9 Dec 2026: point spread analysis and results",
+    "title": "Northeastern at Boston College, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464213-northeastern-huskies-at-boston-college-eagles-2026-12-09/"
+   },
+   {
+    "title": "Northeastern at Boston College: point spread analysis",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/huskies-eagles-2026-12-09/ats-analysis"
    },
    {
-    "title": "Northeastern at Boston College, 9 Dec 2026: over/under analysis and scores",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/huskies-eagles-2026-12-09/over-under-analysis"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -204,21 +220,25 @@
   "start": "2026-12-10T00:30:00Z"
  },
  "ncaab|marquette golden eagles|new hampshire wildcats": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "New Hampshire Wildcats",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Marquette Golden Eagles",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Marquette are 6-4 overall and 6-0 at home. New Hampshire are 6-5 overall and 4-4 away. Marquette are 32.5-point favourites.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Marquette 6-4, 6-0 at home. New Hampshire 6-5, 4-4 away. The spread opened at 31.5.",
   "pick": "Marquette Golden Eagles",
-  "reads": 1,
+  "reads": 2,
   "reason": "Marquette are unbeaten in six at home and 32.5-point favourites over a New Hampshire side that is 6-5.",
   "sources": [
    {
-    "title": "New Hampshire at Marquette, 9 Dec 2026: records and line",
+    "title": "New Hampshire at Marquette, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464215-new-hampshire-wildcats-at-marquette-golden-eagles-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -412,28 +432,36 @@
   "start": "2026-12-10T03:00:00Z"
  },
  "ncaab|south florida bulls|jacksonville dolphins": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Jacksonville Dolphins",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "South Florida Bulls",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "South Florida are 6-3 overall and 5-0 at home. Jacksonville are 3-7 overall and 0-4 away. South Florida are 18.5-point favourites.",
+  "news": "AJ Dancler has been out since August and Joshua Lewis is questionable with a knee injury; nothing new on the day.",
+  "numbers": "South Florida 6-3, 5-0 at home. Jacksonville 3-7, 0-4 away. South Florida are 18.5-point favourites, in from 20.5.",
   "pick": "South Florida Bulls",
-  "reads": 1,
+  "reads": 2,
   "reason": "South Florida are 6-3 and unbeaten in five at home; Jacksonville are 3-7 and have lost all four away games.",
   "sources": [
    {
-    "title": "Jacksonville at South Florida, 9 Dec 2026: records and line",
+    "title": "Jacksonville at South Florida, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464206-jacksonville-dolphins-at-south-florida-bulls-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-10T00:00:00Z"
  },
  "ncaab|southern illinois salukis|southeast missouri state redhawks": {
-  "at": "2026-12-09T13:00:35Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Southeast Missouri State Redhawks",
   "by": "desk",
   "call": "doubt",
@@ -441,15 +469,19 @@
    "form"
   ],
   "home": "Southern Illinois Salukis",
-  "news": "No injury report or team news found; Southern Illinois last played on 3 December.",
-  "numbers": "Southern Illinois are 4-5 and ninth in the Missouri Valley; last six: two wins and four defeats, most recently beating Washington State 84-69. Southeast Missouri State are 4-7. Southern Illinois are 11.5-point favourites.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Southern Illinois 4-5, 3-1 at home. Southeast Missouri State 4-7, 0-6 away. Southern Illinois are 10.5-point favourites, in from 11.5.",
   "pick": "Southern Illinois Salukis",
-  "reads": 1,
+  "reads": 2,
   "reason": "Southern Illinois are 4-5 and have won only two of their last six, losing to Liberty, UT Martin, Middle Tennessee and Portland State.",
   "sources": [
    {
-    "title": "Southern Illinois Salukis 2026-27 schedule, results and line",
-    "url": "https://www.foxsports.com/college-basketball/southern-illinois-salukis-team-schedule"
+    "title": "Southeast Missouri State at Southern Illinois, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464219-southeast-missouri-state-redhawks-at-southern-illinois-salukis-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -525,21 +557,25 @@
   "start": "2026-12-10T02:00:00Z"
  },
  "ncaab|xavier musketeers|purdue fort wayne mastodons": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Purdue Fort Wayne Mastodons",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Xavier Musketeers",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Xavier are 7-3 overall and 5-1 at home. Purdue Fort Wayne are 6-4 overall and 3-1 away. No betting line was posted.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Xavier 7-3, 5-1 at home. Purdue Fort Wayne 6-4, 3-1 away.",
   "pick": "Xavier Musketeers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Xavier are 7-3 and have won five of six at home; Purdue Fort Wayne are 6-4, and no team news was found.",
   "sources": [
    {
-    "title": "Purdue Fort Wayne at Xavier, 9 Dec 2026: records",
+    "title": "Purdue Fort Wayne at Xavier, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464214-indiana-purdue-fort-wayne-mastodons-at-xavier-musketeers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",

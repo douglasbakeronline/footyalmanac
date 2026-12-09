@@ -62,21 +62,25 @@
   "start": "2026-12-09T23:30:00Z"
  },
  "ncaab|kansas city roos|eastern illinois panthers": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Eastern Illinois Panthers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Kansas City Roos",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Kansas City are 6-5 overall and 4-1 at home. Eastern Illinois are 2-9 overall and 0-6 away. Kansas City are 10.5-point favourites.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Kansas City 6-5, 4-1 at home. Eastern Illinois 2-9, 0-6 away. Kansas City are 10.5-point favourites, in from 11.5.",
   "pick": "Kansas City Roos",
-  "reads": 1,
+  "reads": 2,
   "reason": "Kansas City are 6-5 and have won four of five at home; Eastern Illinois are 2-9 and have lost all six away games.",
   "sources": [
    {
-    "title": "Eastern Illinois at Kansas City, 9 Dec 2026: records and line",
+    "title": "Eastern Illinois at Kansas City, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464200-eastern-illinois-panthers-at-kansas-city-roos-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -106,21 +110,25 @@
   "start": "2026-12-09T23:30:00Z"
  },
  "ncaab|wofford terriers|georgia southern eagles": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:47:55Z",
   "away": "Georgia Southern Eagles",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Wofford Terriers",
-  "news": "No injury report or team news found.",
-  "numbers": "Wofford's listed results give five wins and six defeats, four wins from four at home; last six: three wins, then defeats of 92-87, 93-86 and 74-70 away. No record found for Georgia Southern.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Wofford 5-6, 4-0 at home, three defeats in a row. Georgia Southern 4-7, 2-4 away. Wofford are 5.5-point favourites.",
   "pick": "Wofford Terriers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Wofford have won all four home games but lost their last three, all away, at Purdue Fort Wayne, La Salle and Mercer.",
   "sources": [
    {
-    "title": "Wofford Terriers 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/wofford-terriers-schedule"
+    "title": "Georgia Southern at Wofford, 9 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464199-georgia-southern-eagles-at-wofford-terriers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
