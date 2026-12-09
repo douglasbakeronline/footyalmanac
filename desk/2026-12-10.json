@@ -66,6 +66,31 @@
   "sport": "ncaab",
   "start": "2026-12-10T00:30:00Z"
  },
+ "ncaab|fresno state bulldogs|cal state northridge matadors": {
+  "at": "2026-12-09T13:00:35Z",
+  "away": "Cal State Northridge Matadors",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Fresno State Bulldogs",
+  "news": "No injury report or team news found; Fresno State host San Francisco three days later.",
+  "numbers": "Fresno State are 7-3; last six: lost at San Jose State, beat Alabama State, South Alabama and South Dakota State, lost 101-76 at Santa Clara, beat Southern 87-69. No current record found for Cal State Northridge.",
+  "pick": "Fresno State Bulldogs",
+  "reads": 1,
+  "reason": "Fresno State are 7-3, have won four of their last six and their last three at home, beating Southern 87-69 on Saturday.",
+  "sources": [
+   {
+    "title": "Fresno State Bulldogs 2026-27 schedule and results",
+    "url": "https://www.bettoredge.com/printable-schedule/college-basketball/fresno-state-bulldogs"
+   },
+   {
+    "title": "Fresno State Bulldogs schedule",
+    "url": "https://www.foxsports.com/college-basketball/fresno-state-bulldogs-team-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T02:00:00Z"
+ },
  "ncaab|george washington revolutionaries|american university eagles": {
   "at": "2026-12-09T12:53:48Z",
   "away": "American University Eagles",
@@ -190,6 +215,41 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-10T00:30:00Z"
+ },
+ "ncaab|maryland terrapins|michigan state spartans": {
+  "at": "2026-12-09T13:00:35Z",
+  "away": "Michigan State Spartans",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Maryland Terrapins",
+  "news": "No current injury report found for either side; Michigan State host Merrimack three days later.",
+  "numbers": "Michigan State are 8-1, listed third in the Big Ten, with four straight wins since losing by 15 at Tennessee. Maryland are 5-5 and sixth, beating American and winning 66-65 at Ohio State after three defeats.",
+  "pick": "Michigan State Spartans",
+  "reads": 1,
+  "reason": "Michigan State are 8-1 but only 4.5-point favourites away to Maryland, who sit sixth in the Big Ten and won at Ohio State on Sunday.",
+  "sources": [
+   {
+    "title": "Michigan State Spartans schedule and results",
+    "url": "https://www.espn.co.uk/mens-college-basketball/team/schedule/_/id/127"
+   },
+   {
+    "title": "Maryland Terrapins 2026-27 schedule, results and line",
+    "url": "https://www.foxsports.com/college-basketball/maryland-terrapins-team-schedule"
+   },
+   {
+    "title": "Michigan State Spartans 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/michigan-state-spartans-schedule"
+   },
+   {
+    "title": "Michigan State Spartans: record, results and line",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/michigan-st-spartans"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T01:30:00Z"
  },
  "ncaab|murray state racers|arkansas-pine bluff golden lions": {
   "at": "2026-12-09T12:53:48Z",
@@ -343,6 +403,29 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-10T00:00:00Z"
+ },
+ "ncaab|southern illinois salukis|southeast missouri state redhawks": {
+  "at": "2026-12-09T13:00:35Z",
+  "away": "Southeast Missouri State Redhawks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Southern Illinois Salukis",
+  "news": "No injury report or team news found; Southern Illinois last played on 3 December.",
+  "numbers": "Southern Illinois are 4-5 and ninth in the Missouri Valley; last six: two wins and four defeats, most recently beating Washington State 84-69. Southeast Missouri State are 4-7. Southern Illinois are 11.5-point favourites.",
+  "pick": "Southern Illinois Salukis",
+  "reads": 1,
+  "reason": "Southern Illinois are 4-5 and have won only two of their last six, losing to Liberty, UT Martin, Middle Tennessee and Portland State.",
+  "sources": [
+   {
+    "title": "Southern Illinois Salukis 2026-27 schedule, results and line",
+    "url": "https://www.foxsports.com/college-basketball/southern-illinois-salukis-team-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-10T01:00:00Z"
  },
  "ncaab|stephen f. austin lumberjacks|ut arlington mavericks": {
   "at": "2026-12-09T12:56:49Z",
