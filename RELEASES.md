@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-publish-drift: the Card's published legs against their price at three moments (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** `tools/card_publish_drift.py` reads every model's-picks Card leg the page published from 10 Nov (the publication log's first snapshot) against the bookmakers' fair chance at its first real price, at publication and at its last pre-start price, split by the move before and after publication. Advisory, writes nothing unless `--json`.
+
+**Evidence:** `claude/card-publish-drift-2026-12-09.md`. 86 settled legs landed 51 v the model's 62.93 (z -2.94) and v fair 57.96 / 58.10 / 57.97 at the three moments (z about -1.6). Legs published after their price drifted landed on the model (12 of 16 v 11.60); the shortfall is in legs whose price never moved (29 of 51 v 38.14). The page does not catch legs as the market turns against them; the shortfall is the model's lead over the price, already on the decisions table.
+
+**Tests:** `tests/test_card_publish_drift.py` (4 new). Full suite green, `nametest.py` clear.
+
+**Files:** `tools/card_publish_drift.py` (new), `tests/test_card_publish_drift.py` (new), `claude/card-publish-drift-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, the builder, the replay, the nightly review, any record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-weakest-sport: weakest other sport is college basketball, note only (tag pending)
 
 **What changed:** nothing for a reader. Dated note on the weakest non-football sport.
