@@ -84,15 +84,15 @@
   "verdict": "clear"
  },
  "Gateshead v FC Halifax Town|FC Halifax Town": {
-  "at": "2026-12-09T16:09:35Z",
+  "at": "2026-12-09T17:00:48Z",
   "call": "doubt",
   "flags": [
    "manager"
   ],
   "model": "claude-sonnet-5-5",
-  "news": "Nothing significant: no injuries, suspensions or line-ups were reported for either side.",
-  "numbers": "Halifax are 10th with 31 points from 20 games (9W 4D 7L, 37 goals for, 24 against), and last time out lost 3-1 at Eastleigh after beating Fylde 2-0 and Woking 5-0. Gateshead are 24th with 10 points from 20 games (3W 1D 16L, 16 for, 45 against), and won 3-2 at home to Hornchurch last time.",
-  "reads": 2,
+  "news": "Nothing significant: no confirmed line-ups, injuries or suspensions for either side were found in the latest reports.",
+  "numbers": "Halifax are 10th with 31 points from 20 games, goals 37 for and 24 against. Their last three were a 3-1 loss at Eastleigh, a 2-0 win at Fylde and a 5-0 win over Woking. Gateshead are bottom with 6 points from their last 24, though they won 3-2 at home to Hornchurch on Saturday. I found no goals for/against or last-six record for Gateshead.",
+  "reads": 3,
   "reason": "Gateshead appointed Alun Armstrong on 17 November, so he is only a few games in; Halifax are 10th against the bottom side but lost 3-1 at Eastleigh last time.",
   "rule": 2,
   "sources": [
@@ -101,16 +101,12 @@
     "url": "https://fchalifaxtown.com/news/gateshead-match-preview-19/"
    },
    {
-    "title": "2026\u201327 National League - Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_National_League"
+    "title": "National League Table - Sky Sports",
+    "url": "https://www.skysports.com/football/carlisle-united-vs-hartlepool-united/table/566641"
    },
    {
-    "title": "Gateshead vs Halifax Prediction, Stats, H2H - Forebet",
-    "url": "https://www.forebet.com/en/football/matches/gateshead-halifax-2499566"
-   },
-   {
-    "title": "Gateshead \u2013 League Table \u2013 Football Web Pages",
-    "url": "https://www.footballwebpages.co.uk/gateshead/league-table"
+    "title": "National League table, fixtures & results",
+    "url": "https://football-live-score.com/en/league/151"
    }
   ],
   "verdict": "caution"
