@@ -1,0 +1,32 @@
+{
+ "LA Clippers v Houston Rockets|Houston Rockets": {
+  "at": "2026-12-09T21:59:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Rockets have no injuries listed; the Clippers are without Bradley Beal and Jordan Miller, with Yanic Konan Niederhauser day-to-day with a toe problem.",
+  "numbers": "Rockets: 2nd in the West at 18-5, six straight wins and 8-2 in their last 10, scoring about 121 and allowing 111 over that stretch. Clippers: 14th in the West at 5-17, 109.6 scored and 115.4 allowed per game, 1-5 in their last six, 4-6 at home.",
+  "reads": 1,
+  "reason": "Houston are 18-5, second in the West, on a six-game win streak with no injuries, against a 5-17 Clippers side missing Beal and Miller.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Los Angeles faces Houston, aims to stop home losing streak - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/los-angeles-faces-houston-aims-070344028.html"
+   },
+   {
+    "title": "Rockets vs. Clippers (Dec 10, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers"
+   },
+   {
+    "title": "Rockets' Alperen Sengun Gets Major MVP Boost Amid Stellar Season - Heavy",
+    "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-mvp-boost-stellar-season"
+   },
+   {
+    "title": "LA Clippers Schedule, Results, Records - Covers",
+    "url": "https://www.covers.com/sport/basketball/nba/teams/main/la-clippers"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
