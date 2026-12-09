@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-band-5055: Football 50-55% band, fourth flag, note only (tag pending)
+
+**What changed:** nothing for a reader. Dated note recording that the planner's 8 Dec flag (598 of 1,063 v 558.7, z +2.4) repeats three earlier reads.
+**Evidence:** 2025-26 on quote in the band (52.4 v 52.3, n 815); no unseen season to confirm a 2026-27 fit until June 2027; 7 Dec rerun shows 55%+ check band +4.0 under-confident (safe side).
+**Files:** `claude/band-50-55-fourth-read-2026-12-09.md`, `RELEASES.md`.
+**Not changed:** `calibration.json`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-card-hold-replay: the Card replayed as the page holds it (tag pending)
 
 **For a reader:** nothing changes on the page.
