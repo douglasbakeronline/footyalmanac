@@ -1,4 +1,36 @@
 {
+ "Charlotte Hornets v New York Knicks|New York Knicks": {
+  "at": "2026-12-09T22:14:43Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Anunoby (hamstring) practised fully and is expected back but is listed day-to-day, Clarkson is out, and Charlotte are without Kon Knueppel (hamstring).",
+  "numbers": "Knicks are 12-11, seventh in the East, with 2518 points for and 2449 against, a 5-5 record over their last 10 and five straight losses. Hornets are 5-16, 14th, have won once in their last ten, and their last five defeats were each by six points or fewer.",
+  "reads": 1,
+  "reason": "Knicks have lost five straight, their worst run of the season, and Anunoby's hamstring is unresolved. Charlotte are 5-16 and without Knueppel, but the price is short.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Slumping Knicks seek turnaround against struggling Hornets",
+    "url": "https://www.kmjnow.com/2026/12/09/slumping-knicks-seek-turnaround-against-struggling-hornets/"
+   },
+   {
+    "title": "Knicks bring a five-game skid to Charlotte to face the Hornets",
+    "url": "https://hoopsnightly.com/games/2026-12-10-nyk-at-cha"
+   },
+   {
+    "title": "New York faces Charlotte, seeks to break 5-game slide - ABC News",
+    "url": "https://abcnews.com/Sports/wireStory/new-york-faces-charlotte-seeks-break-5-game-138778025"
+   },
+   {
+    "title": "Knicks Get Major OG Anunoby Injury Update Ahead of Hornets Game",
+    "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-og-anunoby-injury-update-hornets/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "LA Clippers v Houston Rockets|Houston Rockets": {
   "at": "2026-12-09T21:59:03Z",
   "call": "banker",
