@@ -27,21 +27,35 @@
   "start": "2026-12-09T13:30:00Z"
  },
  "ncaab|georgetown hoyas|rider broncs": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Rider Broncs",
   "by": "desk",
-  "call": "banker",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "home": "Georgetown Hoyas",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Georgetown are 7-2 overall and 6-0 at home. Rider are 3-9 overall and 1-8 away. Georgetown are 28-point favourites.",
+  "news": "Vyctorius Miller is out with a hand injury and no return date; Georgetown won their last game without him.",
+  "numbers": "Georgetown 7-2, 6-0 at home, beat UMass Lowell 93-82 last time out. Rider 3-9, 1-8 away, four defeats in five.",
   "pick": "Georgetown Hoyas",
-  "reads": 1,
-  "reason": "Georgetown are 7-2 and unbeaten in six at home; Rider are 3-9 with one win in nine away, and Georgetown are 28-point favourites.",
+  "reads": 2,
+  "reason": "Georgetown play North Carolina three days later and guard Vyctorius Miller remains out with a hand injury, though they are 28.5-point favourites over Rider.",
   "sources": [
    {
-    "title": "Rider at Georgetown, 9 Dec 2026: records and line",
-    "url": "https://www.sportbusy.com/games/ncaam/14464216-rider-broncs-at-georgetown-hoyas-2026-12-09/"
+    "title": "Rider at Georgetown preview, 9 December 2026",
+    "url": "https://athlonsports.com/college-basketball/rider-broncs-at-georgetown-hoyas-ncaab-prediction-picks-odds-dec9-2026"
+   },
+   {
+    "title": "Game thread: Georgetown v Rider",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
    }
   ],
   "sport": "ncaab",
@@ -69,7 +83,7 @@
   "start": "2026-12-09T23:30:00Z"
  },
  "ncaab|temple owls|cheyney (pa) wolves": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Cheyney (PA) Wolves",
   "by": "desk",
   "call": "doubt",
@@ -77,19 +91,15 @@
    "form"
   ],
   "home": "Temple Owls",
-  "news": "No injury report or team news found; Temple play St. Bonaventure three days later.",
+  "news": "No Temple item on the day's injury wire; nothing newer found.",
   "numbers": "Temple's listed results give three wins and six defeats; last six: beat La Salle and Middle Tennessee, then lost 72-70, 90-81, 82-76 and 94-88. No record or results found for Cheyney.",
   "pick": "Temple Owls",
-  "reads": 1,
+  "reads": 2,
   "reason": "Temple have lost their last four, to Stephen F. Austin, UT Martin, Villanova and Penn, and have not won their last three home games.",
   "sources": [
    {
-    "title": "Temple Owls 2026-27 schedule and results",
-    "url": "https://fantasydata.com/ncaa-basketball/temple-owls-schedule"
-   },
-   {
-    "title": "Temple Owls schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/218/temple-owls"
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",

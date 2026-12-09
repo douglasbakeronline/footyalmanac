@@ -46,21 +46,25 @@
   "start": "2026-12-10T02:00:00Z"
  },
  "ncaab|davidson wildcats|campbell fighting camels": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Campbell Fighting Camels",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Davidson Wildcats",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Davidson are 8-2 overall, 3-2 at home. Campbell are 4-5 overall and 2-5 away. Davidson are 11.5-point favourites.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Davidson 8-2, 3-2 at home. Campbell 4-5, 2-5 away. The spread has come in from 12.5 to 10.5.",
   "pick": "Davidson Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Davidson have won eight of ten and are favoured by eleven and a half points; Campbell are 4-5 and have lost five of seven away.",
   "sources": [
    {
-    "title": "Campbell at Davidson, 9 Dec 2026: records and line",
+    "title": "Campbell at Davidson, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464202-campbell-fighting-camels-at-davidson-wildcats-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -138,7 +142,7 @@
   "start": "2026-12-10T00:00:00Z"
  },
  "ncaab|gonzaga bulldogs|incarnate word cardinals": {
-  "at": "2026-12-09T12:56:49Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Incarnate Word Cardinals",
   "by": "desk",
   "call": "doubt",
@@ -146,23 +150,27 @@
    "rotation"
   ],
   "home": "Gonzaga Bulldogs",
-  "news": "No current injury report found; early November reports had Izan Almansa out of one game and Braden Huff returning from a knee injury.",
-  "numbers": "Gonzaga are 6-3; last six: beat Montana State, Kansas State and Baylor, lost 97-89 to Creighton, beat Eastern Oregon 113-70, lost 89-81 to UCLA. Gonzaga are 34.5-point favourites; no record found for Incarnate Word.",
+  "news": "Javon Bennett, a starting guard, has been out since 23 November with a knee sprain; Isiah Harwell returned from a back injury against UCLA.",
+  "numbers": "Gonzaga 6-3 after the 89-81 overtime loss to UCLA. Incarnate Word have no injuries listed.",
   "pick": "Gonzaga Bulldogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Gonzaga lost to UCLA four days ago and go to Creighton three days later, with Incarnate Word in between as 34.5-point underdogs.",
   "sources": [
    {
-    "title": "Gonzaga Bulldogs: 2026-27 results, schedule and line",
-    "url": "https://www.teamrankings.com/ncaa-basketball/team/gonzaga-bulldogs"
+    "title": "Three takeaways from Gonzaga's overtime loss to UCLA",
+    "url": "https://www.si.com/college/gonzaga/basketball/3-takeaways-from-gonzaga-heartbreaking-overtime-loss-ucla"
    },
    {
-    "title": "Gonzaga Bulldogs schedule",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2250/gonzaga-bulldogs"
+    "title": "Gonzaga lose starting guard Javon Bennett for multiple weeks",
+    "url": "https://www.si.com/college/gonzaga/basketball/gonzaga-loses-starting-guard-multiple-weeks-knee-sprain-javon-bennett"
    },
    {
-    "title": "Gonzaga Bulldogs news",
-    "url": "https://www.si.com/college/college-basketball/team/gonzaga-bulldogs"
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -252,63 +260,75 @@
   "start": "2026-12-10T01:30:00Z"
  },
  "ncaab|murray state racers|arkansas-pine bluff golden lions": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Arkansas-Pine Bluff Golden Lions",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Murray State Racers",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Murray State are 9-1 overall and 5-0 at home. Arkansas-Pine Bluff are 0-10, all away. Murray State are 42.5-point favourites.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Murray State 9-1, 5-0 at home. Arkansas-Pine Bluff 0-10, all away. Murray State are 44.5-point favourites.",
   "pick": "Murray State Racers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Murray State are 9-1 and unbeaten in five at home; Arkansas-Pine Bluff have lost all ten games, every one away.",
   "sources": [
    {
-    "title": "Arkansas-Pine Bluff at Murray State, 9 Dec 2026: records and line",
+    "title": "Arkansas-Pine Bluff at Murray State, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14525219-arkansas-pine-bluff-golden-lions-at-murray-state-racers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-10T01:00:00Z"
  },
  "ncaab|nevada wolf pack|loyola marymount lions": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "Loyola Marymount Lions",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Nevada Wolf Pack",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Nevada are 7-2 overall and 4-1 at home. Loyola Marymount are 6-5 overall and 0-2 away. No betting line was posted.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "Nevada 7-2, 4-1 at home. Loyola Marymount 6-5, 0-2 away.",
   "pick": "Nevada Wolf Pack",
-  "reads": 1,
+  "reads": 2,
   "reason": "Nevada have won seven of nine and four of five at home; Loyola Marymount have lost both away games, and no team news was found.",
   "sources": [
    {
-    "title": "Loyola Marymount at Nevada, 9 Dec 2026: records",
+    "title": "Loyola Marymount at Nevada, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464208-loyola-marymount-lions-at-nevada-reno-wolfpack-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-10T03:00:00Z"
  },
  "ncaab|new haven chargers|njit highlanders": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "NJIT Highlanders",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "New Haven Chargers",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "New Haven are 6-5 overall and 5-1 at home. NJIT are 2-10 overall and 0-9 away. No betting line was posted.",
+  "news": "No injury item for either side on the day's injury wire; the game is on as scheduled.",
+  "numbers": "New Haven 6-5, 5-1 at home. NJIT 2-10, 0-9 away.",
   "pick": "New Haven Chargers",
-  "reads": 1,
+  "reads": 2,
   "reason": "New Haven are 6-5 and have won five of six at home; NJIT are 2-10 and have lost all nine away games.",
   "sources": [
    {
-    "title": "NJIT at New Haven, 9 Dec 2026: records",
+    "title": "NJIT at New Haven, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464201-new-jersey-tech-highlanders-at-new-haven-chargers-2026-12-09/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
@@ -363,21 +383,29 @@
   "start": "2026-12-10T03:00:00Z"
  },
  "ncaab|saint mary's gaels|new mexico state aggies": {
-  "at": "2026-12-09T12:53:48Z",
+  "at": "2026-12-09T20:46:01Z",
   "away": "New Mexico State Aggies",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Saint Mary's Gaels",
-  "news": "No injury report, line-up or other team news found for either side.",
-  "numbers": "Saint Mary's are 8-3 overall and 7-0 at home. New Mexico State are 2-7 overall and 0-3 away. Saint Mary's are 17.5-point favourites.",
+  "news": "No Saint Mary's injury listed; New Mexico State guard Gabe Warren is out with a knee injury.",
+  "numbers": "Saint Mary's 8-3, 7-0 at home. New Mexico State 2-7, 0-3 away. Saint Mary's are 17.5-point favourites.",
   "pick": "Saint Mary's Gaels",
-  "reads": 1,
+  "reads": 2,
   "reason": "Saint Mary's are 8-3 and unbeaten in seven at home; New Mexico State are 2-7 and winless in three away games.",
   "sources": [
    {
-    "title": "New Mexico State at Saint Mary's, 9 Dec 2026: records and line",
+    "title": "New Mexico State at Saint Mary's, 9 December 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14464207-new-mexico-state-aggies-at-saint-mary-s-gaels-2026-12-09/"
+   },
+   {
+    "title": "Boyd's Bets NCAA basketball injury report",
+    "url": "https://www.boydsbets.com/ncaa-basketball-injuries/"
+   },
+   {
+    "title": "RotoWire college basketball injury news, 9 December",
+    "url": "https://www.rotowire.com/cbasketball/news.php?view=injuries"
    }
   ],
   "sport": "ncaab",
