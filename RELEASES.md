@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-weakest-sport: weakest other sport is college basketball, note only (tag pending)
+
+**What changed:** nothing for a reader. Dated note on the weakest non-football sport.
+**Evidence:** college basketball 60%+ lands 77.7% v 80.3% quoted (1,431, z -2.6), the only sport past 2 SE on 100+ picks. Neutral picks since the 28 Nov fix 68.4 v 71.4 (19 picks); home 60%+ since 29 Nov 78.3 v 83.4 (300, z -2.5), under 4 weeks. No candidate passes the gates; live-record reads are not fitted on (Rule 1).
+**Files:** `claude/weakest-sport-ncaab-2026-12-09.md`, `RELEASES.md`.
+**Not changed:** any code, `sports.json`, any record file.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-band-5055: Football 50-55% band, fourth flag, note only (tag pending)
 
 **What changed:** nothing for a reader. Dated note recording that the planner's 8 Dec flag (598 of 1,063 v 558.7, z +2.4) repeats three earlier reads.
