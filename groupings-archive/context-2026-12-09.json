@@ -90,31 +90,23 @@
   "verdict": "clear"
  },
  "Shirak II v Andranik|Andranik": {
-  "at": "2026-12-09T01:52:37Z",
+  "at": "2026-12-09T02:21:06Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "nothing significant",
-  "numbers": "One table lists Andranik 5th with 66 points from 30 games (76 scored, 30 conceded) and Shirak-2 16th with 18 points (34 scored, 89 conceded). A mid-season table lists Andranik 9th on 23 points and Shirak-2 8th on 24 points, and the last-six records found are for earlier 2026 meetings.",
-  "reads": 1,
-  "reason": "No reliable current team news found for this fixture, and the sources give conflicting dates and standings, so no pick can be backed.",
+  "news": "Nothing significant was found, but no current team news page for this fixture was located.",
+  "numbers": "Andranik are 2nd with 22 points from 10 games, 25 scored and 11 conceded. Shirak II are 9th with 10 points from 9 games, 10 scored and 21 conceded. Reliable last-six results for both sides were not found.",
+  "reads": 2,
+  "reason": "I found current standings but no confirmed team news, line-ups, or fixture-specific reports for this match, so I cannot call it reliably.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ranking Table - FC Ararat",
-    "url": "https://fcararat.am/en/teams/second-team/ranking-table.html"
+    "title": "First League 2026/2027, Armenia - table and standings",
+    "url": "https://soccer365.net/competitions/461/"
    },
    {
-    "title": "Andranik vs Shirak-2 (9 November 2026): Stats & Prediction",
-    "url": "https://primecaptain.com/football/predictions/andranik-vs-shirak-2/"
-   },
-   {
-    "title": "Shirak-2 vs Andranik Prediction, Stats, H2H - 08 Apr 2026",
-    "url": "https://www.forebet.com/en/football/matches/shirak-2-andranik-2446698"
-   },
-   {
-    "title": "Shirak II vs Andranik Stats, H2H, xG",
-    "url": "https://footystats.org/armenia/shirak-fc-ii-vs-fc-andranik-h2h-stats"
+    "title": "First League (Armenia) Live Scores, Fixtures & Standings",
+    "url": "https://www.xtra-stats.com/en/soccer/league/first-league-343"
    }
   ],
   "verdict": "unread"
