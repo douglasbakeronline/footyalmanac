@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-nofixture-near: a noFixture leg names the closest spelling first, and a move past the window reads as moved (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** the build log's "football noFixture:" line ranks the fixtures beside each unpriced leg by how close their names are to the board's, with each kick-off (`groupings.nofix_near`, `NEAR_KEEP` 3); it had sorted them by name and cut at three, so a fixture of the club itself could fall out of sight. A noFixture leg on the window's last day now reads API-Football's next day (the cached day file, once a build) and is counted `moved` if listed there.
+
+**Evidence:** `claude/nofixture-near-day-after-2026-12-09.md`. 9 Dec 16:05 UTC build: Saint Johnstone v Rangers (Premiership, 12 Dec) beside three other "Rangers" sides; `af_same` already joins Saint / St Johnstone, so the game is not on API-Football's 12 Dec, the window's last day, which `moved` could not look past.
+
+**Tests:** `tests/test_football_unpriced.py` (3 new: the closest spelling first, a last-day leg moved to the day after with that day read once, an unreadable day stays noFixture; one updated for the kick-off). Full suite green (2,015), `nametest.py` clear.
+
+**Files:** `groupings.py`, `tests/test_football_unpriced.py`, `claude/nofixture-near-day-after-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, `af_same`, any match or price, any record, archive or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-hold-variants: the gated Card variants read as the page holds the Card (tag pending)
 
 **For a reader:** nothing changes on the page.
