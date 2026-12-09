@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-card-hold-replay: the Card replayed as the page holds it (tag pending)
+
+**For a reader:** nothing changes on the page.
+
+**What changed:** `tools/card_hold_replay.py` rebuilds the live Card rule on the pool three ways: the whole day at once (the replay's reading), as the page holds it (built at each moment a leg's first real price lands, a group held once made) and on its day (built once from the legs known by 07:00 UK). Advisory, writes nothing unless `--json`.
+
+**Evidence:** `claude/card-hold-replay-2026-12-09.md`. Pool 30 Oct to 8 Dec, first price: day 9 of 27 won v 11.29 (-20.1%), held 11 of 31 v 11.97 (-8.3%), on its day 9 of 26 v 10.75 (-14.0%); held v day +0.28 units a day, p(worse) 0.30; on its day v held -0.11, p(worse) 0.58. The replay's hindsight does not flatter the live rule, and an on-its-day Card is not ahead. Held rebuilds 7 of rule 14's 28 published groups v 4.
+
+**Tests:** `tests/test_card_hold_replay.py` (6 new). Full suite green, `nametest.py` clear.
+
+**Files:** `tools/card_hold_replay.py` (new), `tests/test_card_hold_replay.py` (new), `claude/card-hold-replay-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, `card_replay.py`, the nightly review, any record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-08-fidelity-moved: the review names a Card pick whose game moved (tag pending)
 
 **For a reader:** nothing changes on the page.
