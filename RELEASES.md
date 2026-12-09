@@ -3,6 +3,22 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-09-withdrawn-beside: a withdrawn Card group is named beside a standing one (tag pending)
+
+**For a reader:** on the Bets tab, a Card group the page showed and then withdrew before its first start is now named under the day's remaining group, not only when the Card box is empty. A bet already placed on it stands; it is not graded in the record.
+
+**What changed:** `cardGridHtml` in `index.html` draws the group grid with `cardWithdrawnHtml` under it; the same picks withdrawn twice are named once.
+
+**Evidence:** `claude/card-withdrawn-beside-2026-12-09.md`. 9 withdrawn groups from 26 Nov to 8 Dec; 8 Dec's Boreham Wood, Southend, Birmingham City (shown from 5 Dec) went unmentioned beside the day's other group.
+
+**Tests:** `tests/test_card_withdrawn_beside.py` (4 new, node). Full suite green, `nametest.py` clear. Rendered at 1280 and 400 wide.
+
+**Files:** `index.html`, `tests/test_card_withdrawn_beside.py` (new), `claude/card-withdrawn-beside-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` 14, `groupings.py`, any record or archive.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-publish-drift: the Card's published legs against their price at three moments (tag pending)
 
 **For a reader:** nothing changes on the page.

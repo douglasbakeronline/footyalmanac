@@ -8267,11 +8267,21 @@ function cxPausedHtml(){
 // 07:10 on a sub-point value-demand miss; the day then read as simply empty,
 // though a reader may have placed it. The empty box now says so. Display only:
 // nothing here is graded (Rule 1: the record is the archive).
+// 9 Dec 2026: drawn under a standing group too (cardGridHtml). It had been drawn
+// only in the empty box, so 8 Dec's Card 2x (Boreham Wood, Southend, Birmingham
+// City, shown from 5 Dec, withdrawn 7 Dec 20:39 UTC) went unmentioned beside the
+// day's other group. The same picks withdrawn twice are named once (the latest).
 function cardWithdrawnHtml(day){
-  const gone = (day.log || []).filter(e => String(e.name).startsWith("Card") && e.first);
+  const seen = new Map();
+  (day.log || []).filter(e => String(e.name).startsWith("Card") && e.first)
+    .forEach(e => seen.set((e.picks || []).join("|") || e.at, e));
+  const gone = [...seen.values()];
   if(!gone.length) return "";
   const one = e => `<li><b>${ogEsc(e.name)}</b> at ${(+e.odds || 0).toFixed(2)} (${(e.picks || []).map(ogEsc).join(", ")}), shown from ${ogAt(e.first)}, withdrawn ${ogAt(e.at)}: <small>${(e.why || []).map(ogEsc).join(". ")}.</small></li>`;
   return `<div class="og-gone"><b>Withdrawn before its first start.</b> The page showed ${gone.length === 1 ? "a Card group" : `${gone.length} Card groups`} for this day and then took ${gone.length === 1 ? "it" : "them"} off when a pick no longer cleared the rule at the latest prices. A bet already placed stands as placed; withdrawn groups are not graded in the record.<ul>${gone.map(one).join("")}</ul></div>`;
+}
+function cardGridHtml(day, gs){
+  return `<div class="og-grid">${gs.map(ogCard).join("")}</div>${cardWithdrawnHtml(day)}`;
 }
 // 13 Nov 2026: why a day has no group, from groupings.card_short. On 13 Nov
 // the page said "too few picks" when three qualified and together paid 3.51,
@@ -8369,7 +8379,7 @@ function renderToday(){
     if(w.legacy && !gs.length) return "";
     return `<section class="tb-win"><h3 class="tb-h">${w.name === "Day" ? "The card" : w.name} <span class="tb-hours">${hh(w.from)}–${hh(w.to)}${w.to > 24 ? " next day" : ""}</span>
         <small>${w.legacy ? "locked under the old three-window card; placed? leave it" : lk ? `${when}${locked ? " · placed? leave it" : " · place it once it locks"}` : "each group is open until its first kick-off; place any time before"}</small></h3>
-      ${gs.length ? `<div class="og-grid">${gs.map(ogCard).join("")}</div>`
+      ${gs.length ? cardGridHtml(day, gs)
         : `<div class="empty">${locked ? "Nothing qualified before the card locked. Sitting it out is the right call."
             : cardShortText(day.cardShort)}${cardWithdrawnHtml(day)}${nextCardHtml(OG.days, day.date)}</div>`}${cxPausedHtml()}${cardPicksHtml(day, gs)}</section>`;
   };
