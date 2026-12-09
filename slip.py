@@ -191,7 +191,9 @@ def candidates(day, rows, rates, now, off_keys=None):
         if p < ODDS_MIN: why = "too short for a slip"
         elif ch is None: why = "band untested"
         elif ret < LEG_RET_MIN: why = "band loses"
-        elif conf - 1 / p > ABOVE_MAX: why = "model above the price"
+        # 9 Dec 2026: a row the learning loop rated from the bookmakers' line keeps the
+        # model's own chance for its pick (ledger "model"); the veto is on the model's lead
+        elif (r["model"] if r.get("model") is not None else conf) - 1 / p > ABOVE_MAX: why = "model above the price"
         elif r["sport"] in wary_sports and r.get("side") == "a": why = "away college pick"
         elif off_keys and f"{r['sport']}|{str(r.get('home') or '').lower()}|{str(r.get('away') or '').lower()}" in off_keys:
             why = "not for slips (context check)"

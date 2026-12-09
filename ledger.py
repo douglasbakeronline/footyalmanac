@@ -113,6 +113,12 @@ def _tennis(m):
             "published": m.get("published")}
 
 
+def _model_conf(g):
+    mp = (g.get("model") or {}).get("pHome")
+    if mp is None or not g.get("rated"): return {}
+    return {"model": round(mp if g.get("pick") == g.get("home") else 1 - mp, 4)}
+
+
 def _sport(g):
     start = parse_utc(g.get("when"))
     if not start or not g.get("home") or not g.get("away"): return None
@@ -121,6 +127,9 @@ def _sport(g):
             "home": g["home"], "away": g["away"], "pick": g.get("pick"),
             "side": "h" if g.get("pick") == g.get("home") else "a",
             "conf": g.get("confidence"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
+            # 9 Dec 2026: a row the learning loop re-rated (learn.py) is published at that
+            # rating; the model's own chance for the same pick is kept beside it
+            **_model_conf(g),
             "published": g.get("published")}
 
 
@@ -415,7 +424,7 @@ def ledger_key(r):
 
 
 KEEP = ("sport", "comp", "tour", "id", "date", "start", "timed", "home", "away", "pick", "side",
-        "conf", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
+        "conf", "model", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
 
 
 def band(conf):
