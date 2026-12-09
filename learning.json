@@ -165,8 +165,8 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 10228,
-     "pWorse": 0.011,
+     "n": 10229,
+     "pWorse": 0.013,
      "pass": true
     },
     "applied": false,
@@ -175,7 +175,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 10622,
+    "picks": 10623,
     "top": {
      "gain": 0.0,
      "n": 1515,
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-09T22:15:26Z",
+ "generated": "2026-12-09T22:48:05Z",
  "rule": 1,
  "tags": [
   {
