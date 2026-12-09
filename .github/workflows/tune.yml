@@ -59,6 +59,16 @@ jobs:
       - name: Refit home advantage per league
         run: python3 tools/model_ideas.py --fit-home
 
+      # 9 Dec 2026, Douglas: "I need this platform to be able to learn from
+      # itself continuously". The Elo sports (NFL, NBA, college sports, rugby,
+      # baseball) refitted on the last completed season and judged against
+      # the live sports.json on this season's games, same gates; sports.json
+      # is written only when a candidate passes on two Mondays running (the
+      # run is kept in sports-pending.json, committed below). Reads the
+      # committed history-sports/, no fetch. Allowed to fail.
+      - name: Refit the other sports
+        run: python3 sports.py --refit || echo "::warning::the sports refit failed; sports.json is unchanged"
+
       # Douglas's other ideas (table position, recent goals, recent goal
       # difference, last-3 points), re-tested every week as the season grows.
       # Advisory: printed for a human, never applied automatically.
@@ -128,7 +138,7 @@ jobs:
           # Only files that exist: home-advantage.json and tuning-pending.json
           # are written only once something passes, and `git add` of a missing
           # pathspec exits 128 (Weekly retune #11, 26 Oct 2026).
-          for f in calibration.json tuning-report.json tuning-pending.json home-advantage.json goals-value.json card-legs-history.json; do
+          for f in calibration.json tuning-report.json tuning-pending.json home-advantage.json goals-value.json card-legs-history.json sports.json sports-pending.json; do
             [ -e "$f" ] && git add -A "$f"
           done
           git diff --staged --quiet && exit 0

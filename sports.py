@@ -34,6 +34,7 @@ Standard library only.
 import argparse, concurrent.futures as cf, json, math, os, random, sys, time, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from bands import band_rate
+import learn
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HIST_DIR = os.path.join(HERE, "history-sports")
@@ -892,7 +893,11 @@ def bands(rows):
     return out
 
 
-def tune_sport(sport, verbose=True):
+def tune_sport(sport, verbose=True, fit=None, check=None):
+    """Fit and test one sport. `fit` and `check` are the two windows (the
+    fixed FIT and CHECK when not given: the by-hand --tune; the weekly refit
+    passes the last completed season and the one being played)."""
+    fit_w, check_w = fit or FIT, check or CHECK
     games = [g for g in history_for(sport) if g["final"]]
     if not games:
         return None
@@ -909,14 +914,14 @@ def tune_sport(sport, verbose=True):
             for reg in grid["regress"]:
                 for mov in grid["mov"]:
                     p = {"k": k, "hfa": hfa, "regress": reg, "mov": mov, **sport_extras(sport)}
-                    ll, _ = score(p, FIT)
+                    ll, _ = score(p, fit_w)
                     if ll and (best is None or sum(ll) / len(ll) < best[0]):
                         best = (sum(ll) / len(ll), p)
     fitted = best[1]
-    ll_fit_c, rows_fit = score(fitted, FIT)
-    ll_new, rows_chk = score(fitted, CHECK)
+    ll_fit_c, rows_fit = score(fitted, fit_w)
+    ll_new, rows_chk = score(fitted, check_w)
     defaults = {**DEFAULTS, **sport_extras(sport)}
-    ll_def, _ = score(defaults, CHECK)
+    ll_def, _ = score(defaults, check_w)
     n = len(ll_new)
 
     # 1. does the model beat backing the home side at the fit window's home rate?
@@ -932,14 +937,14 @@ def tune_sport(sport, verbose=True):
     use_fitted = n >= MIN_HOLDOUT and pw_d <= MAX_P_WORSE and -m_d >= MIN_GAIN
     params = fitted if use_fitted else defaults
     if not use_fitted:
-        _, rows_fit = score(params, FIT)
-        ll_new, rows_chk = score(params, CHECK)
+        _, rows_fit = score(params, fit_w)
+        ll_new, rows_chk = score(params, check_w)
 
     # 3. calibration: does a two-parameter curve, fitted on the fit window,
     # make the quoted numbers truer on the check window? Same gates.
     preds = replay(games, params)[1]
-    cal = fit_calibration(preds, FIT)
-    ll_cal, rows_chk_cal = losses(preds, CHECK, cal)
+    cal = fit_calibration(preds, fit_w)
+    ll_cal, rows_chk_cal = losses(preds, check_w, cal)
     m_c, sd_c, pw_c = paired(ll_cal, ll_new) if n else (0, 0, 1)
 
     # Honesty guard: a better log loss overall is not enough if the strongest
@@ -951,16 +956,16 @@ def tune_sport(sport, verbose=True):
         return abs(sum(r[0] for r in g) / len(g) - sum(r[1] for r in g) / len(g)) if g else 0.0
     if sport in PHASE_MONTHS:
         # season-phase curve instead of the single one, same gates
-        cal = fit_phase_calibration(preds, FIT, PHASE_MONTHS[sport], neutral0=sport in NEUTRAL0,
+        cal = fit_phase_calibration(preds, fit_w, PHASE_MONTHS[sport], neutral0=sport in NEUTRAL0,
                                     neutral_b=sport in NEUTRAL_EARLY_B)
-        ll_cal, rows_chk_cal = losses(preds, CHECK, cal)
+        ll_cal, rows_chk_cal = losses(preds, check_w, cal)
         m_c, sd_c, pw_c = paired(ll_cal, ll_new) if n else (0, 0, 1)
     gap_raw, gap_cal = top_gap(rows_chk), top_gap(rows_chk_cal)
     use_cal = (n >= MIN_HOLDOUT and pw_c <= MAX_P_WORSE and -m_c >= MIN_GAIN
                and gap_cal <= gap_raw + 0.01)
     if use_cal:
         ll_new, rows_chk = ll_cal, rows_chk_cal
-        rows_fit = losses(preds, FIT, cal)[1]
+        rows_fit = losses(preds, fit_w, cal)[1]
     say(f"  calibration a={cal['a']} b={cal['b']}: {m_c:+.4f}, p(worse) {pw_c:.2f}, "
         f"65%+ gap {gap_raw:.3f} -> {gap_cal:.3f} -> {'applied' if use_cal else 'not applied'}")
 
@@ -985,8 +990,141 @@ def tune_sport(sport, verbose=True):
                                                            "delta": round(m_c, 4), "pWorse": round(pw_c, 3),
                                                            "topGapRaw": round(gap_raw, 4), "topGapCal": round(gap_cal, 4)},
             "bandsFit": b_fit, "bandsCheck": b_chk,
-            "windows": {"fit": [FIT[0].isoformat(), FIT[1].isoformat()],
-                        "check": [CHECK[0].isoformat(), CHECK[1].isoformat() if CHECK[1] else None]}}
+            "windows": {"fit": [fit_w[0].isoformat(), fit_w[1].isoformat()],
+                        "check": [check_w[0].isoformat(), check_w[1].isoformat() if check_w[1] else None]}}
+
+
+# ---------------------------------------------------------------------------
+# the weekly refit (9 Dec 2026)
+# ---------------------------------------------------------------------------
+# Douglas, 9 Dec 2026: "I need this platform to be able to learn from itself
+# continuously and iteratively improve the accuracy of predictions", then
+# "Build all". Until now sports.json moved only when someone ran --tune by
+# hand, on two windows that never move (FIT, CHECK), so a rerun learnt
+# nothing new. `--refit` is football's Monday rule (rule 3) for these sports:
+# every constant fitted on the last completed season, and the candidate
+# judged against the LIVE entry on the season being played, game for game,
+# with the same gates and the same honesty guard at 65%+. A candidate that
+# passes on two runs in a row (rule 5's two passes, REFIT_PENDING) replaces
+# the sport's entry; anything else leaves sports.json alone.
+#
+# The check window is this season's games replayed, as football's is: the
+# model's walk-forward numbers on real results, not the published record.
+# That is Douglas's exception to the 25 Oct cap above (CHECK stops at
+# ARCHIVE_START so a by-hand --tune never reads the live season); --tune and
+# its windows are unchanged. tune.yml runs it on Mondays.
+REFIT_PENDING = os.path.join(HERE, "sports-pending.json")
+REFIT_PASSES = 2
+REFIT_GAP = 0.01       # at 65%+, quoted minus landed may not widen by more than a point
+
+
+def season_windows(today):
+    """(fit, check) for the weekly refit: the last completed season and the
+    one being played, on the 1 July boundary FIT and CHECK use."""
+    y = today.year if today >= date(today.year, 7, 1) else today.year - 1
+    return (date(y - 1, 7, 1), date(y, 7, 1)), (date(y, 7, 1), today + timedelta(days=1))
+
+
+def _top_gap(rows):
+    g = [r for r in rows if r[0] >= 0.65]
+    return abs(sum(r[0] for r in g) / len(g) - sum(r[1] for r in g) / len(g)) if g else 0.0
+
+
+def refit_verdict(ll_cand, ll_live, rows_cand, rows_live, publish=True):
+    """The gate, pure: per-game losses of the candidate and the live entry on
+    the same games in the same order, and their pick rows."""
+    n = len(ll_cand)
+    if not n or n != len(ll_live):
+        return {"n": n, "gain": None, "pWorse": None, "pass": False,
+                "why": "no games to judge" if not n else "the two replays judged different games"}
+    m, _, pw = paired(ll_cand, ll_live)
+    gap_live, gap_cand = _top_gap(rows_live), _top_gap(rows_cand)
+    why = ("the candidate does not beat backing the home side" if not publish else
+           f"{n} games, under {MIN_HOLDOUT}" if n < MIN_HOLDOUT else
+           f"gain {-m:+.4f}, under {MIN_GAIN}" if -m < MIN_GAIN else
+           f"p(worse) {pw:.2f}, over {MAX_P_WORSE}" if pw > MAX_P_WORSE else
+           f"65%+ gap widens {gap_live:.3f} to {gap_cand:.3f}" if gap_cand > gap_live + REFIT_GAP else None)
+    return {"n": n, "gain": round(-m, 4), "pWorse": round(pw, 3), "gapLive": round(gap_live, 4),
+            "gapCand": round(gap_cand, 4), "pass": why is None, "why": why}
+
+
+def refit_sport(sport, live, today=None):
+    """One sport's weekly read: (candidate entry, verdict), or (None, None)
+    when there is nothing on file to fit or nothing live to beat."""
+    today = today or date.today()
+    games = [g for g in history_for(sport) if g["final"]]
+    if not games or not live or not live.get("params"):
+        return None, None
+    fit, check = season_windows(today)
+    cand = tune_sport(sport, verbose=False, fit=fit, check=check)
+    if not cand:
+        return None, None
+    if cand["params"] == live["params"] and cand.get("cal") == live.get("cal"):
+        return cand, {"n": 0, "gain": 0.0, "pWorse": None, "pass": False, "why": "the fit is what is live"}
+    ll_live, rows_live = losses(replay(games, live["params"])[1], check, live.get("cal"))
+    ll_cand, rows_cand = losses(replay(games, cand["params"])[1], check, cand.get("cal"))
+    return cand, refit_verdict(ll_cand, ll_live, rows_cand, rows_live, cand.get("publish"))
+
+
+def consecutive_passes(key, candidate, passed, pending, today):
+    """Rule 5's two passes, pure (tune.consecutive_passes, kept apart so this
+    file never imports football): (apply, new state)."""
+    state = dict(pending or {})
+    if not passed:
+        state.pop(key, None)
+        return False, state
+    prev = state.get(key) or {}
+    run = (prev.get("passes") or 0) + 1 if prev.get("candidate") == candidate else 1
+    if run >= REFIT_PASSES:
+        state.pop(key, None)
+        return True, state
+    state[key] = {"candidate": candidate, "passes": run,
+                  "since": prev.get("since", today) if run > 1 else today, "last": today}
+    return False, state
+
+
+def refit(today=None, write=True):
+    """Every published sport's weekly read. Writes sports.json only for a
+    sport whose candidate has now passed twice running, and the pending runs
+    to REFIT_PENDING. Returns the lines it printed."""
+    today = today or date.today()
+    P = load_params()
+    try:
+        with open(REFIT_PENDING) as f: pending = json.load(f)
+    except Exception:
+        pending = {}
+    out, changed = [], False
+    for sport in SPORTS:
+        if not (P.get(sport) or {}).get("publish"):
+            # a sport the site does not publish stays a by-hand decision: a
+            # refit never opens a new tab
+            out.append(f"refit {sport}: not published, left to --tune")
+            continue
+        cand, v = refit_sport(sport, P.get(sport), today)
+        if not v:
+            out.append(f"refit {sport}: nothing to fit or nothing live to beat")
+            continue
+        key = {"params": cand["params"], "cal": cand.get("cal")}
+        apply, pending = consecutive_passes(sport, key, v["pass"], pending, today.isoformat())
+        if apply:
+            P[sport] = {**cand, "refit": {"date": today.isoformat(), "gain": v["gain"], "pWorse": v["pWorse"], "n": v["n"]}}
+            changed = True
+        run = (pending.get(sport) or {}).get("passes", 0)
+        out.append(f"refit {sport}: " + (
+            f"{v['n']} games this season, {v['gain']:+.4f} v live, p(worse) {v['pWorse']:.2f}, "
+            f"65%+ gap {v['gapLive']:.3f} -> {v['gapCand']:.3f}: "
+            + ("APPLIED, second pass running" if apply else f"pass {run} of {REFIT_PASSES}, waits for the next run")
+            if v["pass"] else f"no change ({v['why']})"))
+    for line in out:
+        print(line, file=sys.stderr)
+    if write:
+        with open(REFIT_PENDING, "w") as f:
+            json.dump(pending, f, indent=1, sort_keys=True)
+        if changed:
+            P["generated"] = today.isoformat()
+            with open(PARAMS, "w") as f:
+                json.dump(P, f, indent=1)
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -1063,8 +1201,25 @@ def head_to_head(games, team, opp, n=3):
     return out
 
 
+def rated(sport, pm, g, L):
+    """The rating a game is published at: (chance of a home win, row fields).
+    `pm` is the model's own number. Since 9 Dec 2026 the learning loop
+    (learn.py, learning.json) may re-rate it: a live correction the sport's
+    own record has earned, and the bookmakers' fair chance from ESPN's two
+    money lines where the record shows that is the better forecast. When it
+    does, the row keeps the model's own call under "model" and says what
+    moved it under "rated"; when it does not, the row is exactly as before."""
+    ph, how = learn.rate(sport, pm, learn.fair_home(g.get("line")), L)
+    if not how:
+        return pm, {}
+    return ph, {"model": {"pHome": round(pm, 4), "pick": g["hn"] if pm >= 0.5 else g["an"],
+                          "confidence": round(max(pm, 1 - pm), 4)},
+                "rated": {k: v for k, v in how.items() if k != "model"}}
+
+
 def build(start=None):
     P = load_params()
+    L = learn.load()
     start = start or date.today()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     payload = {"generated": now, "from": start.isoformat(), "sports": {}}
@@ -1091,7 +1246,7 @@ def build(start=None):
             if not eh or not ea or eh[2] < MIN_GAMES or ea[2] < MIN_GAMES:
                 continue   # a team without enough history is not priced, as football
             raw, eh, ea = elo.predict(g)
-            ph = calibrate(raw, sp.get("cal"), g["when"], g["neutral"])
+            ph, learnt = rated(sport, calibrate(raw, sp.get("cal"), g["when"], g["neutral"]), g, L)
             conf = max(ph, 1 - ph)
             row = {"id": g["id"], "sport": sport, "label": g["label"], "feed": g["feed"], "when": g["when"],
                    "home": g["hn"], "away": g["an"], "neutral": g["neutral"],
@@ -1104,6 +1259,7 @@ def build(start=None):
                    # later against history), and the line ESPN showed at the time
                    "eloDiff": round(eh[0] - ea[0] + (0 if g["neutral"] else hfa_of(sp["params"], g["pool"])), 1),
                    **({"line": g["line"]} if g.get("line") else {}),
+                   **learnt,
                    "wary": wary(sport, ph >= 0.5, g["neutral"]),
                    "accuracy": accuracy_for(conf, sp.get("bandsCheck")),
                    "formH": form(by_team.get((g["pool"], g["h"]), []), g["h"]),
@@ -1134,6 +1290,12 @@ def build(start=None):
             old[r["id"]] = r
         json.dump(list(old.values()), open(path, "w"), separators=(",", ":"))
     n = sum(len(e["games"]) for e in payload["sports"].values())
+    moved = [r for e in payload["sports"].values() for r in e["games"] if r.get("rated")]
+    if moved:
+        flips = sum(1 for r in moved if r["model"]["pick"] != r["pick"])
+        print(f"sports: {len(moved)} games rated by the learning loop "
+              f"({sum(1 for r in moved if r['rated'].get('by') == 'bookmakers')} from the bookmakers' line, "
+              f"{flips} with the pick turned round)", file=sys.stderr)
     print(f"sports: {n} games priced, " + ", ".join(
         f"{e['name']} {len(e['games'])}{'' if e['published'] else ' (not published)'}"
         for e in payload["sports"].values()), file=sys.stderr)
@@ -1304,6 +1466,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--history", action="store_true")
     ap.add_argument("--tune", action="store_true")
+    ap.add_argument("--refit", action="store_true",
+                    help="the weekly gated refit: writes sports.json only on a second pass running")
+    ap.add_argument("--dry-run", action="store_true", help="with --refit: print the read, write nothing")
     ap.add_argument("--build", action="store_true")
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--daily", action="store_true")
@@ -1324,11 +1489,13 @@ def main():
                 P[s] = v
         P["generated"] = date.today().isoformat()
         json.dump(P, open(PARAMS, "w"), indent=1)
+    if args.refit:
+        refit(write=not args.dry_run)
     if args.build or args.daily:
         build()
     if args.score or args.daily:
         score()
-    if not any((args.history, args.tune, args.build, args.score, args.daily)):
+    if not any((args.history, args.tune, args.refit, args.build, args.score, args.daily)):
         ap.error("nothing to do")
 
 

@@ -1620,6 +1620,7 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .row:hover .cxnote{background:#eadbb6}
 .row:hover .cxnote.avoid{background:#efd3ca}
 .flagged.gap{white-space:nowrap}
+.flagged.rated{color:var(--mute)}   /* 9 Dec 2026: what the model alone made a row the learning loop re-rated (ratedChip) */
 .flagged.tie{line-height:1.35;text-align:right}   /* the Bookies mark (bookGapChip), one line on a phone */
 .slip .og-cx{margin-top:6px}
 .tb-picks{margin-top:12px}
@@ -4110,7 +4111,7 @@ function tieChip(g){
 function rowChips(g, sport){
   const fb = !!(g.home && typeof g.home === "object");
   const h = fb ? g.home.name : g.home, a = fb ? g.away.name : g.away;
-  return hillChip(sport, h, a) + bookGapChip(g, sport) + cxChip(sport, h, a, !!g.list)
+  return hillChip(sport, h, a) + bookGapChip(g, sport) + ratedChip(g) + cxChip(sport, h, a, !!g.list)
     + (fb ? edgeFlag(g) + tieChip(g) : "")
     + (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "")
     + tennisWary(g) + sideWaryChip(g);
@@ -5675,6 +5676,44 @@ function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter
   const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
   return !!b && conf - b.fair >= BOOK_GAP;
 }
+/* 9 Dec 2026 (Douglas: "I need this platform to be able to learn from itself
+   continuously and iteratively improve the accuracy of predictions"; "Build
+   all"). The learning loop (learn.py) may re-rate a sports row: where the
+   sport's own record shows the bookmakers' number is the better forecast, the
+   row's percentage is the bookmakers' fair chance from the line ESPN shows,
+   and the row keeps the model's own call (g.model) and what moved it
+   (g.rated). The chip shows what the model alone made the row's pick, when
+   the two are 5+ points apart or the pick turned round; the open row says it
+   in full (ratedLine). Display only: every number here is as published. */
+const RATED_GAP = 0.05;
+function ratedOf(g){   // {by, model: the model's chance for the row's pick, turned, pick, fair, offset} or null
+  if(!g || !g.rated || !g.model || g.model.pHome == null || !g.pick) return null;
+  const m = g.pick === g.home ? g.model.pHome : 1 - g.model.pHome;
+  // g.rated.fair is the bookmakers' fair chance of a HOME win: turned here to the row's pick
+  const f = g.rated.fair == null ? null : g.pick === g.home ? g.rated.fair : 1 - g.rated.fair;
+  return {by: g.rated.by, model: m, turned: !!g.model.pick && g.model.pick !== g.pick, pick: g.model.pick,
+          fair: f, offset: g.rated.offset, w: g.rated.w};
+}
+function ratedChip(g){
+  const r = ratedOf(g);
+  if(!r || !(r.turned || Math.abs(r.model - (g.confidence || 0)) >= RATED_GAP)) return "";
+  const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
+  const src = r.by === "bookmakers" ? "the bookmakers' line" : "this sport's live record";
+  const tip = r.turned
+    ? `The model alone picked ${ogEsc(r.pick)} (${100 - m}%). The rating is taken from ${src}, which makes ${ogEsc(g.pick)} ${c}%.`
+    : `The model alone gives ${ogEsc(g.pick)} ${m}%. The rating, ${c}%, is taken from ${src}.`;
+  return `<span class="flagged gap rated" title="${tip} On this sport's graded record that has been the better forecast, so the site rates the game from it.">Model ${m}</span>`;
+}
+function ratedLine(g){
+  const r = ratedOf(g);
+  if(!r) return "";
+  const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
+  const from = r.by === "bookmakers"
+    ? `the bookmakers' line${r.fair == null ? "" : ` (their fair chance for ${ogEsc(g.pick)} is ${Math.round(r.fair * 100)}%)`}`
+    : "the model's number, corrected from this sport's own graded record";
+  return ` <b>Rated from ${from}.</b> The model alone ${r.turned ? `picked ${ogEsc(r.pick)} at ${100 - m}%` : `makes it ${m}%`}. `
+    + `The site re-rates a sport only while its own results show the other number has been the better forecast, and checks that every night.`;
+}
 function bookGapChip(g, sport){
   const b = bookGap(g, sport), conf = b && b.conf;
   if(!b || !(b.gap >= (upsetOn() ? UPSET.gap : BOOK_GAP))) return "";
@@ -5857,7 +5896,7 @@ function sportDetail(g){
   const T = SPORT_K[g.tier] ?? 0;
   const verdict = `<div class="why" style="border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:0">
       <b>${T ? `${g.tier} read on ${g.pick}` : "No read"}</b> at ${pct(g.confidence)}%. ${accLine(g.accuracy)}
-      ${T ? "" : " At this level the model cannot really separate them."}</div>`;
+      ${T ? "" : " At this level the model cannot really separate them."}${ratedLine(g)}</div>`;
   const gap = (g.eloH + (g.hfa || 0)) - g.eloA;
   const why = g.sport === "tennis" ? `<div class="why">${g.why || ""}</div>` : `<div class="why">
       Rated <em>${g.eloH}</em> against <em>${g.eloA}</em>${g.hfa ? `, plus <em>${g.hfa}</em> for playing at home` : g.neutral ? ", neutral venue" : ""}:

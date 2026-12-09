@@ -152,6 +152,8 @@ def sport_item(g):
             "side": "h" if g.get("pick") == g.get("home") else "a", "pick": g.get("pick"),
             "pHome": g.get("pHome"), "confidence": g.get("confidence"), "tier": g.get("tier"),
             "accuracy": g.get("accuracy"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
+            # 9 Dec 2026: a row the learning loop re-rated keeps the model's own call and what moved it
+            **{k: g[k] for k in ("model", "rated") if g.get(k)},
             # 10 Nov 2026: the ESPN feed, so the page can read a started pick's live score
             "feed": g.get("feed"),
             "published": g.get("published")}
@@ -268,7 +270,8 @@ def attach_results(items, record, trec, srec):
 
 
 PLAYED_KEEP = ("sport", "id", "league", "start", "timed", "date", "comp", "chip", "home", "away", "side", "pick", "p",
-               "pHome", "confidence", "tier", "accuracy", "list", "reserve", "feed", "status", "result")
+               "pHome", "confidence", "tier", "accuracy", "list", "reserve", "feed", "status", "result",
+               "model", "rated")
 PLAYED_DAYS = 2     # today and the UK day before (21 Nov 2026: at midnight "today" empties)
 
 

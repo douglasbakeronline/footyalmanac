@@ -28,7 +28,10 @@ These each exist because something went wrong without them. Do not work
 around them; if you think one is wrong, say so in your pull request instead.
 
 - **Never fit anything on the live record** (`record.json`,
-  `tennis-record.json`, `sports-record.json`). It is the scoreboard.
+  `tennis-record.json`, `sports-record.json`). It is the scoreboard. The one
+  exception is `learn.py` (the owner's, 9 Dec 2026): its corrections are
+  learnt from the published record walk-forward, gated, and applied on top
+  of a model. Do not add another.
 - **Every model change is tested before it ships**: fit on the last
   completed season, confirm on the current one, paired bootstrap, gates (250+
   check games, p(worse) at most 0.30, gain at least 0.0005 log loss), plus the
@@ -52,7 +55,9 @@ around them; if you think one is wrong, say so in your pull request instead.
   API keys. Python 3.12 in CI; code that must also run on the owner's Mac
   should avoid 3.8+ only syntax (see `CLAUDE.md`, Known drift).
 - **No manual data entry, no bookmaker input into the models.** Both were
-  deliberate decisions by the owner.
+  deliberate decisions by the owner. Since 9 Dec 2026 the published rating
+  of an Elo-sport game may take the bookmakers' line through `learn.py`; the
+  models themselves still take none.
 - **Honesty over confidence.** Weak calls are labelled weak, blind spots are
   flagged, and a failing upstream keeps yesterday's site rather than publishing
   an empty or wrong one.

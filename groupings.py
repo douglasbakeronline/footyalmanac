@@ -416,10 +416,22 @@ def legs(dates):
             if pl is None or (g.get("confidence") or 0) < MULT_MODEL_MIN: continue
             out.append({"sport": key, "event": f"{g['home']} v {g['away']}", "home": g["home"], "away": g["away"],
                         "pick": g["pick"], "comp": g.get("label") or sp.get("name"), "when": g.get("when"), "date": t.date().isoformat(),
-                        "id": g.get("id"), "pModel": round(g["confidence"], 4), "p": round(pl, 4),
+                        "id": g.get("id"), "pModel": round(model_p(g), 4), "p": round(pl, 4),
                         "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
                         "multOnly": key not in GROUP_SPORTS or pl < WIDE_MIN, "listOff": bool(sp.get("listOff")), "fx": g})
     return out
+
+def model_p(g):
+    """The MODEL's own chance for a sports row's pick. Since 9 Dec 2026 a row's
+    published confidence may be the learning loop's rating (learn.py: the
+    bookmakers' line where the record shows it is the better forecast), and
+    the row then keeps the model's call under "model". Every card here is the
+    model's picks and its rules weigh the model against the bookmakers, so a
+    leg's pModel stays the model's number: fed the rating, the value demand
+    would compare the bookmakers with themselves."""
+    mp = (g.get("model") or {}).get("pHome")
+    if mp is None: return g["confidence"]
+    return mp if g.get("pick") == g.get("home") else 1 - mp
 
 # ---------- prices ----------
 def af(path, key):
