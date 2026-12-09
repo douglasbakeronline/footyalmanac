@@ -15,7 +15,9 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Files:** `tools/card_publish_drift.py` (new), `tests/test_card_publish_drift.py` (new), `claude/card-publish-drift-2026-12-09.md` (new), `CLAUDE.md`, `RELEASES.md`.
 
-**Not changed:** `CARD_RULE` 14, the builder, the replay, the nightly review, any record or page.
+Also: the nightly review's filler lines no longer call `fillwide` "the page's fallback today" (the filler has been off since 11 Nov, `CARD_FILLER` False); wording only, `tools/card_review_post.py`.
+
+**Not changed:** `CARD_RULE` 14, the builder, the replay, any record or page.
 
 **Roll back:** `git revert` the merge.
 

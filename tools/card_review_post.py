@@ -176,12 +176,12 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
 
 
 def fill_lines(rep):
-    """10 Nov 2026 (#155): each empty-day filler on its own days. fillwide is
-    the page's fallback today; a filler is worth its place only if its own
-    groups pay."""
+    """10 Nov 2026 (#155): each empty-day filler on its own days. fillwide was
+    the page's fallback until 11 Nov (CARD_FILLER off since); a filler is worth
+    its place only if its own groups pay."""
     rows = [(v, r["fill"], r) for v, r in (rep.get("variants") or {}).items() if "fill" in r]
     if not rows: return []
-    out = ["Empty-day fillers on the days live left empty (fillwide is the page's fallback today; gated on the filler's own legs):"]
+    out = ["Empty-day fillers on the days live left empty (fillwide was the page's fallback until 11 Nov, when the filler went off; gated on the filler's own legs):"]
     for v, f, r in rows:
         if not f.get("groups"):
             out.append(f"- {v}: no groups on the empty days"); continue
