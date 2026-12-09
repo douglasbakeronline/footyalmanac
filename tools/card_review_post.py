@@ -175,6 +175,64 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
                   + ("the 30 Nov read is held; a change goes to Douglas with the numbers." if held else "no Card rule changes before the 30 Nov read."), ""]
 
 
+HELD_FROM = "2026-10-29"   # the archive table's window (card-review.yml's --since)
+
+
+def held_reports(since=HELD_FROM):
+    """9 Dec 2026 (evening): each gated variant held as the page holds the Card, at the
+    first real price, paired with live held, beside the whole-day read
+    (tools/card_hold_replay.py `variants_held`, run in-process so the
+    workflow is unchanged). {} when it cannot run."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import card_hold_replay as H
+        pool, _ = H.CR.pool_legs(since=since)
+        dates = [d for d in sorted(pool) if pool[d]]
+        if not dates: return {}
+        return {"from": dates[0], "to": dates[-1], "variants": H.variants_held(pool, dates)}
+    except Exception as e:
+        print("held replay failed:", e, flush=True)
+        return {}
+
+
+def _held_cells(p):
+    if not p: return ["", ""]
+    return [f"{p['perDay']:+.2f}", "" if p.get("pWorse") is None else str(p["pWorse"])]
+
+
+def held_section(res):
+    """9 Dec 2026 (evening) (claude/card-hold-variants-2026-12-09.md): the archive table
+    pairs every variant with a live Card built from the whole day's legs at
+    once; the page builds as each leg's first price lands and holds what it
+    made. Each gated variant read both ways at the first price; a lead on the
+    day read that shrinks held is hindsight of the day, which the page never
+    has. Advisory: the gate's rows still read the day replay."""
+    vs = (res or {}).get("variants") or {}
+    if not vs: return []
+    out = [f"## Gated variants as the page holds the Card ({res['from']} to {res['to']}, first price)", "",
+           "The table above builds each day from all its legs at once; the page builds as each leg's first price lands and holds what it made "
+           "(tools/card_hold_replay.py). Each variant against live, both ways, on the same legs.", "",
+           "| variant | held: groups | won / exp | return | v live held / day | p(worse) | differs: days / legs | day read: v live / day | p(worse) |",
+           "|---|---|---|---|---|---|---|---|---|"]
+    shrunk, kept, skipped = [], [], []
+    for v, x in vs.items():
+        if "skipped" in x:
+            skipped.append(f"{v} ({x['skipped']})"); continue
+        t, ph, pd = x["held"], x["heldVsLive"], x["dayVsLive"]
+        ret = pct(t["return"]) if t.get("return") is not None else "n/a"
+        out.append("| " + " | ".join([v, str(t["groups"]), f"{t['won']} / {t['expected']}", ret] + _held_cells(ph)
+                                     + [f"{ph['daysDiffer']} / {ph['legsDiffer']}"] + _held_cells(pd)) + " |")
+        day_ahead = pd.get("pWorse") is not None and pd["pWorse"] <= GATE_P and pd["perDay"] > 0
+        held_ahead = ph.get("pWorse") is not None and ph["pWorse"] <= GATE_P and ph["perDay"] > 0
+        if day_ahead and not held_ahead: shrunk.append(v)
+        if day_ahead and held_ahead: kept.append(v)
+    if kept: out.append("Ahead of live both ways (p(worse) 0.30 or under): " + ", ".join(kept) + ".")
+    if shrunk: out.append("Ahead on the day read only, not as the page holds the Card: " + ", ".join(shrunk) + ".")
+    if skipped: out.append("Read on the day replay only: " + ", ".join(skipped) + ".")
+    return out + ["Advisory: held reads the first price only (a leg's last price is not known when the page builds with it); "
+                  "the decisions table's gate is unchanged.", ""]
+
+
 def fill_lines(rep):
     """10 Nov 2026 (#155): each empty-day filler on its own days. fillwide was
     the page's fallback until 11 Nov (CARD_FILLER off since); a filler is worth
@@ -1968,6 +2026,7 @@ def review_body():
         lines += rule6_lines(rep)
         lines.append("")
         lines += clean_window_section(*clean_window_reports())   # 28 Nov 2026: the agenda's re-read from 10 Nov
+        lines += held_section(held_reports())   # 9 Dec 2026 (evening): the gated variants as the page holds the Card
         lines += rules_section(rep, load("groupings-record.json"))
         lines.append("")
         lines += fill_lines(rep)
