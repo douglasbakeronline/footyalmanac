@@ -180,6 +180,28 @@ def list_eligible(g):
     return list_reason(g) is None
 
 
+UNRATED_KEEP = 40     # competitions named on the build log's "unrated sides:" line
+
+
+def unrated_line(named, keep=UNRATED_KEEP):
+    """The build log's line naming every side a fixture was dropped for (no
+    rating on file), by competition, most first (10 Dec 2026). Until then
+    only the count was printed (79 to 81 a build), so a club spelt another
+    way by a source than in its table would vanish from the board unseen,
+    against rule 6. A name here that is a known club is a spelling for
+    sources.LIVE_NAMES; a cup's lower-league or reserve side is expected."""
+    by = {}
+    for code, name in named:
+        by.setdefault(code, []).append(name)
+    parts = []
+    for code, names in sorted(by.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        uniq = sorted(set(names))
+        parts.append(f"{code} {len(names)}: " + ", ".join(uniq[:6]) + (f" (+{len(uniq) - 6})" if len(uniq) > 6 else ""))
+    shown = parts[:keep]
+    more = f"; and {len(parts) - keep} more competition(s)" if len(parts) > keep else ""
+    return "  unrated sides: " + "; ".join(shown) + more
+
+
 # Why a fixture is not on the Daily List, one short code, archived with it so
 # each day's coverage line can say what the list was chosen from and what the
 # rules kept off (7 Oct 2026, Douglas: the list must be drawn from every
@@ -2198,6 +2220,7 @@ def main():
         print(f"::warning::cup replay failed ({type(e).__name__}: {e}); cups stay off the list", file=sys.stderr)
 
     dropped_unrated = 0
+    unrated_named = []      # 10 Dec 2026: (league, the unrated side), so a spelling miss is seen (rule 6)
     # Unplayed fixtures dated before this build's window. openfootball keeps a
     # postponed match on its old date, so these are the games most likely to be
     # on tonight's card while the page shows nothing for them (26 Oct 2026:
@@ -2420,6 +2443,7 @@ def main():
             unrated = hb["unrated"] or ab["unrated"]
             if unrated:
                 dropped_unrated += 1
+                unrated_named.extend((code, t["name"]) for t in (hb, ab) if t["unrated"])
                 continue
 
             u21_side = bool(meta.get("cup") and not meta.get("u21") and any(
@@ -2450,6 +2474,7 @@ def main():
     if dropped_unrated:
         print(f"  {dropped_unrated} fixture(s) dropped: no rating on file for a side "
               f"(unrated is now a publish gate, not just a display flag)", file=sys.stderr)
+        print(unrated_line(unrated_named), file=sys.stderr)
     if stale_unplayed:
         print(stale_unplayed_line(stale_unplayed, start), file=sys.stderr)
 
