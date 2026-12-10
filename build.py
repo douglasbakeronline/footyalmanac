@@ -1402,6 +1402,23 @@ def _utc_at(d, t):
     return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
 
 
+def _espn_beside(pair, espn, emap):
+    """What ESPN lists for either club of a pair it does not list (10 Dec 2026:
+    FC Twente '65 v Sparta Rotterdam and Saint Johnstone v Rangers refused on
+    "ESPN not listed" build after build, with nothing to say whether ESPN has
+    the game on another day, the reverse fixture, or neither club at all).
+    Names are the board's (emap), so a wrong mapping shows as a pairing that
+    makes no sense."""
+    near = []
+    for y in espn:
+        h, a = emap.get(y["home"], y["home"]), emap.get(y["away"], y["away"])
+        if h in pair or a in pair:
+            near.append(f"{h} v {a} {y['date']} {(y.get('time') or '')[:5]}".rstrip())
+    if not near:
+        return f" (ESPN lists neither club in its {len(espn)} game(s) read)"
+    return " (ESPN has: " + ", ".join(sorted(near)[:4]) + ")"
+
+
 def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90,
                   split=False):
     """Move an unplayed row to the kick-off API-Football lists only when ESPN
@@ -1508,7 +1525,8 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
             refused.append(f"{pair[0]} v {pair[1]} board {board}, API-Football "
                            f"{x['date']} {x['time'][:5]}, ESPN "
                            + (e_at.strftime("%Y-%m-%d %H:%M") if e_at else
-                              ("listed twice" if es else "not listed")))
+                              ("listed twice" if es else
+                               "not listed" + _espn_beside(pair, espn, emap))))
             continue
         r["movedFrom"] = board
         if any(r is f for f in far):
@@ -1770,7 +1788,10 @@ def main():
 
             def espn_for(days, c=c, tried=tried):
                 lo, hi = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
-                got, _ = S.fetch_espn(c, lo - timedelta(days=1), hi, log=tried, clip=False)
+                # hi + 1 (10 Dec 2026): the match below accepts ESPN a day
+                # either side of API-Football's date, so read both sides.
+                got, _ = S.fetch_espn(c, lo - timedelta(days=1), hi + timedelta(days=1),
+                                      log=tried, clip=False)
                 return got
 
             try:
