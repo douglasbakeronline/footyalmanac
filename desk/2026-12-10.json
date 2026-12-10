@@ -1,4 +1,74 @@
 {
+ "football|afc bournemouth|viktoria plzen": {
+  "at": "2026-12-10T06:46:32Z",
+  "away": "Viktoria Plzen",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "AFC Bournemouth",
+  "news": "Rose said he will have to rotate with three games in a week; Diakité is suspended and Araujo, Tóth and Sánchez are injured, with no new injuries after Hull.",
+  "numbers": "Bournemouth top the Europa League table with five wins from five, 13 scored and 3 conceded; four wins, a draw and a home defeat to Hull in their last six. Plzeň are 19th on 6 points, 7 scored and 7 conceded, and won their last two in Europe.",
+  "pick": "AFC Bournemouth",
+  "reads": 1,
+  "reason": "Marco Rose says he will have to rotate with Arsenal away on Sunday; Evanilson is expected to be kept back and Diakité is suspended.",
+  "sources": [
+   {
+    "title": "Rose on team news, 'still young' season and Foley relationship",
+    "url": "https://sports.yahoo.com/general/articles/rose-team-news-still-young-143058810.html"
+   },
+   {
+    "title": "Bournemouth vs Viktoria Plzen Lineups and Team News: Diakité Out, Rayan to Start",
+    "url": "https://thefalse9.com/2026/12/bournemouth-vs-viktoria-plzen-lineups-team-news-diakite-rayan-10-december.html"
+   },
+   {
+    "title": "Europa League 2026-2027 table",
+    "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
+   },
+   {
+    "title": "Bournemouth vs Viktoria Plzen predictions",
+    "url": "https://www.livescore.com/en/news/football/europa-league/predictions/bournemouth-vs-viktoria-plzen-predictions-10-12-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-10T20:00:00Z"
+ },
+ "football|bayer leverkusen|besiktas": {
+  "at": "2026-12-10T06:46:32Z",
+  "away": "Besiktas",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Bayer Leverkusen",
+  "news": "Andrich and Terrier are out for Leverkusen and Medina is available in Europe; Besiktas miss top scorer Vlahović, Agbadou and Murillo.",
+  "numbers": "Leverkusen are fourth on 12 points from five, 10 scored and 1 conceded, with five wins in their last six. Besiktas are seventh on 10 points, 13 scored and 9 conceded, unbeaten in five.",
+  "pick": "Bayer Leverkusen",
+  "reads": 1,
+  "reason": "Leverkusen sit fourth and Besiktas seventh, two points apart in the Europa League table, though Besiktas are without Vlahović, Agbadou and Murillo.",
+  "sources": [
+   {
+    "title": "Aufstellung Leverkusen gegen Beşiktaş: Wer ersetzt Andrich",
+    "url": "https://www.fussballnationalmannschaft.net/aufstellung-leverkusen-besiktas-europa-league-123352070.html"
+   },
+   {
+    "title": "Bayer Leverkusen vs Beşiktaş Preview",
+    "url": "https://roundtable.io/sports/soccer/bundesliga/bayer-leverkusen/news/bayer-leverkusen-vs-besiktas-preview-europes-best-defence-faces-one-of-the-europa-leagues-most-dangerous-attacks"
+   },
+   {
+    "title": "Bayer Leverkusen vs. Besiktas Europa League preview: Team news and predicted lineups",
+    "url": "https://sports.yahoo.com/soccer/articles/bayer-leverkusen-vs-besiktas-europa-181500198.html"
+   },
+   {
+    "title": "Europa League 2026-2027 table",
+    "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-10T20:00:00Z"
+ },
  "ncaab|baylor bears|queens university royals": {
   "at": "2026-12-09T20:47:55Z",
   "away": "Queens University Royals",
@@ -614,5 +684,41 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-10T00:00:00Z"
+ },
+ "tennis|pierluigi basile|rei sakamoto": {
+  "at": "2026-12-10T06:46:32Z",
+  "away": "Rei Sakamoto",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "other"
+  ],
+  "home": "Pierluigi Basile",
+  "news": "A day two preview says Sakamoto has had an ankle injury for a couple of months and did not look fit; his 30 October match in Seoul ended in a retirement and a 3 November match was cancelled.",
+  "numbers": "Sakamoto is ranked 138 and seeded third, bottom of the Blue Group after losing 4-1 4-1 4-1 in under 50 minutes; four wins in his last six matches. Basile, a wildcard ranked 453, lost in five sets to second seed Kouame.",
+  "pick": "Rei Sakamoto",
+  "reads": 1,
+  "reason": "Sakamoto is reported to have an ankle injury and won only three games against Kumstat on Wednesday; Basile held eight match points against Kouame.",
+  "sources": [
+   {
+    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
+   },
+   {
+    "title": "Next Gen ATP Finals Day 2 Predictions and Tips",
+    "url": "https://www.bets.com.au/tennis/atp-tour/next-gen-atp-finals-day-2-predictions-tips-20261210-0001/"
+   },
+   {
+    "title": "Kouame Fights Off Eight Match Points To Win Next Gen ATP Finals Opener",
+    "url": "https://tennistourtalk.com/139792/kouame-fights-off-eight-match-points-to-win-next-gen-atp-finals-opener"
+   },
+   {
+    "title": "Rei Sakamoto results",
+    "url": "https://www.betexplorer.com/tennis/player/sakamoto-rei/AeBHWNls/results/"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-10T13:00:00Z"
  }
 }
