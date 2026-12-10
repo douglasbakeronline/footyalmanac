@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-mail-record: every emailed pick and slip tracked from the first send (tag pending)
+
+**For a reader:** the Mailer tab opens its emails with **Since the first email**: every line the morning email carries (the Daily List as singles at the email's price, Most nailed on, the Daily 2x, the Card at its stake, Edge picks at the best price, Scale's groups), landed and profit in units from the first email kept as sent (26 Nov), the five best slips by profit, and a fold with every slip the emails carried, won, lost or to play, with the picks and how many legs it lost on. The carousel still shows the last seven mornings.
+
+**Why:** Douglas, 10 Dec 2026, after asking which slip on the mailer had done best since the start (the 29 Nov Card 2x, Slavia Praha, Granada, Viking FK, +3.08 units): "can we make sure its all fully tracked moving forwards". The tab graded a week only: daylist.json keeps seven days, so older list picks would have read "to play" for good, nothing totalled the emails, and the Scale section Scale subscribers get was never kept.
+
+**What changed:** `mailer.snapshot` keeps the email's Scale picks and groups by archive key (`scale`, `_scale_snap`); `mail_page.py` grades a list pick daylist.json no longer holds from results-ledger.json.gz, the same pick at the nearest meeting within `NEAR_DAYS` (3) (`ledger_index`, `ledger_result`), grades the kept Scale section from scale-archive/ with scale.py's own `settle` and `grade_group` (`scale_section`, `scale_graded`; a winner without its second condition is a lost Scale pick), builds every email from `MAIL_FROM` and writes `record` to mailbox.json (`mail_record`: rebuilt days 23 to 25 Nov counted apart, never in the totals; an estimated Scale price never a best slip); `renderMailbox` draws it (`#mbRecord`). First read, 15 sent emails: list 121 of 153 (122 priced, -10.52 units, the model said 86%), Most nailed on 13 of 14, Daily 2x 4 of 14 (-4.79), Card 1 of 13 (-20.92 at its stake), Edge 31 of 46 (-3.67), Scale from 11 Dec. Checked in Chrome at 400px and 1280px: no script errors, no sideways scroll.
+
+**Tests:** `tests/test_mail_record.py` (new, 10), `tests/test_mail_page.py`, `tests/test_mailer.py`; full suite green (2,119), `nametest.py` clear.
+
+**Not changed:** the emails' contents or send, the sign-up form, any record or grade, any card rule (`CARD_RULE` 14). The Card is still in the email although the 16 Nov product note dropped it; not touched here.
+
+**Roll back:** `git revert` the squash commit. Emails kept after it carry `scale`, which the old code ignores.
+
 ## 2026-12-11-hearts-spelling: The Odds API's "Hearts" read as Heart of Midlothian (tag pending)
 
 **What changed:** The Odds API and Pinnacle spell Heart of Midlothian "Hearts". The build now reads it as the same club, so the Scottish Premiership's Odds API event list can confirm a moved game (Saint Johnstone v Rangers, on the board on Saturday, played Sunday 12:00), and a Hearts leg can take a price from The Odds API football fallback or Pinnacle.
