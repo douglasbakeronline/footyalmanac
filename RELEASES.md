@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-hamkam-spelling: Ham-Kam priced in the one-fixture fallback (tag pending)
+
+**For a reader:** Viking FK v Hamarkameratene (Eliteserien, 13 Dec) gets a bookmaker price on its row once API-Football lists odds for it.
+
+**Why:** the 10 Dec 08:27 UTC build named it under "football noFixture:" beside API-Football's "Viking v Ham-Kam": the club's own short name, which `same()` cannot read. The only noFixture leg on that build.
+
+**What changed:** `groupings.AF_SPELLINGS` gains `"Hamarkameratene": "Ham-Kam"`; a test in `tests/test_football_unpriced.py`. Both names and the kick-off must still agree, as for every entry.
+
+**Not changed:** any Card constant (`CARD_RULE` 14), any model number.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-opp-6to9: Card legs with the opposition priced 6 to 9 (tag pending)
 
 **What changed:** nothing on the page. A note only.

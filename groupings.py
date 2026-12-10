@@ -548,6 +548,9 @@ AF_SPELLINGS = {
     # 27 Nov 2026 (six builds 22:15 to 04:13 UTC): Real Oviedo v RC Celta
     # Fortuna, LaLiga 2, 30 Nov, noFixture beside "Oviedo v Celta de Vigo II".
     "RC Celta Fortuna": "Celta de Vigo II",                # LaLiga 2
+    # 10 Dec 2026 (08:27 UTC build): Viking FK v Hamarkameratene, 13 Dec,
+    # noFixture beside "Viking v Ham-Kam" (the club's own short name).
+    "Hamarkameratene": "Ham-Kam",                          # Eliteserien
 }
 
 
