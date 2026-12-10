@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-floor130-row: the 1.30 floor read nightly by the Card review (tag pending)
+
+**For a reader:** nothing on the page changes. The nightly Card review's decisions table gains a row for `m7floor130` (no Card leg under 1.30, pre-registered on 9 Dec, #727), read by the whole gate like `m7near5`: the pool at the first and last price, 100+ legs, p(worse) 0.30 or under at each, ahead on both football-data seasons; a pass goes to Douglas.
+
+**Why:** a pre-registered variant with no row is never called due. #727's own CI run gave the first football-data read: `m7floor130` ahead on both seasons by sign (fit +0.29 units a day, p(worse) 0.164; check +0.08, p 0.413, 6 legs; pooled 69 legs), so ahead in 1 of 2 at the gate; `m7pickfair` behind on the fit season (-0.32, p 0.891) and identical on the check, `m7pickhalf` level. `claude/card-floor130-row-2026-12-10.md`.
+
+**Files:** `tools/card_review_post.py`, `tests/test_card_floor130_row.py`, `claude/card-floor130-row-2026-12-10.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** no Card constant, no `CARD_RULE`.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-rated-row-chips: re-rated rows say whose number the tested rate is (tag pending)
 
 **For a reader:** on a college basketball row the learning loop rates from the bookmakers' line, the "NN% landed" chip's tooltip and the open row now say that the record quoted is the model's own calls at that level, not the line's. The college tier chip and its key no longer say "the model's number is unchanged", which stopped being true of a re-rated row on 9 Dec.

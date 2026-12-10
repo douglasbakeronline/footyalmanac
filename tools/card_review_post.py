@@ -986,9 +986,17 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # 8 Dec 2026: the builder variants (`m7pickfair`, `m7pickhalf`,
     # claude/card-builder-fair-2026-12-08.md) read by the same whole gate;
     # a pass sets groupings.CARD_CHOOSE_BY with a CARD_RULE bump, Douglas's.
+    # 10 Dec 2026: the 1.30 price floor (`m7floor130`, CARD_ODDS 1.30-1.90,
+    # pre-registered by #727, claude/card-floor130-2026-12-09.md) read by the
+    # same whole gate; a pass sets CARD_ODDS with a CARD_RULE bump, Douglas's
+    # (claude/card-floor130-row-2026-12-10.md).
     named = {"m7pickfair": "The group chosen on the bookmakers' fair chance (`m7pickfair`)",
-             "m7pickhalf": "The group chosen halfway between the model and the bookmakers (`m7pickhalf`)"}
-    for v, line in (("m7near5", 5), ("m7near10", 10), ("m7pickfair", None), ("m7pickhalf", None)):
+             "m7pickhalf": "The group chosen halfway between the model and the bookmakers (`m7pickhalf`)",
+             "m7floor130": "No Card leg under 1.30 (`m7floor130`)"}
+    who = {"m7pickfair": "Douglas (how the Card chooses; the model as the source of truth was his call)",
+           "m7pickhalf": "Douglas (how the Card chooses; the model as the source of truth was his call)"}
+    for v, line in (("m7near5", 5), ("m7near10", 10), ("m7pickfair", None), ("m7pickhalf", None),
+                    ("m7floor130", None)):
         r = vs.get(v)
         if not r:
             continue
@@ -1008,8 +1016,7 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             f"ahead of live on the pool at the first and last price, {GATE_LEGS}+ legs, p(worse) {GATE_P:.2f} or under at each; "
             "ahead on both football-data seasons",
             now, "**due**" if (both and legs_ok and fd_ok) else "waiting",
-            "Douglas (a Card rule change; rule 14 was his call)" if line else
-            "Douglas (how the Card chooses; the model as the source of truth was his call)")
+            who.get(v, "Douglas (a Card rule change; rule 14 was his call)"))
     # 18. The college side tripwires (4 Dec 2026). sports.WARY_TRIP_N /
     # WARY_TRIP_Z (15 Nov, away picks) and NEUTRAL_TRIP_FROM (4 Dec, neutral
     # picks published after the 28 Nov neutral-court fix) were pre-registered
