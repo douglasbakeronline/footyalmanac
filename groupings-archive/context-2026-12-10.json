@@ -251,28 +251,31 @@
   "verdict": "caution"
  },
  "McNeese Cowboys v Southern Miss Golden Eagles|McNeese Cowboys": {
-  "at": "2026-12-10T12:47:25Z",
-  "by": "desk",
+  "at": "2026-12-10T16:55:58Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "Nothing significant.",
-  "numbers": "McNeese are 6-2 and 4-0 at home, scoring 84.0 a game and allowing 73.3. Southern Miss are 5-6, 1-3 away from home, and allow 80.6 a game.",
-  "reads": 1,
+  "numbers": "McNeese are 6-2 and 3rd in the Southland as of a December 7 listing, scoring 84.0 points a game and allowing 73.3. Southern Miss are 5-6, allow 80.6 points a game, and have lost their last two.",
+  "reads": 2,
   "reason": "McNeese have won four straight and 34 in a row at home; Southern Miss have lost three straight and no absences are reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night",
-    "url": "https://mcneesesports.com/news/2026/12/9/mens-basketball-mbb-preview-mcneese-hosts-southern-miss-on-thursday-night.aspx"
+    "title": "McNeese vs. Southern Miss Prediction: Picks and Betting Odds (Bleacher Nation)",
+    "url": "https://www.bleachernation.com/picks/2026/12/10/mcneese-vs-southern-miss-prediction-picks-and-betting-odds-thursday-december-10-2026/"
    },
    {
-    "title": "Southern Miss visits Johnson and McNeese",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/southern-miss-visits-johnson-mcneese-092341388.html"
+    "title": "Southern Mississippi vs McNeese State Prediction 12/10/2026 (Pick Dawgz)",
+    "url": "https://pickdawgz.com/college-basketball-picks/southern-mississippi-vs-mcneese-state-prediction-12-10-2026-todays-college-basketball-picks/"
    },
    {
-    "title": "McNeese Hosts Southern Miss, Eyes 34th Straight Home Win",
-    "url": "https://bvmsports.com/2026/12/09/mcneese-hosts-southern-miss-eyes-34th-straight-home-win/"
+    "title": "Free NCAAB Picks and Prediction, Southern Miss vs McNeese (Tony's Picks)",
+    "url": "https://www.tonyspicks.com/2026/12/10/southern-miss-vs-mcneese-prediction-picks-12-10-26/"
+   },
+   {
+    "title": "Incarnate Word vs McNeese Game Overview (Covers)",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389704"
    }
   ],
   "verdict": "clear"

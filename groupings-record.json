@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-10T16:10:53Z",
+ "graded": "2026-12-10T16:57:51Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -757,7 +757,7 @@
    "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
    "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
    "football|al qadsiah|al fateh|2026-12-11": 1.18,
-   "nba|los angeles lakers|utah jazz|2026-12-11": 1.36,
+   "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
    "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.22,
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
    "ncaab|virginia tech hokies|maryland eastern shore hawks|2026-12-11": 0,
@@ -768,6 +768,7 @@
    "ncaab|evansville purple aces|brescia bearcats|2026-12-11": -1,
    "football|struga|bashkimi kumanovo|2026-12-12": 0,
    "football|eyüpspor|galatasaray|2026-12-12": 1.14,
+   "football|selangor|negeri sembilan|2026-12-12": 0,
    "football|chindia targoviste|dumbrăviţa|2026-12-12": 0,
    "rugby|leicester tigers|clermont auvergne|2026-12-12": -1,
    "rugby|leinster|sale sharks|2026-12-12": -1,
@@ -801,6 +802,7 @@
    "ncaab|tcu horned frogs|clemson tigers|2026-12-12": -1,
    "ncaab|syracuse orange|mercyhurst lakers|2026-12-12": -1,
    "ncaab|xavier musketeers|florida international panthers|2026-12-12": -1,
+   "football|penang|johor darul takzim|2026-12-12": 0,
    "football|fc porto|cf estrela da amadora|2026-12-13": 1.18,
    "football|psv|telstar 1963|2026-12-13": 1.11,
    "football|adana 01 fk|i̇skenderunspor|2026-12-13": 0,
