@@ -60,5 +60,37 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Miami Heat v Cleveland Cavaliers|Miami Heat": {
+  "at": "2026-12-10T01:02:59Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Giannis Antetokounmpo (toe) and Klay Thompson (ankle) are questionable for Miami, while Cleveland's Evan Mobley is listed probable (reports conflict on whether he is out), with Nae'Qwan Tomlin and Norchad Omier out.",
+  "numbers": "Miami are third in the East at 14-8 (8-3 at home), scoring 118.5 and conceding 118.4, and are 8-2 in their last 10. Cleveland are eighth at 10-13 (3-7 away), scoring 116.4 and conceding 117.1, and have lost five of their last six.",
+  "reads": 1,
+  "reason": "Miami have only two days' rest after Monday's 138-110 loss at Indiana, and Giannis Antetokounmpo and Klay Thompson are both questionable, though Cleveland lack Evan Mobley.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cavaliers at Heat: Miami hosts Cleveland with Mobley out",
+    "url": "https://hoopsnightly.com/games/2026-12-10-cle-at-mia"
+   },
+   {
+    "title": "Heat's Antetokounmpo and Thompson questionable for Cavaliers game",
+    "url": "https://www.newsminimalist.com/articles/heats-antetokounmpo-and-thompson-questionable-for-cavaliers-game-ef5d37a4"
+   },
+   {
+    "title": "Miami Heat Conference Standings - NBA",
+    "url": "https://www.foxsports.com/nba/miami-heat-team-standings"
+   },
+   {
+    "title": "Cavaliers Announce Good News Before Heat Game - Athlon",
+    "url": "https://athlonsports.com/nba/cleveland-cavaliers/evan-mobley-injury-status-cavaliers-heat-december-10-2026"
+   }
+  ],
+  "verdict": "caution"
  }
 }
