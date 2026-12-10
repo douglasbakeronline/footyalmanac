@@ -152,7 +152,10 @@ class FootballFallback(unittest.TestCase):
         try:
             self.events = [event("Always Ready", "Blooming", [("Bet365", 1.55)])]
             orig = self.fetch
-            self.fetch = lambda url: (self.calls.append(url), (SPORTS, None) if "/odds?" not in url
+            # 10 Dec 2026: a country key is a guess, read first from its free event list
+            self.fetch = lambda url: (self.calls.append(url),
+                                      (self.events if "soccer_bolivia_primera" in url else [], 300) if "/events?" in url
+                                      else (SPORTS, None) if "/odds?" not in url
                                       else (self.events if "soccer_bolivia_primera" in url else [], 300))[1]
             l = leg("Always Ready", "Blooming", code="bo.1", comp="División Profesional", country="Bolivia")
             r = self.run_([l])
@@ -160,6 +163,7 @@ class FootballFallback(unittest.TestCase):
             odds_calls = [u for u in self.calls if "/odds?" in u]
             self.assertEqual(len(odds_calls), 1); self.assertIn("soccer_bolivia_primera", odds_calls[0])
             self.assertEqual(r["oddsApiFootball"]["countryKeys"], ["bo.1 soccer_bolivia_primera"])
+            self.assertEqual(sum("/events?" in u for u in self.calls), 1)   # read free before the credit
             self.fetch = orig
         finally:
             self.tearDown_sports()

@@ -1177,8 +1177,11 @@ def _country_keys(l, active):
     return out
 
 
-def _odds_keys(l, active):
-    """The Odds API sport keys that could price leg l, from the free /sports list."""
+def _odds_keys(l, active, guess=True):
+    """The Odds API sport keys that could price leg l, from the free /sports
+    list. guess=False (10 Dec 2026) leaves out the fallbacks below (a core
+    league's country keys, every union key), which are guesses: the keys a
+    title or a mapping names for the leg's own competition."""
     out = []
     for sp in active:
         k, title = sp.get("key", ""), f"{sp.get('title', '')} {sp.get('description', '')}"
@@ -1198,6 +1201,7 @@ def _odds_keys(l, active):
             if k == ODDS_API_FOOTBALL.get(l.get("code")): out.append(k)
     # 1 Dec 2026 (night): a core league with no key of its own tries any
     # unmapped soccer key named for its country (_country_keys)
+    if not guess: return out
     if l["sport"] == "football" and not out: out = _country_keys(l, active)
     # 21 Oct 2026: five URC and Top 14 legs (81-91%) went unpriced because no
     # key's title named their competition. When none does, try every active
@@ -1273,15 +1277,44 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
     def keep(name, data):
         with open(os.path.join(cache_dir, f"oddsapi-{name}.json"), "w") as f: json.dump(data, f)
 
+    # 10 Dec 2026: the Champions Cup and Challenge Cup have no key, so every
+    # unpriced rugby leg fell back to every active union key, in December the
+    # Six Nations alone, and one credit a key every ODDS_API_TTL was spent on
+    # a slate that could not list the game (the 10 Dec 16:52 UTC build: 12 of
+    # the day's 15 credits used, the list's UK-books pass starved at its cap
+    # of 9). A key reached only by a guess is now first read from its event
+    # list, which costs no credit, and bought only when one of its events
+    # names both sides of one of its legs. An event list that cannot be read
+    # leaves the old behaviour (the credit is spent).
+    def _guess_listed(k, legs):
+        evs = cached(f"events-{k}", ttl)
+        if evs is None:
+            try:
+                evs, left_ = fetch(f"{ODDS_API}/{k}/events?apiKey={key}")
+            except Exception as e:
+                report.setdefault("errors", []).append(f"odds api {k} events: {type(e).__name__}"); return True
+            if not isinstance(evs, list): return True
+            keep(f"events-{k}", evs); rep["eventCalls"] = rep.get("eventCalls", 0) + 1
+            if left_ is not None: led["left"] = left_
+        for l in legs:
+            names = [x for x in (l.get("players") or [l.get("home"), l.get("away")]) if x]
+            for ev in evs:
+                h, a = ev.get("home_team", ""), ev.get("away_team", "")
+                if any(as_same(h, x) for x in names) and any(as_same(a, x) for x in names): return True
+        return False
+
     sports = cached("sports", 12 * 3600)
     if sports is None:
         try: sports, _ = fetch(f"{ODDS_API}?apiKey={key}"); keep("sports", sports)
         except Exception as e:
             report[rkey] = dict(rep, error=type(e).__name__); return
     active = [s for s in sports if s.get("active")]
-    need = {}
+    need, guessed = {}, {}
     for l in want:
-        for k in _odds_keys(l, active): need.setdefault(k, []).append(l)
+        own = set(_odds_keys(l, active, guess=False))
+        for k in _odds_keys(l, active):
+            need.setdefault(k, []).append(l)
+            if k not in own: guessed.setdefault(k, []).append(l)
     # Why a tennis tournament finds no key (19 Oct: Almaty, European Open, Japan Open): the
     # free /sports list is logged so --probe shows what the API carries and what matched nothing.
     rep["tennisKeys"] = sorted(f"{s.get('key')} | {s.get('title')}" for s in active if str(s.get("key", "")).startswith("tennis"))
@@ -1299,6 +1332,12 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
     # (multOnly, 24 Oct 2026) ride on the same keys and spend what is left.
     for k in sorted(need, key=lambda k: (-sum(1 for l in need[k] if l.get("list")), -sum(1 for l in need[k] if not l.get("multOnly")), -len(need[k]))):
         events = cached(k, ttl)
+        if events is None and len(guessed.get(k, ())) == len(need[k]) and not _guess_listed(k, need[k]):
+            # 10 Dec 2026: a guessed key whose free event list holds none of
+            # its legs is not bought (the slate would price nothing); its
+            # legs are not listed by The Odds API, so the UK slate counts as read
+            for l in need[k]: l["ukChecked"] = True
+            rep.setdefault("guessNotListed", []).append(k); continue
         if events is None:
             spent = led["days"].get(day, 0)
             left = led.get("left")
@@ -1972,6 +2011,9 @@ def price_source_line(name, r):
         return f"{name}: " + ", ".join(f"{sp} {v.get('matched', 0)}/{v['legs']}" for sp, v in sorted(r.items()))
     if isinstance(r, dict):
         bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "skipped", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
+        # 10 Dec 2026: guessed Odds API keys left unbought on their free event list
+        if r.get("eventCalls"): bits.append(f"eventCalls {r['eventCalls']}")
+        if r.get("guessNotListed"): bits.append(f"notBought {'/'.join(r['guessNotListed'])}")
         return (f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
                 + (f", paused until {r['paused']}" if r.get("paused") else ""))
     return f"{name}: {r}" if r else None
