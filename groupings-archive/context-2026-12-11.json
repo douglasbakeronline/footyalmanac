@@ -30,33 +30,36 @@
   "verdict": "clear"
  },
  "Al Qadsiah v Al Fateh|Al Qadsiah": {
-  "at": "2026-12-10T06:19:42Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Al Qadsiah are without Baah, N\u00e1ndez, Thakri and Al-Ahmad, but defender Diabat\u00e9 is fit again and striker Retegui has returned from injury.",
-  "numbers": "Al Qadsiah are 3rd on 31 points from 14, with 34 goals for and 13 against. Their last five league games read L W W L W, and they then beat Al-Shamal 3-2 in Asia on 7 December. Al Fateh are 16th on 9 points from 14 (2W 3D 9L), with 12 for and 28 against, and lost 3-1 at Al Fayha last time out.",
+  "at": "2026-12-10T20:46:48Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "Retegui missed the defeat at Al Nassr after a thigh injury and returned with two goals against Al Shamal on Monday; no injury list was found for either side.",
+  "numbers": "Al Qadsiah are third with 31 points from 14 games, 34 scored and 13 conceded, and have won five of their last six in all competitions. Al Fateh are 16th with 9 points, 12 scored and 28 conceded, and have lost four of their last five.",
   "reads": 1,
-  "reason": "Third-placed Al Qadsiah host 16th-placed Al Fateh, who have won twice all season. Rodgers' side have won most games without Baah and N\u00e1ndez, and Diabat\u00e9 is back.",
+  "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Saudi Pro League Table 2026/2027 - Goal",
-    "url": "https://www.goal.com/en-sa/competition/saudi-pro-league/table/ea0h6cf3bhl698hkxhpulh2zz"
+    "title": "Al Qadsiah vs. Al Fateh (Dec 11, 2026) Live Score",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401900857/al-fateh-al-qadsiah"
    },
    {
-    "title": "Sports Mole Saudi Pro League Table",
-    "url": "https://www.sportsmole.co.uk/football/saudi-pro-league/table.html"
+    "title": "Al Qadsiah vs Al Fateh: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+    "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-fateh-fc/blta3299abd034363fd"
    },
    {
-    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash - YSScores",
-    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
+    "title": "Pronostic Al Qadsiah Al Fateh, compo probable 11/12",
+    "url": "https://mediapronos.com/pronostic-al-qadsiah-al-fateh-compo-probable-11-12/"
    },
    {
-    "title": "Al-Nassr and Al-Qadsiah face nine absentees",
-    "url": "https://www.newsminimalist.com/articles/al-nassr-and-al-qadsiah-face-nine-absentees-in-saudi-pro-league-clash-11b55b08"
+    "title": "Al Qadsiah vs Al Fateh Preview & Prediction",
+    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-fateh-preview-prediction-247729"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  }
 }

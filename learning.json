@@ -441,7 +441,7 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 462,
+     "n": 463,
      "pWorse": 0.843,
      "pass": false
     },
@@ -451,10 +451,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 566,
+    "picks": 567,
     "top": {
      "gain": -0.0004,
-     "n": 268,
+     "n": 269,
      "pWorse": 0.608,
      "pass": false
     },
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-10T16:58:00Z",
+ "generated": "2026-12-10T20:55:21Z",
  "rule": 1,
  "tags": [
   {
@@ -581,18 +581,18 @@
    "z": 0.28
   },
   {
-   "landed": 0.6886,
-   "n": 2730,
+   "landed": 0.6884,
+   "n": 2731,
    "quoted": 0.7119,
    "recent": {
-    "landed": 0.6795,
-    "n": 1270,
+    "landed": 0.679,
+    "n": 1271,
     "quoted": 0.7207,
-    "z": -3.31
+    "z": -3.35
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.71
+   "z": -2.74
   },
   {
    "landed": 0.7052,
@@ -1515,18 +1515,18 @@
    "z": 0.22
   },
   {
-   "landed": 0.6753,
-   "n": 425,
+   "landed": 0.6737,
+   "n": 426,
    "quoted": 0.6733,
    "recent": {
-    "landed": 0.8261,
-    "n": 23,
-    "quoted": 0.6828,
-    "z": 1.51
+    "landed": 0.7917,
+    "n": 24,
+    "quoted": 0.6815,
+    "z": 1.18
    },
    "state": "on quote",
    "tag": "tennis-atp: every pick at 55%+",
-   "z": 0.09
+   "z": 0.02
   },
   {
    "landed": 0.5764,
@@ -1543,18 +1543,18 @@
    "z": -0.62
   },
   {
-   "landed": 0.697,
-   "n": 132,
-   "quoted": 0.6951,
+   "landed": 0.6917,
+   "n": 133,
+   "quoted": 0.6948,
    "recent": {
-    "landed": 0.6667,
-    "n": 3,
-    "quoted": 0.6894,
-    "z": -0.09
+    "landed": 0.5,
+    "n": 4,
+    "quoted": 0.6801,
+    "z": -0.77
    },
    "state": "on quote",
    "tag": "tennis-atp: 65-75%",
-   "z": 0.05
+   "z": -0.08
   },
   {
    "landed": 0.8571,
@@ -1599,18 +1599,18 @@
    "z": -0.42
   },
   {
-   "landed": 0.7152,
-   "n": 165,
-   "quoted": 0.703,
+   "landed": 0.7108,
+   "n": 166,
+   "quoted": 0.7027,
    "recent": {
-    "landed": 0.8333,
-    "n": 12,
-    "quoted": 0.6853,
-    "z": 1.11
+    "landed": 0.7692,
+    "n": 13,
+    "quoted": 0.6828,
+    "z": 0.67
    },
    "state": "on quote",
    "tag": "tennis-atp: in the reserve",
-   "z": 0.34
+   "z": 0.23
   },
   {
    "landed": 0.6701,
