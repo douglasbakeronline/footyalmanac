@@ -1,6 +1,6 @@
 {
  "football|afc bournemouth|viktoria plzen": {
-  "at": "2026-12-10T06:46:32Z",
+  "at": "2026-12-10T12:47:25Z",
   "away": "Viktoria Plzen",
   "by": "desk",
   "call": "doubt",
@@ -8,34 +8,30 @@
    "rotation"
   ],
   "home": "AFC Bournemouth",
-  "news": "Rose said he will have to rotate with three games in a week; Diakité is suspended and Araujo, Tóth and Sánchez are injured, with no new injuries after Hull.",
-  "numbers": "Bournemouth top the Europa League table with five wins from five, 13 scored and 3 conceded; four wins, a draw and a home defeat to Hull in their last six. Plzeň are 19th on 6 points, 7 scored and 7 conceded, and won their last two in Europe.",
+  "news": "No new Bournemouth injuries reported: Diakité suspended, Araujo, Tóth and Sánchez out; Plzen are without Jemelka; line-ups not yet published.",
+  "numbers": "Bournemouth top the Europa League table with five wins from five, 13 scored and 3 conceded. Plzen are 19th with six points from two wins and three defeats.",
   "pick": "AFC Bournemouth",
-  "reads": 1,
+  "reads": 2,
   "reason": "Marco Rose says he will have to rotate with Arsenal away on Sunday; Evanilson is expected to be kept back and Diakité is suspended.",
   "sources": [
    {
-    "title": "Rose on team news, 'still young' season and Foley relationship",
-    "url": "https://sports.yahoo.com/general/articles/rose-team-news-still-young-143058810.html"
+    "title": "Bournemouth vs Plzen team news and predicted line-ups",
+    "url": "https://starting11.com/fixtures/bournemouth-vs-plzen"
    },
    {
-    "title": "Bournemouth vs Viktoria Plzen Lineups and Team News: Diakité Out, Rayan to Start",
-    "url": "https://thefalse9.com/2026/12/bournemouth-vs-viktoria-plzen-lineups-team-news-diakite-rayan-10-december.html"
+    "title": "Bournemouth v Viktoria Plzen preview",
+    "url": "https://club.betcity.nl/voorbeschouwingen/bournemouth-viktoria-plzen"
    },
    {
-    "title": "Europa League 2026-2027 table",
-    "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
-   },
-   {
-    "title": "Bournemouth vs Viktoria Plzen predictions",
-    "url": "https://www.livescore.com/en/news/football/europa-league/predictions/bournemouth-vs-viktoria-plzen-predictions-10-12-2026/"
+    "title": "UEFA Europa League: Bournemouth v Viktoria Plzen squads",
+    "url": "https://www.uefa.com/uefaeuropaleague/match/2050158--bournemouth-vs-viktoria-plzen/lineups/"
    }
   ],
   "sport": "football",
   "start": "2026-12-10T20:00:00Z"
  },
  "football|bayer leverkusen|besiktas": {
-  "at": "2026-12-10T06:46:32Z",
+  "at": "2026-12-10T12:47:25Z",
   "away": "Besiktas",
   "by": "desk",
   "call": "doubt",
@@ -43,27 +39,19 @@
    "standing"
   ],
   "home": "Bayer Leverkusen",
-  "news": "Andrich and Terrier are out for Leverkusen and Medina is available in Europe; Besiktas miss top scorer Vlahović, Agbadou and Murillo.",
-  "numbers": "Leverkusen are fourth on 12 points from five, 10 scored and 1 conceded, with five wins in their last six. Besiktas are seventh on 10 points, 13 scored and 9 conceded, unbeaten in five.",
+  "news": "Leverkusen are now also without Eichhorn through illness and Lucas Vázquez through injury, with Andrich and Terrier still out; line-ups not yet published.",
+  "numbers": "Earlier read: Leverkusen fourth and Besiktas seventh in the Europa League table, two points apart. Leverkusen play Werder Bremen away three days later.",
   "pick": "Bayer Leverkusen",
-  "reads": 1,
+  "reads": 2,
   "reason": "Leverkusen sit fourth and Besiktas seventh, two points apart in the Europa League table, though Besiktas are without Vlahović, Agbadou and Murillo.",
   "sources": [
    {
-    "title": "Aufstellung Leverkusen gegen Beşiktaş: Wer ersetzt Andrich",
-    "url": "https://www.fussballnationalmannschaft.net/aufstellung-leverkusen-besiktas-europa-league-123352070.html"
+    "title": "Bayer Leverkusen vs Besiktas team news and predicted line-ups",
+    "url": "https://starting11.com/fixtures/bayer-leverkusen-vs-besiktas"
    },
    {
-    "title": "Bayer Leverkusen vs Beşiktaş Preview",
-    "url": "https://roundtable.io/sports/soccer/bundesliga/bayer-leverkusen/news/bayer-leverkusen-vs-besiktas-preview-europes-best-defence-faces-one-of-the-europa-leagues-most-dangerous-attacks"
-   },
-   {
-    "title": "Bayer Leverkusen vs. Besiktas Europa League preview: Team news and predicted lineups",
-    "url": "https://sports.yahoo.com/soccer/articles/bayer-leverkusen-vs-besiktas-europa-181500198.html"
-   },
-   {
-    "title": "Europa League 2026-2027 table",
-    "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
+    "title": "UEFA Europa League: Leverkusen v Besiktas squads",
+    "url": "https://www.uefa.com/uefaeuropaleague/match/2050147--leverkusen-vs-besiktas/lineups/"
    }
   ],
   "sport": "football",

@@ -1,0 +1,151 @@
+{
+ "nba|los angeles lakers|utah jazz": {
+  "at": "2026-12-10T12:47:25Z",
+  "away": "Utah Jazz",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Los Angeles Lakers",
+  "news": "Doncic is out after missing practice on Tuesday and Wednesday; Reaves is cleared to play and Thiero is questionable through illness.",
+  "numbers": "The Lakers are 18-5, third in the West, 8-2 at home and lead the season series 2-1. Utah are 6-18, 13th in the West and 3-8 away.",
+  "pick": "Los Angeles Lakers",
+  "reads": 1,
+  "reason": "Luka Doncic is ruled out with a right calf contusion suffered on Sunday, and the Lakers have not yet played without him since.",
+  "sources": [
+   {
+    "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+    "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
+   },
+   {
+    "title": "Los Angeles Lakers Release Injury Report vs. Utah Jazz (Dec. 10)",
+    "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-jazz-december-10/"
+   },
+   {
+    "title": "Utah Jazz at Los Angeles Lakers, 10 December 2026",
+    "url": "https://www.sportbusy.com/games/nba/14746286-utah-jazz-at-los-angeles-lakers-2026-12-10/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-11T03:00:00Z"
+ },
+ "nba|sacramento kings|minnesota timberwolves": {
+  "at": "2026-12-10T12:47:25Z",
+  "away": "Minnesota Timberwolves",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "home": "Sacramento Kings",
+  "news": "Edwards, Ball, DiVincenzo and Clark are out for Minnesota, who are 15-5 without Edwards and 4-1 without both; LaVine and Simmons are out for Sacramento.",
+  "numbers": "Minnesota are 18-6, fourth in the West, on a four-game winning run and 8-2 away. Sacramento are 2-20, bottom of the West, with six straight defeats and 1-12 at home.",
+  "pick": "Minnesota Timberwolves",
+  "reads": 1,
+  "reason": "Sacramento sacked Doug Christie and are one game into Mike Woodson's interim spell; Minnesota have won four straight without Edwards and Ball.",
+  "sources": [
+   {
+    "title": "Timberwolves visit Kings on a four-game win streak, minus Edwards and Ball",
+    "url": "https://hoopsnightly.com/games/2026-12-10-min-at-sac"
+   },
+   {
+    "title": "Timberwolves look to stay hot against reeling Kings",
+    "url": "https://www.cbssports.com/nba/news/timberwolves-look-to-stay-hot-against-reeling-kings/"
+   },
+   {
+    "title": "Rudy Gobert reveals secret to Minnesota's success without Anthony Edwards",
+    "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-rudy-gobert-secret-minnesotas-success-without-anthony-edwards"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-11T03:00:00Z"
+ },
+ "ncaab|mcneese cowboys|southern miss golden eagles": {
+  "at": "2026-12-10T12:47:25Z",
+  "away": "Southern Miss Golden Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "McNeese Cowboys",
+  "news": "Nothing significant.",
+  "numbers": "McNeese are 6-2 and 4-0 at home, scoring 84.0 a game and allowing 73.3. Southern Miss are 5-6, 1-3 away from home, and allow 80.6 a game.",
+  "pick": "McNeese Cowboys",
+  "reads": 1,
+  "reason": "McNeese have won four straight and 34 in a row at home; Southern Miss have lost three straight and no absences are reported.",
+  "sources": [
+   {
+    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night",
+    "url": "https://mcneesesports.com/news/2026/12/9/mens-basketball-mbb-preview-mcneese-hosts-southern-miss-on-thursday-night.aspx"
+   },
+   {
+    "title": "Southern Miss visits Johnson and McNeese",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/southern-miss-visits-johnson-mcneese-092341388.html"
+   },
+   {
+    "title": "McNeese Hosts Southern Miss, Eyes 34th Straight Home Win",
+    "url": "https://bvmsports.com/2026/12/09/mcneese-hosts-southern-miss-eyes-34th-straight-home-win/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T00:30:00Z"
+ },
+ "ncaab|rice owls|nicholls colonels": {
+  "at": "2026-12-10T12:47:25Z",
+  "away": "Nicholls Colonels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Rice Owls",
+  "news": "Nothing significant.",
+  "numbers": "Rice are 7-3, scoring 83.5 points a game and allowing 78.1. Nicholls are 2-8, have lost six in a row and average 57 points away from home.",
+  "pick": "Rice Owls",
+  "reads": 1,
+  "reason": "Rice have won six of their last seven and four straight at home; Nicholls arrive on six straight defeats with no injuries reported.",
+  "sources": [
+   {
+    "title": "Men's Basketball Continues Homestand against Nicholls State",
+    "url": "https://riceowls.com/news/2026/12/9/mens-basketball-mens-basketball-continues-homestand-against-nicholls-state"
+   },
+   {
+    "title": "Rice vs. Nicholls State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/rice-vs-nicholls-state-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Balanced Scoring Leads Rice Comeback over Sam Houston",
+    "url": "https://riceowls.com/news/2026/12/4/mens-basketball-balanced-scoring-leads-rice-comeback-over-sam-houston"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T01:00:00Z"
+ },
+ "ncaab|virginia tech hokies|maryland eastern shore hawks": {
+  "at": "2026-12-10T12:47:25Z",
+  "away": "Maryland Eastern Shore Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Virginia Tech Hokies",
+  "news": "Nothing significant: no Virginia Tech injuries are listed.",
+  "numbers": "Virginia Tech are 7-3 after six straight wins and then defeats by Ole Miss and West Virginia. Maryland Eastern Shore are 2-10 and lost 72-41 at home last time out.",
+  "pick": "Virginia Tech Hokies",
+  "reads": 1,
+  "reason": "Virginia Tech have lost three of four but are 7-3 with no injuries listed; Maryland Eastern Shore are 2-10 on five straight defeats.",
+  "sources": [
+   {
+    "title": "Virginia Tech out to end recent funk, faces UMES",
+    "url": "https://www.921theticket.com/2026/12/09/virginia-tech-out-to-end-recent-funk-faces-umes/"
+   },
+   {
+    "title": "How to Watch Virginia Tech MBB vs. Maryland Eastern Shore",
+    "url": "https://www.si.com/college/virginiatech/basketball/how-to-watch-virginia-tech-mbb-vs-maryland-eastern-shore-tv-radio-announcers-and-more-01m9d5e79at6"
+   },
+   {
+    "title": "Virginia Tech Hokies injuries",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/virginia-tech-hokies/injuries"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T00:00:00Z"
+ }
+}
