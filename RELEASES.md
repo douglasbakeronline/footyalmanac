@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-card-tennis-read: Card tennis legs read, no rule change (tag pending)
+
+**What changed:** a dated note only, `claude/card-tennis-legs-read-2026-12-10.md`.
+
+**Evidence:** Card tennis at the 75% floor 11 of 17 v 13.5 (z -1.51; 23 of 43 v 30.7 over all floors). The ledger's tennis picks at 75%+ since 29 Oct landed 95 of 111 v 92.3 quoted, on quote by tour and band, so the gap is small-sample selection. No tennis price history to meet the 250-game gate.
+
+**Files:** `claude/card-tennis-legs-read-2026-12-10.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_SPORT_MIN`, any model number. The tripwire (50 legs at the floor, z -2) stands.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-10-odds-guess-events: no credit spent on a rugby or country key that cannot list the game (tag pending)
 
 **For a reader:** nothing changes on the page directly. The Odds API's daily credits stop going on slates that cannot hold the game, so more of them reach Daily List picks' William Hill chips and late tennis Card legs.
