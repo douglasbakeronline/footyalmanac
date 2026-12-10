@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-context-only-legs: list picks with no tested rate get their context read (tag pending)
+
+**For a reader:** a Daily List or reserve pick with no tested rate yet (European ties, cups) now carries the context check's call like every other pick: the chip and note on its row, and a doubt or an avoid sends it to the foot of its day and off the site's slips. Tonight's Bournemouth v Viktoria Plzen and Leverkusen v Besiktas (both reserve, both read by the desk as doubts at 06:46 UTC) had shown no read.
+
+**Why:** the 10 Dec builds said "0 from the desk" after the desk pushed its 06:46 file. `groupings.legs()` drops a row whose band has no `accuracy` (`leg_p` None), and the context check reads only `legs()`. 1 Nov to 10 Dec: 10 of 282 football list and reserve picks at 70%+, three of them Daily List picks (Villarreal v Sabah 92%), never read. `claude/context-only-legs-2026-12-10.md`.
+
+**What changed:** `groupings.legs(dates, extra=)` collects those picks as context-only legs (`context_only`: `cxOnly`, no `p`, football with the board's average price); `main` adds them to the check's candidates and `context_page` only. They never join the pool, a card, a slip or a group. Tests in `tests/test_context_only_legs.py`.
+
+**Not changed:** any Card constant (`CARD_RULE` 14), the pool, any model number.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-hamkam-spelling: Ham-Kam priced in the one-fixture fallback (tag pending)
 
 **For a reader:** Viking FK v Hamarkameratene (Eliteserien, 13 Dec) gets a bookmaker price on its row once API-Football lists odds for it.

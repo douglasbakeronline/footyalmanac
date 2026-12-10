@@ -349,7 +349,19 @@ def tennis_starts(days=21):
             out[k] = min(v)
     return out
 
-def legs(dates):
+def context_only(base, **kw):
+    """10 Dec 2026: a list or reserve pick legs() leaves out because its band
+    has no tested rate yet (a European tie, a cup: `accuracy` empty or under
+    MIN_N), kept for the context check alone. It never joins the pool, so no
+    card, slip or group can take it; the check and the desk read it as they
+    read any other list or reserve pick, and its verdict reaches the page's
+    `contexts` (Bournemouth v Viktoria Plzen, Europa League, 79% on the
+    reserve: read by the desk on 10 Dec and never applied)."""
+    return dict(base, cxOnly=True, multOnly=True, p=None, **kw)
+
+def legs(dates, extra=None):
+    """Every pick the pool takes. `extra`, a list, collects the list and
+    reserve picks left out only for want of a tested rate (context_only)."""
     out = []
     data = json.load(open(os.path.join(HERE, "data.json"))) if os.path.exists(os.path.join(HERE, "data.json")) else {}
     for day in data.get("days") or []:
@@ -362,11 +374,20 @@ def legs(dates):
             side = max(p, key=p.get)
             if side == "d": continue
             pl = leg_p(p[side], g.get("accuracy"), ADMIT_MIN)
+            h, a = g["home"]["name"], g["away"]["name"]
+            if pl is None and extra is not None and (g.get("list") or g.get("reserve")) and p[side] >= MULT_MODEL_MIN:
+                # the board's own average price for the pick, so cx_wanted can ask the API for a priced pick
+                avg = ((g.get("market") or {}).get("avg") or [None, None, None])
+                odds = avg[0 if side == "h" else 2] if len(avg) == 3 else None
+                extra.append(context_only({"sport": "football", "event": f"{h} v {a}", "home": h, "away": a, "side": side,
+                                           "pick": h if side == "h" else a, "code": g.get("league"), "comp": g.get("leagueName"),
+                                           "when": g.get("kickoff"), "date": day["date"], "pModel": round(p[side], 4),
+                                           "list": bool(g.get("list")), "reserve": bool(g.get("reserve"))},
+                                          **({"odds": odds} if odds else {})))
             # 24 Oct 2026: mid-priced picks join the pool for the Multipliers
             # only (multOnly); they are priced from the bulk day prices and
             # never cost a per-fixture call (price_football, price_espn_soccer).
             if pl is None or p[side] < MULT_MODEL_MIN: continue
-            h, a = g["home"]["name"], g["away"]["name"]
             out.append({"sport": "football", "event": f"{h} v {a}", "home": h, "away": a, "side": side,
                         "pick": h if side == "h" else a, "code": g.get("league"), "comp": g.get("leagueName"), "country": g.get("country"),
                         "when": g.get("kickoff"), "date": day["date"], "pModel": round(p[side], 4), "p": round(pl, 4),
@@ -395,6 +416,10 @@ def legs(dates):
         d = m.get("date")
         if d not in dates or "qualif" in (m.get("round") or "").lower(): continue
         pl = leg_p(m.get("confidence") or 0, m.get("accuracy"), ADMIT_MIN)
+        if pl is None and extra is not None and (m.get("list") or m.get("reserve")) and (m.get("confidence") or 0) >= MULT_MODEL_MIN:
+            extra.append(context_only({"sport": "tennis", "event": f"{m['playerA']} v {m['playerB']}", "pick": m["pick"],
+                                       "players": [m.get("playerA"), m.get("playerB")], "when": when, "date": d,
+                                       "pModel": round(m["confidence"], 4), "list": bool(m.get("list")), "reserve": bool(m.get("reserve"))}))
         if pl is None or (m.get("confidence") or 0) < MULT_MODEL_MIN: continue
         out.append({"sport": "tennis", "event": f"{m['playerA']} v {m['playerB']}", "pick": m["pick"], "tour": m.get("tour"), "tournament": m.get("tournament"),
                     "players": [m.get("playerA"), m.get("playerB")],
@@ -413,6 +438,11 @@ def legs(dates):
             t = parse(g.get("when"))
             if not t or t.date().isoformat() not in dates: continue
             pl = leg_p(g.get("confidence") or 0, g.get("accuracy"), ADMIT_MIN)
+            if pl is None and extra is not None and (g.get("list") or g.get("reserve")) and (g.get("confidence") or 0) >= MULT_MODEL_MIN:
+                extra.append(context_only({"sport": key, "event": f"{g['home']} v {g['away']}", "home": g["home"], "away": g["away"],
+                                           "pick": g["pick"], "when": g.get("when"), "date": t.date().isoformat(), "id": g.get("id"),
+                                           "pModel": round(model_p(g), 4), **rated_bits(g),
+                                           "list": bool(g.get("list")), "reserve": bool(g.get("reserve"))}))
             if pl is None or (g.get("confidence") or 0) < MULT_MODEL_MIN: continue
             out.append({"sport": key, "event": f"{g['home']} v {g['away']}", "home": g["home"], "away": g["away"],
                         "pick": g["pick"], "comp": g.get("label") or sp.get("name"), "when": g.get("when"), "date": t.date().isoformat(),
@@ -4846,7 +4876,8 @@ def main():
     # Days are the board's own dates (UK days on the football board).
     today = now.astimezone(ZoneInfo("Europe/London")).date()
     dates = [(today + timedelta(days=i)).isoformat() for i in range(DAYS_AHEAD + 1)]
-    L = legs(set(dates))
+    XL = []      # 10 Dec 2026: list and reserve picks with no tested rate, for the context check alone (context_only)
+    L = legs(set(dates), extra=XL)
     report = price(L, set(dates))
     if probe:
         print(json.dumps(report, indent=1)); return
@@ -4859,10 +4890,10 @@ def main():
     try:
         import context_review as CX
         cands = []
-        for l in L:
+        for l in L + XL:
             s_ = uk_slot(l)
             if not s_ or s_[0] not in cdates: continue
-            card = card_fault(l) is None
+            card = not l.get("cxOnly") and card_fault(l) is None
             # 12 Nov 2026 (Douglas): Daily List picks at 75%+ are read too,
             # within the daily cap, after the Card's (context_review.priority)
             # 6 Dec 2026: and every list or reserve pick a bookmaker prices (cx_wanted)
@@ -4943,7 +4974,7 @@ def main():
            "prices": {**past_prices(set(), now), **board_prices(L)},
            # 12 Nov 2026: the context check's verdict on every read pick, keyed like
            # listBooks, for the Daily List, Starred and the slip checker (display only)
-           "contexts": context_page(L),
+           "contexts": context_page(L + XL),
            # 14 Nov 2026: when the context check is paused for the API's usage
            # limit, the time it resumes, so the page says no pick is being read
            "contextPaused": (report.get("context") or {}).get("paused")}
