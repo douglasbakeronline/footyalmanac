@@ -125,6 +125,41 @@
   "sport": "nba",
   "start": "2026-12-11T03:00:00Z"
  },
+ "ncaab|austin peay governors|air force falcons": {
+  "at": "2026-12-10T12:52:13Z",
+  "away": "Air Force Falcons",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Austin Peay Governors",
+  "news": "Nothing significant: no absences are reported for either side.",
+  "numbers": "Austin Peay are 3-6 and 3-2 at home, scoring 75.8 a game and allowing 75.1. Air Force are 6-4 but 0-3 in true road games, scoring 84.5 a game.",
+  "pick": "Austin Peay Governors",
+  "reads": 1,
+  "reason": "Austin Peay have the worse record, three wins from nine against Air Force's six from ten, and lost by 18 at home to Kennesaw State last time.",
+  "sources": [
+   {
+    "title": "Austin Peay Men's Basketball welcomes Air Force to F&M Bank Arena Thursday Night",
+    "url": "https://www.clarksvilleonline.com/2026/12/09/austin-peay-mens-basketball-welcomes-air-force-to-fm-bank-arena-thursday-night/"
+   },
+   {
+    "title": "APSU Men's Basketball Drops Home Contest Against Kennesaw State 84-66",
+    "url": "https://www.clarksvilleonline.com/2026/12/05/apsu-mens-basketball-drops-home-contest-against-kennesaw-state-84-66/"
+   },
+   {
+    "title": "Air Force visits Austin Peay following Collins' 32-point game",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/air-force-visits-austin-peay-092424932.html"
+   },
+   {
+    "title": "Austin Peay vs. Air Force: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/austin-peay-vs-air-force-free-live-stream-tv-channel-how-to-watch/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T01:00:00Z"
+ },
  "ncaab|california golden bears|se louisiana lions": {
   "at": "2026-12-10T12:51:22Z",
   "away": "SE Louisiana Lions",
