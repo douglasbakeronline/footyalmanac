@@ -100,8 +100,8 @@ and its windows are unchanged.
   tripwires, `collegeTiers`, the trust map, the team record, the Bookies
   row of the nightly review. Each is still "what the site published against
   what happened"; none is the model alone any more for college basketball.
-  The college tier and Away chips' tooltips still say the model's number is
-  unchanged, which is no longer true of a re-rated row.
+  The college tier chip and its key no longer say the model's number is
+  unchanged (10 Dec 2026: "the tier changes no number on the row").
 
 ## Not built, and why
 
@@ -124,7 +124,9 @@ and its windows are unchanged.
 - **No page panel** for the tags scoreboard. `learning.json` is published
   beside the site and the build log prints the read.
 - **Tested-rate chips** on a re-rated row still quote the model's backtest
-  at that confidence level.
+  at that confidence level; since 10 Dec 2026 the chip's tooltip and the open
+  row say so (`ratedRateNote` in `index.html`). A record of the rated
+  numbers themselves needs graded re-rated picks first.
 
 ## What to watch
 

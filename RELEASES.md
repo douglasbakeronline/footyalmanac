@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-rated-row-chips: re-rated rows say whose number the tested rate is (tag pending)
+
+**For a reader:** on a college basketball row the learning loop rates from the bookmakers' line, the "NN% landed" chip's tooltip and the open row now say that the record quoted is the model's own calls at that level, not the line's. The college tier chip and its key no longer say "the model's number is unchanged", which stopped being true of a re-rated row on 9 Dec.
+
+**Why:** honest confidence. Michigan at Rutgers (10 Dec) showed 70% from the line with "63% landed", the model's backtest for 65-70% calls, while the model alone made it 54%. `claude/learning-loop-2026-12-09.md` listed both as stale.
+
+**What changed:** `index.html` only: `ratedRateNote(g)` (bookmakers, blend and live-correction wordings), `accChip(a, g)` and `accLine(a, g)` take the row on the sport rows (football's call is unchanged), the tier chip's and tier key's last sentence.
+
+**Tests:** full suite green, `nametest.py` clear. Rendered the college basketball tab at 1280 and 400 wide on the committed `sports-data.js` (3 re-rated rows): no page errors, tooltips and the open row read as above.
+
+**Not changed:** any number, rule, tier, band or record; the Card (`CARD_RULE` 14); `sports.py`, `learn.py`.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-09-learning-loop: the site learns from its own record (tag pending)
 
 **For a reader:** a college basketball game with a bookmaker's money line is now rated at the bookmakers' fair chance, not the model's number, and its place on the Daily List, the reserve and its tier follow that rating. The row shows "Model NN" (what the model alone made the pick) when the two differ by 5 points or more or the pick turned round, and the open row says where the rating came from. Every other sport is unchanged today and switches the same way by itself when its own results earn it.
