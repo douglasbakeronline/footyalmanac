@@ -146,28 +146,23 @@
   "verdict": "caution"
  },
  "Fordham Rams v Bryant Bulldogs|Fordham Rams": {
-  "at": "2026-12-10T12:51:22Z",
-  "by": "desk",
+  "at": "2026-12-10T16:09:33Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "No Fordham absences are reported; Bryant's second scorer Duane Thompson did not play at Kentucky on Tuesday.",
-  "numbers": "Fordham are 10-2 and have won their last five, the latest 89-88 over FDU on Monday. Bryant are 5-7 and lost 75-42 at Kentucky two days ago.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant for Fordham; Bryant's second-leading scorer Duane Thompson did not play at Kentucky on Tuesday.",
+  "numbers": "Fordham 10-2 overall and 7-0 at home, averaging about 78.7 points per game; they have won their last five. Bryant are 5-7 and 1-5 away, averaging about 66.1 points. League table positions were not found in the sources.",
+  "reads": 2,
   "reason": "Fordham are 10-2 and have won five straight; Bryant are 5-7, lost by 33 at Kentucky on Tuesday and may lack Duane Thompson.",
   "rule": 2,
   "sources": [
    {
-    "title": "Men's Basketball Visits Fordham Thursday Night",
+    "title": "Bryant vs. Fordham (Dec 10, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911206/bryant-fordham"
+   },
+   {
+    "title": "MEN'S BASKETBALL VISITS FORDHAM THURSDAY NIGHT - Bryant University",
     "url": "https://bryantbulldogs.com/news/2026/12/9/mens-basketball-mens-basketball-visits-fordham-thursday-night.aspx"
-   },
-   {
-    "title": "Rams survive in track-meet against FDU; host Bryant",
-    "url": "https://fordhamhoopsfan.substack.com/p/rams-survive-in-track-meet-against"
-   },
-   {
-    "title": "Bryant Bulldogs at Fordham Rams, 10 December 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14464224-bryant-bulldogs-at-fordham-rams-2026-12-10/"
    }
   ],
   "verdict": "clear"
@@ -315,34 +310,33 @@
   "verdict": "caution"
  },
  "Orlando Magic v Chicago Bulls|Orlando Magic": {
-  "at": "2026-12-10T12:51:22Z",
-  "by": "desk",
+  "at": "2026-12-10T16:09:33Z",
   "call": "doubt",
   "flags": [
    "other"
   ],
-  "model": "desk",
-  "news": "Banchero is still out, as he has been since October, with Isaac, Nelson and Penda; Chicago have Powell back, Giddey probable and Wilson out.",
-  "numbers": "Orlando are 11-10, sixth in the East, on a four-game winning run but 1-6 at home. Chicago are 8-14, eleventh in the East, 4-6 away and have lost their last two.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Banchero (ankle) has not played in 19 games and is out with Isaac, Nelson and Penda, while Giddey is probable and Caleb Wilson is out for Chicago.",
+  "numbers": "Orlando are 11-10, sixth in the East, with four straight road wins and a 1-6 home record; Chicago are 8-14, 11th in the East, 4-6 away and have lost two in a row. Chicago average 114.6 points and allow 121.1 per game, per a preview, and Orlando's full goals-for and goals-against figures were not found.",
+  "reads": 2,
   "reason": "Orlando have won only one of seven home games this season, though they have won four straight away without Banchero.",
   "rule": 2,
   "sources": [
    {
-    "title": "Magic Seek Second Home Win Against Bulls as Norman Powell Returns to Lineup",
-    "url": "https://news-usa.today/magic-seek-second-home-win-against-bulls-as-norman-powell-returns-to-lineup"
+    "title": "Bulls vs. Magic Injury Report: 5 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/orlando-magic/chicago-bulls-vs-orlando-magic-injury-report-december-10-2026"
    },
    {
-    "title": "Bulls vs. Magic (Dec 10, 2026)",
+    "title": "Bulls vs. Magic (Dec 10, 2026) Live Score - ESPN",
     "url": "https://www.espn.com/nba/game/_/gameId/401937108/bulls-magic"
    },
    {
-    "title": "Chicago Bulls Injury Report vs. Orlando Magic (Dec. 10)",
-    "url": "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-magic-december-10/"
+    "title": "Bulls at Magic preview: Chicago, missing Powell and Wilson, visits a hot Orlando",
+    "url": "https://hoopsnightly.com/games/2026-12-10-chi-at-orl"
    },
    {
-    "title": "Paolo Banchero Gives Positive Update About Progress Returning From Ankle Injury",
-    "url": "https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg"
+    "title": "Magic Host Bulls at Kia Center Aiming to Fix Home Struggles After Road Success",
+    "url": "https://www.world-today-news.com/magic-host-bulls-at-kia-center-aiming-to-fix-home-struggles-after-road-success/"
    }
   ],
   "verdict": "caution"
