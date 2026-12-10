@@ -1,35 +1,70 @@
 {
+ "football|al qadsiah|al fateh": {
+  "at": "2026-12-10T20:46:48Z",
+  "away": "Al Fateh",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Al Qadsiah",
+  "news": "Retegui missed the defeat at Al Nassr after a thigh injury and returned with two goals against Al Shamal on Monday; no injury list was found for either side.",
+  "numbers": "Al Qadsiah are third with 31 points from 14 games, 34 scored and 13 conceded, and have won five of their last six in all competitions. Al Fateh are 16th with 9 points, 12 scored and 28 conceded, and have lost four of their last five.",
+  "pick": "Al Qadsiah",
+  "reads": 1,
+  "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
+  "sources": [
+   {
+    "title": "Al Qadsiah vs. Al Fateh (Dec 11, 2026) Live Score",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401900857/al-fateh-al-qadsiah"
+   },
+   {
+    "title": "Al Qadsiah vs Al Fateh: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+    "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-fateh-fc/blta3299abd034363fd"
+   },
+   {
+    "title": "Pronostic Al Qadsiah Al Fateh, compo probable 11/12",
+    "url": "https://mediapronos.com/pronostic-al-qadsiah-al-fateh-compo-probable-11-12/"
+   },
+   {
+    "title": "Al Qadsiah vs Al Fateh Preview & Prediction",
+    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-fateh-preview-prediction-247729"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-11T11:40:00Z"
+ },
  "nba|la clippers|houston rockets": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:46:48Z",
   "away": "Houston Rockets",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "LA Clippers",
-  "news": "Houston list no injuries; Bradley Beal and Jordan Miller are out for the Clippers and Konan Niederhauser is day-to-day.",
-  "numbers": "Houston are 18-5, second in the West, 5-4 away and 8-2 in their last ten. The Clippers are 5-17, 14th in the West, 4-6 at home and 1-9 in their last ten.",
+  "news": "Houston list no injuries; Beal and Jordan Miller are out for the Clippers and Konan Niederhauser is questionable.",
+  "numbers": "Houston are 18-5, second in the West, 5-4 away and 8-2 in their last ten. The Clippers are 5-17, 14th, 4-6 at home and 1-9 in their last ten.",
   "pick": "Houston Rockets",
-  "reads": 1,
+  "reads": 2,
   "reason": "Houston have won six straight with nobody on the injury report and three days' rest; the Clippers have lost nine of ten and miss Beal.",
   "sources": [
    {
-    "title": "Rockets vs. Clippers (Dec 10, 2026) preview",
+    "title": "Rockets vs. Clippers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 10",
+    "url": "https://www.si.com/betting/rockets-vs-clippers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+   },
+   {
+    "title": "Rockets vs. Clippers (Dec 10, 2026) Pregame",
     "url": "https://www.espn.com/nba/preview?gameId=401937117"
    },
    {
-    "title": "Rockets vs. Clippers Injury Report",
-    "url": "https://am1300thezone.iheart.com/content/2026-12-10-rockets-vs-clippers-injury-report-dec-10/"
-   },
-   {
-    "title": "Rockets at Clippers Thu, Dec 10",
-    "url": "https://hoopsnightly.com/games/2026-12-10-hou-at-lac"
+    "title": "Rockets vs. Clippers prediction favors Houston on Dec. 10, 2026",
+    "url": "https://www.dimers.com/nba/news/houston-rockets-vs-los-angeles-clippers-prediction-12-10-2026-ac"
    }
   ],
   "sport": "nba",
   "start": "2026-12-11T03:30:00Z"
  },
  "nba|los angeles lakers|utah jazz": {
-  "at": "2026-12-10T12:47:25Z",
+  "at": "2026-12-10T20:46:48Z",
   "away": "Utah Jazz",
   "by": "desk",
   "call": "doubt",
@@ -37,30 +72,34 @@
    "absence"
   ],
   "home": "Los Angeles Lakers",
-  "news": "Doncic is out after missing practice on Tuesday and Wednesday; Reaves is cleared to play and Thiero is questionable through illness.",
-  "numbers": "The Lakers are 18-5, third in the West, 8-2 at home and lead the season series 2-1. Utah are 6-18, 13th in the West and 3-8 away.",
+  "news": "Doncic is out; Reaves is off the injury report and Thiero is questionable through illness. Utah are without Jaren Jackson Jr., Green and Mykhailiuk, and Markkanen is questionable.",
+  "numbers": "The Lakers are 18-5, 8-2 at home, and have won two straight and seven of their last ten. Utah are 6-18, 3-8 away, with five wins in their last ten.",
   "pick": "Los Angeles Lakers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Luka Doncic is ruled out with a right calf contusion suffered on Sunday, and the Lakers have not yet played without him since.",
   "sources": [
    {
-    "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
-    "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
+    "title": "Jazz vs. Lakers Injury Report: 4 Players Ruled Out",
+    "url": "https://athlonsports.com/nba/los-angeles-lakers/utah-jazz-vs-los-angeles-lakers-injury-report-december-10-2026"
    },
    {
-    "title": "Los Angeles Lakers Release Injury Report vs. Utah Jazz (Dec. 10)",
-    "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-jazz-december-10/"
+    "title": "Report: Lakers rule out Luka Doncic as Jazz list 7 players on injury report",
+    "url": "https://lakersdaily.com/report-lakers-rule-out-luka-doncic-vs-jazz-with-right-calf-contusion/"
    },
    {
-    "title": "Utah Jazz at Los Angeles Lakers, 10 December 2026",
-    "url": "https://www.sportbusy.com/games/nba/14746286-utah-jazz-at-los-angeles-lakers-2026-12-10/"
+    "title": "Jazz vs. Lakers injury report: Will Luka Doncic, Lauri Markkanen play tonight?",
+    "url": "https://sports.yahoo.com/nba/articles/jazz-vs-lakers-injury-report-190056988.html"
+   },
+   {
+    "title": "Utah Jazz vs. Los Angeles Lakers: Preview, start time, how to watch",
+    "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-los-angeles-153138020.html"
    }
   ],
   "sport": "nba",
   "start": "2026-12-11T03:00:00Z"
  },
  "nba|orlando magic|chicago bulls": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:46:48Z",
   "away": "Chicago Bulls",
   "by": "desk",
   "call": "doubt",
@@ -68,34 +107,34 @@
    "other"
   ],
   "home": "Orlando Magic",
-  "news": "Banchero is still out, as he has been since October, with Isaac, Nelson and Penda; Chicago have Powell back, Giddey probable and Wilson out.",
-  "numbers": "Orlando are 11-10, sixth in the East, on a four-game winning run but 1-6 at home. Chicago are 8-14, eleventh in the East, 4-6 away and have lost their last two.",
+  "news": "Banchero, Isaac, Nelson and Penda are out for Orlando; Chicago have Powell back from a hamstring injury, Giddey probable and Wilson out.",
+  "numbers": "Orlando are 11-10, sixth in the East, 1-6 at home and 10-4 away, with four straight wins. Chicago are 8-14, 11th, and have lost their last two.",
   "pick": "Orlando Magic",
-  "reads": 1,
+  "reads": 2,
   "reason": "Orlando have won only one of seven home games this season, though they have won four straight away without Banchero.",
   "sources": [
    {
-    "title": "Magic Seek Second Home Win Against Bulls as Norman Powell Returns to Lineup",
-    "url": "https://news-usa.today/magic-seek-second-home-win-against-bulls-as-norman-powell-returns-to-lineup"
+    "title": "Bulls vs. Magic Injury Report: 5 Players Ruled Out",
+    "url": "https://athlonsports.com/nba/orlando-magic/chicago-bulls-vs-orlando-magic-injury-report-december-10-2026"
    },
    {
-    "title": "Bulls vs. Magic (Dec 10, 2026)",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937108/bulls-magic"
+    "title": "Orlando Magic vs. Chicago Bulls: Game Preview",
+    "url": "https://nba.com/magic/news/orlando-magic-chicago-bulls-game-preview-injury-report-20261210"
+   },
+   {
+    "title": "Orlando Magic vs. Chicago Bulls (Dec. 10, 2026): 3 Things to Watch, Odds and Prediction",
+    "url": "https://orlandomagicdaily.com/orlando-magic-vs-chicago-bulls-dec-10-2026-3-things-watch-odds-prediction-01m9g6fcbbd3"
    },
    {
     "title": "Chicago Bulls Injury Report vs. Orlando Magic (Dec. 10)",
-    "url": "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-magic-december-10/"
-   },
-   {
-    "title": "Paolo Banchero Gives Positive Update About Progress Returning From Ankle Injury",
-    "url": "https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg"
+    "url": "https://sports.yahoo.com/nba/articles/chicago-bulls-injury-report-vs-153139051.html"
    }
   ],
   "sport": "nba",
   "start": "2026-12-11T00:00:00Z"
  },
  "nba|sacramento kings|minnesota timberwolves": {
-  "at": "2026-12-10T12:47:25Z",
+  "at": "2026-12-10T20:46:48Z",
   "away": "Minnesota Timberwolves",
   "by": "desk",
   "call": "doubt",
@@ -103,23 +142,27 @@
    "manager"
   ],
   "home": "Sacramento Kings",
-  "news": "Edwards, Ball, DiVincenzo and Clark are out for Minnesota, who are 15-5 without Edwards and 4-1 without both; LaVine and Simmons are out for Sacramento.",
-  "numbers": "Minnesota are 18-6, fourth in the West, on a four-game winning run and 8-2 away. Sacramento are 2-20, bottom of the West, with six straight defeats and 1-12 at home.",
+  "news": "Edwards, LaMelo Ball, DiVincenzo and Clark are out and Beringer and Shannon questionable for Minnesota; LaVine and Simmons are out for Sacramento.",
+  "numbers": "Minnesota are 18-6 and have won four straight and five of their last six. Sacramento are 2-20 on six straight defeats; both sides have had three days off.",
   "pick": "Minnesota Timberwolves",
-  "reads": 1,
+  "reads": 2,
   "reason": "Sacramento sacked Doug Christie and are one game into Mike Woodson's interim spell; Minnesota have won four straight without Edwards and Ball.",
   "sources": [
    {
-    "title": "Timberwolves visit Kings on a four-game win streak, minus Edwards and Ball",
-    "url": "https://hoopsnightly.com/games/2026-12-10-min-at-sac"
+    "title": "Kings Put Timberwolves on Upset Watch With Lopsided Injury Report",
+    "url": "https://www.si.com/nba/kings/onsi/kings-put-timberwolves-on-upset-watch-with-lopsided-injury-report"
    },
    {
-    "title": "Timberwolves look to stay hot against reeling Kings",
-    "url": "https://www.cbssports.com/nba/news/timberwolves-look-to-stay-hot-against-reeling-kings/"
+    "title": "Timberwolves vs Kings: Prediction, Team News and Minnesota Without Anthony Edwards",
+    "url": "https://www.squawka.com/ca/news/nba/timberwolves-vs-kings-prediction-team-news-10-december-2026/"
    },
    {
-    "title": "Rudy Gobert reveals secret to Minnesota's success without Anthony Edwards",
-    "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-rudy-gobert-secret-minnesotas-success-without-anthony-edwards"
+    "title": "Minnesota Timberwolves at Sacramento Kings NBA Prediction, Picks & Odds for Thursday, Dec. 10, 2026",
+    "url": "https://athlonsports.com/nba/minnesota-timberwolves-at-sacramento-kings-nba-prediction-picks-odds-dec10-2026"
+   },
+   {
+    "title": "Timberwolves vs. Kings Injury Report",
+    "url": "https://foxsportsam1280.iheart.com/content/2026-12-10-timberwolves-vs-kings-injury-report-dec-10/"
    }
   ],
   "sport": "nba",
