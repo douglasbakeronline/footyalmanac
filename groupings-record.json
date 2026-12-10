@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-10T01:51:18Z",
+ "graded": "2026-12-10T06:22:24Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 169,
-   "won": 142,
-   "rate": 0.8402,
-   "quoted": 0.8751,
-   "returned": 158.06,
-   "ret": -0.0647
+   "n": 170,
+   "won": 143,
+   "rate": 0.8412,
+   "quoted": 0.8756,
+   "returned": 159.09,
+   "ret": -0.0642
   },
   "notAtBook": {
-   "n": 349,
-   "won": 326,
-   "rate": 0.9341,
-   "quoted": 0.9182
+   "n": 362,
+   "won": 338,
+   "rate": 0.9337,
+   "quoted": 0.9183
   },
   "unchecked": {
    "n": 56,
@@ -285,17 +285,17 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 87,
-     "won": 76,
-     "rate": 0.8736,
-     "quoted": 0.9137,
-     "returned": 80.83,
-     "ret": -0.0709
+     "n": 88,
+     "won": 77,
+     "rate": 0.875,
+     "quoted": 0.9142,
+     "returned": 81.86,
+     "ret": -0.0698
     },
     "notAtBook": {
-     "n": 334,
-     "won": 311,
-     "rate": 0.9311,
+     "n": 347,
+     "won": 323,
+     "rate": 0.9308,
      "quoted": 0.9208
     },
     "unchecked": {
@@ -757,14 +757,14 @@
    "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
    "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
    "football|al qadsiah|al fateh|2026-12-11": 1.18,
-   "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
-   "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.25,
+   "nba|los angeles lakers|utah jazz|2026-12-11": 1.36,
+   "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.22,
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
-   "ncaab|virginia tech hokies|maryland eastern shore hawks|2026-12-11": -1,
-   "ncaab|fordham rams|bryant bulldogs|2026-12-11": 0,
-   "ncaab|mcneese cowboys|southern miss golden eagles|2026-12-11": 0,
-   "ncaab|rice owls|nicholls colonels|2026-12-11": 0,
-   "ncaab|california golden bears|se louisiana lions|2026-12-11": 0,
+   "ncaab|virginia tech hokies|maryland eastern shore hawks|2026-12-11": 0,
+   "ncaab|fordham rams|bryant bulldogs|2026-12-11": 1.07,
+   "ncaab|mcneese cowboys|southern miss golden eagles|2026-12-11": 1.12,
+   "ncaab|rice owls|nicholls colonels|2026-12-11": 1.11,
+   "ncaab|california golden bears|se louisiana lions|2026-12-11": 1.02,
    "ncaab|evansville purple aces|brescia bearcats|2026-12-11": -1,
    "football|eyüpspor|galatasaray|2026-12-12": 1.14,
    "rugby|leicester tigers|clermont auvergne|2026-12-12": -1,
@@ -801,6 +801,7 @@
    "ncaab|xavier musketeers|florida international panthers|2026-12-12": -1,
    "football|fc porto|cf estrela da amadora|2026-12-13": 1.18,
    "football|psv|telstar 1963|2026-12-13": 1.11,
+   "football|adana 01 fk|i̇skenderunspor|2026-12-13": 0,
    "rugby|perpignan|zebre|2026-12-13": -1,
    "ncaab|ualbany great danes|siena saints|2026-12-13": -1,
    "ncaab|marshall thundering herd|kentucky christian knights|2026-12-13": -1,
@@ -827,20 +828,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 40,
-   "landed": 27,
-   "rate": 0.675,
-   "model": 0.7748,
-   "fair": 0.731,
-   "zModel": -1.56
+   "legs": 55,
+   "landed": 40,
+   "rate": 0.7273,
+   "model": 0.8034,
+   "fair": 0.7667,
+   "zModel": -1.47
   },
   "caution": {
-   "legs": 53,
-   "landed": 34,
-   "rate": 0.6415,
-   "model": 0.7625,
-   "fair": 0.6972,
-   "zModel": -2.14
+   "legs": 59,
+   "landed": 40,
+   "rate": 0.678,
+   "model": 0.7735,
+   "fair": 0.7065,
+   "zModel": -1.82
   },
   "against": {
    "legs": 1,
@@ -852,20 +853,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 26,
-    "landed": 18,
-    "rate": 0.6923,
-    "model": 0.8018,
-    "fair": 0.759,
-    "zModel": -1.45
+    "legs": 41,
+    "landed": 31,
+    "rate": 0.7561,
+    "model": 0.8302,
+    "fair": 0.7957,
+    "zModel": -1.31
    },
    "caution": {
-    "legs": 12,
-    "landed": 9,
-    "rate": 0.75,
-    "model": 0.8268,
-    "fair": 0.7793,
-    "zModel": -0.74
+    "legs": 18,
+    "landed": 15,
+    "rate": 0.8333,
+    "model": 0.8415,
+    "fair": 0.7902,
+    "zModel": -0.1
    },
    "against": {
     "legs": 1,

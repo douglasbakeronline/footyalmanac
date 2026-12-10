@@ -1,0 +1,32 @@
+{
+ "Al Qadsiah v Al Fateh|Al Qadsiah": {
+  "at": "2026-12-10T06:19:42Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Al Qadsiah are without Baah, N\u00e1ndez, Thakri and Al-Ahmad, but defender Diabat\u00e9 is fit again and striker Retegui has returned from injury.",
+  "numbers": "Al Qadsiah are 3rd on 31 points from 14, with 34 goals for and 13 against. Their last five league games read L W W L W, and they then beat Al-Shamal 3-2 in Asia on 7 December. Al Fateh are 16th on 9 points from 14 (2W 3D 9L), with 12 for and 28 against, and lost 3-1 at Al Fayha last time out.",
+  "reads": 1,
+  "reason": "Third-placed Al Qadsiah host 16th-placed Al Fateh, who have won twice all season. Rodgers' side have won most games without Baah and N\u00e1ndez, and Diabat\u00e9 is back.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Saudi Pro League Table 2026/2027 - Goal",
+    "url": "https://www.goal.com/en-sa/competition/saudi-pro-league/table/ea0h6cf3bhl698hkxhpulh2zz"
+   },
+   {
+    "title": "Sports Mole Saudi Pro League Table",
+    "url": "https://www.sportsmole.co.uk/football/saudi-pro-league/table.html"
+   },
+   {
+    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash - YSScores",
+    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
+   },
+   {
+    "title": "Al-Nassr and Al-Qadsiah face nine absentees",
+    "url": "https://www.newsminimalist.com/articles/al-nassr-and-al-qadsiah-face-nine-absentees-in-saudi-pro-league-clash-11b55b08"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
