@@ -305,6 +305,7 @@ VARIANTS = {
     "m7edge6": {"CARD_MODEL_EDGE": 0.06},        # 6+ points above
     "m7legs3": {"CARD_LEGS": (3,)},              # three picks a group, never four or five
     "m7short": {"CARD_ODDS": (1.15, 1.50)},      # picks priced 1.15 to 1.50 only
+    "m7floor130": {"CARD_ODDS": (1.30, 1.90)},   # 9 Dec 2026: no leg under 1.30 (claude/card-floor130-2026-12-09.md)
     "m7only2x": {"CARD_KINDS": [k for k in G.CARD_KINDS if k[0] == "Card 2x"]},   # no 3x (live from CARD_RULE 8)
     "with3x": {"CARD_BUILD": ("Card 2x", "Card 3x")},   # 11 Nov 2026: the rule 7 Card with its 3x, as before CARD_RULE 8
     "m7notennis": {"CARD_SPORTS_OFF": set(G.CARD_SPORTS_OFF) | {"tennis"}},
