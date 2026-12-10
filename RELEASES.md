@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-results-audit: Grading audit, 10 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated audit note in `claude/results-review-board.md`.
+
+**Evidence:** 265 football results (5-10 Dec) and 137 US-sport and college results checked against ESPN: 0 disagree. Whole-file checks over 18,413 football, 2,962 sports and 1,582 tennis graded rows found no inconsistency.
+
+**Files:** `claude/results-review-board.md`, `RELEASES.md`.
+
+**Not changed:** any grader, model or record file. No grading bug found.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-10-card-tennis-read: Card tennis legs read, no rule change (tag pending)
 
 **What changed:** a dated note only, `claude/card-tennis-legs-read-2026-12-10.md`.
