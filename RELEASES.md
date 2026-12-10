@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-office-review: Office review and next week's priorities (tag pending)
+
+**What changed:** nothing for a reader. A dated note, `claude/office-review-2026-12-10.md`.
+
+**Evidence:** rule 14 stands at 2 of 18 groups v 7.4 expected (z -2.61), legs 31 of 54; Daily List 214 of 265 (80.8% v 82.2%); football log loss 1.0067 on 18,413. Tasks: Kofi, Oscar, Ben.
+
+**Files:** `claude/office-review-2026-12-10.md`, `RELEASES.md`.
+
+**Not changed:** any code, model number or Card constant.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-10-results-audit: Grading audit, 10 Dec (tag pending)
 
 **What changed:** nothing for a reader. A dated audit note in `claude/results-review-board.md`.
