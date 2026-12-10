@@ -177,6 +177,7 @@ class OddsApiTest(unittest.TestCase):
                    {"name": "Stormers", "price": 1.14}, {"name": "Scarlets", "price": 6.0}]}]}]}]
         def fetch(url):
             self.calls.append(url)
+            if "/events?" in url: return (ev if "premiership" in url else []), 400   # 10 Dec 2026: free, no credit
             if "/odds?" not in url: return self.SPORTS, None
             return (ev if "premiership" in url else []), 400
         self.fetch = fetch
@@ -184,6 +185,56 @@ class OddsApiTest(unittest.TestCase):
         self.assertEqual(urc["odds"], 1.14)
         self.assertEqual(rep["noKey"], [])
         self.assertTrue(any(k.startswith("rugbyunion_top_14") for k in rep["rugbyKeys"]))
+        # 10 Dec 2026: the guessed key whose event list lacks the game is not bought
+        self.assertEqual(rep["calls"], 1)
+        self.assertEqual(rep["guessNotListed"], ["rugbyunion_top_14"])
+        self.assertFalse(any("top_14/odds?" in u for u in self.calls))
+
+    # 10 Dec 2026: the Champions Cup has no key, and in December the only
+    # active union key was the Six Nations: a credit a key every four hours
+    # bought a slate that could never list the game
+    def test_guessed_union_key_not_listing_the_game_costs_no_credit(self):
+        cc = {"sport": "rugby", "comp": "Champions Cup", "home": "Glasgow Warriors", "away": "Pau", "pick": "Glasgow Warriors",
+              "when": "2026-10-19T20:00:00Z", "date": "2026-10-19"}
+        six = [{"home_team": "France", "away_team": "Ireland", "commence_time": "2027-02-05T20:10:00Z"}]
+        def fetch(url):
+            self.calls.append(url)
+            if "/events?" in url: return six, 400
+            if "/odds?" not in url: return self.SPORTS, None
+            return [], 399
+        self.fetch = fetch
+        rep = self.run_([cc])
+        self.assertEqual(rep["calls"], 0)
+        self.assertFalse(any("/odds?" in u for u in self.calls))
+        self.assertEqual(sorted(rep["guessNotListed"]), ["rugbyunion_premiership_rugby", "rugbyunion_top_14"])
+        self.assertTrue(cc["ukChecked"]); self.assertNotIn("odds", cc)
+        n = len(self.calls); self.run_([dict(cc)])
+        self.assertEqual(len(self.calls), n)                    # the event list is cached too
+
+    def test_named_key_is_bought_without_reading_its_event_list(self):
+        l = {"sport": "rugby", "comp": "Top 14", "home": "Toulon", "away": "Pau", "pick": "Toulon",
+             "when": "2026-10-19T15:00:00Z", "date": "2026-10-19"}
+        rep = self.run_([l])
+        self.assertEqual(rep["calls"], 1)
+        self.assertFalse(any("/events?" in u for u in self.calls))
+
+    def test_unreadable_event_list_still_buys_the_slate(self):
+        urc = {"sport": "rugby", "comp": "URC", "home": "Stormers", "away": "Scarlets", "pick": "Stormers",
+               "when": "2026-10-19T15:00:00Z", "date": "2026-10-19"}
+        def fetch(url):
+            self.calls.append(url)
+            if "/events?" in url: raise OSError("down")
+            if "/odds?" not in url: return self.SPORTS, None
+            return [], 400
+        self.fetch = fetch
+        rep = self.run_([urc])
+        self.assertEqual(rep["calls"], 2)
+        self.assertNotIn("guessNotListed", rep)
+
+    def test_price_line_names_keys_not_bought(self):
+        line = G.price_source_line("oddsApi", {"matched": 0, "legs": 3, "calls": 1, "eventCalls": 2,
+                                               "guessNotListed": ["rugbyunion_six_nations"]})
+        self.assertIn("eventCalls 2", line); self.assertIn("notBought rugbyunion_six_nations", line)
 
     def test_rugby_key_tried_but_wrong_teams_price_nothing(self):
         l = {"sport": "rugby", "comp": "URC", "home": "Leinster", "away": "Munster", "pick": "Leinster",

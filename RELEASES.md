@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-odds-guess-events: no credit spent on a rugby or country key that cannot list the game (tag pending)
+
+**For a reader:** nothing changes on the page directly. The Odds API's daily credits stop going on slates that cannot hold the game, so more of them reach Daily List picks' William Hill chips and late tennis Card legs.
+
+**Why:** the Champions Cup and Challenge Cup have no key at The Odds API, so each unpriced rugby leg fell back to every active union key, which in December is the Six Nations alone: one credit every four hours for a slate that could never list Glasgow Warriors v Pau. The 10 Dec 16:52 UTC build had used 12 of the day's 15 credits, and the list's UK-books pass was past its cap of 9. `claude/odds-api-guess-events-2026-12-10.md`.
+
+**What changed:** a key reached only by a guess (the rugby fallback, a core league's country keys) is first read from its free event list (`/events`, cached four hours) and bought only when an event names both sides of one of its legs; otherwise its legs are marked as read and the key is logged ("notBought", "eventCalls" on the build log's "prices:" line). An unreadable event list spends the credit as before. `groupings.price_odds_api`, `_odds_keys(guess=)`, `price_source_line`.
+
+**Tests:** `tests/test_groupings.py` `OddsApiTest` (four new), `tests/test_odds_api_football.py`; full suite green (2,121), `nametest.py` clear.
+
+**Not changed:** any Card constant (`CARD_RULE` 14), which legs are priced, the caps, any model number.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-espn-beside: a refused kick-off move says what ESPN lists (tag pending)
 
 **For a reader:** nothing on the page changes yet. The build log now says why two core-league games stay off their real day: FC Twente '65 v Sparta Rotterdam (off the board, API-Football 13 Dec) and Saint Johnstone v Rangers (board 12 Dec, API-Football 13 Dec), both refused on "ESPN not listed" every build.
