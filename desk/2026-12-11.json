@@ -169,80 +169,81 @@
   "start": "2026-12-11T03:00:00Z"
  },
  "ncaab|austin peay governors|air force falcons": {
-  "at": "2026-12-10T12:52:13Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Air Force Falcons",
   "by": "desk",
-  "call": "doubt",
+  "call": "avoid",
   "flags": [
-   "standing"
+   "standing",
+   "form"
   ],
   "home": "Austin Peay Governors",
-  "news": "Nothing significant: no absences are reported for either side.",
-  "numbers": "Austin Peay are 3-6 and 3-2 at home, scoring 75.8 a game and allowing 75.1. Air Force are 6-4 but 0-3 in true road games, scoring 84.5 a game.",
+  "news": "Nothing significant: no player statuses are reported for either side.",
+  "numbers": "Austin Peay are 3-6 and 3-2 at home, with four straight defeats, the last 84-66 at home to Kennesaw State. Air Force are 6-4, 5-1 at home and 0-3 in true road games.",
   "pick": "Austin Peay Governors",
-  "reads": 1,
-  "reason": "Austin Peay have the worse record, three wins from nine against Air Force's six from ten, and lost by 18 at home to Kennesaw State last time.",
+  "reads": 2,
+  "reason": "Austin Peay have lost four straight and have the worse record, three wins from nine; Air Force have six from ten but lost all three road games.",
   "sources": [
    {
-    "title": "Austin Peay Men's Basketball welcomes Air Force to F&M Bank Arena Thursday Night",
-    "url": "https://www.clarksvilleonline.com/2026/12/09/austin-peay-mens-basketball-welcomes-air-force-to-fm-bank-arena-thursday-night/"
+    "title": "Air Force vs Austin Peay Prediction, Odds & Pick (Dec 10)",
+    "url": "https://www.predictem.com/college-basketball/air-force-at-austin-peay-prediction-odds-dec-10/"
    },
    {
-    "title": "APSU Men's Basketball Drops Home Contest Against Kennesaw State 84-66",
-    "url": "https://www.clarksvilleonline.com/2026/12/05/apsu-mens-basketball-drops-home-contest-against-kennesaw-state-84-66/"
+    "title": "Air Force vs Austin Peay Basketball Prediction",
+    "url": "https://bangthebook.com/air-force-falcons-vs-austin-peay-governors-prediction-2026-12-10/"
    },
    {
-    "title": "Air Force visits Austin Peay following Collins' 32-point game",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/air-force-visits-austin-peay-092424932.html"
-   },
-   {
-    "title": "Austin Peay vs. Air Force: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/austin-peay-vs-air-force-free-live-stream-tv-channel-how-to-watch/"
+    "title": "Air Force vs. Austin Peay prediction favors Governors on Dec. 10, 2026",
+    "url": "https://www.dimers.com/cbb/news/air-force-vs-austin-peay-prediction-12-10-2026-ac"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T01:00:00Z"
  },
  "ncaab|california golden bears|se louisiana lions": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "SE Louisiana Lions",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "California Golden Bears",
-  "news": "Nojus Indrusaitis was a late scratch at Utah but played a team-high 32 minutes against Vanderbilt; no player is listed as out for tonight.",
-  "numbers": "Cal are 7-3, with wins at Utah and over Minnesota before an 87-70 home defeat by Vanderbilt. Southeastern Louisiana are 5-5 and have won two in a row, both at home.",
+  "news": "Nothing significant: no injury news was found for either side.",
+  "numbers": "Cal are 7-3 and 5-2 at home; their three defeats were to Houston, USC and Vanderbilt. Southeastern Louisiana are 5-5 and 1-5 on the road, with two straight home wins.",
   "pick": "California Golden Bears",
-  "reads": 1,
+  "reads": 2,
   "reason": "Cal are 7-3 and had won five straight before losing to Vanderbilt; top scorer Indrusaitis played 32 minutes then after an injury scare.",
   "sources": [
    {
-    "title": "Cal Stays Home For Two More Tests",
-    "url": "https://calbears.com/news/2026/12/8/mens-basketball-cal-stays-home-for-two-more-tests"
-   },
-   {
     "title": "Coming off Power 4 wins, Cal faces Tyler Rolison, Southeastern Louisiana",
-    "url": "https://www.921theticket.com/2026/12/09/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
+    "url": "https://fieldlevelmedia.com/ncaab/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
    },
    {
-    "title": "Following Vanderbilt loss, Bears prepare for pair of nonconference matchups",
-    "url": "https://www.dailycal.org/sports/msports/basketball/following-vanderbilt-loss-bears-prepare-for-pair-of-nonconference-matchups/article_cb29c2cc-80a2-4b3a-abdf-9204aef66f80.html"
+    "title": "Rolison leads SE Louisiana against Cal after 27-point game",
+    "url": "https://mymotherlode.com/news/state/11379906/rolison-leads-se-louisiana-against-cal-after-27-point-game-2.html"
+   },
+   {
+    "title": "Southeastern Louisiana Lions at California Golden Bears NCAAB Prediction, Picks & Odds for Thursday, Dec. 10, 2026",
+    "url": "https://athlonsports.com/college-basketball/southeastern-louisiana-lions-at-california-golden-bears-ncaab-prediction-picks-odds-dec10-2026"
+   },
+   {
+    "title": "Cal vs. SE Louisiana: Start Time, Streaming Live, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/cal-vs-se-louisiana-start-time-streaming-live-tv-channel-how-to-watch/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T03:00:00Z"
  },
  "ncaab|fordham rams|bryant bulldogs": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Bryant Bulldogs",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Fordham Rams",
-  "news": "No Fordham absences are reported; Bryant's second scorer Duane Thompson did not play at Kentucky on Tuesday.",
-  "numbers": "Fordham are 10-2 and have won their last five, the latest 89-88 over FDU on Monday. Bryant are 5-7 and lost 75-42 at Kentucky two days ago.",
+  "news": "No Fordham absences are reported; Bryant's Duane Thompson did not play at Kentucky on Tuesday and his status is not stated.",
+  "numbers": "Fordham are 10-2 and 7-0 at home, with ten wins in their last eleven. Bryant are 5-7 and 1-5 away, with two wins in their last five.",
   "pick": "Fordham Rams",
-  "reads": 1,
+  "reads": 2,
   "reason": "Fordham are 10-2 and have won five straight; Bryant are 5-7, lost by 33 at Kentucky on Tuesday and may lack Duane Thompson.",
   "sources": [
    {
@@ -250,106 +251,98 @@
     "url": "https://bryantbulldogs.com/news/2026/12/9/mens-basketball-mens-basketball-visits-fordham-thursday-night.aspx"
    },
    {
-    "title": "Rams survive in track-meet against FDU; host Bryant",
-    "url": "https://fordhamhoopsfan.substack.com/p/rams-survive-in-track-meet-against"
+    "title": "Bryant Bulldogs at Fordham Rams NCAAB Prediction, Picks & Odds for Thursday, Dec. 10, 2026",
+    "url": "https://athlonsports.com/college-basketball/bryant-bulldogs-at-fordham-rams-ncaab-prediction-picks-odds-dec10-2026"
    },
    {
-    "title": "Bryant Bulldogs at Fordham Rams, 10 December 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14464224-bryant-bulldogs-at-fordham-rams-2026-12-10/"
+    "title": "Bryant vs. Fordham (Dec 10, 2026) Live Score",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911206/bryant-fordham"
+   },
+   {
+    "title": "Fordham vs. Bryant: Start Time, Streaming Live, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/fordham-vs-bryant-start-time-streaming-live-tv-channel-how-to-watch/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T00:00:00Z"
  },
  "ncaab|illinois state redbirds|long beach state beach": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Long Beach State Beach",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Illinois State Redbirds",
-  "news": "Nothing significant: no player statuses are reported for either side.",
-  "numbers": "Illinois State are 5-5 and 3-0 at home, scoring 83.0 a game and allowing 69.9; they lost 63-54 at Chicago State last time. Long Beach State are 4-6, scoring 72.4 and allowing 79.4.",
+  "news": "Long Beach State guard Yohann Sissoko is sidelined and Kaleb Smith and Blake Bahr have yet to play this season; no Illinois State absences are reported.",
+  "numbers": "Illinois State are 5-5 and 3-0 at home after a 63-54 loss to Chicago State on Saturday. Long Beach State are 4-6 and playing their fourth game in eight days.",
   "pick": "Illinois State Redbirds",
-  "reads": 1,
+  "reads": 2,
   "reason": "Illinois State are unbeaten at home and no absences are reported; Long Beach State are 1-5 on the road and lost at San Jose State on Tuesday.",
   "sources": [
    {
-    "title": "Long Beach State vs Illinois State Basketball Prediction",
-    "url": "https://bangthebook.com/long-beach-state-beach-vs-illinois-state-redbirds-prediction-2026-12-10/"
+    "title": "Long Beach State Beach at Illinois State Redbirds NCAAB Prediction, Picks & Odds for Thursday, Dec. 10, 2026",
+    "url": "https://athlonsports.com/college-basketball/long-beach-state-beach-at-illinois-state-redbirds-ncaab-prediction-picks-odds-dec10-2026"
    },
    {
-    "title": "Illinois State vs. Long Beach State: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/illinois-state-vs-long-beach-state-start-time-streaming-live-tv-channel-how-to-watch/"
+    "title": "Long Beach State-Illinois State Prediction and Odds Breakdown",
+    "url": "https://www.predictem.com/college-basketball/long-beach-state-at-illinois-state-prediction-odds-breakdown/"
    },
    {
-    "title": "Long Beach State vs Illinois State Prediction 12/10/2026",
-    "url": "https://pickdawgz.com/college-basketball-picks/long-beach-state-vs-illinois-state-prediction-12-10-2026-todays-college-basketball-picks/"
+    "title": "Long Beach State vs. Illinois State prediction favors Redbirds on Dec. 10, 2026",
+    "url": "https://www.dimers.com/cbb/news/long-beach-state-vs-illinois-state-prediction-12-10-2026-ac"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T00:00:00Z"
  },
  "ncaab|mcneese cowboys|southern miss golden eagles": {
-  "at": "2026-12-10T12:47:25Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Southern Miss Golden Eagles",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "McNeese Cowboys",
   "news": "Nothing significant.",
-  "numbers": "McNeese are 6-2 and 4-0 at home, scoring 84.0 a game and allowing 73.3. Southern Miss are 5-6, 1-3 away from home, and allow 80.6 a game.",
+  "numbers": "McNeese are 6-2 and average 84.0 points. Southern Miss are 5-6, scoring 79.1 a game and allowing 80.6.",
   "pick": "McNeese Cowboys",
-  "reads": 1,
+  "reads": 2,
   "reason": "McNeese have won four straight and 34 in a row at home; Southern Miss have lost three straight and no absences are reported.",
   "sources": [
    {
-    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night",
-    "url": "https://mcneesesports.com/news/2026/12/9/mens-basketball-mbb-preview-mcneese-hosts-southern-miss-on-thursday-night.aspx"
-   },
-   {
-    "title": "Southern Miss visits Johnson and McNeese",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/southern-miss-visits-johnson-mcneese-092341388.html"
-   },
-   {
-    "title": "McNeese Hosts Southern Miss, Eyes 34th Straight Home Win",
-    "url": "https://bvmsports.com/2026/12/09/mcneese-hosts-southern-miss-eyes-34th-straight-home-win/"
+    "title": "McNeese vs. Southern Miss Prediction: Picks and Betting Odds",
+    "url": "https://www.bleachernation.com/picks/2026/12/10/mcneese-vs-southern-miss-prediction-picks-and-betting-odds-thursday-december-10-2026/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T00:30:00Z"
  },
  "ncaab|rice owls|nicholls colonels": {
-  "at": "2026-12-10T12:47:25Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Nicholls Colonels",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Rice Owls",
   "news": "Nothing significant.",
-  "numbers": "Rice are 7-3, scoring 83.5 points a game and allowing 78.1. Nicholls are 2-8, have lost six in a row and average 57 points away from home.",
+  "numbers": "Rice are 7-3 and average 83.5 points; Nicholls are 2-8 and average 69.3.",
   "pick": "Rice Owls",
-  "reads": 1,
+  "reads": 2,
   "reason": "Rice have won six of their last seven and four straight at home; Nicholls arrive on six straight defeats with no injuries reported.",
   "sources": [
    {
-    "title": "Men's Basketball Continues Homestand against Nicholls State",
-    "url": "https://riceowls.com/news/2026/12/9/mens-basketball-mens-basketball-continues-homestand-against-nicholls-state"
+    "title": "Nicholls State vs. Rice Predictions - Dec. 10",
+    "url": "https://am1300thezone.iheart.com/content/2026-12-10-nicholls-state-vs-rice-predictions-dec-10/"
    },
    {
-    "title": "Rice vs. Nicholls State: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/rice-vs-nicholls-state-free-live-stream-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Balanced Scoring Leads Rice Comeback over Sam Houston",
-    "url": "https://riceowls.com/news/2026/12/4/mens-basketball-balanced-scoring-leads-rice-comeback-over-sam-houston"
+    "title": "Southland Basketball Predictions, Computer Picks and Best Bets",
+    "url": "https://www.bleachernation.com/picks/2026/12/10/southland-basketball-predictions-computer-picks-and-best-bets-december-10-2/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T01:00:00Z"
  },
  "ncaab|st. thomas tommies|unc asheville bulldogs": {
-  "at": "2026-12-10T12:51:22Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "UNC Asheville Bulldogs",
   "by": "desk",
   "call": "doubt",
@@ -358,51 +351,47 @@
   ],
   "home": "St. Thomas Tommies",
   "news": "Nothing significant: no absences are reported for either side.",
-  "numbers": "St. Thomas are 6-7 and 3-1 at home, scoring 82.8 a game and allowing 73.4. UNC Asheville are 5-6 and 2-4 away, scoring 80.9 and allowing 80.0.",
+  "numbers": "St. Thomas are 6-7 with one win in their last five, the latest a 79-69 loss to Bucknell. UNC Asheville are 5-6 and have won three straight.",
   "pick": "St. Thomas Tommies",
-  "reads": 1,
+  "reads": 2,
   "reason": "St. Thomas have lost four of their last five, the latest at Bucknell, while UNC Asheville arrive on three straight wins.",
   "sources": [
    {
-    "title": "GAME PREVIEW: Bulldogs Head to St. Thomas for Thursday Night Matchup",
-    "url": "https://uncabulldogs.com/news/2026/12/9/mens-basketball-game-preview-bulldogs-head-to-st-thomas-for-thursday-night-matchup"
+    "title": "UNC Asheville Bulldogs at St. Thomas Tommies NCAAB Prediction, Picks & Odds for Thursday, Dec. 10, 2026",
+    "url": "https://athlonsports.com/college-basketball/unc-asheville-bulldogs-at-st-thomas-tommies-ncaab-prediction-picks-odds-dec10-2026"
    },
    {
-    "title": "UNC Asheville visits Lorenz and St. Thomas",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-asheville-visits-lorenz-st-092421949.html"
-   },
-   {
-    "title": "St. Thomas Basketball Hosts UNC Asheville, Arkansas State",
-    "url": "https://bvmsports.com/2026/12/09/st-thomas-basketball-hosts-unc-asheville-arkansas-state/"
+    "title": "UNC Asheville vs. St. Thomas Predictions - Dec. 10",
+    "url": "https://1049foxsports.iheart.com/content/2026-12-10-unc-asheville-vs-st-thomas-predictions-dec-10/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-11T01:00:00Z"
  },
  "ncaab|virginia tech hokies|maryland eastern shore hawks": {
-  "at": "2026-12-10T12:47:25Z",
+  "at": "2026-12-10T20:48:49Z",
   "away": "Maryland Eastern Shore Hawks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Virginia Tech Hokies",
-  "news": "Nothing significant: no Virginia Tech injuries are listed.",
-  "numbers": "Virginia Tech are 7-3 after six straight wins and then defeats by Ole Miss and West Virginia. Maryland Eastern Shore are 2-10 and lost 72-41 at home last time out.",
+  "news": "Nothing significant: no injuries are listed for either side.",
+  "numbers": "Virginia Tech are 7-3 with three wins in their last six, the latest a 64-59 loss at West Virginia. Maryland Eastern Shore are 2-10 and 0-8 away.",
   "pick": "Virginia Tech Hokies",
-  "reads": 1,
+  "reads": 2,
   "reason": "Virginia Tech have lost three of four but are 7-3 with no injuries listed; Maryland Eastern Shore are 2-10 on five straight defeats.",
   "sources": [
    {
-    "title": "Virginia Tech out to end recent funk, faces UMES",
-    "url": "https://www.921theticket.com/2026/12/09/virginia-tech-out-to-end-recent-funk-faces-umes/"
+    "title": "Full Game Preview and Score Prediction for Virginia Tech Basketball vs. UMES",
+    "url": "https://www.si.com/college/virginiatech/basketball/full-game-preview-and-score-prediction-for-virginia-tech-basketball-vs-umes-01m9g1xhh8aw"
    },
    {
-    "title": "How to Watch Virginia Tech MBB vs. Maryland Eastern Shore",
-    "url": "https://www.si.com/college/virginiatech/basketball/how-to-watch-virginia-tech-mbb-vs-maryland-eastern-shore-tv-radio-announcers-and-more-01m9d5e79at6"
+    "title": "Maryland-Eastern Shore Hawks vs Virginia Tech Hokies Game Overview, Stats, Injuries, Records",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/388399"
    },
    {
-    "title": "Virginia Tech Hokies injuries",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/virginia-tech-hokies/injuries"
+    "title": "Maryland Eastern Shore Hawks at Virginia Tech Hokies",
+    "url": "https://www.sportbusy.com/games/ncaam/14464221-maryland-eastern-shore-hawks-at-virginia-tech-hokies-2026-12-10/"
    }
   ],
   "sport": "ncaab",
