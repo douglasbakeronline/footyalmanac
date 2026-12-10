@@ -72,7 +72,9 @@ class Daily2x(unittest.TestCase):
 
     def test_reserve_reaches_the_leg(self):
         src = open(os.path.join(HERE, "groupings.py")).read()
-        self.assertEqual(src.count('"reserve": bool('), 3)
+        # three pool legs (football, tennis, the other sports) and, since 10 Dec 2026,
+        # their three context-only twins (context_only)
+        self.assertEqual(src.count('"reserve": bool('), 6)
 
 
 if __name__ == "__main__":
