@@ -31,6 +31,36 @@
   ],
   "verdict": "caution"
  },
+ "Fordham Rams v Bryant Bulldogs|Fordham Rams": {
+  "at": "2026-12-10T10:26:39Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Rikus Schulte missed four straight Fordham games through late November, but I found no current update on his status, and Fordham has still won 10 of 12 without him.",
+  "numbers": "Fordham is 10-2 overall, scoring 89 and conceding 88 in its last game, and 104 scored and 56 conceded in its one before. Bryant is 5-7. I could not confirm either side's last six results or 2026-27 conference table positions.",
+  "reads": 1,
+  "reason": "Fordham is 10-2 and unbeaten at home against a 5-7 Bryant side, with no confirmed absences, rotation issues or motive problems found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Men's Basketball Gets By FDU Behind Lateef Patrick, Jr.'s Career-High - Fordham University Athletics",
+    "url": "https://fordhamsports.com/news/2026/12/7/mens-basketball-mens-basketball-gets-by-fdu-behind-lateef-patrick-jrs-career-high.aspx"
+   },
+   {
+    "title": "Bryant visits Fordham after Patrick's 34-point game - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/bryant-visits-fordham-patricks-34-092334490.html"
+   },
+   {
+    "title": "Bryant Bulldogs vs Fordham Rams Prediction, 12/10/2026 - Doc's Sports",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/bryant-bulldogs-vs-fordham-rams-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Kevin Odih and Lateef Patrick, Jr. Lead Men's Basketball Past Mercy - Fordham University Athletics",
+    "url": "https://fordhamsports.com/news/2026/11/25/mens-basketball-kevin-odih-and-lateef-patrick-jr-lead-mens-basketball-past-mercy.aspx"
+   }
+  ],
+  "verdict": "clear"
+ },
  "LA Clippers v Houston Rockets|Houston Rockets": {
   "at": "2026-12-09T21:59:03Z",
   "call": "banker",
@@ -119,6 +149,38 @@
    {
     "title": "Cavaliers Announce Good News Before Heat Game - Athlon",
     "url": "https://athlonsports.com/nba/cleveland-cavaliers/evan-mobley-injury-status-cavaliers-heat-december-10-2026"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Orlando Magic v Chicago Bulls|Orlando Magic": {
+  "at": "2026-12-10T10:26:39Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Banchero (ankle, est. return Dec 14), Isaac (knee), Penda (hamstring) and Nelson (ankle) are out for Orlando, while Giddey is probable and Norman Powell and Caleb Wilson are out for Chicago.",
+  "numbers": "Orlando is 11-10 and sixth in the East, 1-6 at home this season, and 7-3 in its last 10, with last five 4-1. Chicago is 8-14 and 11th in the East, 4-6 away, 5-5 in its last 10, with last five 3-2. I found no reliable current points-for or points-against figures for either side.",
+  "reads": 1,
+  "reason": "Magic are without Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson, though they are on a four-game winning streak.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bulls vs. Magic (Dec 10, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937108/bulls-magic"
+   },
+   {
+    "title": "Chicago Bulls vs Orlando Magic Predictions and Picks for Thursday December 10 2026",
+    "url": "https://picksandparlays.net/free-picks/nba/chicago-bulls-vs-orlando-magic-predictions-and-picks-for-thursday-december-10-2026"
+   },
+   {
+    "title": "Bulls at Magic Thursday, December 10: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-10-chi-at-orl"
+   },
+   {
+    "title": "Bulls Get Major Roster Boost Ahead of Magic Matchup",
+    "url": "https://heavy.com/sports/nba/chicago-bulls/major-boost-norman-powell-magic-matchup/"
    }
   ],
   "verdict": "caution"
