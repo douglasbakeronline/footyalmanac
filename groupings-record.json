@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-10T14:23:48Z",
+ "graded": "2026-12-10T15:15:27Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -762,12 +762,13 @@
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
    "ncaab|virginia tech hokies|maryland eastern shore hawks|2026-12-11": 0,
    "ncaab|fordham rams|bryant bulldogs|2026-12-11": 1.07,
-   "ncaab|mcneese cowboys|southern miss golden eagles|2026-12-11": 1.11,
-   "ncaab|rice owls|nicholls colonels|2026-12-11": 1.11,
-   "ncaab|california golden bears|se louisiana lions|2026-12-11": 1.02,
+   "ncaab|mcneese cowboys|southern miss golden eagles|2026-12-11": 0,
+   "ncaab|rice owls|nicholls colonels|2026-12-11": 0,
+   "ncaab|california golden bears|se louisiana lions|2026-12-11": 0,
    "ncaab|evansville purple aces|brescia bearcats|2026-12-11": -1,
    "football|struga|bashkimi kumanovo|2026-12-12": 0,
    "football|eyüpspor|galatasaray|2026-12-12": 1.14,
+   "football|chindia targoviste|dumbrăviţa|2026-12-12": 0,
    "rugby|leicester tigers|clermont auvergne|2026-12-12": -1,
    "rugby|leinster|sale sharks|2026-12-12": -1,
    "rugby|sharks|scarlets|2026-12-12": -1,
