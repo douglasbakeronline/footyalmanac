@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-coverage-audit: tennis spellings matched, football's dropped sides named (tag pending)
+
+**For a reader:** tennis matches with Wang Xinyu, Christopher O'Connell, Ma YeXin, Irene Burillo, Daniel Merida and nine other players ESPN spells differently from the ratings archive now reach the board, and their results since June now move the ratings. Nothing else on the page changes.
+
+**Why:** Douglas asked whether every fixture is scraped and can reach the Daily List. `build_tennis.py --unrated-report` showed 51 ATP and 166 WTA results since June dropped for "no rating on file", most of them spellings: an apostrophe ("O'Connell" v "Oconnell"), a family name first and split ("Wang Xinyu" v "Xin Yu Wang"), a double surname ("Daniel Merida" v "Daniel Merida Aguilar"). Football printed only a count of the fixtures it drops the same way (47 to 81 a build), so a spelling miss there would be invisible. `claude/fixture-coverage-audit-2026-12-10.md`.
+
+**What changed:** `build_tennis.match_player` reads the name without spaces (either order) and a double surname one word apart, only when one rated player fits: 14 players matched on the full history, none changed; unmatched results 51 to 11 (ATP), 166 to 79 (WTA). `build.py` prints "unrated sides:" naming every dropped side by competition (`unrated_line`). Tests in `tests/test_tennis_names.py` and `tests/test_unrated_line.py`.
+
+**Not changed:** any rating constant, the list rules, any Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-context-only-legs: list picks with no tested rate get their context read (tag pending)
 
 **For a reader:** a Daily List or reserve pick with no tested rate yet (European ties, cups) now carries the context check's call like every other pick: the chip and note on its row, and a doubt or an avoid sends it to the foot of its day and off the site's slips. Tonight's Bournemouth v Viktoria Plzen and Leverkusen v Besiktas (both reserve, both read by the desk as doubts at 06:46 UTC) had shown no read.

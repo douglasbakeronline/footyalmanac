@@ -116,6 +116,12 @@ def build_index(ratings_pool):
             # (7 Oct 2026: 15 such players a week went unpriced). Kept only
             # where one rated player has that set of words.
             by_initial_last.setdefault(("words", frozenset(parts)), set()).add(name)
+            # 10 Dec 2026: the name with its spaces taken out ("Oconnell" in the
+            # archive, "O'Connell" on ESPN; "Xin Yu Wang" v "Wang Xinyu"), and
+            # each word, for the double-surname reading in match_player
+            by_initial_last.setdefault(("nospace", "".join(parts)), set()).add(name)
+            for w in set(parts):
+                by_initial_last.setdefault(("word", w), set()).add(name)
     return by_full, by_initial_last
 
 
@@ -135,7 +141,46 @@ def match_player(raw_name, by_full, by_initial_last):
         cands = by_initial_last.get(("words", frozenset(parts)))
         if cands and len(cands) == 1:
             return next(iter(cands))
+        # 10 Dec 2026 (build_tennis.py --unrated-report): Christopher O'Connell,
+        # Wang Xinyu, Daniel Merida, Irene Burillo and others went unrated for
+        # months, their matches off the board and their results unapplied.
+        # The spaces taken out, read in the given order and with the family
+        # name moved either end; then a double surname, one name's words all
+        # in the other's (Daniel Merida / Daniel Merida Aguilar, Iva Primorac
+        # Pavicic / Iva Primorac). One rated player only, as above.
+        for key in {"".join(parts), "".join(parts[1:] + parts[:1]), "".join(parts[-1:] + parts[:-1])}:
+            cands = by_initial_last.get(("nospace", key))
+            if cands and len(cands) == 1:
+                return next(iter(cands))
+        hit = _double_surname(parts, by_initial_last)
+        if hit:
+            return hit
     return None
+
+
+def _double_surname(parts, idx):
+    """The one rated player whose words hold all of `parts`, or all of whose
+    words `parts` holds, sharing the first name unless the shorter name has
+    three words or more (ESPN's "Aran Teixido Garcia" for the archive's
+    "Maria Aran Teixido Garcia"), the two names one word apart. None when
+    there is none or more than one."""
+    words = set(parts)
+    sets = [idx.get(("word", w)) or set() for w in words]
+    near = set()
+    for name in (set.intersection(*sets) if sets and all(sets) else set()):  # rated name holds every ESPN word
+        if len(set(_normalize(name).split())) == len(words) + 1:       # one word more, never two
+            near.add(name)
+    for w in words:                                                          # ESPN name holds every rated word
+        for name in idx.get(("word", w)) or set():
+            rp = set(_normalize(name).split())
+            if 2 <= len(rp) == len(words) - 1 and rp <= words:
+                near.add(name)
+    # every reading counts towards the one-player test; the first name decides only then
+    if len(near) != 1:
+        return None
+    name = next(iter(near))
+    rp = _normalize(name).split()
+    return name if rp[0] == parts[0] or min(len(rp), len(parts)) >= 3 else None
 
 
 # ---------------------------------------------------------------------------

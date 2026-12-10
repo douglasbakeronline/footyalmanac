@@ -30,5 +30,31 @@ class WordOrder(unittest.TestCase):
         self.assertFalse(B.list_reserve(0.95, "ATP", "Qualifying", 50, 50))
 
 
+class SpellingsTheArchiveKeeps(unittest.TestCase):
+    """10 Dec 2026: players ESPN spells another way went unrated for months
+    (build_tennis.py --unrated-report): their matches never reached the board."""
+
+    def setUp(self):
+        self.idx = B.build_index({n: {} for n in (
+            "Christopher Oconnell", "Benjamin O'Connell", "Xin Yu Wang", "Xin Tong Wang", "Xinyi Wang",
+            "Daniel Merida Aguilar", "Diego Dedura Palomero", "Mariano Dedura Palomero",
+            "Irene Burillo Escorihuela", "Africa Burillo Berezak", "Maria Aran Teixido Garcia",
+            "Ares Teixido Garcia", "Alba Garcia", "Iva Primorac", "Maria Fernanda Herazo Gonzalez", "Mell Elizabeth Reasco Gonzalez")})
+
+    def test_found(self):
+        for espn, archive in (("Christopher O'Connell", "Christopher Oconnell"), ("Benjamin O'Connell", "Benjamin O'Connell"),
+                              ("Wang Xinyu", "Xin Yu Wang"), ("Daniel Merida", "Daniel Merida Aguilar"),
+                              ("Diego Dedura", "Diego Dedura Palomero"), ("Irene Burillo", "Irene Burillo Escorihuela"),
+                              ("Aran Teixido Garcia", "Maria Aran Teixido Garcia"), ("Iva Primorac Pavicic", "Iva Primorac"),
+                              ("Maria Herazo Gonzalez", "Maria Fernanda Herazo Gonzalez"),
+                              ("Mell Reasco Gonzalez", "Mell Elizabeth Reasco Gonzalez")):
+            self.assertEqual(B.match_player(espn, *self.idx), archive, espn)
+
+    def test_never_a_guess(self):
+        for espn in ("Teixido Garcia", "Caroline Werner", "Wang Xin", "Maria Gonzalez",
+                     "Burillo Escorihuela Garcia"):
+            self.assertIsNone(B.match_player(espn, *self.idx), espn)
+
+
 if __name__ == "__main__":
     unittest.main()
