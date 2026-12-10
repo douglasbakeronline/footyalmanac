@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-espn-beside: a refused kick-off move says what ESPN lists (tag pending)
+
+**For a reader:** nothing on the page changes yet. The build log now says why two core-league games stay off their real day: FC Twente '65 v Sparta Rotterdam (off the board, API-Football 13 Dec) and Saint Johnstone v Rangers (board 12 Dec, API-Football 13 Dec), both refused on "ESPN not listed" every build.
+
+**What changed:** `build.confirm_moves`'s "not listed" refusal names ESPN's games for either club in the board's spellings, or says ESPN lists neither (`_espn_beside`); the build reads ESPN to a day past API-Football's date, as the match already accepts a day either side. `claude/confirm-espn-beside-2026-12-10.md`.
+
+**Tests:** `tests/test_confirm_moves.py` (`EspnBeside`), full suite green, `nametest.py` clear.
+
+**Not changed:** the move rule (both sources within 15 minutes), any Card constant (`CARD_RULE` 14), any model number.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-10-coverage-audit: tennis spellings matched, football's dropped sides named (tag pending)
 
 **For a reader:** tennis matches with Wang Xinyu, Christopher O'Connell, Ma YeXin, Irene Burillo, Daniel Merida and nine other players ESPN spells differently from the ratings archive now reach the board, and their results since June now move the ratings. Nothing else on the page changes.

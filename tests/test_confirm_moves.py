@@ -332,3 +332,40 @@ class BroughtForwardConfirmed(unittest.TestCase):
         af = [dict(self.AF[0], time=None), self.AF[1]]
         n, _, refused = B.confirm_moves(rows, af, espn, self.START, self.END, "nld")
         self.assertEqual((n, refused), (0, []))
+
+
+class EspnBeside(unittest.TestCase):
+    """10 Dec 2026: "ESPN not listed" now says what ESPN does list for either
+    club, so a game on another day, the reverse fixture or a wrong name map
+    shows in the build log (FC Twente '65 v Sparta Rotterdam, Saint Johnstone
+    v Rangers refused every build with nothing more to go on)."""
+
+    START, END = date(2026, 12, 7), date(2026, 12, 13)
+
+    def rows(self):
+        return [row("FC Twente '65", "Sparta Rotterdam", "2027-02-06", "20:00"),
+                row("AFC Ajax", "PSV", "2026-12-13", "14:30")]
+
+    AF = [src("Twente", "Sparta Rotterdam", "2026-12-13", "13:15")]
+
+    def test_names_what_espn_has(self):
+        espn = lambda d: [src("Sparta Rotterdam", "FC Twente", "2026-12-14", "19:00"),
+                          src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")]
+        n, bad, refused = B.confirm_moves(self.rows(), self.AF, espn, self.START, self.END, "nld")
+        self.assertEqual((n, bad), (0, []))
+        self.assertEqual(len(refused), 1)
+        self.assertIn("ESPN not listed (ESPN has: Sparta Rotterdam v FC Twente '65 "
+                      "2026-12-14 19:00)", refused[0])
+        self.assertNotIn("Ajax", refused[0])
+
+    def test_neither_club(self):
+        espn = lambda d: [src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")]
+        _, _, refused = B.confirm_moves(self.rows(), self.AF, espn, self.START, self.END, "nld")
+        self.assertIn("ESPN not listed (ESPN lists neither club in its 1 game(s) read)",
+                      refused[0])
+
+    def test_helper_caps_and_unmapped(self):
+        pair = ("A", "B")
+        espn = [src("A", f"X{i}", "2026-12-1%d" % i, "12:00") for i in range(6)]
+        out = B._espn_beside(pair, espn, {})
+        self.assertEqual(out.count(" v "), 4)
