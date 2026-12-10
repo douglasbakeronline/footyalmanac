@@ -1,4 +1,34 @@
 {
+ "Al Kholood v Al Hilal|Al Hilal": {
+  "at": "2026-12-10T14:22:38Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: Ollie Watkins is fit, Nasser Al-Dawsari was cleared after dizziness against Al Ain, and long-term absentee captain Salem Al-Dawsari is out but Al Hilal keep winning without him.",
+  "numbers": "Al Hilal are 1st with 36 points from 13 games (12W 0D 1L, 38 scored, 10 conceded), have won their last five in the league and are 6-0-0 away. Al Kholood are 9th with 19 points from 14 (5W 4D 5L, 23 scored, 29 conceded), form D-W-W-L-L, with a 4-0-2 home record.",
+  "reads": 1,
+  "reason": "Leaders Al Hilal (first, 36 points) face ninth-placed Al Kholood, with four days' rest after the Al Ain win. Watkins is fit, Bono is available, and no new absences are reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Kholood vs Al Hilal Preview & Prediction - The Stats Zone",
+    "url": "https://www.thestatszone.com/al-kholood-vs-al-hilal-preview-prediction-247731"
+   },
+   {
+    "title": "Saudi Pro League Table 2026/2027 - Goal",
+    "url": "https://www.goal.com/en-sa/competition/saudi-pro-league/table/ea0h6cf3bhl698hkxhpulh2zz"
+   },
+   {
+    "title": "Al Hilal receive reassuring update on Nasser Al-Dawsari after Al Ain victory",
+    "url": "https://africasoccer.com/al-hilal-receive-reassuring-update-on-nasser-al-dawsari-after-al-ain-victory/"
+   },
+   {
+    "title": "Al-Hilal Regains Watkins Ahead of Al-Ain Clash",
+    "url": "https://cwibc.co.id/en/al-hilal-watkins-al-ain-clash"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Al Qadsiah v Al Fateh|Al Qadsiah": {
   "at": "2026-12-10T06:19:42Z",
   "call": "banker",
