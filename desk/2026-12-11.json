@@ -1,4 +1,33 @@
 {
+ "nba|la clippers|houston rockets": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "Houston Rockets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "LA Clippers",
+  "news": "Houston list no injuries; Bradley Beal and Jordan Miller are out for the Clippers and Konan Niederhauser is day-to-day.",
+  "numbers": "Houston are 18-5, second in the West, 5-4 away and 8-2 in their last ten. The Clippers are 5-17, 14th in the West, 4-6 at home and 1-9 in their last ten.",
+  "pick": "Houston Rockets",
+  "reads": 1,
+  "reason": "Houston have won six straight with nobody on the injury report and three days' rest; the Clippers have lost nine of ten and miss Beal.",
+  "sources": [
+   {
+    "title": "Rockets vs. Clippers (Dec 10, 2026) preview",
+    "url": "https://www.espn.com/nba/preview?gameId=401937117"
+   },
+   {
+    "title": "Rockets vs. Clippers Injury Report",
+    "url": "https://am1300thezone.iheart.com/content/2026-12-10-rockets-vs-clippers-injury-report-dec-10/"
+   },
+   {
+    "title": "Rockets at Clippers Thu, Dec 10",
+    "url": "https://hoopsnightly.com/games/2026-12-10-hou-at-lac"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-11T03:30:00Z"
+ },
  "nba|los angeles lakers|utah jazz": {
   "at": "2026-12-10T12:47:25Z",
   "away": "Utah Jazz",
@@ -30,6 +59,41 @@
   "sport": "nba",
   "start": "2026-12-11T03:00:00Z"
  },
+ "nba|orlando magic|chicago bulls": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "Chicago Bulls",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "home": "Orlando Magic",
+  "news": "Banchero is still out, as he has been since October, with Isaac, Nelson and Penda; Chicago have Powell back, Giddey probable and Wilson out.",
+  "numbers": "Orlando are 11-10, sixth in the East, on a four-game winning run but 1-6 at home. Chicago are 8-14, eleventh in the East, 4-6 away and have lost their last two.",
+  "pick": "Orlando Magic",
+  "reads": 1,
+  "reason": "Orlando have won only one of seven home games this season, though they have won four straight away without Banchero.",
+  "sources": [
+   {
+    "title": "Magic Seek Second Home Win Against Bulls as Norman Powell Returns to Lineup",
+    "url": "https://news-usa.today/magic-seek-second-home-win-against-bulls-as-norman-powell-returns-to-lineup"
+   },
+   {
+    "title": "Bulls vs. Magic (Dec 10, 2026)",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937108/bulls-magic"
+   },
+   {
+    "title": "Chicago Bulls Injury Report vs. Orlando Magic (Dec. 10)",
+    "url": "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-magic-december-10/"
+   },
+   {
+    "title": "Paolo Banchero Gives Positive Update About Progress Returning From Ankle Injury",
+    "url": "https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-11T00:00:00Z"
+ },
  "nba|sacramento kings|minnesota timberwolves": {
   "at": "2026-12-10T12:47:25Z",
   "away": "Minnesota Timberwolves",
@@ -60,6 +124,93 @@
   ],
   "sport": "nba",
   "start": "2026-12-11T03:00:00Z"
+ },
+ "ncaab|california golden bears|se louisiana lions": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "SE Louisiana Lions",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "California Golden Bears",
+  "news": "Nojus Indrusaitis was a late scratch at Utah but played a team-high 32 minutes against Vanderbilt; no player is listed as out for tonight.",
+  "numbers": "Cal are 7-3, with wins at Utah and over Minnesota before an 87-70 home defeat by Vanderbilt. Southeastern Louisiana are 5-5 and have won two in a row, both at home.",
+  "pick": "California Golden Bears",
+  "reads": 1,
+  "reason": "Cal are 7-3 and had won five straight before losing to Vanderbilt; top scorer Indrusaitis played 32 minutes then after an injury scare.",
+  "sources": [
+   {
+    "title": "Cal Stays Home For Two More Tests",
+    "url": "https://calbears.com/news/2026/12/8/mens-basketball-cal-stays-home-for-two-more-tests"
+   },
+   {
+    "title": "Coming off Power 4 wins, Cal faces Tyler Rolison, Southeastern Louisiana",
+    "url": "https://www.921theticket.com/2026/12/09/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
+   },
+   {
+    "title": "Following Vanderbilt loss, Bears prepare for pair of nonconference matchups",
+    "url": "https://www.dailycal.org/sports/msports/basketball/following-vanderbilt-loss-bears-prepare-for-pair-of-nonconference-matchups/article_cb29c2cc-80a2-4b3a-abdf-9204aef66f80.html"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T03:00:00Z"
+ },
+ "ncaab|fordham rams|bryant bulldogs": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "Bryant Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Fordham Rams",
+  "news": "No Fordham absences are reported; Bryant's second scorer Duane Thompson did not play at Kentucky on Tuesday.",
+  "numbers": "Fordham are 10-2 and have won their last five, the latest 89-88 over FDU on Monday. Bryant are 5-7 and lost 75-42 at Kentucky two days ago.",
+  "pick": "Fordham Rams",
+  "reads": 1,
+  "reason": "Fordham are 10-2 and have won five straight; Bryant are 5-7, lost by 33 at Kentucky on Tuesday and may lack Duane Thompson.",
+  "sources": [
+   {
+    "title": "Men's Basketball Visits Fordham Thursday Night",
+    "url": "https://bryantbulldogs.com/news/2026/12/9/mens-basketball-mens-basketball-visits-fordham-thursday-night.aspx"
+   },
+   {
+    "title": "Rams survive in track-meet against FDU; host Bryant",
+    "url": "https://fordhamhoopsfan.substack.com/p/rams-survive-in-track-meet-against"
+   },
+   {
+    "title": "Bryant Bulldogs at Fordham Rams, 10 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464224-bryant-bulldogs-at-fordham-rams-2026-12-10/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T00:00:00Z"
+ },
+ "ncaab|illinois state redbirds|long beach state beach": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "Long Beach State Beach",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Illinois State Redbirds",
+  "news": "Nothing significant: no player statuses are reported for either side.",
+  "numbers": "Illinois State are 5-5 and 3-0 at home, scoring 83.0 a game and allowing 69.9; they lost 63-54 at Chicago State last time. Long Beach State are 4-6, scoring 72.4 and allowing 79.4.",
+  "pick": "Illinois State Redbirds",
+  "reads": 1,
+  "reason": "Illinois State are unbeaten at home and no absences are reported; Long Beach State are 1-5 on the road and lost at San Jose State on Tuesday.",
+  "sources": [
+   {
+    "title": "Long Beach State vs Illinois State Basketball Prediction",
+    "url": "https://bangthebook.com/long-beach-state-beach-vs-illinois-state-redbirds-prediction-2026-12-10/"
+   },
+   {
+    "title": "Illinois State vs. Long Beach State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/illinois-state-vs-long-beach-state-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Long Beach State vs Illinois State Prediction 12/10/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/long-beach-state-vs-illinois-state-prediction-12-10-2026-todays-college-basketball-picks/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T00:00:00Z"
  },
  "ncaab|mcneese cowboys|southern miss golden eagles": {
   "at": "2026-12-10T12:47:25Z",
@@ -114,6 +265,37 @@
    {
     "title": "Balanced Scoring Leads Rice Comeback over Sam Houston",
     "url": "https://riceowls.com/news/2026/12/4/mens-basketball-balanced-scoring-leads-rice-comeback-over-sam-houston"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-11T01:00:00Z"
+ },
+ "ncaab|st. thomas tommies|unc asheville bulldogs": {
+  "at": "2026-12-10T12:51:22Z",
+  "away": "UNC Asheville Bulldogs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "St. Thomas Tommies",
+  "news": "Nothing significant: no absences are reported for either side.",
+  "numbers": "St. Thomas are 6-7 and 3-1 at home, scoring 82.8 a game and allowing 73.4. UNC Asheville are 5-6 and 2-4 away, scoring 80.9 and allowing 80.0.",
+  "pick": "St. Thomas Tommies",
+  "reads": 1,
+  "reason": "St. Thomas have lost four of their last five, the latest at Bucknell, while UNC Asheville arrive on three straight wins.",
+  "sources": [
+   {
+    "title": "GAME PREVIEW: Bulldogs Head to St. Thomas for Thursday Night Matchup",
+    "url": "https://uncabulldogs.com/news/2026/12/9/mens-basketball-game-preview-bulldogs-head-to-st-thomas-for-thursday-night-matchup"
+   },
+   {
+    "title": "UNC Asheville visits Lorenz and St. Thomas",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-asheville-visits-lorenz-st-092421949.html"
+   },
+   {
+    "title": "St. Thomas Basketball Hosts UNC Asheville, Arkansas State",
+    "url": "https://bvmsports.com/2026/12/09/st-thomas-basketball-hosts-unc-asheville-arkansas-state/"
    }
   ],
   "sport": "ncaab",
