@@ -3,6 +3,52 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-rated-row-chips: re-rated rows say whose number the tested rate is (tag pending)
+
+**For a reader:** on a college basketball row the learning loop rates from the bookmakers' line, the "NN% landed" chip's tooltip and the open row now say that the record quoted is the model's own calls at that level, not the line's. The college tier chip and its key no longer say "the model's number is unchanged", which stopped being true of a re-rated row on 9 Dec.
+
+**Why:** honest confidence. Michigan at Rutgers (10 Dec) showed 70% from the line with "63% landed", the model's backtest for 65-70% calls, while the model alone made it 54%. `claude/learning-loop-2026-12-09.md` listed both as stale.
+
+**What changed:** `index.html` only: `ratedRateNote(g)` (bookmakers, blend and live-correction wordings), `accChip(a, g)` and `accLine(a, g)` take the row on the sport rows (football's call is unchanged), the tier chip's and tier key's last sentence.
+
+**Tests:** full suite green, `nametest.py` clear. Rendered the college basketball tab at 1280 and 400 wide on the committed `sports-data.js` (3 re-rated rows): no page errors, tooltips and the open row read as above.
+
+**Not changed:** any number, rule, tier, band or record; the Card (`CARD_RULE` 14); `sports.py`, `learn.py`.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-09-learning-loop: the site learns from its own record (tag pending)
+
+**For a reader:** a college basketball game with a bookmaker's money line is now rated at the bookmakers' fair chance, not the model's number, and its place on the Daily List, the reserve and its tier follow that rating. The row shows "Model NN" (what the model alone made the pick) when the two differ by 5 points or more or the pick turned round, and the open row says where the rating came from. Every other sport is unchanged today and switches the same way by itself when its own results earn it.
+
+**Why:** Douglas, 9 Dec 2026: "I need this platform to be able to learn from itself continuously and iteratively improve the accuracy of predictions", then "Build all and merge and push live". On 806 college basketball games rated walk-forward (each day from the days before), the bookmakers' number beat the model's by 0.0645 log loss a game, 0.0693 on the model's 60%+ picks, p(worse) 0.00; the top third of those picks by the new rating landed 92.5% against 87.3% by the model's.
+
+**What changed:** `learn.py` (new) runs every build after the ledger: every tag's landed v quoted with a tripwire state, each sport family's live correction and its weight on the bookmakers, each replayed walk-forward and switched on only through the site's gates on every pick and on 60%+ picks, today and as the record stood a week ago. It writes `learning.json`. `sports.py` rates its games through it (`rated`) and keeps the model's own call on the row; every card still weighs the model's own chance for a pick (`groupings.model_p`) and takes no leg the model does not back; the briefing prints the page's rating; the ledger keeps the model's chance beside it and the slip's veto reads that. `sports.py --refit` is a weekly gated refit for the Elo sports on rolling windows, run by `tune.yml`, written only on a second pass running.
+
+**Evidence:** `claude/learning-loop-2026-12-09.md`. Football's core leagues pass both tests too but have no hook yet (the note says why); the wider leagues, tennis, the NBA, the NFL and college football do not pass or have too few priced games. The refit's first read changes nothing: no sport's candidate beats what is live.
+
+**What else a reader will notice:** ESPN shows a money line close to the start (a median 1.3 hours before), so the morning email and briefing still carry the model's college numbers and the page re-rates each game during the day; a college pick can leave or join the list in the afternoon. On a re-rated row the Bookies mark and Upset watch have nothing left to show: "Model NN" says it from the other side.
+
+**Tests:** `tests/test_learn.py` (46), `tests/test_sports_refit.py` (19), `tests/test_sports_learnt_build.py` (5). Full suite green, `nametest.py` clear. Rendered at 1280 and 400 wide.
+
+**Files:** `learn.py` (new), `learning.json` (new, the first read), `sports.py`, `groupings.py`, `notify.py`, `ledger.py`, `slip.py`, `daylist.py`, `index.html`, `.github/workflows/deploy.yml`, `.github/workflows/tune.yml`, the three test files, `claude/learning-loop-2026-12-09.md` (new), `CLAUDE.md`, `AGENTS.md`, `RELEASES.md`.
+
+**Not changed:** any football or tennis number; `engine.py`, `build.py`, `calibration.json`, `sports.json`; `sports.py --tune` and its windows; `CARD_RULE` 14 and every card's rule (each still weighs the model's own number); the Bookies mark's and Upset watch's rules; any record or archive.
+
+**Roll back:** `git revert` the merge, or without a revert set `learn.MARKET = False` (the bookmakers' line) or `learn.LIVE = False` (the live correction). If `learn.py` stops running, a `learning.json` three days old is no longer applied.
+
+## 2026-12-09-card-football-segments: Card football legs by segment, no rule change (tag pending)
+
+**What changed:** nothing on the page. A dated note records why the football Card legs' shortfall is not a segment.
+
+**Evidence:** 55 of 80 football Card legs landed v 55.6 expected on the record's own legs (record tally 47 of 71, z -0.59; planner 39 of 61, z -1.0). Price, side and opposition cuts all within a leg or two of chance; no competition above six legs. Under the 2 SE tripwire.
+
+**Files:** `claude/card-football-legs-segments-2026-12-09.md`.
+
+**Not changed:** every Card constant, `CARD_SPORTS_OFF`.
+
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-09-floor130: Card 1.30 floor replayed, not adopted (tag pending)
 
 **What changed:** nothing for readers. Added the `m7floor130` replay variant (Card price range 1.30-1.90) and a note.

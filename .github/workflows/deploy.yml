@@ -307,6 +307,16 @@ jobs:
       - name: Write the results ledger
         run: python3 ledger.py || echo "::warning::ledger failed; keeping the last one"
 
+      # The learning loop (learn.py, 9 Dec 2026, Douglas: "I need this platform
+      # to be able to learn from itself continuously"): every tag's landed v
+      # quoted, each sport family's live correction and the bookmakers' weight,
+      # each replayed walk-forward on the record just written and switched on
+      # only through the gates. Writes learning.json, committed with the
+      # archive; sports.py reads it on the NEXT build. Allowed to fail: the
+      # last learning.json then stands.
+      - name: The learning loop
+        run: python3 learn.py || echo "::warning::the learning loop failed; the last learning.json stands"
+
       # The model's record on every team (teamrecord.py, 28 Nov 2026): for each
       # club, side and player, the graded fixtures it played in, how many the
       # model called right against how many it expected to, and the last ten.
@@ -431,6 +441,7 @@ jobs:
           cp sports-data.js sports-record.json sports-record.js /tmp/archive/ 2>/dev/null || true
           # every graded pick of the other sports (sports.py) and the results ledger (ledger.py)
           cp sports-graded.json results-ledger.json.gz /tmp/archive/ 2>/dev/null || true
+          cp learning.json /tmp/archive/ 2>/dev/null || true         # what the learning loop found (learn.py)
           # the football markets archive and its record (markets.py)
           cp -r predictions-markets /tmp/archive/ 2>/dev/null || true
           cp markets-record.json /tmp/archive/ 2>/dev/null || true
@@ -468,6 +479,7 @@ jobs:
             cp -r /tmp/archive/predictions-sports/. predictions-sports/ 2>/dev/null || true
             cp /tmp/archive/sports-data.js /tmp/archive/sports-record.json /tmp/archive/sports-record.js . 2>/dev/null || true
             cp /tmp/archive/sports-graded.json /tmp/archive/results-ledger.json.gz . 2>/dev/null || true
+            cp /tmp/archive/learning.json . 2>/dev/null || true
             if [ -d /tmp/archive/predictions-markets ]; then
               mkdir -p predictions-markets
               cp -r /tmp/archive/predictions-markets/. predictions-markets/
@@ -497,7 +509,7 @@ jobs:
             git add -A predictions current record.json record-graded.json tennis-data.js \
                        predictions-tennis tennis-record.json tennis-record.js history-tennis \
                        history-sports predictions-sports sports-data.js sports-record.json sports-record.js \
-                       $(ls -d sports-graded.json results-ledger.json.gz predictions-markets markets-record.json scale-archive slip-archive periods 2>/dev/null) \
+                       $(ls -d sports-graded.json results-ledger.json.gz learning.json predictions-markets markets-record.json scale-archive slip-archive periods 2>/dev/null) \
                        $(ls -d predictions-racing racing-record.json 2>/dev/null) \
                        fifa-rankings.json groupings-archive groupings-record.json
             if git diff --staged --quiet; then
@@ -628,6 +640,7 @@ jobs:
           cp groupings-data.js groupings.json _site/ 2>/dev/null || \
             echo "::warning::no groupings this run — the Odds tab will show its empty state"
           cp slip.js slip.json _site/ 2>/dev/null || echo "::warning::no slip files this run"
+          cp learning.json _site/ 2>/dev/null || true   # the learning loop's read, for anyone who wants the raw numbers (9 Dec 2026)
           cp scale.js scale.json _site/ 2>/dev/null || \
             echo "::warning::no scale files this run — the Scale tab will show its empty state"
           cp racing.js _site/ 2>/dev/null || \

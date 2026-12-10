@@ -416,10 +416,35 @@ def legs(dates):
             if pl is None or (g.get("confidence") or 0) < MULT_MODEL_MIN: continue
             out.append({"sport": key, "event": f"{g['home']} v {g['away']}", "home": g["home"], "away": g["away"],
                         "pick": g["pick"], "comp": g.get("label") or sp.get("name"), "when": g.get("when"), "date": t.date().isoformat(),
-                        "id": g.get("id"), "pModel": round(g["confidence"], 4), "p": round(pl, 4),
+                        "id": g.get("id"), "pModel": round(model_p(g), 4), "p": round(pl, 4),
+                        **rated_bits(g),
                         "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
                         "multOnly": key not in GROUP_SPORTS or pl < WIDE_MIN, "listOff": bool(sp.get("listOff")), "fx": g})
     return out
+
+def rated_bits(g):
+    """What a leg carries when the learning loop re-rated its row: the
+    published rating (pRated: what the page, the briefing and the context
+    desk show and filter on) and whether the model's own pick is the other
+    side (turned). A leg is always the PUBLISHED pick, so its price and its
+    place on the list are the page's; a turned leg is one the model does not
+    back, and no card takes it."""
+    if not g.get("rated") or not g.get("model"): return {}
+    out = {"pRated": round(g.get("confidence") or 0, 4)}
+    if g["model"].get("pick") and g["model"]["pick"] != g.get("pick"): out["turned"] = True
+    return out
+
+def model_p(g):
+    """The MODEL's own chance for a sports row's pick. Since 9 Dec 2026 a row's
+    published confidence may be the learning loop's rating (learn.py: the
+    bookmakers' line where the record shows it is the better forecast), and
+    the row then keeps the model's call under "model". Every card here is the
+    model's picks and its rules weigh the model against the bookmakers, so a
+    leg's pModel stays the model's number: fed the rating, the value demand
+    would compare the bookmakers with themselves."""
+    mp = (g.get("model") or {}).get("pHome")
+    if mp is None: return g["confidence"]
+    return mp if g.get("pick") == g.get("home") else 1 - mp
 
 # ---------- prices ----------
 def af(path, key):
@@ -2153,7 +2178,7 @@ def recheck_mult(g, L):
     for old in g["legs"]:
         cur = by.get((old["event"], old["pick"]))
         if cur is None:
-            why.append(f"{old['pick']}: no longer a clean pick for this day (moved, postponed, flagged or the model's side changed)")
+            why.append(f"{old['pick']}: no longer a clean pick for this day (moved, postponed, flagged or the pick changed sides)")
             continue
         fault = mult_fault(cur)
         if fault: why.append(fault); continue
@@ -2658,6 +2683,7 @@ RISK[DAILY_NAME] = "On trial: one 2x a day, strongest picks first"
 def is_daily(name): return str(name) == DAILY_NAME
 
 def daily_tier(l):
+    if l.get("turned"): return None      # 9 Dec 2026: the model backs the other side (rated_bits)
     if l.get("list"): return "list"
     if l.get("reserve"): return "reserve"
     if l.get("sport") == "football" and (l.get("pModel") or 0) >= DAILY_FB_MIN: return "football"
@@ -2863,6 +2889,12 @@ CX_RESERVE_MIN = 0.70
 CX_ODDS_MIN = 1.10
 CARD_CONTEXT_DOUBT = True
 
+def rated_p(l):
+    """A leg's published rating: the page's number, which the context check's
+    floors are set on (the desk filters on it too). The model's own number
+    when the learning loop left the row alone."""
+    return l.get("pRated") if l.get("pRated") is not None else (l.get("pModel") or 0)
+
 def cx_wanted(l):
     """Whether a pick off the Card is read by the context check: on the Daily
     List, or the reserve at CX_RESERVE_MIN+, with a real bookmaker price of
@@ -2871,7 +2903,7 @@ def cx_wanted(l):
     if not CX_LIST: return False
     if l.get("est") or not l.get("odds") or l["odds"] < CX_ODDS_MIN: return False
     if l.get("list"): return True
-    return bool(l.get("reserve")) and (l.get("pModel") or 0) >= CX_RESERVE_MIN
+    return bool(l.get("reserve")) and rated_p(l) >= CX_RESERVE_MIN
 
 def cx_desk(l):
     """6 Dec 2026 (Douglas: "Can I have it for all list picks above 70%?"):
@@ -2884,7 +2916,7 @@ def cx_desk(l):
         floor = CX.DESK_MIN
     except Exception:
         floor = 0.70
-    return bool(l.get("list") or l.get("reserve")) and (l.get("pModel") or 0) >= floor
+    return bool(l.get("list") or l.get("reserve")) and rated_p(l) >= floor
 
 def slips_fault(l):
     """Why the context check keeps a pick off the site's own slips, or None:
@@ -3469,7 +3501,7 @@ def list_group(L, used, after, name=LIST_KINDS[0][0], target=LIST_KINDS[0][1], o
     price of odds_min+, not a college sport, not started, one a fixture, the
     model's strongest first, taken until the combined price reaches the
     target. None when the day's list cannot reach it in legs_max picks."""
-    cands = [as_model(l) for l in L if l.get("list") and not l.get("est") and l.get("odds") and l["odds"] >= odds_min
+    cands = [as_model(l) for l in L if l.get("list") and not l.get("turned") and not l.get("est") and l.get("odds") and l["odds"] >= odds_min
              and l.get("sport") not in LIST_SPORTS_OFF and not slips_fault(l)     # 6 Dec 2026: "Not for slips"
              and l["event"] not in used and (parse(l.get("when")) or after) >= after]
     cands.sort(key=lambda l: (-l["pModel"], -l["odds"], l.get("when") or "9"))

@@ -1620,6 +1620,7 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .row:hover .cxnote{background:#eadbb6}
 .row:hover .cxnote.avoid{background:#efd3ca}
 .flagged.gap{white-space:nowrap}
+.flagged.rated{color:var(--mute)}   /* 9 Dec 2026: what the model alone made a row the learning loop re-rated (ratedChip) */
 .flagged.tie{line-height:1.35;text-align:right}   /* the Bookies mark (bookGapChip), one line on a phone */
 .slip .og-cx{margin-top:6px}
 .tb-picks{margin-top:12px}
@@ -4110,7 +4111,7 @@ function tieChip(g){
 function rowChips(g, sport){
   const fb = !!(g.home && typeof g.home === "object");
   const h = fb ? g.home.name : g.home, a = fb ? g.away.name : g.away;
-  return hillChip(sport, h, a) + bookGapChip(g, sport) + cxChip(sport, h, a, !!g.list)
+  return hillChip(sport, h, a) + bookGapChip(g, sport) + ratedChip(g) + cxChip(sport, h, a, !!g.list)
     + (fb ? edgeFlag(g) + tieChip(g) : "")
     + (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "")
     + tennisWary(g) + sideWaryChip(g);
@@ -5507,14 +5508,22 @@ const bandLabel = a => a.to ? `${pct(a.from)}–${pct(a.to)}%` : `${pct(a.from)}
 // level have actually done, not a backtest. A tennis row with no live band
 // large enough carries no accuracy at all, so no chip is drawn.
 const accLive = a => a && a.rateSource === "live";
-const accChip = a => !a ? "" : accLive(a)
+// 10 Dec 2026: a row the learning loop re-rated (learn.py, g.rated) takes its
+// band from the rated number, but the band's record is the model's own calls
+// at that level, never the bookmakers' line. The chip and the open row say so
+// (claude/learning-loop-2026-12-09.md listed this as stale; ratedRateNote).
+const ratedRateNote = g => !g || !g.rated || !g.model ? "" : g.rated.by === "bookmakers"
+  ? " This row is rated from the bookmakers' line; that record is the model's own calls at this level, not the line's."
+  : g.rated.by === "blend" ? " This row is rated from a blend of the model and the bookmakers' line; that record is the model's own calls at this level."
+  : " This row is the model's number corrected from this sport's live record; that record is the uncorrected model's calls at this level.";
+const accChip = (a, g) => !a ? "" : accLive(a)
   ? `<span class="acc" title="Published picks at ${bandLabel(a)} landed ${pct(a.hit)}% of ${a.n} graded so far">${pct(a.hit)}% live</span>`
-  : `<span class="acc" title="Calls at ${bandLabel(a)} landed ${pct(a.hit)}% of ${a.n} games the model was never tuned on">${pct(a.hit)}% landed</span>`;
-const accLine = a => !a ? "" : accLive(a)
+  : `<span class="acc" title="Calls at ${bandLabel(a)} landed ${pct(a.hit)}% of ${a.n} games the model was never tuned on.${ratedRateNote(g)}">${pct(a.hit)}% landed</span>`;
+const accLine = (a, g) => !a ? "" : accLive(a)
   ? `Published picks at <em>${bandLabel(a)}</em> have landed <em>${pct(a.hit)}%</em> of
   <em>${a.n}</em> graded so far: the live record, not a backtest.`
   : `Calls at <em>${bandLabel(a)}</em> landed <em>${pct(a.hit)}%</em> of the time across
-  <em>${a.n}</em> games the model was never tuned on${a.season ? ` (${a.season})` : ""}.`;
+  <em>${a.n}</em> games the model was never tuned on${a.season ? ` (${a.season})` : ""}.${ratedRateNote(g)}`;
 
 /* 11 Nov 2026 (Douglas: "whenever I click on a fixture on the daily list it
    auto scrolls back to the top"): opening a row redraws its board, and the
@@ -5598,7 +5607,7 @@ function collegeTierChip(g){
   const t = collegeTier(g); if(!t) return "";
   const [label, what] = TIER_TEXT[t], r = tierRecord(t);
   const rec = r ? ` College basketball picks like this at 70%+ have landed ${r.landed} of ${r.n} (${Math.round(r.landed / r.n * 100)}%) against ${Math.round(r.quoted * 100)}% quoted.` : "";
-  return `<span class="ctier ${t}" title="${label}: ${what}.${rec} Display only: the model's number is unchanged.">${label}</span>`;
+  return `<span class="ctier ${t}" title="${label}: ${what}.${rec} Display only: the tier changes no number on the row.">${label}</span>`;
 }
 function tierKey(){
   const items = Object.keys(TIER_TEXT).map(t => {
@@ -5607,7 +5616,7 @@ function tierKey(){
   }).join("");
   return `<p class="tierkey"><b>Tiers for picks at 70%+</b>, by venue and the bookmakers' line: ${items}<br>
     Banker: at home, favoured by 12+ points. Solid: at home, no line posted. Caution: a neutral court, or favoured by 6 to 12.
-    Leave out: away, or favoured by under 6. Games more than ${TIER_WAIT_H} hours away show their tier once the line is out. The model's number is unchanged.</p>`;
+    Leave out: away, or favoured by under 6. Games more than ${TIER_WAIT_H} hours away show their tier once the line is out. A tier changes no number on the row.</p>`;
 }
 /* A college basketball pick in November-December whose side has played three
    or more games this season and lost more than it has won is marked "Behind
@@ -5674,6 +5683,47 @@ function bookGap(g, sport){   // the model's lead over the bookmakers for the ro
 function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter: the star's rule reads this
   const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
   return !!b && conf - b.fair >= BOOK_GAP;
+}
+/* 9 Dec 2026 (Douglas: "I need this platform to be able to learn from itself
+   continuously and iteratively improve the accuracy of predictions"; "Build
+   all"). The learning loop (learn.py) may re-rate a sports row: where the
+   sport's own record shows the bookmakers' number is the better forecast, the
+   row's percentage is the bookmakers' fair chance from the line ESPN shows,
+   and the row keeps the model's own call (g.model) and what moved it
+   (g.rated). The chip shows what the model alone made the row's pick, when
+   the two are 5+ points apart or the pick turned round; the open row says it
+   in full (ratedLine). Display only: every number here is as published. */
+const RATED_GAP = 0.05;
+function ratedOf(g){   // {by, model: the model's chance for the row's pick, turned, pick, fair, offset} or null
+  if(!g || !g.rated || !g.model || g.model.pHome == null || !g.pick) return null;
+  const m = g.pick === g.home ? g.model.pHome : 1 - g.model.pHome;
+  // g.rated.fair is the bookmakers' fair chance of a HOME win: turned here to the row's pick
+  const f = g.rated.fair == null ? null : g.pick === g.home ? g.rated.fair : 1 - g.rated.fair;
+  return {by: g.rated.by, model: m, turned: !!g.model.pick && g.model.pick !== g.pick, pick: g.model.pick,
+          fair: f, offset: g.rated.offset, w: g.rated.w};
+}
+function ratedChip(g){
+  const r = ratedOf(g);
+  if(!r || !(r.turned || Math.abs(r.model - (g.confidence || 0)) >= RATED_GAP)) return "";
+  const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
+  const src = r.by === "bookmakers" ? "the bookmakers' line"
+    : r.by === "blend" ? `a blend of the model and the bookmakers' line (${Math.round((r.w || 0) * 100)}% the line)`
+    : "the model's number corrected from this sport's live record";
+  const tip = r.turned
+    ? `The model alone picked ${ogEsc(r.pick)} (${100 - m}%). The rating is taken from ${src}, which makes ${ogEsc(g.pick)} ${c}%.`
+    : `The model alone gives ${ogEsc(g.pick)} ${m}%. The rating, ${c}%, is taken from ${src}.`;
+  return `<span class="flagged gap rated" title="${tip} On this sport's graded record that has been the better forecast, so the site rates the game from it.">Model ${m}</span>`;
+}
+function ratedLine(g){
+  const r = ratedOf(g);
+  if(!r) return "";
+  const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
+  const fairTxt = r.fair == null ? "" : ` (their fair chance for ${ogEsc(g.pick)} is ${Math.round(r.fair * 100)}%)`;
+  const from = r.by === "bookmakers" ? `the bookmakers' line${fairTxt}`
+    : r.by === "blend" ? `a blend of the model and the bookmakers' line, ${Math.round((r.w || 0) * 100)}% the line${fairTxt}`
+    : "the model's number, corrected from this sport's own graded record";
+  return ` <b>Rated from ${from}.</b> The model alone ${r.turned ? `picked ${ogEsc(r.pick)} at ${100 - m}%` : `makes it ${m}%`}. `
+    + `The site re-rates a sport only while its own results show the other number has been the better forecast, and checks that on every build.`;
 }
 function bookGapChip(g, sport){
   const b = bookGap(g, sport), conf = b && b.conf;
@@ -5856,8 +5906,8 @@ function sportDetail(g){
     <a href="${gSearch(g.label + " " + name + " standings")}" target="_blank" rel="noopener">${g.label} table ↗</a></div>`;
   const T = SPORT_K[g.tier] ?? 0;
   const verdict = `<div class="why" style="border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:0">
-      <b>${T ? `${g.tier} read on ${g.pick}` : "No read"}</b> at ${pct(g.confidence)}%. ${accLine(g.accuracy)}
-      ${T ? "" : " At this level the model cannot really separate them."}</div>`;
+      <b>${T ? `${g.tier} read on ${g.pick}` : "No read"}</b> at ${pct(g.confidence)}%. ${accLine(g.accuracy, g)}
+      ${T ? "" : " At this level the model cannot really separate them."}${ratedLine(g)}</div>`;
   const gap = (g.eloH + (g.hfa || 0)) - g.eloA;
   const why = g.sport === "tennis" ? `<div class="why">${g.why || ""}</div>` : `<div class="why">
       Rated <em>${g.eloH}</em> against <em>${g.eloA}</em>${g.hfa ? `, plus <em>${g.hfa}</em> for playing at home` : g.neutral ? ", neutral venue" : ""}:
@@ -6141,7 +6191,7 @@ function pinnedRow(g, i, date){
     <div class="pred"><span class="pin-st ${cls}">${label}</span>${detail ? `<small>${detail}</small>` : ""}${g.sport === "tennis" && tennisSets(r.note) ? `<small class="sets">${tennisSets(r.note)}</small>` : ""}</div>
     <div class="side away"><div class="club${g.side === "a" ? " pick" : ""}"><span>${g.away}</span></div>
       <div class="stat">${r.note || (cls === "live" || cls === "due" ? "Frozen at the pre-start price" : "")}</div></div>
-    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}</button>`;
+    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}</button>`;
   liveWatch(line.querySelector(".pred"), g, g.date);
   // 21 Nov 2026 (Douglas: "Why do some cards not clickable to reveal further
   // info and links"): a started game is drawn from its pre-start copy, which
@@ -6224,7 +6274,7 @@ function sportRow(g, i, showSport, host){
     <div class="pred" aria-hidden="true"></div>
     <div class="side away"><div class="club${!homePick?" pick":""}"><span>${g.away}</span>${winStar(g, g.sport, "a")}</div>
       <div class="stat">${g.statA || ratingStat(g.eloA, g.gamesA, "games")}</div></div>
-    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}`;
+    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}`;
   btn.dataset.oid = id;
   btn.addEventListener("click", () => holdPlace(btn, id, () => { state.open = state.open === id ? null : id; rerenderOpen(); }));
   line.appendChild(star); line.appendChild(btn);

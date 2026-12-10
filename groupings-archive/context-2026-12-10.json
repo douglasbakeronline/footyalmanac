@@ -1,0 +1,156 @@
+{
+ "Charlotte Hornets v New York Knicks|New York Knicks": {
+  "at": "2026-12-09T22:14:43Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Anunoby (hamstring) practised fully and is expected back but is listed day-to-day, Clarkson is out, and Charlotte are without Kon Knueppel (hamstring).",
+  "numbers": "Knicks are 12-11, seventh in the East, with 2518 points for and 2449 against, a 5-5 record over their last 10 and five straight losses. Hornets are 5-16, 14th, have won once in their last ten, and their last five defeats were each by six points or fewer.",
+  "reads": 1,
+  "reason": "Knicks have lost five straight, their worst run of the season, and Anunoby's hamstring is unresolved. Charlotte are 5-16 and without Knueppel, but the price is short.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Slumping Knicks seek turnaround against struggling Hornets",
+    "url": "https://www.kmjnow.com/2026/12/09/slumping-knicks-seek-turnaround-against-struggling-hornets/"
+   },
+   {
+    "title": "Knicks bring a five-game skid to Charlotte to face the Hornets",
+    "url": "https://hoopsnightly.com/games/2026-12-10-nyk-at-cha"
+   },
+   {
+    "title": "New York faces Charlotte, seeks to break 5-game slide - ABC News",
+    "url": "https://abcnews.com/Sports/wireStory/new-york-faces-charlotte-seeks-break-5-game-138778025"
+   },
+   {
+    "title": "Knicks Get Major OG Anunoby Injury Update Ahead of Hornets Game",
+    "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-og-anunoby-injury-update-hornets/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "LA Clippers v Houston Rockets|Houston Rockets": {
+  "at": "2026-12-09T21:59:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Rockets have no injuries listed; the Clippers are without Bradley Beal and Jordan Miller, with Yanic Konan Niederhauser day-to-day with a toe problem.",
+  "numbers": "Rockets: 2nd in the West at 18-5, six straight wins and 8-2 in their last 10, scoring about 121 and allowing 111 over that stretch. Clippers: 14th in the West at 5-17, 109.6 scored and 115.4 allowed per game, 1-5 in their last six, 4-6 at home.",
+  "reads": 1,
+  "reason": "Houston are 18-5, second in the West, on a six-game win streak with no injuries, against a 5-17 Clippers side missing Beal and Miller.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Los Angeles faces Houston, aims to stop home losing streak - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/los-angeles-faces-houston-aims-070344028.html"
+   },
+   {
+    "title": "Rockets vs. Clippers (Dec 10, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers"
+   },
+   {
+    "title": "Rockets' Alperen Sengun Gets Major MVP Boost Amid Stellar Season - Heavy",
+    "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-mvp-boost-stellar-season"
+   },
+   {
+    "title": "LA Clippers Schedule, Results, Records - Covers",
+    "url": "https://www.covers.com/sport/basketball/nba/teams/main/la-clippers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Los Angeles Lakers v Utah Jazz|Los Angeles Lakers": {
+  "at": "2026-12-10T01:31:54Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Utah are without Lauri Markkanen (hand), Jaren Jackson Jr. (knee) and Josh Green (ankle), and Svi Mykhailiuk (calf) is a game-time decision. Luka Doncic (calf) and Austin Reaves (heel) are listed as game-time decisions for the Lakers, and both teams have had three days' rest.",
+  "numbers": "Lakers 18-5, third in the West, 8-2 at home, 7-3 in their last 10, scoring 117.4 and conceding 111.6, with 4 wins in their last 6 games. Jazz 6-18, 13th, 3-8 away, and won their last game 136-109 against Milwaukee.",
+  "reads": 1,
+  "reason": "Third-placed Lakers are 18-5 and at home after five road games, against 13th-placed Utah, who are missing Markkanen, Jackson and Green. Doncic and Reaves are only game-time calls.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Jazz vs. Lakers (Dec 10, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers"
+   },
+   {
+    "title": "Preview: Utah Jazz vs. Los Angeles Lakers - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/basketball/utah-jazz/preview/utah-jazz-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_610747.html"
+   },
+   {
+    "title": "Jazz at Lakers Thursday, December 10 - Hoopsnightly",
+    "url": "https://hoopsnightly.com/games/2026-12-10-uta-at-lal"
+   },
+   {
+    "title": "Los Angeles Lakers Roster, Record & Schedule - Hoop-Fusion",
+    "url": "https://www.hoop-fusion.com/team/los-angeles-lakers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Heat v Cleveland Cavaliers|Miami Heat": {
+  "at": "2026-12-10T01:02:59Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Giannis Antetokounmpo (toe) and Klay Thompson (ankle) are questionable for Miami, while Cleveland's Evan Mobley is listed probable (reports conflict on whether he is out), with Nae'Qwan Tomlin and Norchad Omier out.",
+  "numbers": "Miami are third in the East at 14-8 (8-3 at home), scoring 118.5 and conceding 118.4, and are 8-2 in their last 10. Cleveland are eighth at 10-13 (3-7 away), scoring 116.4 and conceding 117.1, and have lost five of their last six.",
+  "reads": 1,
+  "reason": "Miami have only two days' rest after Monday's 138-110 loss at Indiana, and Giannis Antetokounmpo and Klay Thompson are both questionable, though Cleveland lack Evan Mobley.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cavaliers at Heat: Miami hosts Cleveland with Mobley out",
+    "url": "https://hoopsnightly.com/games/2026-12-10-cle-at-mia"
+   },
+   {
+    "title": "Heat's Antetokounmpo and Thompson questionable for Cavaliers game",
+    "url": "https://www.newsminimalist.com/articles/heats-antetokounmpo-and-thompson-questionable-for-cavaliers-game-ef5d37a4"
+   },
+   {
+    "title": "Miami Heat Conference Standings - NBA",
+    "url": "https://www.foxsports.com/nba/miami-heat-team-standings"
+   },
+   {
+    "title": "Cavaliers Announce Good News Before Heat Game - Athlon",
+    "url": "https://athlonsports.com/nba/cleveland-cavaliers/evan-mobley-injury-status-cavaliers-heat-december-10-2026"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Sacramento Kings v Minnesota Timberwolves|Minnesota Timberwolves": {
+  "at": "2026-12-10T01:31:54Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Edwards, DiVincenzo and Clark are out for Minnesota, and Ball and McDaniels are day-to-day. Sacramento are without LaVine and Simmons.",
+  "numbers": "Minnesota are 18-6 and fourth in the West, 8-2 on the road, 8-2 in their last ten and on a four-game win streak. Sacramento are 2-20, 15th in the West, 1-12 at home and have won one of their last ten. Minnesota won the first meeting 116-98.",
+  "reads": 1,
+  "reason": "Minnesota are fourth in the West on a four-game win streak and are 15-5 without Edwards. Sacramento are 2-20 with nine losses in ten, and LaVine is out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Timberwolves vs. Kings (Dec 10, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937116/timberwolves-kings"
+   },
+   {
+    "title": "Timberwolves Aim for 7th Straight Road Win at Kings",
+    "url": "https://news-usa.today/timberwolves-aim-for-7th-straight-road-win-at-kings/"
+   },
+   {
+    "title": "Timberwolves visit Kings on a four-game win streak, minus Edwards and Ball",
+    "url": "https://hoopsnightly.com/games/2026-12-10-min-at-sac"
+   },
+   {
+    "title": "The Minnesota Timberwolves Are One of the NBA's Deepest Teams - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-one-nba-deepest-172047640.html"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
