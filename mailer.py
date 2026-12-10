@@ -861,7 +861,19 @@ def snapshot(day, src, now=None, mail=None):
             "cards": [_group(g) for g in cards],
             "cardShort": None if cards else card_short_text(gd.get("cardShort")),
             "edge": [{"pick": e["pick"], "opp": e["opp"], "oppOdds": e.get("oppOdds"), "comp": e.get("comp"), "kickoff": e.get("kickoff"),
-                      "odds": e.get("odds"), "best": e.get("best")} for e in edge_picks(src, day)]}
+                      "odds": e.get("odds"), "best": e.get("best")} for e in edge_picks(src, day)],
+            # 10 Dec 2026 (Douglas: "make sure its all fully tracked"): the Scale section Scale
+            # subscribers got, by archive key, so mail_page.py grades it from scale-archive/
+            "scale": _scale_snap(src, day)}
+
+
+def _scale_snap(src, day):
+    picks, groups = scale_day(src, day)
+    return {"picks": [{"key": p.get("key"), "sport": p.get("sport"), "pick": p.get("pick"), "home": p.get("home"), "away": p.get("away"),
+                       "start": p.get("start"), "bet": p.get("bet"), "conf": p.get("conf"), "chance": p.get("chance"),
+                       "price": p.get("price"), "est": p.get("est")} for p in picks],
+            "groups": [{"kind": g.get("kind"), "name": g.get("name"), "legs": list(g.get("legs") or []), "chance": g.get("chance"),
+                        "price": g.get("price"), "est": g.get("est")} for g in groups]}
 
 
 def keep(day, src, now=None, mail=None, folder=None):
