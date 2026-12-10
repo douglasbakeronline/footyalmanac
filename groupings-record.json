@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-10T01:05:25Z",
+ "graded": "2026-12-10T01:33:28Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 168,
-   "won": 141,
-   "rate": 0.8393,
-   "quoted": 0.8745,
-   "returned": 157.06,
-   "ret": -0.0651
+   "n": 169,
+   "won": 142,
+   "rate": 0.8402,
+   "quoted": 0.8751,
+   "returned": 158.06,
+   "ret": -0.0647
   },
   "notAtBook": {
-   "n": 348,
-   "won": 325,
-   "rate": 0.9339,
-   "quoted": 0.918
+   "n": 349,
+   "won": 326,
+   "rate": 0.9341,
+   "quoted": 0.9182
   },
   "unchecked": {
    "n": 56,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 86,
-     "won": 75,
-     "rate": 0.8721,
-     "quoted": 0.913,
-     "returned": 79.83,
-     "ret": -0.0717
+     "n": 87,
+     "won": 76,
+     "rate": 0.8736,
+     "quoted": 0.9137,
+     "returned": 80.83,
+     "ret": -0.0709
     },
     "notAtBook": {
-     "n": 333,
-     "won": 310,
-     "rate": 0.9309,
-     "quoted": 0.9206
+     "n": 334,
+     "won": 311,
+     "rate": 0.9311,
+     "quoted": 0.9208
     },
     "unchecked": {
      "n": 13,
@@ -757,11 +757,11 @@
    "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
    "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
    "football|al qadsiah|al fateh|2026-12-11": 1.18,
-   "nba|los angeles lakers|utah jazz|2026-12-11": -1,
-   "nba|sacramento kings|minnesota timberwolves|2026-12-11": -1,
+   "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
+   "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.25,
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
    "ncaab|virginia tech hokies|maryland eastern shore hawks|2026-12-11": -1,
-   "ncaab|fordham rams|bryant bulldogs|2026-12-11": -1,
+   "ncaab|fordham rams|bryant bulldogs|2026-12-11": 0,
    "ncaab|mcneese cowboys|southern miss golden eagles|2026-12-11": 0,
    "ncaab|rice owls|nicholls colonels|2026-12-11": 0,
    "ncaab|california golden bears|se louisiana lions|2026-12-11": 0,
@@ -827,20 +827,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 38,
+   "legs": 39,
    "landed": 26,
-   "rate": 0.6842,
-   "model": 0.7743,
-   "fair": 0.7304,
-   "zModel": -1.37
+   "rate": 0.6667,
+   "model": 0.7738,
+   "fair": 0.7287,
+   "zModel": -1.65
   },
   "caution": {
-   "legs": 50,
-   "landed": 31,
-   "rate": 0.62,
-   "model": 0.7542,
-   "fair": 0.6944,
-   "zModel": -2.27
+   "legs": 52,
+   "landed": 33,
+   "rate": 0.6346,
+   "model": 0.7625,
+   "fair": 0.6998,
+   "zModel": -2.24
   },
   "against": {
    "legs": 1,
@@ -852,20 +852,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 24,
+    "legs": 25,
     "landed": 17,
-    "rate": 0.7083,
-    "model": 0.8032,
-    "fair": 0.7605,
-    "zModel": -1.21
+    "rate": 0.68,
+    "model": 0.8013,
+    "fair": 0.7566,
+    "zModel": -1.57
    },
    "caution": {
-    "legs": 9,
-    "landed": 6,
-    "rate": 0.6667,
-    "model": 0.802,
-    "fair": 0.7828,
-    "zModel": -1.07
+    "legs": 11,
+    "landed": 8,
+    "rate": 0.7273,
+    "model": 0.8326,
+    "fair": 0.7997,
+    "zModel": -0.99
    },
    "against": {
     "legs": 1,
