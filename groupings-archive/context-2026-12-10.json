@@ -1,4 +1,32 @@
 {
+ "Austin Peay Governors v Air Force Falcons|Austin Peay Governors": {
+  "at": "2026-12-10T11:07:51Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "No injury, suspension or illness reports found; Air Force has lost three straight road games and is 0-3 away.",
+  "numbers": "Austin Peay: 3-6 overall, 3-2 at home, 75.8 points scored per game (215th nationally) and 75.1 allowed (247th), +6 differential. Air Force: 6-4, 84.5 scored and 82.7 allowed per game, +18 differential; no last-six results found for either side.",
+  "reads": 1,
+  "reason": "Austin Peay is 3-6 against Air Force's 6-4, and the Falcons outscore opponents while the Governors have won only three.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Austin Peay vs. Air Force: Free Live Stream, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/austin-peay-vs-air-force-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Air Force Falcons vs Austin Peay Governors Prediction, 12/10/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/air-force-falcons-vs-austin-peay-governors-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Air Force Falcons vs Austin Peay Governors Prediction & Odds, December 10, 2026",
+    "url": "https://bangthebook.com/air-force-falcons-vs-austin-peay-governors-prediction-2026-12-10/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Charlotte Hornets v New York Knicks|New York Knicks": {
   "at": "2026-12-09T22:14:43Z",
   "call": "doubt",
@@ -121,6 +149,36 @@
   ],
   "verdict": "clear"
  },
+ "McNeese Cowboys v Southern Miss Golden Eagles|McNeese Cowboys": {
+  "at": "2026-12-10T11:07:51Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found for McNeese; no Southern Miss injury report was confirmed.",
+  "numbers": "McNeese are 6-2 and third in the Southland, averaging 84.0 points and allowing 73.3. Southern Miss are 5-6 after three straight losses, averaging 79.1 points and allowing 80.6. I did not find a full last-six results list for either side.",
+  "reads": 1,
+  "reason": "McNeese Cowboys are 6-2 with four straight wins and no reported injuries, while Southern Miss are 5-6 and have lost three straight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night - McNeese State University Athletics",
+    "url": "https://mcneesesports.com/news/2026/12/9/mens-basketball-mbb-preview-mcneese-hosts-southern-miss-on-thursday-night.aspx"
+   },
+   {
+    "title": "McNeese vs. Southern Miss: Free Live Stream, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/mcneese-vs-southern-miss-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "College Basketball Preview, Picks, and Best Bets for December 10 - Sports Gambling Podcast",
+    "url": "https://www.sportsgamblingpodcast.com/2026/12/09/college-basketball-preview-picks-and-best-bets-for-december-10-2/"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 03, 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Miami Heat v Cleveland Cavaliers|Miami Heat": {
   "at": "2026-12-10T01:02:59Z",
   "call": "doubt",
@@ -185,6 +243,28 @@
   ],
   "verdict": "caution"
  },
+ "Rice Owls v Nicholls Colonels|Rice Owls": {
+  "at": "2026-12-10T11:07:51Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no current injury or absence report was found for Rice, and the Nicholls preview names no key absences.",
+  "numbers": "Rice are 7-3 overall and 3-1 at home, allowing 78.1 points per game and scoring about 8.8 more per game than Nicholls. Nicholls are 2-8 overall and 0-2 in the Southland, 0-4 away, and average 69.3 points per game. Last-six results and league table positions were not found for either side.",
+  "reads": 1,
+  "reason": "Rice Owls are unbeaten at home in this preview, and no current injury, rotation, travel or coaching issue was found against them, while Nicholls has lost six straight road games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Nicholls State visits Rice on 6-game road slide - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/nicholls-state-visits-rice-6-092510607.html"
+   },
+   {
+    "title": "Nicholls State Colonels at Rice Owls Mens Basketball - AXS",
+    "url": "https://www.axs.com/events/1680191/nicholls-state-colonels-at-rice-owls-mens-basketball-tickets"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Sacramento Kings v Minnesota Timberwolves|Minnesota Timberwolves": {
   "at": "2026-12-10T01:31:54Z",
   "call": "banker",
@@ -211,6 +291,36 @@
    {
     "title": "The Minnesota Timberwolves Are One of the NBA's Deepest Teams - Yahoo Sports",
     "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-one-nba-deepest-172047640.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "St. Thomas Tommies v UNC Asheville Bulldogs|St. Thomas Tommies": {
+  "at": "2026-12-10T11:07:51Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No injury, suspension, illness or confirmed line-up reports were found for either side.",
+  "numbers": "St. Thomas is 6-7 (0-0 Summit) and scores 82.8 points per game (85th nationally) while allowing 73.4 (209th). UNC Asheville is 5-6, scores 80.9 (116th) and allows 80.0 (324th); its last three were wins, but I could not confirm the last six for either side.",
+  "reads": 1,
+  "reason": "No flag applies: St. Thomas, 6-7 and at home, has no reported absences or schedule clash, and UNC Asheville arrives 5-6 on a three-game winning streak.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "St. Thomas vs. UNC Asheville: Free Live Stream, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/st-thomas-vs-unc-asheville-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "UNC Asheville visits Lorenz and St. Thomas - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-asheville-visits-lorenz-st-092421949.html"
+   },
+   {
+    "title": "2026\u201327 St. Thomas Tommies (Minnesota) men's basketball team - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_St._Thomas_Tommies_(Minnesota)_men%27s_basketball_team"
+   },
+   {
+    "title": "UNC Asheville Bulldogs 2026-27 Regular Season NCAAM Fixtures - ESPN",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2427"
    }
   ],
   "verdict": "clear"
