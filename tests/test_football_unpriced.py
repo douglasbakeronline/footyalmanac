@@ -190,6 +190,17 @@ class FootballUnpriced(unittest.TestCase):
         self.assertEqual(r["matched"], 1)
         self.assertNotIn("miss", r)
 
+    def test_af_spelling_hamkam(self):
+        """10 Dec 2026 08:27 build: Viking FK v Hamarkameratene, Eliteserien,
+        noFixture beside API-Football's "Viking v Ham-Kam"."""
+        t = date.today().isoformat()
+        book = [{"bookmakers": [{"name": "Book A", "bets": [{"id": 1, "values": [
+            {"value": "Home", "odd": "1.30"}, {"value": "Draw", "odd": "5.5"}, {"value": "Away", "odd": "9.0"}]}]}]}]
+        r = self.run_price([leg(t, "Viking FK", "Hamarkameratene", "Eliteserien")],
+                           [fx(96, t, "Viking", "Ham-Kam")], {96: book})
+        self.assertEqual(r["matched"], 1)
+        self.assertNotIn("miss", r)
+
     def test_af_spellings_26_nov(self):
         """26 Nov 2026 00:14 build: four board names noFixture beside their fixture
         (WSG Wattens, Rennes, Los Angeles FC, Dynamo), each club's every pool row
