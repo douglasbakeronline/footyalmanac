@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-10-opp-6to9: Card legs with the opposition priced 6 to 9 (tag pending)
+
+**What changed:** nothing on the page. A note only.
+**Evidence:** live 10 of 17 v 12.2 expected (z -1.2); on the seasons, 6-9 legs landed 73.3% v 67.5% modelled pooled (322 legs, p 0.007), above the model in both seasons; 7-9 77.1% v 68.3%; only the 6-7 slice (18 check legs) agrees with live. Gate not met.
+**Files:** `claude/card-opp-6to9-live-2026-12-10.md`.
+**Not changed:** `CARD_OPP_MIN`, `CARD_MODEL_OPP_MIN`, any Card rule.
+**Roll back:** delete the note.
+
 ## 2026-12-10-floor130-row: the 1.30 floor read nightly by the Card review (tag pending)
 
 **For a reader:** nothing on the page changes. The nightly Card review's decisions table gains a row for `m7floor130` (no Card leg under 1.30, pre-registered on 9 Dec, #727), read by the whole gate like `m7near5`: the pool at the first and last price, 100+ legs, p(worse) 0.30 or under at each, ahead on both football-data seasons; a pass goes to Douglas.
