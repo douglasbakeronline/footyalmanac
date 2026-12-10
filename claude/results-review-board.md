@@ -280,3 +280,17 @@ grade in the current files.
 
 Added `tests/test_grading_unplayed.py` to pin these rules (every `NOT_PLAYED` status,
 `not_played`'s walked-history guard, walkover by note, retirement graded).
+
+## Grading audit, 10 Dec 2026 (Susie, Results Auditor)
+
+**Outcome: report only. No grading bug found, no code change.** The evidence does not fail a gate; there was nothing to fix.
+
+Independent source this time: ESPN's public scoreboards were reachable from the sandbox (they were not on 3 Dec).
+
+- Football: 1,251 graded rows dated 5 to 10 Dec checked against ESPN's `soccer/all` scoreboard by day and normalised club names. 265 matched by name and played; **265 agree on the full-time score, 0 differ**. The other 986 are leagues or spellings the all-soccer board does not carry (not wrong, not checked).
+- US sports and college (NBA, NFL, MLB, NCAA): the latest 400 graded rows, matched by ESPN event id. 137 found and completed, **137 agree, 0 differ**; the rest sit on another UTC day than the `when` date used for the lookup (not checked).
+- Whole-file consistency, every row: football 18,413 graded, `actual` matches `result`, `won == (pick == actual)`, no duplicate league/date/pair, none published at or after kick-off except 1,620 `legacy-unverified` rows with no publish stamp (by design). Sports 2,962 rows: winner and `ok` agree with the score on all, no tie graded, no pick published after the start, 29 void (23 not played, 6 ties). Tennis 1,582 graded, 26 void; walkovers and cancellations void, retirements graded (the result stands), as in the 3 Dec audit.
+
+Handling re-read: `sports.NOT_PLAYED` statuses, ties void, tennis walkover by note or status void, an unplayed priced pair void. `tests/test_grading_unplayed.py` (3 Dec) pins these and still applies. Tennis was not re-checked against an outside source this run (the 18 Nov first-set retirement policy question is still Douglas's).
+
+**Not changed:** any grader, model, record file.
