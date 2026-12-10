@@ -1,31 +1,117 @@
 {
+ "AFC Bournemouth v Viktoria Plzen|AFC Bournemouth": {
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "No new Bournemouth injuries reported: Diakit\u00e9 suspended, Araujo, T\u00f3th and S\u00e1nchez out; Plzen are without Jemelka; line-ups not yet published.",
+  "numbers": "Bournemouth top the Europa League table with five wins from five, 13 scored and 3 conceded. Plzen are 19th with six points from two wins and three defeats.",
+  "reads": 2,
+  "reason": "Marco Rose says he will have to rotate with Arsenal away on Sunday; Evanilson is expected to be kept back and Diakit\u00e9 is suspended.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bournemouth vs Plzen team news and predicted line-ups",
+    "url": "https://starting11.com/fixtures/bournemouth-vs-plzen"
+   },
+   {
+    "title": "Bournemouth v Viktoria Plzen preview",
+    "url": "https://club.betcity.nl/voorbeschouwingen/bournemouth-viktoria-plzen"
+   },
+   {
+    "title": "UEFA Europa League: Bournemouth v Viktoria Plzen squads",
+    "url": "https://www.uefa.com/uefaeuropaleague/match/2050158--bournemouth-vs-viktoria-plzen/lineups/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Austin Peay Governors v Air Force Falcons|Austin Peay Governors": {
-  "at": "2026-12-10T11:07:51Z",
+  "at": "2026-12-10T12:52:13Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "No injury, suspension or illness reports found; Air Force has lost three straight road games and is 0-3 away.",
-  "numbers": "Austin Peay: 3-6 overall, 3-2 at home, 75.8 points scored per game (215th nationally) and 75.1 allowed (247th), +6 differential. Air Force: 6-4, 84.5 scored and 82.7 allowed per game, +18 differential; no last-six results found for either side.",
+  "model": "desk",
+  "news": "Nothing significant: no absences are reported for either side.",
+  "numbers": "Austin Peay are 3-6 and 3-2 at home, scoring 75.8 a game and allowing 75.1. Air Force are 6-4 but 0-3 in true road games, scoring 84.5 a game.",
   "reads": 1,
-  "reason": "Austin Peay is 3-6 against Air Force's 6-4, and the Falcons outscore opponents while the Governors have won only three.",
+  "reason": "Austin Peay have the worse record, three wins from nine against Air Force's six from ten, and lost by 18 at home to Kennesaw State last time.",
   "rule": 2,
   "sources": [
    {
-    "title": "Austin Peay vs. Air Force: Free Live Stream, TV Channel, How to Watch",
+    "title": "Austin Peay Men's Basketball welcomes Air Force to F&M Bank Arena Thursday Night",
+    "url": "https://www.clarksvilleonline.com/2026/12/09/austin-peay-mens-basketball-welcomes-air-force-to-fm-bank-arena-thursday-night/"
+   },
+   {
+    "title": "APSU Men's Basketball Drops Home Contest Against Kennesaw State 84-66",
+    "url": "https://www.clarksvilleonline.com/2026/12/05/apsu-mens-basketball-drops-home-contest-against-kennesaw-state-84-66/"
+   },
+   {
+    "title": "Air Force visits Austin Peay following Collins' 32-point game",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/air-force-visits-austin-peay-092424932.html"
+   },
+   {
+    "title": "Austin Peay vs. Air Force: how to watch",
     "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/austin-peay-vs-air-force-free-live-stream-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Air Force Falcons vs Austin Peay Governors Prediction, 12/10/2026",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/air-force-falcons-vs-austin-peay-governors-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
-   },
-   {
-    "title": "Air Force Falcons vs Austin Peay Governors Prediction & Odds, December 10, 2026",
-    "url": "https://bangthebook.com/air-force-falcons-vs-austin-peay-governors-prediction-2026-12-10/"
    }
   ],
   "verdict": "caution"
+ },
+ "Bayer Leverkusen v Besiktas|Bayer Leverkusen": {
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Leverkusen are now also without Eichhorn through illness and Lucas V\u00e1zquez through injury, with Andrich and Terrier still out; line-ups not yet published.",
+  "numbers": "Earlier read: Leverkusen fourth and Besiktas seventh in the Europa League table, two points apart. Leverkusen play Werder Bremen away three days later.",
+  "reads": 2,
+  "reason": "Leverkusen sit fourth and Besiktas seventh, two points apart in the Europa League table, though Besiktas are without Vlahovi\u0107, Agbadou and Murillo.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bayer Leverkusen vs Besiktas team news and predicted line-ups",
+    "url": "https://starting11.com/fixtures/bayer-leverkusen-vs-besiktas"
+   },
+   {
+    "title": "UEFA Europa League: Leverkusen v Besiktas squads",
+    "url": "https://www.uefa.com/uefaeuropaleague/match/2050147--leverkusen-vs-besiktas/lineups/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "California Golden Bears v SE Louisiana Lions|California Golden Bears": {
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nojus Indrusaitis was a late scratch at Utah but played a team-high 32 minutes against Vanderbilt; no player is listed as out for tonight.",
+  "numbers": "Cal are 7-3, with wins at Utah and over Minnesota before an 87-70 home defeat by Vanderbilt. Southeastern Louisiana are 5-5 and have won two in a row, both at home.",
+  "reads": 1,
+  "reason": "Cal are 7-3 and had won five straight before losing to Vanderbilt; top scorer Indrusaitis played 32 minutes then after an injury scare.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cal Stays Home For Two More Tests",
+    "url": "https://calbears.com/news/2026/12/8/mens-basketball-cal-stays-home-for-two-more-tests"
+   },
+   {
+    "title": "Coming off Power 4 wins, Cal faces Tyler Rolison, Southeastern Louisiana",
+    "url": "https://www.921theticket.com/2026/12/09/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
+   },
+   {
+    "title": "Following Vanderbilt loss, Bears prepare for pair of nonconference matchups",
+    "url": "https://www.dailycal.org/sports/msports/basketball/following-vanderbilt-loss-bears-prepare-for-pair-of-nonconference-matchups/article_cb29c2cc-80a2-4b3a-abdf-9204aef66f80.html"
+   }
+  ],
+  "verdict": "clear"
  },
  "Charlotte Hornets v New York Knicks|New York Knicks": {
   "at": "2026-12-09T22:14:43Z",
@@ -60,121 +146,138 @@
   "verdict": "caution"
  },
  "Fordham Rams v Bryant Bulldogs|Fordham Rams": {
-  "at": "2026-12-10T10:26:39Z",
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Rikus Schulte missed four straight Fordham games through late November, but I found no current update on his status, and Fordham has still won 10 of 12 without him.",
-  "numbers": "Fordham is 10-2 overall, scoring 89 and conceding 88 in its last game, and 104 scored and 56 conceded in its one before. Bryant is 5-7. I could not confirm either side's last six results or 2026-27 conference table positions.",
+  "model": "desk",
+  "news": "No Fordham absences are reported; Bryant's second scorer Duane Thompson did not play at Kentucky on Tuesday.",
+  "numbers": "Fordham are 10-2 and have won their last five, the latest 89-88 over FDU on Monday. Bryant are 5-7 and lost 75-42 at Kentucky two days ago.",
   "reads": 1,
-  "reason": "Fordham is 10-2 and unbeaten at home against a 5-7 Bryant side, with no confirmed absences, rotation issues or motive problems found.",
+  "reason": "Fordham are 10-2 and have won five straight; Bryant are 5-7, lost by 33 at Kentucky on Tuesday and may lack Duane Thompson.",
   "rule": 2,
   "sources": [
    {
-    "title": "Men's Basketball Gets By FDU Behind Lateef Patrick, Jr.'s Career-High - Fordham University Athletics",
-    "url": "https://fordhamsports.com/news/2026/12/7/mens-basketball-mens-basketball-gets-by-fdu-behind-lateef-patrick-jrs-career-high.aspx"
+    "title": "Men's Basketball Visits Fordham Thursday Night",
+    "url": "https://bryantbulldogs.com/news/2026/12/9/mens-basketball-mens-basketball-visits-fordham-thursday-night.aspx"
    },
    {
-    "title": "Bryant visits Fordham after Patrick's 34-point game - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/bryant-visits-fordham-patricks-34-092334490.html"
+    "title": "Rams survive in track-meet against FDU; host Bryant",
+    "url": "https://fordhamhoopsfan.substack.com/p/rams-survive-in-track-meet-against"
    },
    {
-    "title": "Bryant Bulldogs vs Fordham Rams Prediction, 12/10/2026 - Doc's Sports",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/bryant-bulldogs-vs-fordham-rams-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
+    "title": "Bryant Bulldogs at Fordham Rams, 10 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464224-bryant-bulldogs-at-fordham-rams-2026-12-10/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Illinois State Redbirds v Long Beach State Beach|Illinois State Redbirds": {
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: no player statuses are reported for either side.",
+  "numbers": "Illinois State are 5-5 and 3-0 at home, scoring 83.0 a game and allowing 69.9; they lost 63-54 at Chicago State last time. Long Beach State are 4-6, scoring 72.4 and allowing 79.4.",
+  "reads": 1,
+  "reason": "Illinois State are unbeaten at home and no absences are reported; Long Beach State are 1-5 on the road and lost at San Jose State on Tuesday.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Long Beach State vs Illinois State Basketball Prediction",
+    "url": "https://bangthebook.com/long-beach-state-beach-vs-illinois-state-redbirds-prediction-2026-12-10/"
    },
    {
-    "title": "Kevin Odih and Lateef Patrick, Jr. Lead Men's Basketball Past Mercy - Fordham University Athletics",
-    "url": "https://fordhamsports.com/news/2026/11/25/mens-basketball-kevin-odih-and-lateef-patrick-jr-lead-mens-basketball-past-mercy.aspx"
+    "title": "Illinois State vs. Long Beach State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/illinois-state-vs-long-beach-state-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Long Beach State vs Illinois State Prediction 12/10/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/long-beach-state-vs-illinois-state-prediction-12-10-2026-todays-college-basketball-picks/"
    }
   ],
   "verdict": "clear"
  },
  "LA Clippers v Houston Rockets|Houston Rockets": {
-  "at": "2026-12-09T21:59:03Z",
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Rockets have no injuries listed; the Clippers are without Bradley Beal and Jordan Miller, with Yanic Konan Niederhauser day-to-day with a toe problem.",
-  "numbers": "Rockets: 2nd in the West at 18-5, six straight wins and 8-2 in their last 10, scoring about 121 and allowing 111 over that stretch. Clippers: 14th in the West at 5-17, 109.6 scored and 115.4 allowed per game, 1-5 in their last six, 4-6 at home.",
+  "model": "desk",
+  "news": "Houston list no injuries; Bradley Beal and Jordan Miller are out for the Clippers and Konan Niederhauser is day-to-day.",
+  "numbers": "Houston are 18-5, second in the West, 5-4 away and 8-2 in their last ten. The Clippers are 5-17, 14th in the West, 4-6 at home and 1-9 in their last ten.",
   "reads": 1,
-  "reason": "Houston are 18-5, second in the West, on a six-game win streak with no injuries, against a 5-17 Clippers side missing Beal and Miller.",
+  "reason": "Houston have won six straight with nobody on the injury report and three days' rest; the Clippers have lost nine of ten and miss Beal.",
   "rule": 2,
   "sources": [
    {
-    "title": "Los Angeles faces Houston, aims to stop home losing streak - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/los-angeles-faces-houston-aims-070344028.html"
+    "title": "Rockets vs. Clippers (Dec 10, 2026) preview",
+    "url": "https://www.espn.com/nba/preview?gameId=401937117"
    },
    {
-    "title": "Rockets vs. Clippers (Dec 10, 2026) - ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers"
+    "title": "Rockets vs. Clippers Injury Report",
+    "url": "https://am1300thezone.iheart.com/content/2026-12-10-rockets-vs-clippers-injury-report-dec-10/"
    },
    {
-    "title": "Rockets' Alperen Sengun Gets Major MVP Boost Amid Stellar Season - Heavy",
-    "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-mvp-boost-stellar-season"
-   },
-   {
-    "title": "LA Clippers Schedule, Results, Records - Covers",
-    "url": "https://www.covers.com/sport/basketball/nba/teams/main/la-clippers"
+    "title": "Rockets at Clippers Thu, Dec 10",
+    "url": "https://hoopsnightly.com/games/2026-12-10-hou-at-lac"
    }
   ],
   "verdict": "clear"
  },
  "Los Angeles Lakers v Utah Jazz|Los Angeles Lakers": {
-  "at": "2026-12-10T01:31:54Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Utah are without Lauri Markkanen (hand), Jaren Jackson Jr. (knee) and Josh Green (ankle), and Svi Mykhailiuk (calf) is a game-time decision. Luka Doncic (calf) and Austin Reaves (heel) are listed as game-time decisions for the Lakers, and both teams have had three days' rest.",
-  "numbers": "Lakers 18-5, third in the West, 8-2 at home, 7-3 in their last 10, scoring 117.4 and conceding 111.6, with 4 wins in their last 6 games. Jazz 6-18, 13th, 3-8 away, and won their last game 136-109 against Milwaukee.",
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "desk",
+  "news": "Doncic is out after missing practice on Tuesday and Wednesday; Reaves is cleared to play and Thiero is questionable through illness.",
+  "numbers": "The Lakers are 18-5, third in the West, 8-2 at home and lead the season series 2-1. Utah are 6-18, 13th in the West and 3-8 away.",
   "reads": 1,
-  "reason": "Third-placed Lakers are 18-5 and at home after five road games, against 13th-placed Utah, who are missing Markkanen, Jackson and Green. Doncic and Reaves are only game-time calls.",
+  "reason": "Luka Doncic is ruled out with a right calf contusion suffered on Sunday, and the Lakers have not yet played without him since.",
   "rule": 2,
   "sources": [
    {
-    "title": "Jazz vs. Lakers (Dec 10, 2026) - ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers"
+    "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+    "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
    },
    {
-    "title": "Preview: Utah Jazz vs. Los Angeles Lakers - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/basketball/utah-jazz/preview/utah-jazz-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_610747.html"
+    "title": "Los Angeles Lakers Release Injury Report vs. Utah Jazz (Dec. 10)",
+    "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-jazz-december-10/"
    },
    {
-    "title": "Jazz at Lakers Thursday, December 10 - Hoopsnightly",
-    "url": "https://hoopsnightly.com/games/2026-12-10-uta-at-lal"
-   },
-   {
-    "title": "Los Angeles Lakers Roster, Record & Schedule - Hoop-Fusion",
-    "url": "https://www.hoop-fusion.com/team/los-angeles-lakers"
+    "title": "Utah Jazz at Los Angeles Lakers, 10 December 2026",
+    "url": "https://www.sportbusy.com/games/nba/14746286-utah-jazz-at-los-angeles-lakers-2026-12-10/"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "McNeese Cowboys v Southern Miss Golden Eagles|McNeese Cowboys": {
-  "at": "2026-12-10T11:07:51Z",
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant found for McNeese; no Southern Miss injury report was confirmed.",
-  "numbers": "McNeese are 6-2 and third in the Southland, averaging 84.0 points and allowing 73.3. Southern Miss are 5-6 after three straight losses, averaging 79.1 points and allowing 80.6. I did not find a full last-six results list for either side.",
+  "model": "desk",
+  "news": "Nothing significant.",
+  "numbers": "McNeese are 6-2 and 4-0 at home, scoring 84.0 a game and allowing 73.3. Southern Miss are 5-6, 1-3 away from home, and allow 80.6 a game.",
   "reads": 1,
-  "reason": "McNeese Cowboys are 6-2 with four straight wins and no reported injuries, while Southern Miss are 5-6 and have lost three straight.",
+  "reason": "McNeese have won four straight and 34 in a row at home; Southern Miss have lost three straight and no absences are reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night - McNeese State University Athletics",
+    "title": "MBB Preview: McNeese hosts Southern Miss on Thursday night",
     "url": "https://mcneesesports.com/news/2026/12/9/mens-basketball-mbb-preview-mcneese-hosts-southern-miss-on-thursday-night.aspx"
    },
    {
-    "title": "McNeese vs. Southern Miss: Free Live Stream, TV Channel, How to Watch - Bleacher Nation",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/mcneese-vs-southern-miss-free-live-stream-tv-channel-how-to-watch/"
+    "title": "Southern Miss visits Johnson and McNeese",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/southern-miss-visits-johnson-mcneese-092341388.html"
    },
    {
-    "title": "College Basketball Preview, Picks, and Best Bets for December 10 - Sports Gambling Podcast",
-    "url": "https://www.sportsgamblingpodcast.com/2026/12/09/college-basketball-preview-picks-and-best-bets-for-december-10-2/"
-   },
-   {
-    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 03, 2026",
-    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+    "title": "McNeese Hosts Southern Miss, Eyes 34th Straight Home Win",
+    "url": "https://bvmsports.com/2026/12/09/mcneese-hosts-southern-miss-eyes-34th-straight-home-win/"
    }
   ],
   "verdict": "clear"
@@ -212,115 +315,180 @@
   "verdict": "caution"
  },
  "Orlando Magic v Chicago Bulls|Orlando Magic": {
-  "at": "2026-12-10T10:26:39Z",
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
-   "absence"
+   "other"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Banchero (ankle, est. return Dec 14), Isaac (knee), Penda (hamstring) and Nelson (ankle) are out for Orlando, while Giddey is probable and Norman Powell and Caleb Wilson are out for Chicago.",
-  "numbers": "Orlando is 11-10 and sixth in the East, 1-6 at home this season, and 7-3 in its last 10, with last five 4-1. Chicago is 8-14 and 11th in the East, 4-6 away, 5-5 in its last 10, with last five 3-2. I found no reliable current points-for or points-against figures for either side.",
+  "model": "desk",
+  "news": "Banchero is still out, as he has been since October, with Isaac, Nelson and Penda; Chicago have Powell back, Giddey probable and Wilson out.",
+  "numbers": "Orlando are 11-10, sixth in the East, on a four-game winning run but 1-6 at home. Chicago are 8-14, eleventh in the East, 4-6 away and have lost their last two.",
   "reads": 1,
-  "reason": "Magic are without Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson, though they are on a four-game winning streak.",
+  "reason": "Orlando have won only one of seven home games this season, though they have won four straight away without Banchero.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bulls vs. Magic (Dec 10, 2026) Live Score - ESPN",
+    "title": "Magic Seek Second Home Win Against Bulls as Norman Powell Returns to Lineup",
+    "url": "https://news-usa.today/magic-seek-second-home-win-against-bulls-as-norman-powell-returns-to-lineup"
+   },
+   {
+    "title": "Bulls vs. Magic (Dec 10, 2026)",
     "url": "https://www.espn.com/nba/game/_/gameId/401937108/bulls-magic"
    },
    {
-    "title": "Chicago Bulls vs Orlando Magic Predictions and Picks for Thursday December 10 2026",
-    "url": "https://picksandparlays.net/free-picks/nba/chicago-bulls-vs-orlando-magic-predictions-and-picks-for-thursday-december-10-2026"
+    "title": "Chicago Bulls Injury Report vs. Orlando Magic (Dec. 10)",
+    "url": "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-magic-december-10/"
    },
    {
-    "title": "Bulls at Magic Thursday, December 10: TV, time, how to watch",
-    "url": "https://hoopsnightly.com/games/2026-12-10-chi-at-orl"
-   },
-   {
-    "title": "Bulls Get Major Roster Boost Ahead of Magic Matchup",
-    "url": "https://heavy.com/sports/nba/chicago-bulls/major-boost-norman-powell-magic-matchup/"
+    "title": "Paolo Banchero Gives Positive Update About Progress Returning From Ankle Injury",
+    "url": "https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg"
    }
   ],
   "verdict": "caution"
  },
- "Rice Owls v Nicholls Colonels|Rice Owls": {
-  "at": "2026-12-10T11:07:51Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no current injury or absence report was found for Rice, and the Nicholls preview names no key absences.",
-  "numbers": "Rice are 7-3 overall and 3-1 at home, allowing 78.1 points per game and scoring about 8.8 more per game than Nicholls. Nicholls are 2-8 overall and 0-2 in the Southland, 0-4 away, and average 69.3 points per game. Last-six results and league table positions were not found for either side.",
+ "Pierluigi Basile v Rei Sakamoto|Rei Sakamoto": {
+  "at": "2026-12-10T06:46:32Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "other"
+  ],
+  "model": "desk",
+  "news": "A day two preview says Sakamoto has had an ankle injury for a couple of months and did not look fit; his 30 October match in Seoul ended in a retirement and a 3 November match was cancelled.",
+  "numbers": "Sakamoto is ranked 138 and seeded third, bottom of the Blue Group after losing 4-1 4-1 4-1 in under 50 minutes; four wins in his last six matches. Basile, a wildcard ranked 453, lost in five sets to second seed Kouame.",
   "reads": 1,
-  "reason": "Rice Owls are unbeaten at home in this preview, and no current injury, rotation, travel or coaching issue was found against them, while Nicholls has lost six straight road games.",
+  "reason": "Sakamoto is reported to have an ankle injury and won only three games against Kumstat on Wednesday; Basile held eight match points against Kouame.",
   "rule": 2,
   "sources": [
    {
-    "title": "Nicholls State visits Rice on 6-game road slide - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/nicholls-state-visits-rice-6-092510607.html"
+    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
    },
    {
-    "title": "Nicholls State Colonels at Rice Owls Mens Basketball - AXS",
-    "url": "https://www.axs.com/events/1680191/nicholls-state-colonels-at-rice-owls-mens-basketball-tickets"
+    "title": "Next Gen ATP Finals Day 2 Predictions and Tips",
+    "url": "https://www.bets.com.au/tennis/atp-tour/next-gen-atp-finals-day-2-predictions-tips-20261210-0001/"
+   },
+   {
+    "title": "Kouame Fights Off Eight Match Points To Win Next Gen ATP Finals Opener",
+    "url": "https://tennistourtalk.com/139792/kouame-fights-off-eight-match-points-to-win-next-gen-atp-finals-opener"
+   },
+   {
+    "title": "Rei Sakamoto results",
+    "url": "https://www.betexplorer.com/tennis/player/sakamoto-rei/AeBHWNls/results/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Rice Owls v Nicholls Colonels|Rice Owls": {
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant.",
+  "numbers": "Rice are 7-3, scoring 83.5 points a game and allowing 78.1. Nicholls are 2-8, have lost six in a row and average 57 points away from home.",
+  "reads": 1,
+  "reason": "Rice have won six of their last seven and four straight at home; Nicholls arrive on six straight defeats with no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Men's Basketball Continues Homestand against Nicholls State",
+    "url": "https://riceowls.com/news/2026/12/9/mens-basketball-mens-basketball-continues-homestand-against-nicholls-state"
+   },
+   {
+    "title": "Rice vs. Nicholls State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/rice-vs-nicholls-state-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Balanced Scoring Leads Rice Comeback over Sam Houston",
+    "url": "https://riceowls.com/news/2026/12/4/mens-basketball-balanced-scoring-leads-rice-comeback-over-sam-houston"
    }
   ],
   "verdict": "clear"
  },
  "Sacramento Kings v Minnesota Timberwolves|Minnesota Timberwolves": {
-  "at": "2026-12-10T01:31:54Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Edwards, DiVincenzo and Clark are out for Minnesota, and Ball and McDaniels are day-to-day. Sacramento are without LaVine and Simmons.",
-  "numbers": "Minnesota are 18-6 and fourth in the West, 8-2 on the road, 8-2 in their last ten and on a four-game win streak. Sacramento are 2-20, 15th in the West, 1-12 at home and have won one of their last ten. Minnesota won the first meeting 116-98.",
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "model": "desk",
+  "news": "Edwards, Ball, DiVincenzo and Clark are out for Minnesota, who are 15-5 without Edwards and 4-1 without both; LaVine and Simmons are out for Sacramento.",
+  "numbers": "Minnesota are 18-6, fourth in the West, on a four-game winning run and 8-2 away. Sacramento are 2-20, bottom of the West, with six straight defeats and 1-12 at home.",
   "reads": 1,
-  "reason": "Minnesota are fourth in the West on a four-game win streak and are 15-5 without Edwards. Sacramento are 2-20 with nine losses in ten, and LaVine is out.",
+  "reason": "Sacramento sacked Doug Christie and are one game into Mike Woodson's interim spell; Minnesota have won four straight without Edwards and Ball.",
   "rule": 2,
   "sources": [
-   {
-    "title": "Timberwolves vs. Kings (Dec 10, 2026) - ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937116/timberwolves-kings"
-   },
-   {
-    "title": "Timberwolves Aim for 7th Straight Road Win at Kings",
-    "url": "https://news-usa.today/timberwolves-aim-for-7th-straight-road-win-at-kings/"
-   },
    {
     "title": "Timberwolves visit Kings on a four-game win streak, minus Edwards and Ball",
     "url": "https://hoopsnightly.com/games/2026-12-10-min-at-sac"
    },
    {
-    "title": "The Minnesota Timberwolves Are One of the NBA's Deepest Teams - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-one-nba-deepest-172047640.html"
+    "title": "Timberwolves look to stay hot against reeling Kings",
+    "url": "https://www.cbssports.com/nba/news/timberwolves-look-to-stay-hot-against-reeling-kings/"
+   },
+   {
+    "title": "Rudy Gobert reveals secret to Minnesota's success without Anthony Edwards",
+    "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-rudy-gobert-secret-minnesotas-success-without-anthony-edwards"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "St. Thomas Tommies v UNC Asheville Bulldogs|St. Thomas Tommies": {
-  "at": "2026-12-10T11:07:51Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No injury, suspension, illness or confirmed line-up reports were found for either side.",
-  "numbers": "St. Thomas is 6-7 (0-0 Summit) and scores 82.8 points per game (85th nationally) while allowing 73.4 (209th). UNC Asheville is 5-6, scores 80.9 (116th) and allows 80.0 (324th); its last three were wins, but I could not confirm the last six for either side.",
+  "at": "2026-12-10T12:51:22Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: no absences are reported for either side.",
+  "numbers": "St. Thomas are 6-7 and 3-1 at home, scoring 82.8 a game and allowing 73.4. UNC Asheville are 5-6 and 2-4 away, scoring 80.9 and allowing 80.0.",
   "reads": 1,
-  "reason": "No flag applies: St. Thomas, 6-7 and at home, has no reported absences or schedule clash, and UNC Asheville arrives 5-6 on a three-game winning streak.",
+  "reason": "St. Thomas have lost four of their last five, the latest at Bucknell, while UNC Asheville arrive on three straight wins.",
   "rule": 2,
   "sources": [
    {
-    "title": "St. Thomas vs. UNC Asheville: Free Live Stream, TV Channel, How to Watch - Bleacher Nation",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/10/st-thomas-vs-unc-asheville-free-live-stream-tv-channel-how-to-watch/"
+    "title": "GAME PREVIEW: Bulldogs Head to St. Thomas for Thursday Night Matchup",
+    "url": "https://uncabulldogs.com/news/2026/12/9/mens-basketball-game-preview-bulldogs-head-to-st-thomas-for-thursday-night-matchup"
    },
    {
-    "title": "UNC Asheville visits Lorenz and St. Thomas - Yahoo Sports",
+    "title": "UNC Asheville visits Lorenz and St. Thomas",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-asheville-visits-lorenz-st-092421949.html"
    },
    {
-    "title": "2026\u201327 St. Thomas Tommies (Minnesota) men's basketball team - Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_St._Thomas_Tommies_(Minnesota)_men%27s_basketball_team"
+    "title": "St. Thomas Basketball Hosts UNC Asheville, Arkansas State",
+    "url": "https://bvmsports.com/2026/12/09/st-thomas-basketball-hosts-unc-asheville-arkansas-state/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Virginia Tech Hokies v Maryland Eastern Shore Hawks|Virginia Tech Hokies": {
+  "at": "2026-12-10T12:47:25Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: no Virginia Tech injuries are listed.",
+  "numbers": "Virginia Tech are 7-3 after six straight wins and then defeats by Ole Miss and West Virginia. Maryland Eastern Shore are 2-10 and lost 72-41 at home last time out.",
+  "reads": 1,
+  "reason": "Virginia Tech have lost three of four but are 7-3 with no injuries listed; Maryland Eastern Shore are 2-10 on five straight defeats.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Virginia Tech out to end recent funk, faces UMES",
+    "url": "https://www.921theticket.com/2026/12/09/virginia-tech-out-to-end-recent-funk-faces-umes/"
    },
    {
-    "title": "UNC Asheville Bulldogs 2026-27 Regular Season NCAAM Fixtures - ESPN",
-    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2427"
+    "title": "How to Watch Virginia Tech MBB vs. Maryland Eastern Shore",
+    "url": "https://www.si.com/college/virginiatech/basketball/how-to-watch-virginia-tech-mbb-vs-maryland-eastern-shore-tv-radio-announcers-and-more-01m9d5e79at6"
+   },
+   {
+    "title": "Virginia Tech Hokies injuries",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/virginia-tech-hokies/injuries"
    }
   ],
   "verdict": "clear"
