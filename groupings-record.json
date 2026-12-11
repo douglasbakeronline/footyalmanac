@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-10T21:03:10Z",
+ "graded": "2026-12-11T00:11:22Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -359,29 +359,6 @@
    }
   },
   "picks": {
-   "football|al ain|al-dhafra|2026-11-19": 1.12,
-   "nba|los angeles lakers|utah jazz|2026-11-19": 1.2,
-   "ncaab|st. john's red storm|siena saints|2026-11-19": 0,
-   "ncaab|miami (oh) redhawks|defiance yellow jackets|2026-11-19": -1,
-   "ncaab|longwood lancers|vmi keydets|2026-11-19": 0,
-   "ncaab|south carolina gamecocks|elon phoenix|2026-11-19": 0,
-   "ncaab|george mason patriots|north carolina central eagles|2026-11-19": 0,
-   "ncaab|uic flames|chicago state cougars|2026-11-19": 0,
-   "ncaab|texas tech red raiders|lsu new orleans privateers|2026-11-19": 0,
-   "ncaab|ut rio grande valley vaqueros|college of biblical studies ambassadors|2026-11-19": -1,
-   "ncaab|cincinnati bearcats|youngstown state penguins|2026-11-19": 0,
-   "ncaab|marquette golden eagles|northern illinois huskies|2026-11-19": 0,
-   "ncaab|texas state bobcats|incarnate word cardinals|2026-11-19": 0,
-   "ncaab|arkansas state red wolves|arkansas-pine bluff golden lions|2026-11-19": 0,
-   "ncaab|lsu tigers|ul monroe warhawks|2026-11-19": 0,
-   "ncaab|oklahoma sooners|campbell fighting camels|2026-11-19": 0,
-   "ncaab|nebraska cornhuskers|south dakota coyotes|2026-11-19": 0,
-   "ncaab|byu cougars|northern colorado bears|2026-11-19": 0,
-   "ncaab|utah state aggies|weber state wildcats|2026-11-19": 0,
-   "ncaab|missouri tigers|alcorn state braves|2026-11-19": 0,
-   "ncaab|arizona state sun devils|oakland golden grizzlies|2026-11-19": 0,
-   "ncaab|san diego state aztecs|texas southern tigers|2026-11-19": 0,
-   "ncaab|ucla bruins|cal state fullerton titans|2026-11-19": 0,
    "football|fc bayern münchen|1. fc köln|2026-11-20": 1.1,
    "nba|san antonio spurs|la clippers|2026-11-20": -1,
    "ncaab|quinnipiac bobcats|maine black bears|2026-11-20": 1.17,
@@ -756,7 +733,7 @@
    "ncaab|sacramento state hornets|bethesda flames|2026-12-10": -1,
    "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
    "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
-   "football|al qadsiah|al fateh|2026-12-11": 1.18,
+   "football|al qadsiah|al fateh|2026-12-11": 1.2,
    "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
    "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.22,
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
@@ -827,7 +804,8 @@
    "ncaab|illinois state redbirds|north dakota state bison|2026-12-13": -1,
    "ncaab|fairfield stags|le moyne dolphins|2026-12-13": -1,
    "ncaab|iowa hawkeyes|western illinois leathernecks|2026-12-13": -1,
-   "ncaab|iowa state cyclones|north carolina central eagles|2026-12-13": -1
+   "ncaab|iowa state cyclones|north carolina central eagles|2026-12-13": -1,
+   "nba|san antonio spurs|la clippers|2026-12-14": -1
   }
  },
  "cardContext": {
