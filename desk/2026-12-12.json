@@ -30,6 +30,70 @@
   "sport": "ncaab",
   "start": "2026-12-12T00:00:00Z"
  },
+ "ncaab|drake bulldogs|north carolina central eagles": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "North Carolina Central Eagles",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Drake Bulldogs",
+  "news": "Nothing significant: no absence is named for either side.",
+  "numbers": "Drake are 5-5, 4-1 at home, and have lost their last two. North Carolina Central are 3-8, lost 93-63 at VCU on Monday and have lost seven straight on the road.",
+  "pick": "Drake Bulldogs",
+  "reads": 1,
+  "reason": "Drake have lost four of their last six, the latest at Michigan State; they are 4-1 at home and Central are 3-8.",
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - Drake University Athletics",
+    "url": "https://godrakebulldogs.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Eagles Begin Weekend with Road Trip to Drake",
+    "url": "https://nccueaglepride.com/news/2026/12/10/mens-basketball-eagles-begin-weekend-with-road-trip-to-drake.aspx"
+   },
+   {
+    "title": "Drake vs. North Carolina Central: Start Time, Streaming Live, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/drake-vs-north-carolina-central-start-time-streaming-live-tv-channel-how-to-watch/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:30:00Z"
+ },
+ "ncaab|kansas state wildcats|wichita state shockers": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "Wichita State Shockers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Kansas State Wildcats",
+  "news": "No Wichita State absence is listed; Kansas State's Matt Gilhool is out long term and Dez Lindsay missed Tuesday's game.",
+  "numbers": "Wichita State are 9-1 and beat Boise State 93-75 last Saturday. Kansas State are 4-6 with five defeats in their last six; the game is in Kansas City.",
+  "pick": "Wichita State Shockers",
+  "reads": 1,
+  "reason": "Wichita State have won eight straight, including at Kentucky; Kansas State have lost five of six and are without Matt Gilhool.",
+  "sources": [
+   {
+    "title": "K-State Wildcats vs. Wichita State Shockers: Basketball game time, TV and pick",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/k-state-wildcats-vs-wichita-190104746.html"
+   },
+   {
+    "title": "Wichita State vs. Kansas State Preview: 9-1 Shockers Visit Wildcats",
+    "url": "https://bvmsports.com/2026/12/09/wichita-state-vs-kansas-state-preview-9-1-shockers-visit-wildcats/"
+   },
+   {
+    "title": "Wichita State vs Kansas State Basketball Prediction",
+    "url": "https://bangthebook.com/wichita-state-shockers-vs-kansas-state-wildcats-prediction-2026-12-11/"
+   },
+   {
+    "title": "Boise State at Wichita State, 5 December 2026",
+    "url": "https://www.espn.com.mx/basquetbol/colegial-hombres/ficha/_/juegoId/401919035"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T01:30:00Z"
+ },
  "ncaab|liberty flames|kentucky christian knights": {
   "at": "2026-12-11T12:52:52Z",
   "away": "Kentucky Christian Knights",
@@ -85,6 +149,151 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-12T00:00:00Z"
+ },
+ "ncaab|northern kentucky norse|south carolina state bulldogs": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "South Carolina State Bulldogs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Northern Kentucky Norse",
+  "news": "Willie Foster, Northern Kentucky's second-leading scorer, has not played since 25 November; they have won three straight without him.",
+  "numbers": "Northern Kentucky are 6-5 on a three-game winning run but lost all three home games against Division I sides. South Carolina State are 4-6 and ended a six-game losing run on Saturday.",
+  "pick": "Northern Kentucky Norse",
+  "reads": 1,
+  "reason": "Northern Kentucky beat Defiance on Tuesday and play again on two days' rest; Willie Foster is still out, though they have won three without him.",
+  "sources": [
+   {
+    "title": "South Carolina State vs Northern Kentucky Prediction & Odds",
+    "url": "https://www.predictem.com/uncategorized/south-carolina-state-at-northern-kentucky-prediction-odds/"
+   },
+   {
+    "title": "How to Watch Northern Kentucky Norse vs. South Carolina State Bulldogs",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/how-to-watch-northern-kentucky-norse-vs-south-carolina-state-bulldogs-live-stream-or-on-tv/"
+   },
+   {
+    "title": "South Carolina State vs. Northern Kentucky: Friday Game Preview",
+    "url": "https://bvmsports.com/2026/12/11/south-carolina-state-vs-northern-kentucky-friday-game-preview/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:00:00Z"
+ },
+ "ncaab|oregon state beavers|lamar cardinals": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "Lamar Cardinals",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oregon State Beavers",
+  "news": "Kahu Treacher is questionable with an undisclosed issue; leading scorer Daniel Freitag is not listed, and Lamar report no injuries.",
+  "numbers": "Oregon State are 10-0, 7-0 at home, and beat Southern Mississippi 99-85 last Saturday. Lamar are 6-4 and 1-2 on the road.",
+  "pick": "Oregon State Beavers",
+  "reads": 1,
+  "reason": "Oregon State are unbeaten in ten with seven home wins; Lamar are 6-4, and only Kahu Treacher is listed, as questionable.",
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - Oregon State University Athletics",
+    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Lamar vs Oregon State Prediction 12/11/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/lamar-vs-oregon-state-prediction-12-11-2026-todays-college-basketball-picks/"
+   },
+   {
+    "title": "Lamar vs. Oregon State Predictions - Dec. 11",
+    "url": "https://ticket760.iheart.com/content/2026-12-11-lamar-vs-oregon-state-predictions-dec-11/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T02:30:00Z"
+ },
+ "ncaab|san diego state aztecs|montana state bobcats": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "Montana State Bobcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "San Diego State Aztecs",
+  "news": "Nothing significant: Luka Skoric is back from injury and playing off the bench; the next game is not until 19 December.",
+  "numbers": "San Diego State are 7-2, 4-0 at home, with four wins in their last six; the losses were to Iowa State and Texas Tech in Las Vegas. Montana State are 5-5.",
+  "pick": "San Diego State Aztecs",
+  "reads": 1,
+  "reason": "San Diego State beat UNLV 87-62 last Saturday and are unbeaten in four home games; Montana State are 5-5 and no absences are listed.",
+  "sources": [
+   {
+    "title": "Aztecs Basketball Preview: SDSU hosts Montana State",
+    "url": "https://eastvillagetimes.com/aztecs-basketball-preview-sdsu-hosts-montana-state/"
+   },
+   {
+    "title": "Men's Basketball 2026-27 - San Diego State Aztecs",
+    "url": "https://goaztecs.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Aztecs ascend NET Ranking, sit 39th overall",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/aztecs-ascend-net-ranking-sit-065349955.html"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T03:00:00Z"
+ },
+ "ncaab|san diego toreros|prairie view a&m panthers": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "Prairie View A&M Panthers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "San Diego Toreros",
+  "news": "Nothing significant: all five San Diego starters have started every game and no absence is named.",
+  "numbers": "San Diego are 8-3, 6-1 at home, with four wins in their last six. Prairie View A&M are 3-7, have lost all seven road games and lost 75-68 at Pepperdine on Wednesday.",
+  "pick": "San Diego Toreros",
+  "reads": 1,
+  "reason": "San Diego lost to USC on Tuesday and play again on two days' rest after two straight defeats; Prairie View are 3-7.",
+  "sources": [
+   {
+    "title": "Toreros and Panthers Set to Face Off at JCP on Friday",
+    "url": "https://usdtoreros.com/news/2026/12/11/mens-basketball-toreros-and-panthers-set-to-face-off-at-jcp-on-friday.aspx"
+   },
+   {
+    "title": "Prairie View A&M vs. San Diego Predictions - Dec. 11",
+    "url": "https://ticket760.iheart.com/content/2026-12-11-prairie-view-am-vs-san-diego-predictions-dec-11/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T02:30:00Z"
+ },
+ "ncaab|uc irvine anteaters|northern iowa panthers": {
+  "at": "2026-12-11T12:56:24Z",
+  "away": "Northern Iowa Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UC Irvine Anteaters",
+  "news": "Nothing significant: no absence is named for either side; UC Irvine last played on Saturday.",
+  "numbers": "UC Irvine are 6-3, 5-0 at home, with three wins in their last six. Northern Iowa are 5-6, 0-4 away and 0-2 at neutral sites.",
+  "pick": "UC Irvine Anteaters",
+  "reads": 1,
+  "reason": "UC Irvine have won three straight and all five home games; Northern Iowa have lost all four road games and no absences are listed.",
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - UCI Athletics",
+    "url": "https://ucirvinesports.com/sports/mens-basketball/schedule/2026-27"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - UNI Athletics",
+    "url": "https://unipanthers.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "UC Irvine seeks fourth straight win against Northern Iowa",
+    "url": "https://www.newsminimalist.com/articles/uc-irvine-seeks-fourth-straight-win-against-northern-iowa-3e65b269"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T03:00:00Z"
  },
  "ncaab|western illinois leathernecks|tennessee state tigers": {
   "at": "2026-12-11T12:52:52Z",
