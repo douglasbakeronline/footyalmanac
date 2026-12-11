@@ -190,5 +190,35 @@
    }
   ],
   "verdict": "against"
+ },
+ "Rei Sakamoto v Moise Kouame|Rei Sakamoto": {
+  "at": "2026-12-11T00:40:19Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, illness or withdrawal is reported for either player, and both still have a route to the semi-finals.",
+  "numbers": "Sakamoto is 1-1 after losing 4-1, 4-1, 4-1 to Kumstat and beating Basile 4-3, 4-2, 4-1, and is listed at No. 139 with 420 points. Kouame is 1-1 after saving eight match points to beat Basile and then losing in straight sets to Kumstat; no league table, goals or six-match run was found for either.",
+  "reads": 1,
+  "reason": "No flag found: both players are 1-1 in the Blue Group, with no injury, withdrawal or coaching change reported for either.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rei Sakamoto bounces back for first win at Next Gen ATP Finals",
+    "url": "https://en.tennistemple.com/actu/rei-sakamoto-bounces-back-for-first-win-at-next/uFOsR"
+   },
+   {
+    "title": "Next Gen ATP Finals: Kouame swept in 58 minutes, Kumstat into semis",
+    "url": "https://en.tennistemple.com/actu/next-gen-atp-finals-kouame-swept-in-58-minutes/m6e2T"
+   },
+   {
+    "title": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html"
+   },
+   {
+    "title": "2026 ATP Next Gen Finals Preview: Moise Kouame the Most Intriguing Player in the Field",
+    "url": "https://lastwordonsports.com/tennis/2026/12/08/2026-atp-next-gen-preview/"
+   }
+  ],
+  "verdict": "clear"
  }
 }
