@@ -39,6 +39,18 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge.
 
+## 2026-12-10-championship-midweek: Championship midweek effect rejected (tag pending)
+
+**What changed:** a dated note and the test script only, `claude/championship-midweek-2026-12-10.md`, `tools/championship_midweek.py`.
+
+**Evidence:** midweek games are not the worse slice (log loss 1.018, 1.011, 1.062 v weekend 1.069, 1.048, 1.065 over 2023-24 to 2025-26). A midweek home shift (-0.20 to +0.20) is worse on 2023-24 and 2024-25 at every setting but -0.05 (best fit-season gain 0.0002, p(worse) 0.42); extra midweek temperature gains at most 0.0003 on the fit season and is worse on 2023-24 and 2024-25 (p 0.84 to 0.95). Fails the 0.0005 gain bar and the extra seasons.
+
+**Files:** `claude/championship-midweek-2026-12-10.md`, `tools/championship_midweek.py`, `RELEASES.md`.
+
+**Not changed:** any model number, `engine.py`, calibration.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-10-card-tennis-read: Card tennis legs read, no rule change (tag pending)
 
 **What changed:** a dated note only, `claude/card-tennis-legs-read-2026-12-10.md`.
