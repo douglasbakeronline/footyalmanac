@@ -2391,6 +2391,16 @@ ALIASES = {
     # so Saint Johnstone v Rangers stayed unconfirmed. Exact name only: Kelty
     # Hearts keeps its own name (claude/hearts-spelling-2026-12-11.md)
     "hearts": "heart of midlothian",
+    # 11 Dec 2026 (night): openfootball's own spellings changed between
+    # seasons, so five core-league clubs lost their prior season and were rated
+    # from this season alone (claude/prior-season-spellings-2026-12-11.md):
+    # the 2024-25 and 2025-26 files say "AEK Athen", "Aris Saloniki", "OFI
+    # Heraklion", "Sint-Truidense VV" and "Oud-Heverlee Leuven"; 2026-27 says
+    # AEK, Aris Thessaloniki, OFI, STVV and OH Leuven. Exact names only (AEK
+    # Larnaca, Aris Limassol, OFI's namesakes untouched)
+    "aek athen": "aek", "aris saloniki": "aris thessaloniki",
+    "ofi heraklion": "ofi", "sint truidense vv": "stvv",
+    "oud heverlee leuven": "oh leuven",
 }
 
 
