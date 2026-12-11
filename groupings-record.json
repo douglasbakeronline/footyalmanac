@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-11T21:08:59Z",
+ "graded": "2026-12-11T22:01:58Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -746,7 +746,7 @@
    "football|struga|bashkimi kumanovo|2026-12-12": 0,
    "football|eyüpspor|galatasaray|2026-12-12": 1.14,
    "football|selangor|negeri sembilan|2026-12-12": 0,
-   "football|chindia targoviste|dumbrăviţa|2026-12-12": 1.14,
+   "football|chindia targoviste|dumbrăviţa|2026-12-12": 1.18,
    "football|tre fiori|fiorentino|2026-12-12": 0,
    "rugby|leicester tigers|clermont auvergne|2026-12-12": -1,
    "rugby|leinster|sale sharks|2026-12-12": -1,
@@ -811,20 +811,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 62,
-   "landed": 47,
-   "rate": 0.7581,
-   "model": 0.8138,
-   "fair": 0.7784,
-   "zModel": -1.17
+   "legs": 64,
+   "landed": 49,
+   "rate": 0.7656,
+   "model": 0.811,
+   "fair": 0.7728,
+   "zModel": -0.96
   },
   "caution": {
-   "legs": 68,
-   "landed": 46,
-   "rate": 0.6765,
-   "model": 0.7717,
-   "fair": 0.7034,
-   "zModel": -1.94
+   "legs": 69,
+   "landed": 47,
+   "rate": 0.6812,
+   "model": 0.7721,
+   "fair": 0.7037,
+   "zModel": -1.86
   },
   "against": {
    "legs": 2,
@@ -836,20 +836,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 48,
-    "landed": 38,
-    "rate": 0.7917,
-    "model": 0.8398,
-    "fair": 0.8064,
-    "zModel": -0.94
+    "legs": 50,
+    "landed": 40,
+    "rate": 0.8,
+    "model": 0.8351,
+    "fair": 0.7983,
+    "zModel": -0.69
    },
    "caution": {
-    "legs": 27,
-    "landed": 21,
-    "rate": 0.7778,
-    "model": 0.8142,
-    "fair": 0.7529,
-    "zModel": -0.51
+    "legs": 28,
+    "landed": 22,
+    "rate": 0.7857,
+    "model": 0.8137,
+    "fair": 0.7516,
+    "zModel": -0.4
    },
    "against": {
     "legs": 2,
