@@ -33,26 +33,33 @@
   "verdict": "caution"
  },
  "Al Qadsiah v Al Fateh|Al Qadsiah": {
-  "at": "2026-12-11T06:51:45Z",
-  "by": "desk",
+  "at": "2026-12-11T09:10:57Z",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
-  "model": "desk",
-  "news": "No confirmed line-up or injury list had been published by early Friday; Retegui and Quinones were both in the last starting eleven listed.",
-  "numbers": "Al Qadsiah are third with 31 points from 14 games, ten wins and three defeats, and have won five of their last six. Al Fateh are 16th with 9 points, two wins from 14, and have lost four of their last six.",
-  "reads": 2,
+  "model": "claude-sonnet-5-5",
+  "news": "No confirmed line-ups yet; defender Ali Badra Diabat\u00e9 is back from a groin injury and Rodgers said Retegui, who scored twice against Al Shamal, would return.",
+  "numbers": "Al Qadsiah are 3rd with 31 points from 14 games (10 wins, 1 draw, 3 defeats), scoring 34 and conceding 13. They lost narrowly at Al Nassr last time and have won seven of their last 10 in all competitions. Al Fateh are 16th with 9 points, averaging 0.9 goals scored and 2.0 conceded, and have lost seven of their last 10. I found no reliable last-six sequence for either side.",
+  "reads": 3,
   "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al-Qadisiyah FC vs Al Fateh, GW15 Saudi Pro League, Fri 11 Dec 2026",
-    "url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
+    "title": "Al Qadsiah vs Al-Fateh SC Prediction and Betting Tips",
+    "url": "https://www.football.com/ng/news/171037"
    },
    {
-    "title": "Al Qadsiah vs Al Fateh live score - Saudi Pro League 11 December 2026",
-    "url": "https://www.sportytrader.com/en/results-live/al-qadisiyah-al-fateh-8975912/"
+    "title": "Al Qadsiah vs Al Fateh Preview & Prediction - The Stats Zone",
+    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-fateh-preview-prediction-247729"
+   },
+   {
+    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash",
+    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
+   },
+   {
+    "title": "Al-Qadsiah complete preparations for Al-Fateh clash",
+    "url": "https://www.ysscores.com/en/news/14119536/al-qadsiah-complete-preparations-for-al-fateh-clash"
    }
   ],
   "verdict": "caution"
