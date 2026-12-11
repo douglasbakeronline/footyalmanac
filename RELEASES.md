@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-confirm-odds-events: a moved game ESPN says nothing about is confirmed by The Odds API (tag pending)
+
+**What changed:** a football game moved by TV picks or brought forward, which API-Football lists and ESPN lists neither club of, now moves to its real kick-off when The Odds API's free event list agrees within 15 minutes. FC Twente '65 v Sparta Rotterdam (off the board since 7 Dec, played 13 Dec) and Saint Johnstone v Rangers (on Saturday, played Sunday 12:00) are the cases: both core-league, Card-reachable, unpriced while misplaced.
+
+**Evidence:** every build from 7 Dec refused both with "ESPN lists neither club in its 8 / 4 game(s) read"; ESPN has not posted them, it does not contradict API-Football. `claude/confirm-odds-api-events-2026-12-11.md`.
+
+**Files:** `build.py` (`odds_api_events`, `_espn_near`, `confirm_moves(second_for=)`), `.github/workflows/deploy.yml` (`ODDS_API_KEY` on both build steps), `tests/test_confirm_moves.py`, `claude/confirm-odds-api-events-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** two sources must still agree; ESPN listing either club otherwise still refuses; no credit spent (the events list is free); no Card constant (`CARD_RULE` 14) or model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-10-office-review: Office review and next week's priorities (tag pending)
 
 **What changed:** nothing for a reader. A dated note, `claude/office-review-2026-12-10.md`.
