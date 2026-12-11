@@ -1687,6 +1687,11 @@ AS_SPELLINGS = {
     # the results cross-check (sports_check.py) missed all three Clippers games
     # graded 30 Nov to 3 Dec, one a Card leg (Minnesota Timberwolves, 2 Dec)
     "LA Clippers": "Los Angeles Clippers",
+    # 11 Dec 2026: The Odds API's and Pinnacle's "Hearts" for the board's
+    # Heart of Midlothian (both capitalisations are on the board); read by the
+    # Odds API football fallback, pw_same and sports_check through as_same
+    "Heart of Midlothian": "Hearts",
+    "Heart Of Midlothian": "Hearts",
 }
 
 

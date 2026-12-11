@@ -185,6 +185,12 @@ class CarryLastPrice(unittest.TestCase):
     def test_new_spellings(self):
         self.assertTrue(G.as_same("Newcastle Red Bulls", "Newcastle Falcons"))
         self.assertTrue(G.as_same("Stade Rochelais", "La Rochelle"))
+        # 11 Dec 2026: The Odds API's and Pinnacle's "Hearts" (as_same and
+        # pw_same price Card-reachable Scottish legs through it)
+        self.assertTrue(G.as_same("Hearts", "Heart of Midlothian"))
+        self.assertTrue(G.as_same("Hearts", "Heart Of Midlothian"))
+        self.assertTrue(G.pw_same("Hearts", "Heart of Midlothian"))
+        self.assertFalse(G.as_same("Hibernian", "Heart of Midlothian"))
         self.assertFalse(G.as_same("Newcastle Red Bulls", "Gloucester Rugby"))
 
 

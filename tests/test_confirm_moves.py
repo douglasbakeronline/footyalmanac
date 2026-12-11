@@ -48,6 +48,25 @@ class ConfirmMoves(unittest.TestCase):
         self.assertEqual(mapping["Estac Troyes"], "ES Troyes")
         self.assertEqual(mapping["Paris Saint Germain"], "Paris Saint-Germain")
 
+    def test_scotland_odds_api_names_map(self):
+        # 11 Dec 2026, 04:20 UTC build: The Odds API's "Hearts" unmatched, so
+        # its event list could not stand in for ESPN on Saint Johnstone v
+        # Rangers ("Odds API names unmatched: Hearts"), a core-league game
+        pool = ["Aberdeen", "Celtic", "Dundee", "Dundee United", "Falkirk",
+                "Heart of Midlothian", "Hibernian", "Kilmarnock", "Motherwell",
+                "Rangers", "Saint Johnstone", "St. Mirren"]
+        rows = [row(h, a, "2026-12-13") for h, a in zip(pool[::2], pool[1::2])]
+        od = [src(h, a, "2026-12-13", "15:00") for h, a in
+              (("Hearts", "Celtic"), ("St Johnstone", "Rangers"),
+               ("Dundee United", "Dundee FC"), ("St Mirren", "Hibernian"),
+               ("Aberdeen", "Falkirk"), ("Kilmarnock", "Motherwell"))]
+        mapping, bad = B._map_names(rows, od)
+        self.assertEqual(bad, [])
+        self.assertEqual(mapping["Hearts"], "Heart of Midlothian")
+        self.assertEqual(mapping["St Johnstone"], "Saint Johnstone")
+        # Kelty Hearts stays its own club
+        self.assertIsNone(S.match_team("Hearts", ["Kelty Hearts", "Falkirk"]))
+
     def test_austria_laliga2_board_names_map(self):
         # 3 Dec 2026, 21:31 UTC build: at.1 refused on "WSG Wattens", es.2 on
         # "Celta de Vigo II" (API-Football's spellings)

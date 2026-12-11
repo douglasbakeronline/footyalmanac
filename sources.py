@@ -2386,6 +2386,11 @@ ALIASES = {
     # ("moved kick-offs not checked, club names unmatched: WSG Wattens" and
     # "... Celta de Vigo II"), so no TV-moved game in either league moved
     "wsg wattens": "wsg tirol", "celta vigo ii": "celta fortuna",
+    # 11 Dec 2026: The Odds API's Scottish spelling; the 04:20 UTC build could
+    # not read its event list for sco.1 ("Odds API names unmatched: Hearts"),
+    # so Saint Johnstone v Rangers stayed unconfirmed. Exact name only: Kelty
+    # Hearts keeps its own name (claude/hearts-spelling-2026-12-11.md)
+    "hearts": "heart of midlothian",
 }
 
 
