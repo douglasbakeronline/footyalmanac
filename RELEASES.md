@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-hearts-spelling: The Odds API's "Hearts" read as Heart of Midlothian (tag pending)
+
+**What changed:** The Odds API and Pinnacle spell Heart of Midlothian "Hearts". The build now reads it as the same club, so the Scottish Premiership's Odds API event list can confirm a moved game (Saint Johnstone v Rangers, on the board on Saturday, played Sunday 12:00), and a Hearts leg can take a price from The Odds API football fallback or Pinnacle.
+
+**Evidence:** the 04:20 UTC build of 11 Dec, the first with #742: "sco.1 ... not moved: Saint Johnstone v Rangers ... Odds API names unmatched: Hearts"; `groupings.as_same("Hearts", "Heart of Midlothian")` was False. `claude/hearts-spelling-2026-12-11.md`.
+
+**Files:** `sources.py` (`ALIASES`), `groupings.py` (`AS_SPELLINGS`), `tests/test_confirm_moves.py`, `tests/test_apisports_miss.py`, `claude/hearts-spelling-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** exact name only (Kelty Hearts and Hearts U21 untouched); two sources must still agree on a move; no Card constant (`CARD_RULE` 14) or model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-11-confirm-odds-events: a moved game ESPN says nothing about is confirmed by The Odds API (tag pending)
 
 **What changed:** a football game moved by TV picks or brought forward, which API-Football lists and ESPN lists neither club of, now moves to its real kick-off when The Odds API's free event list agrees within 15 minutes. FC Twente '65 v Sparta Rotterdam (off the board since 7 Dec, played 13 Dec) and Saint Johnstone v Rangers (on Saturday, played Sunday 12:00) are the cases: both core-league, Card-reachable, unpriced while misplaced.
