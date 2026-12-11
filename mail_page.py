@@ -25,6 +25,22 @@ landed rate against the model's chance by day, and the running units of the
 Daily 2x, the Card (at its stake) and the Edge picks (one unit at the best
 price). TREND_DAYS widens it (a month once a month of emails exists).
 
+Since 10 Dec 2026 (Douglas: "can we make sure its all fully tracked moving
+forwards") every sent email is graded, not just the week's:
+
+- a list pick daylist.json no longer holds (it keeps a week) is graded from
+  results-ledger.json.gz, the same pick at its nearest meeting within
+  `NEAR_DAYS` (`ledger_index`, `ledger_result`);
+- the Scale section Scale subscribers got is kept with the email
+  (`mailer.snapshot` `scale`, by archive key) and graded from scale-archive/
+  with scale.py's own settle and grade_group (`scale_graded`);
+- `mail_record` tallies every line from the first sent email (the Daily List as
+  level singles at the email's price, Most nailed on, the Daily 2x, the Card at
+  its stake, Edge picks at the best price, Scale's groups), logs every slip
+  the emails carried and names the best by profit (an estimated price never
+  counts as a best slip). Rebuilt days (23 to 25 Nov) are counted apart, not
+  in the totals. Written to mailbox.json as `record`, drawn above the carousel.
+
 Writes mailbox.json and mailbox.js (window.__MAILBOX__), gitignored and
 rebuilt by every deploy after mailer.py. Standard library only.
 """
@@ -40,6 +56,8 @@ DAYS = 7                   # the carousel: today and the six days before (Dougla
 TREND_DAYS = 7             # the chart's span; a month (30) once there are a month of emails
 ARCHIVE = "mail-archive"
 COLLEGE_MIN = 1.05         # mailer.LIST_PRICE_MIN for a rebuilt day, read off the ledger's price
+NEAR_DAYS = 3              # a ledger row this close to the email's start is the same game (rematches further apart)
+BEST_N = 5                 # the best slips named in the record
 
 
 def _json(path, default=None):
@@ -55,13 +73,14 @@ def key(sport, home, away):
     return M.lb_key(sport, home, away)
 
 
-def mail_days(today_uk, now_uk_hour):
-    """The UK days to show, newest first: up to DAYS, never before MAIL_FROM,
-    today only once its email has gone (07:00 UK)."""
+def mail_days(today_uk, now_uk_hour, span=DAYS):
+    """The UK days to show, newest first: up to `span` (every day when None),
+    never before MAIL_FROM, today only once its email has gone (07:00 UK)."""
     end = date.fromisoformat(today_uk)
     if now_uk_hour < M.SEND_FROM_H: end -= timedelta(days=1)
     out = []
-    for i in range(DAYS):
+    n = span if span is not None else (end - date.fromisoformat(MAIL_FROM)).days + 1
+    for i in range(max(n, 0)):
         d = (end - timedelta(days=i)).isoformat()
         if d < MAIL_FROM: break
         out.append(d)
@@ -80,6 +99,37 @@ def list_results(daylist):
     for it in (daylist or {}).get("early") or []:
         out.setdefault(key(it.get("sport"), it.get("home"), it.get("away")), it)
     return out
+
+
+def ledger_index(L, since=None):
+    """sport|home|away -> [ledger rows with a result], duplicates and moved copies left out."""
+    lo = (date.fromisoformat(since or MAIL_FROM) - timedelta(days=7)).isoformat()
+    out = {}
+    for r in (L or {}).get("rows") or []:
+        if r.get("duplicate") or r.get("movedTo"): continue
+        if r.get("result") not in ("won", "lost", "void"): continue
+        if str(r.get("start") or "")[:10] < lo: continue
+        out.setdefault(key(r.get("sport"), r.get("home"), r.get("away")), []).append(r)
+    return out
+
+
+def ledger_result(LX, it):
+    """(state, score) for an emailed pick from the results ledger: the same pick
+    at the pair's meeting nearest the email's start, within NEAR_DAYS; (None, None)
+    when there is none yet."""
+    rows = [r for r in (LX or {}).get(key(it.get("sport"), it.get("home"), it.get("away"))) or [] if r.get("pick") == it.get("pick")]
+    t = M.parse_utc(it.get("start"))
+    if t is not None:
+        near = []
+        for r in rows:
+            u = M.parse_utc(r.get("start"))
+            if u is not None and abs((u - t).total_seconds()) <= NEAR_DAYS * 86400:
+                near.append((abs((u - t).total_seconds()), r))
+        rows = [r for _, r in sorted(near, key=lambda x: x[0])]
+    elif len(rows) != 1:
+        return None, None
+    if not rows: return None, None
+    return rows[0]["result"], rows[0].get("score")
 
 
 def st_of(row):
@@ -164,12 +214,35 @@ def slim_group(g, graded):
             "legs": [{**l, "st": leg_st(l, graded)} for l in g.get("legs") or []]}
 
 
-def from_sent(snap, LR, GR, ER):
+SCALE_ST = {"scale": "won", "won": "lost", "lost": "lost", "void": "void"}   # a Scale pick wins only with its second condition
+
+
+def scale_section(sc, by):
+    """The emailed Scale picks and groups with their results: `by` is the day's
+    scale-archive picks by key, each with scale.settle's state."""
+    import scale as S
+    picks = [{**p, "st": SCALE_ST.get((by.get(p.get("key")) or {}).get("state"), "open")} for p in sc.get("picks") or []]
+    groups = []
+    for g in sc.get("groups") or []:
+        gg = S.grade_group({**g, "legs": list(g.get("legs") or [])}, by) if by else {"state": "pending"}
+        st = gg["state"] if gg["state"] in ("won", "lost", "void") else "open"
+        paid = gg.get("ret") if gg.get("ret") is not None else gg.get("estRet")
+        groups.append({**g, "st": st, "paid": paid, "est": gg.get("ret") is None and paid is not None,
+                       "legs": list(g.get("legs") or []),
+                       "legStates": [SCALE_ST.get((by.get(k) or {}).get("state"), "open") for k in g.get("legs") or []]})
+    return {"picks": picks, "groups": groups}
+
+
+def from_sent(snap, LR, GR, ER, LX=None, SC=None):
     day = snap["day"]
     lst = []
     for it in snap.get("list") or []:
         r = LR.get(key(it.get("sport"), it.get("home"), it.get("away")))
-        lst.append({**it, "st": st_of(r), "score": ((r or {}).get("result") or {}).get("score")})
+        st, score = st_of(r), ((r or {}).get("result") or {}).get("score")
+        if st not in ("won", "lost", "void") and LX:      # 10 Dec 2026: daylist.json keeps a week; the ledger keeps everything
+            lst_st, lst_score = ledger_result(LX, it)
+            if lst_st: st, score = lst_st, lst_score or score
+        lst.append({**it, "st": st, "score": score})
     daily = snap.get("daily")
     daily = slim_group(daily, GR.get((day, "Daily 2x", daily.get("seq") or 1))) if daily else None
     cards = [slim_group(g, GR.get((day, g.get("name"), g.get("seq") or 1))) for g in snap.get("cards") or []]
@@ -182,8 +255,34 @@ def from_sent(snap, LR, GR, ER):
         if not isinstance(e.get("opp"), str):   # a snapshot from before 2 Dec 2026: the price under "opp"
             e["oppOdds"], e["opp"] = e.get("opp"), (r or {}).get("opp") or ""
         edge.append({**e, "st": ("won" if r["won"] else "lost") if r and r["won"] is not None else "open"})
-    return {"day": day, "source": "sent", "sentAt": snap.get("sentAt"), "subject": snap.get("subject"),
-            "list": lst, "daily": daily, "cards": cards, "cardShort": snap.get("cardShort"), "edge": edge}
+    out = {"day": day, "source": "sent", "sentAt": snap.get("sentAt"), "subject": snap.get("subject"),
+           "list": lst, "daily": daily, "cards": cards, "cardShort": snap.get("cardShort"), "edge": edge}
+    if snap.get("scale") and ((snap["scale"].get("picks")) or (snap["scale"].get("groups"))):
+        out["scale"] = scale_section(snap["scale"], (SC or {}).get(day) or {})
+    return out
+
+
+def scale_graded(root, days):
+    """{day: {key: archived Scale pick with its state}} for the given days, from
+    scale-archive/ with scale.py's own settle. {} for a day with no archive;
+    {} for every day if the results cannot be read (the page shows them open)."""
+    if not days: return {}
+    try:
+        import scale as S
+        res = S.results(root)
+    except Exception as e:
+        print(f"mailbox: Scale results not read ({type(e).__name__}: {e})", file=sys.stderr)
+        return {}
+    out = {}
+    for d in days:
+        a = _json(os.path.join(root, S.ARCHIVE, f"{d}.json")) or {}
+        by = {}
+        for p in a.get("picks") or []:
+            try: p["state"], p["detail"] = S.settle(p, res)
+            except Exception: p["state"] = None
+            if p.get("key"): by[p["key"]] = p
+        out[d] = by
+    return out
 
 
 def ledger_price(ledger_rows, sport, home, away):
@@ -247,6 +346,85 @@ def summary(d):
             "cards": [g["st"] for g in d.get("cards") or []]}
 
 
+# ---------------------------------------------------------------- every email from the first (10 Dec 2026)
+
+def _line():
+    return {"n": 0, "won": 0, "staked": 0.0, "returned": 0.0, "est": 0}
+
+
+def _slip(day, kind, g, est=False):
+    stake = float(g.get("stake") or 1)
+    paid = float(g.get("paid") or 0) if g.get("st") == "won" else 0.0
+    legs = g.get("legs") or []
+    lstates = g.get("legStates") or [l.get("st") for l in legs if isinstance(l, dict)]
+    return {"day": day, "kind": kind, "name": g.get("name"), "seq": g.get("seq") or 1, "st": g.get("st") or "open",
+            "odds": g.get("hill") or g.get("odds") or g.get("price") or g.get("est"), "paid": round(paid, 2) if paid else None,
+            "stake": stake, "legs": len(legs), "lostLegs": sum(1 for x in lstates if x == "lost"), "est": bool(est),
+            "net": round(stake * (paid - 1), 2) if g.get("st") == "won" else (-stake if g.get("st") == "lost" else 0.0),
+            "picks": [l.get("pick") for l in legs if isinstance(l, dict)]}
+
+
+def mail_record(days):
+    """Every line and every slip from the first sent email. Rebuilt days are
+    counted apart: they are close to what was sent, not the copy itself."""
+    days = sorted(days, key=lambda d: d["day"])
+    sent = [d for d in days if d.get("source") == "sent"]
+    lines = {"list": {"n": 0, "won": 0, "lost": 0, "void": 0, "open": 0, "quoted": 0.0, "priced": 0, "returned": 0.0},
+             "nailed": {"n": 0, "won": 0, "open": 0, "priced": 0, "returned": 0.0},
+             "daily": _line(), "card": _line(), "scale": _line(),
+             "edge": {"n": 0, "won": 0, "staked": 0.0, "returned": 0.0},
+             "scalePicks": {"n": 0, "won": 0, "open": 0}}
+    slips = []
+    for d in sent:
+        L = lines["list"]
+        for it in d.get("list") or []:
+            st = it.get("st")
+            if st in ("won", "lost"):
+                L["n"] += 1; L[st] += 1; L["quoted"] += float(it.get("conf") or 0)
+                px = (it.get("px") or {}).get("price") if isinstance(it.get("px"), dict) else None
+                if px:
+                    L["priced"] += 1
+                    if st == "won": L["returned"] += float(px)
+            elif st == "void": L["void"] += 1
+            else: L["open"] += 1
+        star = next((it for it in d.get("list") or [] if it.get("star")), None)
+        if star:
+            N = lines["nailed"]
+            if star.get("st") in ("won", "lost"):
+                N["n"] += 1; N["won"] += star["st"] == "won"
+                px = (star.get("px") or {}).get("price") if isinstance(star.get("px"), dict) else None
+                if px:
+                    N["priced"] += 1
+                    if star["st"] == "won": N["returned"] += float(px)
+            elif star.get("st") != "void": N["open"] += 1
+        groups = ([("daily", d["daily"], False)] if d.get("daily") else []) + [("card", g, False) for g in d.get("cards") or []] \
+            + [("scale", g, g.get("est")) for g in (d.get("scale") or {}).get("groups") or []]
+        for kind, g, est in groups:
+            s = _slip(d["day"], kind, g, est)
+            slips.append(s)
+            if s["st"] in ("won", "lost"):
+                t = lines[kind]
+                t["n"] += 1; t["won"] += s["st"] == "won"; t["staked"] += s["stake"]
+                t["returned"] += s["stake"] * (s["paid"] or 0); t["est"] += bool(est)
+        for e in d.get("edge") or []:
+            if e.get("st") in ("won", "lost"):
+                E = lines["edge"]
+                E["n"] += 1; E["staked"] += 1
+                if e["st"] == "won": E["won"] += 1; E["returned"] += float(e.get("best") or e.get("odds") or 0)
+        for p in (d.get("scale") or {}).get("picks") or []:
+            P = lines["scalePicks"]
+            if p.get("st") in ("won", "lost"): P["n"] += 1; P["won"] += p["st"] == "won"
+            elif p.get("st") != "void": P["open"] += 1
+    for t in lines.values():
+        for k in ("staked", "returned", "quoted"):
+            if k in t: t[k] = round(t[k], 2)
+    order = {"daily": 0, "card": 1, "scale": 2}
+    slips.sort(key=lambda s: (s["day"], -order[s["kind"]], -s["seq"]), reverse=True)
+    best = sorted((s for s in slips if s["st"] == "won" and not s["est"]), key=lambda s: (-s["net"], s["day"]))[:BEST_N]
+    return {"from": sent[0]["day"] if sent else None, "to": sent[-1]["day"] if sent else None, "sent": len(sent),
+            "rebuilt": sum(1 for d in days if d.get("source") == "rebuilt"), "lines": lines, "best": best, "slips": slips}
+
+
 # ---------------------------------------------------------------- the trend
 
 def units(g):
@@ -293,14 +471,19 @@ def build(root=HERE, now=None):
     for r in L.get("rows") or []:
         if r.get("start", "") >= MAIL_FROM: ledger_rows.setdefault(key(r.get("sport"), r.get("home"), r.get("away")), []).append(r)
     LR, GR, ER = list_results(daylist), group_results(grecord), edge_upcoming(edge_results(record), _json(p("data.json")))
+    LX = ledger_index(L)
+    every = mail_days(now_uk.date().isoformat(), now_uk.hour, span=None)
+    snaps = {d: _json(p(os.path.join(ARCHIVE, f"{d}.json"))) for d in every}
+    SC = scale_graded(root, [d for d, sn in snaps.items() if sn and (sn.get("scale") or {}).get("picks")])
     days = []
-    for d in mail_days(now_uk.date().isoformat(), now_uk.hour):
-        snap = _json(p(os.path.join(ARCHIVE, f"{d}.json")))
-        x = from_sent(snap, LR, GR, ER) if snap and snap.get("day") == d else rebuilt(d, daylist, grecord, record, ledger_rows, ER)
+    for d in every:
+        snap = snaps[d]
+        x = from_sent(snap, LR, GR, ER, LX=LX, SC=SC) if snap and snap.get("day") == d else rebuilt(d, daylist, grecord, record, ledger_rows, ER)
         x["summary"] = summary(x)
         days.append(x)
+    shown = days[:DAYS]
     return {"generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "from": MAIL_FROM, "span": DAYS, "trendDays": TREND_DAYS,
-            "days": days, "trend": trend(days)}
+            "days": shown, "trend": trend(shown), "record": mail_record(days)}
 
 
 def write(out, root=HERE):
@@ -316,6 +499,11 @@ def main():
         s = d["summary"]
         print(f"mailbox {d['day']} ({d['source']}): list {s['list']['won']} won, {s['list']['lost']} lost, {s['list']['open']} open; "
               f"Daily 2x {s['daily'] or 'none'}; Card {', '.join(s['cards']) or 'none'}; Edge {s['edge']['won']}/{s['edge']['n']}")
+    r = out["record"]; t = r["lines"]
+    unit = lambda x: f"{x['won']} of {x['n']}, {x['returned'] - x['staked']:+.2f} units"
+    print(f"mailbox record {r['from']} to {r['to']} ({r['sent']} sent, {r['rebuilt']} rebuilt apart): list {t['list']['won']} of {t['list']['n']}; "
+          f"Daily 2x {unit(t['daily'])}; Card {unit(t['card'])}; Edge {unit(t['edge'])}; Scale groups {unit(t['scale'])}"
+          + (f"; best {r['best'][0]['day']} {r['best'][0]['name']} +{r['best'][0]['net']:.2f}" if r["best"] else ""))
     return 0
 
 
