@@ -1,62 +1,58 @@
 {
  "Al Kholood v Al Hilal|Al Hilal": {
-  "at": "2026-12-10T14:22:38Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Nothing significant: Ollie Watkins is fit, Nasser Al-Dawsari was cleared after dizziness against Al Ain, and long-term absentee captain Salem Al-Dawsari is out but Al Hilal keep winning without him.",
-  "numbers": "Al Hilal are 1st with 36 points from 13 games (12W 0D 1L, 38 scored, 10 conceded), have won their last five in the league and are 6-0-0 away. Al Kholood are 9th with 19 points from 14 (5W 4D 5L, 23 scored, 29 conceded), form D-W-W-L-L, with a 4-0-2 home record.",
-  "reads": 1,
-  "reason": "Leaders Al Hilal (first, 36 points) face ninth-placed Al Kholood, with four days' rest after the Al Ain win. Watkins is fit, Bono is available, and no new absences are reported.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Al Kholood vs Al Hilal Preview & Prediction - The Stats Zone",
-    "url": "https://www.thestatszone.com/al-kholood-vs-al-hilal-preview-prediction-247731"
-   },
-   {
-    "title": "Saudi Pro League Table 2026/2027 - Goal",
-    "url": "https://www.goal.com/en-sa/competition/saudi-pro-league/table/ea0h6cf3bhl698hkxhpulh2zz"
-   },
-   {
-    "title": "Al Hilal receive reassuring update on Nasser Al-Dawsari after Al Ain victory",
-    "url": "https://africasoccer.com/al-hilal-receive-reassuring-update-on-nasser-al-dawsari-after-al-ain-victory/"
-   },
-   {
-    "title": "Al-Hilal Regains Watkins Ahead of Al-Ain Clash",
-    "url": "https://cwibc.co.id/en/al-hilal-watkins-al-ain-clash"
-   }
-  ],
-  "verdict": "clear"
- },
- "Al Qadsiah v Al Fateh|Al Qadsiah": {
-  "at": "2026-12-11T04:25:02Z",
+  "at": "2026-12-11T06:51:45Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Defender Ali Badra Diabat\u00e9 is fit again after a groin injury, and no new injuries or suspensions were reported for either side.",
-  "numbers": "Al Qadsiah are 3rd with 31 points from 14 games and a goal record of 34 for, 13 against; their last five league games read W L W W L, the latest a 1-0 loss at Al Nassr. Al Fateh are 16th with 9 points from 14 games and a goal record of 12 for, 28 against; their last five read L L L W L.",
+  "model": "desk",
+  "news": "Summerville was ruled out with a hamstring tear at the start of December; Watkins, Bounou, Neves and Milinkovic-Savic all played against Al Ain.",
+  "numbers": "Al Hilal lead the league with 36 points from 13 games, twelve wins and one defeat, and have won five of their last six. Al Kholood are ninth with 19 points from 14 and are unbeaten in three.",
+  "reads": 1,
+  "reason": "Al Hilal beat Al Ain in the AFC Champions League on Monday, four days before this trip; Summerville was out with a hamstring tear.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Kholood vs Al Hilal, Saudi Pro League Gameweek 15",
+    "url": "https://www.sportsmole.co.uk/football/saudi-pro-league/al-kholood-vs-al-hilal_game_263420.html"
+   },
+   {
+    "title": "Watkins hits late winner as Hilal edge past Al Ain",
+    "url": "https://www.gdnonline.com/Details/1415198/Watkins-hits-late-winner-as-Hilal-edge-past-Al-Ain"
+   },
+   {
+    "title": "Ollie Watkins hails 'most important' win as Al Hilal see off Al Ain in AFC Champions League Elite",
+    "url": "https://www.thenationalnews.com/sport/football/2026/12/08/ollie-watkins-hails-most-important-win-as-al-hilal-see-off-al-ain-in-afc-champions-league-elite/"
+   },
+   {
+    "title": "Al Hilal vs Al Diriyah prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/al-hilal/preview/al-hilal-vs-al-diriyah-prediction-team-news-lineups_610295.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Al Qadsiah v Al Fateh|Al Qadsiah": {
+  "at": "2026-12-11T06:51:45Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "No confirmed line-up or injury list had been published by early Friday; Retegui and Quinones were both in the last starting eleven listed.",
+  "numbers": "Al Qadsiah are third with 31 points from 14 games, ten wins and three defeats, and have won five of their last six. Al Fateh are 16th with 9 points, two wins from 14, and have lost four of their last six.",
   "reads": 2,
   "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Qadisiya VS Al Fateh: Live Scores, Lineups, H2H & Odds (365scores)",
-    "url": "https://www.365scores.com/football/match/saudi-league-649/al-fateh-qadisiya-8942-8947-649"
+    "title": "Al-Qadisiyah FC vs Al Fateh, GW15 Saudi Pro League, Fri 11 Dec 2026",
+    "url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
    },
    {
-    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash",
-    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
-   },
-   {
-    "title": "Al Qadsiah vise la victoire contre Al Fateh en Saudi Pro League",
-    "url": "https://rdcsport.cd/news/al-qadsiah-vs-al-fateh-saudi-pro-league"
-   },
-   {
-    "title": "Venue change for Matchweek 15 clash between Al Qadsiah and Al Fateh",
-    "url": "https://www.spl.com.sa/en/news/spl-al-qadsiah-al-fateh-match-aramco-stadium"
+    "title": "Al Qadsiah vs Al Fateh live score - Saudi Pro League 11 December 2026",
+    "url": "https://www.sportytrader.com/en/results-live/al-qadisiyah-al-fateh-8975912/"
    }
   ],
   "verdict": "caution"
@@ -91,56 +87,94 @@
   ],
   "verdict": "clear"
  },
- "Glasgow Warriors v Pau|Glasgow Warriors": {
-  "at": "2026-12-11T00:07:51Z",
-  "call": "avoid",
+ "Evansville Purple Aces v Brescia Bearcats|Evansville Purple Aces": {
+  "at": "2026-12-11T06:51:45Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "absence",
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Nothing significant; Bryce Quinet scored 26 at Ball State and Evansville host Drake four days after this.",
+  "numbers": "Evansville have won six of ten, the last three against Chicago State, Western Kentucky and 76-67 at Ball State. No record for Brescia was found.",
+  "reads": 1,
+  "reason": "Evansville won at Ball State on Tuesday and play again on two days' rest; they have won three straight and no absences are listed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Evansville Purple Aces 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/evansville-purple-aces-schedule"
+   },
+   {
+    "title": "Men's Basketball unveils 2026 non-conference schedule",
+    "url": "https://gopurpleaces.com/news/2026/7/6/mens-basketball-mens-basketball-unveils-2026-non-conference-schedule.aspx"
+   },
+   {
+    "title": "Evansville Purple Aces",
+    "url": "https://espn.com/mens-college-basketball/team/_/id/339"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Glasgow Warriors v Pau|Glasgow Warriors": {
+  "at": "2026-12-11T06:53:21Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
    "standing"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Glasgow are missing Rory Darge (shoulder), Scott Cummings, Matt Fagerson, Gregor Brown and Alex Craig, though eight Scotland internationals including captain Kyle Steyn return; Pau name a strong side with Attissogbe, Gailleton, Simmonds and Gorgadze.",
-  "numbers": "Glasgow top the URC on 25 points from six games (four wins, two draws, unbeaten), but I found no points for or against. Pau are joint top of the Top 14 on 37 points, eight wins in 11, with 428 points scored. Both have five pool points, Pau ahead on points difference (+24 to +20). Recent results: Glasgow won 47-27 at Sale, won 29-20 against the Lions and drew 10-10 with Benetton. Pau won 41-17 agai",
+  "model": "desk",
+  "news": "The listed Glasgow side starts Zander Fagerson, George Horne and Kyle Steyn but has no Sione Tuipulotu, Huw Jones, Rory Darge or Jack Dempsey; Pau's has no Montoya or Isa.",
+  "numbers": "Glasgow are third in Pool 1 on five points after winning 47-27 at Sale, and their last five listed results show four wins and a draw. Pau are second on five points after beating Leicester 41-17 and have scored 428 points in 11 Top 14 games.",
   "reads": 1,
-  "reason": "Glasgow are without Darge, Cummings, Matt Fagerson, Brown and Craig and only drew 10-10 at home last week. Pau lead the Top 14 and level the pool.",
+  "reason": "Pau lead the Top 14 and sit a place above Glasgow in the pool after beating Leicester 41-17; Glasgow won 47-27 at Sale.",
   "rule": 2,
   "sources": [
    {
-    "title": "Glasgow Warriors vs Pau: Rory Darge ruled out with shoulder injury before Friday clash",
-    "url": "https://dave.sport/news/glasgow-warriors-vs-pau-champions-cup-rory-darge/"
+    "title": "Why Glasgow Warriors v Pau has makings of Champions Cup cracker",
+    "url": "https://www.scotsman.com/sport/rugby-union/why-glasgow-warriors-v-pau-has-makings-of-champions-cup-cracker-this-is-why-we-play-rugby-9495546"
    },
    {
-    "title": "George Horne issues bullish Glasgow Warriors Champions Cup stance",
-    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/interviews/26804590.george-horne-backs-glasgow-warriors-despite-player-exodus/"
+    "title": "Glasgow vs Pau - Team Sheets & Lineup",
+    "url": "https://rugby365.com/live/glasgow-vs-pau/teams/"
    },
    {
-    "title": "Glasgow Warriors vs Pau Investec Champions Cup preview: Lineups and predictions",
-    "url": "https://readrugbyunion.com/2026/12/10/glasgow-warriors-vs-pau-investec-champions-cup-preview-lineups-and-predictions/"
+    "title": "Glasgow vs Pau: Champions Cup pool table",
+    "url": "https://www.rugbypass.com/live/glasgow-vs-pau/table/"
    },
    {
-    "title": "Glasgow Warriors fixtures",
-    "url": "https://www.glasgowwarriors.com/wp/fixtures"
+    "title": "Section Paloise fixtures and results",
+    "url": "https://www.epcrugby.com/champions-cup/clubs/section-paloise/fixtures-results"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Greifswalder v Hertha BSC II|Greifswalder": {
-  "at": "2026-12-11T04:25:02Z",
-  "call": null,
+  "at": "2026-12-11T06:51:45Z",
+  "by": "desk",
+  "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was found for either side for this fixture.",
-  "numbers": "Greifswald are fifth in the Regionalliga Nordost per a current preview; their points, goals and last six were not confirmed. Hertha II's current position, points, goals and last six were not found; older listings are from earlier seasons.",
+  "model": "desk",
+  "news": "No injury or suspension news was found for either side; Hertha BSC II have not played since 21 November.",
+  "numbers": "Greifswald are fifth with 35 points from 19 games, 40 scored and 25 conceded, on four straight wins. Hertha BSC II are 15th with 13 points from 17, 18 scored and 33 conceded, with four draws and two defeats in their last six.",
   "reads": 1,
-  "reason": "Confirmed Friday fixture and Greifswald's fifth place, but no current Hertha II team news, table or recent form was found, so no reliable read.",
+  "reason": "Greifswald have won four straight, the last 3-0 over Zwickau, and sit fifth; Hertha's reserves are fifteenth and winless in six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Greifswalds Plan nach dem XXL-Umbruch geht auf - Rang 5 vor Hertha-Duell (kicker)",
-    "url": "https://kicker.de/wir-hatten-eine-gewisse-idee-greifswalds-plan-nach-dem-xxl-umbruch-geht-auf-1279763/artikel"
+    "title": "Greifswalder FC vs Hertha BSC II predictions, 11 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/greifswalder-fc-vs-hertha-bsc-ii-predictions-tips-11-dec-2026/"
+   },
+   {
+    "title": "Greifswald v Hertha II, Regionalliga Nordost",
+    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-nordost/sdc_fm-61063/greifswald-hertha-ii-regionalliga-nordost-im-liveticker.html"
+   },
+   {
+    "title": "DFB data centre: Greifswalder FC v Hertha BSC II",
+    "url": "https://datencenter.dfb.de/en/data-center/team-comparison/greifswalder-fc/hertha-bsc-ii"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  },
  "Oriente Petrolero v Real Oruro|Oriente Petrolero": {
   "at": "2026-12-11T00:07:51Z",
@@ -176,92 +210,96 @@
   "verdict": "against"
  },
  "Pierluigi Basile v Jan Kumstat|Jan Kumstat": {
-  "at": "2026-12-11T00:07:51Z",
-  "call": "avoid",
+  "at": "2026-12-11T06:53:21Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "rotation",
-   "travel"
+   "motive"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "No injury, illness or withdrawal reported; the main concern is the back-to-back schedule and the semi-final that follows.",
-  "numbers": "Kumstat leads the Blue Group on 1-0 with sets 3-0 and games 12-3; Basile is third on 0-1 with sets 2-3 and games 15-16. I found no reliable full last-six results for either player.",
+  "model": "desk",
+  "news": "No injury is reported for either player; Kumstat is already through and the semi-finals are on Saturday.",
+  "numbers": "Kumstat has won both group matches, 4-1 4-1 4-1 against Sakamoto and 4-0 4-1 4-2 against Kouame. Basile, ranked 453, has lost both, to Kouame in five sets after holding eight match points and to Sakamoto in three.",
   "reads": 1,
-  "reason": "Kumstat already reached the semi-finals, plays Basile a day after beating Kouame, and faces a semi-final soon after, so rotation and tired legs are likely.",
+  "reason": "Kumstat qualified for the semi-finals on Thursday without dropping a set, so little rides on this against winless home wild card Basile.",
   "rule": 2,
   "sources": [
    {
-    "title": "Jan Kumstat books SF spot at Next Gen ATP Finals",
+    "title": "Kumstat books SF spot at Next Gen ATP Finals",
     "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday"
    },
    {
-    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
-    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
-   },
-   {
-    "title": "2026 Next Gen ATP Finals",
-    "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals"
-   },
-   {
-    "title": "What is the Next Gen ATP Finals schedule?",
-    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
-   }
-  ],
-  "verdict": "against"
- },
- "Rei Sakamoto v Moise Kouame|Rei Sakamoto": {
-  "at": "2026-12-11T00:40:19Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no injury, illness or withdrawal is reported for either player, and both still have a route to the semi-finals.",
-  "numbers": "Sakamoto is 1-1 after losing 4-1, 4-1, 4-1 to Kumstat and beating Basile 4-3, 4-2, 4-1, and is listed at No. 139 with 420 points. Kouame is 1-1 after saving eight match points to beat Basile and then losing in straight sets to Kumstat; no league table, goals or six-match run was found for either.",
-  "reads": 1,
-  "reason": "No flag found: both players are 1-1 in the Blue Group, with no injury, withdrawal or coaching change reported for either.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Rei Sakamoto bounces back for first win at Next Gen ATP Finals",
-    "url": "https://en.tennistemple.com/actu/rei-sakamoto-bounces-back-for-first-win-at-next/uFOsR"
-   },
-   {
-    "title": "Next Gen ATP Finals: Kouame swept in 58 minutes, Kumstat into semis",
-    "url": "https://en.tennistemple.com/actu/next-gen-atp-finals-kouame-swept-in-58-minutes/m6e2T"
+    "title": "Landaluce, Kumstat qualify for SFs Thursday",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
    },
    {
     "title": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
     "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html"
    },
    {
-    "title": "2026 ATP Next Gen Finals Preview: Moise Kouame the Most Intriguing Player in the Field",
-    "url": "https://lastwordonsports.com/tennis/2026/12/08/2026-atp-next-gen-preview/"
+    "title": "Next Gen ATP Finals 2026: draw, schedule, standings",
+    "url": "https://tennisuptodate.com/atp/next-gen-atp-finals-2026-draw-schedule-standings-prize-money-and-history"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
- "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
-  "at": "2026-12-11T04:25:02Z",
-  "call": null,
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing current found for either side: no injuries, suspensions, line-ups, manager changes or fixture congestion were reported for this match.",
-  "numbers": "Sportfreunde Siegen: 5th after 14 matchdays with 25 points, 31 goals for and 20 against, last five S V S S S (no last-six run found). Schalke II: 9th with 15 points from 10 games, 20 for and 20 against, as of 4 October 2026; no later table or last-six run found.",
+ "Rei Sakamoto v Moise Kouame|Rei Sakamoto": {
+  "at": "2026-12-11T06:53:21Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "No injury or medical time-out is mentioned in the tour's reports; Sakamoto won in straight sets on Thursday and Kouame lost in 58 minutes.",
+  "numbers": "Sakamoto, the third seed, has one win and one defeat: 1-4 1-4 1-4 to Kumstat, then 4-3 4-2 4-1 over Basile. Kouame, second seed and ranked 135, also has one of each: a five-set win over Basile and a 0-4 1-4 2-4 loss to Kumstat.",
   "reads": 1,
-  "reason": "No current team news or confirmed line-ups found for this December fixture, so the pick cannot be checked properly and should stay off any accumulator.",
+  "reason": "Sakamoto is seeded below Kouame and the winner joins Kumstat in the semi-finals; both lost heavily to Kumstat and beat Basile.",
   "rule": 2,
   "sources": [
    {
-    "title": "Sportfreunde Siegen Tabelle 2026/27 - Fussballdaten",
-    "url": "https://www.fussballdaten.de/vereine/sportfreunde-siegen/tabelle/"
+    "title": "Kumstat books SF spot at Next Gen ATP Finals",
+    "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday"
    },
    {
-    "title": "Tabelle - FC Schalke 04 II vs Sportfreunde Siegen - Sky Sport",
-    "url": "https://sport.sky.de/fussball/schalke-ii-vs-sportfreunde-siegen/tabelle/568031"
+    "title": "Landaluce, Kumstat qualify for SFs Thursday",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
    },
    {
-    "title": "Regionalliga West, 13. Spieltag - Sportfreunde Siegen",
-    "url": "https://www.sportfreunde-siegen.de/mannschaft/2768/herren/liga/3240"
+    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: draw, schedule, standings",
+    "url": "https://tennisuptodate.com/atp/next-gen-atp-finals-2026-draw-schedule-standings-prize-money-and-history"
    }
   ],
-  "verdict": "unread"
+  "verdict": "caution"
+ },
+ "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
+  "at": "2026-12-11T06:51:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injury or suspension news was found for either side; the match is listed for Friday evening at the Leimbachstadion.",
+  "numbers": "Siegen are third with 38 points from 19 games, 46 scored and 24 conceded, and won 3-1 at Hilden on Saturday. Schalke 04 II are 13th with 21 points, 33 scored and 45 conceded, and drew 2-2 with Bocholt last time out.",
+  "reads": 1,
+  "reason": "Siegen are third and unbeaten in five with four wins; Schalke's reserves are thirteenth and took one point from their last five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sportfreunde Siegen: fixtures, team info and top players",
+    "url": "https://www.fotmob.com/ko/teams/9757/overview/sportfreunde-siegen"
+   },
+   {
+    "title": "Hilden v Sportfreunde Siegen, Regionalliga West",
+    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-west/sdc_fm-61702/hilden-sportfreunde-siegen-regionalliga-west-im-liveticker.html"
+   },
+   {
+    "title": "Sportfreunde Siegen - FC Schalke 04 U23, Leimbachstadion",
+    "url": "https://www.mvp.de/siegen/veranstaltungen/sportfreunde-siegen-fc-schalke-04-u23-leimbachstadion/"
+   }
+  ],
+  "verdict": "clear"
  }
 }

@@ -1,0 +1,32 @@
+{
+ "Hertha Berlin v SV Darmstadt 98|Hertha Berlin": {
+  "at": "2026-12-11T07:07:49Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Hertha are without strikers Gustav Nilsson and Luca Schuler, but defenders Gechter and Kolbe are back in training, while Darmstadt are without Milan Smit.",
+  "numbers": "Hertha are 1st with 38 points from 14 (36-12), Darmstadt 13th with 15 (13-24), and Hertha's last six are about four wins, a 3-3 draw at Hannover and a 1-6 cup loss at Bayern, with no league defeat. Darmstadt had four wins and a draw in their last five.",
+  "reads": 1,
+  "reason": "Unbeaten league leaders Hertha are 7-0 at home against 13th-placed Darmstadt, who lack Milan Smit. Strikers Nilsson and Schuler are out, but Gr\u00f6nning and captain Brekalo are fit.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hertha vs Darmstadt Tipp, Prognose & Aufstellung 12.12.",
+    "url": "https://tipsterio.de/sportwetten-tipps/hertha-bsc-vs-sv-darmstadt-98-wett-tipp-prognose-12-12-2026"
+   },
+   {
+    "title": "Hertha-Sorgen: Nilsson f\u00e4llt aus! Chance f\u00fcr ein Sturm-Talent",
+    "url": "https://www.beloud.com/news/151742862"
+   },
+   {
+    "title": "Hertha BFC: Leitl hat Abwehrprobleme gel\u00f6st vor Darmstadt-Partie",
+    "url": "https://de.headtopics.com/news/hertha-bfc-leitl-hat-abwehrprobleme-gelost-vor-90614228"
+   },
+   {
+    "title": "Torh\u00fcter-Tor beendet Herthas 100-Punkte-Traum in Hannover",
+    "url": "https://www.sportschau.de/regional/rbb/rbb-torhueter-tor-beendet-herthas-100-punkte-traum-in-hannover-102.html"
+   }
+  ],
+  "verdict": "clear"
+ }
+}

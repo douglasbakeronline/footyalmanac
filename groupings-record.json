@@ -1,21 +1,21 @@
 {
- "graded": "2026-12-11T05:00:45Z",
+ "graded": "2026-12-11T07:09:23Z",
  "overall": {
   "groups": 183,
-  "settled": 182,
+  "settled": 183,
   "won": 54,
-  "z": -1.92,
-  "lost": 128,
-  "pending": 1,
-  "legs": 669,
-  "legsWon": 486,
+  "z": -2.0,
+  "lost": 129,
+  "pending": 0,
+  "legs": 672,
+  "legsWon": 487,
   "returned": 149.4,
-  "staked": 182,
+  "staked": 183,
   "returnedBest": 155.35,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 66.23,
-  "unitsStaked": 226,
+  "expected": 66.78,
+  "unitsStaked": 227,
   "unitsReturned": 173.24,
   "unitsReturnedBest": 179.5,
   "clv": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 171,
+   "n": 173,
    "won": 144,
-   "rate": 0.8421,
-   "quoted": 0.8759,
+   "rate": 0.8324,
+   "quoted": 0.8755,
    "returned": 160.16,
-   "ret": -0.0634
+   "ret": -0.0742
   },
   "notAtBook": {
    "n": 367,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 26,
+     "n": 28,
      "won": 20,
-     "rate": 0.7692,
-     "quoted": 0.8388,
+     "rate": 0.7143,
+     "quoted": 0.8392,
      "returned": 23.18,
-     "ret": -0.1085
+     "ret": -0.1721
     },
     "notAtBook": {
      "n": 1,
@@ -752,12 +752,12 @@
    "rugby|sharks|scarlets|2026-12-12": -1,
    "rugby|toulon|black lion|2026-12-12": -1,
    "ncaab|liberty flames|kentucky christian knights|2026-12-12": -1,
-   "ncaab|nc state wolfpack|unc greensboro spartans|2026-12-12": 0,
-   "ncaab|columbia lions|army black knights|2026-12-12": 0,
-   "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": -1,
-   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": -1,
-   "ncaab|san diego toreros|prairie view a&m panthers|2026-12-12": 0,
-   "ncaab|san diego state aztecs|montana state bobcats|2026-12-12": 0,
+   "ncaab|nc state wolfpack|unc greensboro spartans|2026-12-12": 1.01,
+   "ncaab|columbia lions|army black knights|2026-12-12": 1.12,
+   "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": 1.03,
+   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.08,
+   "ncaab|san diego toreros|prairie view a&m panthers|2026-12-12": 1.02,
+   "ncaab|san diego state aztecs|montana state bobcats|2026-12-12": 1.06,
    "ncaab|florida gators|georgia tech yellow jackets|2026-12-12": -1,
    "ncaab|indiana hoosiers|ucf knights|2026-12-12": -1,
    "ncaab|wofford terriers|virginia lynchburg dragons|2026-12-12": -1,
@@ -810,20 +810,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 61,
-   "landed": 46,
-   "rate": 0.7541,
-   "model": 0.8145,
-   "fair": 0.7793,
-   "zModel": -1.26
+   "legs": 62,
+   "landed": 47,
+   "rate": 0.7581,
+   "model": 0.8138,
+   "fair": 0.7784,
+   "zModel": -1.17
   },
   "caution": {
-   "legs": 63,
+   "legs": 65,
    "landed": 43,
-   "rate": 0.6825,
-   "model": 0.7689,
+   "rate": 0.6615,
+   "model": 0.7712,
    "fair": 0.705,
-   "zModel": -1.68
+   "zModel": -2.18
   },
   "against": {
    "legs": 2,
@@ -835,20 +835,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 47,
-    "landed": 37,
-    "rate": 0.7872,
-    "model": 0.8413,
-    "fair": 0.8081,
-    "zModel": -1.05
+    "legs": 48,
+    "landed": 38,
+    "rate": 0.7917,
+    "model": 0.8398,
+    "fair": 0.8064,
+    "zModel": -0.94
    },
    "caution": {
-    "legs": 22,
+    "legs": 24,
     "landed": 18,
-    "rate": 0.8182,
-    "model": 0.8158,
-    "fair": 0.7682,
-    "zModel": 0.03
+    "rate": 0.75,
+    "model": 0.8182,
+    "fair": 0.7622,
+    "zModel": -0.91
    },
    "against": {
     "legs": 2,
@@ -1357,20 +1357,20 @@
  },
  "cardDaily": {
   "groups": 24,
-  "settled": 23,
+  "settled": 24,
   "won": 7,
-  "z": -0.98,
-  "lost": 16,
-  "pending": 1,
-  "legs": 80,
-  "legsWon": 60,
+  "z": -1.19,
+  "lost": 17,
+  "pending": 0,
+  "legs": 83,
+  "legsWon": 61,
   "returned": 17.29,
-  "staked": 23,
+  "staked": 24,
   "returnedBest": 17.83,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 9.27,
-  "unitsStaked": 23,
+  "expected": 9.82,
+  "unitsStaked": 24,
   "unitsReturned": 17.29,
   "unitsReturnedBest": 17.83,
   "clv": {
@@ -1723,7 +1723,7 @@
      "wideRule": null,
      "odds": 2.18,
      "p": 0.5479,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1734,9 +1734,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsWon": 1,
+     "legsLost": 2,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Minnesota Timberwolves",
@@ -1752,8 +1752,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.86,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "109-106",
        "opp": 4.31,
        "rule12Fault": null,
        "r12": false
@@ -1772,8 +1772,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.828,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "119-120",
        "opp": 2.98,
        "rule12Fault": null,
        "r12": false
@@ -1792,8 +1792,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7695,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "113-127",
        "opp": 4.22,
        "rule12Fault": null,
        "r12": false
