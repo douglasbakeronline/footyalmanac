@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-11T15:01:10Z",
+ "graded": "2026-12-11T16:10:22Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -7,8 +7,8 @@
   "z": -2.15,
   "lost": 127,
   "pending": 1,
-  "legs": 652,
-  "legsWon": 470,
+  "legs": 653,
+  "legsWon": 471,
   "returned": 142.52,
   "staked": 179,
   "returnedBest": 147.61,
@@ -755,7 +755,7 @@
    "ncaab|nc state wolfpack|unc greensboro spartans|2026-12-12": 1.01,
    "ncaab|columbia lions|army black knights|2026-12-12": 1.12,
    "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": 1.02,
-   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.08,
+   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.06,
    "ncaab|san diego toreros|prairie view a&m panthers|2026-12-12": 1.02,
    "ncaab|san diego state aztecs|montana state bobcats|2026-12-12": 1.06,
    "ncaab|florida gators|georgia tech yellow jackets|2026-12-12": -1,
@@ -818,12 +818,12 @@
    "zModel": -1.17
   },
   "caution": {
-   "legs": 66,
-   "landed": 44,
-   "rate": 0.6667,
-   "model": 0.7699,
-   "fair": 0.7068,
-   "zModel": -2.06
+   "legs": 67,
+   "landed": 45,
+   "rate": 0.6716,
+   "model": 0.7691,
+   "fair": 0.7034,
+   "zModel": -1.96
   },
   "against": {
    "legs": 2,
@@ -843,12 +843,12 @@
     "zModel": -0.94
    },
    "caution": {
-    "legs": 25,
-    "landed": 19,
-    "rate": 0.76,
-    "model": 0.8129,
-    "fair": 0.7645,
-    "zModel": -0.71
+    "legs": 26,
+    "landed": 20,
+    "rate": 0.7692,
+    "model": 0.8092,
+    "fair": 0.7529,
+    "zModel": -0.54
    },
    "against": {
     "legs": 2,
@@ -1362,8 +1362,8 @@
   "z": -1.19,
   "lost": 17,
   "pending": 1,
-  "legs": 83,
-  "legsWon": 61,
+  "legs": 84,
+  "legsWon": 62,
   "returned": 17.29,
   "staked": 24,
   "returnedBest": 17.83,
@@ -1734,9 +1734,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Rei Sakamoto",
@@ -1752,8 +1752,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.75,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(3) Rei Sakamoto (JPN) bt (2) Moise Kouame (FRA) 4-3 (7-4) 4-2 4-1",
        "opp": 2.05,
        "rule12Fault": null,
        "r12": false

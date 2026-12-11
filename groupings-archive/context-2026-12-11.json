@@ -95,30 +95,29 @@
   "verdict": "clear"
  },
  "Columbia Lions v Army Black Knights|Columbia Lions": {
-  "at": "2026-12-11T12:52:52Z",
-  "by": "desk",
+  "at": "2026-12-11T16:09:35Z",
   "call": "doubt",
   "flags": [
    "travel"
   ],
-  "model": "desk",
-  "news": "Nothing significant: no absence is listed for either side; Josiah Cunningham scored 15 in the 69-59 loss to Hofstra.",
-  "numbers": "Columbia are 7-4, 3-3 at home, with three wins in their last six. Army are 6-6 and had lost four of six before their last game.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "One source lists Columbia guard Miles Franklin out for personal reasons, while another says neither team has an injury listed.",
+  "numbers": "Columbia averages 77.0 points per game (206th) and Army 73.2 (282nd). Columbia lost 69-59 to Hofstra on Tuesday and is a 10.5-point favourite, with no league table or last-six record found for either side.",
+  "reads": 2,
   "reason": "Columbia lost at home to Hofstra on Tuesday and play again on two days' rest, having lost two of their last three home games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Hofstra 69-59 Columbia (Dec 8, 2026) Final Score",
-    "url": "https://www.espn.com/mens-college-basketball/game?gameId=401924707"
+    "title": "Army Black Knights at Columbia Lions AI Computer Pick & NCAA Basketball Prediction 12/11/26",
+    "url": "https://www.capperspicks.com/free-picks/ai/army-black-knights-at-columbia-lions-pick-ncaa-basketball-prediction-preview-odds-12-11-2026/"
    },
    {
-    "title": "Men's Basketball vs Hofstra on 12/8/2026 - Game Center",
-    "url": "https://gocolumbialions.com/game-center/15497"
+    "title": "Army vs Columbia Picks Today, College Basketball Prediction and Odds",
+    "url": "https://www.tonyspicks.com/2026/12/10/army-vs-columbia-prediction-picks-12-11-26/"
    },
    {
-    "title": "Army Black Knights at Columbia Lions, 11 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14464234-army-black-knights-at-columbia-lions-2026-12-11/"
+    "title": "Army vs Columbia Prediction, Odds & Best Bets Today - NCAAB, Dec. 11",
+    "url": "http://sports.betmgm.com/en/blog/ncaab/army-columbia-prediction-odds-picks-dec-11-college-basketball-jaa/"
    }
   ],
   "verdict": "caution"
