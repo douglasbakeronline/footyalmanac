@@ -1,6 +1,6 @@
 {
  "ncaab|columbia lions|army black knights": {
-  "at": "2026-12-11T12:52:52Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Army Black Knights",
   "by": "desk",
   "call": "doubt",
@@ -11,7 +11,7 @@
   "news": "Nothing significant: no absence is listed for either side; Josiah Cunningham scored 15 in the 69-59 loss to Hofstra.",
   "numbers": "Columbia are 7-4, 3-3 at home, with three wins in their last six. Army are 6-6 and had lost four of six before their last game.",
   "pick": "Columbia Lions",
-  "reads": 1,
+  "reads": 2,
   "reason": "Columbia lost at home to Hofstra on Tuesday and play again on two days' rest, having lost two of their last three home games.",
   "sources": [
    {
@@ -31,7 +31,7 @@
   "start": "2026-12-12T00:00:00Z"
  },
  "ncaab|drake bulldogs|north carolina central eagles": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "North Carolina Central Eagles",
   "by": "desk",
   "call": "doubt",
@@ -42,7 +42,7 @@
   "news": "Nothing significant: no absence is named for either side.",
   "numbers": "Drake are 5-5, 4-1 at home, and have lost their last two. North Carolina Central are 3-8, lost 93-63 at VCU on Monday and have lost seven straight on the road.",
   "pick": "Drake Bulldogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Drake have lost four of their last six, the latest at Michigan State; they are 4-1 at home and Central are 3-8.",
   "sources": [
    {
@@ -95,7 +95,7 @@
   "start": "2026-12-12T01:30:00Z"
  },
  "ncaab|liberty flames|kentucky christian knights": {
-  "at": "2026-12-11T12:52:52Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Kentucky Christian Knights",
   "by": "desk",
   "call": "banker",
@@ -104,7 +104,7 @@
   "news": "Nothing significant: no Liberty absence is named and their next game is not until Thursday.",
   "numbers": "Liberty are 6-4, 3-0 at home, with three wins in their last six. Kentucky Christian are 3-3 and have lost all seven meetings with Liberty.",
   "pick": "Liberty Flames",
-  "reads": 1,
+  "reads": 2,
   "reason": "Liberty beat Christendom 91-49 on Saturday, are unbeaten in three home games and have won all seven meetings with Kentucky Christian; no absences listed.",
   "sources": [
    {
@@ -120,7 +120,7 @@
   "start": "2026-12-12T00:00:00Z"
  },
  "ncaab|nc state wolfpack|unc greensboro spartans": {
-  "at": "2026-12-11T12:52:52Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "UNC Greensboro Spartans",
   "by": "desk",
   "call": "doubt",
@@ -131,7 +131,7 @@
   "news": "Nothing significant: no NC State absence is named in the club's preview; the rivalry game with North Carolina follows on Tuesday.",
   "numbers": "NC State are 8-2, 6-1 at home, with four wins in their last six and a 12-1 series lead over UNC Greensboro. UNC Greensboro average 72.5 points and concede 78.6.",
   "pick": "NC State Wolfpack",
-  "reads": 1,
+  "reads": 2,
   "reason": "NC State beat Tennessee by a point on Sunday but meet North Carolina in Greensboro four days after this, so changes are possible.",
   "sources": [
    {
@@ -151,7 +151,7 @@
   "start": "2026-12-12T00:00:00Z"
  },
  "ncaab|northern kentucky norse|south carolina state bulldogs": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "South Carolina State Bulldogs",
   "by": "desk",
   "call": "doubt",
@@ -162,7 +162,7 @@
   "news": "Willie Foster, Northern Kentucky's second-leading scorer, has not played since 25 November; they have won three straight without him.",
   "numbers": "Northern Kentucky are 6-5 on a three-game winning run but lost all three home games against Division I sides. South Carolina State are 4-6 and ended a six-game losing run on Saturday.",
   "pick": "Northern Kentucky Norse",
-  "reads": 1,
+  "reads": 2,
   "reason": "Northern Kentucky beat Defiance on Tuesday and play again on two days' rest; Willie Foster is still out, though they have won three without him.",
   "sources": [
    {
@@ -182,7 +182,7 @@
   "start": "2026-12-12T00:00:00Z"
  },
  "ncaab|oregon state beavers|lamar cardinals": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Lamar Cardinals",
   "by": "desk",
   "call": "banker",
@@ -191,7 +191,7 @@
   "news": "Kahu Treacher is questionable with an undisclosed issue; leading scorer Daniel Freitag is not listed, and Lamar report no injuries.",
   "numbers": "Oregon State are 10-0, 7-0 at home, and beat Southern Mississippi 99-85 last Saturday. Lamar are 6-4 and 1-2 on the road.",
   "pick": "Oregon State Beavers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Oregon State are unbeaten in ten with seven home wins; Lamar are 6-4, and only Kahu Treacher is listed, as questionable.",
   "sources": [
    {
@@ -211,7 +211,7 @@
   "start": "2026-12-12T02:30:00Z"
  },
  "ncaab|san diego state aztecs|montana state bobcats": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Montana State Bobcats",
   "by": "desk",
   "call": "banker",
@@ -220,7 +220,7 @@
   "news": "Nothing significant: Luka Skoric is back from injury and playing off the bench; the next game is not until 19 December.",
   "numbers": "San Diego State are 7-2, 4-0 at home, with four wins in their last six; the losses were to Iowa State and Texas Tech in Las Vegas. Montana State are 5-5.",
   "pick": "San Diego State Aztecs",
-  "reads": 1,
+  "reads": 2,
   "reason": "San Diego State beat UNLV 87-62 last Saturday and are unbeaten in four home games; Montana State are 5-5 and no absences are listed.",
   "sources": [
    {
@@ -240,7 +240,7 @@
   "start": "2026-12-12T03:00:00Z"
  },
  "ncaab|san diego toreros|prairie view a&m panthers": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Prairie View A&M Panthers",
   "by": "desk",
   "call": "doubt",
@@ -251,7 +251,7 @@
   "news": "Nothing significant: all five San Diego starters have started every game and no absence is named.",
   "numbers": "San Diego are 8-3, 6-1 at home, with four wins in their last six. Prairie View A&M are 3-7, have lost all seven road games and lost 75-68 at Pepperdine on Wednesday.",
   "pick": "San Diego Toreros",
-  "reads": 1,
+  "reads": 2,
   "reason": "San Diego lost to USC on Tuesday and play again on two days' rest after two straight defeats; Prairie View are 3-7.",
   "sources": [
    {
@@ -267,7 +267,7 @@
   "start": "2026-12-12T02:30:00Z"
  },
  "ncaab|uc irvine anteaters|northern iowa panthers": {
-  "at": "2026-12-11T12:56:24Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Northern Iowa Panthers",
   "by": "desk",
   "call": "banker",
@@ -276,7 +276,7 @@
   "news": "Nothing significant: no absence is named for either side; UC Irvine last played on Saturday.",
   "numbers": "UC Irvine are 6-3, 5-0 at home, with three wins in their last six. Northern Iowa are 5-6, 0-4 away and 0-2 at neutral sites.",
   "pick": "UC Irvine Anteaters",
-  "reads": 1,
+  "reads": 2,
   "reason": "UC Irvine have won three straight and all five home games; Northern Iowa have lost all four road games and no absences are listed.",
   "sources": [
    {
@@ -296,7 +296,7 @@
   "start": "2026-12-12T03:00:00Z"
  },
  "ncaab|western illinois leathernecks|tennessee state tigers": {
-  "at": "2026-12-11T12:52:52Z",
+  "at": "2026-12-11T20:52:50Z",
   "away": "Tennessee State Tigers",
   "by": "desk",
   "call": "doubt",
@@ -307,7 +307,7 @@
   "news": "Nothing significant: no Tennessee State absence is named; Ty-Laur Johnson leads their scoring and this opens conference play for both.",
   "numbers": "Tennessee State are 5-4 and have won their last three after losses at Tennessee, South Florida and Oklahoma State. Western Illinois are 3-9, 2-1 at home, and beat St. Ambrose 96-61 on Tuesday.",
   "pick": "Tennessee State Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Tennessee State play a fourth game in eight days, two nights after beating Oakwood, and have lost all three true road games this season.",
   "sources": [
    {
