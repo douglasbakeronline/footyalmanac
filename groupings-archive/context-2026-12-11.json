@@ -95,75 +95,99 @@
   "verdict": "clear"
  },
  "Columbia Lions v Army Black Knights|Columbia Lions": {
-  "at": "2026-12-11T10:56:10Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Columbia sophomore Miles Franklin is on medical leave with lymphoma, and no other absences were reported for either side.",
-  "numbers": "Columbia is 7-4 overall, scoring 77.0 and allowing 67.5 per game, with a 3-3 home record. Army is 6-6, scoring 73.2 and allowing 67.7 per game, with a 2-3 road record and a reported 4-1 run over its last five. I could not confirm Columbia's last six results or any league table positions.",
-  "reads": 1,
-  "reason": "Columbia, 7-4 and at home, meets a 6-6 Army side with no reported injuries for either team, and no flag applies.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Columbia vs. Army: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/columbia-vs-army-start-time-streaming-live-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Army set for road matchup with the Columbia Lions - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/army-set-road-matchup-columbia-092216400.html"
-   },
-   {
-    "title": "Army vs Columbia Predictions and Picks for Friday December 11 2026 - Picks and Parlays",
-    "url": "https://picksandparlays.net/free-picks/ncaab/army-vs-columbia-predictions-and-picks-for-friday-december-11-2026"
-   },
-   {
-    "title": "Medical Update on Columbia Men's Basketball's Miles Franklin - Columbia University Athletics",
-    "url": "https://gocolumbialions.com/news/2026/11/18/mens-basketball-medical-update-on-columbia-mens-basketballs-miles-franklin"
-   }
-  ],
-  "verdict": "clear"
- },
- "Evansville Purple Aces v Brescia Bearcats|Evansville Purple Aces": {
-  "at": "2026-12-11T06:51:45Z",
+  "at": "2026-12-11T12:52:52Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "travel"
   ],
   "model": "desk",
-  "news": "Nothing significant; Bryce Quinet scored 26 at Ball State and Evansville host Drake four days after this.",
-  "numbers": "Evansville have won six of ten, the last three against Chicago State, Western Kentucky and 76-67 at Ball State. No record for Brescia was found.",
+  "news": "Nothing significant: no absence is listed for either side; Josiah Cunningham scored 15 in the 69-59 loss to Hofstra.",
+  "numbers": "Columbia are 7-4, 3-3 at home, with three wins in their last six. Army are 6-6 and had lost four of six before their last game.",
   "reads": 1,
+  "reason": "Columbia lost at home to Hofstra on Tuesday and play again on two days' rest, having lost two of their last three home games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hofstra 69-59 Columbia (Dec 8, 2026) Final Score",
+    "url": "https://www.espn.com/mens-college-basketball/game?gameId=401924707"
+   },
+   {
+    "title": "Men's Basketball vs Hofstra on 12/8/2026 - Game Center",
+    "url": "https://gocolumbialions.com/game-center/15497"
+   },
+   {
+    "title": "Army Black Knights at Columbia Lions, 11 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464234-army-black-knights-at-columbia-lions-2026-12-11/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Drake Bulldogs v North Carolina Central Eagles|Drake Bulldogs": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: no absence is named for either side.",
+  "numbers": "Drake are 5-5, 4-1 at home, and have lost their last two. North Carolina Central are 3-8, lost 93-63 at VCU on Monday and have lost seven straight on the road.",
+  "reads": 1,
+  "reason": "Drake have lost four of their last six, the latest at Michigan State; they are 4-1 at home and Central are 3-8.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - Drake University Athletics",
+    "url": "https://godrakebulldogs.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Eagles Begin Weekend with Road Trip to Drake",
+    "url": "https://nccueaglepride.com/news/2026/12/10/mens-basketball-eagles-begin-weekend-with-road-trip-to-drake.aspx"
+   },
+   {
+    "title": "Drake vs. North Carolina Central: Start Time, Streaming Live, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/drake-vs-north-carolina-central-start-time-streaming-live-tv-channel-how-to-watch/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Evansville Purple Aces v Brescia Bearcats|Evansville Purple Aces": {
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: no Evansville absence is named in the club's preview, and they host Drake on Tuesday.",
+  "numbers": "Evansville are 6-4, 4-1 at home, and have won three in a row after losses at Memphis and Missouri. Brescia are 3-4 and lost 85-80 at Kentucky Christian on Tuesday.",
+  "reads": 2,
   "reason": "Evansville won at Ball State on Tuesday and play again on two days' rest; they have won three straight and no absences are listed.",
   "rule": 2,
   "sources": [
    {
-    "title": "Evansville Purple Aces 2026-27 Schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/evansville-purple-aces-schedule"
+    "title": "Men's Basketball hosts Brescia for Education Day Game",
+    "url": "https://gopurpleaces.com/news/2026/12/10/mens-basketball-mens-basketball-hosts-brescia-for-education-day-game.aspx"
    },
    {
-    "title": "Men's Basketball unveils 2026 non-conference schedule",
-    "url": "https://gopurpleaces.com/news/2026/7/6/mens-basketball-mens-basketball-unveils-2026-non-conference-schedule.aspx"
-   },
-   {
-    "title": "Evansville Purple Aces",
-    "url": "https://espn.com/mens-college-basketball/team/_/id/339"
+    "title": "2026-27 Men's Basketball Schedule - University of Evansville Athletics",
+    "url": "https://gopurpleaces.com/schedule.aspx?path=mbball"
    }
   ],
   "verdict": "caution"
  },
  "Glasgow Warriors v Pau|Glasgow Warriors": {
-  "at": "2026-12-11T06:53:21Z",
+  "at": "2026-12-11T12:52:52Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "The listed Glasgow side starts Zander Fagerson, George Horne and Kyle Steyn but has no Sione Tuipulotu, Huw Jones, Rory Darge or Jack Dempsey; Pau's has no Montoya or Isa.",
-  "numbers": "Glasgow are third in Pool 1 on five points after winning 47-27 at Sale, and their last five listed results show four wins and a draw. Pau are second on five points after beating Leicester 41-17 and have scored 428 points in 11 Top 14 games.",
-  "reads": 1,
+  "news": "The listed Glasgow side starts Zander Fagerson, George Horne and Kyle Steyn with no Sione Tuipulotu, Huw Jones, Rory Darge or Jack Dempsey; Pau's has no Montoya or Isa; no late change was found.",
+  "numbers": "Glasgow won 47-27 at Sale in their pool opener; Pau beat Leicester with 41 points in theirs and lead the Top 14 with 428 points scored in 11 league games.",
+  "reads": 2,
   "reason": "Pau lead the Top 14 and sit a place above Glasgow in the pool after beating Leicester 41-17; Glasgow won 47-27 at Sale.",
   "rule": 2,
   "sources": [
@@ -176,51 +200,53 @@
     "url": "https://rugby365.com/live/glasgow-vs-pau/teams/"
    },
    {
-    "title": "Glasgow vs Pau: Champions Cup pool table",
-    "url": "https://www.rugbypass.com/live/glasgow-vs-pau/table/"
-   },
-   {
-    "title": "Section Paloise fixtures and results",
-    "url": "https://www.epcrugby.com/champions-cup/clubs/section-paloise/fixtures-results"
+    "title": "Glasgow vs Pau live",
+    "url": "https://www.rugbypass.com/live/glasgow-vs-pau/?g=952097"
    }
   ],
   "verdict": "caution"
  },
  "Greifswalder v Hertha BSC II|Greifswalder": {
-  "at": "2026-12-11T10:56:10Z",
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No injury or suspension news was found for either side; Hertha BSC II have not played since 21 November.",
-  "numbers": "Greifswalder sit fifth in the 2026/27 table. Hertha BSC II's current position, points, goals and last-six form were not found in the newer results, so those figures are unconfirmed.",
+  "model": "desk",
+  "news": "Nothing significant: the match is listed as on at the Volksstadion and no injury or suspension news was found.",
+  "numbers": "Greifswald are 5th with 35 points from 19 games, goals 40-25, and won four of their last five. Hertha BSC II are 15th with 13 points from 17 and have not won in five.",
   "reads": 2,
   "reason": "Greifswald have won four straight, the last 3-0 over Zwickau, and sit fifth; Hertha's reserves are fifteenth and winless in six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Greifswalds Plan nach dem XXL-Umbruch geht auf - Rang 5 vor Hertha-Duell",
-    "url": "https://kicker.de/wir-hatten-eine-gewisse-idee-greifswalds-plan-nach-dem-xxl-umbruch-geht-auf-1279763/artikel"
+    "title": "Greifswald v Hertha II, Regionalliga Nordost live ticker",
+    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-nordost/sdc_fm-61063/greifswald-hertha-ii-regionalliga-nordost-im-liveticker.html"
    },
    {
-    "title": "Hertha BSC II - Greifswalder FC, 1:4, Regionalliga Nordost 2026/27 3. Spieltag - DFB Datencenter",
-    "url": "https://datencenter.dfb.de/datencenter/regionalliga-nordost/2026-2027/3-spieltag/hertha-bsc-ii-greifswalder-fc-2426008"
+    "title": "Greifswalder FC vs Hertha BSC II",
+    "url": "https://footballpredictions.ai/football-predictions/greifswalder-fc-vs-hertha-bsc-ii-predictions-tips-11-dec-2026/"
    }
   ],
   "verdict": "clear"
  },
  "Kansas State Wildcats v Wichita State Shockers|Wichita State Shockers": {
-  "at": "2026-12-11T11:36:29Z",
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Noah Hill is out for the season with a foot injury but Wichita State has already won without him, and Kansas State's Dez Lindsay status is unclear while Matt Gilhool is expected out.",
-  "numbers": "Wichita State is 9-1 on an eight-game winning streak, averaging 87.2 points per game, and ranks 43rd on KenPom; I found no figure for its points conceded. Kansas State is 4-6, has lost five of its last six, averages 76.5 points and concedes 79.4, and ranks 124th on KenPom.",
+  "model": "desk",
+  "news": "No Wichita State absence is listed; Kansas State's Matt Gilhool is out long term and Dez Lindsay missed Tuesday's game.",
+  "numbers": "Wichita State are 9-1 and beat Boise State 93-75 last Saturday. Kansas State are 4-6 with five defeats in their last six; the game is in Kansas City.",
   "reads": 1,
-  "reason": "Wichita State has won eight straight and sits 9-1, with no flagged absence, while Kansas State is 4-6 with injury doubts.",
+  "reason": "Wichita State have won eight straight, including at Kentucky; Kansas State have lost five of six and are without Matt Gilhool.",
   "rule": 2,
   "sources": [
    {
-    "title": "Wichita State vs. Kansas State Preview: 9-1 Shockers Visit Wildcats - BVM Sports",
+    "title": "K-State Wildcats vs. Wichita State Shockers: Basketball game time, TV and pick",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/k-state-wildcats-vs-wichita-190104746.html"
+   },
+   {
+    "title": "Wichita State vs. Kansas State Preview: 9-1 Shockers Visit Wildcats",
     "url": "https://bvmsports.com/2026/12/09/wichita-state-vs-kansas-state-preview-9-1-shockers-visit-wildcats/"
    },
    {
@@ -228,42 +254,116 @@
     "url": "https://bangthebook.com/wichita-state-shockers-vs-kansas-state-wildcats-prediction-2026-12-11/"
    },
    {
-    "title": "Wichita State vs Kansas State Prediction & Pick (Dec 11)",
-    "url": "https://www.predictem.com/college-basketball/wichita-state-vs-kansas-state-wildcat-classic-prediction/"
-   },
-   {
-    "title": "K-State Wildcats vs. Wichita State Shockers: Basketball game time, TV and pick - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/k-state-wildcats-vs-wichita-190104746.html"
+    "title": "Boise State at Wichita State, 5 December 2026",
+    "url": "https://www.espn.com.mx/basquetbol/colegial-hombres/ficha/_/juegoId/401919035"
    }
   ],
   "verdict": "clear"
  },
- "Northern Kentucky Norse v South Carolina State Bulldogs|Northern Kentucky Norse": {
-  "at": "2026-12-11T10:56:10Z",
+ "Liberty Flames v Kentucky Christian Knights|Liberty Flames": {
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no injury, suspension or rotation news was reported in the pages found.",
-  "numbers": "Northern Kentucky are 6-5 overall and 2-0 in the Horizon League, scoring 77.0 and conceding 77.3 per game, with a 2-3 home record. South Carolina State are 4-6, scoring 69.4 and conceding 73.6 per game, with a 2-4 road record; no full six-game sequence or league table was found for either side.",
+  "model": "desk",
+  "news": "Nothing significant: no Liberty absence is named and their next game is not until Thursday.",
+  "numbers": "Liberty are 6-4, 3-0 at home, with three wins in their last six. Kentucky Christian are 3-3 and have lost all seven meetings with Liberty.",
   "reads": 1,
-  "reason": "Northern Kentucky are 6-5 on a three-game winning streak, favoured by 8.5 at home against a 4-6 South Carolina State side that is 2-4 on the road.",
+  "reason": "Liberty beat Christendom 91-49 on Saturday, are unbeaten in three home games and have won all seven meetings with Kentucky Christian; no absences listed.",
   "rule": 2,
   "sources": [
    {
-    "title": "Acker and Northern Kentucky host South Carolina State - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/acker-northern-kentucky-host-south-092231282.html"
+    "title": "Flames Best Crusaders 91-49 at Home",
+    "url": "https://libertyflames.com/news/2026/12/5/mens-basketball-flames-best-crusaders-91-49-at-home"
    },
    {
-    "title": "How to Watch Northern Kentucky Norse vs. South Carolina State Bulldogs - Bleacher Nation",
+    "title": "2026-27 Men's Basketball Schedule - Liberty University",
+    "url": "https://libertyflames.com/sports/mens-basketball/schedule/2026-27"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "NC State Wolfpack v UNC Greensboro Spartans|NC State Wolfpack": {
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: no NC State absence is named in the club's preview; the rivalry game with North Carolina follows on Tuesday.",
+  "numbers": "NC State are 8-2, 6-1 at home, with four wins in their last six and a 12-1 series lead over UNC Greensboro. UNC Greensboro average 72.5 points and concede 78.6.",
+  "reads": 1,
+  "reason": "NC State beat Tennessee by a point on Sunday but meet North Carolina in Greensboro four days after this, so changes are possible.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pack Returns to Reynolds to Host UNCG in Annual Heritage Game",
+    "url": "https://gopack.com/news/2026/12/10/mens-basketball-pack-returns-to-reynolds-to-host-uncg-in-annual-heritage-game"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - NC State",
+    "url": "https://gopack.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "NC Greensboro at NC State: Overview",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/spartans-wolfpack-2026-12-11"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Northern Kentucky Norse v South Carolina State Bulldogs|Northern Kentucky Norse": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Willie Foster, Northern Kentucky's second-leading scorer, has not played since 25 November; they have won three straight without him.",
+  "numbers": "Northern Kentucky are 6-5 on a three-game winning run but lost all three home games against Division I sides. South Carolina State are 4-6 and ended a six-game losing run on Saturday.",
+  "reads": 1,
+  "reason": "Northern Kentucky beat Defiance on Tuesday and play again on two days' rest; Willie Foster is still out, though they have won three without him.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Carolina State vs Northern Kentucky Prediction & Odds",
+    "url": "https://www.predictem.com/uncategorized/south-carolina-state-at-northern-kentucky-prediction-odds/"
+   },
+   {
+    "title": "How to Watch Northern Kentucky Norse vs. South Carolina State Bulldogs",
     "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/how-to-watch-northern-kentucky-norse-vs-south-carolina-state-bulldogs-live-stream-or-on-tv/"
    },
    {
-    "title": "Northern Kentucky Norse 2026-27 Regular Season NCAAM Schedule - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/94/northern-kentucky-norse"
+    "title": "South Carolina State vs. Northern Kentucky: Friday Game Preview",
+    "url": "https://bvmsports.com/2026/12/11/south-carolina-state-vs-northern-kentucky-friday-game-preview/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Oregon State Beavers v Lamar Cardinals|Oregon State Beavers": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Kahu Treacher is questionable with an undisclosed issue; leading scorer Daniel Freitag is not listed, and Lamar report no injuries.",
+  "numbers": "Oregon State are 10-0, 7-0 at home, and beat Southern Mississippi 99-85 last Saturday. Lamar are 6-4 and 1-2 on the road.",
+  "reads": 1,
+  "reason": "Oregon State are unbeaten in ten with seven home wins; Lamar are 6-4, and only Kahu Treacher is listed, as questionable.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - Oregon State University Athletics",
+    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
    },
    {
-    "title": "Live Events - Northern Kentucky University Athletics",
-    "url": "https://nkunorse.com/coverage"
+    "title": "Lamar vs Oregon State Prediction 12/11/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/lamar-vs-oregon-state-prediction-12-11-2026-todays-college-basketball-picks/"
+   },
+   {
+    "title": "Lamar vs. Oregon State Predictions - Dec. 11",
+    "url": "https://ticket760.iheart.com/content/2026-12-11-lamar-vs-oregon-state-predictions-dec-11/"
    }
   ],
   "verdict": "clear"
@@ -367,60 +467,135 @@
   ],
   "verdict": "caution"
  },
- "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
-  "at": "2026-12-11T10:56:10Z",
+ "San Diego State Aztecs v Montana State Bobcats|San Diego State Aztecs": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No injury or suspension news was found for either side; the match is listed for Friday evening at the Leimbachstadion.",
-  "numbers": "Siegen are third in the table with their last competitive defeat in early October, per a pre-match preview. Schalke II were 13th with 3 points from 3 games in the earlier check, not re-verified. Last six and goal totals for both sides were not found in current sources.",
+  "model": "desk",
+  "news": "Nothing significant: Luka Skoric is back from injury and playing off the bench; the next game is not until 19 December.",
+  "numbers": "San Diego State are 7-2, 4-0 at home, with four wins in their last six; the losses were to Iowa State and Texas Tech in Las Vegas. Montana State are 5-5.",
+  "reads": 1,
+  "reason": "San Diego State beat UNLV 87-62 last Saturday and are unbeaten in four home games; Montana State are 5-5 and no absences are listed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Aztecs Basketball Preview: SDSU hosts Montana State",
+    "url": "https://eastvillagetimes.com/aztecs-basketball-preview-sdsu-hosts-montana-state/"
+   },
+   {
+    "title": "Men's Basketball 2026-27 - San Diego State Aztecs",
+    "url": "https://goaztecs.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Aztecs ascend NET Ranking, sit 39th overall",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/aztecs-ascend-net-ranking-sit-065349955.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "San Diego Toreros v Prairie View A&M Panthers|San Diego Toreros": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: all five San Diego starters have started every game and no absence is named.",
+  "numbers": "San Diego are 8-3, 6-1 at home, with four wins in their last six. Prairie View A&M are 3-7, have lost all seven road games and lost 75-68 at Pepperdine on Wednesday.",
+  "reads": 1,
+  "reason": "San Diego lost to USC on Tuesday and play again on two days' rest after two straight defeats; Prairie View are 3-7.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Toreros and Panthers Set to Face Off at JCP on Friday",
+    "url": "https://usdtoreros.com/news/2026/12/11/mens-basketball-toreros-and-panthers-set-to-face-off-at-jcp-on-friday.aspx"
+   },
+   {
+    "title": "Prairie View A&M vs. San Diego Predictions - Dec. 11",
+    "url": "https://ticket760.iheart.com/content/2026-12-11-prairie-view-am-vs-san-diego-predictions-dec-11/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: the match is listed as on for 19:00 local time at the Leimbachstadion and no injury or suspension news was found.",
+  "numbers": "Siegen are 3rd with 38 points from 19 games, goals 46-24. Schalke 04 II are 13th with 21 points from 19, goals 33-45.",
   "reads": 2,
   "reason": "Siegen are third and unbeaten in five with four wins; Schalke's reserves are thirteenth and took one point from their last five.",
   "rule": 2,
   "sources": [
    {
-    "title": "Wiedererstarkter Aufstiegsfavorit: Das erwartet die Schalke-U23 in Siegen",
-    "url": "https://schalketotal.de/2026/12/11/wiedererstarkter-aufstiegsfavorit-das-erwartet-die-schalke-u23-in-siegen/"
+    "title": "Sportfreunde Siegen v Schalke 04 II, Regionalliga West live ticker",
+    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-west/sdc_fm-61715/sportfreunde-siegen-schalke-04-ii-regionalliga-west-im-liveticker.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UC Irvine Anteaters v Northern Iowa Panthers|UC Irvine Anteaters": {
+  "at": "2026-12-11T12:56:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: no absence is named for either side; UC Irvine last played on Saturday.",
+  "numbers": "UC Irvine are 6-3, 5-0 at home, with three wins in their last six. Northern Iowa are 5-6, 0-4 away and 0-2 at neutral sites.",
+  "reads": 1,
+  "reason": "UC Irvine have won three straight and all five home games; Northern Iowa have lost all four road games and no absences are listed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule - UCI Athletics",
+    "url": "https://ucirvinesports.com/sports/mens-basketball/schedule/2026-27"
    },
    {
-    "title": "Regionalliga West 26/27 - Sportfreunde Siegen vs FC Schalke 04 U23",
-    "url": "https://schalke04.de/knappenschmiede/aktuelles/matchcenter/regionalliga-west-26-27-regionalliga-west-sportfreunde-siegen-fc-schalke-04-u23-2/index.html"
+    "title": "2026-27 Men's Basketball Schedule - UNI Athletics",
+    "url": "https://unipanthers.com/sports/mens-basketball/schedule"
    },
    {
-    "title": "Sportfreunde Siegen tickets - FC Schalke 04 U23 Regionalliga West 2026/2027",
-    "url": "https://sfs-tickets.reservix.de/"
+    "title": "UC Irvine seeks fourth straight win against Northern Iowa",
+    "url": "https://www.newsminimalist.com/articles/uc-irvine-seeks-fourth-straight-win-against-northern-iowa-3e65b269"
    }
   ],
   "verdict": "clear"
  },
  "Western Illinois Leathernecks v Tennessee State Tigers|Tennessee State Tigers": {
-  "at": "2026-12-11T10:56:10Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "nothing significant",
-  "numbers": "Tennessee State are 5-4 overall, averaging 89.4 points and allowing 74.0, and are 0-3 on the road. Western Illinois are 3-9, averaging 68.9 points and allowing 71.7, and are 2-1 at home. I could not confirm either side's exact last six results, but Tennessee State have won their last three.",
+  "at": "2026-12-11T12:52:52Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Nothing significant: no Tennessee State absence is named; Ty-Laur Johnson leads their scoring and this opens conference play for both.",
+  "numbers": "Tennessee State are 5-4 and have won their last three after losses at Tennessee, South Florida and Oklahoma State. Western Illinois are 3-9, 2-1 at home, and beat St. Ambrose 96-61 on Tuesday.",
   "reads": 1,
-  "reason": "No flags found: Tennessee State is on a three-game win streak and rated well above Western Illinois, with no reported absences.",
+  "reason": "Tennessee State play a fourth game in eight days, two nights after beating Oakwood, and have lost all three true road games this season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Tennessee State vs. Western Illinois: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/tennessee-state-vs-western-illinois-start-time-streaming-live-tv-channel-how-to-watch/"
+    "title": "Men's Basketball Game Information: The Western Illinois Road Game",
+    "url": "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game"
    },
    {
-    "title": "Tennessee State vs Western Illinois Prediction and NCAAB Picks Today - Tony's Picks",
-    "url": "https://www.tonyspicks.com/2026/12/10/tennessee-state-vs-western-illinois-prediction-picks-12-11-26/"
-   },
-   {
-    "title": "Tennessee State at Western Illinois Pick, Odds & OVC Preview - Predictem",
+    "title": "Tennessee State at Western Illinois Pick, Odds & OVC Preview",
     "url": "https://www.predictem.com/college-basketball/tennessee-state-at-western-illinois-odds-pick/"
    },
    {
-    "title": "Tennessee State vs Western Illinois Betting Prediction - YouWager",
-    "url": "https://blog.youwager.lv/2026/12/10/tennessee-state-vs-western-illinois-betting-prediction-december-11-2026/"
+    "title": "2026-27 Men's Basketball Schedule - Western Illinois",
+    "url": "https://goleathernecks.com/sports/mens-basketball/schedule/2026-27"
+   },
+   {
+    "title": "Western Illinois Opens OVC Play vs. Tennessee State After Big Win",
+    "url": "https://bvmsports.com/2026/12/10/western-illinois-opens-ovc-play-vs-tennessee-state-after-big-win/"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  }
 }

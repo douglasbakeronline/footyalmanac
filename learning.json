@@ -143,8 +143,8 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0199,
-     "n": 4291,
+     "gain": 0.02,
+     "n": 4292,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,7 +153,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 4629,
+    "priced": 4630,
     "top": {
      "gain": 0.0009,
      "n": 575,
@@ -165,8 +165,8 @@
    "offset": {
     "all": {
      "gain": 0.0008,
-     "n": 10253,
-     "pWorse": 0.017,
+     "n": 10254,
+     "pWorse": 0.018,
      "pass": true
     },
     "applied": false,
@@ -175,7 +175,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 10647,
+    "picks": 10648,
     "top": {
      "gain": -0.0,
      "n": 1519,
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-11T11:37:27Z",
+ "generated": "2026-12-11T13:00:43Z",
  "rule": 1,
  "tags": [
   {
