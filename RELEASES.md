@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-prior-spellings: five core-league clubs get their prior season back (tag pending)
+
+**What changed:** AEK, Aris Thessaloniki and OFI (Greece) and STVV and OH Leuven (Belgium) are rated with their 2024-25 and 2025-26 seasons again. openfootball renamed them in its 2026-27 files ("AEK Athen" to "AEK", "Sint-Truidense VV" to "STVV"...), the matcher could not join the two, and each was rated from this season alone, with nothing on the page saying so once it had played a few games.
+
+**Evidence:** the 11 Dec 16:55 UTC build's "unrated sides:" line (eu.ec Sint-Truidense); an audit of every openfootball league's 2026-27 names against its two prior files found these five and nothing else outside promoted and relegated clubs. A local build shows AEK reading "2024/25 + 2025/26 so far" again. `claude/prior-season-spellings-2026-12-11.md`.
+
+**Files:** `sources.py` (`ALIASES`), `tests/test_prior_season_spellings.py`, `claude/prior-season-spellings-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** exact names only (AEK Larnaca, Aris Limassol untouched); no model constant, calibration or Card rule (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-11-womens-cups: women's cup ties rated from this season's table (tag pending)
 
 **What changed:** Women's League Cup and Women's Champions League ties now reach the board. Their clubs had been dropped as unrated because a cup side's division was looked up in prior seasons only, and no women's league has one on file. A cup side with no prior season is now found in its division's current-season table, by its exact name, and rated as in its league games.
