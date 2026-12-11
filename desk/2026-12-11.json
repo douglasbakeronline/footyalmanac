@@ -512,5 +512,110 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-11T00:00:00Z"
+ },
+ "rugby|glasgow warriors|pau": {
+  "at": "2026-12-11T06:53:21Z",
+  "away": "Pau",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Glasgow Warriors",
+  "news": "The listed Glasgow side starts Zander Fagerson, George Horne and Kyle Steyn but has no Sione Tuipulotu, Huw Jones, Rory Darge or Jack Dempsey; Pau's has no Montoya or Isa.",
+  "numbers": "Glasgow are third in Pool 1 on five points after winning 47-27 at Sale, and their last five listed results show four wins and a draw. Pau are second on five points after beating Leicester 41-17 and have scored 428 points in 11 Top 14 games.",
+  "pick": "Glasgow Warriors",
+  "reads": 1,
+  "reason": "Pau lead the Top 14 and sit a place above Glasgow in the pool after beating Leicester 41-17; Glasgow won 47-27 at Sale.",
+  "sources": [
+   {
+    "title": "Why Glasgow Warriors v Pau has makings of Champions Cup cracker",
+    "url": "https://www.scotsman.com/sport/rugby-union/why-glasgow-warriors-v-pau-has-makings-of-champions-cup-cracker-this-is-why-we-play-rugby-9495546"
+   },
+   {
+    "title": "Glasgow vs Pau - Team Sheets & Lineup",
+    "url": "https://rugby365.com/live/glasgow-vs-pau/teams/"
+   },
+   {
+    "title": "Glasgow vs Pau: Champions Cup pool table",
+    "url": "https://www.rugbypass.com/live/glasgow-vs-pau/table/"
+   },
+   {
+    "title": "Section Paloise fixtures and results",
+    "url": "https://www.epcrugby.com/champions-cup/clubs/section-paloise/fixtures-results"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-11T20:00:00Z"
+ },
+ "tennis|pierluigi basile|jan kumstat": {
+  "at": "2026-12-11T06:53:21Z",
+  "away": "Jan Kumstat",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "motive"
+  ],
+  "home": "Pierluigi Basile",
+  "news": "No injury is reported for either player; Kumstat is already through and the semi-finals are on Saturday.",
+  "numbers": "Kumstat has won both group matches, 4-1 4-1 4-1 against Sakamoto and 4-0 4-1 4-2 against Kouame. Basile, ranked 453, has lost both, to Kouame in five sets after holding eight match points and to Sakamoto in three.",
+  "pick": "Jan Kumstat",
+  "reads": 1,
+  "reason": "Kumstat qualified for the semi-finals on Thursday without dropping a set, so little rides on this against winless home wild card Basile.",
+  "sources": [
+   {
+    "title": "Kumstat books SF spot at Next Gen ATP Finals",
+    "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday"
+   },
+   {
+    "title": "Landaluce, Kumstat qualify for SFs Thursday",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+   },
+   {
+    "title": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: draw, schedule, standings",
+    "url": "https://tennisuptodate.com/atp/next-gen-atp-finals-2026-draw-schedule-standings-prize-money-and-history"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-11T13:00:00Z"
+ },
+ "tennis|rei sakamoto|moise kouame": {
+  "at": "2026-12-11T06:53:21Z",
+  "away": "Moise Kouame",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Rei Sakamoto",
+  "news": "No injury or medical time-out is mentioned in the tour's reports; Sakamoto won in straight sets on Thursday and Kouame lost in 58 minutes.",
+  "numbers": "Sakamoto, the third seed, has one win and one defeat: 1-4 1-4 1-4 to Kumstat, then 4-3 4-2 4-1 over Basile. Kouame, second seed and ranked 135, also has one of each: a five-set win over Basile and a 0-4 1-4 2-4 loss to Kumstat.",
+  "pick": "Rei Sakamoto",
+  "reads": 1,
+  "reason": "Sakamoto is seeded below Kouame and the winner joins Kumstat in the semi-finals; both lost heavily to Kumstat and beat Basile.",
+  "sources": [
+   {
+    "title": "Kumstat books SF spot at Next Gen ATP Finals",
+    "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday"
+   },
+   {
+    "title": "Landaluce, Kumstat qualify for SFs Thursday",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+   },
+   {
+    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
+   },
+   {
+    "title": "Next Gen ATP Finals 2026: draw, schedule, standings",
+    "url": "https://tennisuptodate.com/atp/next-gen-atp-finals-2026-draw-schedule-standings-prize-money-and-history"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-11T14:30:00Z"
  }
 }
