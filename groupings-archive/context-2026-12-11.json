@@ -30,34 +30,33 @@
   "verdict": "clear"
  },
  "Al Qadsiah v Al Fateh|Al Qadsiah": {
-  "at": "2026-12-10T20:46:48Z",
-  "by": "desk",
+  "at": "2026-12-11T04:25:02Z",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
-  "model": "desk",
-  "news": "Retegui missed the defeat at Al Nassr after a thigh injury and returned with two goals against Al Shamal on Monday; no injury list was found for either side.",
-  "numbers": "Al Qadsiah are third with 31 points from 14 games, 34 scored and 13 conceded, and have won five of their last six in all competitions. Al Fateh are 16th with 9 points, 12 scored and 28 conceded, and have lost four of their last five.",
-  "reads": 1,
+  "model": "claude-sonnet-5-5",
+  "news": "Defender Ali Badra Diabat\u00e9 is fit again after a groin injury, and no new injuries or suspensions were reported for either side.",
+  "numbers": "Al Qadsiah are 3rd with 31 points from 14 games and a goal record of 34 for, 13 against; their last five league games read W L W W L, the latest a 1-0 loss at Al Nassr. Al Fateh are 16th with 9 points from 14 games and a goal record of 12 for, 28 against; their last five read L L L W L.",
+  "reads": 2,
   "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Qadsiah vs. Al Fateh (Dec 11, 2026) Live Score",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401900857/al-fateh-al-qadsiah"
+    "title": "Qadisiya VS Al Fateh: Live Scores, Lineups, H2H & Odds (365scores)",
+    "url": "https://www.365scores.com/football/match/saudi-league-649/al-fateh-qadisiya-8942-8947-649"
    },
    {
-    "title": "Al Qadsiah vs Al Fateh: Where to Watch, Live Stream, TV Channel and Kick-off Time",
-    "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-fateh-fc/blta3299abd034363fd"
+    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash",
+    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
    },
    {
-    "title": "Pronostic Al Qadsiah Al Fateh, compo probable 11/12",
-    "url": "https://mediapronos.com/pronostic-al-qadsiah-al-fateh-compo-probable-11-12/"
+    "title": "Al Qadsiah vise la victoire contre Al Fateh en Saudi Pro League",
+    "url": "https://rdcsport.cd/news/al-qadsiah-vs-al-fateh-saudi-pro-league"
    },
    {
-    "title": "Al Qadsiah vs Al Fateh Preview & Prediction",
-    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-fateh-preview-prediction-247729"
+    "title": "Venue change for Matchweek 15 clash between Al Qadsiah and Al Fateh",
+    "url": "https://www.spl.com.sa/en/news/spl-al-qadsiah-al-fateh-match-aramco-stadium"
    }
   ],
   "verdict": "caution"
@@ -124,6 +123,24 @@
    }
   ],
   "verdict": "against"
+ },
+ "Greifswalder v Hertha BSC II|Greifswalder": {
+  "at": "2026-12-11T04:25:02Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was found for either side for this fixture.",
+  "numbers": "Greifswald are fifth in the Regionalliga Nordost per a current preview; their points, goals and last six were not confirmed. Hertha II's current position, points, goals and last six were not found; older listings are from earlier seasons.",
+  "reads": 1,
+  "reason": "Confirmed Friday fixture and Greifswald's fifth place, but no current Hertha II team news, table or recent form was found, so no reliable read.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Greifswalds Plan nach dem XXL-Umbruch geht auf - Rang 5 vor Hertha-Duell (kicker)",
+    "url": "https://kicker.de/wir-hatten-eine-gewisse-idee-greifswalds-plan-nach-dem-xxl-umbruch-geht-auf-1279763/artikel"
+   }
+  ],
+  "verdict": "unread"
  },
  "Oriente Petrolero v Real Oruro|Oriente Petrolero": {
   "at": "2026-12-11T00:07:51Z",
@@ -220,5 +237,31 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
+  "at": "2026-12-11T04:25:02Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing current found for either side: no injuries, suspensions, line-ups, manager changes or fixture congestion were reported for this match.",
+  "numbers": "Sportfreunde Siegen: 5th after 14 matchdays with 25 points, 31 goals for and 20 against, last five S V S S S (no last-six run found). Schalke II: 9th with 15 points from 10 games, 20 for and 20 against, as of 4 October 2026; no later table or last-six run found.",
+  "reads": 1,
+  "reason": "No current team news or confirmed line-ups found for this December fixture, so the pick cannot be checked properly and should stay off any accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sportfreunde Siegen Tabelle 2026/27 - Fussballdaten",
+    "url": "https://www.fussballdaten.de/vereine/sportfreunde-siegen/tabelle/"
+   },
+   {
+    "title": "Tabelle - FC Schalke 04 II vs Sportfreunde Siegen - Sky Sport",
+    "url": "https://sport.sky.de/fussball/schalke-ii-vs-sportfreunde-siegen/tabelle/568031"
+   },
+   {
+    "title": "Regionalliga West, 13. Spieltag - Sportfreunde Siegen",
+    "url": "https://www.sportfreunde-siegen.de/mannschaft/2768/herren/liga/3240"
+   }
+  ],
+  "verdict": "unread"
  }
 }
