@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-womens-cups: women's cup ties rated from this season's table (tag pending)
+
+**What changed:** Women's League Cup and Women's Champions League ties now reach the board. Their clubs had been dropped as unrated because a cup side's division was looked up in prior seasons only, and no women's league has one on file. A cup side with no prior season is now found in its division's current-season table, by its exact name, and rated as in its league games.
+
+**Evidence:** the 16:05 UTC build of 11 Dec named 22 `en.w.cup` and 18 `uwcl` unrated sides (Arsenal, Barcelona...), spelt exactly as in the WSL's current table; "no data for:" lists every women's league's prior seasons. `claude/womens-cups-current-table-2026-12-11.md`.
+
+**Files:** `build.py` (`current_league_of`, `domestic_of`), `tests/test_current_league_of.py`, `claude/womens-cups-current-table-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the ties are board only (a side with no prior season is "thin" for the Daily List and the reserve; cups are off the Card); no model constant or Card rule (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-11-bayonne-spelling: API-Sports' "Aviron Bayonnais" read as Bayonne (tag pending)
 
 **What changed:** API-Sports spells the Top 14's Bayonne "Aviron Bayonnais". The build now reads it as the same club, so Ulster v Bayonne (Challenge Cup, 12 Dec, 79%, Card-reachable) can take API-Sports' price once a bookmaker lists it, and the results cross-check matches Bayonne's games.

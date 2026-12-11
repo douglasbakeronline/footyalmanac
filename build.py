@@ -709,6 +709,22 @@ def team_pool(history, fixtures):
     return last_league
 
 
+def current_league_of(team, tables, ok):
+    """The league whose current-season table holds `team` under that exact
+    name with a game played, among the leagues `ok` admits (cups never),
+    strongest first (11 Dec 2026). domestic_of read a cup side's division from
+    the prior seasons alone, so a club whose league has no prior season on
+    file (every women's league: openfootball carries none) came out unrated
+    in every cup tie although its league games are rated from this season:
+    the 11 Dec builds dropped 22 Women's League Cup and 18 Women's Champions
+    League sides (Arsenal, Barcelona). Exact name only: a wrong
+    match is worse than a missed one (rule 6)."""
+    cands = [c for c, tbl in tables.items()
+             if c in E.LEAGUES and not E.LEAGUES[c].get("cup") and ok(c)
+             and (tbl.get(team) or {}).get("P")]
+    return max(cands, key=lambda c: (E.LEAGUES[c]["strength"], c)) if cands else None
+
+
 def team_leagues(history):
     """Every league each name appears in (team_pool keeps only one)."""
     out = defaultdict(set)
@@ -2078,6 +2094,12 @@ def main():
                 alt = S.match_team(team, pool)
                 if alt:
                     name, cands = alt, {c for c in leagues_of.get(alt, ()) if ok(c)}
+            if not cands and comp and E.LEAGUES.get(comp, {}).get("cup"):
+                # no prior season names the club: its division this season
+                # (current_league_of, 11 Dec 2026), by the fixture's own name
+                cur = current_league_of(team, cur_tables, ok)
+                if cur:
+                    name, cands = team, {cur}
             if comp in cands and not E.LEAGUES[comp].get("cup"):
                 src = comp                         # a league fixture: its own league first
             elif last_league.get(name) in cands:
