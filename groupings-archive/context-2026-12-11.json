@@ -94,6 +94,36 @@
   ],
   "verdict": "clear"
  },
+ "Columbia Lions v Army Black Knights|Columbia Lions": {
+  "at": "2026-12-11T10:56:10Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Columbia sophomore Miles Franklin is on medical leave with lymphoma, and no other absences were reported for either side.",
+  "numbers": "Columbia is 7-4 overall, scoring 77.0 and allowing 67.5 per game, with a 3-3 home record. Army is 6-6, scoring 73.2 and allowing 67.7 per game, with a 2-3 road record and a reported 4-1 run over its last five. I could not confirm Columbia's last six results or any league table positions.",
+  "reads": 1,
+  "reason": "Columbia, 7-4 and at home, meets a 6-6 Army side with no reported injuries for either team, and no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Columbia vs. Army: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/columbia-vs-army-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Army set for road matchup with the Columbia Lions - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/army-set-road-matchup-columbia-092216400.html"
+   },
+   {
+    "title": "Army vs Columbia Predictions and Picks for Friday December 11 2026 - Picks and Parlays",
+    "url": "https://picksandparlays.net/free-picks/ncaab/army-vs-columbia-predictions-and-picks-for-friday-december-11-2026"
+   },
+   {
+    "title": "Medical Update on Columbia Men's Basketball's Miles Franklin - Columbia University Athletics",
+    "url": "https://gocolumbialions.com/news/2026/11/18/mens-basketball-medical-update-on-columbia-mens-basketballs-miles-franklin"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Evansville Purple Aces v Brescia Bearcats|Evansville Purple Aces": {
   "at": "2026-12-11T06:51:45Z",
   "by": "desk",
@@ -157,28 +187,53 @@
   "verdict": "caution"
  },
  "Greifswalder v Hertha BSC II|Greifswalder": {
-  "at": "2026-12-11T06:51:45Z",
-  "by": "desk",
+  "at": "2026-12-11T10:56:10Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "No injury or suspension news was found for either side; Hertha BSC II have not played since 21 November.",
-  "numbers": "Greifswald are fifth with 35 points from 19 games, 40 scored and 25 conceded, on four straight wins. Hertha BSC II are 15th with 13 points from 17, 18 scored and 33 conceded, with four draws and two defeats in their last six.",
-  "reads": 1,
+  "numbers": "Greifswalder sit fifth in the 2026/27 table. Hertha BSC II's current position, points, goals and last-six form were not found in the newer results, so those figures are unconfirmed.",
+  "reads": 2,
   "reason": "Greifswald have won four straight, the last 3-0 over Zwickau, and sit fifth; Hertha's reserves are fifteenth and winless in six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Greifswalder FC vs Hertha BSC II predictions, 11 Dec 2026",
-    "url": "https://footballpredictions.ai/football-predictions/greifswalder-fc-vs-hertha-bsc-ii-predictions-tips-11-dec-2026/"
+    "title": "Greifswalds Plan nach dem XXL-Umbruch geht auf - Rang 5 vor Hertha-Duell",
+    "url": "https://kicker.de/wir-hatten-eine-gewisse-idee-greifswalds-plan-nach-dem-xxl-umbruch-geht-auf-1279763/artikel"
    },
    {
-    "title": "Greifswald v Hertha II, Regionalliga Nordost",
-    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-nordost/sdc_fm-61063/greifswald-hertha-ii-regionalliga-nordost-im-liveticker.html"
+    "title": "Hertha BSC II - Greifswalder FC, 1:4, Regionalliga Nordost 2026/27 3. Spieltag - DFB Datencenter",
+    "url": "https://datencenter.dfb.de/datencenter/regionalliga-nordost/2026-2027/3-spieltag/hertha-bsc-ii-greifswalder-fc-2426008"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Northern Kentucky Norse v South Carolina State Bulldogs|Northern Kentucky Norse": {
+  "at": "2026-12-11T10:56:10Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, suspension or rotation news was reported in the pages found.",
+  "numbers": "Northern Kentucky are 6-5 overall and 2-0 in the Horizon League, scoring 77.0 and conceding 77.3 per game, with a 2-3 home record. South Carolina State are 4-6, scoring 69.4 and conceding 73.6 per game, with a 2-4 road record; no full six-game sequence or league table was found for either side.",
+  "reads": 1,
+  "reason": "Northern Kentucky are 6-5 on a three-game winning streak, favoured by 8.5 at home against a 4-6 South Carolina State side that is 2-4 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Acker and Northern Kentucky host South Carolina State - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/acker-northern-kentucky-host-south-092231282.html"
    },
    {
-    "title": "DFB data centre: Greifswalder FC v Hertha BSC II",
-    "url": "https://datencenter.dfb.de/en/data-center/team-comparison/greifswalder-fc/hertha-bsc-ii"
+    "title": "How to Watch Northern Kentucky Norse vs. South Carolina State Bulldogs - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/how-to-watch-northern-kentucky-norse-vs-south-carolina-state-bulldogs-live-stream-or-on-tv/"
+   },
+   {
+    "title": "Northern Kentucky Norse 2026-27 Regular Season NCAAM Schedule - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/94/northern-kentucky-norse"
+   },
+   {
+    "title": "Live Events - Northern Kentucky University Athletics",
+    "url": "https://nkunorse.com/coverage"
    }
   ],
   "verdict": "clear"
@@ -283,28 +338,57 @@
   "verdict": "caution"
  },
  "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
-  "at": "2026-12-11T06:51:45Z",
-  "by": "desk",
+  "at": "2026-12-11T10:56:10Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "No injury or suspension news was found for either side; the match is listed for Friday evening at the Leimbachstadion.",
-  "numbers": "Siegen are third with 38 points from 19 games, 46 scored and 24 conceded, and won 3-1 at Hilden on Saturday. Schalke 04 II are 13th with 21 points, 33 scored and 45 conceded, and drew 2-2 with Bocholt last time out.",
-  "reads": 1,
+  "numbers": "Siegen are third in the table with their last competitive defeat in early October, per a pre-match preview. Schalke II were 13th with 3 points from 3 games in the earlier check, not re-verified. Last six and goal totals for both sides were not found in current sources.",
+  "reads": 2,
   "reason": "Siegen are third and unbeaten in five with four wins; Schalke's reserves are thirteenth and took one point from their last five.",
   "rule": 2,
   "sources": [
    {
-    "title": "Sportfreunde Siegen: fixtures, team info and top players",
-    "url": "https://www.fotmob.com/ko/teams/9757/overview/sportfreunde-siegen"
+    "title": "Wiedererstarkter Aufstiegsfavorit: Das erwartet die Schalke-U23 in Siegen",
+    "url": "https://schalketotal.de/2026/12/11/wiedererstarkter-aufstiegsfavorit-das-erwartet-die-schalke-u23-in-siegen/"
    },
    {
-    "title": "Hilden v Sportfreunde Siegen, Regionalliga West",
-    "url": "https://www.t-online.de/sport/live-ticker/fussball/regionalliga-west/sdc_fm-61702/hilden-sportfreunde-siegen-regionalliga-west-im-liveticker.html"
+    "title": "Regionalliga West 26/27 - Sportfreunde Siegen vs FC Schalke 04 U23",
+    "url": "https://schalke04.de/knappenschmiede/aktuelles/matchcenter/regionalliga-west-26-27-regionalliga-west-sportfreunde-siegen-fc-schalke-04-u23-2/index.html"
    },
    {
-    "title": "Sportfreunde Siegen - FC Schalke 04 U23, Leimbachstadion",
-    "url": "https://www.mvp.de/siegen/veranstaltungen/sportfreunde-siegen-fc-schalke-04-u23-leimbachstadion/"
+    "title": "Sportfreunde Siegen tickets - FC Schalke 04 U23 Regionalliga West 2026/2027",
+    "url": "https://sfs-tickets.reservix.de/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Western Illinois Leathernecks v Tennessee State Tigers|Tennessee State Tigers": {
+  "at": "2026-12-11T10:56:10Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Tennessee State are 5-4 overall, averaging 89.4 points and allowing 74.0, and are 0-3 on the road. Western Illinois are 3-9, averaging 68.9 points and allowing 71.7, and are 2-1 at home. I could not confirm either side's exact last six results, but Tennessee State have won their last three.",
+  "reads": 1,
+  "reason": "No flags found: Tennessee State is on a three-game win streak and rated well above Western Illinois, with no reported absences.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Tennessee State vs. Western Illinois: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/tennessee-state-vs-western-illinois-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Tennessee State vs Western Illinois Prediction and NCAAB Picks Today - Tony's Picks",
+    "url": "https://www.tonyspicks.com/2026/12/10/tennessee-state-vs-western-illinois-prediction-picks-12-11-26/"
+   },
+   {
+    "title": "Tennessee State at Western Illinois Pick, Odds & OVC Preview - Predictem",
+    "url": "https://www.predictem.com/college-basketball/tennessee-state-at-western-illinois-odds-pick/"
+   },
+   {
+    "title": "Tennessee State vs Western Illinois Betting Prediction - YouWager",
+    "url": "https://blog.youwager.lv/2026/12/10/tennessee-state-vs-western-illinois-betting-prediction-december-11-2026/"
    }
   ],
   "verdict": "clear"
