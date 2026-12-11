@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-bayonne-spelling: API-Sports' "Aviron Bayonnais" read as Bayonne (tag pending)
+
+**What changed:** API-Sports spells the Top 14's Bayonne "Aviron Bayonnais". The build now reads it as the same club, so Ulster v Bayonne (Challenge Cup, 12 Dec, 79%, Card-reachable) can take API-Sports' price once a bookmaker lists it, and the results cross-check matches Bayonne's games.
+
+**Evidence:** the 11:32 UTC build of 11 Dec: "apiSports noGame: ... Ulster v Bayonne (79%, Card-reachable ...; near: Ulster v Aviron Bayonnais 12 13:00 ...)", the only name miss on the line; four of Bayonne's eight ledger games unpriced. `claude/bayonne-spelling-2026-12-11.md`.
+
+**Files:** `groupings.py` (`AS_SPELLINGS`), `tests/test_apisports_miss.py`, `tests/test_sports_check.py`, `claude/bayonne-spelling-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** exact name only (Biarritz untouched); no Card constant (`CARD_RULE` 14) or model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-10-mail-record: every emailed pick and slip tracked from the first send (tag pending)
 
 **For a reader:** the Mailer tab opens its emails with **Since the first email**: every line the morning email carries (the Daily List as singles at the email's price, Most nailed on, the Daily 2x, the Card at its stake, Edge picks at the best price, Scale's groups), landed and profit in units from the first email kept as sent (26 Nov), the five best slips by profit, and a fold with every slip the emails carried, won, lost or to play, with the picks and how many legs it lost on. The carousel still shows the last seven mornings.

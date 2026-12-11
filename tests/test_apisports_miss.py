@@ -189,6 +189,10 @@ class CarryLastPrice(unittest.TestCase):
         # pw_same price Card-reachable Scottish legs through it)
         self.assertTrue(G.as_same("Hearts", "Heart of Midlothian"))
         self.assertTrue(G.as_same("Hearts", "Heart Of Midlothian"))
+        # 11 Dec 2026 (afternoon): API-Sports' Bayonne, and nothing else of Basque name
+        self.assertTrue(G.as_same("Aviron Bayonnais", "Bayonne"))
+        self.assertFalse(G.as_same("Aviron Bayonnais", "Ulster"))
+        self.assertFalse(G.as_same("Bayonne", "Biarritz Olympique"))
         self.assertTrue(G.pw_same("Hearts", "Heart of Midlothian"))
         self.assertFalse(G.as_same("Hibernian", "Heart of Midlothian"))
         self.assertFalse(G.as_same("Newcastle Red Bulls", "Gloucester Rugby"))
