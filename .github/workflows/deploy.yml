@@ -127,6 +127,10 @@ jobs:
 
       # No pip install: the whole thing runs on the standard library.
       - name: Build today's slate
+        # 11 Dec 2026: The Odds API's free event list (no credit) confirms a
+        # moved kick-off where ESPN lists neither club (build.odds_api_events)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python3 build.py --days 7 --top 50
 
       # A build that returns nothing is a broken upstream, not a quiet
@@ -540,6 +544,8 @@ jobs:
           git reset --hard origin/main
 
       - name: Rebuild with the updated record
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python3 build.py --days 7 --top 50
 
       # Today's Daily List, pinned for the UK day (daylist.py): every pick as it
