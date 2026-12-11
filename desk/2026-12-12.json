@@ -1,0 +1,124 @@
+{
+ "ncaab|columbia lions|army black knights": {
+  "at": "2026-12-11T12:52:52Z",
+  "away": "Army Black Knights",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Columbia Lions",
+  "news": "Nothing significant: no absence is listed for either side; Josiah Cunningham scored 15 in the 69-59 loss to Hofstra.",
+  "numbers": "Columbia are 7-4, 3-3 at home, with three wins in their last six. Army are 6-6 and had lost four of six before their last game.",
+  "pick": "Columbia Lions",
+  "reads": 1,
+  "reason": "Columbia lost at home to Hofstra on Tuesday and play again on two days' rest, having lost two of their last three home games.",
+  "sources": [
+   {
+    "title": "Hofstra 69-59 Columbia (Dec 8, 2026) Final Score",
+    "url": "https://www.espn.com/mens-college-basketball/game?gameId=401924707"
+   },
+   {
+    "title": "Men's Basketball vs Hofstra on 12/8/2026 - Game Center",
+    "url": "https://gocolumbialions.com/game-center/15497"
+   },
+   {
+    "title": "Army Black Knights at Columbia Lions, 11 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14464234-army-black-knights-at-columbia-lions-2026-12-11/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:00:00Z"
+ },
+ "ncaab|liberty flames|kentucky christian knights": {
+  "at": "2026-12-11T12:52:52Z",
+  "away": "Kentucky Christian Knights",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Liberty Flames",
+  "news": "Nothing significant: no Liberty absence is named and their next game is not until Thursday.",
+  "numbers": "Liberty are 6-4, 3-0 at home, with three wins in their last six. Kentucky Christian are 3-3 and have lost all seven meetings with Liberty.",
+  "pick": "Liberty Flames",
+  "reads": 1,
+  "reason": "Liberty beat Christendom 91-49 on Saturday, are unbeaten in three home games and have won all seven meetings with Kentucky Christian; no absences listed.",
+  "sources": [
+   {
+    "title": "Flames Best Crusaders 91-49 at Home",
+    "url": "https://libertyflames.com/news/2026/12/5/mens-basketball-flames-best-crusaders-91-49-at-home"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - Liberty University",
+    "url": "https://libertyflames.com/sports/mens-basketball/schedule/2026-27"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:00:00Z"
+ },
+ "ncaab|nc state wolfpack|unc greensboro spartans": {
+  "at": "2026-12-11T12:52:52Z",
+  "away": "UNC Greensboro Spartans",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "NC State Wolfpack",
+  "news": "Nothing significant: no NC State absence is named in the club's preview; the rivalry game with North Carolina follows on Tuesday.",
+  "numbers": "NC State are 8-2, 6-1 at home, with four wins in their last six and a 12-1 series lead over UNC Greensboro. UNC Greensboro average 72.5 points and concede 78.6.",
+  "pick": "NC State Wolfpack",
+  "reads": 1,
+  "reason": "NC State beat Tennessee by a point on Sunday but meet North Carolina in Greensboro four days after this, so changes are possible.",
+  "sources": [
+   {
+    "title": "Pack Returns to Reynolds to Host UNCG in Annual Heritage Game",
+    "url": "https://gopack.com/news/2026/12/10/mens-basketball-pack-returns-to-reynolds-to-host-uncg-in-annual-heritage-game"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - NC State",
+    "url": "https://gopack.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "NC Greensboro at NC State: Overview",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/spartans-wolfpack-2026-12-11"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:00:00Z"
+ },
+ "ncaab|western illinois leathernecks|tennessee state tigers": {
+  "at": "2026-12-11T12:52:52Z",
+  "away": "Tennessee State Tigers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Western Illinois Leathernecks",
+  "news": "Nothing significant: no Tennessee State absence is named; Ty-Laur Johnson leads their scoring and this opens conference play for both.",
+  "numbers": "Tennessee State are 5-4 and have won their last three after losses at Tennessee, South Florida and Oklahoma State. Western Illinois are 3-9, 2-1 at home, and beat St. Ambrose 96-61 on Tuesday.",
+  "pick": "Tennessee State Tigers",
+  "reads": 1,
+  "reason": "Tennessee State play a fourth game in eight days, two nights after beating Oakwood, and have lost all three true road games this season.",
+  "sources": [
+   {
+    "title": "Men's Basketball Game Information: The Western Illinois Road Game",
+    "url": "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game"
+   },
+   {
+    "title": "Tennessee State at Western Illinois Pick, Odds & OVC Preview",
+    "url": "https://www.predictem.com/college-basketball/tennessee-state-at-western-illinois-odds-pick/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - Western Illinois",
+    "url": "https://goleathernecks.com/sports/mens-basketball/schedule/2026-27"
+   },
+   {
+    "title": "Western Illinois Opens OVC Play vs. Tennessee State After Big Win",
+    "url": "https://bvmsports.com/2026/12/10/western-illinois-opens-ovc-play-vs-tennessee-state-after-big-win/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-12T00:00:00Z"
+ }
+}
