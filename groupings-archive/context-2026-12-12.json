@@ -1,30 +1,181 @@
 {
- "Hertha Berlin v SV Darmstadt 98|Hertha Berlin": {
-  "at": "2026-12-11T07:07:49Z",
+ "Chindia Targoviste v Dumbr\u0103vi\u0163a|Chindia Targoviste": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Hertha are without strikers Gustav Nilsson and Luca Schuler, but defenders Gechter and Kolbe are back in training, while Darmstadt are without Milan Smit.",
-  "numbers": "Hertha are 1st with 38 points from 14 (36-12), Darmstadt 13th with 15 (13-24), and Hertha's last six are about four wins, a 3-3 draw at Hannover and a 1-6 cup loss at Bayern, with no league defeat. Darmstadt had four wins and a draw in their last five.",
+  "model": "desk",
+  "news": "No absences found; coach Leo Grozavu was sent off against R\u00e2mnicu V\u00e2lcea on 30 November and has said the players have had no match bonuses this season.",
+  "numbers": "Chindia are first with 39 points from 16, goals 42:16, and won 2-0 at Bac\u0103u last Sunday. Dumbr\u0103vi\u021ba are 20th with 9 points, goals 12:28, unbeaten in three but with five goals in their last five.",
   "reads": 1,
-  "reason": "Unbeaten league leaders Hertha are 7-0 at home against 13th-placed Darmstadt, who lack Milan Smit. Strikers Nilsson and Schuler are out, but Gr\u00f6nning and captain Brekalo are fit.",
+  "reason": "Chindia lead Liga II with thirteen wins from sixteen and have won all five meetings; Dumbr\u0103vi\u021ba are twentieth with one win all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Hertha vs Darmstadt Tipp, Prognose & Aufstellung 12.12.",
-    "url": "https://tipsterio.de/sportwetten-tipps/hertha-bsc-vs-sv-darmstadt-98-wett-tipp-prognose-12-12-2026"
+    "title": "Chindia T\u00e2rgovi\u0219te vs CSC Dumbr\u0103vi\u021ba, Liga II round 17",
+    "url": "https://www.fotmob.com/matches/chindia-targoviste-vs-csc-dumbravita/hprzc3ic"
    },
    {
-    "title": "Hertha-Sorgen: Nilsson f\u00e4llt aus! Chance f\u00fcr ein Sturm-Talent",
-    "url": "https://www.beloud.com/news/151742862"
+    "title": "Chindia T\u00e2rgovi\u0219te - CSC Dumbr\u0103vi\u021ba, 12 Dec 2026",
+    "url": "https://www.calciomercato.com/partita/chindia-targoviste-csc-dumbravita/0ICrdu45HSwgh0gbiD0In"
    },
    {
-    "title": "Hertha BFC: Leitl hat Abwehrprobleme gel\u00f6st vor Darmstadt-Partie",
-    "url": "https://de.headtopics.com/news/hertha-bfc-leitl-hat-abwehrprobleme-gelost-vor-90614228"
+    "title": "Grozavu contest\u0103 eliminarea \u0219i vorbe\u0219te despre problemele Chindiei",
+    "url": "https://www.flashscore.ro/stiri/fotbal-liga-2-casa-pariurilor-grozavu-contesta-eliminarea-si-vorbeste-despre-problemele-chindiei-no-comment-despre-conducere/nawb3HRE/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Hertha Berlin v SV Darmstadt 98|Hertha Berlin": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Hertha's Luca Schuler is out until February and Gustaf Nilsson is doubtful, with Sebastian Gr\u00f8nning expected up front; Darmstadt miss the suspended Smit and Petretta and four injured players.",
+  "numbers": "Hertha are first with 38 points from 14, goals 36:12, with four wins in their last six, though they drew 3-3 at Hannover and lost 6-1 at Bayern in the cup in their last two. Darmstadt are 13th with 15 points, goals 13:24, and won their last two.",
+  "reads": 1,
+  "reason": "Hertha lead the table unbeaten in the league; Darmstadt are thirteenth and without suspended top scorer Milan Smit and defender Raoul Petretta.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hertha - Darmstadt Wett Tipp und Prognose, 2. Bundesliga 2026-27",
+    "url": "https://www.buli-tipphilfe.de/sportwetten-tipps/hertha-darmstadt-wett-tipp-prognose-2-bundesliga-2026-27"
    },
    {
-    "title": "Torh\u00fcter-Tor beendet Herthas 100-Punkte-Traum in Hannover",
-    "url": "https://www.sportschau.de/regional/rbb/rbb-torhueter-tor-beendet-herthas-100-punkte-traum-in-hannover-102.html"
+    "title": "Hertha Berlin vs SV Darmstadt, 2. Bundesliga gameweek 15",
+    "url": "https://www.sportsmole.co.uk/football/2-bundesliga/hertha-berlin-vs-sv-darmstadt_game_264300.html"
+   },
+   {
+    "title": "Hertha BSC - SV Darmstadt 98, Sportschau",
+    "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195208/hertha-bsc_sv-darmstadt-98/info"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kastamonuspor v G\u00fczide Gebzespor|G\u00fczide Gebzespor": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found for either side.",
+  "numbers": "G\u00fczide Gebzespor are third with 33 points from 15, goals 35:19, with three wins in their last five but defeats in their last two away games. Kastamonuspor are 15th with two wins from 15, goals 12:49.",
+  "reads": 1,
+  "reason": "Gebzespor are third and won their last two 4-0 and 7-2; Kastamonuspor are fifteenth, have conceded 49 goals and lost four of five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kastamonuspor vs G\u00fczide Gebzespor predictions, 12 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/kastamonuspor-vs-g%C3%BCzide-gebzespor-predictions-tips-12-dec-2026/"
+   },
+   {
+    "title": "Kastamonuspor 1966 - G\u00fczide Gebzespor",
+    "url": "https://www.sporx.com/kastamonuspor-1966-guzide-gebzespor-maci-canli-5919597"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Penang v Johor Darul Takzim|Johor Darul Takzim": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No absences found for Johor; their last continental game was on 1 December and none is listed within four days of this one.",
+  "numbers": "Johor Darul Ta'zim are second with 21 points from 7, goals 31:0, and beat Kuala Lumpur 3-0 last Sunday. Penang are tenth with 7 points from 8, goals 6:12, and lost 2-0 at home to Imigresen last time.",
+  "reads": 1,
+  "reason": "Johor have won all seven league games without conceding; Penang are tenth and have not beaten them in twenty meetings.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Penang vs Johor Darul Takzim fixture",
+    "url": "https://starting11.com/fixtures/penang-vs-johor-darul-takzim-fc"
+   },
+   {
+    "title": "Malaysia Super League table, updated 11 Dec 2026",
+    "url": "https://www.thestatsapi.com/football/league/malaysia-super-league/standings"
+   },
+   {
+    "title": "Johor Darul Ta'zim - Penang, opstellingen",
+    "url": "https://www.voetbalwedden.net/wedstrijden/johor-darul-tazim-fc-penang-fc/opstellingen"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Selangor v Negeri Sembilan|Selangor": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found for either side.",
+  "numbers": "Selangor are first with 22 points from 8, goals 24:9, but drew 3-3 at home to DPMM last Saturday and lost a cup tie at Kuching in November. Negeri Sembilan are 12th with 2 points from 7, goals 6:15.",
+  "reads": 1,
+  "reason": "Selangor top the table unbeaten with seven wins from eight; Negeri Sembilan are bottom without a league win and have lost four of five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Malaysia Super League table, updated 11 Dec 2026",
+    "url": "https://www.thestatsapi.com/football/league/malaysia-super-league/standings"
+   },
+   {
+    "title": "Selangor vs Negeri Sembilan predictions, 12 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/selangor-vs-negeri-sembilan-predictions-tips-12-dec-2026/"
+   },
+   {
+    "title": "2026-27 Malaysia Super League",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Malaysia_Super_League"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Struga v Bashkimi Kumanovo|Struga": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found for either side; Struga were crowned autumn champions last weekend and this is the last round before the winter break.",
+  "numbers": "Struga are first with 38 points from 17, goals 34:10, and have won their last three home games. Bashkimi Kumanovo are seventh with 17 points, goals 17:38, beat Shkendija 1-0 last weekend and won this fixture 2-1 at home in October.",
+  "reads": 1,
+  "reason": "Struga lead the league and have won four of their last five; Bashkimi are seventh and have lost ten of seventeen games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Struga vs Bashkimi Kumanovo predictions, 12 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/struga-vs-bashkimi-kumanovo-predictions-tips-12-dec-2026/"
+   },
+   {
+    "title": "Struga vs Bashkimi Kumanovo fixture",
+    "url": "https://starting11.com/fixtures/struga-vs-bashkimi-kumanovo"
+   },
+   {
+    "title": "Macedonian Football: First League news",
+    "url": "https://macedonianfootball.com/category/news/domestic/first-league/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Vardar Skopje v Skopje|Vardar Skopje": {
+  "at": "2026-12-11T20:54:15Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found for either side; this is the last round before the winter break.",
+  "numbers": "Vardar went second by winning 2-0 at Shk\u00ebndija 77 on Monday and have four wins in their last six, but lost at home to Tikve\u0161 and Struga in November. Skopje are ninth with 14 points from 17, goals 15:26, and beat Bregalnica 5-1 last time.",
+  "reads": 1,
+  "reason": "Vardar are second with three straight wins and won at Skopje in October; Skopje are ninth, though unbeaten in four.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "FK Vardar Skopje - FK Skopje, 12 Dec 2026",
+    "url": "https://www.calciomercato.com/partita/fk-vardar-skopje-fk-skopje/kfNqnJ0tW_5nTb0ZMhk3D"
+   },
+   {
+    "title": "Macedonian Football: First League news",
+    "url": "https://macedonianfootball.com/category/news/domestic/first-league/"
    }
   ],
   "verdict": "clear"

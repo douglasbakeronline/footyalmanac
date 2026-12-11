@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-11T16:59:35Z",
+ "graded": "2026-12-11T21:08:59Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -227,10 +227,10 @@
    "ret": -0.0742
   },
   "notAtBook": {
-   "n": 367,
-   "won": 342,
-   "rate": 0.9319,
-   "quoted": 0.9184
+   "n": 368,
+   "won": 343,
+   "rate": 0.9321,
+   "quoted": 0.9185
   },
   "unchecked": {
    "n": 56,
@@ -293,10 +293,10 @@
      "ret": -0.0682
     },
     "notAtBook": {
-     "n": 352,
-     "won": 327,
-     "rate": 0.929,
-     "quoted": 0.9209
+     "n": 353,
+     "won": 328,
+     "rate": 0.9292,
+     "quoted": 0.921
     },
     "unchecked": {
      "n": 13,
@@ -756,11 +756,11 @@
    "ncaab|nc state wolfpack|unc greensboro spartans|2026-12-12": 1.01,
    "ncaab|columbia lions|army black knights|2026-12-12": 1.12,
    "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": 1.02,
-   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.06,
+   "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.05,
    "ncaab|san diego toreros|prairie view a&m panthers|2026-12-12": 1.02,
    "ncaab|san diego state aztecs|montana state bobcats|2026-12-12": 1.06,
-   "ncaab|florida gators|georgia tech yellow jackets|2026-12-12": -1,
-   "ncaab|indiana hoosiers|ucf knights|2026-12-12": -1,
+   "ncaab|florida gators|georgia tech yellow jackets|2026-12-12": 1.01,
+   "ncaab|indiana hoosiers|ucf knights|2026-12-12": 1.07,
    "ncaab|wofford terriers|virginia lynchburg dragons|2026-12-12": -1,
    "ncaab|illinois fighting illini|penn state nittany lions|2026-12-12": -1,
    "ncaab|michigan state spartans|merrimack warriors|2026-12-12": -1,
@@ -776,7 +776,7 @@
    "ncaab|furman paladins|north carolina a&t aggies|2026-12-12": -1,
    "ncaab|south carolina gamecocks|youngstown state penguins|2026-12-12": -1,
    "ncaab|byu cougars|cal state fullerton titans|2026-12-12": -1,
-   "ncaab|michigan wolverines|northwestern wildcats|2026-12-12": -1,
+   "ncaab|michigan wolverines|northwestern wildcats|2026-12-12": 0,
    "ncaab|tcu horned frogs|clemson tigers|2026-12-12": -1,
    "ncaab|syracuse orange|mercyhurst lakers|2026-12-12": -1,
    "ncaab|xavier musketeers|florida international panthers|2026-12-12": -1,
@@ -788,7 +788,7 @@
    "ncaab|ualbany great danes|siena saints|2026-12-13": -1,
    "ncaab|marshall thundering herd|kentucky christian knights|2026-12-13": -1,
    "ncaab|kent state golden flashes|massachusetts minutemen|2026-12-13": -1,
-   "ncaab|duquesne dukes|canisius golden griffins|2026-12-13": -1,
+   "ncaab|duquesne dukes|canisius golden griffins|2026-12-13": 0,
    "ncaab|loyola chicago ramblers|iu indianapolis jaguars|2026-12-13": -1,
    "ncaab|san josé state spartans|southern utah thunderbirds|2026-12-13": -1,
    "ncaab|utah state aggies|winthrop eagles|2026-12-13": -1,
@@ -819,12 +819,12 @@
    "zModel": -1.17
   },
   "caution": {
-   "legs": 67,
-   "landed": 45,
-   "rate": 0.6716,
-   "model": 0.7691,
+   "legs": 68,
+   "landed": 46,
+   "rate": 0.6765,
+   "model": 0.7717,
    "fair": 0.7034,
-   "zModel": -1.96
+   "zModel": -1.94
   },
   "against": {
    "legs": 2,
@@ -844,12 +844,12 @@
     "zModel": -0.94
    },
    "caution": {
-    "legs": 26,
-    "landed": 20,
-    "rate": 0.7692,
-    "model": 0.8092,
+    "legs": 27,
+    "landed": 21,
+    "rate": 0.7778,
+    "model": 0.8142,
     "fair": 0.7529,
-    "zModel": -0.54
+    "zModel": -0.51
    },
    "against": {
     "legs": 2,

@@ -281,8 +281,8 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0642,
-     "n": 852,
+     "gain": 0.0644,
+     "n": 853,
      "pWorse": 0.0,
      "pass": true
     },
@@ -291,7 +291,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 976,
+    "priced": 977,
     "top": {
      "gain": 0.069,
      "n": 674,
@@ -303,8 +303,8 @@
    "offset": {
     "all": {
      "gain": -0.0005,
-     "n": 1665,
-     "pWorse": 0.721,
+     "n": 1667,
+     "pWorse": 0.716,
      "pass": false
     },
     "applied": false,
@@ -313,11 +313,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1794,
+    "picks": 1796,
     "top": {
      "gain": -0.0005,
-     "n": 1381,
-     "pWorse": 0.662,
+     "n": 1382,
+     "pWorse": 0.663,
      "pass": false
     },
     "value": -0.0693
@@ -441,7 +441,7 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 466,
+     "n": 467,
      "pWorse": 0.848,
      "pass": false
     },
@@ -451,7 +451,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 570,
+    "picks": 571,
     "top": {
      "gain": -0.0004,
      "n": 272,
@@ -563,22 +563,22 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-11T16:59:47Z",
+ "generated": "2026-12-11T21:09:08Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8786,
-   "n": 1104,
+   "landed": 0.8787,
+   "n": 1105,
    "quoted": 0.8771,
    "recent": {
-    "landed": 0.887,
-    "n": 593,
-    "quoted": 0.8964,
-    "z": -0.77
+    "landed": 0.8872,
+    "n": 594,
+    "quoted": 0.8965,
+    "z": -0.76
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.16
+   "z": 0.17
   },
   {
    "landed": 0.6887,
@@ -1221,13 +1221,13 @@
    "z": -0.52
   },
   {
-   "landed": 0.7656,
-   "n": 1630,
-   "quoted": 0.7848,
+   "landed": 0.7658,
+   "n": 1631,
+   "quoted": 0.7849,
    "recent": {
-    "landed": 0.7392,
-    "n": 1162,
-    "quoted": 0.7834,
+    "landed": 0.7395,
+    "n": 1163,
+    "quoted": 0.7836,
     "z": -3.84
    },
    "state": "on quote",
@@ -1277,28 +1277,28 @@
    "z": -2.65
   },
   {
-   "landed": 0.9223,
-   "n": 592,
-   "quoted": 0.9194,
+   "landed": 0.9224,
+   "n": 593,
+   "quoted": 0.9195,
    "recent": {
-    "landed": 0.9142,
-    "n": 431,
-    "quoted": 0.92,
-    "z": -0.45
+    "landed": 0.9144,
+    "n": 432,
+    "quoted": 0.9201,
+    "z": -0.44
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
-   "z": 0.26
+   "z": 0.27
   },
   {
-   "landed": 0.922,
-   "n": 590,
-   "quoted": 0.9196,
+   "landed": 0.9222,
+   "n": 591,
+   "quoted": 0.9197,
    "recent": {
-    "landed": 0.9138,
-    "n": 429,
-    "quoted": 0.9203,
-    "z": -0.51
+    "landed": 0.914,
+    "n": 430,
+    "quoted": 0.9204,
+    "z": -0.5
    },
    "state": "on quote",
    "tag": "ncaab: on the Daily List",
@@ -1751,12 +1751,12 @@
    "z": -0.94
   },
   {
-   "landed": 0.7692,
-   "n": 26,
-   "quoted": 0.8092,
+   "landed": 0.7778,
+   "n": 27,
+   "quoted": 0.8142,
    "state": "thin",
    "tag": "Context check: doubt",
-   "z": -0.54
+   "z": -0.51
   },
   {
    "landed": 1.0,
