@@ -208,6 +208,36 @@
   ],
   "verdict": "clear"
  },
+ "Kansas State Wildcats v Wichita State Shockers|Wichita State Shockers": {
+  "at": "2026-12-11T11:36:29Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Noah Hill is out for the season with a foot injury but Wichita State has already won without him, and Kansas State's Dez Lindsay status is unclear while Matt Gilhool is expected out.",
+  "numbers": "Wichita State is 9-1 on an eight-game winning streak, averaging 87.2 points per game, and ranks 43rd on KenPom; I found no figure for its points conceded. Kansas State is 4-6, has lost five of its last six, averages 76.5 points and concedes 79.4, and ranks 124th on KenPom.",
+  "reads": 1,
+  "reason": "Wichita State has won eight straight and sits 9-1, with no flagged absence, while Kansas State is 4-6 with injury doubts.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Wichita State vs. Kansas State Preview: 9-1 Shockers Visit Wildcats - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/09/wichita-state-vs-kansas-state-preview-9-1-shockers-visit-wildcats/"
+   },
+   {
+    "title": "Wichita State vs Kansas State Basketball Prediction",
+    "url": "https://bangthebook.com/wichita-state-shockers-vs-kansas-state-wildcats-prediction-2026-12-11/"
+   },
+   {
+    "title": "Wichita State vs Kansas State Prediction & Pick (Dec 11)",
+    "url": "https://www.predictem.com/college-basketball/wichita-state-vs-kansas-state-wildcat-classic-prediction/"
+   },
+   {
+    "title": "K-State Wildcats vs. Wichita State Shockers: Basketball game time, TV and pick - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/k-state-wildcats-vs-wichita-190104746.html"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Northern Kentucky Norse v South Carolina State Bulldogs|Northern Kentucky Norse": {
   "at": "2026-12-11T10:56:10Z",
   "call": "banker",

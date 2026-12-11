@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-11T11:08:45Z",
+ "graded": "2026-12-11T11:37:18Z",
  "overall": {
   "groups": 183,
   "settled": 183,
@@ -733,7 +733,7 @@
    "ncaab|sacramento state hornets|bethesda flames|2026-12-10": -1,
    "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
    "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
-   "football|al qadsiah|al fateh|2026-12-11": 1.2,
+   "football|al qadsiah|al fateh|2026-12-11": 1.22,
    "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
    "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.22,
    "ncaab|merrimack warriors|vermont catamounts|2026-12-11": -1,
@@ -754,7 +754,7 @@
    "ncaab|liberty flames|kentucky christian knights|2026-12-12": -1,
    "ncaab|nc state wolfpack|unc greensboro spartans|2026-12-12": 1.01,
    "ncaab|columbia lions|army black knights|2026-12-12": 1.12,
-   "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": 1.03,
+   "ncaab|drake bulldogs|north carolina central eagles|2026-12-12": 1.02,
    "ncaab|oregon state beavers|lamar cardinals|2026-12-12": 1.08,
    "ncaab|san diego toreros|prairie view a&m panthers|2026-12-12": 1.02,
    "ncaab|san diego state aztecs|montana state bobcats|2026-12-12": 1.06,
