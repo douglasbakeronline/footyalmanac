@@ -1692,6 +1692,11 @@ AS_SPELLINGS = {
     # Odds API football fallback, pw_same and sports_check through as_same
     "Heart of Midlothian": "Hearts",
     "Heart Of Midlothian": "Hearts",
+    # 11 Dec 2026 (afternoon): API-Sports' "Aviron Bayonnais" for the board's
+    # Bayonne (ESPN's spelling): Ulster v Bayonne, a Card-reachable 79% Challenge
+    # Cup leg on 12 Dec, sat in "apiSports noGame:" beside "Ulster v Aviron
+    # Bayonnais 13:00", and Vannes v Bayonne (5 Dec) was the sports check's miss
+    "Bayonne": "Aviron Bayonnais",
 }
 
 

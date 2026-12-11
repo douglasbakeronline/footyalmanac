@@ -177,12 +177,12 @@ class Spellings(unittest.TestCase):
 
     def test_unmatched_named_with_near_games(self):
         with tempfile.TemporaryDirectory() as here:
-            graded(here, [row("9", "rugby", "Vannes", "Bayonne", (38, 22), "2026-11-30T15:35Z")])
-            other = bball("RC Vannes", "Aviron Bayonnais", 38, 22, t="2026-11-30T15:35:00+00:00", gid=6)
+            graded(here, [row("9", "rugby", "Vannes", "Nowhere Town", (38, 22), "2026-11-30T15:35Z")])
+            other = bball("RC Vannes", "Seaview Wanderers", 38, 22, t="2026-11-30T15:35:00+00:00", gid=6)
             log = []
             self.assertEqual(self.run_once(here, Fetcher({"v1.rugby.api-sports.io": [other]}), log), (1, 0, 0))
             line = next(l for l in log if "unmatched" in l)
-            self.assertIn("rugby: Vannes v Bayonne 2026-11-30 (no game; near: RC Vannes v Aviron Bayonnais 15:35)", line)
+            self.assertIn("rugby: Vannes v Nowhere Town 2026-11-30 (no game; near: RC Vannes v Seaview Wanderers 15:35)", line)
             self.assertEqual(SC.near_games(row(home="Nobody", away="Else"), [other]), [])
 
     def test_old_state_misses_retried(self):
