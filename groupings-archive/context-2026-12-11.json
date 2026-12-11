@@ -30,36 +30,238 @@
   "verdict": "clear"
  },
  "Al Qadsiah v Al Fateh|Al Qadsiah": {
-  "at": "2026-12-10T20:46:48Z",
-  "by": "desk",
+  "at": "2026-12-11T04:25:02Z",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
-  "model": "desk",
-  "news": "Retegui missed the defeat at Al Nassr after a thigh injury and returned with two goals against Al Shamal on Monday; no injury list was found for either side.",
-  "numbers": "Al Qadsiah are third with 31 points from 14 games, 34 scored and 13 conceded, and have won five of their last six in all competitions. Al Fateh are 16th with 9 points, 12 scored and 28 conceded, and have lost four of their last five.",
-  "reads": 1,
+  "model": "claude-sonnet-5-5",
+  "news": "Defender Ali Badra Diabat\u00e9 is fit again after a groin injury, and no new injuries or suspensions were reported for either side.",
+  "numbers": "Al Qadsiah are 3rd with 31 points from 14 games and a goal record of 34 for, 13 against; their last five league games read W L W W L, the latest a 1-0 loss at Al Nassr. Al Fateh are 16th with 9 points from 14 games and a goal record of 12 for, 28 against; their last five read L L L W L.",
+  "reads": 2,
   "reason": "Al Qadsiah played Al Shamal in the AFC Champions League on Monday, four days before this; Retegui scored twice on his return from injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Qadsiah vs. Al Fateh (Dec 11, 2026) Live Score",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401900857/al-fateh-al-qadsiah"
+    "title": "Qadisiya VS Al Fateh: Live Scores, Lineups, H2H & Odds (365scores)",
+    "url": "https://www.365scores.com/football/match/saudi-league-649/al-fateh-qadisiya-8942-8947-649"
    },
    {
-    "title": "Al Qadsiah vs Al Fateh: Where to Watch, Live Stream, TV Channel and Kick-off Time",
-    "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-fateh-fc/blta3299abd034363fd"
+    "title": "Diabat\u00e9's readiness boosts Al-Qadsiah ahead of Al-Fateh clash",
+    "url": "https://www.ysscores.com/en/news/14117550/diabat%C3%A9s-readiness-boosts-al-qadsiah-ahead-of-al-fateh-clash"
    },
    {
-    "title": "Pronostic Al Qadsiah Al Fateh, compo probable 11/12",
-    "url": "https://mediapronos.com/pronostic-al-qadsiah-al-fateh-compo-probable-11-12/"
+    "title": "Al Qadsiah vise la victoire contre Al Fateh en Saudi Pro League",
+    "url": "https://rdcsport.cd/news/al-qadsiah-vs-al-fateh-saudi-pro-league"
    },
    {
-    "title": "Al Qadsiah vs Al Fateh Preview & Prediction",
-    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-fateh-preview-prediction-247729"
+    "title": "Venue change for Matchweek 15 clash between Al Qadsiah and Al Fateh",
+    "url": "https://www.spl.com.sa/en/news/spl-al-qadsiah-al-fateh-match-aramco-stadium"
    }
   ],
   "verdict": "caution"
+ },
+ "Almer\u00eda v Albacete|Almer\u00eda": {
+  "at": "2026-12-11T00:07:51Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Almer\u00eda get Jorge Pulido back and Nico Melamed is fit, while Javi Mu\u00f1oz is doubtful or out with a hamstring injury and Rodrigo Ely is still injured; Albacete are without Puertas and Obeng (both cruciate ligament tears) and Javi Moreno.",
+  "numbers": "Almer\u00eda are 2nd on 38 points after 17 games (12 wins, 2 draws, 3 defeats), unbeaten in the league for 13 games before losing 2-0 at Castell\u00f3n last Sunday, and also lost a Copa tie to Granada. Albacete are 17th on 17 points, in improving form under Joseba Etxeberria, and I found no full last-six list for either side.",
+  "reads": 1,
+  "reason": "Second-placed Almer\u00eda are at home to 17th-placed Albacete, with Pulido back and Melamed fit. Only Javi Mu\u00f1oz is doubtful, and the next game is eight days away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Horario y d\u00f3nde ver un Almer\u00eda-Albacete del que est\u00e1 pendiente toda la Segunda",
+    "url": "https://www.lavozdealmeria.com/ud-almeria/727398/horario-ver-almeria-albacete-pendiente-toda-segunda.html"
+   },
+   {
+    "title": "Almer\u00eda Hosts Albacete in LaLiga Hypermotion: Promotion Chasers vs. Relegation Battlers",
+    "url": "https://world-today-journal.com/almeria-hosts-albacete-in-laliga-hypermotion-promotion-chasers-vs-relegation-battlers/"
+   },
+   {
+    "title": "Garc\u00eda Pimienta: \"Debemos mostrar ambici\u00f3n y romper lo que pas\u00f3 el fin de semana en Castell\u00f3n\"",
+    "url": "https://www.andaluciainformacion.es/almeria/garcia-pimient/202612092017333561367.html"
+   },
+   {
+    "title": "Garc\u00eda Pimienta: \"El Albacete est\u00e1 en clara l\u00ednea ascendente\" - Infobae",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/09/garcia-pimienta-el-albacete-esta-en-clara-linea-ascendente/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Glasgow Warriors v Pau|Glasgow Warriors": {
+  "at": "2026-12-11T00:07:51Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Glasgow are missing Rory Darge (shoulder), Scott Cummings, Matt Fagerson, Gregor Brown and Alex Craig, though eight Scotland internationals including captain Kyle Steyn return; Pau name a strong side with Attissogbe, Gailleton, Simmonds and Gorgadze.",
+  "numbers": "Glasgow top the URC on 25 points from six games (four wins, two draws, unbeaten), but I found no points for or against. Pau are joint top of the Top 14 on 37 points, eight wins in 11, with 428 points scored. Both have five pool points, Pau ahead on points difference (+24 to +20). Recent results: Glasgow won 47-27 at Sale, won 29-20 against the Lions and drew 10-10 with Benetton. Pau won 41-17 agai",
+  "reads": 1,
+  "reason": "Glasgow are without Darge, Cummings, Matt Fagerson, Brown and Craig and only drew 10-10 at home last week. Pau lead the Top 14 and level the pool.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Glasgow Warriors vs Pau: Rory Darge ruled out with shoulder injury before Friday clash",
+    "url": "https://dave.sport/news/glasgow-warriors-vs-pau-champions-cup-rory-darge/"
+   },
+   {
+    "title": "George Horne issues bullish Glasgow Warriors Champions Cup stance",
+    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/interviews/26804590.george-horne-backs-glasgow-warriors-despite-player-exodus/"
+   },
+   {
+    "title": "Glasgow Warriors vs Pau Investec Champions Cup preview: Lineups and predictions",
+    "url": "https://readrugbyunion.com/2026/12/10/glasgow-warriors-vs-pau-investec-champions-cup-preview-lineups-and-predictions/"
+   },
+   {
+    "title": "Glasgow Warriors fixtures",
+    "url": "https://www.glasgowwarriors.com/wp/fixtures"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Greifswalder v Hertha BSC II|Greifswalder": {
+  "at": "2026-12-11T04:25:02Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was found for either side for this fixture.",
+  "numbers": "Greifswald are fifth in the Regionalliga Nordost per a current preview; their points, goals and last six were not confirmed. Hertha II's current position, points, goals and last six were not found; older listings are from earlier seasons.",
+  "reads": 1,
+  "reason": "Confirmed Friday fixture and Greifswald's fifth place, but no current Hertha II team news, table or recent form was found, so no reliable read.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Greifswalds Plan nach dem XXL-Umbruch geht auf - Rang 5 vor Hertha-Duell (kicker)",
+    "url": "https://kicker.de/wir-hatten-eine-gewisse-idee-greifswalds-plan-nach-dem-xxl-umbruch-geht-auf-1279763/artikel"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Oriente Petrolero v Real Oruro|Oriente Petrolero": {
+  "at": "2026-12-11T00:07:51Z",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "motive"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Oriente's contracts and Gustavo Florent\u00edn's future are unresolved amid club financial turmoil, and several players may be playing their last match; no injury list or confirmed line-ups found.",
+  "numbers": "Oriente Petrolero: 6th, 42 points after 28 games (12-6-10, goal difference +7); last six L 1-3 Bol\u00edvar, D 0-0 Vinto, L 0-5 Nacional Potos\u00ed, D 2-2 Independiente, W 1-0 Blooming, D 1-1 Aurora. Real Oruro: 12th, 31 points from 29 games, 43 scored and 71 conceded; lost its last four, including 1-5 to ABB and 0-1 to Tomayapo.",
+  "reads": 1,
+  "reason": "Oriente have won one of their last six, and with the Sudamericana spot secured and the Libertadores out of reach, the finale is close to a dead rubber.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oriente se alista para cerrar el a\u00f1o, pero la continuidad de Florent\u00edn y del plantel es una inc\u00f3gnita - Diez.bo",
+    "url": "https://diez.bo/futbol/oriente-se-alista-para-cerrar-el-ano-pero-la-continuidad-de-florentin-y-del-plantel-es-una-incognita_1796650114"
+   },
+   {
+    "title": "Oriente se alista para despedir el a\u00f1o y varios jugadores pueden decir adi\u00f3s - Eju.tv",
+    "url": "https://eju.tv/2026/12/oriente-se-alista-para-despedir-el-ano-y-varios-jugadores-pueden-decir-adi\u00f3s/"
+   },
+   {
+    "title": "Oriente Petrolero: marcadores en directo, resultados y partidos - Flashscore",
+    "url": "https://www.flashscore.es/equipo/oriente-petrolero/Sxmuue5q/"
+   },
+   {
+    "title": "Oriente 1-3 Bol\u00edvar (2 Dic 2026) - ESPN",
+    "url": "https://www.espn.com.co/futbol/estadisticas-equipos/_/juegoId/401930043/liga/bol.1"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Pierluigi Basile v Jan Kumstat|Jan Kumstat": {
+  "at": "2026-12-11T00:07:51Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "No injury, illness or withdrawal reported; the main concern is the back-to-back schedule and the semi-final that follows.",
+  "numbers": "Kumstat leads the Blue Group on 1-0 with sets 3-0 and games 12-3; Basile is third on 0-1 with sets 2-3 and games 15-16. I found no reliable full last-six results for either player.",
+  "reads": 1,
+  "reason": "Kumstat already reached the semi-finals, plays Basile a day after beating Kouame, and faces a semi-final soon after, so rotation and tired legs are likely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Jan Kumstat books SF spot at Next Gen ATP Finals",
+    "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday"
+   },
+   {
+    "title": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html"
+   },
+   {
+    "title": "2026 Next Gen ATP Finals",
+    "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals"
+   },
+   {
+    "title": "What is the Next Gen ATP Finals schedule?",
+    "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Rei Sakamoto v Moise Kouame|Rei Sakamoto": {
+  "at": "2026-12-11T00:40:19Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, illness or withdrawal is reported for either player, and both still have a route to the semi-finals.",
+  "numbers": "Sakamoto is 1-1 after losing 4-1, 4-1, 4-1 to Kumstat and beating Basile 4-3, 4-2, 4-1, and is listed at No. 139 with 420 points. Kouame is 1-1 after saving eight match points to beat Basile and then losing in straight sets to Kumstat; no league table, goals or six-match run was found for either.",
+  "reads": 1,
+  "reason": "No flag found: both players are 1-1 in the Blue Group, with no injury, withdrawal or coaching change reported for either.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rei Sakamoto bounces back for first win at Next Gen ATP Finals",
+    "url": "https://en.tennistemple.com/actu/rei-sakamoto-bounces-back-for-first-win-at-next/uFOsR"
+   },
+   {
+    "title": "Next Gen ATP Finals: Kouame swept in 58 minutes, Kumstat into semis",
+    "url": "https://en.tennistemple.com/actu/next-gen-atp-finals-kouame-swept-in-58-minutes/m6e2T"
+   },
+   {
+    "title": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
+    "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html"
+   },
+   {
+    "title": "2026 ATP Next Gen Finals Preview: Moise Kouame the Most Intriguing Player in the Field",
+    "url": "https://lastwordonsports.com/tennis/2026/12/08/2026-atp-next-gen-preview/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Sportfreunde Siegen v Schalke 04 II|Sportfreunde Siegen": {
+  "at": "2026-12-11T04:25:02Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing current found for either side: no injuries, suspensions, line-ups, manager changes or fixture congestion were reported for this match.",
+  "numbers": "Sportfreunde Siegen: 5th after 14 matchdays with 25 points, 31 goals for and 20 against, last five S V S S S (no last-six run found). Schalke II: 9th with 15 points from 10 games, 20 for and 20 against, as of 4 October 2026; no later table or last-six run found.",
+  "reads": 1,
+  "reason": "No current team news or confirmed line-ups found for this December fixture, so the pick cannot be checked properly and should stay off any accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sportfreunde Siegen Tabelle 2026/27 - Fussballdaten",
+    "url": "https://www.fussballdaten.de/vereine/sportfreunde-siegen/tabelle/"
+   },
+   {
+    "title": "Tabelle - FC Schalke 04 II vs Sportfreunde Siegen - Sky Sport",
+    "url": "https://sport.sky.de/fussball/schalke-ii-vs-sportfreunde-siegen/tabelle/568031"
+   },
+   {
+    "title": "Regionalliga West, 13. Spieltag - Sportfreunde Siegen",
+    "url": "https://www.sportfreunde-siegen.de/mannschaft/2768/herren/liga/3240"
+   }
+  ],
+  "verdict": "unread"
  }
 }

@@ -369,3 +369,123 @@ class EspnBeside(unittest.TestCase):
         espn = [src("A", f"X{i}", "2026-12-1%d" % i, "12:00") for i in range(6)]
         out = B._espn_beside(pair, espn, {})
         self.assertEqual(out.count(" v "), 4)
+
+
+class OddsApiWhereEspnSilent(unittest.TestCase):
+    """11 Dec 2026: ESPN listed neither club of FC Twente '65 v Sparta
+    Rotterdam (brought forward to 13 Dec) or Saint Johnstone v Rangers (moved
+    to 13 Dec) on every build from 7 Dec, so two core-league, Card-reachable
+    games stayed off the board or on the wrong day. Where ESPN lists neither
+    club, The Odds API's free event list stands in for ESPN on the same terms;
+    ESPN listing either club otherwise still refuses."""
+
+    START, END = date(2026, 12, 7), date(2026, 12, 13)
+
+    def rows(self):
+        return [row("FC Twente '65", "Sparta Rotterdam", "2027-02-06", "20:00"),
+                row("AFC Ajax", "PSV", "2026-12-13", "14:30")]
+
+    AF = [src("Twente", "Sparta Rotterdam", "2026-12-13", "13:15"),
+          src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")]
+    ESPN = staticmethod(lambda d: [src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")])
+
+    def test_moves_on_the_odds_api(self):
+        rows, asked = self.rows(), []
+
+        def odds():
+            asked.append(1)
+            return [src("Twente Enschede", "Sparta Rotterdam", "2026-12-13", "13:15"),
+                    src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")], ""
+
+        n, bad, refused = B.confirm_moves(rows, self.AF, self.ESPN, self.START, self.END, "nld",
+                                          second_for=odds)
+        self.assertEqual((n, bad, refused), (1, [], []))
+        self.assertEqual(asked, [1])
+        t = rows[0]
+        self.assertEqual((t["date"], t["time"], t["confirmedBy"]), ("2026-12-13", "13:15", "oddsapi"))
+        self.assertTrue(t["broughtForward"])
+        self.assertEqual(B.unboarded(rows, self.AF, self.START, self.END), [])
+
+    def test_odds_api_disagrees_or_silent(self):
+        for od, says in (([src("Twente", "Sparta Rotterdam", "2026-12-13", "15:00")], "Odds API 2026-12-13 15:00"),
+                         ([src("Ajax", "PSV Eindhoven", "2026-12-13", "13:30")], "Odds API not listed"),
+                         ([], "Odds API not read (no events)")):
+            rows = self.rows()
+            n, _, refused = B.confirm_moves(rows, self.AF, self.ESPN, self.START, self.END, "nld",
+                                            second_for=lambda od=od: (od, ""))
+            self.assertEqual(n, 0)
+            self.assertEqual(rows[0]["date"], "2027-02-06")
+            self.assertIn("ESPN not listed (ESPN lists neither club", refused[0])
+            self.assertIn(says, refused[0])
+
+    def test_unread_names_why(self):
+        rows = self.rows()
+        n, _, refused = B.confirm_moves(rows, self.AF, self.ESPN, self.START, self.END, "nld",
+                                        second_for=lambda: (None, "no ODDS_API_KEY"))
+        self.assertEqual(n, 0)
+        self.assertIn("Odds API not read (no ODDS_API_KEY)", refused[0])
+
+    def test_unmatched_odds_names_move_nothing(self):
+        rows = self.rows()
+        od = [src("Twente", "Sparta Rotterdam", "2026-12-13", "13:15"),
+              src("Qwxzy Nowhere", "Ajax", "2026-12-20", "13:30")]
+        n, _, refused = B.confirm_moves(rows, self.AF, self.ESPN, self.START, self.END, "nld",
+                                        second_for=lambda: (od, ""))
+        self.assertEqual(n, 0)
+        self.assertIn("Odds API names unmatched", refused[0])
+
+    def test_espn_with_either_club_still_refuses(self):
+        rows, asked = self.rows(), []
+
+        def odds():
+            asked.append(1)
+            return [src("Twente", "Sparta Rotterdam", "2026-12-13", "13:15")], ""
+
+        espn = lambda d: [src("Sparta Rotterdam", "FC Twente", "2026-12-14", "19:00")]
+        n, _, refused = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld",
+                                        second_for=odds)
+        self.assertEqual(n, 0)
+        self.assertEqual(asked, [])
+        self.assertIn("ESPN has: Sparta Rotterdam v FC Twente '65", refused[0])
+
+    def test_not_asked_when_espn_agrees(self):
+        rows, asked = self.rows(), []
+        espn = lambda d: [src("FC Twente", "Sparta Rotterdam", "2026-12-13", "13:15")]
+        n, _, _ = B.confirm_moves(rows, self.AF, espn, self.START, self.END, "nld",
+                                  second_for=lambda: asked.append(1) or ([], ""))
+        self.assertEqual(n, 1)
+        self.assertEqual(asked, [])
+        self.assertEqual(rows[0]["confirmedBy"], "espn")
+
+
+class OddsApiEvents(unittest.TestCase):
+    def test_rows_cache_and_no_key(self):
+        import tempfile
+        old = os.environ.pop("ODDS_API_KEY", None)
+        try:
+            self.assertEqual(B.odds_api_events("nl.1"), (None, "no ODDS_API_KEY"))
+            os.environ["ODDS_API_KEY"] = "k"
+            self.assertEqual(B.odds_api_events("zz.9")[0], None)
+            calls = []
+
+            def fetch(url):
+                calls.append(url)
+                return [{"commence_time": "2026-12-13T13:15:00Z", "home_team": "Twente Enschede",
+                         "away_team": "Sparta Rotterdam"}, {"commence_time": None}], 400
+
+            with tempfile.TemporaryDirectory() as d:
+                rows, why = B.odds_api_events("nl.1", cache_dir=d, fetch=fetch)
+                self.assertEqual(why, "")
+                self.assertEqual(rows, [{"date": "2026-12-13", "time": "13:15", "utc": True,
+                                         "home": "Twente Enschede", "away": "Sparta Rotterdam",
+                                         "hg": None, "ag": None}])
+                self.assertIn("soccer_netherlands_eredivisie/events?apiKey=k", calls[0])
+                B.odds_api_events("nl.1", cache_dir=d, fetch=fetch)
+                self.assertEqual(len(calls), 1)        # cached
+                bad = lambda url: (_ for _ in ()).throw(OSError("down"))
+            with tempfile.TemporaryDirectory() as d:
+                self.assertEqual(B.odds_api_events("nl.1", cache_dir=d, fetch=bad), (None, "error OSError"))
+        finally:
+            os.environ.pop("ODDS_API_KEY", None)
+            if old is not None:
+                os.environ["ODDS_API_KEY"] = old

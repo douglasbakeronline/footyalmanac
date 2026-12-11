@@ -3,6 +3,42 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-confirm-odds-events: a moved game ESPN says nothing about is confirmed by The Odds API (tag pending)
+
+**What changed:** a football game moved by TV picks or brought forward, which API-Football lists and ESPN lists neither club of, now moves to its real kick-off when The Odds API's free event list agrees within 15 minutes. FC Twente '65 v Sparta Rotterdam (off the board since 7 Dec, played 13 Dec) and Saint Johnstone v Rangers (on Saturday, played Sunday 12:00) are the cases: both core-league, Card-reachable, unpriced while misplaced.
+
+**Evidence:** every build from 7 Dec refused both with "ESPN lists neither club in its 8 / 4 game(s) read"; ESPN has not posted them, it does not contradict API-Football. `claude/confirm-odds-api-events-2026-12-11.md`.
+
+**Files:** `build.py` (`odds_api_events`, `_espn_near`, `confirm_moves(second_for=)`), `.github/workflows/deploy.yml` (`ODDS_API_KEY` on both build steps), `tests/test_confirm_moves.py`, `claude/confirm-odds-api-events-2026-12-11.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** two sources must still agree; ESPN listing either club otherwise still refuses; no credit spent (the events list is free); no Card constant (`CARD_RULE` 14) or model number.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-10-office-review: Office review and next week's priorities (tag pending)
+
+**What changed:** nothing for a reader. A dated note, `claude/office-review-2026-12-10.md`.
+
+**Evidence:** rule 14 stands at 2 of 18 groups v 7.4 expected (z -2.61), legs 31 of 54; Daily List 214 of 265 (80.8% v 82.2%); football log loss 1.0067 on 18,413. Tasks: Kofi, Oscar, Ben.
+
+**Files:** `claude/office-review-2026-12-10.md`, `RELEASES.md`.
+
+**Not changed:** any code, model number or Card constant.
+
+**Roll back:** `git revert` the commit.
+
+## 2026-12-10-results-audit: Grading audit, 10 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated audit note in `claude/results-review-board.md`.
+
+**Evidence:** 265 football results (5-10 Dec) and 137 US-sport and college results checked against ESPN: 0 disagree. Whole-file checks over 18,413 football, 2,962 sports and 1,582 tennis graded rows found no inconsistency.
+
+**Files:** `claude/results-review-board.md`, `RELEASES.md`.
+
+**Not changed:** any grader, model or record file. No grading bug found.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-10-championship-midweek: Championship midweek effect rejected (tag pending)
 
 **What changed:** a dated note and the test script only, `claude/championship-midweek-2026-12-10.md`, `tools/championship_midweek.py`.

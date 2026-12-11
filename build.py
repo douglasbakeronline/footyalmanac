@@ -1402,6 +1402,16 @@ def _utc_at(d, t):
     return datetime.strptime(f"{d} {str(t)[:5]}", "%Y-%m-%d %H:%M")
 
 
+def _espn_near(pair, espn, emap):
+    """ESPN's games with either club of `pair`, in the board's names."""
+    near = []
+    for y in espn:
+        h, a = emap.get(y["home"], y["home"]), emap.get(y["away"], y["away"])
+        if h in pair or a in pair:
+            near.append(f"{h} v {a} {y['date']} {(y.get('time') or '')[:5]}".rstrip())
+    return near
+
+
 def _espn_beside(pair, espn, emap):
     """What ESPN lists for either club of a pair it does not list (10 Dec 2026:
     FC Twente '65 v Sparta Rotterdam and Saint Johnstone v Rangers refused on
@@ -1409,18 +1419,68 @@ def _espn_beside(pair, espn, emap):
     the game on another day, the reverse fixture, or neither club at all).
     Names are the board's (emap), so a wrong mapping shows as a pairing that
     makes no sense."""
-    near = []
-    for y in espn:
-        h, a = emap.get(y["home"], y["home"]), emap.get(y["away"], y["away"])
-        if h in pair or a in pair:
-            near.append(f"{h} v {a} {y['date']} {(y.get('time') or '')[:5]}".rstrip())
+    near = _espn_near(pair, espn, emap)
     if not near:
         return f" (ESPN lists neither club in its {len(espn)} game(s) read)"
     return " (ESPN has: " + ", ".join(sorted(near)[:4]) + ")"
 
 
+# 11 Dec 2026: ESPN silent on both clubs (FC Twente '65 v Sparta Rotterdam,
+# brought forward to 13 Dec; Saint Johnstone v Rangers, moved to 13 Dec) left
+# two core-league, Card-reachable games off the board or on the wrong day on
+# every build from 7 Dec, with API-Football's listing never contradicted. The
+# Odds API's free event list (no credit; the bookmakers' own kick-offs) is
+# read for such a game and stands in for ESPN on the same terms
+# (claude/confirm-odds-api-events-2026-12-11.md).
+ODDS_EVENTS_TTL = 2 * 3600
+
+
+def odds_api_events(code, cache_dir=None, fetch=None, now=None):
+    """The Odds API's free event list for football league `code` as rows
+    ({date, time, utc, home, away}, UTC), or (None, why) when it cannot be read:
+    no ODDS_API_KEY, no key for the league (groupings.ODDS_API_FOOTBALL), or an
+    error. Cached ODDS_EVENTS_TTL in .afcache. Costs no credit."""
+    key = os.environ.get("ODDS_API_KEY")
+    if not key:
+        return None, "no ODDS_API_KEY"
+    import groupings as GR
+    sport = GR.ODDS_API_FOOTBALL.get(code)
+    if not sport:
+        return None, "no Odds API key for the league"
+    cache_dir = cache_dir or S.AF_CACHE_DIR
+    path = os.path.join(cache_dir, f"oddsapi-confirm-{sport}.json")
+    evs = None
+    try:
+        if (now or time.time()) - os.path.getmtime(path) < ODDS_EVENTS_TTL:
+            with open(path) as f:
+                evs = json.load(f)
+    except (OSError, ValueError):
+        evs = None
+    if evs is None:
+        try:
+            evs, _ = (fetch or GR._odds_get)(f"{GR.ODDS_API}/{sport}/events?apiKey={key}")
+        except Exception as e:
+            return None, f"error {type(e).__name__}"
+        if not isinstance(evs, list):
+            return None, "unreadable answer"
+        try:
+            os.makedirs(cache_dir, exist_ok=True)
+            with open(path, "w") as f:
+                json.dump(evs, f)
+        except OSError:
+            pass
+    out = []
+    for ev in evs:
+        ct, h, a = str(ev.get("commence_time") or ""), ev.get("home_team"), ev.get("away_team")
+        if len(ct) < 16 or not h or not a:
+            continue
+        out.append({"date": ct[:10], "time": ct[11:16], "utc": True, "home": h, "away": a,
+                    "hg": None, "ag": None})
+    return out, ""
+
+
 def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90,
-                  split=False):
+                  split=False, second_for=None):
     """Move an unplayed row to the kick-off API-Football lists only when ESPN
     lists the same pair at the same kick-off (3 Dec 2026, sources.AF_CONFIRM:
     TV picks moved Ligue 1, Primeira Liga and Scottish games a day or two off
@@ -1448,6 +1508,14 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     `rescheduledFrom`. Never in a split league (`split`, sources.AF_SPLIT),
     whose post-split meetings are not in the file
     (claude/brought-forward-confirmed-2026-12-07.md).
+
+    ESPN silent (11 Dec 2026): when ESPN lists neither club of a candidate at
+    all (no contradiction, only no word), `second_for()` (The Odds API's free
+    event list as rows, or None) is asked once and stands in for ESPN on the
+    same terms: the pair once within a day of API-Football's listing, `slack`
+    minutes or less from it, all or nothing on its names. Such a row carries
+    `confirmedBy` "oddsapi". ESPN listing either club otherwise (the reverse
+    fixture, another day, another time) still refuses.
 
     Returns (moved, unmatched names, refused lines)."""
     first = start.isoformat()
@@ -1515,12 +1583,52 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
     for y in espn:
         e_pair[(emap[y["home"]], emap[y["away"]])].append(y)
     moved, refused = 0, []
+    second = []          # [rows, mapping, why]: read once, only when ESPN is silent
+
+    def listing(pair, x, by):
+        ys = [y for y in by.get(pair, []) if y.get("time")
+              and abs((date.fromisoformat(y["date"]) - date.fromisoformat(x["date"])).days) <= 1]
+        return ys, (_utc_at(ys[0]["date"], ys[0]["time"]) if len(ys) == 1 else None)
+
     for r, x, at, was in cands:
         pair = (r["home"], r["away"])
-        es = [y for y in e_pair.get(pair, []) if y.get("time")
-              and abs((date.fromisoformat(y["date"]) - date.fromisoformat(x["date"])).days) <= 1]
-        e_at = _utc_at(es[0]["date"], es[0]["time"]) if len(es) == 1 else None
+        es, e_at = listing(pair, x, e_pair)
         board = (was[:16].replace("T", " ") if was else r["date"])
+        by = "espn"
+        if e_at is None and not es and second_for and not _espn_near(pair, espn, emap):
+            if not second:
+                od = second_for()
+                if isinstance(od, tuple):
+                    od, why = od
+                else:
+                    why = ""
+                if od:
+                    omap, obad = _map_names(rows, od)
+                    if obad:
+                        second.extend([None, None, "Odds API names unmatched: " + "; ".join(obad[:4])])
+                    else:
+                        o_pair = defaultdict(list)
+                        for y in od:
+                            o_pair[(omap[y["home"]], omap[y["away"]])].append(y)
+                        second.extend([o_pair, omap, ""])
+                else:
+                    second.extend([None, None, f"Odds API not read ({why or 'no events'})"])
+            if second[0] is not None:
+                os_, o_at = listing(pair, x, second[0])
+                if o_at is not None and abs((o_at - at).total_seconds()) <= slack * 60:
+                    e_at, by = o_at, "oddsapi"
+                else:
+                    refused.append(f"{pair[0]} v {pair[1]} board {board}, API-Football "
+                                   f"{x['date']} {x['time'][:5]}, ESPN not listed"
+                                   + _espn_beside(pair, espn, emap) + ", Odds API "
+                                   + (o_at.strftime("%Y-%m-%d %H:%M") if o_at else
+                                      "listed twice" if os_ else "not listed"))
+                    continue
+            else:
+                refused.append(f"{pair[0]} v {pair[1]} board {board}, API-Football "
+                               f"{x['date']} {x['time'][:5]}, ESPN not listed"
+                               + _espn_beside(pair, espn, emap) + f"; {second[2]}")
+                continue
         if e_at is None or abs((e_at - at).total_seconds()) > slack * 60:
             refused.append(f"{pair[0]} v {pair[1]} board {board}, API-Football "
                            f"{x['date']} {x['time'][:5]}, ESPN "
@@ -1532,7 +1640,7 @@ def confirm_moves(rows, af, espn_for, start, end, iso, close=3, slack=15, gap=90
         if any(r is f for f in far):
             r["broughtForward"], r["rescheduledFrom"] = True, r["date"]
         r["date"], r["time"], r["utc"] = x["date"], x["time"][:5], True
-        r["timeFrom"], r["confirmedBy"] = "apifootball", "espn"
+        r["timeFrom"], r["confirmedBy"] = "apifootball", by
         moved += 1
     return moved, [], refused
 
@@ -1794,10 +1902,13 @@ def main():
                                       log=tried, clip=False)
                 return got
 
+            def second_for(c=c):
+                return odds_api_events(c)
+
             try:
                 n, bad, refused = confirm_moves(fixtures[c], rows_af, espn_for, start, end,
                                                 E.LEAGUES[c].get("iso"),
-                                                split=c in S.AF_SPLIT)
+                                                split=c in S.AF_SPLIT, second_for=second_for)
             except Exception as e:      # a check, never a reason to lose the build
                 print(f"::warning::{c}: moved kick-offs not checked: {type(e).__name__} {e}",
                       file=sys.stderr)
@@ -1806,8 +1917,11 @@ def main():
                 print(f"::warning::{c}: moved kick-offs not checked, club names unmatched: "
                       + "; ".join(bad[:8]), file=sys.stderr)
                 continue
+            n_odds = sum(1 for r in fixtures[c] if r.get("confirmedBy") == "oddsapi")
             if n or refused:
                 print(f"    confirmed {c}: {n} fixture(s) moved where API-Football and ESPN agree"
+                      + (f" ({n_odds} on The Odds API's kick-off, ESPN listing neither club)"
+                         if n_odds else "")
                       + (f"; not moved: {'; '.join(refused[:6])}" if refused else ""),
                       file=sys.stderr)
             for line in tried:
