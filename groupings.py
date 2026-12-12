@@ -1221,6 +1221,43 @@ def list_books_wanted(l):
                 and (l.get("players") or (l.get("home") and l.get("away"))))
 
 
+OAF_MISS_KEEP = 12
+
+
+def _oaf_miss(l, events, t, key, hit):
+    """Why The Odds API's football slate `key`, read for Card leg `l`, left it
+    unpriced (12 Dec 2026): "noPrice" when the game was matched but no book
+    priced the pick (the pick's name not among the outcomes, or no h2h
+    market), "kickoff" when both names matched an event more than 6 hours
+    from the board's start (or outside UNTIMED_MATCH_DAYS for an untimed leg),
+    "oneName" when an event shares only one of its names (a spelling), else
+    "notListed". Up to four events beside it, those sharing a name first,
+    then those starting within the hour, as "Home v Away DD HH:MM"."""
+    named_, timed_, why = [], [], "notListed"
+    for ev in events or []:
+        h, a = ev.get("home_team", ""), ev.get("away_team", "")
+        ct = parse(ev.get("commence_time"))
+        both = as_same(h, l["home"]) and as_same(a, l["away"]) or as_same(h, l["away"]) and as_same(a, l["home"])
+        one = any(as_same(x, y) for x in (h, a) for y in (l["home"], l["away"]))
+        txt = f"{h} v {a}" + (f" {ct.strftime('%d %H:%M')}" if ct else "")
+        if both and why == "notListed": why = "kickoff"
+        elif one and why == "notListed": why = "oneName"
+        if one: named_.append(txt)
+        elif t and ct and abs((t - ct).total_seconds()) <= 3600: timed_.append(txt)
+    if hit: why = "noPrice"
+    return {"comp": comp_label(l), "event": f"{l['home']} v {l['away']}", "when": l.get("when") or l.get("date"),
+            "pModel": round(l.get("pModel") or 0, 3), "key": key, "why": why, "events": len(events or []),
+            "near": (named_ + timed_)[:4]}
+
+
+def oaf_miss_line(r):
+    """The build log's "Odds API football noGame:" line, or None."""
+    if not isinstance(r, dict) or not r.get("noGame"): return None
+    return ("  Odds API football noGame: " + "; ".join(
+        f"{m['comp']}: {m['event']} ({round(m['pModel'] * 100)}%, {m['key']} {m['events']} event(s), {m['why']}"
+        + (f"; near: {', '.join(m['near'])}" if m["near"] else "") + ")" for m in r["noGame"]))[:2000]
+
+
 def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books_only=False, list_books=False,
                    football=False):
     import odds as _O
@@ -1359,6 +1396,7 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             time_only = football and not t and bool(l.get("odds"))
             if (l.get("odds") if not books_only else l.get("bookOdds")) and not time_only: continue
             names = l.get("players") or [l.get("home"), l.get("away")]
+            hit = False
             for ev in events:
                 h, a = ev.get("home_team", ""), ev.get("away_team", "")
                 # 5 Dec 2026: the board's club renames (AS_SPELLINGS) count here too
@@ -1370,6 +1408,7 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                     try: bd = datetime.fromisoformat(str(l.get("date"))).date()
                     except ValueError: continue
                     if not ct or ct <= now or abs((ct.astimezone(UK).date() - bd).days) > UNTIMED_MATCH_DAYS: continue
+                hit = True
                 prices, books, margins, top, uk_px = [], set(), [], (0, None), {}
                 opp_px, draw_px = [], []
                 for b in ev.get("bookmakers") or []:
@@ -1403,6 +1442,13 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                              src="The Odds API, UK average of " + (f"{len(books)} bookmakers" if len(books) != 1 else next(iter(books))))
                     rep["matched"] += 1
                 break
+            # 12 Dec 2026: a Card leg a bought football slate left unpriced is
+            # named with why (_oaf_miss), as Pinnacle's and API-Sports' are:
+            # the 12 Dec 16:05 UTC build bought soccer_spl for Celtic v
+            # Hibernian (74%, 23h out) and printed only "matched 0"
+            if football and not time_only and not l.get("odds"):
+                m = _oaf_miss(l, events, t, k, hit)
+                if m and len(rep.setdefault("noGame", [])) < OAF_MISS_KEEP: rep["noGame"].append(m)
     with open(led_path, "w") as f: json.dump(led, f)
     rep.update(usedToday=led["days"].get(day, 0), usedMonth=led["used"], left=led.get("left"), dayCap=day_cap)
     report[rkey] = rep
@@ -5106,6 +5152,8 @@ def main():
     if isinstance(oaf, dict) and (oaf.get("soccerKeys") or oaf.get("countryKeys")):
         print(f"  Odds API football: tried by country {', '.join(oaf.get('countryKeys') or []) or 'none'}; "
               f"unmapped soccer keys {', '.join(oaf.get('soccerKeys') or []) or 'none'}"[:2000], file=sys.stderr)
+    ol = oaf_miss_line(oaf)
+    if ol: print(ol, file=sys.stderr)
     # 14 Nov 2026: why football legs stayed unpriced, and where, so a session
     # can tell a name API-Football spells another way (noFixture) from a game
     # it lists with no odds (noOdds) without the published JSON

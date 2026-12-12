@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-odds-api-football-misses: the Odds API football fallback names its misses (tag pending)
+
+**What changed:** a Card-reachable football leg that The Odds API's slate left unpriced is now named in the build log ("Odds API football noGame:", `oddsApiFootball.noGame`) with why (not listed, one name shared, kick-off apart, or listed with no price for the pick), the key, the slate's event count and the events beside it (`groupings._oaf_miss`, `oaf_miss_line`). The 12 Dec 16:05 UTC build bought `soccer_spl` for Celtic v Hibernian (74%, 23h out, core league) and printed only "matched 0".
+**Evidence:** build log of run 48995313937; Pinnacle and API-Sports already name their misses this way (4 and 5 Dec). New `tests/test_odds_api_football_miss.py` (7 tests); full suite 2,188 green; `nametest.py` clear.
+**Files:** `groupings.py`, `tests/test_odds_api_football_miss.py`, `claude/odds-api-football-misses-2026-12-12.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any price, credit spend, Card rule (`CARD_RULE` 14), model or the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-11-mlb-recheck: MLB above quote, fifth look (tag pending)
 
 **What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-11.md`. No code or model change.
