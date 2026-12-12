@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-reserve-gap-fourth-read: other-sports reserve gap, fourth read (tag pending)
+
+**For a reader:** nothing on the page changes.
+
+**What changed:** a dated note, `claude/reserve-other-sports-gap-fourth-read-2026-12-12.md`, reading the planner's 12 Dec task (28 days, 188 of 295 v 215.1, z -3.6).
+
+**Evidence:** the gap is non-neutral college basketball reserve picks at 62-80% (208 since 29 Nov, 63.5% v 73.4%); the neutral fault is gone (21 picks, 71% v 73%); z -2.5 from 3 Dec, -0.7 from 7 Dec; the list's college basketball picks land on quote (92.4% v 92.0%). No history test supports an exclusion.
+
+**Files:** `claude/reserve-other-sports-gap-fourth-read-2026-12-12.md`, `RELEASES.md`.
+
+**Not changed:** any pick, probability, reserve membership or Card rule.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-prior-fill-on: finished seasons filled from football-data, switched on (tag pending)
 
 **What changed for a reader:** the clubs of the Scottish Premiership, the Belgian, Greek and Turkish top flights and the second divisions of Germany, France, Spain and Italy are now rated from all of 2025-26, not 2024-25 plus its autumn. `sources.PRIOR_FILL` True; an unpaired football-data result whose pair has a scored openfootball copy within 14 days is skipped whatever its score.
