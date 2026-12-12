@@ -76,6 +76,38 @@
   ],
   "verdict": "clear"
  },
+ "Memphis Grizzlies v Milwaukee Bucks|Memphis Grizzlies": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Memphis are without Jerome, Boozer, GG Jackson and Richie Saunders (Jerami Grant was cleared late Friday), while Milwaukee have Myles Turner and Kyle Kuzma out and Gary Trent Jr. questionable.",
+  "numbers": "Memphis are 16-9, fifth in the West, and have lost three of their last four, including 109-91 to San Antonio in the Cup semi-final, with their offence ranked 28th since Nov 20. Milwaukee are 5-20, 15th in the East, on a two-game losing streak, have lost six of their last 10 and are 1-10 on the road.",
+  "reads": 1,
+  "reason": "Memphis lack top scorer Ty Jerome and Cameron Boozer, plus Jackson and Saunders, and have lost three of their last four, though Milwaukee are 5-20.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bucks Announce Disappointing Update Before Grizzlies Game - Athlon",
+    "url": "https://athlonsports.com/nba/milwaukee-bucks/kyle-kuzma-injury-status-bucks-grizzlies-december-12-2026"
+   },
+   {
+    "title": "Upstart Grizzlies continue to navigate injury absences, face Bucks",
+    "url": "https://www.ktik.com/2026/12/11/upstart-grizzlies-continue-to-navigate-injury-absences-face-bucks/"
+   },
+   {
+    "title": "Without Ty Jerome and Cam Boozer, Grizzlies must Get Creative to Find Offensive Consistency",
+    "url": "https://www.si.com/nba/grizzlies/onsi/without-ty-jerome-and-cam-boozer-grizzlies-must-get-creative-on-offense-01m9jajnmtz8"
+   },
+   {
+    "title": "Grizzlies' Jerami Grant: Cleared from injury report - CBS Sports",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/grizzlies-jerami-grant-cleared-from-injury-report/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Penang v Johor Darul Takzim|Johor Darul Takzim": {
   "at": "2026-12-11T20:54:15Z",
   "by": "desk",
@@ -99,6 +131,62 @@
    {
     "title": "Johor Darul Ta'zim - Penang, opstellingen",
     "url": "https://www.voetbalwedden.net/wedstrijden/johor-darul-tazim-fc-penang-fc/opstellingen"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Pennarossa v Virtus|Virtus": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Standings sources conflict by matchday: one table has Virtus on 19 points from 8 games (13 scored, 4 conceded) and Pennarossa on 5 points from 8 (11 scored, 25 conceded). A later FSGC table has Virtus on 27 points from 12 (20 scored, 7 conceded) and Pennarossa on 8 from 12 (24 scored, 41 conceded).",
+  "reads": 1,
+  "reason": "Could not find reliable current team news or confirmed line-ups for this December 2026 fixture, so no pick can be backed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Campionato Sammarinese 2026/27 Table (BeSoccer)",
+    "url": "https://www.besoccer.com/competition/table/campionato_san_marino"
+   },
+   {
+    "title": "FSGC - Campionato Sammarinese",
+    "url": "https://www.fsgc.sm/it/campionato/campionato-sammarinese/1"
+   },
+   {
+    "title": "Campionato Sammarinese 2026/27 Stats (FootyStats)",
+    "url": "https://footystats.org/san-marino/campionato-sammarinese"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "SC Heerenveen v Go Ahead Eagles|SC Heerenveen": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Heerenveen are without sick captain Maas Willemsen, whose place went to Mees Hilgers in wins over Fortuna Sittard, De Treffers and Cambuur; Go Ahead are without Melle Meulensteen (knee), Pim Saathof and Nick Marsman.",
+  "numbers": "Heerenveen are 4th on 30 points from 15 games (9W 3D 3L, 31 for, 19 against), with 5-1-2 at home and six straight league wins. Go Ahead are 8th on 20 points (5W 5D 5L, about 27 for and 34 against), with 1-3-4 away and league form W L W L L W.",
+  "reads": 1,
+  "reason": "Heerenveen are on seven straight league wins, fourth against eighth-placed Go Ahead, who have won once away. Captain Willemsen is out but they won three games without him.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Heerenveen vs. Go Ahead Eagles - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-go-ahead-eagles-prediction-team-news-lineups_610866.html"
+   },
+   {
+    "title": "SC Heerenveen mist belangrijke kracht - Kowet Fans",
+    "url": "https://www.kowetfans.nl/sc-heerenveen-mist-belangrijke-kracht-behoorlijk-ziek-geweest/"
+   },
+   {
+    "title": "Grote domper voor SC Heerenveen: basisspeler mist Friese Derby - Fean Online",
+    "url": "https://www.feanonline.nl/grote-domper-voor-sc-heerenveen-basisspeler-mist-friese-derby/"
+   },
+   {
+    "title": "Wedtips SC Heerenveen \u2013 Go Ahead Eagles - Bet-Experts",
+    "url": "https://www.bet-experts.nl/nieuws/sc-heerenveen-go-ahead-eagles-voorspelling-wedtips"
    }
   ],
   "verdict": "clear"
@@ -130,6 +218,26 @@
   ],
   "verdict": "clear"
  },
+ "Sirens v Zebbug Rangers|Sirens": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found; no injury, suspension or line-up reports for either side.",
+  "numbers": "Sirens: 13th, 10 played, 10 points, goal difference -3, lost their last two listed games. Zebbug Rangers: 15th, 10 played, 7 points, goal difference -13. Goals for and against and full last-six records were not on the page I found.",
+  "reads": 1,
+  "reason": "Sirens sit 13th, just two places above Zebbug Rangers, and have lost their last two listed league games, Santa Lucia 0-1 and Victoria Hotspurs 1-3.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "FC Sirens: squad, video, games result and schedule - Soccer365",
+    "url": "https://soccer365.net/clubs/12808/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Struga v Bashkimi Kumanovo|Struga": {
   "at": "2026-12-11T20:54:15Z",
   "by": "desk",
@@ -157,6 +265,64 @@
   ],
   "verdict": "clear"
  },
+ "Tre Fiori v Fiorentino|Tre Fiori": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing verifiable for this fixture; a derby preview I found does not clearly match the 12 December date.",
+  "numbers": "The latest verified table I found is the 2025-26 final one: Tre Fiori won the title with 73 points from 63 goals for and 13 against, while Fiorentino finished seventh with 46 points, 37 for and 42 against. No current 2026-27 standings or last-six sequences for either side were verifiable.",
+  "reads": 1,
+  "reason": "I found no reliable current team news, line-ups or 2026-27 table confirming this fixture, so no call can be made safely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Campionato Sammarinese: spicca il derby Tre Fiori \u2013 Fiorentino",
+    "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/campionato-sammarinese-spicca-il-derby-tre-fiori-fiorentino-a299660"
+   },
+   {
+    "title": "2025\u201326 Campionato Sammarinese di Calcio",
+    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campionato_Sammarinese_di_Calcio"
+   },
+   {
+    "title": "FSGC - League: Rampant Tre Fiori, Fiorentino snatch a draw against La Fiorita at the death (12/09/2026)",
+    "url": "https://www.fsgc.sm/en/single-news/league-rampant-tre-fiori-fiorentino-snatch-draw-la-fiorita-at-the-death/2330"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Vancouver Whitecaps v St. Louis CITY|Vancouver Whitecaps": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Vancouver are missing only Cabrera, Halbouni and Elloumi, while St. Louis lack Holse and Pompeu and have playmaker Matan questionable with an abdominal injury.",
+  "numbers": "Vancouver: 1st in the West, 64 points, goal difference +40, three straight wins, including a 2-0 sweep of Real Salt Lake and a 4-2 win over San Jose. St. Louis: 3rd, 54 points, goal difference +11, four wins in their last five and three clean sheets in that run. I found no full six-game list for either side.",
+  "reads": 1,
+  "reason": "Vancouver are only two places above St. Louis in the West, 1st to 3rd, and St. Louis won 3-1 at BC Place in September.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Whitecaps vs. St. Louis City: Preview, Odds and Lineups - Yahoo Sports",
+    "url": "https://sports.yahoo.com/betting/articles/whitecaps-vs-st-louis-city-140000487.html"
+   },
+   {
+    "title": "Vancouver Whitecaps taking patient, balanced approach into MLS Western Conference final vs. St. Louis CITY - Canadian So",
+    "url": "https://canadiansoccerdaily.com/2026/12/12/vancouver-whitecaps-taking-patient-balanced-approach-into-mls-western-conference-final-vs-st-louis-city"
+   },
+   {
+    "title": "Vancouver 1-3 St. Louis (Sep 5, 2026) - ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/761784/st-louis-city-sc-vancouver-whitecaps"
+   },
+   {
+    "title": "Preview: Vancouver Whitecaps vs St Louis City - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/vancouver-whitecaps/preview/vancouver-vs-st-louis-city-prediction-team-news-lineups_610855.html"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Vardar Skopje v Skopje|Vardar Skopje": {
   "at": "2026-12-11T20:54:15Z",
   "by": "desk",
@@ -176,6 +342,69 @@
    {
     "title": "Macedonian Football: First League news",
     "url": "https://macedonianfootball.com/category/news/domestic/first-league/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "VfB Stuttgart v 1. FC Union Berlin|VfB Stuttgart": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Stuttgart are without centre-back Jeff Chabot and Ramon Hendriks (out for several weeks), with Mittelst\u00e4dt expected back, while Union are without Rani Khedira and have lost their last four league games under new coach Jess Thorup.",
+  "numbers": "Stuttgart are 12th on 14 points from 12 games, with 19 goals for and 22 against; their last six in all competitions are D L D W L L. Union are 17th on 7 points, with 10 for and 30 against; their last six in all competitions are L D L L L L.",
+  "reads": 1,
+  "reason": "Stuttgart have won once in their last six games, including losses to Elversberg and Lille, and sit 12th, only five places above 17th-placed Union.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Stuttgart vs Union Berlin - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/stuttgart/preview/stuttgart-vs-union-berlin-prediction-team-news-lineups_610966.html"
+   },
+   {
+    "title": "VfB Stuttgart receive mixed injury news ahead of Union Berlin clash - OneFootball",
+    "url": "https://onefootball.com/en/news/vfb-stuttgart-receive-mixed-injury-news-ahead-of-union-berlin-clash-43941779"
+   },
+   {
+    "title": "Undav demands Stuttgart response against Union Berlin amid growing crisis - OneFootball",
+    "url": "https://onefootball.com/en/news/undav-demands-stuttgart-response-against-union-berlin-amid-growing-crisis-43936817"
+   },
+   {
+    "title": "German Bundesliga Table - Sky Sports",
+    "url": "https://www.skysports.com/bundesliga-table"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Villarreal v Rayo Vallecano de Madrid|Villarreal": {
+  "at": "2026-12-12T00:53:15Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Villarreal are without Tajon Buchanan (hamstring), Nathan Saliba (ankle) and Renato Veiga (knee, nearing return), while Rayo lose suspended midfielder Unai L\u00f3pez and have goalkeeper Augusto Batalla and defender Luiz Felipe out.",
+  "numbers": "Villarreal are 8th on 21 points (goals 24 for, 20 against; home 3-1-3) and have won their last five in all competitions. Rayo are 13th on 18 points (18 for, 28 against; away 1-2-4) after two league wins in a row and a Copa del Rey penalty exit to third-tier Europa.",
+  "reads": 1,
+  "reason": "Villarreal are on a five-game winning run and sit eighth, five places above 13th-placed Rayo, who are poor away. Absentees Buchanan, Saliba and Veiga aren't key.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Villarreal-Rayo Vallecano - LaLiga 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://www.whoscored.com/matches/1994077/preview/spain-laliga-2026-2027-villarreal-rayo-vallecano"
+   },
+   {
+    "title": "Tani Oluwaseyi Villarreal's last Canadian standing: CanMNT's Buchanan & Saliba out vs. Rayo Vallecano",
+    "url": "https://canadiansoccerdaily.com/2026/12/11/tani-oluwaseyi-villarreals-last-canadian-standing-canmnts-buchanan-saliba-out-vs-rayo-vallecano"
+   },
+   {
+    "title": "Spanish La Liga Table (Sky Sports)",
+    "url": "https://www.skysports.com/la-liga-table"
+   },
+   {
+    "title": "Rayo Vallecano Laliga Standings (Fox Sports)",
+    "url": "https://www.foxsports.com/soccer/rayo-vallecano-team-standings"
    }
   ],
   "verdict": "clear"

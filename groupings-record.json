@@ -1,21 +1,21 @@
 {
- "graded": "2026-12-11T22:01:58Z",
+ "graded": "2026-12-12T00:57:31Z",
  "overall": {
   "groups": 180,
-  "settled": 179,
+  "settled": 180,
   "won": 52,
-  "z": -2.15,
-  "lost": 127,
-  "pending": 1,
-  "legs": 653,
+  "z": -2.24,
+  "lost": 128,
+  "pending": 0,
+  "legs": 654,
   "legsWon": 471,
   "returned": 142.52,
-  "staked": 179,
+  "staked": 180,
   "returnedBest": 147.61,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 65.64,
-  "unitsStaked": 223,
+  "expected": 66.22,
+  "unitsStaked": 224,
   "unitsReturned": 166.36,
   "unitsReturnedBest": 171.76,
   "clv": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 173,
-   "won": 144,
-   "rate": 0.8324,
-   "quoted": 0.8755,
-   "returned": 160.16,
-   "ret": -0.0742
+   "n": 174,
+   "won": 145,
+   "rate": 0.8333,
+   "quoted": 0.8753,
+   "returned": 161.38,
+   "ret": -0.0725
   },
   "notAtBook": {
    "n": 368,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 51,
-     "won": 41,
-     "rate": 0.8039,
-     "quoted": 0.8322,
-     "returned": 48.37,
-     "ret": -0.0516
+     "n": 52,
+     "won": 42,
+     "rate": 0.8077,
+     "quoted": 0.8323,
+     "returned": 49.59,
+     "ret": -0.0463
     },
     "notAtBook": {
      "n": 11,
@@ -359,18 +359,6 @@
    }
   },
   "picks": {
-   "football|fc bayern münchen|1. fc köln|2026-11-20": 1.1,
-   "nba|san antonio spurs|la clippers|2026-11-20": -1,
-   "ncaab|quinnipiac bobcats|maine black bears|2026-11-20": 1.17,
-   "ncaab|high point panthers|montana state bobcats|2026-11-20": 1.08,
-   "ncaab|ohio state buckeyes|umbc retrievers|2026-11-20": 0,
-   "ncaab|texas longhorns|southern utah thunderbirds|2026-11-20": 0,
-   "ncaab|louisville cardinals|stetson hatters|2026-11-20": 0,
-   "ncaab|illinois state redbirds|eureka red devils|2026-11-20": -1,
-   "ncaab|portland state vikings|northwest indian redhawks|2026-11-20": -1,
-   "ncaab|stanford cardinal|sacramento state hornets|2026-11-20": 0,
-   "ncaab|usc trojans|tarleton state texans|2026-11-20": 0,
-   "ncaab|miami hurricanes|manhattan jaspers|2026-11-20": 1.0,
    "football|gyulai termál|bkv előre|2026-11-21": 0,
    "football|vihren|pirin blagoevgrad|2026-11-21": 1.05,
    "football|cosmos|faetano|2026-11-21": 1.2,
@@ -806,25 +794,33 @@
    "ncaab|fairfield stags|le moyne dolphins|2026-12-13": -1,
    "ncaab|iowa hawkeyes|western illinois leathernecks|2026-12-13": -1,
    "ncaab|iowa state cyclones|north carolina central eagles|2026-12-13": -1,
-   "nba|san antonio spurs|la clippers|2026-12-14": -1
+   "nba|san antonio spurs|la clippers|2026-12-14": -1,
+   "nba|detroit pistons|brooklyn nets|2026-12-15": -1,
+   "nba|boston celtics|washington wizards|2026-12-15": -1,
+   "nba|los angeles lakers|new orleans pelicans|2026-12-15": -1,
+   "ncaab|ut martin skyhawks|northwestern state demons|2026-12-15": -1,
+   "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": -1,
+   "ncaab|wyoming cowboys|winthrop eagles|2026-12-15": -1,
+   "ncaab|stanford cardinal|northern colorado bears|2026-12-15": -1,
+   "ncaab|ohio state buckeyes|stony brook seawolves|2026-12-15": -1
   }
  },
  "cardContext": {
   "clear": {
-   "legs": 64,
+   "legs": 65,
    "landed": 49,
-   "rate": 0.7656,
-   "model": 0.811,
-   "fair": 0.7728,
-   "zModel": -0.96
+   "rate": 0.7538,
+   "model": 0.8081,
+   "fair": 0.7692,
+   "zModel": -1.15
   },
   "caution": {
-   "legs": 69,
-   "landed": 47,
-   "rate": 0.6812,
-   "model": 0.7721,
-   "fair": 0.7037,
-   "zModel": -1.86
+   "legs": 71,
+   "landed": 48,
+   "rate": 0.6761,
+   "model": 0.7729,
+   "fair": 0.7057,
+   "zModel": -2.01
   },
   "against": {
    "legs": 2,
@@ -836,20 +832,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 50,
+    "legs": 51,
     "landed": 40,
-    "rate": 0.8,
-    "model": 0.8351,
-    "fair": 0.7983,
-    "zModel": -0.69
+    "rate": 0.7843,
+    "model": 0.831,
+    "fair": 0.7932,
+    "zModel": -0.92
    },
    "caution": {
-    "legs": 28,
-    "landed": 22,
-    "rate": 0.7857,
-    "model": 0.8137,
-    "fair": 0.7516,
-    "zModel": -0.4
+    "legs": 30,
+    "landed": 23,
+    "rate": 0.7667,
+    "model": 0.8129,
+    "fair": 0.7528,
+    "zModel": -0.68
    },
    "against": {
     "legs": 2,
@@ -1358,20 +1354,20 @@
  },
  "cardDaily": {
   "groups": 25,
-  "settled": 24,
+  "settled": 25,
   "won": 7,
-  "z": -1.19,
-  "lost": 17,
-  "pending": 1,
-  "legs": 84,
+  "z": -1.4,
+  "lost": 18,
+  "pending": 0,
+  "legs": 85,
   "legsWon": 62,
   "returned": 17.29,
-  "staked": 24,
+  "staked": 25,
   "returnedBest": 17.83,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 9.82,
-  "unitsStaked": 24,
+  "expected": 10.4,
+  "unitsStaked": 25,
   "unitsReturned": 17.29,
   "unitsReturnedBest": 17.83,
   "clv": {
@@ -1724,7 +1720,7 @@
      "wideRule": null,
      "odds": 2.14,
      "p": 0.5786,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1736,8 +1732,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 1,
-     "legsLost": 0,
-     "legsPending": 1,
+     "legsLost": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Rei Sakamoto",
@@ -1773,8 +1769,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7715,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "2-2",
        "opp": 11.16,
        "rule12Fault": null,
        "r12": false
