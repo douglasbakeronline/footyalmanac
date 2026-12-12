@@ -4728,6 +4728,27 @@ def context_record(idx, pool_dir=None):
     if by2: out["rule2"] = rows(by2)
     return out
 
+def withdrawn_record(archive=None, ledger_path=None, today_=None):
+    """12 Dec 2026: the Card groups the page published and took off before
+    their first pick started (the publication log's `gone`, from 26 Nov), in
+    the record's tally shape, for the Bets tab's More numbers. The record
+    never grades them (the re-check withdrew them), yet a reader who backed
+    one when it was shown still holds it: to 11 Dec, 11 such groups, 3 of 10
+    settled won v 4.03 expected, -29% at the page's stakes, which the nightly
+    review printed and the page did not. Read with the review's own function
+    (card_review_post.withdrawn_tally) on the committed results ledger, so the
+    two never disagree. A tally of what the page showed, nothing fitted and
+    nothing added to the record (Rule 1). None when it cannot be read."""
+    try:
+        sys.path.insert(0, os.path.join(HERE, "tools"))
+        import card_review_post as crp
+        rows = crp._ledger_rows(ledger_path or os.path.join(HERE, "results-ledger.json.gz"))
+        t = crp.withdrawn_tally(archive or ARCHIVE, today_=today_, ledger=rows)
+        return {k: t.get(k) for k in ("groups", "settled", "won", "expected", "unitsStaked", "unitsReturned")} | {"from": crp.WITHDRAWN_FROM}
+    except Exception as e:
+        print(f"  withdrawn Card groups not read: {type(e).__name__}: {e}")
+        return None
+
 def grade(now=None):
     now = now or datetime.now(timezone.utc)
     idx = results_index(); days = []
@@ -4877,6 +4898,9 @@ def grade(now=None):
            "cardWideByRule": {str(r): tally([g for g in allg if is_card(g["name"]) and g.get("wide") and not g.get("late") and g.get("wideRule") == r])
                               for r in sorted({g.get("wideRule") for g in allg if is_card(g["name"]) and g.get("wide") and g.get("wideRule")})},
            "cardLate": tally([g for g in allg if is_card(g["name"]) and g.get("late")]),
+           # 12 Dec 2026: Card groups the page showed and withdrew before their
+           # first start, never in the record above (withdrawn_record)
+           "cardWithdrawn": withdrawn_record(),
            # 31 Oct 2026: the Model card, the model's own picks on paper, its own line
            "cardModel": tally([g for g in allg if is_model(g["name"])]),
            # 16 Nov 2026: the List 2x, the Daily List's own picks on paper, its own line
