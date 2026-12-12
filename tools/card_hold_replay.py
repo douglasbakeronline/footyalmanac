@@ -171,7 +171,7 @@ def run(by, dates):
 # 9 Dec 2026 (evening): the variants the nightly decisions table gates, read as the
 # page holds the Card (claude/card-hold-variants-2026-12-09.md). Spanning
 # variants (rule12, rule13, span2) and fillers are left to the day read.
-GATED = ("comp3", "pay15", "m7near5", "m7near10", "m7opp5", "m7opp7", "m7opp9", "m7pickfair", "m7pickhalf",
+GATED = ("comp3", "pay15", "m7near5", "m7near10", "m7opp5", "m7opp7", "m7opp9", "m7pickfair", "m7pickhalf", "m7pickmin",
          "modelcard", "m7short", "m7edge3", "m7cap160")
 
 

@@ -407,6 +407,11 @@ VARIANTS = {
     # chance, and halfway between the two. Gated like the rest.
     "m7pickfair": {"CARD_CHOOSE_BY": "fair"},
     "m7pickhalf": {"CARD_CHOOSE_BY": "half"},
+    # 12 Dec 2026 (claude/card-builder-min-2026-12-12.md), pre-registered
+    # before any group replay: the same legs, the group whose weakest leg the
+    # model rates highest (the builder-choice note's "most legs at 75%+",
+    # made deterministic). Gated like m7pickfair.
+    "m7pickmin": {"CARD_CHOOSE_BY": "min"},
 }
 
 # 11 Nov 2026 (claude/card-replay-rule6-family-2026-11-11.md): the variants
