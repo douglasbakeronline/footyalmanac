@@ -113,3 +113,16 @@ What to watch on the next deploy: the "PRIOR" lines for sco.1, be.1, gr.1,
 tr.1, de.2, fr.2, es.2 and it.2 should be gone (a complete 2025-26 prior),
 every "PRIOR FILL" line should say "filled", and nothing else in the build
 should move but those leagues' ratings.
+
+## The switch's own deploy (run 49027876222)
+
+Every "PRIOR ... incomplete" line for sco.1, be.1, gr.1, tr.1, de.2, fr.2,
+es.2 and it.2 is gone and every applied line says "filled"; the build is
+green. Serie B still reads 381 of 380 with the tighter guard, so the cause
+above was wrong: football-data's 380 results are all used (308 paired to
+scored rows, 70 filled, 2 added), and one of openfootball's 309 scored rows
+pairs with none of them, most likely a postponed game openfootball scored
+under a date more than 14 days from the day it was played. One game in 381,
+possibly counted twice; left as it is. The 14-day skip stays (harmless and
+right for the case it covers). A later session can name the row by reading
+both files side by side.
