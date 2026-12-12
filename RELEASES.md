@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-draw-shape-all-leagues: draw lift and RHO on every league, rejected (tag pending)
+
+**What changed:** a dated note and the eval script only, `claude/draw-shape-all-leagues-2026-12-12.md`, `tools/draw_lift_all_eval.py`.
+**Evidence:** fit 8,028 and check 2,795 fixtures, paired bootstrap, live and refitted curve. Draw lift 0.05-0.20 worse on check (+0.0004 to +0.0021, p(worse) 0.98+); RHO by tier fails; the one variant ahead on both seasons (RHO x total xG / 2.7) gains 0.0001-0.0002 against the 0.0005 bar.
+**Files:** the two above, `RELEASES.md`.
+**Not changed:** any model constant, calibration, page or Card rule.
+**Roll back:** delete the note, script and this entry.
 ## 2026-12-13-calibration-65-70-note: football 65-70% band read, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note records why the 65-70% band landing over its quote is not a calibration fault.
