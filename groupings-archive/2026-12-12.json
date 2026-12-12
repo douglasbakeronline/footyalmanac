@@ -1071,10 +1071,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.69,
-     "lastOdds": 1.71,
-     "lastBest": 1.73,
-     "lastAt": "2026-12-12T13:06:05Z",
-     "lastPricedAt": "2026-12-12T11:54:58Z"
+     "lastOdds": 1.76,
+     "lastBest": 1.8,
+     "lastAt": "2026-12-12T14:46:53Z",
+     "lastPricedAt": "2026-12-12T14:48:09Z"
     }
    ],
    "tested": 0.2192,

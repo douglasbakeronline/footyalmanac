@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-12T13:06:24Z",
+ "graded": "2026-12-12T14:49:13Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -7,8 +7,8 @@
   "z": -2.19,
   "lost": 127,
   "pending": 1,
-  "legs": 650,
-  "legsWon": 468,
+  "legs": 652,
+  "legsWon": 470,
   "returned": 142.52,
   "staked": 179,
   "returnedBest": 147.61,
@@ -22,7 +22,7 @@
    "n": 247,
    "shortened": 92,
    "drifted": 99,
-   "mean": -0.0015
+   "mean": -0.0016
   }
  },
  "cardLegsBySport": {
@@ -219,17 +219,17 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 181,
-   "won": 152,
-   "rate": 0.8398,
-   "quoted": 0.8762,
-   "returned": 168.83,
-   "ret": -0.0672
+   "n": 182,
+   "won": 153,
+   "rate": 0.8407,
+   "quoted": 0.8759,
+   "returned": 170.01,
+   "ret": -0.0659
   },
   "notAtBook": {
-   "n": 370,
-   "won": 345,
-   "rate": 0.9324,
+   "n": 371,
+   "won": 346,
+   "rate": 0.9326,
    "quoted": 0.9183
   },
   "unchecked": {
@@ -241,18 +241,18 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 53,
-     "won": 43,
-     "rate": 0.8113,
-     "quoted": 0.8319,
-     "returned": 50.76,
-     "ret": -0.0423
+     "n": 54,
+     "won": 44,
+     "rate": 0.8148,
+     "quoted": 0.8315,
+     "returned": 51.94,
+     "ret": -0.0381
     },
     "notAtBook": {
-     "n": 12,
-     "won": 12,
+     "n": 13,
+     "won": 13,
      "rate": 1.0,
-     "quoted": 0.8468
+     "quoted": 0.8522
     },
     "unchecked": {
      "n": 33,
@@ -769,11 +769,12 @@
    "ncaab|syracuse orange|mercyhurst lakers|2026-12-12": 0,
    "ncaab|xavier musketeers|florida international panthers|2026-12-12": -1,
    "football|penang|johor darul takzim|2026-12-12": 0,
-   "football|fc porto|cf estrela da amadora|2026-12-13": 1.15,
+   "football|fc porto|cf estrela da amadora|2026-12-13": 1.14,
    "football|psv|telstar 1963|2026-12-13": 1.11,
    "football|tre penne|libertas|2026-12-13": 0,
    "football|sileks|aresimi|2026-12-13": 0,
-   "football|adana 01 fk|i̇skenderunspor|2026-12-13": 0,
+   "football|toledo|guadalajara ii|2026-12-13": 1.08,
+   "football|adana 01 fk|i̇skenderunspor|2026-12-13": 1.07,
    "rugby|perpignan|zebre|2026-12-13": -1,
    "ncaab|ualbany great danes|siena saints|2026-12-13": 0,
    "ncaab|marshall thundering herd|kentucky christian knights|2026-12-13": -1,
@@ -809,12 +810,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 72,
-   "landed": 55,
-   "rate": 0.7639,
-   "model": 0.8128,
-   "fair": 0.774,
-   "zModel": -1.11
+   "legs": 76,
+   "landed": 59,
+   "rate": 0.7763,
+   "model": 0.8119,
+   "fair": 0.7744,
+   "zModel": -0.82
   },
   "caution": {
    "legs": 77,
@@ -834,12 +835,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 58,
-    "landed": 46,
-    "rate": 0.7931,
-    "model": 0.8341,
-    "fair": 0.7966,
-    "zModel": -0.87
+    "legs": 62,
+    "landed": 50,
+    "rate": 0.8065,
+    "model": 0.8315,
+    "fair": 0.7956,
+    "zModel": -0.55
    },
    "caution": {
     "legs": 36,
@@ -1370,8 +1371,8 @@
   "z": -1.4,
   "lost": 18,
   "pending": 1,
-  "legs": 86,
-  "legsWon": 63,
+  "legs": 88,
+  "legsWon": 65,
   "returned": 17.29,
   "staked": 25,
   "returnedBest": 17.83,
@@ -1385,7 +1386,7 @@
    "n": 58,
    "shortened": 24,
    "drifted": 24,
-   "mean": -0.0002
+   "mean": -0.0006
   }
  },
  "cardListLong": {
@@ -1742,9 +1743,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Chindia Targoviste",
@@ -1780,8 +1781,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.9141,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-1",
        "opp": 11.44,
        "rule12Fault": null,
        "r12": false
@@ -1800,8 +1801,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8105,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "6-1",
        "opp": 11.71,
        "rule12Fault": null,
        "r12": false
@@ -1834,7 +1835,7 @@
        "when": "2026-12-12T20:00Z",
        "odds": 1.69,
        "best": 1.73,
-       "lastOdds": 1.71,
+       "lastOdds": 1.76,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
