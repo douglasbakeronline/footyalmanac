@@ -9,7 +9,7 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Why:** the 8 Dec builder read put the Card's shortfall (chosen legs 34 of 61 v the model's 45.7, z -3.50) in its 65-75% legs. That was read after the fact on the ledger, so it is registered here for the football-data seasons, which never saw it, to test.
 
-**Evidence so far:** the pool, paired by day against live: whole pool -0.26 units a day at the first price (p(worse) 0.71, 39 legs), -0.75 at the last (p 0.95); from 10 Nov +0.40 (p 0.23, 36 legs) and +0.11 (p 0.41). Under 100 legs everywhere. `claude/card-m7min70-2026-12-12.md`.
+**Evidence so far:** the pool, paired by day against live: whole pool -0.26 units a day at the first price (p(worse) 0.71, 39 legs), -0.75 at the last (p 0.95); from 10 Nov +0.40 (p 0.23, 36 legs) and +0.11 (p 0.41). Under 100 legs everywhere. Football-data (this PR's CI run): behind live on both seasons (2025-26 -0.12 units a day, p(worse) 0.61; 2026-27 no groups; pooled -0.21, p(worse) 0.73), so the gate cannot pass and the row is a watch. `claude/card-m7min70-2026-12-12.md`.
 
 **Files:** `tools/card_replay.py` (`VARIANTS["m7min70"]`), `tools/card_legs_history.py` (rule 7 list), `tools/card_review_post.py` (decisions row), `tests/test_card_m7min70.py`, the note, CLAUDE.md's index.
 
