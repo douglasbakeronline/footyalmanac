@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-opp-under6-third: Card opposition under 6, third read (tag pending)
+
+**What changed:** a note only. Nothing a reader sees.
+
+**Evidence:** `claude/card-opp-under6-third-read-2026-12-11.md`. On the 7 Dec history, football legs with the opposition under 6 land 65.8% v 64.7% (111, -2.2% at price); 7+ lands 80.8% v 70.9% (489, ahead in both seasons), 12+ 86.9% v 74.6% (99). Live z -2.0 agrees in direction (no surplus under 7). A Card rule needs a pre-registered variant and 100 pool legs; not met.
+
+**Files:** `claude/card-opp-under6-third-read-2026-12-11.md`, `RELEASES.md`.
+
+**Not changed:** the Card's rule, any model constant.
+
+**Roll back:** `git revert` this entry.
+
 ## 2026-12-11-prior-spellings: five core-league clubs get their prior season back (tag pending)
 
 **What changed:** AEK, Aris Thessaloniki and OFI (Greece) and STVV and OH Leuven (Belgium) are rated with their 2024-25 and 2025-26 seasons again. openfootball renamed them in its 2026-27 files ("AEK Athen" to "AEK", "Sint-Truidense VV" to "STVV"...), the matcher could not join the two, and each was rated from this season alone, with nothing on the page saying so once it had played a few games.
