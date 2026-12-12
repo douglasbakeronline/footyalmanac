@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-withdrawn-scoreboard: withdrawn Card groups on the Bets scoreboard (tag pending)
+
+**What changed for a reader:** the Bets tab's More numbers table has a row for Card groups the page showed and then withdrew before their first start: "Shown, then withdrawn before the first start (from 26 Nov), not in the record", won of settled and the return at the page's stakes and last shown price. A bet placed when a group was shown still stands, and until now only the nightly review totalled them.
+**Evidence:** at 12 Dec, 12 withdrawn groups, 10 settled, 3 won v 4.03 expected, -29% at the page's stakes (the review's own figure). Read with `card_review_post.withdrawn_tally` on the committed ledger, so page and review agree. `claude/card-withdrawn-scoreboard-2026-12-12.md`.
+**Files:** `groupings.py` (`withdrawn_record`, `cardWithdrawn` in `groupings-record.json`), `index.html` (`tbRecord`), `tests/test_card_withdrawn_record.py`, the note, CLAUDE.md's index. Checked at 1280 and 400 wide.
+**Not changed:** the record and every tally in it, `CARD_RULE` 14, the re-check, any model.
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-12-free-source-check: free-source check of 12 Dec (tag pending)
 
 **What changed:** nothing for a reader. A dated line in the data plan only.
