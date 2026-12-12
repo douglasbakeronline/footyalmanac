@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-12T14:49:13Z",
+ "graded": "2026-12-12T16:10:39Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -7,8 +7,8 @@
   "z": -2.19,
   "lost": 127,
   "pending": 1,
-  "legs": 652,
-  "legsWon": 470,
+  "legs": 653,
+  "legsWon": 471,
   "returned": 142.52,
   "staked": 179,
   "returnedBest": 147.61,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 182,
-   "won": 153,
-   "rate": 0.8407,
-   "quoted": 0.8759,
-   "returned": 170.01,
-   "ret": -0.0659
+   "n": 183,
+   "won": 154,
+   "rate": 0.8415,
+   "quoted": 0.8752,
+   "returned": 171.23,
+   "ret": -0.0643
   },
   "notAtBook": {
    "n": 371,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 54,
-     "won": 44,
-     "rate": 0.8148,
-     "quoted": 0.8315,
-     "returned": 51.94,
-     "ret": -0.0381
+     "n": 55,
+     "won": 45,
+     "rate": 0.8182,
+     "quoted": 0.83,
+     "returned": 53.16,
+     "ret": -0.0335
     },
     "notAtBook": {
      "n": 13,
@@ -818,12 +818,12 @@
    "zModel": -0.82
   },
   "caution": {
-   "legs": 77,
+   "legs": 78,
    "landed": 54,
-   "rate": 0.7013,
-   "model": 0.7795,
-   "fair": 0.7191,
-   "zModel": -1.72
+   "rate": 0.6923,
+   "model": 0.7789,
+   "fair": 0.7183,
+   "zModel": -1.91
   },
   "against": {
    "legs": 2,
@@ -843,12 +843,12 @@
     "zModel": -0.55
    },
    "caution": {
-    "legs": 36,
+    "legs": 37,
     "landed": 29,
-    "rate": 0.8056,
-    "model": 0.8203,
-    "fair": 0.7733,
-    "zModel": -0.24
+    "rate": 0.7838,
+    "model": 0.818,
+    "fair": 0.7699,
+    "zModel": -0.56
    },
    "against": {
     "legs": 2,
@@ -1371,8 +1371,8 @@
   "z": -1.4,
   "lost": 18,
   "pending": 1,
-  "legs": 88,
-  "legsWon": 65,
+  "legs": 89,
+  "legsWon": 66,
   "returned": 17.29,
   "staked": 25,
   "returnedBest": 17.83,
@@ -1743,9 +1743,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 3,
+     "legsWon": 4,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Chindia Targoviste",
@@ -1821,8 +1821,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7504,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "1-0",
        "opp": 8.06,
        "rule12Fault": null,
        "r12": false
