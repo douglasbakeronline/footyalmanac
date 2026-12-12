@@ -1,27 +1,84 @@
 {
  "Chindia Targoviste v Dumbr\u0103vi\u0163a|Chindia Targoviste": {
-  "at": "2026-12-11T20:54:15Z",
-  "by": "desk",
+  "at": "2026-12-12T04:10:58Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "No absences found; coach Leo Grozavu was sent off against R\u00e2mnicu V\u00e2lcea on 30 November and has said the players have had no match bonuses this season.",
-  "numbers": "Chindia are first with 39 points from 16, goals 42:16, and won 2-0 at Bac\u0103u last Sunday. Dumbr\u0103vi\u021ba are 20th with 9 points, goals 12:28, unbeaten in three but with five goals in their last five.",
-  "reads": 1,
+  "numbers": "Chindia are first on 39 points from 16 games, with 42 goals for and 16 against, and a 10-match winning run in Liga 2. I could not confirm Dumbr\u0103vi\u021ba's current position, points, goals or last-six form from pages found now.",
+  "reads": 2,
   "reason": "Chindia lead Liga II with thirteen wins from sixteen and have won all five meetings; Dumbr\u0103vi\u021ba are twentieth with one win all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Chindia T\u00e2rgovi\u0219te vs CSC Dumbr\u0103vi\u021ba, Liga II round 17",
-    "url": "https://www.fotmob.com/matches/chindia-targoviste-vs-csc-dumbravita/hprzc3ic"
+    "title": "Liga 2, live etapa 17 (Fanatik)",
+    "url": "https://fanatik.ro/liga-2-live-etapa-17-continua-lupta-pentru-primul-loc-intre-poli-timisoara-si-chindia-vezi-aici-programul-meciurilor-clasamentul-si-cotele-21612797"
    },
    {
-    "title": "Chindia T\u00e2rgovi\u0219te - CSC Dumbr\u0103vi\u021ba, 12 Dec 2026",
-    "url": "https://www.calciomercato.com/partita/chindia-targoviste-csc-dumbravita/0ICrdu45HSwgh0gbiD0In"
+    "title": "Chindia Targoviste - ACS Dumbravita Live Score, Odds, Stats (Oddspedia)",
+    "url": "https://oddspedia.com/football/chindia-targoviste-acs-dumbravita-1179617"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ey\u00fcpspor v Galatasaray|Galatasaray": {
+  "at": "2026-12-12T04:10:58Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Galatasaray's Osimhen and Leao are reported injured and Sanchez is suspended, while Ey\u00fcpspor are missing Barasi, Abdullahi and Michalak.",
+  "numbers": "Galatasaray: 1st, 35 points from 14 games, 33 scored and 19 conceded, last five W-D-W-W-W. Ey\u00fcpspor: 18th, 4 points from 14 games (one table says 3 from 13), 4 scored and 36 conceded, lost four of last five.",
+  "reads": 1,
+  "reason": "Galatasaray's Osimhen, Leao, Sanchez and Demir are reportedly out; leaders have won seven of last eight, but absences justify caution.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ey\u00fcpspor - Galatasaray muhtemel 11'ler (T24)",
+    "url": "https://t24.com.tr/spor/eyupspor-galatasaray-muhtemel-11ler,1363758"
    },
    {
-    "title": "Grozavu contest\u0103 eliminarea \u0219i vorbe\u0219te despre problemele Chindiei",
-    "url": "https://www.flashscore.ro/stiri/fotbal-liga-2-casa-pariurilor-grozavu-contesta-eliminarea-si-vorbeste-despre-problemele-chindiei-no-comment-despre-conducere/nawb3HRE/"
+    "title": "Eyupspor vs Galatasaray: S\u00fcper Lig TV channel and live stream (Goal)",
+    "url": "https://www.goal.com/en-us/news/eyupspor-vs-galatasaray-live-today-how-to-watch-on-tv-and-online/bltd5b13a3e82a5d82b"
+   },
+   {
+    "title": "S\u00fcper Lig Table 2026-27: Standings, Points & Form (Turingstats)",
+    "url": "https://turingstats.com/tables/super-lig"
+   },
+   {
+    "title": "Eyupspor-Galatasaray Super Lig 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://www.whoscored.com/matches/1999696/preview/turkey-super-lig-2026-2027-eyupspor-galatasaray"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "George Mason Patriots v Old Dominion Monarchs|George Mason Patriots": {
+  "at": "2026-12-12T04:10:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no current injury, suspension or rotation report for this game was found, and the George Mason injury items located are from earlier in the season.",
+  "numbers": "George Mason is 8-2 overall and 7-0 at home, averaging 75.3 points and allowing 59.3; its last six results and league standing were not found. Old Dominion is 8-2 (6-0 at home), with 4 wins in its last six (L 65-85 at Virginia, W 65-55 vs Drexel, W 66-59 vs Richmond); its league standing was not found.",
+  "reads": 1,
+  "reason": "No flags found: George Mason (8-2, 7-0 home) hosts Old Dominion (8-2) with no confirmed absences or schedule conflicts reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Old Dominion vs. George Mason Prediction: Win Probability Model",
+    "url": "http://sports.betmgm.com/en/blog/ncaab/old-dominion-vs-george-mason-prediction-win-probability-model-dec-12-bm31/"
+   },
+   {
+    "title": "Old Dominion Monarchs vs George Mason Patriots Prediction & Odds \u2013 December 12, 2026",
+    "url": "https://bangthebook.com/old-dominion-monarchs-vs-george-mason-patriots-prediction-2026-12-12/"
+   },
+   {
+    "title": "Old Dominion 66-59 Richmond (Dec 5, 2026) Game Recap",
+    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401911244"
+   },
+   {
+    "title": "Old Dominion Monarchs Schedule 2026-27",
+    "url": "https://www.cbssports.com/college-basketball/teams/ODU/old-dominion-monarchs/schedule/"
    }
   ],
   "verdict": "clear"
@@ -49,6 +106,36 @@
    {
     "title": "Hertha BSC - SV Darmstadt 98, Sportschau",
     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195208/hertha-bsc_sv-darmstadt-98/info"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Indiana Hoosiers v UCF Knights|Indiana Hoosiers": {
+  "at": "2026-12-12T04:10:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury or availability concern for Indiana or UCF was found in the sources reviewed.",
+  "numbers": "Indiana is 11-0 overall and 2-0 in the Big Ten, ranked No. 15, averaging about 87 points. UCF is 7-3, averaging 84.4 points scored and 75.8 allowed, and arrives on a three-game winning streak.",
+  "reads": 1,
+  "reason": "No flags: unbeaten Indiana (11-0) at home to UCF, a 7-3 side whose offense leans on Dior Johnson; no injuries or rotation risk found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Indiana Basketball vs. UCF: Game 12 Preview, Time and Notes - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/10/indiana-basketball-vs-ucf-game-12-preview-time-and-notes/"
+   },
+   {
+    "title": "UCF vs Indiana Basketball Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/ucf-knights-vs-indiana-hoosiers-prediction-2026-12-12/"
+   },
+   {
+    "title": "UCF-Indiana Picks, Predictions & Odds: College Basketball",
+    "url": "https://www.lineups.com/articles/ucf-indiana-picks-predictions-odds-college-basketball/"
+   },
+   {
+    "title": "UCF vs Indiana Prediction, Picks and Odds for December 12",
+    "url": "https://statz.ai/college-basketball/news/ucf-vs-indiana-prediction-2026-12-12"
    }
   ],
   "verdict": "clear"
@@ -238,29 +325,76 @@
   ],
   "verdict": "caution"
  },
- "Struga v Bashkimi Kumanovo|Struga": {
-  "at": "2026-12-11T20:54:15Z",
-  "by": "desk",
+ "Stranraer v Forfar Athletic|Stranraer": {
+  "at": "2026-12-12T04:10:58Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "No team news found for either side; Struga were crowned autumn champions last weekend and this is the last round before the winter break.",
-  "numbers": "Struga are first with 38 points from 17, goals 34:10, and have won their last three home games. Bashkimi Kumanovo are seventh with 17 points, goals 17:38, beat Shkendija 1-0 last weekend and won this fixture 2-1 at home in October.",
+  "model": "claude-haiku-5-5",
+  "news": "No injury, suspension or line-up news was reported for either side; nothing significant found.",
+  "numbers": "Stranraer are first in League Two with 27 points from 13 games (8W 3D 2L), and have kept 555 minutes without conceding. Forfar Athletic are ninth after a 4-1 defeat at Clyde, and have not won away this season.",
   "reads": 1,
+  "reason": "Stranraer are top on form: four straight wins and 14 unbeaten, with no injury, suspension or manager change reported for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Stranraer v Forfar Athletic - Stranraer FC",
+    "url": "https://stranraerfc.org/stranraer-v-forfar-athletic-10/"
+   },
+   {
+    "title": "Stranraer - fixtures, team info and top players (FotMob)",
+    "url": "https://www.fotmob.com/en-GB/teams/9926/overview/stranraer"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Struga v Bashkimi Kumanovo|Struga": {
+  "at": "2026-12-12T04:10:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No team news found for either side; Struga were crowned autumn champions last weekend and this is the last round before the winter break.",
+  "numbers": "Struga lead the table and have won four of their last five, per the earlier check. Bashkimi are seventh and have lost ten of seventeen. Current points, goals for and against, and last six were not confirmed on pages I found.",
+  "reads": 2,
   "reason": "Struga lead the league and have won four of their last five; Bashkimi are seventh and have lost ten of seventeen games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Struga vs Bashkimi Kumanovo predictions, 12 Dec 2026",
-    "url": "https://footballpredictions.ai/football-predictions/struga-vs-bashkimi-kumanovo-predictions-tips-12-dec-2026/"
+    "title": "Bashkimi Kumanovo Fixtures & Predicted Lineups 26/27",
+    "url": "https://starting11.com/bashkimi-kumanovo/fixtures"
    },
    {
-    "title": "Struga vs Bashkimi Kumanovo fixture",
-    "url": "https://starting11.com/fixtures/struga-vs-bashkimi-kumanovo"
+    "title": "Bashkimi Kumanovo - Rowdie",
+    "url": "https://www.rowdie.co.uk/club/bashkimi-kumanovo/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Tarleton State Texans v Missouri State Bears|Tarleton State Texans": {
+  "at": "2026-12-12T04:10:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Caleb Blackwell has missed the first nine games through injury, but Tarleton has won most of its games without him, so this is not a flag; nothing else significant.",
+  "numbers": "Tarleton State is 7-4 and 5-0 at home, with Franck Emmou averaging 12.9 points and Trey Williams Jr. 18.3 for Missouri State. Missouri State is 5-4 and lost its last four; Tarleton's last six and exact league position were not confirmed, and the sources conflict on its conference.",
+  "reads": 1,
+  "reason": "Tarleton State is 7-4 and unbeaten at home, while Missouri State arrives on four straight losses; no absence, rotation or travel issue found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Tarleton State Men's Basketball begins action-packed Saturday with noon tip against Missouri State",
+    "url": "https://tarletonsports.com/news/2026/12/11/tarleton-state-mens-basketball-begins-action-packed-saturday-with-noon-tip-against-missouri-state.aspx"
    },
    {
-    "title": "Macedonian Football: First League news",
-    "url": "https://macedonianfootball.com/category/news/domestic/first-league/"
+    "title": "Saturday Matchup at Tarleton State Up Next for Bears - Missouri State",
+    "url": "https://missouristatebears.com/news/2026/12/9/mens-basketball-saturday-matchup-at-tarleton-state-up-next-for-bears"
+   },
+   {
+    "title": "Missouri State faces Tarleton State, aims to break 4-game slide - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/missouri-state-faces-tarleton-state-092307091.html"
+   },
+   {
+    "title": "Missouri State vs. Tarleton State Odds & Prediction, Dec 12",
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec12mosutarl"
    }
   ],
   "verdict": "clear"
@@ -324,24 +458,27 @@
   "verdict": "caution"
  },
  "Vardar Skopje v Skopje|Vardar Skopje": {
-  "at": "2026-12-11T20:54:15Z",
-  "by": "desk",
+  "at": "2026-12-12T04:10:58Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "No team news found for either side; this is the last round before the winter break.",
-  "numbers": "Vardar went second by winning 2-0 at Shk\u00ebndija 77 on Monday and have four wins in their last six, but lost at home to Tikve\u0161 and Struga in November. Skopje are ninth with 14 points from 17, goals 15:26, and beat Bregalnica 5-1 last time.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no new injuries recorded for either squad in the last 30 days, and no confirmed line-ups yet.",
+  "numbers": "Vardar Skopje 3rd, 30 points from 16 games (9-3-4, 21 scored, 14 conceded); Skopje 8th, 14 points from 17 games (3-5-9, 15 scored, 26 conceded). Vardar's latest result found was a 0-2 home loss to Shkendija on 7 December, after a 2-1 win over Bashkimi on 2 December; a full last-six record was not confirmed.",
+  "reads": 2,
   "reason": "Vardar are second with three straight wins and won at Skopje in October; Skopje are ninth, though unbeaten in four.",
   "rule": 2,
   "sources": [
    {
-    "title": "FK Vardar Skopje - FK Skopje, 12 Dec 2026",
-    "url": "https://www.calciomercato.com/partita/fk-vardar-skopje-fk-skopje/kfNqnJ0tW_5nTb0ZMhk3D"
+    "title": "Line-ups Vardar Skopje vs Skopje: team news and injuries",
+    "url": "https://m.dongqiudi.com/en/lineups/54477647"
    },
    {
-    "title": "Macedonian Football: First League news",
-    "url": "https://macedonianfootball.com/category/news/domestic/first-league/"
+    "title": "FC Vardar Skopje Live Score, 26-27 Fixtures, Results - AiScore",
+    "url": "https://www.aiscore.com/en/team-fc-vardar-skopje/8vmqy9i920f4k9r"
+   },
+   {
+    "title": "Vardar Skopje - Squad, Stats & Latest News",
+    "url": "https://football-uefa.com/team/vardar-skopje-team-profile-stats/"
    }
   ],
   "verdict": "clear"
