@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-mlb-recheck: MLB above quote, fifth look (tag pending)
+
+**What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-11.md`. No code or model change.
+**Evidence:** same 40 graded MLB rows as 4 Dec (27 landed v 22.1, z +1.5, under two standard errors); history's check window runs slightly over-quoted (61.4% v 64.0% at 60%+); K 3 / hfa 15 / regress 0 already fitted.
+**Files:** claude/mlb-above-quote-recheck-2026-12-11.md, RELEASES.md.
+**Not changed:** sports.json, sports.py.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-11-prior-spellings: five core-league clubs get their prior season back (tag pending)
 
 **What changed:** AEK, Aris Thessaloniki and OFI (Greece) and STVV and OH Leuven (Belgium) are rated with their 2024-25 and 2025-26 seasons again. openfootball renamed them in its 2026-27 files ("AEK Athen" to "AEK", "Sint-Truidense VV" to "STVV"...), the matcher could not join the two, and each was rated from this season alone, with nothing on the page saying so once it had played a few games.
