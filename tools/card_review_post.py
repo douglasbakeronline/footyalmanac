@@ -991,13 +991,17 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # pre-registered by #727, claude/card-floor130-2026-12-09.md) read by the
     # same whole gate; a pass sets CARD_ODDS with a CARD_RULE bump, Douglas's
     # (claude/card-floor130-row-2026-12-10.md).
+    # 12 Dec 2026: the model at 70%+ (`m7min70`, CARD_FAIR_MIN 0.70) the same
+    # way; a pass sets CARD_FAIR_MIN with a CARD_RULE bump, Douglas's
+    # (claude/card-m7min70-2026-12-12.md).
     named = {"m7pickfair": "The group chosen on the bookmakers' fair chance (`m7pickfair`)",
              "m7pickhalf": "The group chosen halfway between the model and the bookmakers (`m7pickhalf`)",
-             "m7floor130": "No Card leg under 1.30 (`m7floor130`)"}
+             "m7floor130": "No Card leg under 1.30 (`m7floor130`)",
+             "m7min70": "The model at 70%+ on every Card leg (`m7min70`)"}
     who = {"m7pickfair": "Douglas (how the Card chooses; the model as the source of truth was his call)",
            "m7pickhalf": "Douglas (how the Card chooses; the model as the source of truth was his call)"}
     for v, line in (("m7near5", 5), ("m7near10", 10), ("m7pickfair", None), ("m7pickhalf", None),
-                    ("m7floor130", None)):
+                    ("m7floor130", None), ("m7min70", None)):
         r = vs.get(v)
         if not r:
             continue

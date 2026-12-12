@@ -306,6 +306,12 @@ VARIANTS = {
     "m7legs3": {"CARD_LEGS": (3,)},              # three picks a group, never four or five
     "m7short": {"CARD_ODDS": (1.15, 1.50)},      # picks priced 1.15 to 1.50 only
     "m7floor130": {"CARD_ODDS": (1.30, 1.90)},   # 9 Dec 2026: no leg under 1.30 (claude/card-floor130-2026-12-09.md)
+    # 12 Dec 2026: the model at 70%+ on every Card leg (CARD_FAIR_MIN 0.70, live 0.60).
+    # The 8 Dec builder read put the chosen legs' shortfall in the 65-75% band
+    # (75%+ legs land on the model, chosen or not); pre-registered here so the
+    # football-data seasons, which never saw that read, can test it
+    # (claude/card-m7min70-2026-12-12.md). Gated like the rest.
+    "m7min70": {"CARD_FAIR_MIN": 0.70},
     "m7only2x": {"CARD_KINDS": [k for k in G.CARD_KINDS if k[0] == "Card 2x"]},   # no 3x (live from CARD_RULE 8)
     "with3x": {"CARD_BUILD": ("Card 2x", "Card 3x")},   # 11 Nov 2026: the rule 7 Card with its 3x, as before CARD_RULE 8
     "m7notennis": {"CARD_SPORTS_OFF": set(G.CARD_SPORTS_OFF) | {"tennis"}},
