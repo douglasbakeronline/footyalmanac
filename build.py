@@ -2015,6 +2015,8 @@ def main():
     # Loud, because the whole cost of this fault was that it was silent.
     for line in prior_log:
         print(f"  PRIOR {line}", file=sys.stderr)
+    for line in S.PRIOR_FILL_LOG:                    # sources.prior_fill, 12 Dec 2026
+        print(f"  PRIOR FILL {line}", file=sys.stderr)
 
     # current-season tables, from whatever has been played so far
     cur_tables, cur_ratings = {}, {}

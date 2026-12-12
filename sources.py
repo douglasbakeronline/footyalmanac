@@ -1658,6 +1658,169 @@ def af_rows(code, season):
     return af_rows_from(src)
 
 
+# A finished season openfootball stopped scoring part way (12 Dec 2026).
+# openfootball's 2025-26 files for the Scottish Premiership, the Belgian and
+# Greek top flights and the second divisions of Germany, France, Spain and
+# Italy stop scoring on 1-3 Nov 2025 although every fixture is listed, so
+# those clubs are rated from 2024-25 with a quarter of 2025-26 beside it (the
+# build log's "PRIOR sco.1: 2025-26 incomplete (63 of ~228)"), and the
+# replays' fit season holds only its autumn. football-data.co.uk carries the
+# whole season for each. prior_fill reads its results under openfootball's
+# own spelling, all or nothing: football-data's rows are paired to
+# openfootball's fixtures (odds.match: same day or one either side, both names
+# alike, one clear candidate), the scored pairs must agree on the score, every
+# football-data name must map to one openfootball name, and a result after the
+# file's last fixture (the split rounds) is added only under that map.
+# PRIOR_FILL False logs what it would do ("PRIOR FILL" in the build log) and
+# changes nothing: switch it on once a CI build shows every league agreeing.
+PRIOR_FILL = False
+PRIOR_FILL_LOG = []
+PRIOR_FILL_CHECK_MIN = 20       # scored openfootball rows football-data must agree on
+PRIOR_FILL_CHECK_SHARE = 0.70   # of openfootball's scored rows, paired to football-data
+PRIOR_FILL_DISAGREE = 0.02      # share of paired scored rows allowed to differ
+PRIOR_FILL_DUP_DAYS = 14        # an unpaired result this close to a scored copy is that copy
+_PRIOR_FILL_SEEN = {}
+_PRIOR_FILL_LOCK = threading.Lock()
+
+
+def fd_result_rows(text, code):
+    """football-data.co.uk results of one division as dicts with goals; a row
+    with no full-time score is left out."""
+    import odds
+    out = []
+    if not text:
+        return out
+    for r in csv.DictReader(io.StringIO(text.lstrip("﻿"))):
+        d = odds._date(r.get("Date") or "")
+        home = (r.get("HomeTeam") or r.get("Home") or "").strip()
+        away = (r.get("AwayTeam") or r.get("Away") or "").strip()
+        try:
+            hg, ag = int(r.get("FTHG") or r.get("HG")), int(r.get("FTAG") or r.get("AG"))
+        except (TypeError, ValueError):
+            continue
+        if d and home and away:
+            out.append({"code": code, "date": d, "home": home, "away": away, "hg": hg, "ag": ag})
+    return out
+
+
+def prior_fill(code, of_rows, fd_rows, today, check_min=None):
+    """(played rows, info). of_rows: openfootball's fixtures of a finished
+    season as (date, home, away, hg, ag), hg None when unscored. fd_rows:
+    fd_result_rows. info is None when openfootball has no unscored fixture
+    dated before `today` and football-data no result it lacks; otherwise
+    {"checked", "agree", "filled", "appended", "refused"}. A refusal returns
+    openfootball's scored rows untouched."""
+    import odds
+    check_min = PRIOR_FILL_CHECK_MIN if check_min is None else check_min
+    played = [r for r in of_rows if r[3] is not None]
+    gap = [r for r in of_rows if r[3] is None and r[0] and r[0] < today]
+    if not gap and len(fd_rows) <= len(played):
+        return played, None
+    info = {"scored": len(played), "listed": len(of_rows), "fd": len(fd_rows),
+            "last": max((r[0] for r in played), default=None),
+            "checked": 0, "agree": 0, "filled": 0, "appended": 0, "refused": None}
+    fixtures = [(i, code, r[0], r[1], r[2]) for i, r in enumerate(of_rows)]
+    pairs = odds.match(fd_rows, fixtures)              # {of index: fd row}
+    fwd, back = {}, {}
+    for i, f in pairs.items():
+        for a, b in ((f["home"], of_rows[i][1]), (f["away"], of_rows[i][2])):
+            fwd.setdefault(a, set()).add(b)
+            back.setdefault(b, set()).add(a)
+    clash = sorted([a for a, bs in fwd.items() if len(bs) > 1] +
+                   [b for b, as_ in back.items() if len(as_) > 1])
+    if clash:
+        info["refused"] = "names map two ways: " + ", ".join(clash[:4])
+        return played, info
+    name = {a: next(iter(bs)) for a, bs in fwd.items()}
+    disagree = 0
+    for i, f in pairs.items():
+        r = of_rows[i]
+        if r[3] is None:
+            continue
+        info["checked"] += 1
+        if (r[3], r[4]) == (f["hg"], f["ag"]):
+            info["agree"] += 1
+        else:
+            disagree += 1
+    if info["checked"] < max(check_min, PRIOR_FILL_CHECK_SHARE * len(played)):
+        info["refused"] = (f"too few scored rows to check ({info['checked']} paired "
+                           f"of {len(played)})")
+        return played, info
+    if disagree > PRIOR_FILL_DISAGREE * info["checked"]:
+        info["refused"] = f"{disagree} of {info['checked']} scores disagree"
+        return played, info
+    out = list(played)
+    for i, f in pairs.items():
+        if of_rows[i][3] is None:
+            out.append((f["date"], of_rows[i][1], of_rows[i][2], f["hg"], f["ag"]))
+            info["filled"] += 1
+    paired = {id(f) for f in pairs.values()}
+    extra = []
+    for f in fd_rows:
+        if id(f) in paired:
+            continue
+        miss = [n for n in (f["home"], f["away"]) if n not in name]
+        if miss:
+            info["refused"] = f"football-data name with no openfootball match: {miss[0]}"
+            return played, info
+        h, a = name[f["home"]], name[f["away"]]
+        d0 = date.fromisoformat(f["date"])
+        if any(r[1] == h and r[2] == a and (r[3], r[4]) == (f["hg"], f["ag"])
+               and abs((date.fromisoformat(r[0]) - d0).days) <= PRIOR_FILL_DUP_DAYS
+               for r in played if r[0]):
+            continue                                   # a scored copy on another date
+        extra.append((f["date"], h, a, f["hg"], f["ag"]))
+    out += extra
+    info["appended"] = len(extra)
+    out.sort(key=lambda r: r[0])
+    return out, info
+
+
+def prior_fill_line(code, season, info):
+    """The build log's one line for a prior_fill read."""
+    head = (f"{code} {season}: openfootball scored {info['scored']} of {info['listed']} "
+            f"fixtures (last {info['last']}); football-data {info['fd']} results, "
+            f"{info['agree']} of {info['checked']} scored pairs agree")
+    if info.get("refused"):
+        return f"{head}; refused: {info['refused']}"
+    verb = "filled" if PRIOR_FILL else "would fill"
+    return (f"{head}; {verb} {info['filled']} unscored + {info['appended']} after the file's "
+            f"fixtures ({info['scored'] + info['filled'] + info['appended']} in all)")
+
+
+def _prior_fill_fetch(code, season, of_rows, played, cache_dir):
+    """fetch_season's hook: openfootball's played rows, or filled ones when
+    PRIOR_FILL is on and the fill is clean. Never raises."""
+    try:
+        import odds
+        div = {v: k for k, v in odds.DIVS.items()}.get(code)
+        today = date.today().isoformat()
+        if (not div or "-" not in season or season == _E.current_season(code)
+                or not any(r[3] is None and r[0] and r[0] < today for r in of_rows)):
+            return played
+        with _PRIOR_FILL_LOCK:
+            if (code, season) in _PRIOR_FILL_SEEN:
+                rows, info = _PRIOR_FILL_SEEN[(code, season)]
+                return rows if (PRIOR_FILL and info and not info.get("refused")) else played
+        url = odds.HIST_URL.format(yy=odds._yy(season), div=div)
+        text = _get(url, cache_dir).decode("utf-8-sig", errors="replace")
+        rows, info = prior_fill(code, of_rows, fd_result_rows(text, code), today)
+    except Exception as e:                          # a fill never fails the build
+        with _PRIOR_FILL_LOCK:
+            if (code, season) not in _PRIOR_FILL_SEEN:
+                _PRIOR_FILL_SEEN[(code, season)] = (played, None)
+                PRIOR_FILL_LOG.append(f"{code} {season}: football-data not read ({e})")
+        return played
+    with _PRIOR_FILL_LOCK:
+        if (code, season) not in _PRIOR_FILL_SEEN:
+            _PRIOR_FILL_SEEN[(code, season)] = (rows, info)
+            if info:
+                PRIOR_FILL_LOG.append(prior_fill_line(code, season, info))
+    if PRIOR_FILL and info and not info.get("refused"):
+        return rows
+    return played
+
+
 def fetch_season(code, season, cache_dir=None):
     """Return (matches, ok). matches: list of (date, home, away, hg, ag).
 
@@ -1686,14 +1849,15 @@ def fetch_season(code, season, cache_dir=None):
         played = [(r["date"], r["home"], r["away"], r["hg"], r["ag"])
                   for r in rows if r["hg"] is not None] if ok else []
         return (played, True) if played else ([], False)
-    out = []
+    out, listed = [], []
     for m in doc.get("matches", []):
         ft = _full_time(m)
-        if ft is None:
-            continue
-        out.append((m.get("date", ""), clean_name(m["team1"]),
-                    clean_name(m["team2"]), ft[0], ft[1]))
-    return out, True
+        row = (m.get("date", ""), clean_name(m["team1"]), clean_name(m["team2"]),
+               ft[0] if ft else None, ft[1] if ft else None)
+        listed.append(row)
+        if ft is not None:
+            out.append(row)
+    return _prior_fill_fetch(code, season, listed, out, cache_dir), True
 
 
 def _full_time(m):

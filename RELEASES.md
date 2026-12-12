@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-prior-fill: finished seasons openfootball stopped scoring, read from football-data (tag pending)
+
+**What changed:** nothing a reader sees yet. openfootball's 2025-26 files for sco.1, be.1, gr.1, at.1, de.2, fr.2 and es.2 stop scoring on 1-3 Nov 2025 (Scotland 63 of 198 fixtures scored), so those clubs are rated from 2024-25 plus the autumn, and the replays' fit season holds only those autumns. `sources.prior_fill` reads football-data.co.uk's results for such a season under openfootball's own spelling, all or nothing per league (pairs must agree on the score, every name must map one way, later rounds added only under that map). Behind `sources.PRIOR_FILL = False`: each build logs a "PRIOR FILL" line saying what it would fill or why it refused.
+**Evidence:** build log of run 48999860206 (88 PRIOR lines); openfootball's files read today; the real sco.1 and gr.1 files paired against football-data spellings, 63/63 and 62/62 agree, 135 and 120 rows to fill. New `tests/test_prior_fill.py` (7 tests); full suite green; `nametest.py` clear; fast build exit 0. `claude/prior-season-fill-2026-12-12.md`.
+**Files:** `sources.py`, `build.py` (the log line), `tests/test_prior_fill.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any rating (the switch is off), model constant, calibration, `CARD_RULE` 14.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-odds-api-football-misses: the Odds API football fallback names its misses (tag pending)
 
 **What changed:** a Card-reachable football leg that The Odds API's slate left unpriced is now named in the build log ("Odds API football noGame:", `oddsApiFootball.noGame`) with why (not listed, one name shared, kick-off apart, or listed with no price for the pick), the key, the slate's event count and the events beside it (`groupings._oaf_miss`, `oaf_miss_line`). The 12 Dec 16:05 UTC build bought `soccer_spl` for Celtic v Hibernian (74%, 23h out, core league) and printed only "matched 0".
