@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-m7opp7: the opposition at 7.0+ pre-registered for the Card (tag pending)
+
+**What changed:** nothing a reader sees. The nightly Card review gains a row for `m7opp7` (the live Card with the opposition priced 7.0+ on football picks), replayed on the pool, the football-data seasons and as the page holds the Card, under the same gate as `m7opp5` and `m7opp9`.
+
+**Evidence:** #749's third read put the football-data surplus at 7+ (about 9 points over the model in both seasons, 489 legs; 6-7 on the model) and asked for the variant. First pool read after registering it: behind live over the whole pool (33 legs, p(worse) 0.73 at the first price, 0.99 at the last), ahead from 10 Nov (30 legs, 0.08) and held (0.23). Under the 100-leg gate. `claude/card-m7opp7-2026-12-12.md`.
+
+**Files:** `tools/card_replay.py`, `tools/card_legs_history.py`, `tools/card_hold_replay.py`, `tools/card_review_post.py`, `tests/test_card_m7opp.py`, `tests/test_review_decisions.py`, `claude/card-m7opp7-2026-12-12.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the Card's rule (`CARD_MODEL_OPP_MIN` empty, `CARD_RULE` 14), any model constant.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-11-opp-under6-third: Card opposition under 6, third read (tag pending)
 
 **What changed:** a note only. Nothing a reader sees.
