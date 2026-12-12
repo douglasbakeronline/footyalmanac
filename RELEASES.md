@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-fixture-audit: fixture audit of 12 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated audit note only.
+**Evidence:** `predictions/2026-12-12.json`, 1,279 rows: 0 duplicates, 0 cross-league doubles, 0 unrated, 0 date/kick-off mismatches, `nametest.py` all clear. 4 pt.1 rows with no kick-off (nominal times); 3 pairs on two dates, two of them genuine return legs and Chievo v Villa Valle (13/14 Dec) a reschedule.
+**Files:** `claude/data-integrity.md`.
+**Not changed:** matcher, `LIVE_NAMES`, `nametest.py`.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-scale-ladder-tests: tests for the scale ladder (tag pending)
 
 **What changed for a reader:** nothing. 20 new tests pin `scale_ladder.py`, the module with the most logic per test among those with some (244 lines, 13 functions, 8 tests before; `backtest.py`, a script, has none but little logic).
