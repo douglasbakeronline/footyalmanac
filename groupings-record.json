@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-12T21:03:53Z",
+ "graded": "2026-12-12T21:25:08Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -227,10 +227,10 @@
    "ret": -0.0631
   },
   "notAtBook": {
-   "n": 377,
-   "won": 351,
-   "rate": 0.931,
-   "quoted": 0.9188
+   "n": 379,
+   "won": 353,
+   "rate": 0.9314,
+   "quoted": 0.9191
   },
   "unchecked": {
    "n": 56,
@@ -293,10 +293,10 @@
      "ret": -0.0588
     },
     "notAtBook": {
-     "n": 358,
-     "won": 333,
-     "rate": 0.9302,
-     "quoted": 0.9217
+     "n": 359,
+     "won": 334,
+     "rate": 0.9304,
+     "quoted": 0.9218
     },
     "unchecked": {
      "n": 13,
@@ -329,10 +329,10 @@
      "won": 0
     },
     "notAtBook": {
-     "n": 5,
-     "won": 4,
-     "rate": 0.8,
-     "quoted": 0.9089
+     "n": 6,
+     "won": 5,
+     "rate": 0.8333,
+     "quoted": 0.9154
     },
     "unchecked": {
      "n": 1,
@@ -1309,10 +1309,10 @@
  },
  "cardWithdrawn": {
   "groups": 12,
-  "settled": 10,
+  "settled": 11,
   "won": 3,
-  "expected": 4.0334,
-  "unitsStaked": 20.0,
+  "expected": 4.3431,
+  "unitsStaked": 22.0,
   "unitsReturned": 14.18,
   "from": "2026-11-26"
  },
