@@ -87,6 +87,16 @@ class PriorFill(unittest.TestCase):
         self.assertIsNone(info.get("refused"))
         self.assertEqual(sum(1 for r in rows if r[1] == "Aberdeen FC" and r[2] == "Celtic FC"), 1)
 
+    def test_a_scored_copy_on_another_date_is_kept_once_whatever_its_score(self):
+        moved = [dict(r) for r in FD] + [fd("2025-08-13", "Aberdeen", "Celtic", 1, 2)]
+        moved[2]["date"] = "2025-08-13"
+        moved = moved[:2] + moved[3:]
+        rows, info = self.run_fill(fd_rows=moved, check_min=3)
+        self.assertIsNone(info.get("refused"))
+        self.assertEqual([r for r in rows if r[1] == "Aberdeen FC" and r[2] == "Celtic FC"],
+                         [("2025-08-09", "Aberdeen FC", "Celtic FC", 0, 2)])
+        self.assertEqual(info["skipped"], 1)
+
     def test_fd_result_rows_parse_goals(self):
         text = ("Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR\n"
                 "SC0,02/08/2025,12:30,Celtic,St Mirren,1,0,H\n"

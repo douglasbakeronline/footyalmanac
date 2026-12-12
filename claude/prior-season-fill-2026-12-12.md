@@ -74,3 +74,42 @@ API's `soccer_spl` slate (9 events) does not list it ("oneName"; near:
 Hibernian v St Johnstone 19 Dec, Aberdeen v Celtic 20 Dec, Hearts v
 Motherwell 13 Dec), and no other source priced it. Not a spelling. Whether
 the game has moved (a cup date) is not settled from here.
+
+## The first CI read and the switch (12 Dec 2026, night)
+
+The merge's deploy (run 49025034696) printed sixteen "PRIOR FILL" lines:
+
+| Season | openfootball scored / listed | pairs agree | would fill + after | in all |
+|---|---|---|---|---|
+| sco.1 2025-26 | 63 / 198 | 63 / 63 | 126 + 39 | 228 |
+| be.1 2025-26 | 104 / 240 | 104 / 104 | 134 + 73 | 311 |
+| gr.1 2025-26 | 62 / 182 | 62 / 62 | 113 + 61 | 236 |
+| tr.1 2025-26 | 99 / 306 | 99 / 99 | 180 + 27 | 306 |
+| de.2 2025-26 | 99 / 306 | 99 / 99 | 180 + 27 | 306 |
+| fr.2 2025-26 | 116 / 306 | 116 / 116 | 175 + 14 | 305 |
+| es.2 2025-26 | 131 / 462 | 131 / 131 | 302 + 29 | 462 |
+| it.2 2025-26 | 309 / 380 | 308 / 308 | 70 + 2 | 381 |
+| fr.1, nl.1 2025-26 | 305 / 306 | all | 1 + 0 | 306 |
+| es.2, it.1, tr.1 2024-25 | 453, 370, 338 | all | 9, 10, 4 | full |
+| it.2 2024-25 | 387 / 390 | 379 / 380 | 0 + 0 | 387 |
+| en.3 2025-26 | 356 / 552 | 174 / 260 | refused | |
+| en.4 2025-26 | 276 / 564 | 178 / 274 | refused | |
+
+The Süper Lig (tr.1, core) had stopped on 3 Nov 2025 too, missed by the
+first read because its PRIOR line was past the forty shown. Serie B's 381
+of 380 is most likely one result football-data dates more than a day from
+openfootball's scored copy with another score, appended beside it (not read row by row from here): an
+unpaired result whose pair has a scored copy within 14 days is now skipped
+whatever its score (openfootball's copy stands, `skipped` in the info).
+`PRIOR_FILL` is True from this release.
+
+League One and League Two refused themselves: a third of the pairs
+disagree on the score. Either openfootball's 2025-26 League One and Two
+scores are wrong or the pairing is (two fixtures of the same clubs a day
+apart is rare). Not filled, not chased here; their prior stays as it was.
+A later session can read both files side by side.
+
+What to watch on the next deploy: the "PRIOR" lines for sco.1, be.1, gr.1,
+tr.1, de.2, fr.2, es.2 and it.2 should be gone (a complete 2025-26 prior),
+every "PRIOR FILL" line should say "filled", and nothing else in the build
+should move but those leagues' ratings.
