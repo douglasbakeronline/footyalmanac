@@ -537,6 +537,9 @@ def replay_split(split, splits_fn, log):
                                           "m7under5", "m7core",
                                           # 15 Nov 2026: the opposition's price on the model's picks
                                           "m7opp9", "m7opp5",
+                                          # 12 Dec 2026: 7.0, between them
+                                          # (claude/card-m7opp7-2026-12-12.md)
+                                          "m7opp7",
                                           # 16 Nov 2026: rule 11 (no opposition condition), now that 5.0 is live
                                           "m7noopp", "rule12", "m7value",
                                           # 16 Nov 2026: three picks from one competition

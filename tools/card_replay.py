@@ -351,6 +351,11 @@ VARIANTS = {
     # the Edge flag's floor since 11 Nov. Gated like the rest.
     "m7opp9": {"CARD_MODEL_OPP_MIN": {"football": 9.0}},
     "m7opp5": {"CARD_MODEL_OPP_MIN": {"football": 5.0}},
+    # 12 Dec 2026 (claude/card-m7opp7-2026-12-12.md), pre-registered before
+    # any pool read: 7.0, where the football-data seasons' surplus starts
+    # (6-7 lands on the model, 7+ about 9 points above it in both seasons,
+    # claude/card-opp-under6-third-read-2026-12-11.md). Gated like m7opp5.
+    "m7opp7": {"CARD_MODEL_OPP_MIN": {"football": 7.0}},
     # 16 Nov 2026: CARD_RULE 12 set m7opp5 live (Douglas's call, before its
     # pool gate), so m7opp5 now equals live; rule 11, with no opposition
     # condition, is replayed as m7noopp (claude/card-opp5-list2x-2026-11-16.md)

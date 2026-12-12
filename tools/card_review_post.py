@@ -786,7 +786,8 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row("Core leagues only again", f"{REVIEW_DAY}, `m7core` ahead at p(worse) 0.30 or under", _pool(rep, "m7core"),
             "**due**" if days_left <= 0 and beat else ("waiting (ahead)" if beat else "waiting"), "the 30 Nov review")
     # 6. The opposition floor again (claude/card-m7opp-2026-11-15.md, overtaken by rule 13)
-    for v in ("m7opp5", "m7opp9"):
+    # m7opp7 since 12 Dec 2026 (claude/card-m7opp7-2026-12-12.md)
+    for v in ("m7opp5", "m7opp7", "m7opp9"):
         r = vs.get(v) or {}
         legs = (r.get("legs") or 0)
         pool = r.get("pWorse") is not None and (r.get("vsLivePerDay") or 0) > 0 and r["pWorse"] <= 0.30 and legs >= 100

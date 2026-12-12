@@ -76,6 +76,17 @@ class TestDecisions(unittest.TestCase):
         self.assertIn("**due**", r)
         self.assertIn("Douglas", r)
 
+    def test_opposition_floor_7_has_a_row(self):
+        # 12 Dec 2026: m7opp7 read by the same gate as m7opp5 and m7opp9
+        rep = {"variants": {"m7opp7": {"vsLivePerDay": 0.5, "pWorse": 0.1, "legs": 140}}}
+        both = {"seasons": {"a": {"season": "2025-26", "cardM7Paired": {"m7opp7": {"perDay": 0.1, "pWorse": 0.2}}},
+                            "b": {"season": "2026-27", "cardM7Paired": {"m7opp7": {"perDay": 0.3, "pWorse": 0.1}}}}}
+        r = row(C.decisions_section({}, rep, both, today_="2026-11-18"), "Opposition floor `m7opp7`")
+        self.assertIn("**due**", r)
+        r = row(C.decisions_section({}, {}, {}, today_="2026-11-18"), "Opposition floor `m7opp7`")
+        self.assertIn("| waiting |", r)
+        self.assertIn("no football-data read on file", r)
+
     def test_context_and_lists(self):
         rec = {"cardContext": {"against": {"legs": 30, "landed": 24, "rate": 0.8, "model": 0.75}},
                "cardList": tally(30, 18, 15.0, 1.1, 30, 36), "cardDaily": tally(50, 15, 25.0, -2.8, 50, 30)}
