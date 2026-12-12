@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-11-mlb-recheck: MLB above quote, fifth look (tag pending)
+
+**What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-11.md`. No code or model change.
+**Evidence:** same 40 graded MLB rows as 4 Dec (27 landed v 22.1, z +1.5, under two standard errors); history's check window runs slightly over-quoted (61.4% v 64.0% at 60%+); K 3 / hfa 15 / regress 0 already fitted.
+**Files:** claude/mlb-above-quote-recheck-2026-12-11.md, RELEASES.md.
+**Not changed:** sports.json, sports.py.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-odds-live-fallback: football-data prices keep their last good copy (tag pending)
 
 **What changed:** `odds.fetch_live` (football-data.co.uk's upcoming prices, which feed the market block, the Bookies mark and the Edge flag) had no fallback: an outage returned no rows with nothing in the log, so every football fixture lost its bookmaker price and Edge flag for that build without a word. It now keeps a good copy in `.afcache` and uses it, with a WARNING in the build log, when the fetch fails and the copy is under 36 hours old; with no usable copy it says so. `odds._get` no longer retries a 4xx other than 429 (a missing file is an answer), no longer sleeps after the last try, and always names the final failure.
