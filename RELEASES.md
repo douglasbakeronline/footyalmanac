@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-scale-ladder-tests: tests for the scale ladder (tag pending)
+
+**What changed for a reader:** nothing. 20 new tests pin `scale_ladder.py`, the module with the most logic per test among those with some (244 lines, 13 functions, 8 tests before; `backtest.py`, a script, has none but little logic).
+
+**Evidence:** the tests cover tennis score parsing (tie-break scores, seed numbers in names, voids, one-set notes, a pick that lost), football and margin settlement edges, band and tier edges, `rows()` filters (floor, draws, unrated, retirements, unknown sports, the pick's side by home name) and `build()` on a temporary directory (recent window split, tier and band tallies, missing files). All pass; no bug was found, so no code changed.
+
+**Files:** `tests/test_scale_ladder.py`.
+
+**Not changed:** `scale_ladder.py`, any model, record or page.
+
+**Roll back:** `git revert` the squash commit.
+
 ## 2026-12-12-m7min70: the model at 70%+ pre-registered for the Card (tag pending)
 
 **What changed for a reader:** nothing on the page. The nightly Card review gains a row, "The model at 70%+ on every Card leg (`m7min70`)", read by the whole gate.
