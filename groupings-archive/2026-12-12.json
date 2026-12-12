@@ -1,0 +1,1104 @@
+{
+ "date": "2026-12-12",
+ "published": "2026-12-12T10:18:00Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 3.34,
+   "p": 0.3612,
+   "pFair": 0.1847,
+   "implied": 0.299,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Chindia Targoviste v Dumbrăviţa",
+     "home": "Chindia Targoviste",
+     "away": "Dumbrăviţa",
+     "side": "h",
+     "pick": "Chindia Targoviste",
+     "code": "af.284",
+     "comp": "Liga II",
+     "country": "Romania",
+     "when": "2026-12-12T09:00:00Z",
+     "date": "2026-12-12",
+     "pModel": 0.8077,
+     "p": 0.8077,
+     "fx": {
+      "u21Side": false,
+      "league": "af.284",
+      "leagueName": "Liga II",
+      "short": "LIG",
+      "country": "Romania",
+      "iso": "rou",
+      "tier": 2,
+      "order": 548,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-12",
+      "time": "09:00",
+      "kickoff": "2026-12-12T09:00:00Z",
+      "home": {
+       "name": "Chindia Targoviste",
+       "att": 1.472,
+       "def": 0.819,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga II",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 30,
+        "W": 12,
+        "D": 4,
+        "L": 14,
+        "GF": 42,
+        "GA": 41,
+        "GD": 1,
+        "Pts": 40,
+        "PPG": 1.333
+       },
+       "now": {
+        "P": 16,
+        "W": 13,
+        "D": 0,
+        "L": 3,
+        "GF": 42,
+        "GA": 16,
+        "GD": 26,
+        "Pts": 39,
+        "PPG": 2.438
+       }
+      },
+      "away": {
+       "name": "Dumbrăviţa",
+       "att": 0.673,
+       "def": 1.128,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga II",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "DLWDD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 9,
+        "D": 5,
+        "L": 14,
+        "GF": 31,
+        "GA": 40,
+        "GD": -9,
+        "Pts": 32,
+        "PPG": 1.143
+       },
+       "now": {
+        "P": 16,
+        "W": 1,
+        "D": 6,
+        "L": 9,
+        "GF": 12,
+        "GA": 28,
+        "GD": -16,
+        "Pts": 9,
+        "PPG": 0.562
+       }
+      },
+      "p": {
+       "h": 0.8077,
+       "d": 0.1332,
+       "a": 0.0591
+      },
+      "xg": [
+       2.77,
+       0.64
+      ],
+      "btts": 0.5022,
+      "over25": 0.5766,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8077,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7935,
+        0.1394,
+        0.0671
+       ],
+       "best": [
+        1.17,
+        7.5,
+        15.0
+       ],
+       "avg": [
+        1.15,
+        6.56,
+        13.63
+       ],
+       "ev": [
+        -0.055,
+        -0.001,
+        -0.1135
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 8,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1332,
+     "multOnly": false,
+     "odds": 1.15,
+     "best": 1.17,
+     "books": 9,
+     "opp": 13.63,
+     "draw": 6.56,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.17,
+      "Bet365": 1.17,
+      "Betfair": 1.15,
+      "BetVictor": 1.14
+     },
+     "margin": 1.0939,
+     "pricedAt": "2026-12-12T04:09:57Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.8696,
+     "pTested": 0.8075,
+     "fair": 0.795,
+     "edge": -0.0857,
+     "context": {
+      "at": "2026-12-12T04:10:58Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "No absences found; coach Leo Grozavu was sent off against Râmnicu Vâlcea on 30 November and has said the players have had no match bonuses this season.",
+      "numbers": "Chindia are first on 39 points from 16 games, with 42 goals for and 16 against, and a 10-match winning run in Liga 2. I could not confirm Dumbrăvița's current position, points, goals or last-six form from pages found now.",
+      "reads": 2,
+      "reason": "Chindia lead Liga II with thirteen wins from sixteen and have won all five meetings; Dumbrăvița are twentieth with one win all season.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Liga 2, live etapa 17 (Fanatik)",
+        "url": "https://fanatik.ro/liga-2-live-etapa-17-continua-lupta-pentru-primul-loc-intre-poli-timisoara-si-chindia-vezi-aici-programul-meciurilor-clasamentul-si-cotele-21612797"
+       },
+       {
+        "title": "Chindia Targoviste - ACS Dumbravita Live Score, Odds, Stats (Oddspedia)",
+        "url": "https://oddspedia.com/football/chindia-targoviste-acs-dumbravita-1179617"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.15
+    },
+    {
+     "sport": "football",
+     "event": "Struga v Bashkimi Kumanovo",
+     "home": "Struga",
+     "away": "Bashkimi Kumanovo",
+     "side": "h",
+     "pick": "Struga",
+     "code": "af.371",
+     "comp": "First League",
+     "country": "Macedonia",
+     "when": "2026-12-12T12:00:00Z",
+     "date": "2026-12-12",
+     "pModel": 0.9141,
+     "p": 0.9141,
+     "fx": {
+      "u21Side": false,
+      "league": "af.371",
+      "leagueName": "First League",
+      "short": "FIR",
+      "country": "Macedonia",
+      "iso": "mkd",
+      "tier": 2,
+      "order": 529,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-12",
+      "time": "12:00",
+      "kickoff": "2026-12-12T12:00:00Z",
+      "home": {
+       "name": "Struga",
+       "att": 1.416,
+       "def": 0.573,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "WWLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 33,
+        "W": 19,
+        "D": 5,
+        "L": 9,
+        "GF": 68,
+        "GA": 28,
+        "GD": 40,
+        "Pts": 62,
+        "PPG": 1.879
+       },
+       "now": {
+        "P": 17,
+        "W": 12,
+        "D": 2,
+        "L": 3,
+        "GF": 34,
+        "GA": 10,
+        "GD": 24,
+        "Pts": 38,
+        "PPG": 2.235
+       }
+      },
+      "away": {
+       "name": "Bashkimi Kumanovo",
+       "att": 0.82,
+       "def": 1.462,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "First League",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "DWLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 33,
+        "W": 11,
+        "D": 9,
+        "L": 13,
+        "GF": 40,
+        "GA": 54,
+        "GD": -14,
+        "Pts": 42,
+        "PPG": 1.273
+       },
+       "now": {
+        "P": 17,
+        "W": 5,
+        "D": 2,
+        "L": 10,
+        "GF": 17,
+        "GA": 38,
+        "GD": -21,
+        "Pts": 17,
+        "PPG": 1.0
+       }
+      },
+      "p": {
+       "h": 0.9141,
+       "d": 0.0627,
+       "a": 0.0232
+      },
+      "xg": [
+       3.84,
+       0.62
+      ],
+      "btts": 0.5056,
+      "over25": 0.6411,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.9141,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7832,
+        0.1376,
+        0.0791
+       ],
+       "best": [
+        1.22,
+        7.0,
+        12.0
+       ],
+       "avg": [
+        1.16,
+        6.58,
+        11.44
+       ],
+       "ev": [
+        0.1152,
+        -0.5611,
+        -0.7216
+       ],
+       "src": "API-Football",
+       "books": 5
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8997,
+       "n": 628,
+       "cumHit": 0.8997,
+       "cumN": 628,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8997,
+     "n": 628,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.0627,
+     "multOnly": false,
+     "odds": 1.16,
+     "best": 1.22,
+     "books": 5,
+     "opp": 11.44,
+     "draw": 6.58,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.22,
+      "Betfair": 1.13
+     },
+     "margin": 1.1044,
+     "pricedAt": "2026-12-12T04:09:57Z",
+     "src": "API-Football, average of 5 bookmakers",
+     "implied": 0.8621,
+     "pTested": 0.8997,
+     "fair": 0.7806,
+     "edge": -0.0945,
+     "context": {
+      "at": "2026-12-12T04:10:58Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "No team news found for either side; Struga were crowned autumn champions last weekend and this is the last round before the winter break.",
+      "numbers": "Struga lead the table and have won four of their last five, per the earlier check. Bashkimi are seventh and have lost ten of seventeen. Current points, goals for and against, and last six were not confirmed on pages I found.",
+      "reads": 2,
+      "reason": "Struga lead the league and have won four of their last five; Bashkimi are seventh and have lost ten of seventeen games.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Bashkimi Kumanovo Fixtures & Predicted Lineups 26/27",
+        "url": "https://starting11.com/bashkimi-kumanovo/fixtures"
+       },
+       {
+        "title": "Bashkimi Kumanovo - Rowdie",
+        "url": "https://www.rowdie.co.uk/club/bashkimi-kumanovo/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.16,
+     "lastOdds": 1.11,
+     "lastBest": 1.14,
+     "lastAt": "2026-12-12T10:18:00Z",
+     "lastPricedAt": "2026-12-12T10:16:43Z"
+    },
+    {
+     "sport": "football",
+     "event": "Selangor v Negeri Sembilan",
+     "home": "Selangor",
+     "away": "Negeri Sembilan",
+     "side": "h",
+     "pick": "Selangor",
+     "code": "af.278",
+     "comp": "Super League",
+     "country": "Malaysia",
+     "when": "2026-12-12T12:30:00Z",
+     "date": "2026-12-12",
+     "pModel": 0.8105,
+     "p": 0.8105,
+     "fx": {
+      "u21Side": false,
+      "league": "af.278",
+      "leagueName": "Super League",
+      "short": "SUP",
+      "country": "Malaysia",
+      "iso": "mys",
+      "tier": 2,
+      "order": 531,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-12",
+      "time": "12:30",
+      "kickoff": "2026-12-12T12:30:00Z",
+      "home": {
+       "name": "Selangor",
+       "att": 1.449,
+       "def": 0.681,
+       "played": 8,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WWWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 16,
+        "D": 4,
+        "L": 4,
+        "GF": 59,
+        "GA": 20,
+        "GD": 39,
+        "Pts": 52,
+        "PPG": 2.167
+       },
+       "now": {
+        "P": 8,
+        "W": 7,
+        "D": 1,
+        "L": 0,
+        "GF": 24,
+        "GA": 9,
+        "GD": 15,
+        "Pts": 22,
+        "PPG": 2.75
+       }
+      },
+      "away": {
+       "name": "Negeri Sembilan",
+       "att": 0.819,
+       "def": 1.029,
+       "played": 7,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Super League",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "LDLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 24,
+        "W": 6,
+        "D": 11,
+        "L": 7,
+        "GF": 39,
+        "GA": 35,
+        "GD": 4,
+        "Pts": 29,
+        "PPG": 1.208
+       },
+       "now": {
+        "P": 7,
+        "W": 0,
+        "D": 2,
+        "L": 5,
+        "GF": 6,
+        "GA": 15,
+        "GD": -9,
+        "Pts": 2,
+        "PPG": 0.286
+       }
+      },
+      "p": {
+       "h": 0.8105,
+       "d": 0.1256,
+       "a": 0.0639
+      },
+      "xg": [
+       2.98,
+       0.76
+      ],
+      "btts": 0.5276,
+      "over25": 0.601,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8105,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.776,
+        0.1481,
+        0.0759
+       ],
+       "best": [
+        1.14,
+        7.0,
+        13.0
+       ],
+       "avg": [
+        1.15,
+        6.0,
+        11.71
+       ],
+       "ev": [
+        -0.076,
+        -0.1208,
+        -0.1693
+       ],
+       "src": "API-Football",
+       "books": 6
+      },
+      "rank": 7,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1256,
+     "multOnly": false,
+     "odds": 1.15,
+     "best": 1.14,
+     "books": 6,
+     "opp": 11.71,
+     "draw": 6.0,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.14,
+      "Betfair": 1.13,
+      "BetVictor": 1.13
+     },
+     "margin": 1.1254,
+     "pricedAt": "2026-12-12T04:09:57Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.8696,
+     "pTested": 0.8075,
+     "fair": 0.7727,
+     "edge": -0.1114,
+     "context": {
+      "at": "2026-12-11T20:54:15Z",
+      "by": "desk",
+      "call": "banker",
+      "flags": [],
+      "model": "desk",
+      "news": "No team news found for either side.",
+      "numbers": "Selangor are first with 22 points from 8, goals 24:9, but drew 3-3 at home to DPMM last Saturday and lost a cup tie at Kuching in November. Negeri Sembilan are 12th with 2 points from 7, goals 6:15.",
+      "reads": 1,
+      "reason": "Selangor top the table unbeaten with seven wins from eight; Negeri Sembilan are bottom without a league win and have lost four of five.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Malaysia Super League table, updated 11 Dec 2026",
+        "url": "https://www.thestatsapi.com/football/league/malaysia-super-league/standings"
+       },
+       {
+        "title": "Selangor vs Negeri Sembilan predictions, 12 Dec 2026",
+        "url": "https://footballpredictions.ai/football-predictions/selangor-vs-negeri-sembilan-predictions-tips-12-dec-2026/"
+       },
+       {
+        "title": "2026-27 Malaysia Super League",
+        "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Malaysia_Super_League"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.15,
+     "lastOdds": 1.16,
+     "lastBest": 1.18,
+     "lastAt": "2026-12-12T10:18:00Z",
+     "lastPricedAt": "2026-12-12T10:16:43Z"
+    },
+    {
+     "sport": "football",
+     "event": "Tre Fiori v Fiorentino",
+     "home": "Tre Fiori",
+     "away": "Fiorentino",
+     "side": "h",
+     "pick": "Tre Fiori",
+     "code": "af.404",
+     "comp": "Campionato",
+     "country": "San Marino",
+     "when": "2026-12-12T14:00:00Z",
+     "date": "2026-12-12",
+     "pModel": 0.7504,
+     "p": 0.7504,
+     "fx": {
+      "u21Side": false,
+      "league": "af.404",
+      "leagueName": "Campionato",
+      "short": "CAM",
+      "country": "San Marino",
+      "iso": "smr",
+      "tier": 2,
+      "order": 551,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-12",
+      "time": "14:00",
+      "kickoff": "2026-12-12T14:00:00Z",
+      "home": {
+       "name": "Tre Fiori",
+       "att": 1.471,
+       "def": 0.616,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Campionato",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "DWWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 30,
+        "W": 22,
+        "D": 7,
+        "L": 1,
+        "GF": 63,
+        "GA": 13,
+        "GD": 50,
+        "Pts": 73,
+        "PPG": 2.433
+       },
+       "now": {
+        "P": 12,
+        "W": 8,
+        "D": 2,
+        "L": 2,
+        "GF": 29,
+        "GA": 10,
+        "GD": 19,
+        "Pts": 26,
+        "PPG": 2.167
+       }
+      },
+      "away": {
+       "name": "Fiorentino",
+       "att": 0.895,
+       "def": 0.985,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Campionato",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "DWLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 32,
+        "W": 15,
+        "D": 4,
+        "L": 13,
+        "GF": 40,
+        "GA": 45,
+        "GD": -5,
+        "Pts": 49,
+        "PPG": 1.531
+       },
+       "now": {
+        "P": 12,
+        "W": 3,
+        "D": 3,
+        "L": 6,
+        "GF": 15,
+        "GA": 17,
+        "GD": -2,
+        "Pts": 12,
+        "PPG": 1.0
+       }
+      },
+      "p": {
+       "h": 0.7504,
+       "d": 0.1688,
+       "a": 0.0807
+      },
+      "xg": [
+       2.4,
+       0.65
+      ],
+      "btts": 0.4985,
+      "over25": 0.5466,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7504,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6967,
+        0.192,
+        0.1113
+       ],
+       "best": [
+        1.3,
+        4.75,
+        7.0
+       ],
+       "avg": [
+        1.29,
+        4.67,
+        8.06
+       ],
+       "ev": [
+        -0.0245,
+        -0.1982,
+        -0.4351
+       ],
+       "src": "API-Football",
+       "books": 4
+      },
+      "rank": 13,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1688,
+     "multOnly": false,
+     "odds": 1.29,
+     "best": 1.3,
+     "books": 4,
+     "opp": 8.06,
+     "draw": 4.67,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.3
+     },
+     "margin": 1.1143,
+     "pricedAt": "2026-12-12T04:09:57Z",
+     "src": "API-Football, average of 4 bookmakers",
+     "implied": 0.7752,
+     "pTested": 0.7504,
+     "fair": 0.6957,
+     "edge": -0.1025,
+     "context": {
+      "at": "2026-12-12T00:53:15Z",
+      "call": null,
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing verifiable for this fixture; a derby preview I found does not clearly match the 12 December date.",
+      "numbers": "The latest verified table I found is the 2025-26 final one: Tre Fiori won the title with 73 points from 63 goals for and 13 against, while Fiorentino finished seventh with 46 points, 37 for and 42 against. No current 2026-27 standings or last-six sequences for either side were verifiable.",
+      "reads": 1,
+      "reason": "I found no reliable current team news, line-ups or 2026-27 table confirming this fixture, so no call can be made safely.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Campionato Sammarinese: spicca il derby Tre Fiori – Fiorentino",
+        "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/campionato-sammarinese-spicca-il-derby-tre-fiori-fiorentino-a299660"
+       },
+       {
+        "title": "2025–26 Campionato Sammarinese di Calcio",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campionato_Sammarinese_di_Calcio"
+       },
+       {
+        "title": "FSGC - League: Rampant Tre Fiori, Fiorentino snatch a draw against La Fiorita at the death (12/09/2026)",
+        "url": "https://www.fsgc.sm/en/single-news/league-rampant-tre-fiori-fiorentino-snatch-draw-la-fiorita-at-the-death/2330"
+       }
+      ],
+      "verdict": "unread"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.29,
+     "lastOdds": 1.22,
+     "lastBest": 1.3,
+     "lastAt": "2026-12-12T10:18:00Z",
+     "lastPricedAt": "2026-12-12T10:16:43Z"
+    },
+    {
+     "sport": "rugby",
+     "event": "Bristol Rugby v Munster",
+     "home": "Bristol Rugby",
+     "away": "Munster",
+     "pick": "Bristol Rugby",
+     "comp": "Champions Cup",
+     "when": "2026-12-12T20:00Z",
+     "date": "2026-12-12",
+     "id": "604265",
+     "pModel": 0.8044,
+     "p": 0.8044,
+     "hit": 0.8444,
+     "n": 225,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604265",
+      "sport": "rugby",
+      "label": "Champions Cup",
+      "feed": "rugby/271937",
+      "when": "2026-12-12T20:00Z",
+      "home": "Bristol Rugby",
+      "away": "Munster",
+      "neutral": false,
+      "pHome": 0.8044,
+      "pick": "Bristol Rugby",
+      "confidence": 0.8044,
+      "tier": "Strong",
+      "eloH": 1633,
+      "eloA": 1537,
+      "gamesH": 74,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 245.6,
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.793,
+       "n": 87,
+       "cumHit": 0.8444,
+       "cumN": 225
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "38-26",
+        "opp": "Bath Rugby",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "16-22",
+        "opp": "Leicester Tigers",
+        "home": true,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "20-7",
+        "opp": "Exeter Chiefs",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "7-30",
+        "opp": "Saracens",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "41-26",
+        "opp": "Northampton Saints",
+        "home": true,
+        "date": "2026-10-03"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "26-5",
+        "opp": "Zebre",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "3-15",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "18-24",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "D",
+        "score": "26-26",
+        "opp": "Ulster",
+        "home": false,
+        "date": "2026-10-10"
+       },
+       {
+        "r": "W",
+        "score": "26-22",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-10-03"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 2,
+       "d": 0
+      },
+      "recordA": {
+       "w": 2,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.69,
+     "best": 1.73,
+     "bestBook": "Betfair",
+     "books": 5,
+     "margin": 1.0685,
+     "opp": 2.27,
+     "bookOdds": {
+      "Bet365": 1.61,
+      "Betfair": 1.73
+     },
+     "pricedAt": "2026-12-12T04:12:28Z",
+     "src": "API-Sports, average of 5 bookmakers",
+     "implied": 0.5917,
+     "pTested": 0.793,
+     "fair": 0.5538,
+     "edge": -0.0641,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.69,
+     "lastOdds": 1.71,
+     "lastBest": 1.73,
+     "lastAt": "2026-12-12T10:18:00Z",
+     "lastPricedAt": "2026-12-12T10:19:21Z"
+    }
+   ],
+   "tested": 0.2192,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 3.69,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-12T04:38:57Z",
+   "checked": "2026-12-12T04:38:57Z",
+   "lockAt": "2026-12-12T09:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-12T10:18:00Z"
+  }
+ ]
+}
