@@ -559,10 +559,7 @@ def replay_split(split, splits_fn, log):
                                           # 8 Dec 2026: the group chosen on the bookmakers'
                                           # fair chance, or halfway to it, among the same legs
                                           # (claude/card-builder-fair-2026-12-08.md)
-                                          "m7pickfair", "m7pickhalf",
-                                          # 12 Dec 2026: the maximin builder
-                                          # (claude/card-builder-min-2026-12-12.md)
-                                          "m7pickmin")}
+                                          "m7pickfair", "m7pickhalf")}
     res["cardM7Paired"] = m7_paired(res["cardM7"])
     res["edgeAccas"] = edge_accas(L)   # 10 Nov 2026: the Edge flag's legs as accumulators
     # 11 Nov 2026 (#224): Douglas's mismatch rule, judged against the price

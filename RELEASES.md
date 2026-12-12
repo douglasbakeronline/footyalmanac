@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-builder-maximin: the maximin Card builder read and left out (tag pending)
+
+**What changed:** nothing a reader sees, no code. A note records that choosing the Card's group by its strongest weakest leg (the 8 Dec builder-choice note's "most legs at 75%+", built here as `m7pickmin`) picks the same groups as live, so it is not added to the decisions table.
+
+**Evidence:** pool 29 Oct to 11 Dec, 44 days: identical to live at the first and last price, 0 days differ, although 20 days had four or more admitted legs. Football-data (#753's Card legs history run): 2025-26 the same 49 groups and 23 wins (return 1.183 v 1.156, +0.06 units a day on a few swapped legs), 2026-27 identical. The live builder already takes the model's strongest legs that make 2.00, so row 20's shortfall (chosen legs 34 of 61 v the model's 45.7) is those legs landing under the model, not the builder chasing price edges. `claude/card-builder-maximin-2026-12-12.md`.
+
+**Files:** `claude/card-builder-maximin-2026-12-12.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_CHOOSE_BY` ("model"), `CARD_RULE` 14, any model constant, record or page.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-12-m7opp7: the opposition at 7.0+ pre-registered for the Card (tag pending)
 
 **What changed:** nothing a reader sees. The nightly Card review gains a row for `m7opp7` (the live Card with the opposition priced 7.0+ on football picks), replayed on the pool, the football-data seasons and as the page holds the Card, under the same gate as `m7opp5` and `m7opp9`.

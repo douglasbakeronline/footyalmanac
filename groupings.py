@@ -2664,11 +2664,6 @@ CARD_MODEL_ABOVE_MAX = None
 # group's quoted chance, its floor and every leg's `p` stay the model's: this
 # changes only which admitted group is chosen. Pre-registered as the replay
 # variants m7pickfair and m7pickhalf; a live change needs the gate and Douglas.
-# 12 Dec 2026 (claude/card-builder-min-2026-12-12.md): "min", the maximin
-# builder: the admitted group whose weakest leg the model rates highest, the
-# combined chance breaking ties, so a 2x is made of the strongest legs rather
-# than the ones furthest over their price (the shortfall sits in chosen 65-75%
-# legs; 75%+ legs land on the model chosen or not). Pre-registered as m7pickmin.
 CARD_CHOOSE_BY = "model"
 # 11 Nov 2026 (CARD_RULE 8), Douglas: "Just do better on the groups." The
 # kinds the Card builds. Six pre-registered shapes of the rule 7 Card were
@@ -3272,11 +3267,7 @@ def best_card(L, used, after, name, wide=False, need=None):
         cands = [as_card(l, wide) for l in L if l["event"] not in used and card_fault(l, wide) is None
                  and (parse(l["when"]) or after) >= after]
     cp = choose_p if CARD_MODEL_RULE and not wide and not is_model(name) else (lambda l: l["p"])
-    maximin = CARD_CHOOSE_BY == "min" and CARD_MODEL_RULE and not wide and not is_model(name)
-    if maximin:   # 12 Dec 2026: the strongest legs reach the search first
-        ranked = sorted(cands, key=lambda l: (-cp(l), l["odds"]))
-    else:
-        ranked = sorted(cands, key=lambda l: (-math.log(cp(l)) / math.log(l["odds"]), -cp(l)))
+    ranked = sorted(cands, key=lambda l: (-math.log(cp(l)) / math.log(l["odds"]), -cp(l)))
     cands = ranked[:CARD_POOL]
     if need is not None:   # a needed pick ranked past the pool still competes
         cands += [l for l in ranked[CARD_POOL:] if need(l)][:CARD_POOL // 4]
@@ -3292,7 +3283,6 @@ def best_card(L, used, after, name, wide=False, need=None):
             p = math.prod(l["p"] for l in c)
             if p < MIN_CHANCE[name]: continue
             score = math.prod(nudge(l) for l in c)
-            if maximin: score = (min(nudge(l) for l in c), score)
             if not top or score > top[0] or (score == top[0] and o > top[3]): top = (score, p, c, o)
     if not top: return None
     _, p, c, o = top
