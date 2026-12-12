@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-odds-live-fallback: football-data prices keep their last good copy (tag pending)
+
+**What changed:** `odds.fetch_live` (football-data.co.uk's upcoming prices, which feed the market block, the Bookies mark and the Edge flag) had no fallback: an outage returned no rows with nothing in the log, so every football fixture lost its bookmaker price and Edge flag for that build without a word. It now keeps a good copy in `.afcache` and uses it, with a WARNING in the build log, when the fetch fails and the copy is under 36 hours old; with no usable copy it says so. `odds._get` no longer retries a 4xx other than 429 (a missing file is an answer), no longer sleeps after the last try, and always names the final failure.
+**Evidence:** the other sources already retry and fall back (openfootball and football-data seasons, ESPN, API-Football day files, FIFA and ATP ranks); this was the one build-time source that returned empty silently. New `tests/test_odds_live_fallback.py` (6 tests: good fetch kept, outage uses copy loudly, no copy warns, copy over 36h refused, 404 not retried, 5xx tried 3 times).
+**Files:** `odds.py`, `tests/test_odds_live_fallback.py`.
+**Not changed:** any model, calibration, the value gate, API-Football prices, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-fixture-audit: fixture audit of 12 Dec (tag pending)
 
 **What changed:** nothing for a reader. A dated audit note only.
