@@ -11,6 +11,84 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Not changed:** sports.json, sports.py.
 **Roll back:** `git revert` the commit.
 
+## 2026-12-12-free-source-check: free-source check of 12 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated line in the data plan only.
+**Evidence:** openfootball `2026-27/de.3.json` and `pt.2.json` 404; ESPN `ger.3` and `uae.1` scoreboards 400. Same as 5 Dec.
+**Files:** `claude/data-expansion-plan.md`.
+**Not changed:** sources, matcher, `nametest.py`, the Daily List rules.
+**Roll back:** `git revert` the commit.
+
+## 2026-12-12-fixture-audit: fixture audit of 12 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated audit note only.
+**Evidence:** `predictions/2026-12-12.json`, 1,279 rows: 0 duplicates, 0 cross-league doubles, 0 unrated, 0 date/kick-off mismatches, `nametest.py` all clear. 4 pt.1 rows with no kick-off (nominal times); 3 pairs on two dates, two of them genuine return legs and Chievo v Villa Valle (13/14 Dec) a reschedule.
+**Files:** `claude/data-integrity.md`.
+**Not changed:** matcher, `LIVE_NAMES`, `nametest.py`.
+**Roll back:** `git revert` the commit.
+
+## 2026-12-12-scale-ladder-tests: tests for the scale ladder (tag pending)
+
+**What changed for a reader:** nothing. 20 new tests pin `scale_ladder.py`, the module with the most logic per test among those with some (244 lines, 13 functions, 8 tests before; `backtest.py`, a script, has none but little logic).
+
+**Evidence:** the tests cover tennis score parsing (tie-break scores, seed numbers in names, voids, one-set notes, a pick that lost), football and margin settlement edges, band and tier edges, `rows()` filters (floor, draws, unrated, retirements, unknown sports, the pick's side by home name) and `build()` on a temporary directory (recent window split, tier and band tallies, missing files). All pass; no bug was found, so no code changed.
+
+**Files:** `tests/test_scale_ladder.py`.
+
+**Not changed:** `scale_ladder.py`, any model, record or page.
+
+**Roll back:** `git revert` the squash commit.
+
+## 2026-12-12-m7min70: the model at 70%+ pre-registered for the Card (tag pending)
+
+**What changed for a reader:** nothing on the page. The nightly Card review gains a row, "The model at 70%+ on every Card leg (`m7min70`)", read by the whole gate.
+
+**Why:** the 8 Dec builder read put the Card's shortfall (chosen legs 34 of 61 v the model's 45.7, z -3.50) in its 65-75% legs. That was read after the fact on the ledger, so it is registered here for the football-data seasons, which never saw it, to test.
+
+**Evidence so far:** the pool, paired by day against live: whole pool -0.26 units a day at the first price (p(worse) 0.71, 39 legs), -0.75 at the last (p 0.95); from 10 Nov +0.40 (p 0.23, 36 legs) and +0.11 (p 0.41). Under 100 legs everywhere. Football-data (this PR's CI run): behind live on both seasons (2025-26 -0.12 units a day, p(worse) 0.61; 2026-27 no groups; pooled -0.21, p(worse) 0.73), so the gate cannot pass and the row is a watch. `claude/card-m7min70-2026-12-12.md`.
+
+**Files:** `tools/card_replay.py` (`VARIANTS["m7min70"]`), `tools/card_legs_history.py` (rule 7 list), `tools/card_review_post.py` (decisions row), `tests/test_card_m7min70.py`, the note, CLAUDE.md's index.
+
+**Not changed:** `CARD_RULE` 14, `CARD_FAIR_MIN` 0.60, the builder, any record.
+
+**Roll back:** `git revert` the squash commit.
+
+## 2026-12-12-builder-maximin: the maximin Card builder read and left out (tag pending)
+
+**What changed:** nothing a reader sees, no code. A note records that choosing the Card's group by its strongest weakest leg (the 8 Dec builder-choice note's "most legs at 75%+", built here as `m7pickmin`) picks the same groups as live, so it is not added to the decisions table.
+
+**Evidence:** pool 29 Oct to 11 Dec, 44 days: identical to live at the first and last price, 0 days differ, although 20 days had four or more admitted legs. Football-data (#753's Card legs history run): 2025-26 the same 49 groups and 23 wins (return 1.183 v 1.156, +0.06 units a day on a few swapped legs), 2026-27 identical. The live builder already takes the model's strongest legs that make 2.00, so row 20's shortfall (chosen legs 34 of 61 v the model's 45.7) is those legs landing under the model, not the builder chasing price edges. `claude/card-builder-maximin-2026-12-12.md`.
+
+**Files:** `claude/card-builder-maximin-2026-12-12.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_CHOOSE_BY` ("model"), `CARD_RULE` 14, any model constant, record or page.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-12-m7opp7: the opposition at 7.0+ pre-registered for the Card (tag pending)
+
+**What changed:** nothing a reader sees. The nightly Card review gains a row for `m7opp7` (the live Card with the opposition priced 7.0+ on football picks), replayed on the pool, the football-data seasons and as the page holds the Card, under the same gate as `m7opp5` and `m7opp9`.
+
+**Evidence:** #749's third read put the football-data surplus at 7+ (about 9 points over the model in both seasons, 489 legs; 6-7 on the model) and asked for the variant. First pool read after registering it: behind live over the whole pool (33 legs, p(worse) 0.73 at the first price, 0.99 at the last), ahead from 10 Nov (30 legs, 0.08) and held (0.23). Football-data (this PR's run): behind live on both seasons, pooled -0.34 units a day, p(worse) 0.83, 34 legs. Under the gate on every side. `claude/card-m7opp7-2026-12-12.md`.
+
+**Files:** `tools/card_replay.py`, `tools/card_legs_history.py`, `tools/card_hold_replay.py`, `tools/card_review_post.py`, `tests/test_card_m7opp.py`, `tests/test_review_decisions.py`, `claude/card-m7opp7-2026-12-12.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the Card's rule (`CARD_MODEL_OPP_MIN` empty, `CARD_RULE` 14), any model constant.
+
+**Roll back:** `git revert` the merge.
+
+## 2026-12-11-opp-under6-third: Card opposition under 6, third read (tag pending)
+
+**What changed:** a note only. Nothing a reader sees.
+
+**Evidence:** `claude/card-opp-under6-third-read-2026-12-11.md`. On the 7 Dec history, football legs with the opposition under 6 land 65.8% v 64.7% (111, -2.2% at price); 7+ lands 80.8% v 70.9% (489, ahead in both seasons), 12+ 86.9% v 74.6% (99). Live z -2.0 agrees in direction (no surplus under 7). A Card rule needs a pre-registered variant and 100 pool legs; not met.
+
+**Files:** `claude/card-opp-under6-third-read-2026-12-11.md`, `RELEASES.md`.
+
+**Not changed:** the Card's rule, any model constant.
+
+**Roll back:** `git revert` this entry.
+
 ## 2026-12-11-prior-spellings: five core-league clubs get their prior season back (tag pending)
 
 **What changed:** AEK, Aris Thessaloniki and OFI (Greece) and STVV and OH Leuven (Belgium) are rated with their 2024-25 and 2025-26 seasons again. openfootball renamed them in its 2026-27 files ("AEK Athen" to "AEK", "Sint-Truidense VV" to "STVV"...), the matcher could not join the two, and each was rated from this season alone, with nothing on the page saying so once it had played a few games.

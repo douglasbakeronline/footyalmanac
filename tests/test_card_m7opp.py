@@ -57,6 +57,21 @@ class M7Opp(unittest.TestCase):
         src = open(os.path.join(HERE, "tools", "card_legs_history.py")).read()
         self.assertIn('"m7opp9", "m7opp5"', src)
 
+    def test_opp7_registered(self):
+        # 12 Dec 2026 (claude/card-m7opp7-2026-12-12.md): 7.0, where the
+        # football-data seasons show the surplus start, pre-registered before
+        # any pool read, on the pool, the football-data seasons, the held
+        # replay and the decisions table
+        self.assertEqual(R.VARIANTS["m7opp7"], {"CARD_MODEL_OPP_MIN": {"football": 7.0}})
+        self.assertNotIn("m7opp7", R.RULE6_FAMILY)
+        src = open(os.path.join(HERE, "tools", "card_legs_history.py")).read()
+        self.assertIn('"m7opp7"', src)
+        import card_hold_replay as H
+        self.assertIn("m7opp7", H.GATED)
+        G.CARD_MODEL_OPP_MIN = R.VARIANTS["m7opp7"]["CARD_MODEL_OPP_MIN"]
+        self.assertIn("under 7", G.model_fault(leg(6.5)))
+        self.assertIsNone(G.model_fault(leg(7.0)))
+
     def test_replay_restores_live(self):
         live = dict(G.CARD_MODEL_OPP_MIN)
         R.build([leg(4.5)], "2026-11-15", "m7opp9")

@@ -350,3 +350,13 @@ A club twice on one date (7 cases), read one by one:
 - **Doubtful, not changed:** National 2 Group C (af.69) 5 Dec lists Toulon v Istres, Istres v Chasselay MDA and Chasselay MDA v Chateauroux, so Istres and Chasselay each play twice the same day (all at 17:00 UTC). It is the same in every archive from 29 Nov, so the feed has carried it for a week. A club cannot play twice, and the sandbox cannot reach API-Football to see which listing is stale; the periods file shows both clubs in this league (and Toulon is a Group D side), so it is likely API-Football's group mixing in one league id. Which copy is right is unknowable here, so nothing is dropped (Rule 6: never force). Result of 5 Dec: whichever fixture is not played will stay ungraded; the nightly ungraded report will show it. A guard that warns when a club has two same-day rows in one `af.*` league would be worth building once the real listing can be read.
 
 No matcher, `LIVE_NAMES` or `nametest.py` change. A note, not a change, because the evidence found nothing the matcher caused.
+
+## 12 December 2026: fixture audit of `predictions/2026-12-12.json`
+
+1,279 rows, dated 12 to 18 Dec. `nametest.py` all clear. Clean: no duplicate (league, teams, date), no same teams and kick-off under two leagues (`af.144` / `be.1` stays fixed), 0 unrated, 0 rows whose kick-off UTC day differs from the row date, no club twice on one date in one league.
+
+Four rows have no kick-off: Porto v Estrela da Amadora, Moreirense v Famalicao, Vitoria Guimaraes v Alverca, Casa Pia v Nacional (pt.1, 13 Dec). Portugal's nominal-time case, not a matcher fault; the Card refuses a leg with no start time.
+
+Same league and teams on two dates (3): Dynamo Kyiv / Livyi Bereh (12 and 13 Dec, opposite home sides: two meetings), Independiente Santa Fe / Atletico Bucaramanga (13 and 17 Dec, opposite home sides: a two-legged tie), and **Chievo v Villa Valle** (af.427, 13 and 14 Dec, same home side, same 13:30 UTC): the known reschedule case. The 00:52 UTC copy carries 14 Dec and the 08:38 UTC copy 13 Dec, so the newer date is the live one. Left alone (the 28 Oct suggestion to collapse them stays Douglas's call).
+
+No matcher, `LIVE_NAMES` or `nametest.py` change: nothing real to fix. A note, not a change.

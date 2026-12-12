@@ -306,6 +306,12 @@ VARIANTS = {
     "m7legs3": {"CARD_LEGS": (3,)},              # three picks a group, never four or five
     "m7short": {"CARD_ODDS": (1.15, 1.50)},      # picks priced 1.15 to 1.50 only
     "m7floor130": {"CARD_ODDS": (1.30, 1.90)},   # 9 Dec 2026: no leg under 1.30 (claude/card-floor130-2026-12-09.md)
+    # 12 Dec 2026: the model at 70%+ on every Card leg (CARD_FAIR_MIN 0.70, live 0.60).
+    # The 8 Dec builder read put the chosen legs' shortfall in the 65-75% band
+    # (75%+ legs land on the model, chosen or not); pre-registered here so the
+    # football-data seasons, which never saw that read, can test it
+    # (claude/card-m7min70-2026-12-12.md). Gated like the rest.
+    "m7min70": {"CARD_FAIR_MIN": 0.70},
     "m7only2x": {"CARD_KINDS": [k for k in G.CARD_KINDS if k[0] == "Card 2x"]},   # no 3x (live from CARD_RULE 8)
     "with3x": {"CARD_BUILD": ("Card 2x", "Card 3x")},   # 11 Nov 2026: the rule 7 Card with its 3x, as before CARD_RULE 8
     "m7notennis": {"CARD_SPORTS_OFF": set(G.CARD_SPORTS_OFF) | {"tennis"}},
@@ -351,6 +357,11 @@ VARIANTS = {
     # the Edge flag's floor since 11 Nov. Gated like the rest.
     "m7opp9": {"CARD_MODEL_OPP_MIN": {"football": 9.0}},
     "m7opp5": {"CARD_MODEL_OPP_MIN": {"football": 5.0}},
+    # 12 Dec 2026 (claude/card-m7opp7-2026-12-12.md), pre-registered before
+    # any pool read: 7.0, where the football-data seasons' surplus starts
+    # (6-7 lands on the model, 7+ about 9 points above it in both seasons,
+    # claude/card-opp-under6-third-read-2026-12-11.md). Gated like m7opp5.
+    "m7opp7": {"CARD_MODEL_OPP_MIN": {"football": 7.0}},
     # 16 Nov 2026: CARD_RULE 12 set m7opp5 live (Douglas's call, before its
     # pool gate), so m7opp5 now equals live; rule 11, with no opposition
     # condition, is replayed as m7noopp (claude/card-opp5-list2x-2026-11-16.md)

@@ -786,7 +786,8 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
         row("Core leagues only again", f"{REVIEW_DAY}, `m7core` ahead at p(worse) 0.30 or under", _pool(rep, "m7core"),
             "**due**" if days_left <= 0 and beat else ("waiting (ahead)" if beat else "waiting"), "the 30 Nov review")
     # 6. The opposition floor again (claude/card-m7opp-2026-11-15.md, overtaken by rule 13)
-    for v in ("m7opp5", "m7opp9"):
+    # m7opp7 since 12 Dec 2026 (claude/card-m7opp7-2026-12-12.md)
+    for v in ("m7opp5", "m7opp7", "m7opp9"):
         r = vs.get(v) or {}
         legs = (r.get("legs") or 0)
         pool = r.get("pWorse") is not None and (r.get("vsLivePerDay") or 0) > 0 and r["pWorse"] <= 0.30 and legs >= 100
@@ -990,13 +991,17 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # pre-registered by #727, claude/card-floor130-2026-12-09.md) read by the
     # same whole gate; a pass sets CARD_ODDS with a CARD_RULE bump, Douglas's
     # (claude/card-floor130-row-2026-12-10.md).
+    # 12 Dec 2026: the model at 70%+ (`m7min70`, CARD_FAIR_MIN 0.70) the same
+    # way; a pass sets CARD_FAIR_MIN with a CARD_RULE bump, Douglas's
+    # (claude/card-m7min70-2026-12-12.md).
     named = {"m7pickfair": "The group chosen on the bookmakers' fair chance (`m7pickfair`)",
              "m7pickhalf": "The group chosen halfway between the model and the bookmakers (`m7pickhalf`)",
-             "m7floor130": "No Card leg under 1.30 (`m7floor130`)"}
+             "m7floor130": "No Card leg under 1.30 (`m7floor130`)",
+             "m7min70": "The model at 70%+ on every Card leg (`m7min70`)"}
     who = {"m7pickfair": "Douglas (how the Card chooses; the model as the source of truth was his call)",
            "m7pickhalf": "Douglas (how the Card chooses; the model as the source of truth was his call)"}
     for v, line in (("m7near5", 5), ("m7near10", 10), ("m7pickfair", None), ("m7pickhalf", None),
-                    ("m7floor130", None)):
+                    ("m7floor130", None), ("m7min70", None)):
         r = vs.get(v)
         if not r:
             continue
