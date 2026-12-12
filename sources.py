@@ -1672,8 +1672,12 @@ def af_rows(code, season):
 # football-data name must map to one openfootball name, and a result after the
 # file's last fixture (the split rounds) is added only under that map.
 # PRIOR_FILL False logs what it would do ("PRIOR FILL" in the build log) and
-# changes nothing: switch it on once a CI build shows every league agreeing.
-PRIOR_FILL = False
+# changes nothing. Switched on 12 Dec 2026 (night) after the first CI read
+# (run 49025034696): every league it fills agreed on every scored pair (sco.1
+# 63/63, be.1 104/104, gr.1 62/62, tr.1 99/99, de.2, fr.2, es.2, it.2), the
+# totals land on the season's size (sco.1 228, gr.1 236); en.3 and en.4
+# refused themselves (a third of openfootball's scores disagree).
+PRIOR_FILL = True
 PRIOR_FILL_LOG = []
 PRIOR_FILL_CHECK_MIN = 20       # scored openfootball rows football-data must agree on
 PRIOR_FILL_CHECK_SHARE = 0.70   # of openfootball's scored rows, paired to football-data
@@ -1765,10 +1769,14 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
             return played, info
         h, a = name[f["home"]], name[f["away"]]
         d0 = date.fromisoformat(f["date"])
-        if any(r[1] == h and r[2] == a and (r[3], r[4]) == (f["hg"], f["ag"])
+        if any(r[1] == h and r[2] == a
                and abs((date.fromisoformat(r[0]) - d0).days) <= PRIOR_FILL_DUP_DAYS
                for r in played if r[0]):
-            continue                                   # a scored copy on another date
+            # A scored copy on another date, whatever its score: openfootball's
+            # copy stands and the game is counted once (it.2 2025-26 read 381
+            # of 380 on the first CI line, 12 Dec 2026).
+            info["skipped"] = info.get("skipped", 0) + 1
+            continue
         extra.append((f["date"], h, a, f["hg"], f["ag"]))
     out += extra
     info["appended"] = len(extra)

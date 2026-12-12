@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-prior-fill-on: finished seasons filled from football-data, switched on (tag pending)
+
+**What changed for a reader:** the clubs of the Scottish Premiership, the Belgian, Greek and Turkish top flights and the second divisions of Germany, France, Spain and Italy are now rated from all of 2025-26, not 2024-25 plus its autumn. `sources.PRIOR_FILL` True; an unpaired football-data result whose pair has a scored openfootball copy within 14 days is skipped whatever its score.
+**Evidence:** the first CI read (run 49025034696): every league filled agreed on every scored pair (sco.1 63/63, be.1 104/104, gr.1 62/62, tr.1 99/99, de.2 99/99, fr.2 116/116, es.2 131/131, it.2 308/308), totals at the season's size (sco.1 228, gr.1 236, tr.1 306); Serie B's 381 of 380 is what the tighter guard fixes; en.3 and en.4 refused (a third disagree) and stay as they were. `tests/test_prior_fill.py` 8 tests; full suite green; nametest clear; fast build exit 0. `claude/prior-season-fill-2026-12-12.md`.
+**Files:** `sources.py`, `tests/test_prior_fill.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any model constant, calibration, `CARD_RULE` 14. The Monday refit's fit season gains these games and gates itself.
+**Roll back:** `sources.PRIOR_FILL = False`, or `git revert` the commit.
+
 ## 2026-12-12-prior-fill: finished seasons openfootball stopped scoring, read from football-data (tag pending)
 
 **What changed:** nothing a reader sees yet. openfootball's 2025-26 files for sco.1, be.1, gr.1, at.1, de.2, fr.2 and es.2 stop scoring on 1-3 Nov 2025 (Scotland 63 of 198 fixtures scored), so those clubs are rated from 2024-25 plus the autumn, and the replays' fit season holds only those autumns. `sources.prior_fill` reads football-data.co.uk's results for such a season under openfootball's own spelling, all or nothing per league (pairs must agree on the score, every name must map one way, later rounds added only under that map). Behind `sources.PRIOR_FILL = False`: each build logs a "PRIOR FILL" line saying what it would fill or why it refused.
