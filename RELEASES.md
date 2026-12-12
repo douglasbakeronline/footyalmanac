@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-free-source-check: free-source check of 12 Dec (tag pending)
+
+**What changed:** nothing for a reader. A dated line in the data plan only.
+**Evidence:** openfootball `2026-27/de.3.json` and `pt.2.json` 404; ESPN `ger.3` and `uae.1` scoreboards 400. Same as 5 Dec.
+**Files:** `claude/data-expansion-plan.md`.
+**Not changed:** sources, matcher, `nametest.py`, the Daily List rules.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-fixture-audit: fixture audit of 12 Dec (tag pending)
 
 **What changed:** nothing for a reader. A dated audit note only.
