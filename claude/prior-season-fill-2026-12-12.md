@@ -97,8 +97,8 @@ The merge's deploy (run 49025034696) printed sixteen "PRIOR FILL" lines:
 
 The Süper Lig (tr.1, core) had stopped on 3 Nov 2025 too, missed by the
 first read because its PRIOR line was past the forty shown. Serie B's 381
-of 380 was one result football-data dates more than a day from
-openfootball's scored copy with another score, appended beside it: an
+of 380 is most likely one result football-data dates more than a day from
+openfootball's scored copy with another score, appended beside it (not read row by row from here): an
 unpaired result whose pair has a scored copy within 14 days is now skipped
 whatever its score (openfootball's copy stands, `skipped` in the info).
 `PRIOR_FILL` is True from this release.
