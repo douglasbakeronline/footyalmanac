@@ -7585,7 +7585,9 @@ function tbRecord(){
   if(live && R.card && R.card.settled) more.push(["The Card, every rule since 25 Oct", wl(R.card), ret(R.card)]);
   Object.entries(R.cardByRule || {}).forEach(([r, t]) => more.push([`Card rule ${r}${String(r) === String(C.rule) ? " (now)" : ""}${RULE_WHAT[r] ? `: ${RULE_WHAT[r]}` : ""}`, wl(t), ret(t)]));
   Object.keys(bw).forEach(n => more.push([n === "Day" ? "One window a day (from 29 Oct)" : `${n} window (to 28 Oct)`, wl(bw[n]), ret(bw[n])]));
-  [["Late groups, not in the record", R.cardLate], ["Wider-rule groups (off since 11 Nov)", R.cardWide], ["Model card on paper (31 Oct to 10 Nov)", R.cardModel], ["List 2x (from 16 Nov)", R.cardList], ["List long (from 17 Nov)", R.cardListLong], ["Daily 2x (from 17 Nov)", R.cardDaily]]
+  // 12 Dec 2026: groups the page showed and withdrew before their first start
+  // (cardWithdrawn, the publication log from 26 Nov): a bet placed when shown still stands
+  [["Late groups, not in the record", R.cardLate], ["Shown, then withdrawn before the first start (from 26 Nov), not in the record", R.cardWithdrawn],["Wider-rule groups (off since 11 Nov)", R.cardWide], ["Model card on paper (31 Oct to 10 Nov)", R.cardModel], ["List 2x (from 16 Nov)", R.cardList], ["List long (from 17 Nov)", R.cardListLong], ["Daily 2x (from 17 Nov)", R.cardDaily]]
     .forEach(([l, x]) => x && x.settled && more.push([l, wl(x), ret(x)]));
   if(c && c.n) more.push(["Prices that shortened after we published", `${c.shortened} of ${c.n}`, `${c.drifted} drifted`]);
   const moreTbl = `<details class="tb-more"><summary>More numbers</summary>
