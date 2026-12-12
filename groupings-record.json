@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-12T11:57:10Z",
+ "graded": "2026-12-12T13:00:05Z",
  "overall": {
   "groups": 180,
   "settled": 179,
@@ -757,7 +757,7 @@
    "ncaab|arizona wildcats|tennessee tech golden eagles|2026-12-12": 0,
    "ncaab|georgia state panthers|texas southern tigers|2026-12-12": 0,
    "ncaab|oral roberts golden eagles|louisiana ragin' cajuns|2026-12-12": -1,
-   "ncaab|tulsa golden hurricane|florida a&m rattlers|2026-12-12": -1,
+   "ncaab|tulsa golden hurricane|florida a&m rattlers|2026-12-12": 0,
    "ncaab|california golden bears|uc riverside highlanders|2026-12-12": 0,
    "ncaab|oregon ducks|indiana state sycamores|2026-12-12": 0,
    "ncaab|davidson wildcats|south carolina upstate spartans|2026-12-12": 0,
@@ -781,7 +781,7 @@
    "ncaab|duquesne dukes|canisius golden griffins|2026-12-13": 0,
    "ncaab|loyola chicago ramblers|iu indianapolis jaguars|2026-12-13": -1,
    "ncaab|san josé state spartans|southern utah thunderbirds|2026-12-13": 0,
-   "ncaab|utah state aggies|winthrop eagles|2026-12-13": -1,
+   "ncaab|utah state aggies|winthrop eagles|2026-12-13": 0,
    "ncaab|nevada wolf pack|sam houston bearkats|2026-12-13": 0,
    "ncaab|virginia cavaliers|western carolina catamounts|2026-12-13": -1,
    "ncaab|florida gulf coast eagles|alcorn state braves|2026-12-13": -1,
@@ -1303,6 +1303,15 @@
    "drifted": 6,
    "mean": -0.0016
   }
+ },
+ "cardWithdrawn": {
+  "groups": 12,
+  "settled": 10,
+  "won": 3,
+  "expected": 4.0334,
+  "unitsStaked": 20.0,
+  "unitsReturned": 14.18,
+  "from": "2026-11-26"
  },
  "cardModel": {
   "groups": 14,

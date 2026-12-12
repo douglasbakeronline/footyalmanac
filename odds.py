@@ -105,16 +105,26 @@ ALIASES = {
 # ---------------------------------------------------------------------------
 
 def _get(url, tries=3, log=None):
-    """The file as text, or None. Backs off politely on a rate limit."""
+    """The file as text, or None. Backs off politely on a rate limit. A 4xx
+    other than 429 is an answer (a file that does not exist): not retried. No
+    pause after the last try, and a failure is always named in `log`."""
+    last = None
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "football-almanac/1.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8-sig", errors="replace")
         except Exception as e:
+            last = e
             if log is not None:
                 log.append(f"{url}: {e}")
-            time.sleep(2 + 4 * i)
+            code = getattr(e, "code", None)
+            if isinstance(code, int) and 400 <= code < 500 and code != 429:
+                break
+            if i + 1 < tries:
+                time.sleep(2 + 4 * i)
+    if log is not None:
+        log.append(f"football-data.co.uk unreachable after retries: {url} ({last})")
     return None
 
 
@@ -259,8 +269,44 @@ def market_block(r, model_p=None):
     return blk
 
 
-def fetch_live(log=None):
-    return parse(_get(LIVE_URL, log=log))
+LIVE_KEEP = os.path.join(S.AF_CACHE_DIR, "odds-live-fixtures.csv")
+LIVE_KEEP_MAX_H = 36          # a last good copy older than this is not used
+
+
+def fetch_live(log=None, keep=None, now=None):
+    """football-data.co.uk's upcoming prices. A good copy is kept in .afcache;
+    when the fetch fails the copy is used (up to LIVE_KEEP_MAX_H old) with a
+    warning, so one outage no longer drops every price, and with them the
+    Edge flags, from the build silently (Rule 9). Empty only when there is no
+    copy or it is too old, and that is said in the log."""
+    keep = keep or LIVE_KEEP
+    text = _get(LIVE_URL, log=log)
+    if text:
+        try:
+            os.makedirs(os.path.dirname(keep), exist_ok=True)
+            tmp = f"{keep}.{os.getpid()}.tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                fh.write(text)
+            os.replace(tmp, keep)
+        except OSError:
+            pass                      # a failed cache write never fails the build
+        return parse(text)
+    try:
+        age_h = ((now or time.time()) - os.path.getmtime(keep)) / 3600
+        with open(keep, encoding="utf-8") as fh:
+            old = fh.read()
+    except OSError:
+        old, age_h = None, None
+    if old and age_h <= LIVE_KEEP_MAX_H:
+        if log is not None:
+            log.append(f"WARNING: football-data.co.uk prices unreachable: using the last good copy "
+                       f"({age_h:.1f} hours old)")
+        return parse(old)
+    if log is not None:
+        log.append("WARNING: football-data.co.uk prices unreachable and "
+                   + ("no earlier copy" if old is None else f"the last copy is {age_h:.0f} hours old")
+                   + ": no bookmaker prices from this source this build")
+    return []
 
 
 # ---------------------------------------------------------------------------
