@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-unpriced-pool-read: unpriced Odds-tab legs, nothing to ship (tag pending)
+
+**What changed:** a dated note only, `claude/unpriced-legs-pool-read-2026-12-12.md`.
+**Evidence:** 12 Dec pool 33 of 286 legs unpriced (4 football at 60%+, all lower leagues); 13 Dec 71 of 265 (6 football, 22 college basketball). Their names all match through `af_same`; no feed key in the sandbox to read a real miss.
+**Files:** `claude/unpriced-legs-pool-read-2026-12-12.md`, `RELEASES.md`.
+**Not changed:** any price source, matcher, model or Card rule.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-12-tennis-legs-8: tennis group legs, eighth read, nothing to ship (tag pending)
 
 **What changed:** a dated note only, `claude/tennis-legs-gap-2026-12-12.md`.
