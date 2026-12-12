@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-12-tennis-legs-8: tennis group legs, eighth read, nothing to ship (tag pending)
+
+**What changed:** a dated note only, `claude/tennis-legs-gap-2026-12-12.md`.
+**Evidence:** `cardLegsBySport.tennis` 43 legs, 23 landed v 30.73 (z -2.64); at the 75% floor 17 legs, 11 v 13.51 (z -1.51), unchanged since 5 Dec (off-season, no new legs). Ledger tennis picks at 75%+ since 29 Oct 95 of 111 v 92.3 quoted. No tennis price history before 30 Oct, so Rule 3 gates cannot run; cuts on 71 legs would be fitting on the record (Rule 1).
+**Files:** `claude/tennis-legs-gap-2026-12-12.md`, `RELEASES.md`.
+**Not changed:** any model, `CARD_SPORT_MIN`, `CARD_SPORTS_OFF`, any Card rule.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-12-reserve-gap-fourth-read: other-sports reserve gap, fourth read (tag pending)
 
 **For a reader:** nothing on the page changes.
