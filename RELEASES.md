@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-en3-year-slip: League One's 2025-26 results dated in the right year (tag pending)
+
+**What changed for a reader:** League One clubs are rated from their 2025-26 results in the order they were played. openfootball's file dated rounds 24-46 (276 fixtures, 85 results) in January to May 2025, a year early; `sources.season_date` moves a January-to-May date of a two-year season's first year into its second, and the build log names the season it repaired.
+**Evidence:** the real `2025-26/en.3.json`: 356 results now 1 Aug 2025 to 7 Feb 2026 (were 1 Jan 2025 to 29 Dec 2025); no other 2024-25 to 2026-27 file of the nineteen core and English leagues has a date outside its season. `tests/test_season_year_typo.py` (5 tests); full suite green; nametest clear; fast build run. `claude/en3-year-slip-2026-12-13.md`.
+**Files:** `sources.py`, `tests/test_season_year_typo.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any model constant, calibration, the fill's rules, `CARD_RULE` 14.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-13-prior-fill-austria: Austria's 2025-26 prior read from football-data, on trial (tag pending)
 
 **What changed for a reader:** nothing yet. The build log gains a "PRIOR FILL at.1 2025-26" line saying what football-data's `new/AUT.csv` would add to the Austrian Bundesliga's prior (openfootball scored 71 of 132 regular-season games, last 2 Nov 2025, and lists none of the split rounds).

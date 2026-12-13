@@ -1884,15 +1884,47 @@ def fetch_season(code, season, cache_dir=None):
         played = [(r["date"], r["home"], r["away"], r["hg"], r["ag"])
                   for r in rows if r["hg"] is not None] if ok else []
         return (played, True) if played else ([], False)
-    out, listed = [], []
+    out, listed, redated = [], [], 0
     for m in doc.get("matches", []):
         ft = _full_time(m)
-        row = (m.get("date", ""), clean_name(m["team1"]), clean_name(m["team2"]),
+        d = season_date(m.get("date", ""), season)
+        redated += d != m.get("date", "")
+        row = (d, clean_name(m["team1"]), clean_name(m["team2"]),
                ft[0] if ft else None, ft[1] if ft else None)
         listed.append(row)
         if ft is not None:
             out.append(row)
+    if redated:
+        with _PRIOR_FILL_LOCK:
+            line = (f"{code} {season}: {redated} fixture(s) dated a year before the season "
+                    f"re-dated into it (openfootball's year slip)")
+            if line not in PRIOR_FILL_LOG:
+                PRIOR_FILL_LOG.append(line)
     return _prior_fill_fetch(code, season, listed, out, cache_dir), True
+
+
+def season_date(d, season):
+    """A fixture date for a two-year season ("2025-26"), with openfootball's
+    year slip repaired: a date in January to May of the start year is a year
+    early and moves to the end year (13 Dec 2026: the 2025-26 League One file
+    dates rounds 24-46, 276 of its 552 fixtures and 85 results, Jan to May
+    2025, so those results sat before the season they belong to, the
+    finished-season fill could not pair them and the prior read the season
+    as 356 of ~552). Anything else, a calendar-year season or a date that is
+    not a valid day, is returned as written."""
+    if not d or not season or "-" not in season or len(d) < 10:
+        return d
+    try:
+        y = int(season.split("-")[0])
+        dd = date.fromisoformat(d[:10])
+    except ValueError:
+        return d
+    if dd.year != y or dd.month > 5:
+        return d
+    try:
+        return dd.replace(year=y + 1).isoformat() + d[10:]
+    except ValueError:
+        return d
 
 
 def _full_time(m):
