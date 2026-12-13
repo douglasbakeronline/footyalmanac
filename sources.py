@@ -1717,7 +1717,12 @@ PRIOR_FILL_TRIAL = set()
 # fell under half while rounds 15-23 are nearly all wrong; the pairs after
 # the last disagreement agree by construction and are named as `tail`
 # (claude/prior-fill-break-window-2026-12-13.md).
-PRIOR_FILL_BREAK = False
+# On since 13 Dec 2026 (afternoon): run 49111953283 named en.3's break
+# 2025-11-06 (163 pairs before clean, 86 of 97 to 2025-12-29 wrong, 82 after
+# agree) and en.4's 2025-11-08 (168 clean, 96 of 106 wrong), the round 15
+# format change ESPN confirms (claude/prior-fill-break-on-2026-12-13.md).
+# False rolls it back.
+PRIOR_FILL_BREAK = True
 PRIOR_FILL_BREAK_SHARE = 0.5
 
 

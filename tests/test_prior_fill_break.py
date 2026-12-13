@@ -117,8 +117,8 @@ class BreakRead(unittest.TestCase):
         self.assertIn("football-data from the break 2025-11-06", line)
         self.assertIn("(14 in all)", line)
 
-    def test_off_by_default(self):
-        self.assertFalse(S.PRIOR_FILL_BREAK)
+    def test_on_since_13_dec(self):
+        self.assertTrue(S.PRIOR_FILL_BREAK)
 
 
 if __name__ == "__main__":
