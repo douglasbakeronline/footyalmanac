@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-unrated-why: the build log says why each unrated side is unrated (tag pending)
+
+**For a reader:** nothing on the page changes. The build log's "unrated sides:" line now has an "unrated why:" line under it, naming for each unrated club outside the API-Football wider leagues whether no division was found for it or which name its prior season was asked under. NEC Nijmegen, FC Lugano and Universitatea Craiova were dropped as unrated on 13 Dec though their leagues are on file; the next CI build says which lookup missed, so the spelling can be fixed (rule 6).
+
+**Evidence:** run 49131745058's "unrated sides:" line; the matcher finds NEC and Lugano offline, so the miss is in `domestic_of` / `team_block`, which needs CI's feeds. `claude/unrated-why-2026-12-13.md`.
+
+**Files:** `build.py` (`unrated_why`, `unrated_why_line`, `UNRATED_WHY_KEEP`), `tests/test_unrated_line.py`, the note, CLAUDE.md.
+
+**Not changed:** the model, any rating, the Card, the list, any record.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-13-prior-fill-break-on: League One and League Two rated from their right 2025-26 results (tag pending)
 
 **For a reader:** League One and League Two clubs were rated from 2024-25 weighted with openfootball's 2025-26 rows, wrong from round 15 on. They are now rated from openfootball's rows to round 14 and football-data's results after, about 552 games each. Their ratings, and any Card leg or list pick in those leagues, move with it.

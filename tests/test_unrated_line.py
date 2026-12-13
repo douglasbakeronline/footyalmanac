@@ -17,5 +17,26 @@ class UnratedLine(unittest.TestCase):
         self.assertTrue(line.endswith("; and 2 more competition(s)"))
 
 
+class UnratedWhy(unittest.TestCase):
+    """13 Dec 2026: the reason beside each unrated side outside the
+    API-Football wider leagues."""
+    def test_reasons(self):
+        self.assertEqual(B.unrated_why(None, "NEC Nijmegen", None, "NEC Nijmegen"), "no division")
+        self.assertEqual(B.unrated_why("nl.1", "NEC", "NEC Nijmegen", "NEC Nijmegen"), "nl.1: no prior as NEC, 0 played")
+        self.assertEqual(B.unrated_why("ch.1", "FC Lugano", None, "FC Lugano"), "ch.1: no prior as its own name, not in its table")
+
+    def test_line_skips_wider_leagues_and_repeats(self):
+        named = [("af.298", "Ayutthaya", "no division"), ("nl.cup", "NEC Nijmegen", "no division"),
+                 ("nl.cup", "NEC Nijmegen", "no division"), ("eu.ec", "FC Lugano", "ch.1: no prior as its own name, 0 played"),
+                 ("en.w.cup", "Burnley", None)]
+        self.assertEqual(B.unrated_why_line(named),
+                         "  unrated why: NEC Nijmegen [nl.cup] (no division); FC Lugano [eu.ec] (ch.1: no prior as its own name, 0 played)")
+        self.assertIsNone(B.unrated_why_line([("af.1", "X", "no division"), ("it.cup", "Y")]))
+
+    def test_old_pairs_still_read(self):
+        line = B.unrated_line([("it.cup", "Inter U23", "no division"), ("af.9", "Club X")])
+        self.assertEqual(line, "  unrated sides: af.9 1: Club X; it.cup 1: Inter U23")
+
+
 if __name__ == "__main__":
     unittest.main()
