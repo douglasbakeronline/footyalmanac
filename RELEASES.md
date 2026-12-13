@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-prior-fill-break: League One and League Two's wrong 2025-26 rounds named, on trial (tag pending)
+
+**What changed for a reader:** nothing yet. openfootball's 2025-26 League One and League Two files carry wrong scores from round 15 (6-8 Nov 2025) on, so those clubs are rated partly from results that never happened. A refused prior fill now names the date its disagreements start from when every pair before it agrees and half or more after it differ, and says it would take football-data's results from there.
+**Evidence:** run 49085042985: en.3 86 of 342 and en.4 96 of 274 pairs disagree, every named example on 6-8 Nov 2025. ESPN (gameId 745322) and Betfred have Reading 1-0 Stevenage on 6 Nov 2025, as football-data does (openfootball 2-0); a SportyTrader title has Blackpool 3-1 Cardiff (football-data 3-1, openfootball 0-2). Both files change format at round 15. `tests/test_prior_fill_break.py` (8 tests); full suite 2,216 green; nametest clear; fast build exit 0. `claude/prior-fill-break-2026-12-13.md`.
+**Files:** `sources.py` (`_prior_break`, `PRIOR_FILL_BREAK` False, `PRIOR_FILL_BREAK_SHARE`, `prior_fill(break_on=)`, `prior_fill_line`), `tests/test_prior_fill_break.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any rating (the break is off), the fill's 2% bar, any model constant, calibration, `CARD_RULE` 14.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-draw-shape-all-leagues: draw lift and RHO on every league, rejected (tag pending)
 
 **What changed:** a dated note and the eval script only, `claude/draw-shape-all-leagues-2026-12-12.md`, `tools/draw_lift_all_eval.py`.
