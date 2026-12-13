@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-price-band-reread: Card 1.30-1.60 legs, third re-read (tag pending)
+
+**What changed:** a dated note only. No code, rule or page change.
+
+**Evidence:** ledger from 29 Oct, Card-rule legs: 1.30-1.60 121 legs, 82 landed v 85.9 model (z -0.79, -2.1% flat); 1.15-1.30 39 v 39.8; 1.60-1.90 40 v 48.2 (z -1.97, already tested as `m7cap160`, rejected). Under the 150-leg z -2 trigger.
+
+**Files:** `claude/card-price-band-reread-2026-12-13.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_ODDS`, `CARD_RULE` 14, any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-13-oaf-one-name-slot: an Odds API football miss reads "oneName" only at the leg's own slot (tag pending)
 
 **For a reader:** nothing on the page changes. In the build log's "Odds API football noGame:" line, a leg is now marked "oneName" (a spelling lead) only when the event sharing one of its names starts where the leg's game would: within 6 hours, or within 3 days for an untimed leg. Otherwise it reads "notListed", with the event still named.
