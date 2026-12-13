@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-calibration-65-70-note: football 65-70% band read, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note records why the 65-70% band landing over its quote is not a calibration fault.
+**Evidence:** strict 65-70% n 710, +2.8 (z +1.6); the planner's z +2.6 is pick-or-draw and the whole 60-80% span. Walk-forward: fit 2025-26 +3.7 [-0.6,+8.0], check 2026-27 +7.9 [+0.9,+14.0]; 60-65% on quote; core leagues carry it (65-70% +9.9, z +2.7), wider AF leagues +1.5. Fails Rule 3's two-season agreement. `claude/calibration-65-70-band-2026-12-13.md`.
+**Files:** the note, `RELEASES.md`.
+**Not changed:** `calibration.json`, `tune.py`, any model constant.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-13-prior-fill-austria-on: Austria's 2025-26 prior filled; refused fills name their disagreements (tag pending)
 
 **What changed for a reader:** Austrian Bundesliga clubs are rated with their whole 2025-26 season (November to May, the split rounds included) rather than 2024-25 plus an autumn. A refused prior fill in the build log now names up to four disagreeing pairs with both scores and counts reversed scores, so League One's and League Two's refusals can be diagnosed.
