@@ -1700,6 +1700,20 @@ PRIOR_FILL_FDX = {"at.1": ("AUT", "Austria", "Bundesliga")}
 # agreeing, 58 unscored and 63 split-round results to add, 192 in all, the
 # season's full count (claude/prior-fill-austria-on-2026-12-13.md).
 PRIOR_FILL_TRIAL = set()
+# The break read (13 Dec 2026). openfootball's 2025-26 League One and League
+# Two files agree with football-data on their early rounds and on few pairs
+# from round 15 (6-8 Nov 2025) on, where the files change hands (the score
+# column moves two places): ESPN has Reading 1-0 Stevenage on 6 Nov 2025, as
+# football-data does; openfootball 2-0. A refusal whose disagreements all
+# start on one date, with at least check_min clean pairs before it (no more
+# than PRIOR_FILL_DISAGREE differing, so none on a short run) and at least
+# PRIOR_FILL_BREAK_SHARE of the check_min+ pairs from it differing, names
+# that break; with PRIOR_FILL_BREAK on, openfootball's scored rows before it
+# stand and football-data's results are taken from it on, under the same
+# name map. Off until the first CI line is read: the line says "would take
+# football-data from it" (claude/prior-fill-break-2026-12-13.md).
+PRIOR_FILL_BREAK = False
+PRIOR_FILL_BREAK_SHARE = 0.5
 
 
 def fd_result_rows(text, code, season=None, league=None):
@@ -1729,7 +1743,7 @@ def fd_result_rows(text, code, season=None, league=None):
     return out
 
 
-def prior_fill(code, of_rows, fd_rows, today, check_min=None):
+def prior_fill(code, of_rows, fd_rows, today, check_min=None, break_on=None):
     """(played rows, info). of_rows: openfootball's fixtures of a finished
     season as (date, home, away, hg, ag), hg None when unscored. fd_rows:
     fd_result_rows. info is None when openfootball has no unscored fixture
@@ -1738,6 +1752,7 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
     openfootball's scored rows untouched."""
     import odds
     check_min = PRIOR_FILL_CHECK_MIN if check_min is None else check_min
+    break_on = PRIOR_FILL_BREAK if break_on is None else break_on
     played = [r for r in of_rows if r[3] is not None]
     gap = [r for r in of_rows if r[3] is None and r[0] and r[0] < today]
     if not gap and len(fd_rows) <= len(played):
@@ -1781,14 +1796,32 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
         info["refused"] = (f"too few scored rows to check ({info['checked']} paired "
                            f"of {len(played)})")
         return played, info
+    cut = None
     if disagree > PRIOR_FILL_DISAGREE * info["checked"]:
         info["refused"] = f"{disagree} of {info['checked']} scores disagree"
-        return played, info
-    out = list(played)
+        brk = _prior_break(of_rows, pairs, check_min)
+        if not brk:
+            return played, info
+        info["break"] = brk
+        if not break_on:
+            return played, info
+        cut = brk["from"]
+        brk["used"] = True
+        info["refused"] = None
+    # From a break on, openfootball's scored rows give way to football-data's.
+    keep = [r for r in played if cut is None or (r[0] and r[0] < cut)]
+    redo = (lambda r: r[3] is None) if cut is None else (
+        lambda r: r[3] is None or not r[0] or r[0] >= cut)
+    out = list(keep)
     for i, f in pairs.items():
-        if of_rows[i][3] is None:
+        if redo(of_rows[i]):
             out.append((f["date"], of_rows[i][1], of_rows[i][2], f["hg"], f["ag"]))
             info["filled"] += 1
+    if cut is not None:
+        info["break"]["replaced"] = len(played) - len(keep)
+        played_for_dups = keep
+    else:
+        played_for_dups = played
     paired = {id(f) for f in pairs.values()}
     extra = []
     for f in fd_rows:
@@ -1802,7 +1835,7 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
         d0 = date.fromisoformat(f["date"])
         if any(r[1] == h and r[2] == a
                and abs((date.fromisoformat(r[0]) - d0).days) <= PRIOR_FILL_DUP_DAYS
-               for r in played if r[0]):
+               for r in played_for_dups if r[0]):
             # A scored copy on another date, whatever its score: openfootball's
             # copy stands and the game is counted once (it.2 2025-26 read 381
             # of 380 on the first CI line, 12 Dec 2026).
@@ -1815,18 +1848,49 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
     return out, info
 
 
+def _prior_break(of_rows, pairs, check_min):
+    """The date the disagreements start from, when the scored pairs before it
+    are clean (check_min+ of them) and PRIOR_FILL_BREAK_SHARE+ of the check_min+
+    from it disagree; else None. A break is read on dated rows only."""
+    scored = sorted((of_rows[i][0], (of_rows[i][3], of_rows[i][4]) != (f["hg"], f["ag"]))
+                    for i, f in pairs.items() if of_rows[i][3] is not None and of_rows[i][0])
+    first = next((d for d, bad in scored if bad), None)
+    if first is None:
+        return None
+    before = [bad for d, bad in scored if d < first]
+    after = [bad for d, bad in scored if d >= first]
+    if len(before) < check_min or sum(before) > PRIOR_FILL_DISAGREE * len(before):
+        return None
+    if len(after) < check_min or sum(after) < PRIOR_FILL_BREAK_SHARE * len(after):
+        return None
+    return {"from": first, "before": len(before), "after": len(after),
+            "afterDisagree": sum(after)}
+
+
 def prior_fill_line(code, season, info):
     """The build log's one line for a prior_fill read."""
     head = (f"{code} {season}: openfootball scored {info['scored']} of {info['listed']} "
             f"fixtures (last {info['last']}); football-data {info['fd']} results, "
             f"{info['agree']} of {info['checked']} scored pairs agree")
+    b = info.get("break")
     if info.get("refused"):
         line = f"{head}; refused: {info['refused']}"
         if info.get("differ"):
             line += (f" ({info.get('swapped', 0)} of them the score reversed; e.g. "
                      + "; ".join(info["differ"]) + ")")
+        if b:
+            line += (f"; break {b['from']}: {b['before']} scored pairs before it clean, "
+                     f"{b['afterDisagree']} of {b['after']} from it disagree; "
+                     f"would take football-data from it")
         return line
     verb = "filled" if (PRIOR_FILL and code not in PRIOR_FILL_TRIAL) else "would fill"
+    if b and b.get("used"):
+        kept = info["scored"] - b.get("replaced", 0)
+        return (f"{head}; {verb} football-data from the break {b['from']} "
+                f"({b['before']} pairs before it clean, {b['afterDisagree']} of {b['after']} "
+                f"from it disagreed): kept {kept} openfootball, {info['filled']} paired "
+                f"+ {info['appended']} after the file's fixtures "
+                f"({kept + info['filled'] + info['appended']} in all)")
     return (f"{head}; {verb} {info['filled']} unscored + {info['appended']} after the file's "
             f"fixtures ({info['scored'] + info['filled'] + info['appended']} in all)")
 
