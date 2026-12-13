@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-13T19:59:28Z",
+ "graded": "2026-12-13T20:54:37Z",
  "overall": {
   "groups": 179,
   "settled": 178,
@@ -7,8 +7,8 @@
   "z": -2.53,
   "lost": 128,
   "pending": 1,
-  "legs": 639,
-  "legsWon": 457,
+  "legs": 640,
+  "legsWon": 458,
   "returned": 131.35,
   "staked": 178,
   "returnedBest": 135.85,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 195,
-   "won": 165,
-   "rate": 0.8462,
+   "n": 196,
+   "won": 166,
+   "rate": 0.8469,
    "quoted": 0.8727,
-   "returned": 183.64,
-   "ret": -0.0583
+   "returned": 184.66,
+   "ret": -0.0579
   },
   "notAtBook": {
-   "n": 403,
-   "won": 377,
-   "rate": 0.9355,
-   "quoted": 0.9185
+   "n": 404,
+   "won": 378,
+   "rate": 0.9356,
+   "quoted": 0.9184
   },
   "unchecked": {
    "n": 57,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 99,
-     "won": 88,
-     "rate": 0.8889,
-     "quoted": 0.9144,
-     "returned": 93.32,
-     "ret": -0.0574
+     "n": 100,
+     "won": 89,
+     "rate": 0.89,
+     "quoted": 0.9138,
+     "returned": 94.34,
+     "ret": -0.0566
     },
     "notAtBook": {
      "n": 382,
@@ -329,10 +329,10 @@
      "won": 0
     },
     "notAtBook": {
-     "n": 7,
-     "won": 6,
-     "rate": 0.8571,
-     "quoted": 0.9155
+     "n": 8,
+     "won": 7,
+     "rate": 0.875,
+     "quoted": 0.9119
     },
     "unchecked": {
      "n": 1,
@@ -1376,8 +1376,8 @@
   "z": -1.66,
   "lost": 20,
   "pending": 0,
-  "legs": 92,
-  "legsWon": 67,
+  "legs": 93,
+  "legsWon": 68,
   "returned": 17.29,
   "staked": 27,
   "returnedBest": 17.83,
@@ -1748,9 +1748,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Sileks",
@@ -1826,8 +1826,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8865,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "54-19",
        "opp": 6.59,
        "rule12Fault": null,
        "r12": false
