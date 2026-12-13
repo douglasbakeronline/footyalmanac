@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-13T16:55:53Z",
+ "graded": "2026-12-13T19:59:28Z",
  "overall": {
   "groups": 179,
   "settled": 178,
@@ -7,8 +7,8 @@
   "z": -2.53,
   "lost": 128,
   "pending": 1,
-  "legs": 638,
-  "legsWon": 456,
+  "legs": 639,
+  "legsWon": 457,
   "returned": 131.35,
   "staked": 178,
   "returnedBest": 135.85,
@@ -22,7 +22,7 @@
    "n": 254,
    "shortened": 94,
    "drifted": 102,
-   "mean": -0.002
+   "mean": -0.0021
   }
  },
  "cardLegsBySport": {
@@ -96,7 +96,7 @@
    "n": 32,
    "shortened": 8,
    "drifted": 15,
-   "mean": -0.0095
+   "mean": -0.0102
   }
  },
  "cardLiveRule": 14,
@@ -219,34 +219,34 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 192,
-   "won": 162,
-   "rate": 0.8438,
-   "quoted": 0.8725,
-   "returned": 180.4,
-   "ret": -0.0604
+   "n": 195,
+   "won": 165,
+   "rate": 0.8462,
+   "quoted": 0.8727,
+   "returned": 183.64,
+   "ret": -0.0583
   },
   "notAtBook": {
-   "n": 402,
-   "won": 376,
-   "rate": 0.9353,
-   "quoted": 0.9186
+   "n": 403,
+   "won": 377,
+   "rate": 0.9355,
+   "quoted": 0.9185
   },
   "unchecked": {
-   "n": 56,
-   "won": 47,
-   "rate": 0.8393,
-   "quoted": 0.8391
+   "n": 57,
+   "won": 48,
+   "rate": 0.8421,
+   "quoted": 0.8402
   },
   "bySport": {
    "football": {
     "atBook": {
-     "n": 62,
-     "won": 51,
-     "rate": 0.8226,
-     "quoted": 0.8265,
-     "returned": 60.24,
-     "ret": -0.0284
+     "n": 63,
+     "won": 52,
+     "rate": 0.8254,
+     "quoted": 0.8257,
+     "returned": 61.46,
+     "ret": -0.0244
     },
     "notAtBook": {
      "n": 13,
@@ -255,10 +255,10 @@
      "quoted": 0.8522
     },
     "unchecked": {
-     "n": 33,
-     "won": 26,
-     "rate": 0.7879,
-     "quoted": 0.8078
+     "n": 34,
+     "won": 27,
+     "rate": 0.7941,
+     "quoted": 0.8106
     }
    },
    "nba": {
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 97,
-     "won": 86,
-     "rate": 0.8866,
-     "quoted": 0.9137,
-     "returned": 91.3,
-     "ret": -0.0588
+     "n": 99,
+     "won": 88,
+     "rate": 0.8889,
+     "quoted": 0.9144,
+     "returned": 93.32,
+     "ret": -0.0574
     },
     "notAtBook": {
-     "n": 381,
-     "won": 356,
-     "rate": 0.9344,
-     "quoted": 0.9212
+     "n": 382,
+     "won": 357,
+     "rate": 0.9346,
+     "quoted": 0.921
     },
     "unchecked": {
      "n": 13,
@@ -774,11 +774,11 @@
    "ncaab|iowa hawkeyes|western illinois leathernecks|2026-12-13": 0,
    "ncaab|iowa state cyclones|north carolina central eagles|2026-12-13": 0,
    "football|al kuwait|al fahaheel|2026-12-14": 0,
-   "nba|san antonio spurs|la clippers|2026-12-14": 1.4,
+   "nba|san antonio spurs|la clippers|2026-12-14": 1.33,
    "nba|detroit pistons|brooklyn nets|2026-12-15": -1,
    "nba|boston celtics|washington wizards|2026-12-15": -1,
    "nba|los angeles lakers|new orleans pelicans|2026-12-15": -1,
-   "ncaab|ut martin skyhawks|northwestern state demons|2026-12-15": -1,
+   "ncaab|ut martin skyhawks|northwestern state demons|2026-12-15": 0,
    "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": -1,
    "ncaab|wyoming cowboys|winthrop eagles|2026-12-15": -1,
    "ncaab|stanford cardinal|northern colorado bears|2026-12-15": -1,
@@ -888,7 +888,7 @@
     "n": 115,
     "shortened": 35,
     "drifted": 46,
-    "mean": -0.0071
+    "mean": -0.0073
    }
   },
   "Card 3x": {
@@ -1205,7 +1205,7 @@
    "n": 130,
    "shortened": 43,
    "drifted": 53,
-   "mean": -0.0053
+   "mean": -0.0055
   }
  },
  "cardWide": {
@@ -1351,8 +1351,8 @@
   "z": -0.67,
   "lost": 5,
   "pending": 0,
-  "legs": 26,
-  "legsWon": 20,
+  "legs": 27,
+  "legsWon": 21,
   "returned": 6.88,
   "staked": 8,
   "returnedBest": 6.99,
@@ -1592,7 +1592,7 @@
     "n": 32,
     "shortened": 8,
     "drifted": 15,
-    "mean": -0.0095
+    "mean": -0.0102
    }
   }
  },
@@ -1619,7 +1619,7 @@
     "n": 84,
     "shortened": 25,
     "drifted": 35,
-    "mean": -0.0046
+    "mean": -0.0049
    }
   },
   "Daytime": {
@@ -1874,9 +1874,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Sileks",
@@ -1932,8 +1932,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.777,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-2",
        "opp": 10.18,
        "rule12Fault": null,
        "r12": false
@@ -2012,7 +2012,7 @@
        "when": "2026-12-13T20:00Z",
        "odds": 1.35,
        "best": 1.35,
-       "lastOdds": 1.31,
+       "lastOdds": 1.34,
        "lockOdds": 1.31,
        "lockBest": 1.31,
        "lockBook": null,

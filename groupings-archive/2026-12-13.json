@@ -1061,9 +1061,9 @@
      "tier": "list",
      "firstOdds": 1.13,
      "lastOdds": 1.14,
-     "lastBest": 1.17,
-     "lastAt": "2026-12-13T16:55:39Z",
-     "lastPricedAt": "2026-12-13T16:08:52Z"
+     "lastBest": 1.14,
+     "lastAt": "2026-12-13T19:58:31Z",
+     "lastPricedAt": "2026-12-13T19:57:47Z"
     }
    ],
    "tested": 0.451,
@@ -2394,10 +2394,10 @@
      "edge": -0.037,
      "basis": "model",
      "firstOdds": 1.27,
-     "lastOdds": 1.31,
-     "lastBest": 1.31,
-     "lastAt": "2026-12-13T16:55:39Z",
-     "lastPricedAt": "2026-12-13T16:55:50Z",
+     "lastOdds": 1.34,
+     "lastBest": 1.34,
+     "lastAt": "2026-12-13T19:58:31Z",
+     "lastPricedAt": "2026-12-13T19:59:25Z",
      "lockPrice": {
       "odds": 1.31,
       "best": 1.31,
