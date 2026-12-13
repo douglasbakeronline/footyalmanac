@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-prior-fill-break-window: the prior fill's break read to its last disagreement (tag pending)
+
+**For a reader:** nothing changes on the page yet. The 11:05 UTC build named League Two's 2025-26 break (8 Nov 2025, 96 of 106 wrong from it) but not League One's, though both files go wrong at round 15. League One's year-slipped rounds 24-31 agree with football-data, so its 86 wrong of about 184 from 6 Nov read under half. The break's share is now read from the break to its last disagreement, and the agreeing pairs after it are named as a tail.
+
+**Evidence:** run 49101739381's PRIOR FILL lines; openfootball's League One file scored 163 / 108 / 85 in rounds 1-14 / 15-23 / 24-31. `claude/prior-fill-break-window-2026-12-13.md`.
+
+**Files:** `sources.py` (`_prior_break`, `prior_fill_line`), `tests/test_prior_fill_break.py`, the note.
+
+**Not changed:** `PRIOR_FILL_BREAK` stays False; no rating moves; no Card rule (CARD_RULE 14).
+
+**Roll back:** `git revert` this commit.
+
 ## 2026-12-13-prior-fill-break: League One and League Two's wrong 2025-26 rounds named, on trial (tag pending)
 
 **What changed for a reader:** nothing yet. openfootball's 2025-26 League One and League Two files carry wrong scores from round 15 (6-8 Nov 2025) on, so those clubs are rated partly from results that never happened. A refused prior fill now names the date its disagreements start from when every pair before it agrees and half or more after it differ, and says it would take football-data's results from there.
