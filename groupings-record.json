@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-13T11:09:33Z",
+ "graded": "2026-12-13T12:58:49Z",
  "overall": {
   "groups": 178,
   "settled": 176,
@@ -22,7 +22,7 @@
    "n": 252,
    "shortened": 92,
    "drifted": 101,
-   "mean": -0.0019
+   "mean": -0.0022
   }
  },
  "cardLegsBySport": {
@@ -744,7 +744,7 @@
    "football|penang|johor darul takzim|2026-12-12": 0,
    "football|fc porto|cf estrela da amadora|2026-12-13": 1.14,
    "football|psv|telstar 1963|2026-12-13": 1.15,
-   "football|tre penne|libertas|2026-12-13": 1.36,
+   "football|tre penne|libertas|2026-12-13": 1.44,
    "football|azuaga|atlético pueblonuevo|2026-12-13": 1.18,
    "football|sileks|aresimi|2026-12-13": 1.36,
    "football|toledo|guadalajara ii|2026-12-13": 1.08,
@@ -1365,7 +1365,7 @@
    "n": 19,
    "shortened": 9,
    "drifted": 7,
-   "mean": 0.0078
+   "mean": 0.004
   }
  },
  "cardDaily": {
@@ -1390,7 +1390,7 @@
    "n": 62,
    "shortened": 24,
    "drifted": 26,
-   "mean": -0.0019
+   "mean": -0.003
   }
  },
  "cardListLong": {
@@ -1799,7 +1799,7 @@
        "when": "2026-12-13T14:00:00Z",
        "odds": 1.27,
        "best": 1.33,
-       "lastOdds": 1.34,
+       "lastOdds": 1.45,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1905,7 +1905,7 @@
        "when": "2026-12-13T14:00:00Z",
        "odds": 1.27,
        "best": 1.33,
-       "lastOdds": 1.34,
+       "lastOdds": 1.45,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,

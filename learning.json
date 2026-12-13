@@ -487,8 +487,8 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 897,
-     "pWorse": 0.876,
+     "n": 898,
+     "pWorse": 0.872,
      "pass": false
     },
     "applied": false,
@@ -497,11 +497,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1012,
+    "picks": 1013,
     "top": {
      "gain": 0.0001,
-     "n": 537,
-     "pWorse": 0.462,
+     "n": 538,
+     "pWorse": 0.467,
      "pass": false
     },
     "value": -0.0067
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-13T11:09:45Z",
+ "generated": "2026-12-13T12:58:58Z",
  "rule": 1,
  "tags": [
   {
@@ -1613,18 +1613,18 @@
    "z": 0.32
   },
   {
-   "landed": 0.6701,
-   "n": 776,
-   "quoted": 0.6822,
+   "landed": 0.6692,
+   "n": 777,
+   "quoted": 0.6824,
    "recent": {
-    "landed": 0.7174,
-    "n": 92,
-    "quoted": 0.6985,
-    "z": 0.41
+    "landed": 0.7097,
+    "n": 93,
+    "quoted": 0.7,
+    "z": 0.21
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -0.74
+   "z": -0.81
   },
   {
    "landed": 0.5726,
@@ -1655,18 +1655,18 @@
    "z": -0.84
   },
   {
-   "landed": 0.812,
-   "n": 117,
-   "quoted": 0.7916,
+   "landed": 0.8051,
+   "n": 118,
+   "quoted": 0.7921,
    "recent": {
-    "landed": 0.8667,
-    "n": 15,
-    "quoted": 0.804,
-    "z": 0.61
+    "landed": 0.8125,
+    "n": 16,
+    "quoted": 0.8064,
+    "z": 0.06
    },
    "state": "on quote",
    "tag": "tennis-wta: 75-85%",
-   "z": 0.54
+   "z": 0.35
   },
   {
    "landed": 0.9459,
