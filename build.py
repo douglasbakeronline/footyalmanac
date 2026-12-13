@@ -191,7 +191,7 @@ def unrated_line(named, keep=UNRATED_KEEP):
     against rule 6. A name here that is a known club is a spelling for
     sources.LIVE_NAMES; a cup's lower-league or reserve side is expected."""
     by = {}
-    for code, name in named:
+    for code, name, *_ in named:
         by.setdefault(code, []).append(name)
     parts = []
     for code, names in sorted(by.items(), key=lambda kv: (-len(kv[1]), kv[0])):
@@ -200,6 +200,44 @@ def unrated_line(named, keep=UNRATED_KEEP):
     shown = parts[:keep]
     more = f"; and {len(parts) - keep} more competition(s)" if len(parts) > keep else ""
     return "  unrated sides: " + "; ".join(shown) + more
+
+
+UNRATED_WHY_KEEP = 30  # sides named on the "unrated why:" line
+
+
+def unrated_why(src, prior_name, cur_name, team):
+    """13 Dec 2026: why a club side came out unrated, from what team_block
+    resolved. "no division" when no league on file fits the club under its
+    own name or a fuzzy match (domestic_of found nothing); otherwise the
+    division it was rated in and the name the prior season was asked for,
+    so a spelling miss shows which side of the match failed."""
+    if not src:
+        return "no division"
+    asked = prior_name if prior_name and prior_name != team else "its own name"
+    where = "not in its table" if not cur_name else "0 played"
+    return f"{src}: no prior as {asked}, {where}"
+
+
+def unrated_why_line(named, keep=UNRATED_WHY_KEEP):
+    """13 Dec 2026: the reason beside each unrated side outside the
+    API-Football wider leagues (one source each, found by exact name, so a
+    Thai or Luxembourg side with no table is expected). NEC Nijmegen (KNVB
+    Beker), FC Lugano and Universitatea Craiova (Conference League) were
+    named on the 13 Dec "unrated sides:" line with no way to tell a missing
+    division from a spelling (rule 6). None when there is nothing to say."""
+    seen, out = set(), []
+    for item in named:
+        if len(item) < 3 or not item[2] or str(item[0]).startswith("af"):
+            continue
+        code, name, why = item[0], item[1], item[2]
+        if (code, name) in seen:
+            continue
+        seen.add((code, name))
+        out.append(f"{name} [{code}] ({why})")
+    if not out:
+        return None
+    more = f"; and {len(out) - keep} more" if len(out) > keep else ""
+    return "  unrated why: " + "; ".join(out[:keep]) + more
 
 
 # Why a fixture is not on the Daily List, one short code, archived with it so
@@ -2071,6 +2109,7 @@ def main():
     rated_pool = {t for t, c in last_league.items() if c not in S.AF_EXTRA}
     leagues_of = team_leagues(history)
     _dom_cache = {}
+    _unrated_why = {}       # 13 Dec 2026: (fixture name, code) -> why it is unrated
 
     def domestic_of(team, comp=None):
         """The division a club plays in, under either source's spelling.
@@ -2158,6 +2197,8 @@ def main():
         # threw away its form.
         rating, carried, played, src, prior_name, cur_name = rating_for(team, code)
         prow = prior_tables.get(src, {}).get(prior_name) if src else None
+        if prow is None and played == 0:
+            _unrated_why[(team, code)] = unrated_why(src, prior_name, cur_name, team)
         crow = cur_tables.get(code, {}).get(cur_name) if cur_name else None
         fp = E.form_points(crow)
         adj = ADJUSTMENTS.get(team) or ADJUSTMENTS.get(prior_name) or {}
@@ -2602,7 +2643,7 @@ def main():
             unrated = hb["unrated"] or ab["unrated"]
             if unrated:
                 dropped_unrated += 1
-                unrated_named.extend((code, t["name"]) for t in (hb, ab) if t["unrated"])
+                unrated_named.extend((code, t["name"], _unrated_why.get((t["name"], code))) for t in (hb, ab) if t["unrated"])
                 continue
 
             u21_side = bool(meta.get("cup") and not meta.get("u21") and any(
@@ -2634,6 +2675,9 @@ def main():
         print(f"  {dropped_unrated} fixture(s) dropped: no rating on file for a side "
               f"(unrated is now a publish gate, not just a display flag)", file=sys.stderr)
         print(unrated_line(unrated_named), file=sys.stderr)
+        why_line = unrated_why_line(unrated_named)
+        if why_line:
+            print(why_line, file=sys.stderr)
     if stale_unplayed:
         print(stale_unplayed_line(stale_unplayed, start), file=sys.stderr)
 
