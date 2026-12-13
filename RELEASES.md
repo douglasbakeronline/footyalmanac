@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-prior-fill-break-on: League One and League Two rated from their right 2025-26 results (tag pending)
+
+**For a reader:** League One and League Two clubs were rated from 2024-25 weighted with openfootball's 2025-26 rows, wrong from round 15 on. They are now rated from openfootball's rows to round 14 and football-data's results after, about 552 games each. Their ratings, and any Card leg or list pick in those leagues, move with it.
+
+**Evidence:** run 49111953283: en.3 break 2025-11-06 (163 pairs before clean, 86 of 97 to 29 Dec wrong, 82 after agree), en.4 break 2025-11-08 (168 clean, 96 of 106 wrong); ESPN confirms football-data's scores. `claude/prior-fill-break-on-2026-12-13.md`.
+
+**Files:** `sources.py` (`PRIOR_FILL_BREAK` True), `tests/test_prior_fill_break.py`, the note, CLAUDE.md.
+
+**Not changed:** no model constant, no Card rule (CARD_RULE 14).
+
+**Roll back:** `PRIOR_FILL_BREAK = False`, or `git revert` this commit.
+
 ## 2026-12-13-prior-fill-break-window: the prior fill's break read to its last disagreement (tag pending)
 
 **For a reader:** nothing changes on the page yet. The 11:05 UTC build named League Two's 2025-26 break (8 Nov 2025, 96 of 106 wrong from it) but not League One's, though both files go wrong at round 15. League One's year-slipped rounds 24-31 agree with football-data, so its 86 wrong of about 184 from 6 Nov read under half. The break's share is now read from the break to its last disagreement, and the agreeing pairs after it are named as a tail.
