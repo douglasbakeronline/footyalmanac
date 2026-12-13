@@ -62,6 +62,26 @@ class PriorFill(unittest.TestCase):
         self.assertIn("disagree", info["refused"])
         self.assertEqual(len(rows), 4)                     # openfootball's played rows only
 
+    def test_refusal_names_the_disagreeing_pairs(self):
+        bad = [dict(r) for r in FD]
+        bad[0]["hg"] = 4                                  # 4-0 v openfootball 1-0
+        bad[1]["hg"], bad[1]["ag"] = 1, 2                 # 2-1 reversed
+        _, info = self.run_fill(fd_rows=bad)
+        self.assertEqual(info["swapped"], 1)
+        line = S.prior_fill_line("sco.1", "2025-26", info)
+        self.assertIn("refused: 2 of 4 scores disagree", line)
+        self.assertIn("1 of them the score reversed", line)
+        self.assertIn("2025-08-02 Celtic FC v St. Mirren FC 1-0, football-data 2025-08-02 4-0", line)
+
+    def test_refusal_keeps_at_most_four_named(self):
+        bad = [dict(r, hg=r["hg"] + 7) for r in FD]
+        _, info = self.run_fill(fd_rows=bad)
+        self.assertEqual(len(info["differ"]), S.PRIOR_FILL_DIFFER_KEEP)
+
+    def test_clean_fill_line_names_nothing(self):
+        _, info = self.run_fill()
+        self.assertNotIn("e.g.", S.prior_fill_line("sco.1", "2025-26", info))
+
     def test_refused_on_a_name_it_cannot_map(self):
         extra = FD + [fd("2026-05-20", "Kilmarnock", "Celtic", 1, 3)]
         rows, info = self.run_fill(fd_rows=extra)
@@ -154,6 +174,7 @@ class AustriaTrial(unittest.TestCase):
         return played, S._prior_fill_fetch("at.1", "2025-26", self.OF_AT, played, None)
 
     def test_on_trial_logs_would_fill_and_keeps_openfootball(self):
+        S.PRIOR_FILL_TRIAL.add("at.1")
         played, rows = self.fetch()
         self.assertEqual(rows, played)
         self.assertEqual(len(S.PRIOR_FILL_LOG), 1)
@@ -168,6 +189,11 @@ class AustriaTrial(unittest.TestCase):
         self.assertIn(("2026-05-10", "LASK", "Rapid Wien", 1, 2), rows)
         self.assertEqual(len(rows), 6)
         self.assertIn("filled 1 unscored", S.PRIOR_FILL_LOG[0])
+
+    def test_austria_off_trial_by_default(self):
+        self.assertNotIn("at.1", S.PRIOR_FILL_TRIAL)
+        _, rows = self.fetch()
+        self.assertEqual(len(rows), 6)
 
 
 if __name__ == "__main__":
