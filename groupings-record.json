@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-13T01:10:25Z",
+ "graded": "2026-12-13T02:52:26Z",
  "overall": {
   "groups": 180,
   "settled": 180,
@@ -227,10 +227,10 @@
    "ret": -0.0622
   },
   "notAtBook": {
-   "n": 393,
-   "won": 367,
-   "rate": 0.9338,
-   "quoted": 0.919
+   "n": 398,
+   "won": 372,
+   "rate": 0.9347,
+   "quoted": 0.9188
   },
   "unchecked": {
    "n": 56,
@@ -293,10 +293,10 @@
      "ret": -0.0588
     },
     "notAtBook": {
-     "n": 372,
-     "won": 347,
-     "rate": 0.9328,
-     "quoted": 0.9217
+     "n": 377,
+     "won": 352,
+     "rate": 0.9337,
+     "quoted": 0.9214
     },
     "unchecked": {
      "n": 13,
@@ -745,9 +745,9 @@
    "football|fc porto|cf estrela da amadora|2026-12-13": 1.14,
    "football|psv|telstar 1963|2026-12-13": 1.12,
    "football|tre penne|libertas|2026-12-13": 0,
-   "football|sileks|aresimi|2026-12-13": 0,
+   "football|sileks|aresimi|2026-12-13": 1.35,
    "football|toledo|guadalajara ii|2026-12-13": 1.08,
-   "football|haro deportivo|pradejón|2026-12-13": 0,
+   "football|haro deportivo|pradejón|2026-12-13": 1.22,
    "football|adana 01 fk|i̇skenderunspor|2026-12-13": 1.07,
    "football|công an nhân dân|hoang anh gia lai|2026-12-13": 1.2,
    "rugby|perpignan|zebre|2026-12-13": -1,
@@ -1309,11 +1309,11 @@
   }
  },
  "cardWithdrawn": {
-  "groups": 13,
-  "settled": 11,
+  "groups": 15,
+  "settled": 12,
   "won": 3,
-  "expected": 4.3431,
-  "unitsStaked": 22.0,
+  "expected": 4.6549,
+  "unitsStaked": 24.0,
   "unitsReturned": 14.18,
   "from": "2026-11-26"
  },
