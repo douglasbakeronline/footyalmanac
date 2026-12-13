@@ -1,49 +1,49 @@
 {
  "Al-Nahda v Smail|Al-Nahda": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": "avoid",
+  "at": "2026-12-13T01:06:53Z",
+  "call": "doubt",
   "flags": [
-   "rotation",
-   "form"
+   "rotation"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Al-Nahda finished third in their AFC Champions League Two group after a 3-2 win over Al-Faisaly on December 9, and the club's recent league and continental form is patchy; I found no reported injuries or suspensions for either side.",
-  "numbers": "Al-Nahda are second on 14 points from six matches, with 12 goals scored and a goal difference of +7. Smail are eighth on 6 points from seven matches with a goal difference of -6; I found no reliable last-six record for Smail.",
+  "news": "Al-Nahda's 3-2 win over Al Faisaly on December 9 in the AFC Champions League Two was their final group match, and the club finished third and was eliminated, so the rotation risk is from that recent cup tie rather than a reported injury or suspension.",
+  "numbers": "Al-Nahda are second in the Professional League on 14 points from 6 matches, and Smail are 13th on 6 points from 8. Goals for and against and last-six results for both sides were not clearly reported in the pages I found.",
   "reads": 1,
-  "reason": "Al-Nahda played Al-Faisaly in the Champions League four days ago and have won only one of their last five games.",
+  "reason": "Al-Nahda played an AFC Champions League Two tie on December 9, four days before this match, so changes or tired legs are possible.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al-Nahda vs Al-Faisaly: Where to Watch, TV Channel, Live Stream and Kick-off Time",
-    "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-al-nahda-v-al-faisaly/blt316d611957f88018"
-   },
-   {
-    "title": "AFC Champions League Two - Calderwood proud of Al Nahda's fightback",
+    "title": "Calderwood proud of Al Nahda's fightback (AFC)",
     "url": "https://the-afc.com/en/club/afc_champions_league_two.html/news/calderwood-proud-of-al-nahda%E2%80%99s-fightback"
    },
    {
-    "title": "Al Nahda vs Faisaly Prediction 9/12/2026",
-    "url": "https://scores24.live/en/soccer/m-09-12-2026-al-nahda-sc-faisaly-jor--prediction"
+    "title": "Al Nahda News, Fixtures & Results, Table, Players (Tribuna)",
+    "url": "https://tribuna.com/en/clubs/al-nahda/"
    },
    {
-    "title": "Al-Nahda vs Samail SC: Kick-off Time and TV Channels",
+    "title": "Al-Nahda vs Smail Stats, H2H, xG (FootyStats)",
+    "url": "https://footystats.org/oman/al-nahda-vs-smail-h2h-stats"
+   },
+   {
+    "title": "Al-Nahda vs Samail SC: Kick-off Time and TV Channels (YSScores)",
     "url": "https://www.ysscores.com/en/match/36108232/Al-Nahda-Club-vs-Samail-SC"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Brighton & Hove Albion v Everton|Brighton & Hove Albion": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": "avoid",
   "flags": [
    "form",
-   "other"
+   "absence",
+   "rotation"
   ],
   "model": "claude-sonnet-5-5",
-  "news": "Brighton are without Dunk, Andr\u00e9s (suspended), Ferguson, Mitoma, Yalcouye and Yohanna, with Tzimas doubtful; Everton are without N\u00f8rgaard but have Tarkowski back from suspension.",
-  "numbers": "Brighton are 4th on 24 points with 26 scored and 10 conceded; their last five league games read W L L D D, then a 2-2 draw with Monaco. Everton are 13th on 18 points with 16 scored and 19 conceded, and their last five league games read W L D L D.",
+  "news": "Brighton are without Dunk, suspended Chema Andr\u00e9s, Mitoma, Ferguson, Yalcouye and Yohanna, with Tzimas doubtful, while Everton get Tarkowski back from suspension and are without only N\u00f8rgaard.",
+  "numbers": "Brighton are 4th on 24 points from 14 games (goals 26-10), with no goals in their last four league games. Everton are 13th on 18 points (goals 16-19), also winless in four league games (L2, D2).",
   "reads": 1,
-  "reason": "Brighton are winless in four, scoreless in four league games, without Dunk and the suspended Chema Andr\u00e9s, and haven't beaten Everton at home in seven years.",
+  "reason": "Brighton are winless in four and goalless in four league games, missing Dunk, Andr\u00e9s and Mitoma, and played Monaco in Europe two days earlier.",
   "rule": 2,
   "sources": [
    {
@@ -59,331 +59,314 @@
     "url": "https://readeverton.com/everton-at-brighton-tarkowski-back-as-the-toffees-face-a-side-goalless-in-four/"
    },
    {
-    "title": "Brighton host Everton seeking first home win in seven years as Hurzeler's December wait goes on",
-    "url": "https://m.dongqiudi.com/en/news/407618"
+    "title": "Brighton vs Everton Lineups and Team News: Tarkowski Back, Dunk Not Ready",
+    "url": "https://thefalse9.com/2026/12/brighton-vs-everton-lineups-team-news-tarkowski-dunk-13-december.html"
    }
   ],
   "verdict": "against"
  },
  "Club Brugge v KVC Westerlo|Club Brugge": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": "avoid",
   "flags": [
    "form",
    "manager"
   ],
   "model": "claude-sonnet-5-5",
-  "news": "Brugge have a clean bill of health, but Leko has dropped six players after a crisis meeting, and Westerlo have sacked Issame Chara\u00ef and named Buyens interim coach.",
-  "numbers": "Brugge are 2nd with 31 points from 13 games, goals 33 for and 13 against, and have won once in their last six across all competitions. Westerlo are 11th with 14 points, goals 26 for and 33 against, and have lost five straight.",
+  "news": "Club Brugge have no reported injuries and Westerlo are without only Dylan Ourega, but Leko is under heavy pressure and Westerlo are under an interim coach.",
+  "numbers": "Club Brugge are 2nd with 31 points from 13 games (10W 1D 2L, goals 33-13), four behind leader Union, with 5W 1D 0L at home. Westerlo are 11th with 14 points (4W 2D 7L, goals 26-33), and one source has them on five straight defeats. Brugge's last four were all losses, so they have at most two wins in their last six.",
   "reads": 1,
-  "reason": "Brugge have lost four straight, winless in three home games, with Leko's job under threat; Westerlo have a new interim coach, Yoni Buyens, so the game is unpredictable.",
+  "reason": "Club Brugge have lost four straight (Liverpool, Standard, Beveren, Napoli) with Ivan Leko under sack pressure, and Westerlo sacked Issame Chara\u00ef on 30 November, so interim Yoni Buyens is in charge.",
   "rule": 2,
   "sources": [
    {
-    "title": "Club Brugge vs Westerlo Prediction and Betting Tips (Sportskeeda)",
-    "url": "https://www.sportskeeda.com/football/club-brugge-vs-westerlo-prediction-betting-tips-december-13th-2026"
+    "title": "Club Brugge-Westerlo - WhoScored Statistical Preview",
+    "url": "https://www.whoscored.com/matches/1985805/preview/belgium-jupiler-pro-league-2026-2027-club-brugge-westerlo"
    },
    {
-    "title": "Club Brugge-Westerlo Statistical Preview (WhoScored)",
-    "url": "https://creativezone.whoscored.com/matches/1985805/preview/belgium-jupiler-pro-league-2026-2027-club-brugge-westerlo"
+    "title": "Club Brugge wil na vier nederlagen op rij thuis reageren tegen Westerlo",
+    "url": "https://www.lokaalnieuws.online/2026/12/11/club-brugge-westerlo-voorbeschouwing-jan-breydel/"
    },
    {
-    "title": "LIVE-Discussie: Club Brugge \u2013 KVC Westerlo (Voetbalprimeur)",
-    "url": "https://voetbalprimeur.be/nieuws/2169420/live-discussie-club-brugge-kvc-westerlo.html"
+    "title": "Club Brugge-Westerlo - Sporza",
+    "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/14/club-brugge-westerlo~1781872091851/"
    },
    {
-    "title": "Bommetje bij Club Brugge: ontslag Leko nadert (VoetbalNieuws)",
-    "url": "https://www.voetbalnieuws.be/news/940024/bommetje-bij-club-brugge-ontslag-leko-nadert"
+    "title": "Ontslag komt plots heel dichtbij voor Ivan Leko",
+    "url": "https://www.voetbalkrant.com/nieuws/2026-12-11/ontslag-komt-plots-heel-dichtbij-voor-ivan-leko-wedstrijd-tegen-westerlo-kan-hem-al-fataal-worden"
    }
   ],
   "verdict": "against"
  },
  "C\u00f4ng An Nh\u00e2n D\u00e2n v Hoang Anh Gia Lai|C\u00f4ng An Nh\u00e2n D\u00e2n": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing current found for this fixture; the team sheets I found are from earlier 2026 matches.",
-  "numbers": "I could not find 2026-27 league position, points, goals or last-six results for either C\u00f4ng An Nh\u00e2n D\u00e2n or Hoang Anh Gia Lai. The only current item was a Vietnamese federation round-8 report about Th\u00e9p Xanh Nam \u0110\u1ecbnh leading the table.",
+  "news": "Nothing current found for this fixture.",
+  "numbers": "No current 2026-27 table, points, goals or last-six results for either side were found; the figures I saw are from earlier seasons.",
   "reads": 1,
-  "reason": "No reliable current team news, standings or form found for this 13 December 2026 fixture, so no pick can be backed.",
+  "reason": "I could not find current team news, standings or form for this December 2026 fixture, so no reliable call is possible.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026\u201327 V.League 1 - Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_V.League_1"
+    "title": "Ho\u00e0ng Anh Gia Lai vs PVF-C\u00f4ng An Nh\u00e2n D\u00e2n live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/pvf-cong-an-nhan-dan-hoang-anh-gia-lai/AmnsqjLd#id:15485557"
    },
    {
-    "title": "VFF - V.League 1 - Vietnam Football Federation",
-    "url": "http://en.vff.org.vn/chuyen-muc/national-competitions/bong-da-nam-cac-giai-quoc-gia/v-league-1/"
+    "title": "Hoang Anh Gia Lai 2026-27 Squad - ESPN",
+    "url": "https://www.espn.com/soccer/team/squad/_/id/21444/sort/position/hoang_anh_gia_lai"
    }
   ],
   "verdict": "unread"
  },
  "FC Internazionale Milano v Torino|FC Internazionale Milano": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": "avoid",
+  "at": "2026-12-13T01:06:53Z",
+  "call": "doubt",
   "flags": [
-   "absence",
    "rotation"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Zielinski is ruled out, Bisseck is dropped for disciplinary reasons, and Bastoni, Calhanoglu and Carlos Augusto are also absent, while Thuram returns.",
-  "numbers": "Inter are third with 33 points from 14 games, 40 goals scored and 21 conceded. Torino are 13th with 15 points, 18 scored and 22 conceded, and are winless in their last six Serie A games (two draws, four defeats).",
+  "news": "Yann Bisseck has been dropped for conduct after a car crash, Piotr Zielinski is set to miss out, Marcus Thuram is back, and Alessandro Bastoni's fitness was still being assessed.",
+  "numbers": "Inter are third with 33 points from 14 games, 40 goals scored and 21 conceded, and have won three of their last six. Torino are 13th with 15 points, 18 scored and 22 conceded, and have lost four of their last six.",
   "reads": 1,
-  "reason": "Inter lack Zielinski, Bastoni, Calhanoglu and Carlos Augusto, and played Borussia Dortmund in the Champions League midweek; Torino are winless in six.",
+  "reason": "Inter should win, but they played Champions League at Dortmund four days ago, and Bisseck and Zielinski are out, so it's not a banker.",
   "rule": 2,
   "sources": [
    {
-    "title": "Inter welcome back Thuram but lose Zielinski for Torino clash",
-    "url": "https://www.newsminimalist.com/articles/inter-welcome-back-thuram-but-lose-zielinski-for-torino-clash-bedb80a5"
+    "title": "Inter vs Torino live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/inter-torino/WdbsXdb"
+   },
+   {
+    "title": "Inter seeks return to form against struggling Torino in Serie A",
+    "url": "https://sportsnewsreport.com/stories/inter-seeks-return-to-form-against-struggling-torino-in-serie-a-mxkbumeq-hd8v"
    },
    {
     "title": "Inter welcome back Thuram, but lost Zielinski to injury",
     "url": "https://sports.yahoo.com/soccer/articles/inter-welcome-back-thuram-lost-193500600.html"
    },
    {
-    "title": "Inter Milan vs Torino Prediction and Betting Tips",
-    "url": "https://www.sportskeeda.com/football/inter-milan-vs-torino-prediction-betting-tips-december-13th-2026"
-   },
-   {
-    "title": "Opposition analysis: Torino",
-    "url": "https://www.inter.it/en/news/inter-vs-torino-opposition-analysis-serie-a-2026-27"
+    "title": "Inter vs Torino prediction: teams form analysis, possible lineups on December 13, 2026",
+    "url": "https://ratingbet.com/predictions/inter-vs-torino-prediction-teams-form-analysis-possible-lineups-on-december-13-2026/"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "FC Salzburg v Wolfsberger|FC Salzburg": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: I found no current injury, suspension or rotation report for either side.",
-  "numbers": "Salzburg: 2nd, 34 pts from 15 (10W 4D 1L), 40 scored, 12 conceded, last six L W W W D W. Wolfsberger: 12th, 9 pts from 15 (2W 3D 10L), 15 scored, 33 conceded, last six L D L L L W.",
-  "reads": 1,
-  "reason": "Second-placed Salzburg, on 34 points from 15 games, face 12th-placed Wolfsberger, who have won once in their last six.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Salzburg Tables & Standings - 2026/2027",
-    "url": "https://www.goal.com/en/team/salzburg/table/bonj6qc7po4anunhydmjmi6g5"
-   },
-   {
-    "title": "AUSTRIA - Bundesliga - League table, stats, results and team performance analysis",
-    "url": "https://www.soccerstats.com/latest.asp?league=austria"
-   },
-   {
-    "title": "FC Salzburg vs Wolfsberger AC Live Stream",
-    "url": "https://www.footballstreams.com/matches/fc-salzburg-vs-wolfsberger-ac-20261213/"
-   }
-  ],
-  "verdict": "clear"
- },
- "KV Mechelen v Royale Union Saint-Gilloise|Royale Union Saint-Gilloise": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": "avoid",
-  "flags": [
-   "manager",
-   "rotation"
-  ],
-  "model": "claude-sonnet-5-5",
-  "news": "Mechelen sacked Fred Vanderbiest on 7 December after a cup exit to amateurs, and Union are without suspended Sylla, long-term absentee Mac Allister and a short-turnaround squad after the 2-2 draw in Lyon.",
-  "numbers": "Mechelen are 16th with 12 points from 13 games, with four straight defeats in all competitions; Union lead the league, unbeaten and four points clear at last check, with 35 points. I found no reliable goals for or against figures.",
-  "reads": 1,
-  "reason": "Union play Mechelen under new interim coach Van Handenhoven, but they come off a Thursday Europa League trip to Lyon and lack suspended Massir\u00e9 Sylla, with Sykes and Havenaar short of fitness.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "OFFICIEEL: Vanderbiest ontslagen bij KV Mechelen",
-    "url": "https://www.voetbalbelgie.be/artikel/officieel-vanderbiest-ontslagen-bij-kv-mechelen"
-   },
-   {
-    "title": "Nieuwe interimcoach Van Handenhoven (KV Mechelen)",
-    "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/nieuwe-interimcoach-van-handenhoven-kv-mechelen-heeft-nog-iets-te-zeggen-over-fred-vanderbiest"
-   },
-   {
-    "title": "Aderlating voor Union in aanloop naar clash met KV Mechelen",
-    "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/aderlating-voor-union-in-aanloop-naar-clash-met-kv-mechelen"
-   },
-   {
-    "title": "Union blijft ongeslagen in Europa na bijzonder spannende avond op bezoek bij Lyon",
-    "url": "https://www.voetbalkrant.com/nieuws/2026-12-10/union-blijft-ongeslagen-in-europa-na-bijzonder-spannende-avond-op-bezoek-bij-lyon"
-   }
-  ],
-  "verdict": "against"
- },
- "PSV v Telstar 1963|PSV": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Sven Mijnans is out with a calf injury until the new year, and Pl\u00e9a and Mauro J\u00fanior are also out, but PSV have won five straight without them. Atl\u00e9tico Madrid on Wednesday is the reason for the rotation flag.",
-  "numbers": "PSV are first on 35 points from 15 games with 50 goals scored, and have won their last five league games. Telstar are 16th with 11 points from 15 and have won only twice, with a last five of W D L L D; they have scored six goals away all season.",
+  "news": "No injury or suspension news found for either side; Salzburg's midweek European tie is the main concern.",
+  "numbers": "Salzburg: 2nd, 34 points from 15 games, 40 scored and 12 conceded, recent results L W D W W. Wolfsberger: 12th, 6 points from 14 games, 10 scored and 32 conceded, recent form L D L L L.",
   "reads": 1,
-  "reason": "PSV played Atl\u00e9tico Madrid on Wednesday, so Bosz may rotate or tired legs are possible, though PSV remain top and unbeaten at home.",
+  "reason": "Salzburg played Sparta Prague in the Europa League on December 10, three days before this match, so rotation is likely against 12th-placed Wolfsberger.",
   "rule": 2,
   "sources": [
    {
-    "title": "PSV vs Telstar Live Stream: How to Watch Eredivisie (Dec. 13, 2026)",
-    "url": "https://www.fubo.tv/news/soccer/eredivisie/psv-vs-telstar-live-stream-how-to-watch-eredivisie-dec-13-2026/"
+    "title": "Salzburg fixtures, team info and top players (FotMob)",
+    "url": "https://www.fotmob.com/teams/10013/overview/salzburg"
    },
    {
-    "title": "PSV Eindhoven-Telstar - Eredivisie 2026/2027 Statistical Preview",
-    "url": "https://www.whoscored.com/matches/1982397/preview/netherlands-eredivisie-2026-2027-psv-eindhoven-telstar"
-   },
-   {
-    "title": "PSV predicted line-up: Bosz picks Perisic's replacement",
-    "url": "https://www.goal.com/en-in/news/psv-predicted-line-up-bosz-picks-perisic-s-replacement/bltf00918b9ff43b0e7"
-   },
-   {
-    "title": "PSV vs Telstar Betting Tips & Live Stream",
-    "url": "https://www.freetips.com/football/psv-vs-telstar-betting-tips-live-stream-20261212-0016/"
+    "title": "Red Bull Salzburg vs Wolfsberger AC: Live Scores, Lineups, H2H & Odds (365Scores)",
+    "url": "https://www.365scores.com/football/match/bundesliga-111/red-bull-salzburg-wolfsberger-ac-1739-9376-111"
    }
   ],
   "verdict": "caution"
  },
- "Pontion Nea Amisos v Xanthi|Xanthi": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": null,
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was found; no injury, suspension or line-up reports for either side were located.",
-  "numbers": "Xanthi are 2nd with 16 points from 7 games (14 scored, 4 conceded), with last five listed as D W W W L. Pontion Nea Amisos are 6th with 9 points (7 scored, 14 conceded), with last five listed as L L W L W. One source also shows a 2-0 Pontion win over Xanthi on 22 November, which does not fit Xanthi's listed form.",
+ "KV Mechelen v Royale Union Saint-Gilloise|Royale Union Saint-Gilloise": {
+  "at": "2026-12-13T01:06:53Z",
+  "call": "avoid",
+  "flags": [
+   "manager",
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Union are without the suspended Massir\u00e9 Sylla, plus Kevin Mac Allister (cruciate), Mateo Biondic and Vic Chambaere, while Mechelen have interim coach Gunter Van Handenhoven, a long injury list and the suspended Luc Marijnissen.",
+  "numbers": "Union lead the league with 35 points and 15 wins from 21, and are unbeaten in 20 in all competitions, including a 2-2 draw at Lyon and a 3-2 cup win over Westerlo. Mechelen are 16th on 12 points, have lost four in a row and won 3 of their last 17 league games; I found no goals-for or goals-against totals.",
   "reads": 1,
-  "reason": "No reliable team news found, and sources conflict on Xanthi's recent results, so the pick cannot be checked properly.",
+  "reason": "Union are unbeaten in 20 but play under 72 hours after Lyon without suspended Sylla; Mechelen sacked Vanderbiest and have interim Van Handenhoven in charge for the first time.",
   "rule": 2,
   "sources": [
    {
-    "title": "Gamma Ethniki Group 1 2026/2027 Table & Standings",
+    "title": "Union Saint-Gilloise Faces Defensive Crisis for KV Mechelen Trip After Sylla Suspension - Archysport",
+    "url": "https://www.archysport.com/2026/12/union-saint-gilloise-faces-defensive-crisis-for-kv-mechelen-trip-after-sylla-suspension/"
+   },
+   {
+    "title": "KV Mechelen vs Union Saint-Gilloise Prediction, Stats, H2H - 13 Dec 2026 - Forebet",
+    "url": "https://www.forebet.com/en/football/matches/kv-mechelen-union-saint-gilloise-2490251"
+   },
+   {
+    "title": "KV Mechelen's Search for a New Head Coach Hit a Setback - Archysport",
+    "url": "https://www.archysport.com/2026/12/kv-mechelens-search-for-a-new-head-coach-hit-a-setback/"
+   },
+   {
+    "title": "OFFICIEEL: KV Mechelen neemt na Croky Cup-uitschakeling afscheid van Vanderbiest - Voetbalprimeur",
+    "url": "https://www.voetbalprimeur.be/nieuws/2167262/officieel-kv-mechelen-neemt-afscheid-van-vanderbiest.html"
+   }
+  ],
+  "verdict": "against"
+ },
+ "PSV v Telstar 1963|PSV": {
+  "at": "2026-12-13T01:06:53Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Ivan Peri\u0161i\u0107 is out until 2027 and Esmir Bajraktarevi\u0107 is expected to replace him; Sven Mijnans, Adamo Nagalo, Mauro J\u00fanior and Alassane Pl\u00e9a are injured.",
+  "numbers": "PSV are 1st with 35 points from 15 games, 50 goals for and 17 against, and have won their last five (WWWWW). Telstar are 16th with 11 points, 20 for and 30 against, and their last five are D L L D W.",
+  "reads": 1,
+  "reason": "PSV, five straight wins and top of the table, have no flagged absences or clashes; Telstar are 16th and winless in four.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "PSV predicted line-up: Bosz picks Perisic's replacement",
+    "url": "https://www.goal.com/en/news/psv-predicted-line-up-bosz-picks-perisic-s-replacement/bltf00918b9ff43b0e7"
+   },
+   {
+    "title": "Eredivisie standings 2026/27: table, points, record and form",
+    "url": "https://www.vavel.com/en-us/data/eredivisie/standings/"
+   },
+   {
+    "title": "Eredivisie Table 2026/27: Live Standings, Points & Form",
+    "url": "https://www.oddalerts.com/standings/eredivisie"
+   },
+   {
+    "title": "PSV Eindhoven-Telstar - Eredivisie 2026/2027 Statistical Preview",
+    "url": "https://www.whoscored.com/matches/1982397/preview/netherlands-eredivisie-2026-2027-psv-eindhoven-telstar"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Pontion Nea Amisos v Xanthi|Xanthi": {
+  "at": "2026-12-13T01:06:53Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found in the sources I checked; no injury, suspension or line-up report was published for either side.",
+  "numbers": "Xanthi are second on 17 points from eight games (16 scored, 6 conceded), and their last-five run is draw, win, win, win, loss. Pontion Nea Amisos are sixth on 9 points from eight games (8 scored, 18 conceded) with three wins and five defeats, and their last five were loss, loss, win, loss, win.",
+  "reads": 1,
+  "reason": "Xanthi are second with five wins in eight and face a sixth-placed side with three wins; I found no injury, suspension or manager change.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "\u0393 \u0395\u03b8\u03bd\u03b9\u03ba\u03ae - 1\u03bf\u03c2 \u038c\u03bc\u03b9\u03bb\u03bf\u03c2 standings, Flashscore.gr",
+    "url": "https://www.flashscore.gr/football/greece/gamma-ethniki-group-1/standings/"
+   },
+   {
+    "title": "\u0393' \u0395\u03b8\u03bd\u03b9\u03ba\u03ae round 7 results and table, SportsAddict.gr",
+    "url": "https://sportsaddict.gr/%CE%B3-%CE%B5%CE%B8%CE%BD%CE%B9%CE%BA%CE%AE-%CE%B1%CF%80%CE%AF%CE%B8%CE%B1%CE%BD%CE%B7-%CE%B1%CE%BD%CE%B1%CF%84%CF%81%CE%BF%CF%80%CE%AE-%CF%84%CE%B7%CF%82-%CE%BD%CE%AD%CE%B1%CF%82-%CE%B1%CE%BC/"
+   },
+   {
+    "title": "Gamma Ethniki Group 1 2026/2027 Table & Standings, Footballtransfers",
     "url": "https://www.footballtransfers.com/en/leagues-cups/national/gr/gamma-ethniki-group-1"
    },
    {
-    "title": "Gamma Ethniki 2026/2027, Greece - table and standings",
-    "url": "https://soccer365.net/competitions/590/"
-   },
-   {
-    "title": "Skoda Xanthi FC Stats, Form & xG",
-    "url": "https://footystats.org/clubs/skoda-xanthi-fc-1099"
-   },
-   {
-    "title": "Xanthi live results and schedule",
-    "url": "https://www.flashscore.nl/team/xanthi/QLy2IIf3/"
+    "title": "Gamma Ethniki Group 1 2026/2027, Flashscore.gr fixtures",
+    "url": "https://www.flashscore.gr/football/greece/gamma-ethniki-group-1/"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  },
  "San Antonio Spurs v LA Clippers|San Antonio Spurs": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": "avoid",
   "flags": [
    "absence",
    "travel"
   ],
   "model": "claude-sonnet-5-5",
-  "news": "Fox (hamstring) and Keldon Johnson (hamstring) are out; Wembanyama (hip), Dylan Harper (ankle) and Tobias Harris (calf) are questionable; the Clippers are without Beal.",
-  "numbers": "Spurs 20-5, first in the West, scoring about 117 and conceding about 107 a game, 8-2 in their last ten, with Friday's Cup final loss ending a three-game run of wins. Clippers 5-18, 14th in the West, scoring about 109 and conceding about 115, 1-9 in their last ten, three straight losses and 1-11 on the road.",
+  "news": "Fox (hamstring) and Keldon Johnson (hamstring) are out for the Spurs, Wembanyama (hip) and Harper (ankle) are questionable, and the Clippers are without Beal and Miller.",
+  "numbers": "Spurs are 20-5 and 1st in the West, scoring about 117.4 and conceding 106.8, having lost the Cup final 94-84 to Boston on Dec 11. Clippers are 5-18 and 14th in the West, on a three-game losing streak, scoring about 109.3 and conceding 114.9. I did not find a full last-six list for either side.",
   "reads": 1,
-  "reason": "De'Aaron Fox is ruled out and Wembanyama, Harper and Harris are all questionable. The Spurs play on one day's rest after Friday's Cup final in Indianapolis.",
+  "reason": "De'Aaron Fox is ruled out, Keldon Johnson is out, Wembanyama and Harper are questionable, and the Spurs play two days after losing the Cup final in Indianapolis.",
   "rule": 2,
   "sources": [
-   {
-    "title": "De'Aaron Fox (hamstring) is out against Clippers - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/deaaron-fox-hamstring-against-clippers-235056514.html"
-   },
    {
     "title": "Victor Wembanyama (hip) questionable Sunday vs. Clippers - NBC Sports",
     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/wembanyama-hip-questionable-sunday-vs-clippers"
    },
    {
-    "title": "Tobias Harris' debut comes right when the Spurs need him - Air Alamo",
-    "url": "https://airalamo.com/tobias-harris-debut-comes-right-when-the-spurs-need-him-to-help-weather-tough-december-schedule"
+    "title": "De'Aaron Fox (hamstring) is out against Clippers - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/deaaron-fox-hamstring-against-clippers-235056514.html"
    },
    {
     "title": "Spurs news: Wembanyama, Harper injury statuses vs. Clippers after NBA Cup - ClutchPoints",
     "url": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-victor-wembanyama-dylan-harpers-injury-statuses-clippers-after-nba-cup"
+   },
+   {
+    "title": "Celtics 94-84 Spurs (Dec 11, 2026) Game Recap - ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909456"
    }
   ],
   "verdict": "against"
  },
  "Sileks v Aresimi|Sileks": {
-  "at": "2026-12-13T00:54:18Z",
-  "call": null,
+  "at": "2026-12-13T01:06:53Z",
+  "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found: no injury, suspension, rotation or line-up report for either side.",
-  "numbers": "An October 2026 table had Sileks 5th with 16 points from 11 games (+8) and Aresimi 8th with 10 points (-14). Footballstreams now lists Aresimi 11th, but I found no current table for Sileks. Recent form is WWDDD for Sileks and LDDWL for Aresimi.",
+  "news": "No injury, suspension or line-up reports found for either side.",
+  "numbers": "Sileks: 5th of 10, 27 points from 17 games, 24 scored and 13 conceded, last five L D W W W (footystats lists 22 goals). Aresimi: 10th, 11 points from 17 games, 14 scored and 35 conceded, last five L L L D L.",
   "reads": 1,
-  "reason": "No current team news found, and the only table I found is from October, so this pick cannot be verified.",
+  "reason": "Sileks, fifth and winners of their last three, host 10th-placed Aresimi, who have lost four of five; no absences found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Aresimi vs Sileks 1-1 (league table and form)",
-    "url": "https://oddsradar.online/match/1551465/aresimi-vs-sileks-prediction-odds-lineups"
+    "title": "FK Sileks Stats, Form & xG",
+    "url": "https://footystats.org/clubs/fk-sileks-6904"
    },
    {
-    "title": "Sileks vs KF Arsimi Live Stream - Stats and Predictions",
-    "url": "https://www.footballstreams.com/matches/sileks-vs-kf-arsimi-20261212/"
-   },
-   {
-    "title": "A point apiece for Arsimi and Sileks in an exciting match",
-    "url": "https://www.ffm.mk/en/po-eden-bod-za-arsimi-i-sileks-vo-vozbudliv-natprevar/"
-   },
-   {
-    "title": "Sileks vs Arsimi, 2026-12-13 - North Macedonia Prva Liga",
-    "url": "https://www.telefootball.net/SG/Sileks-Arsimi-2026-12-13-686438.html"
+    "title": "Tikves vs Sileks: match statistics and data",
+    "url": "https://betmines.com/matches/predictions-tikves-sileks_19716029"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  },
  "Slavia Praha v Slovan Liberec|Slavia Praha": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "claude-sonnet-5-5",
-  "news": "Liberec will be without loanee Vasil Ku\u0161ej because of a contract fine, and Krollis (cruciate) and Knap\u00edk are injured; Slavia lack Provod, Chaloupek, Moses, Diakit\u00e9, Ouanda and Ogbu but are unbeaten without them.",
-  "numbers": "Slavia are 1st on 43 points from 17 games (13W 4D 0L, goals 42-10), unbeaten, with five straight wins and six home wins and three draws from nine. Liberec are 2nd on 34 points (10W 4D 3L, goals 24-12), with three wins and two draws in their last five.",
+  "news": "Slavia are without N'Guessan (suspended), Chor\u00fd (dropped), and Diakit\u00e9, Chaloupek, Moses, Ogbu, Ouanda, Provod and \u0160turm (injured); Liberec lack Ku\u0161ej, Krollis, Knap\u00edk, Baboula and Drakpe.",
+  "numbers": "Slavia are 1st on 43 points (13 wins, 4 draws, no defeats, goals 42-10); Liberec are 2nd on 34 points (10 wins, 4 draws, 3 defeats, goals 24-12). Slavia have won their last five in all competitions bar a 1-0 Champions League loss to Villarreal, including 5-3 at Bayern on 8 December; Liberec's last league results were W W D W D.",
   "reads": 1,
-  "reason": "Slavia lead by nine points but Liberec sit second, only one place behind, and held them 1-1 in August; Slavia also played at Bayern on Tuesday.",
+  "reason": "Liberec sit second, only one place below leaders Slavia, who are missing Chaloupek, Moses, Ogbu, Provod and the suspended N'Guessan, plus the dropped Chor\u00fd.",
   "rule": 2,
   "sources": [
    {
-    "title": "Chance Liga Standings & League Table - OddsPortal",
-    "url": "https://www.oddsportal.com/football/czech-republic/chance-liga/standings/"
+    "title": "Slavia zakon\u010d\u00ed podzimn\u00ed \u010d\u00e1st fotbalov\u00e9 ligy \u0161l\u00e1grem s Libercem",
+    "url": "https://www.ceskenoviny.cz/zpravy/slavia-zakonci-podzimni-cast-fotbalove-ligy-slagrem-s-libercem/2914801"
    },
    {
-    "title": "Podzimn\u00ed \u010d\u00e1st fotbalov\u00e9 ligy zakon\u010d\u00ed \u0161l\u00e1gr mezi Slavi\u00ed a Libercem - \u010cTK",
-    "url": "https://www.ceskenoviny.cz/zpravy/podzimni-cast-fotbalove-ligy-zakonci-slagr-mezi-slavii-a-libercem/2914116"
-   },
-   {
-    "title": "Slavia host\u00ed Liberec. S jak\u00fdm n\u00e1skokem p\u0159ezimuje v \u010dele? - Fotbalportal",
+    "title": "Slavia host\u00ed Liberec. S jak\u00fdm n\u00e1skokem p\u0159ezimuje v \u010dele?",
     "url": "https://www.fotbalportal.cz/cesko/synot-liga/82470-slavia-hosti-liberec-s-jakym-naskokem-prezimuje/"
    },
    {
-    "title": "Vasil Ku\u0161ej proti Slavii nejsp\u00ed\u0161 nenastoup\u00ed kv\u016fli hrozb\u011b pokuty - iSport",
-    "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483022/nastoupi-kusej-v-edenu-kania-zena-by-se-semnou-rozvedla-hrozi-milionova-pokuta.html"
+    "title": "ONLINE: Artis - Ban\u00edk. Kl\u00ed\u010dov\u00fd z\u00e1pas na chvostu tabulky",
+    "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483183/online-artis-banik-klicovy-zapas-na-chvostu-tabulky-boleslav-hosti-pardubice.html"
+   },
+   {
+    "title": "Bayern 3-5 Slavia Prague (Dec 8, 2026) - ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
    }
   ],
   "verdict": "caution"
  },
  "Sporting Gij\u00f3n II v Ceares|Sporting Gij\u00f3n II": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found; no current injury, suspension or line-up reports were located for either side.",
-  "numbers": "Sporting Gij\u00f3n B's recent results on footlive show three wins, two draws and one defeat in the last six listed, but these may be incomplete. The only table found is from 2025-26, when Sporting B finished 3rd and Ceares 8th, so current positions are unknown.",
+  "news": "Nothing significant was found, and no team news for either side could be verified.",
+  "numbers": "Sporting Gij\u00f3n B is listed 1st with 30 points from 14 games (9 wins, 3 draws, 2 losses), 26 goals scored and 12 conceded, with last six results of L, W, W, W, D, L. No verified current position, points, goals or form could be found for Ceares, and one source lists Ceares with 0 points, which conflicts with the other data.",
   "reads": 1,
-  "reason": "No reliable current team news or 2026-27 table found; kickoff times conflict across sources, so the pick cannot be verified.",
+  "reason": "Reliable current information on Ceares and on team news for this fixture could not be found, so no call can be made safely.",
   "rule": 2,
   "sources": [
-   {
-    "title": "Real Sporting de Gij\u00f3n B: marcadores en directo, resultados y partidos",
-    "url": "https://www.flashscore.es/equipo/sporting-gijon/GAsUZeQS/"
-   },
    {
     "title": "Sporting Gijon B Live Scores, Football Results & Fixtures",
     "url": "https://www.footlive.com/team/sporting-gijon-b/"
@@ -391,49 +374,45 @@
    {
     "title": "Resultados del Real Sporting de Gij\u00f3n B",
     "url": "https://www.siguetuliga.com/equipo/real-sporting-gijon-b"
-   },
-   {
-    "title": "Sporting Gijon B Table",
-    "url": "https://www.livescore.com/en/football/team/sporting-gijon-b/4466/tables/19211/"
    }
   ],
   "verdict": "unread"
  },
  "Tre Penne v Libertas|Tre Penne": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found for this fixture; I found no team news or line-ups for either side.",
-  "numbers": "Tre Penne were joint top of the 2026-27 table after six matchdays, unbeaten with one draw, but I found no current totals for goals or last six results. I found no current 2026-27 table position, points, goals or last six results for Libertas.",
+  "news": "Nothing reliable found on injuries, suspensions, line-ups, or manager changes for this fixture.",
+  "numbers": "Could not verify reliable 2026-27 points, goals, or last-six results for either side; one prediction page lists Tre Penne fourth, but that is not confirmed. Libertas' current position was not confirmed.",
   "reads": 1,
-  "reason": "No current reporting found on this fixture or on Libertas's 2026-27 form, so no reliable call can be made.",
+  "reason": "No reliable current team news or 2026-27 form was found for Tre Penne v Libertas, so no pick can be backed on this fixture.",
   "rule": 2,
   "sources": [
    {
-    "title": "FSGC - League: Tre Penne and Virtus climb again, first win (12/09/2026)",
-    "url": "https://www.fsgc.sm/en/single-news/league-tre-penne-and-virtus-climb-again-first-win-for-san-giovanni/2331"
+    "title": "Tre Penne v Libertas 13/12/2026 (Flashscore)",
+    "url": "https://www.flashscore.info/match/football/ac-libertas-EizmiPoN/tre-penne-hbTJ6z9T/"
    },
    {
-    "title": "Tre Penne - Ultime News",
-    "url": "https://www.trepenne.com/news/"
+    "title": "Tre Penne vs SP Libertas Live Stream - Stats and Predictions",
+    "url": "https://www.footballstreams.com/matches/tre-penne-vs-sp-libertas-20261213/"
    },
    {
-    "title": "Campionato: Tre Penne fermato sul pari e agganciato in vetta dalla Virtus",
-    "url": "https://www.zonacalciofaidate.it/calcio-estero/campionato-sammarinese-tre-penne-fermato-sul-pari-e-agganciato-in-vetta-dalla-virtus"
+    "title": "Campionato Sammarinese: Tre Penne bloccato dal Faetano (ZonaCalcioFaidate)",
+    "url": "https://www.zonacalciofaidate.it/calcio-estero/campionato-sammarinese-tre-penne-bloccato-dal-faetano-successi-per-cailungo-e-pennarossa/"
    }
   ],
   "verdict": "unread"
  },
  "Varea v Comillas|Varea": {
-  "at": "2026-12-13T00:54:18Z",
+  "at": "2026-12-13T01:06:53Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing reliable found on injuries, suspensions, line-ups or rotation for either side.",
-  "numbers": "Varea's 2026/27 table entry shows 6th after six matches with 5 goals for and 3 against, and Comillas's last published 2025-26 table placed them 14th, but the sources conflict and no verified last-six results were found for either side.",
+  "news": "Nothing current found: no injury, suspension, rotation, line-up or manager information for this fixture.",
+  "numbers": "A current listing shows Varea 4th in the league and Comillas 11th, but I found no points, goals for or against, or last-six results for the 2026-27 season for either side. The points and goal totals I found are from the 2025-26 season.",
   "reads": 1,
-  "reason": "No reliable current team news or recent form was found for Varea or Comillas, so this pick cannot be assessed safely.",
+  "reason": "No reliable current team news or 2026-27 form found for Varea or Comillas, so the pick cannot be checked for an accumulator.",
   "rule": 2,
   "sources": [
    {
@@ -441,12 +420,16 @@
     "url": "https://www.footballstreams.com/matches/cd-varea-vs-comillas-20261213/"
    },
    {
-    "title": "CD Varea Standings, Matches, Stats",
-    "url": "https://www.apwin.com/team/cd-varea/"
+    "title": "CD Varea - Comillas CF en vivo, resultados H2H",
+    "url": "https://www.sofascore.com/football/match/comillas-cf-cd-varea/obrbsKTFc"
    },
    {
-    "title": "Tercera Federaci\u00f3n - Grupo XVI 2025-26",
-    "url": "https://es.wikipedia.org/wiki/Tercera_Federaci%C3%B3n_-_Grupo_XVI_2025-26"
+    "title": "Resultados del Club Deportivo Varea",
+    "url": "https://www.siguetuliga.com/equipo/cd-varea-logrono"
+   },
+   {
+    "title": "Resultados del Club Deportivo Comillas",
+    "url": "https://www.siguetuliga.com/equipo/cd-comillas"
    }
   ],
   "verdict": "unread"
