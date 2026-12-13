@@ -1224,13 +1224,32 @@ def list_books_wanted(l):
 OAF_MISS_KEEP = 12
 
 
+OAF_ONE_NAME_H = 6
+
+
+def _oaf_same_slot(l, t, ct):
+    """True when an event sharing one of leg `l`'s names starts where the
+    leg's game would (13 Dec 2026): within OAF_ONE_NAME_H hours of a timed
+    leg, or UNTIMED_MATCH_DAYS days of an untimed leg's date. The 13 Dec
+    builds named Celtic v Hibernian "oneName" beside Hibernian v St
+    Johnstone on the 19th, the club's next fixture, which no spelling can
+    fix; such an event is still listed under `near`, the leg read
+    "notListed". Without a start on either side it counts, as before."""
+    if ct is None: return True
+    if t is not None: return abs((t - ct).total_seconds()) <= OAF_ONE_NAME_H * 3600
+    try: bd = datetime.strptime(str(l.get("date"))[:10], "%Y-%m-%d").date()
+    except ValueError: return True
+    return abs((ct.astimezone(UK).date() - bd).days) <= UNTIMED_MATCH_DAYS
+
+
 def _oaf_miss(l, events, t, key, hit):
     """Why The Odds API's football slate `key`, read for Card leg `l`, left it
     unpriced (12 Dec 2026): "noPrice" when the game was matched but no book
     priced the pick (the pick's name not among the outcomes, or no h2h
     market), "kickoff" when both names matched an event more than 6 hours
     from the board's start (or outside UNTIMED_MATCH_DAYS for an untimed leg),
-    "oneName" when an event shares only one of its names (a spelling), else
+    "oneName" when an event at the leg's slot shares only one of its names
+    (a spelling; _oaf_same_slot, 13 Dec 2026), else
     "notListed". Up to four events beside it, those sharing a name first,
     then those starting within the hour, as "Home v Away DD HH:MM"."""
     named_, timed_, why = [], [], "notListed"
@@ -1241,7 +1260,7 @@ def _oaf_miss(l, events, t, key, hit):
         one = any(as_same(x, y) for x in (h, a) for y in (l["home"], l["away"]))
         txt = f"{h} v {a}" + (f" {ct.strftime('%d %H:%M')}" if ct else "")
         if both and why == "notListed": why = "kickoff"
-        elif one and why == "notListed": why = "oneName"
+        elif one and why == "notListed" and _oaf_same_slot(l, t, ct): why = "oneName"
         if one: named_.append(txt)
         elif t and ct and abs((t - ct).total_seconds()) <= 3600: timed_.append(txt)
     if hit: why = "noPrice"
