@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-oaf-one-name-slot: an Odds API football miss reads "oneName" only at the leg's own slot (tag pending)
+
+**For a reader:** nothing on the page changes. In the build log's "Odds API football noGame:" line, a leg is now marked "oneName" (a spelling lead) only when the event sharing one of its names starts where the leg's game would: within 6 hours, or within 3 days for an untimed leg. Otherwise it reads "notListed", with the event still named.
+
+**Evidence:** the 13 Dec 13:13 UTC build (run 49113991541) marked Celtic v Hibernian (71%) "oneName" beside Hibernian v St Johnstone on the 19th and Aberdeen v Celtic on the 20th. Those are the clubs' next fixtures, and no spelling would price the leg. `claude/odds-api-one-name-slot-2026-12-13.md`.
+
+**Files:** `groupings.py` (`_oaf_same_slot`, `OAF_ONE_NAME_H`, `_oaf_miss`), `tests/test_odds_api_football_miss.py`, the note, CLAUDE.md.
+
+**Not changed:** no price, no matching, no credit spent, no Card rule (CARD_RULE 14).
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-13-unrated-why: the build log says why each unrated side is unrated (tag pending)
 
 **For a reader:** nothing on the page changes. The build log's "unrated sides:" line now has an "unrated why:" line under it, naming for each unrated club outside the API-Football wider leagues whether no division was found for it or which name its prior season was asked under. NEC Nijmegen, FC Lugano and Universitatea Craiova were dropped as unrated on 13 Dec though their leagues are on file; the next CI build says which lookup missed, so the spelling can be fixed (rule 6).
