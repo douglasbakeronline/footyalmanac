@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-prior-fill-austria: Austria's 2025-26 prior read from football-data, on trial (tag pending)
+
+**What changed for a reader:** nothing yet. The build log gains a "PRIOR FILL at.1 2025-26" line saying what football-data's `new/AUT.csv` would add to the Austrian Bundesliga's prior (openfootball scored 71 of 132 regular-season games, last 2 Nov 2025, and lists none of the split rounds).
+**Evidence:** run 49039562393 still prints "PRIOR at.1: 2025-26 incomplete (71 of ~194)"; Austria is a core, Card-reachable league. `sources.PRIOR_FILL_FDX`, `fd_result_rows(season=, league=)`, `PRIOR_FILL_TRIAL` (logs "would fill", keeps openfootball's rows). Three new tests in `tests/test_prior_fill.py` (11 in all); full suite green; nametest clear; fast build run. `claude/prior-fill-austria-2026-12-13.md`.
+**Files:** `sources.py`, `tests/test_prior_fill.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any rating (on trial), any model constant, calibration, `CARD_RULE` 14.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-12-tennis-legs-8: tennis group legs, eighth read, nothing to ship (tag pending)
 
 **What changed:** a dated note only, `claude/tennis-legs-gap-2026-12-12.md`.

@@ -1685,16 +1685,34 @@ PRIOR_FILL_DISAGREE = 0.02      # share of paired scored rows allowed to differ
 PRIOR_FILL_DUP_DAYS = 14        # an unpaired result this close to a scored copy is that copy
 _PRIOR_FILL_SEEN = {}
 _PRIOR_FILL_LOCK = threading.Lock()
+# Leagues with no football-data main division, read from its extra-league
+# file (new/<FILE>.csv: every season in one file, Season "2025/2026") under
+# the same all-or-nothing rule (13 Dec 2026). The Austrian Bundesliga's
+# 2025-26 openfootball file scored 71 of its 132 regular-season fixtures
+# (last 2 Nov 2025) and lists none of the 60 championship and relegation
+# round games, so every Austrian club is rated from 2024-25 with an autumn
+# beside it ("PRIOR at.1: 2025-26 incomplete (71 of ~194)").
+PRIOR_FILL_FDX = {"at.1": ("AUT", "Austria", "Bundesliga")}
+# A league here logs "would fill" and keeps openfootball's rows until its
+# first CI read is checked (claude/prior-fill-austria-2026-12-13.md).
+PRIOR_FILL_TRIAL = {"at.1"}
 
 
-def fd_result_rows(text, code):
+def fd_result_rows(text, code, season=None, league=None):
     """football-data.co.uk results of one division as dicts with goals; a row
-    with no full-time score is left out."""
+    with no full-time score is left out. season ("2025-26") and league keep
+    only that season and league of an extra-league file (new/<FILE>.csv),
+    which holds every season since 2012 in one file."""
     import odds
     out = []
     if not text:
         return out
+    want = _fdx_season(season) if season else None
     for r in csv.DictReader(io.StringIO(text.lstrip("﻿"))):
+        if want and (r.get("Season") or "").strip() != want:
+            continue
+        if league and (r.get("League") or "").strip() != league:
+            continue
         d = odds._date(r.get("Date") or "")
         home = (r.get("HomeTeam") or r.get("Home") or "").strip()
         away = (r.get("AwayTeam") or r.get("Away") or "").strip()
@@ -1791,7 +1809,7 @@ def prior_fill_line(code, season, info):
             f"{info['agree']} of {info['checked']} scored pairs agree")
     if info.get("refused"):
         return f"{head}; refused: {info['refused']}"
-    verb = "filled" if PRIOR_FILL else "would fill"
+    verb = "filled" if (PRIOR_FILL and code not in PRIOR_FILL_TRIAL) else "would fill"
     return (f"{head}; {verb} {info['filled']} unscored + {info['appended']} after the file's "
             f"fixtures ({info['scored'] + info['filled'] + info['appended']} in all)")
 
@@ -1802,17 +1820,23 @@ def _prior_fill_fetch(code, season, of_rows, played, cache_dir):
     try:
         import odds
         div = {v: k for k, v in odds.DIVS.items()}.get(code)
+        extra = PRIOR_FILL_FDX.get(code)
         today = date.today().isoformat()
-        if (not div or "-" not in season or season == _E.current_season(code)
+        if (not (div or extra) or "-" not in season or season == _E.current_season(code)
                 or not any(r[3] is None and r[0] and r[0] < today for r in of_rows)):
             return played
         with _PRIOR_FILL_LOCK:
             if (code, season) in _PRIOR_FILL_SEEN:
                 rows, info = _PRIOR_FILL_SEEN[(code, season)]
-                return rows if (PRIOR_FILL and info and not info.get("refused")) else played
-        url = odds.HIST_URL.format(yy=odds._yy(season), div=div)
-        text = _get(url, cache_dir).decode("utf-8-sig", errors="replace")
-        rows, info = prior_fill(code, of_rows, fd_result_rows(text, code), today)
+                return rows if _prior_fill_applies(code, info) else played
+        if div:
+            url = odds.HIST_URL.format(yy=odds._yy(season), div=div)
+            text = _get(url, cache_dir).decode("utf-8-sig", errors="replace")
+            fd_rows = fd_result_rows(text, code)
+        else:
+            text = _fdx_text(f"/new/{extra[0]}.csv", cache_dir)
+            fd_rows = fd_result_rows(text, code, season=season, league=extra[2])
+        rows, info = prior_fill(code, of_rows, fd_rows, today)
     except Exception as e:                          # a fill never fails the build
         with _PRIOR_FILL_LOCK:
             if (code, season) not in _PRIOR_FILL_SEEN:
@@ -1824,9 +1848,12 @@ def _prior_fill_fetch(code, season, of_rows, played, cache_dir):
             _PRIOR_FILL_SEEN[(code, season)] = (rows, info)
             if info:
                 PRIOR_FILL_LOG.append(prior_fill_line(code, season, info))
-    if PRIOR_FILL and info and not info.get("refused"):
-        return rows
-    return played
+    return rows if _prior_fill_applies(code, info) else played
+
+
+def _prior_fill_applies(code, info):
+    """A clean fill is used only with PRIOR_FILL on and the league off trial."""
+    return bool(PRIOR_FILL and code not in PRIOR_FILL_TRIAL and info and not info.get("refused"))
 
 
 def fetch_season(code, season, cache_dir=None):

@@ -106,5 +106,69 @@ class PriorFill(unittest.TestCase):
                                  "away": "St Mirren", "hg": 1, "ag": 0}])
 
 
+    def test_fd_result_rows_keep_one_season_of_an_extra_league_file(self):
+        text = ("Country,League,Season,Date,Time,Home,Away,HG,AG,Res\n"
+                "Austria,Bundesliga,2024/2025,02/08/2024,19:30,Salzburg,LASK,2,0,H\n"
+                "Austria,Bundesliga,2025/2026,01/08/2025,19:30,LASK,Sturm Graz,0,2,A\n"
+                "Austria,Erste Liga,2025/2026,01/08/2025,18:00,Admira,Kapfenberg,1,1,D\n")
+        rows = S.fd_result_rows(text, "at.1", season="2025-26", league="Bundesliga")
+        self.assertEqual(rows, [{"code": "at.1", "date": "2025-08-01", "home": "LASK",
+                                 "away": "Sturm Graz", "hg": 0, "ag": 2}])
+
+
+class AustriaTrial(unittest.TestCase):
+    """at.1 reads football-data's new/AUT.csv and, on trial, logs "would
+    fill" while keeping openfootball's rows (13 Dec 2026)."""
+
+    OF_AT = [
+        ("2025-08-01", "LASK", "Sturm Graz", 0, 2),
+        ("2025-08-02", "Rapid Wien", "Austria Wien", 1, 1),
+        ("2025-08-09", "Sturm Graz", "Rapid Wien", 2, 1),
+        ("2025-08-09", "Austria Wien", "LASK", 0, 1),
+        ("2025-11-08", "Rapid Wien", "LASK", None, None),
+    ]
+    CSV = ("Country,League,Season,Date,Time,Home,Away,HG,AG,Res\n"
+           "Austria,Bundesliga,2025/2026,01/08/2025,19:30,LASK,Sturm Graz,0,2,A\n"
+           "Austria,Bundesliga,2025/2026,02/08/2025,17:00,Rapid Vienna,Austria Vienna,1,1,D\n"
+           "Austria,Bundesliga,2025/2026,09/08/2025,17:00,Sturm Graz,Rapid Vienna,2,1,H\n"
+           "Austria,Bundesliga,2025/2026,09/08/2025,17:00,Austria Vienna,LASK,0,1,A\n"
+           "Austria,Bundesliga,2025/2026,08/11/2025,17:00,Rapid Vienna,LASK,3,0,H\n"
+           "Austria,Bundesliga,2025/2026,10/05/2026,17:00,LASK,Rapid Vienna,1,2,A\n")
+
+    def setUp(self):
+        self.saved = (S._fdx_text, S.PRIOR_FILL_CHECK_MIN, dict(S._PRIOR_FILL_SEEN),
+                      list(S.PRIOR_FILL_LOG), set(S.PRIOR_FILL_TRIAL))
+        S._fdx_text = lambda path, cache_dir=None: self.CSV if path == "/new/AUT.csv" else ""
+        S.PRIOR_FILL_CHECK_MIN = 3
+        S._PRIOR_FILL_SEEN.clear()
+        del S.PRIOR_FILL_LOG[:]
+
+    def tearDown(self):
+        S._fdx_text, S.PRIOR_FILL_CHECK_MIN = self.saved[0], self.saved[1]
+        S._PRIOR_FILL_SEEN.clear(); S._PRIOR_FILL_SEEN.update(self.saved[2])
+        S.PRIOR_FILL_LOG[:] = self.saved[3]
+        S.PRIOR_FILL_TRIAL.clear(); S.PRIOR_FILL_TRIAL.update(self.saved[4])
+
+    def fetch(self):
+        played = [r for r in self.OF_AT if r[3] is not None]
+        return played, S._prior_fill_fetch("at.1", "2025-26", self.OF_AT, played, None)
+
+    def test_on_trial_logs_would_fill_and_keeps_openfootball(self):
+        played, rows = self.fetch()
+        self.assertEqual(rows, played)
+        self.assertEqual(len(S.PRIOR_FILL_LOG), 1)
+        self.assertIn("at.1 2025-26", S.PRIOR_FILL_LOG[0])
+        self.assertIn("4 of 4 scored pairs agree", S.PRIOR_FILL_LOG[0])
+        self.assertIn("would fill 1 unscored + 1 after", S.PRIOR_FILL_LOG[0])
+
+    def test_off_trial_fills_under_openfootballs_spelling(self):
+        S.PRIOR_FILL_TRIAL.discard("at.1")
+        _, rows = self.fetch()
+        self.assertIn(("2025-11-08", "Rapid Wien", "LASK", 3, 0), rows)
+        self.assertIn(("2026-05-10", "LASK", "Rapid Wien", 1, 2), rows)
+        self.assertEqual(len(rows), 6)
+        self.assertIn("filled 1 unscored", S.PRIOR_FILL_LOG[0])
+
+
 if __name__ == "__main__":
     unittest.main()
