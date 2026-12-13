@@ -1682,6 +1682,7 @@ PRIOR_FILL_LOG = []
 PRIOR_FILL_CHECK_MIN = 20       # scored openfootball rows football-data must agree on
 PRIOR_FILL_CHECK_SHARE = 0.70   # of openfootball's scored rows, paired to football-data
 PRIOR_FILL_DISAGREE = 0.02      # share of paired scored rows allowed to differ
+PRIOR_FILL_DIFFER_KEEP = 4      # disagreeing pairs named on a refusal line
 PRIOR_FILL_DUP_DAYS = 14        # an unpaired result this close to a scored copy is that copy
 _PRIOR_FILL_SEEN = {}
 _PRIOR_FILL_LOCK = threading.Lock()
@@ -1694,8 +1695,11 @@ _PRIOR_FILL_LOCK = threading.Lock()
 # beside it ("PRIOR at.1: 2025-26 incomplete (71 of ~194)").
 PRIOR_FILL_FDX = {"at.1": ("AUT", "Austria", "Bundesliga")}
 # A league here logs "would fill" and keeps openfootball's rows until its
-# first CI read is checked (claude/prior-fill-austria-2026-12-13.md).
-PRIOR_FILL_TRIAL = {"at.1"}
+# first CI read is checked (claude/prior-fill-austria-2026-12-13.md). at.1
+# came off on 13 Dec 2026: run 49061183242 read 71 of 71 scored pairs
+# agreeing, 58 unscored and 63 split-round results to add, 192 in all, the
+# season's full count (claude/prior-fill-austria-on-2026-12-13.md).
+PRIOR_FILL_TRIAL = set()
 
 
 def fd_result_rows(text, code, season=None, league=None):
@@ -1764,6 +1768,15 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None):
             info["agree"] += 1
         else:
             disagree += 1
+            # Named on a refusal, so the next read can tell a swapped score,
+            # a date drift or a wrong file from noise (en.3 and en.4 2025-26
+            # refused on a third of their pairs, 13 Dec 2026).
+            info.setdefault("differ", [])
+            if len(info["differ"]) < PRIOR_FILL_DIFFER_KEEP:
+                info["differ"].append(f"{r[0]} {r[1]} v {r[2]} {r[3]}-{r[4]}, "
+                                      f"football-data {f['date']} {f['hg']}-{f['ag']}")
+            if (r[3], r[4]) == (f["ag"], f["hg"]):
+                info["swapped"] = info.get("swapped", 0) + 1
     if info["checked"] < max(check_min, PRIOR_FILL_CHECK_SHARE * len(played)):
         info["refused"] = (f"too few scored rows to check ({info['checked']} paired "
                            f"of {len(played)})")
@@ -1808,7 +1821,11 @@ def prior_fill_line(code, season, info):
             f"fixtures (last {info['last']}); football-data {info['fd']} results, "
             f"{info['agree']} of {info['checked']} scored pairs agree")
     if info.get("refused"):
-        return f"{head}; refused: {info['refused']}"
+        line = f"{head}; refused: {info['refused']}"
+        if info.get("differ"):
+            line += (f" ({info.get('swapped', 0)} of them the score reversed; e.g. "
+                     + "; ".join(info["differ"]) + ")")
+        return line
     verb = "filled" if (PRIOR_FILL and code not in PRIOR_FILL_TRIAL) else "would fill"
     return (f"{head}; {verb} {info['filled']} unscored + {info['appended']} after the file's "
             f"fixtures ({info['scored'] + info['filled'] + info['appended']} in all)")

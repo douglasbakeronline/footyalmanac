@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-13-prior-fill-austria-on: Austria's 2025-26 prior filled; refused fills name their disagreements (tag pending)
+
+**What changed for a reader:** Austrian Bundesliga clubs are rated with their whole 2025-26 season (November to May, the split rounds included) rather than 2024-25 plus an autumn. A refused prior fill in the build log now names up to four disagreeing pairs with both scores and counts reversed scores, so League One's and League Two's refusals can be diagnosed.
+**Evidence:** run 49061183242: "PRIOR FILL at.1 2025-26 ... 71 of 71 scored pairs agree; would fill 58 unscored + 63 after the file's fixtures (192 in all)", the season's full count, the trial note's condition met. en.3 86 of 342 and en.4 96 of 274 pairs disagree; openfootball's en.4 file read here is internally sound (rounds 1-23 scored, no stray dates), football-data unreachable from the sandbox. Four new tests in `tests/test_prior_fill.py` (15 in all); full suite green; nametest clear; fast build run. `claude/prior-fill-austria-on-2026-12-13.md`.
+**Files:** `sources.py` (`PRIOR_FILL_TRIAL` empty, `PRIOR_FILL_DIFFER_KEEP`, `prior_fill`'s `differ` / `swapped`, `prior_fill_line`), `tests/test_prior_fill.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** the fill's 2% bar, any model constant, calibration, `CARD_RULE` 14.
+**Roll back:** `git revert` the commit, or put "at.1" back in `PRIOR_FILL_TRIAL`.
+
 ## 2026-12-13-en3-year-slip: League One's 2025-26 results dated in the right year (tag pending)
 
 **What changed for a reader:** League One clubs are rated from their 2025-26 results in the order they were played. openfootball's file dated rounds 24-46 (276 fixtures, 85 results) in January to May 2025, a year early; `sources.season_date` moves a January-to-May date of a two-year season's first year into its second, and the build log names the season it repaired.
