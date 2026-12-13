@@ -1060,10 +1060,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.13,
-     "lastOdds": 1.13,
-     "lastBest": 1.14,
-     "lastAt": "2026-12-13T13:26:17Z",
-     "lastPricedAt": "2026-12-13T13:17:22Z"
+     "lastOdds": 1.14,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-13T16:09:46Z",
+     "lastPricedAt": "2026-12-13T16:08:52Z"
     }
    ],
    "tested": 0.451,
@@ -1770,6 +1770,645 @@
    "stake": 0,
    "bookOdds": null,
    "archivedAt": "2026-12-13T11:08:17Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-13T00:54:18Z",
+   "lockAt": "2026-12-13T15:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": 2.98,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 3.06,
+   "p": 0.3368,
+   "implied": 0.3271,
+   "bestOdds": 3.14,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Heart of Midlothian v Motherwell",
+     "home": "Heart of Midlothian",
+     "away": "Motherwell",
+     "side": "h",
+     "pick": "Heart of Midlothian",
+     "code": "sco.1",
+     "comp": "Premiership",
+     "country": "Scotland",
+     "when": "2026-12-13T15:00:00Z",
+     "date": "2026-12-13",
+     "pModel": 0.6561,
+     "p": 0.6561,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.1",
+      "leagueName": "Premiership",
+      "short": "SPL",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 1,
+      "order": 5,
+      "round": "1st Phase - 18",
+      "cup": false,
+      "date": "2026-12-13",
+      "time": "15:00",
+      "kickoff": "2026-12-13T15:00:00Z",
+      "home": {
+       "name": "Heart of Midlothian",
+       "att": 1.558,
+       "def": 0.89,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "LWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 24,
+        "D": 8,
+        "L": 6,
+        "GF": 67,
+        "GA": 34,
+        "GD": 33,
+        "Pts": 80,
+        "PPG": 2.105
+       },
+       "now": {
+        "P": 16,
+        "W": 10,
+        "D": 2,
+        "L": 4,
+        "GF": 46,
+        "GA": 24,
+        "GD": 22,
+        "Pts": 32,
+        "PPG": 2.0
+       }
+      },
+      "away": {
+       "name": "Motherwell",
+       "att": 0.881,
+       "def": 0.891,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 5,
+        "max": 15,
+        "seq": "DLWDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 16,
+        "D": 13,
+        "L": 9,
+        "GF": 59,
+        "GA": 36,
+        "GD": 23,
+        "Pts": 61,
+        "PPG": 1.605
+       },
+       "now": {
+        "P": 17,
+        "W": 4,
+        "D": 5,
+        "L": 8,
+        "GF": 20,
+        "GA": 25,
+        "GD": -5,
+        "Pts": 17,
+        "PPG": 1.0
+       }
+      },
+      "p": {
+       "h": 0.6561,
+       "d": 0.2006,
+       "a": 0.1433
+      },
+      "xg": [
+       2.28,
+       0.95
+      ],
+      "btts": 0.5454,
+      "over25": 0.5624,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6561,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6114,
+        0.2102,
+        0.1784
+       ],
+       "best": [
+        1.55,
+        4.5,
+        5.5
+       ],
+       "avg": [
+        1.52,
+        4.42,
+        5.21
+       ],
+       "ev": [
+        0.017,
+        -0.0973,
+        -0.2118
+       ]
+      },
+      "rank": 35,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.52,
+       "best": 1.55,
+       "opp": 5.21,
+       "fair": 0.6114,
+       "model": 0.6561,
+       "rule": 2
+      }
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2006,
+     "multOnly": false,
+     "odds": 1.48,
+     "best": 1.5,
+     "books": 9,
+     "opp": 5.89,
+     "draw": 4.53,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.48,
+      "Betfair": 1.47,
+      "BetVictor": 1.44
+     },
+     "margin": 1.0677,
+     "pricedAt": "2026-12-13T13:17:22Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6757,
+     "pTested": 0.6561,
+     "fair": 0.6329,
+     "edge": -0.0633,
+     "basis": "model",
+     "firstOdds": 1.52
+    },
+    {
+     "sport": "football",
+     "event": "Modena v Catanzaro",
+     "home": "Modena",
+     "away": "Catanzaro",
+     "side": "h",
+     "pick": "Modena",
+     "code": "it.2",
+     "comp": "Serie B",
+     "country": "Italy",
+     "when": "2026-12-13T18:30:00Z",
+     "date": "2026-12-13",
+     "pModel": 0.6556,
+     "p": 0.6556,
+     "fx": {
+      "u21Side": false,
+      "league": "it.2",
+      "leagueName": "Serie B",
+      "short": "SEB",
+      "country": "Italy",
+      "iso": "ita",
+      "tier": 2,
+      "order": 11,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-13",
+      "time": "18:30",
+      "kickoff": "2026-12-13T18:30:00Z",
+      "home": {
+       "name": "Modena",
+       "att": 1.208,
+       "def": 0.68,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Serie B",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "WDWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 15,
+        "D": 10,
+        "L": 13,
+        "GF": 49,
+        "GA": 36,
+        "GD": 13,
+        "Pts": 55,
+        "PPG": 1.447
+       },
+       "now": {
+        "P": 16,
+        "W": 10,
+        "D": 3,
+        "L": 3,
+        "GF": 29,
+        "GA": 12,
+        "GD": 17,
+        "Pts": 33,
+        "PPG": 2.062
+       }
+      },
+      "away": {
+       "name": "Catanzaro",
+       "att": 1.111,
+       "def": 1.191,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Serie B",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WWWDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 15,
+        "D": 14,
+        "L": 9,
+        "GF": 62,
+        "GA": 51,
+        "GD": 11,
+        "Pts": 59,
+        "PPG": 1.553
+       },
+       "now": {
+        "P": 16,
+        "W": 5,
+        "D": 4,
+        "L": 7,
+        "GF": 23,
+        "GA": 28,
+        "GD": -5,
+        "Pts": 19,
+        "PPG": 1.188
+       }
+      },
+      "p": {
+       "h": 0.6556,
+       "d": 0.2066,
+       "a": 0.1378
+      },
+      "xg": [
+       2.18,
+       0.87
+      ],
+      "btts": 0.5314,
+      "over25": 0.547,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6556,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6272,
+        0.217,
+        0.1557
+       ],
+       "best": [
+        1.5,
+        4.5,
+        6.8
+       ],
+       "avg": [
+        1.46,
+        4.22,
+        5.88
+       ],
+       "ev": [
+        -0.0166,
+        -0.0703,
+        -0.063
+       ]
+      },
+      "rank": 37,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.46,
+       "best": 1.5,
+       "opp": 5.88,
+       "fair": 0.6272,
+       "model": 0.6556,
+       "rule": 2
+      }
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2066,
+     "multOnly": false,
+     "odds": 1.53,
+     "best": 1.55,
+     "books": 9,
+     "opp": 5.75,
+     "draw": 4.06,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.53,
+      "Bet365": 1.55,
+      "Betfair": 1.5,
+      "BetVictor": 1.5
+     },
+     "margin": 1.0753,
+     "pricedAt": "2026-12-13T13:17:22Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.6536,
+     "pTested": 0.6556,
+     "fair": 0.6078,
+     "edge": -0.0701,
+     "basis": "model",
+     "firstOdds": 1.45,
+     "lastOdds": 1.5,
+     "lastBest": 1.53,
+     "lastAt": "2026-12-13T16:09:46Z",
+     "lastPricedAt": "2026-12-13T16:08:52Z",
+     "lockPrice": {
+      "odds": 1.5,
+      "best": 1.53,
+      "book": "Bet365",
+      "at": "2026-12-13T16:09:46Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Brooklyn Nets v Boston Celtics",
+     "home": "Brooklyn Nets",
+     "away": "Boston Celtics",
+     "pick": "Boston Celtics",
+     "comp": "NBA",
+     "when": "2026-12-13T20:00Z",
+     "date": "2026-12-13",
+     "id": "401910098",
+     "pModel": 0.7831,
+     "p": 0.7831,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910098",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-13T20:00Z",
+      "home": "Brooklyn Nets",
+      "away": "Boston Celtics",
+      "neutral": false,
+      "pHome": 0.2169,
+      "pick": "Boston Celtics",
+      "confidence": 0.7831,
+      "tier": "Strong",
+      "eloH": 1397,
+      "eloA": 1658,
+      "gamesH": 269,
+      "gamesA": 308,
+      "hfa": 25,
+      "eloDiff": -235.6,
+      "line": {
+       "spread": 7.5,
+       "total": 212.5,
+       "mlH": 236.0,
+       "mlA": -289.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "121-116",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "118-91",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-08"
+       },
+       {
+        "r": "W",
+        "score": "119-111",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "101-109",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "W",
+        "score": "118-116",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "94-84",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "111-97",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-09"
+       },
+       {
+        "r": "W",
+        "score": "117-103",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "105-99",
+        "opp": "Charlotte Hornets",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "125-101",
+        "opp": "Dallas Mavericks",
+        "home": false,
+        "date": "2026-12-01"
+       }
+      ],
+      "recordH": {
+       "w": 8,
+       "l": 15,
+       "d": 0
+      },
+      "recordA": {
+       "w": 17,
+       "l": 8,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-10-27",
+        "home": "Boston Celtics",
+        "away": "Brooklyn Nets",
+        "score": "125-124"
+       },
+       {
+        "date": "2026-02-28",
+        "home": "Boston Celtics",
+        "away": "Brooklyn Nets",
+        "score": "148-111"
+       },
+       {
+        "date": "2026-01-24",
+        "home": "Brooklyn Nets",
+        "away": "Boston Celtics",
+        "score": "126-130"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.35,
+     "margin": 1.0384,
+     "opp": 3.36,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.33,
+      "BetVictor": 1.3
+     },
+     "pricedAt": "2026-12-13T13:26:37Z",
+     "implied": 0.7407,
+     "pTested": 0.7668,
+     "fair": 0.7133,
+     "edge": -0.037,
+     "basis": "model",
+     "firstOdds": 1.27,
+     "lastOdds": 1.31,
+     "lastBest": 1.31,
+     "lastAt": "2026-12-13T16:09:46Z",
+     "lastPricedAt": "2026-12-13T16:10:36Z",
+     "lockPrice": {
+      "odds": 1.31,
+      "best": 1.31,
+      "book": null,
+      "at": "2026-12-13T16:09:46Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-13T13:26:17Z",
+   "archivedAt": "2026-12-13T16:09:46Z"
   }
  ]
 }

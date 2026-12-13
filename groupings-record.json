@@ -1,14 +1,14 @@
 {
- "graded": "2026-12-13T13:26:40Z",
+ "graded": "2026-12-13T16:10:39Z",
  "overall": {
-  "groups": 178,
+  "groups": 179,
   "settled": 178,
   "won": 50,
   "z": -2.53,
   "lost": 128,
-  "pending": 0,
-  "legs": 636,
-  "legsWon": 454,
+  "pending": 1,
+  "legs": 638,
+  "legsWon": 456,
   "returned": 131.35,
   "staked": 178,
   "returnedBest": 135.85,
@@ -19,10 +19,10 @@
   "unitsReturned": 155.19,
   "unitsReturnedBest": 160.0,
   "clv": {
-   "n": 252,
-   "shortened": 92,
-   "drifted": 101,
-   "mean": -0.0022
+   "n": 254,
+   "shortened": 94,
+   "drifted": 102,
+   "mean": -0.002
   }
  },
  "cardLegsBySport": {
@@ -75,12 +75,12 @@
   }
  },
  "cardLive": {
-  "groups": 18,
+  "groups": 19,
   "settled": 18,
   "won": 2,
   "z": -2.61,
   "lost": 16,
-  "pending": 0,
+  "pending": 1,
   "legs": 54,
   "legsWon": 31,
   "returned": 5.03,
@@ -93,10 +93,10 @@
   "unitsReturned": 10.06,
   "unitsReturnedBest": 10.42,
   "clv": {
-   "n": 30,
-   "shortened": 6,
+   "n": 32,
+   "shortened": 8,
    "drifted": 15,
-   "mean": -0.0118
+   "mean": -0.0095
   }
  },
  "cardLiveRule": 14,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 190,
-   "won": 160,
-   "rate": 0.8421,
-   "quoted": 0.8732,
-   "returned": 177.76,
-   "ret": -0.0644
+   "n": 192,
+   "won": 162,
+   "rate": 0.8438,
+   "quoted": 0.8725,
+   "returned": 180.4,
+   "ret": -0.0604
   },
   "notAtBook": {
    "n": 402,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 60,
-     "won": 49,
-     "rate": 0.8167,
-     "quoted": 0.8273,
-     "returned": 57.6,
-     "ret": -0.04
+     "n": 62,
+     "won": 51,
+     "rate": 0.8226,
+     "quoted": 0.8265,
+     "returned": 60.24,
+     "ret": -0.0284
     },
     "notAtBook": {
      "n": 13,
@@ -773,6 +773,7 @@
    "ncaab|fairfield stags|le moyne dolphins|2026-12-13": -1,
    "ncaab|iowa hawkeyes|western illinois leathernecks|2026-12-13": 0,
    "ncaab|iowa state cyclones|north carolina central eagles|2026-12-13": 0,
+   "football|al kuwait|al fahaheel|2026-12-14": 0,
    "nba|san antonio spurs|la clippers|2026-12-14": 1.4,
    "nba|detroit pistons|brooklyn nets|2026-12-15": -1,
    "nba|boston celtics|washington wizards|2026-12-15": -1,
@@ -814,20 +815,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 83,
-   "landed": 64,
-   "rate": 0.7711,
-   "model": 0.8058,
-   "fair": 0.7687,
-   "zModel": -0.83
+   "legs": 84,
+   "landed": 65,
+   "rate": 0.7738,
+   "model": 0.8049,
+   "fair": 0.7686,
+   "zModel": -0.75
   },
   "caution": {
-   "legs": 80,
-   "landed": 56,
-   "rate": 0.7,
-   "model": 0.7793,
-   "fair": 0.72,
-   "zModel": -1.77
+   "legs": 81,
+   "landed": 57,
+   "rate": 0.7037,
+   "model": 0.7784,
+   "fair": 0.7204,
+   "zModel": -1.68
   },
   "against": {
    "legs": 4,
@@ -839,20 +840,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 69,
-    "landed": 55,
-    "rate": 0.7971,
-    "model": 0.8222,
-    "fair": 0.7866,
-    "zModel": -0.57
+    "legs": 70,
+    "landed": 56,
+    "rate": 0.8,
+    "model": 0.821,
+    "fair": 0.7862,
+    "zModel": -0.48
    },
    "caution": {
-    "legs": 39,
-    "landed": 31,
-    "rate": 0.7949,
-    "model": 0.8168,
-    "fair": 0.7707,
-    "zModel": -0.37
+    "legs": 40,
+    "landed": 32,
+    "rate": 0.8,
+    "model": 0.814,
+    "fair": 0.7701,
+    "zModel": -0.24
    },
    "against": {
     "legs": 4,
@@ -866,12 +867,12 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 56,
+   "groups": 57,
    "settled": 56,
    "won": 14,
    "z": -2.16,
    "lost": 42,
-   "pending": 0,
+   "pending": 1,
    "legs": 167,
    "legsWon": 110,
    "returned": 32.78,
@@ -884,10 +885,10 @@
    "unitsReturned": 56.62,
    "unitsReturnedBest": 57.5,
    "clv": {
-    "n": 113,
-    "shortened": 33,
+    "n": 115,
+    "shortened": 35,
     "drifted": 46,
-    "mean": -0.0077
+    "mean": -0.0071
    }
   },
   "Card 3x": {
@@ -1183,12 +1184,12 @@
   }
  },
  "card": {
-  "groups": 62,
+  "groups": 63,
   "settled": 62,
   "won": 16,
   "z": -1.73,
   "lost": 46,
-  "pending": 0,
+  "pending": 1,
   "legs": 186,
   "legsWon": 119,
   "returned": 43.64,
@@ -1201,10 +1202,10 @@
   "unitsReturned": 65.39,
   "unitsReturnedBest": 66.42,
   "clv": {
-   "n": 128,
-   "shortened": 41,
+   "n": 130,
+   "shortened": 43,
    "drifted": 53,
-   "mean": -0.0058
+   "mean": -0.0053
   }
  },
  "cardWide": {
@@ -1350,8 +1351,8 @@
   "z": -0.67,
   "lost": 5,
   "pending": 0,
-  "legs": 25,
-  "legsWon": 19,
+  "legs": 26,
+  "legsWon": 20,
   "returned": 6.88,
   "staked": 8,
   "returnedBest": 6.99,
@@ -1375,8 +1376,8 @@
   "z": -1.66,
   "lost": 20,
   "pending": 0,
-  "legs": 91,
-  "legsWon": 66,
+  "legs": 92,
+  "legsWon": 67,
   "returned": 17.29,
   "staked": 27,
   "returnedBest": 17.83,
@@ -1389,8 +1390,8 @@
   "clv": {
    "n": 62,
    "shortened": 24,
-   "drifted": 26,
-   "mean": -0.003
+   "drifted": 27,
+   "mean": -0.0032
   }
  },
  "cardListLong": {
@@ -1570,12 +1571,12 @@
    }
   },
   "14": {
-   "groups": 18,
+   "groups": 19,
    "settled": 18,
    "won": 2,
    "z": -2.61,
    "lost": 16,
-   "pending": 0,
+   "pending": 1,
    "legs": 54,
    "legsWon": 31,
    "returned": 5.03,
@@ -1588,21 +1589,21 @@
    "unitsReturned": 10.06,
    "unitsReturnedBest": 10.42,
    "clv": {
-    "n": 30,
-    "shortened": 6,
+    "n": 32,
+    "shortened": 8,
     "drifted": 15,
-    "mean": -0.0118
+    "mean": -0.0095
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 46,
+   "groups": 47,
    "settled": 46,
    "won": 12,
    "z": -1.67,
    "lost": 34,
-   "pending": 0,
+   "pending": 1,
    "legs": 137,
    "legsWon": 90,
    "returned": 31.42,
@@ -1615,10 +1616,10 @@
    "unitsReturned": 53.17,
    "unitsReturnedBest": 53.98,
    "clv": {
-    "n": 82,
-    "shortened": 23,
+    "n": 84,
+    "shortened": 25,
     "drifted": 35,
-    "mean": -0.0053
+    "mean": -0.0046
    }
   },
   "Daytime": {
@@ -1747,9 +1748,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Sileks",
@@ -1805,8 +1806,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8343,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 8.72,
        "rule12Fault": null,
        "r12": false
@@ -1839,7 +1840,7 @@
        "when": "2026-12-13T20:30:00Z",
        "odds": 1.13,
        "best": 1.14,
-       "lastOdds": 1.13,
+       "lastOdds": 1.14,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1873,9 +1874,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Sileks",
@@ -1911,8 +1912,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8343,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 8.72,
        "rule12Fault": null,
        "r12": false
@@ -1934,6 +1935,92 @@
        "status": "pending",
        "result": null,
        "opp": 10.18,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 3.06,
+     "p": 0.3368,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-13T15:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "Heart of Midlothian",
+       "event": "Heart of Midlothian v Motherwell",
+       "sport": "football",
+       "comp": "Premiership",
+       "when": "2026-12-13T15:00:00Z",
+       "odds": 1.48,
+       "best": 1.5,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.6561,
+       "status": "pending",
+       "result": null,
+       "opp": 5.89,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Modena",
+       "event": "Modena v Catanzaro",
+       "sport": "football",
+       "comp": "Serie B",
+       "when": "2026-12-13T18:30:00Z",
+       "odds": 1.53,
+       "best": 1.55,
+       "lastOdds": 1.5,
+       "lockOdds": 1.5,
+       "lockBest": 1.53,
+       "lockBook": "Bet365",
+       "est": false,
+       "p": 0.6556,
+       "status": "pending",
+       "result": null,
+       "opp": 5.75,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Boston Celtics",
+       "event": "Brooklyn Nets v Boston Celtics",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-13T20:00Z",
+       "odds": 1.35,
+       "best": 1.35,
+       "lastOdds": 1.31,
+       "lockOdds": 1.31,
+       "lockBest": 1.31,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7831,
+       "status": "pending",
+       "result": null,
+       "opp": 3.36,
        "rule12Fault": null,
        "r12": false
       }
