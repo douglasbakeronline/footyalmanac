@@ -49,7 +49,8 @@ class BreakRead(unittest.TestCase):
         self.assertIn("disagree", info["refused"])
         b = info["break"]
         self.assertEqual(b["from"], "2025-11-06")
-        self.assertEqual((b["before"], b["after"], b["afterDisagree"]), (6, 6, 5))
+        # "after" counts the pairs from the break to its last disagreement
+        self.assertEqual((b["before"], b["after"], b["afterDisagree"], b["tail"]), (6, 5, 5, 1))
         # off: openfootball's own scored rows are kept untouched
         self.assertIn(("2025-11-06", "Reading FC", "Stevenage FC", 2, 0), rows)
         self.assertEqual(len(rows), 12)
@@ -76,6 +77,26 @@ class BreakRead(unittest.TestCase):
     def test_mostly_right_after_is_not_a_break(self):
         rows, info = self.fill(n_after=10, wrong_after=3, on=True)
         self.assertIn("disagree", info["refused"])
+        self.assertNotIn("break", info)
+
+    def test_wrong_block_then_right_tail_names_the_break(self):
+        # en.3 2025-26: rounds 15-23 wrong, rounds 24-31 right, so the share
+        # read to the season's end fell under half (86 of about 184)
+        rows, info = self.fill(n_after=10, wrong_after=4)
+        b = info["break"]
+        self.assertEqual((b["from"], b["to"]), ("2025-11-06", "2025-11-09"))
+        self.assertEqual((b["after"], b["afterDisagree"], b["tail"]), (4, 4, 6))
+        line = S.prior_fill_line("en.3", "2025-26", info)
+        self.assertIn("4 of 4 from it to 2025-11-09 disagree, 6 after that agree", line)
+
+    def test_wrong_block_then_right_tail_fills_when_on(self):
+        rows, info = self.fill(n_after=10, wrong_after=4, on=True)
+        self.assertIsNone(info["refused"])
+        self.assertIn(("2025-11-06", "Reading FC", "Stevenage FC", 1, 0), rows)
+        self.assertEqual(len(rows), 6 + 10 + 2)
+
+    def test_a_short_wrong_block_in_a_right_tail_is_not_a_break(self):
+        rows, info = self.fill(n_after=12, wrong_after=3, on=True)
         self.assertNotIn("break", info)
 
     def test_too_few_before_is_not_a_break(self):

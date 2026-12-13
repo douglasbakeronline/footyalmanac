@@ -1711,7 +1711,12 @@ PRIOR_FILL_TRIAL = set()
 # that break; with PRIOR_FILL_BREAK on, openfootball's scored rows before it
 # stand and football-data's results are taken from it on, under the same
 # name map. Off until the first CI line is read: the line says "would take
-# football-data from it" (claude/prior-fill-break-2026-12-13.md).
+# football-data from it" (claude/prior-fill-break-2026-12-13.md). Since the
+# afternoon the share is read from the break to its last disagreement, not to
+# the season's end: en.3's rounds 24-31 agree, so its 86 wrong of about 184
+# fell under half while rounds 15-23 are nearly all wrong; the pairs after
+# the last disagreement agree by construction and are named as `tail`
+# (claude/prior-fill-break-window-2026-12-13.md).
 PRIOR_FILL_BREAK = False
 PRIOR_FILL_BREAK_SHARE = 0.5
 
@@ -1851,20 +1856,26 @@ def prior_fill(code, of_rows, fd_rows, today, check_min=None, break_on=None):
 def _prior_break(of_rows, pairs, check_min):
     """The date the disagreements start from, when the scored pairs before it
     are clean (check_min+ of them) and PRIOR_FILL_BREAK_SHARE+ of the check_min+
-    from it disagree; else None. A break is read on dated rows only."""
+    pairs from it to the last disagreement differ; else None. The pairs after
+    the last disagreement agree by construction and are counted as `tail`
+    (en.3 2025-26: rounds 15-23 wrong, rounds 24-31 right, so a share read to
+    the season's end fell under half, 13 Dec 2026). A break is read on dated
+    rows only."""
     scored = sorted((of_rows[i][0], (of_rows[i][3], of_rows[i][4]) != (f["hg"], f["ag"]))
                     for i, f in pairs.items() if of_rows[i][3] is not None and of_rows[i][0])
     first = next((d for d, bad in scored if bad), None)
     if first is None:
         return None
+    last = max(d for d, bad in scored if bad)
     before = [bad for d, bad in scored if d < first]
-    after = [bad for d, bad in scored if d >= first]
+    window = [bad for d, bad in scored if first <= d <= last]
+    tail = [bad for d, bad in scored if d > last]
     if len(before) < check_min or sum(before) > PRIOR_FILL_DISAGREE * len(before):
         return None
-    if len(after) < check_min or sum(after) < PRIOR_FILL_BREAK_SHARE * len(after):
+    if len(window) < check_min or sum(window) < PRIOR_FILL_BREAK_SHARE * len(window):
         return None
-    return {"from": first, "before": len(before), "after": len(after),
-            "afterDisagree": sum(after)}
+    return {"from": first, "to": last, "before": len(before), "after": len(window),
+            "afterDisagree": sum(window), "tail": len(tail)}
 
 
 def prior_fill_line(code, season, info):
@@ -1880,7 +1891,8 @@ def prior_fill_line(code, season, info):
                      + "; ".join(info["differ"]) + ")")
         if b:
             line += (f"; break {b['from']}: {b['before']} scored pairs before it clean, "
-                     f"{b['afterDisagree']} of {b['after']} from it disagree; "
+                     f"{b['afterDisagree']} of {b['after']} from it to {b.get('to')} disagree, "
+                     f"{b.get('tail', 0)} after that agree; "
                      f"would take football-data from it")
         return line
     verb = "filled" if (PRIOR_FILL and code not in PRIOR_FILL_TRIAL) else "would fill"
