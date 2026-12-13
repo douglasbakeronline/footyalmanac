@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-13T22:20:37Z",
+ "graded": "2026-12-13T23:09:32Z",
  "overall": {
   "groups": 179,
   "settled": 178,
@@ -7,8 +7,8 @@
   "z": -2.53,
   "lost": 128,
   "pending": 1,
-  "legs": 640,
-  "legsWon": 458,
+  "legs": 641,
+  "legsWon": 459,
   "returned": 131.35,
   "staked": 178,
   "returnedBest": 135.85,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 61,
-   "landed": 42,
-   "expected": 44.59,
-   "rate": 0.6885,
-   "quoted": 0.731,
-   "z": -0.76,
+   "legs": 62,
+   "landed": 43,
+   "expected": 45.37,
+   "rate": 0.6935,
+   "quoted": 0.7319,
+   "z": -0.69,
    "tripwire": false
   },
   "tennis": {
@@ -81,8 +81,8 @@
   "z": -2.61,
   "lost": 16,
   "pending": 1,
-  "legs": 54,
-  "legsWon": 31,
+  "legs": 55,
+  "legsWon": 32,
   "returned": 5.03,
   "staked": 18,
   "returnedBest": 5.21,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 15,
-   "landed": 8,
-   "expected": 11.58,
-   "rate": 0.5333,
-   "quoted": 0.7721,
-   "z": -2.22,
+   "legs": 16,
+   "landed": 9,
+   "expected": 12.36,
+   "rate": 0.5625,
+   "quoted": 0.7728,
+   "z": -2.02,
    "tripwire": false
   },
   "rugby": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 197,
-   "won": 167,
-   "rate": 0.8477,
-   "quoted": 0.8729,
-   "returned": 185.66,
-   "ret": -0.0576
+   "n": 198,
+   "won": 168,
+   "rate": 0.8485,
+   "quoted": 0.8734,
+   "returned": 186.66,
+   "ret": -0.0573
   },
   "notAtBook": {
    "n": 406,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 101,
-     "won": 90,
-     "rate": 0.8911,
-     "quoted": 0.9139,
-     "returned": 95.34,
-     "ret": -0.056
+     "n": 102,
+     "won": 91,
+     "rate": 0.8922,
+     "quoted": 0.9144,
+     "returned": 96.34,
+     "ret": -0.0555
     },
     "notAtBook": {
      "n": 384,
@@ -873,8 +873,8 @@
    "z": -2.16,
    "lost": 42,
    "pending": 1,
-   "legs": 167,
-   "legsWon": 110,
+   "legs": 168,
+   "legsWon": 111,
    "returned": 32.78,
    "staked": 56,
    "returnedBest": 33.35,
@@ -1190,8 +1190,8 @@
   "z": -1.73,
   "lost": 46,
   "pending": 1,
-  "legs": 186,
-  "legsWon": 119,
+  "legs": 187,
+  "legsWon": 120,
   "returned": 43.64,
   "staked": 62,
   "returnedBest": 44.36,
@@ -1577,8 +1577,8 @@
    "z": -2.61,
    "lost": 16,
    "pending": 1,
-   "legs": 54,
-   "legsWon": 31,
+   "legs": 55,
+   "legsWon": 32,
    "returned": 5.03,
    "staked": 18,
    "returnedBest": 5.21,
@@ -1604,8 +1604,8 @@
    "z": -1.67,
    "lost": 34,
    "pending": 1,
-   "legs": 137,
-   "legsWon": 90,
+   "legs": 138,
+   "legsWon": 91,
    "returned": 31.42,
    "staked": 46,
    "returnedBest": 31.92,
@@ -1960,9 +1960,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Heart of Midlothian",
@@ -2018,8 +2018,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7831,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "105-115",
        "opp": 3.36,
        "rule12Fault": null,
        "r12": false
