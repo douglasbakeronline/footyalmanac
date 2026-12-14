@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-14T21:09:41Z",
+ "graded": "2026-12-14T22:42:07Z",
  "overall": {
   "groups": 176,
   "settled": 174,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 158.63,
   "clv": {
    "n": 259,
-   "shortened": 95,
+   "shortened": 96,
    "drifted": 105,
-   "mean": -0.0024
+   "mean": -0.0023
   }
  },
  "cardLegsBySport": {
@@ -94,9 +94,9 @@
   "unitsReturnedBest": 16.7,
   "clv": {
    "n": 36,
-   "shortened": 9,
+   "shortened": 10,
    "drifted": 17,
-   "mean": -0.0111
+   "mean": -0.01
   }
  },
  "cardLiveRule": 14,
@@ -899,9 +899,9 @@
    "unitsReturnedBest": 63.78,
    "clv": {
     "n": 119,
-    "shortened": 36,
+    "shortened": 37,
     "drifted": 48,
-    "mean": -0.0077
+    "mean": -0.0073
    }
   },
   "Card 3x": {
@@ -1216,9 +1216,9 @@
   "unitsReturnedBest": 72.7,
   "clv": {
    "n": 134,
-   "shortened": 44,
+   "shortened": 45,
    "drifted": 55,
-   "mean": -0.0059
+   "mean": -0.0056
   }
  },
  "cardWide": {
@@ -1603,9 +1603,9 @@
    "unitsReturnedBest": 16.7,
    "clv": {
     "n": 36,
-    "shortened": 9,
+    "shortened": 10,
     "drifted": 17,
-    "mean": -0.0111
+    "mean": -0.01
    }
   }
  },
@@ -1630,9 +1630,9 @@
    "unitsReturnedBest": 60.26,
    "clv": {
     "n": 88,
-    "shortened": 26,
+    "shortened": 27,
     "drifted": 37,
-    "mean": -0.0055
+    "mean": -0.005
    }
   },
   "Daytime": {
@@ -1899,7 +1899,7 @@
        "when": "2026-12-15T02:00Z",
        "odds": 1.51,
        "best": 1.51,
-       "lastOdds": 1.56,
+       "lastOdds": 1.52,
        "lockOdds": 1.56,
        "lockBest": 1.56,
        "lockBook": null,
@@ -1965,7 +1965,7 @@
        "when": "2026-12-15T01:00Z",
        "odds": 1.36,
        "best": 1.36,
-       "lastOdds": 1.36,
+       "lastOdds": 1.34,
        "lockOdds": 1.36,
        "lockBest": 1.36,
        "lockBook": null,
