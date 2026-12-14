@@ -11,6 +11,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -32,6 +33,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -55,6 +57,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -76,6 +79,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -99,6 +103,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -120,6 +125,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -143,6 +149,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": true,
     "passWeekAgo": false,
@@ -164,6 +171,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": true,
     "passWeekAgo": false,
@@ -187,6 +195,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -208,6 +217,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -231,6 +241,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -252,6 +263,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -275,6 +287,7 @@
      "pass": true
     },
     "applied": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -290,19 +303,20 @@
    "offset": {
     "all": {
      "gain": -0.0007,
-     "n": 1800,
+     "n": 1802,
      "pWorse": 0.787,
      "pass": false
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1929,
+    "picks": 1931,
     "top": {
      "gain": -0.0005,
-     "n": 1491,
+     "n": 1493,
      "pWorse": 0.687,
      "pass": false
     },
@@ -319,6 +333,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -340,6 +355,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -363,6 +379,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -384,6 +401,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -407,6 +425,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -428,6 +447,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -451,6 +471,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -472,6 +493,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -495,6 +517,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -516,6 +539,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -539,17 +563,17 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-14T00:49:15Z",
+ "generated": "2026-12-14T01:02:01Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8842,
-   "n": 1174,
-   "quoted": 0.8787,
+   "landed": 0.8844,
+   "n": 1176,
+   "quoted": 0.8788,
    "recent": {
-    "landed": 0.8944,
-    "n": 587,
-    "quoted": 0.8999,
+    "landed": 0.8947,
+    "n": 589,
+    "quoted": 0.9002,
     "z": -0.45
    },
    "state": "on quote",
@@ -1197,13 +1221,13 @@
    "z": -0.6
   },
   {
-   "landed": 0.7663,
-   "n": 1746,
-   "quoted": 0.7849,
+   "landed": 0.7666,
+   "n": 1748,
+   "quoted": 0.7851,
    "recent": {
-    "landed": 0.7407,
-    "n": 1126,
-    "quoted": 0.7846,
+    "landed": 0.7411,
+    "n": 1128,
+    "quoted": 0.785,
     "z": -3.78
    },
    "state": "on quote",
@@ -1253,32 +1277,32 @@
    "z": -2.54
   },
   {
-   "landed": 0.9279,
-   "n": 638,
-   "quoted": 0.9207,
+   "landed": 0.9281,
+   "n": 640,
+   "quoted": 0.9209,
    "recent": {
-    "landed": 0.9227,
-    "n": 427,
-    "quoted": 0.9234,
+    "landed": 0.9231,
+    "n": 429,
+    "quoted": 0.9237,
     "z": -0.05
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
-   "z": 0.68
+   "z": 0.69
   },
   {
-   "landed": 0.9277,
-   "n": 636,
-   "quoted": 0.9209,
+   "landed": 0.9279,
+   "n": 638,
+   "quoted": 0.9211,
    "recent": {
-    "landed": 0.9224,
-    "n": 425,
-    "quoted": 0.9237,
-    "z": -0.11
+    "landed": 0.9227,
+    "n": 427,
+    "quoted": 0.924,
+    "z": -0.1
    },
    "state": "on quote",
    "tag": "ncaab: on the Daily List",
-   "z": 0.64
+   "z": 0.65
   },
   {
    "landed": 0.69,
