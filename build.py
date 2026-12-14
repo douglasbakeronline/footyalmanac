@@ -221,9 +221,9 @@ def unrated_why(src, prior_name, cur_name, team):
 def fdx_next_line(fixtures, start, end, info, fdx=None, keep=8):
     """14 Dec 2026: the football-data.co.uk leagues' fixtures this run, one
     line: per league the season's played rows and its unplayed rows inside
-    the window, then what the next-round file held (rows, whether its header
-    is tab-separated, its columns when Country or League is missing, and the
-    Country / League pairs when none is ours). Log only."""
+    the window, then what the next-round file held (rows, how many are ours,
+    its columns when Country or League is missing, and the Country / League
+    pairs when none is ours). Log only."""
     fdx = S.FDX if fdx is None else fdx
     lo, hi = start.isoformat(), end.isoformat()
     parts = []
@@ -240,8 +240,6 @@ def fdx_next_line(fixtures, start, end, info, fdx=None, keep=8):
     ours = {(v[1], v[2]) for v in fdx.values()}
     mine = sum(n for k, n in f.get("pairs", {}).items() if k in ours)
     tail = f"; file {f.get('rows', 0)} rows ({f.get('bytes', 0)} bytes), {mine} ours"
-    if not f.get("tabs"):
-        tail += ", header not tab-separated"
     flds = f.get("fields") or []
     if "Country" not in flds or "League" not in flds:
         tail += ", columns: " + ", ".join(flds[:12])

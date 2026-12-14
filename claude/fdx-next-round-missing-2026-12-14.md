@@ -35,3 +35,18 @@ round under football-data's spelling, all or nothing on names, as
 Card effect: Swiss, Polish and Romanian football are not core leagues
 (`CARD_CORE_ONLY`), so the Card gains nothing directly; the Daily List,
 reserve, Edge flag (football-data leagues) and the List card do.
+
+## The cause, read in CI (14 Dec 2026, 05:01 UTC build of #786)
+
+"football-data next round: ch.1 96 played, 0 in window; fin.1 179; irl.1
+181; pol.1 151; rou.1 144 ...; file 50 rows (5833 bytes), 0 ours, header not
+tab-separated, columns: Country,League,Date,Time,Home,Away,PSH,...,B365A".
+The file is comma-separated. Read as tab-separated since 27 Sep 2026, every
+row was one field, so no Country or League ever matched. The fix
+(`sources._fdx_delim`) reads the delimiter from the header line, a tab only
+when the header has one. Tested on that real header (`tests/test_fdx_next_line.py`).
+The next build's line should read "N ours" with in-window rows for the
+leagues in season (Switzerland, Poland and Romania play to about 20 Dec).
+The file carries only the next round, so these leagues fill mostly
+weekends, as the September release said. They reach the Daily List only
+through the usual bar (a tested rate of 80%+ on games never tuned on).

@@ -621,10 +621,22 @@ def fdx_rows(code, season, cache_dir=None):
 FDX_NEXT = {}
 
 
+def _fdx_delim(text):
+    """The next-round file's delimiter, read from its header line: a tab when
+    the header has one, else a comma. The file was read as tab-separated from
+    27 Sep 2026, but football-data writes it with commas (the first CI read of
+    the "football-data next round:" line, 14 Dec 2026: 50 rows, header
+    "Country,League,Date,Time,Home,Away,..."), so every row came back as one
+    field and no Swiss, Polish, Romanian, Finnish or Irish fixture reached the
+    board."""
+    first = (text or "").splitlines()[:1]
+    return "\t" if first and "\t" in first[0] else ","
+
+
 def fdx_next_read(text):
     """The next-round file's header, delimiter, row count and Country / League
     pairs, as read with the delimiter fdx_upcoming uses."""
-    rd = csv.DictReader(io.StringIO(text or ""), delimiter="\t")
+    rd = csv.DictReader(io.StringIO(text or ""), delimiter=_fdx_delim(text))
     pairs, n = {}, 0
     for r in rd:
         n += 1
@@ -636,13 +648,14 @@ def fdx_next_read(text):
 
 
 def fdx_upcoming(code, cache_dir=None):
-    """The next round from new_league_fixtures.csv (tab-separated)."""
+    """The next round from new_league_fixtures.csv (comma-separated; a tab
+    header still reads, _fdx_delim)."""
     _, country, league = FDX[code]
     text = _fdx_text("/new_league_fixtures.csv", cache_dir)
     if "file" not in FDX_NEXT:
         FDX_NEXT["file"] = fdx_next_read(text)
     out = []
-    for r in csv.DictReader(io.StringIO(text), delimiter="\t"):
+    for r in csv.DictReader(io.StringIO(text), delimiter=_fdx_delim(text)):
         if (r.get("Country") or "").strip() != country or (r.get("League") or "").strip() != league:
             continue
         d = _fdx_date(r.get("Date") or "")

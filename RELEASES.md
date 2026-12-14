@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-fdx-comma: Switzerland, Poland and Romania back on the board (tag pending)
+
+**For a reader:** Switzerland's Super League, Poland's Ekstraklasa and Romania's Superliga (and Finland and Ireland when in season) have upcoming fixtures on the board again, rated like any league and eligible for the Daily List on the usual bar. They had been missing since 27 Sep 2026.
+
+**Evidence:** the first CI read of "football-data next round:" (#786, 14 Dec 05:01 UTC): 50 rows, 0 matched, header "Country,League,Date,Time,Home,Away,...". The file is comma-separated; the reader split on tabs. `claude/fdx-next-round-missing-2026-12-14.md`.
+
+**Files:** `sources.py` (`_fdx_delim`, `fdx_upcoming`, `fdx_next_read`), `build.py` (`fdx_next_line` drops the tab remark), `tests/test_fdx_next_line.py`, the note.
+
+**Not changed:** results reading, ratings, the list bar, any card rule (these leagues are not core: `CARD_CORE_ONLY`). CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge commit; the five leagues lose their upcoming fixtures again.
+
 ## 2026-12-14-fdx-next-round: why football-data's leagues never reach the board, named in the build log (tag pending)
 
 **For a reader:** nothing changes on the page yet. Switzerland's, Poland's and Romania's top flights (and Finland and Ireland in season) have had no league fixture on the board since August though their tables fill; the build log now says why, so the next fix can bring them back.
