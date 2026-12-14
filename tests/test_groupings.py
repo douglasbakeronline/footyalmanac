@@ -295,6 +295,10 @@ class PriceSpend(unittest.TestCase):
         E = G.board_estimates(L, {**P, "nba|e|f": {"o": 1.55, "past": True}})
         self.assertEqual(E, {"nba|c|d": {"p": "C", "o": 1.2}, "tennis|ana|bea": {"p": "Bea", "o": 1.3}})
         self.assertFalse(set(E) & set(P))   # an estimate never sits in prices
+        # a list pick with no tested rate (context_only) takes its own estimate
+        X = G.context_only({"sport": "tennis", "players": ["Liv", "Mia"], "pick": "Mia", "pModel": 0.93})
+        self.assertEqual(G.board_estimates([X], {})["tennis|liv|mia"], {"p": "Mia", "o": round(1 / (0.93 * G.MARGIN), 2)})
+        self.assertNotIn("odds", X)   # the leg itself is left as it was
 
     def test_board_prices_real_prices_only(self):
         L = [{"sport": "nba", "home": "A", "away": "B", "pick": "A", "odds": 1.4, "best": 1.45, "bestBook": "Bet365",
