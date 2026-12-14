@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-list-bar: Daily List bar replay rerun (tag pending)
+
+**What changed:** nothing for a reader. A dated note in `claude/daily-list.md`.
+**Evidence:** `tools/list_bar_replay.py`, fit season 8,951 win picks, 80% bar n=111 hit 82.0%; paired bootstrap vs 80%: 70% -4.5 (-9.9 to +1.0), 75% -1.5, 77.5% +0.4 (-3.0 to +3.6), 85% -11.7 (-21.1 to -3.4). Check season 2,888 picks, 80% n=20; 77.5% +5.3 (-2.6 to +13.9). No league has 30 calls at 80%.
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+**Not changed:** `LIST_MIN`, no per-league bars.
+**Roll back:** revert the commit.
+
 ## 2026-12-14-fdx-comma: Switzerland, Poland and Romania back on the board (tag pending)
 
 **For a reader:** Switzerland's Super League, Poland's Ekstraklasa and Romania's Superliga (and Finland and Ireland when in season) have upcoming fixtures on the board again, rated like any league and eligible for the Daily List on the usual bar. They had been missing since 27 Sep 2026.
