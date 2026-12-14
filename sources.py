@@ -613,10 +613,34 @@ def fdx_rows(code, season, cache_dir=None):
     return out
 
 
+# 14 Dec 2026: what the next-round file held on this run, for the build log's
+# "football-data next round:" line (build.fdx_next_line). No Swiss, Polish or
+# Romanian league fixture has reached the board or the prediction archive
+# since August (0 of 1,233 rows on 13 Dec) though their tables fill, so the
+# line names the file's shape and the Country / League pairs it carries.
+FDX_NEXT = {}
+
+
+def fdx_next_read(text):
+    """The next-round file's header, delimiter, row count and Country / League
+    pairs, as read with the delimiter fdx_upcoming uses."""
+    rd = csv.DictReader(io.StringIO(text or ""), delimiter="\t")
+    pairs, n = {}, 0
+    for r in rd:
+        n += 1
+        k = ((r.get("Country") or "").strip(), (r.get("League") or "").strip())
+        pairs[k] = pairs.get(k, 0) + 1
+    first = (text or "").splitlines()[:1]
+    return {"bytes": len(text or ""), "rows": n, "fields": list(rd.fieldnames or []),
+            "tabs": "\t" in (first[0] if first else ""), "pairs": pairs}
+
+
 def fdx_upcoming(code, cache_dir=None):
     """The next round from new_league_fixtures.csv (tab-separated)."""
     _, country, league = FDX[code]
     text = _fdx_text("/new_league_fixtures.csv", cache_dir)
+    if "file" not in FDX_NEXT:
+        FDX_NEXT["file"] = fdx_next_read(text)
     out = []
     for r in csv.DictReader(io.StringIO(text), delimiter="\t"):
         if (r.get("Country") or "").strip() != country or (r.get("League") or "").strip() != league:
