@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-14T01:33:51Z",
+ "graded": "2026-12-14T01:53:10Z",
  "overall": {
   "groups": 179,
   "settled": 179,
@@ -1324,10 +1324,10 @@
  },
  "cardWithdrawn": {
   "groups": 17,
-  "settled": 13,
+  "settled": 14,
   "won": 4,
-  "expected": 5.0189,
-  "unitsStaked": 26.0,
+  "expected": 5.4074,
+  "unitsStaked": 28.0,
   "unitsReturned": 19.02,
   "from": "2026-11-26"
  },
