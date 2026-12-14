@@ -1,0 +1,86 @@
+{
+ "football|al kuwait|al fahaheel": {
+  "at": "2026-12-14T12:54:43Z",
+  "away": "Al Fahaheel",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Al Kuwait",
+  "news": "nothing significant",
+  "numbers": "Al Kuwait 1st, 25 points from 9, goals 32-6, unbeaten in the league; Al Fahaheel 7th, 11 points from 10, goals 16-17, league form drawn, lost, drawn, lost, lost.",
+  "pick": "Al Kuwait",
+  "reads": 1,
+  "reason": "Al Kuwait top and unbeaten in the league, Al Fahaheel seventh and winless in four league games; Al Kuwait won the last three meetings by four or more.",
+  "sources": [
+   {
+    "title": "Al Kuwait vs Al Fahaheel predictions and stats, 14 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/al-kuwait-vs-al-fahaheel-predictions-tips-14-dec-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-14T14:20:00Z"
+ },
+ "tennis|aneta laboutkova|lisa pigato": {
+  "at": "2026-12-14T12:54:43Z",
+  "away": "Lisa Pigato",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Aneta Laboutkova",
+  "news": "nothing significant",
+  "numbers": "Pigato 42 wins and 17 losses this season, ranked about 115, played Angers WTA 125 early December; Laboutkova came through qualifying.",
+  "pick": "Lisa Pigato",
+  "reads": 1,
+  "reason": "Pigato, ranked about 115 and sixth seed, has a strong season and faces a qualifier; no injury or retirement reported.",
+  "sources": [
+   {
+    "title": "Lisa Pigato player page",
+    "url": "https://en.tennistemple.com/player/lisa-pigato"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-14T16:30:00Z"
+ },
+ "tennis|liv boulard|mariam bolkvadze": {
+  "at": "2026-12-14T12:54:43Z",
+  "away": "Mariam Bolkvadze",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Liv Boulard",
+  "news": "nothing found",
+  "numbers": "Bolkvadze ranked about 293 with no recent results found; Boulard a qualifier, ranking not found.",
+  "pick": "Mariam Bolkvadze",
+  "reads": 1,
+  "reason": "No reliable current form or fitness news found for Bolkvadze or Boulard this week.",
+  "sources": [
+   {
+    "title": "Mariam Bolkvadze on Flashscore",
+    "url": "https://www.flashscore.com/team/bolkvadze-mariam/vySLbjQG"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-14T15:00:00Z"
+ },
+ "tennis|lucie nguyen tan|joanna garland": {
+  "at": "2026-12-14T12:54:43Z",
+  "away": "Joanna Garland",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Lucie Nguyen Tan",
+  "news": "nothing significant",
+  "numbers": "Garland 23 wins and 7 losses this season on the page, ranked about 138; Nguyen Tan is a wildcard with no ranking found.",
+  "pick": "Joanna Garland",
+  "reads": 1,
+  "reason": "Garland, ranked about 138 and seeded, won W75 titles in Brisbane and Sydney in November and meets a wildcard; no injury reported.",
+  "sources": [
+   {
+    "title": "Joanna Garland player page",
+    "url": "https://en.tennistemple.com/player/joanna-garland"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-14T13:30:00Z"
+ }
+}
