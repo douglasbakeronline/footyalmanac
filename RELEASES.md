@@ -3,6 +3,17 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-bookies-doubt-note: the Bookies mark said in words, marked picks moved down (tag pending)
+
+**For a reader:** a Daily List or reserve pick the bookies price well longer than its rating now says so in a line under the row ("Bookies doubt it · weak slip leg", the bookies' price beside what a pick rated that high would cost), and sits at the foot of its day below the unmarked picks. The slip checker reads such a leg as Wary. Douglas, 14 Dec 2026, after the heavy-losses review: "Ok can you mark that somehow".
+
+**Evidence:** `claude/heavy-losses-review-2026-12-14.md`: 8 of the 24 heavy losses at 80%+ (28 Sep to 13 Dec) were picks the bookies priced 1.27 to 1.77; list picks at 80%+ the bookies rated 5+ points under lost about one in three v one in sixteen. `claude/bookies-doubt-note-2026-12-14.md`.
+
+**Files:** `index.html` (`bookNote`, `dayRows`, the slip checker's `legs`), the note, CLAUDE.md, RELEASES.md.
+
+**Not changed:** `BOOK_GAP` (10), the Bookies chip, the star, any card, slip, email or model number. Not a veto (`claude/list-card-nobookies-2026-11-28.md`).
+
+**Roll back:** `git revert` the merge commit.
 ## 2026-12-14-est-price-untested: the Est chip on list picks with no tested rate (tag pending)
 
 **What changed:** list and reserve picks whose band has no tested rate yet (Liv Boulard v Mariam Bolkvadze at 93% and Maria Timofeeva v Emma Lene at 90%, the top two Limoges picks on 14 Dec) now carry the Est chip too. They never reach the price pool (`context_only`), so the first release left them blank. Douglas, 14 Dec 2026: "Still not see any odds".
