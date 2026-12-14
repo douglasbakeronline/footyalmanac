@@ -52,6 +52,14 @@ MATCH_V = 2
 CACHE_TTL = 2 * 3600
 NEAR_H = 3             # hours between the graded start and API-Sports' start
 KEEP_DAYS = 60         # agreeing games remembered this long
+# 14 Dec 2026: a score API-Sports gives another way is read again from a list
+# fetched later before it counts as a disagreement (`reads`, CONFIRM_READS).
+# The three rugby disagreements of 12-13 Dec (Racing 92 52-24 Gloucester,
+# Benetton 43-19 Lyon, Cheetahs 26-29 Dragons) were API-Sports short by a
+# conversion or a converted try, and the graded ESPN scores matched the full
+# time on rugby365 and RugbyPass: a list read soon after full time can carry a
+# score that had not caught up (claude/sports-check-second-read-2026-12-14.md).
+CONFIRM_READS = 2
 LOG_NAMES = 5
 
 
@@ -155,7 +163,7 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
     agree = {k: v for k, v in agree.items() if v >= cut}
     days = {(now.date() - timedelta(days=1)).isoformat(), now.date().isoformat()}
     want = [r for r in rows if str(r["when"])[:10] in days and str(r["id"]) not in agree
-            and str(r["id"]) not in dis and missed.get(str(r["id"]), 0) < MAX_TRIES]
+            and (str(r["id"]) not in dis or _doubt(dis[str(r["id"])])) and missed.get(str(r["id"]), 0) < MAX_TRIES]
     key = os.environ.get("API_FOOTBALL_KEY")
     frugal = bool(os.environ.get("AF_FRUGAL"))
     if not want:
@@ -176,7 +184,7 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
     led = _load(led_path, {}) or {}
     if led.get("day") != uk_day:
         led = {"day": uk_day, "used": {}}
-    lists, calls, last = {}, 0, {}
+    lists, calls, last, fresh = {}, 0, {}, set()
 
     def games(host, d):
         nonlocal calls
@@ -204,6 +212,7 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
                 else:
                     with open(cpath, "w") as f:
                         json.dump(out, f)
+                    fresh.add((host, d))
             except Exception as e:
                 log.append(f"sports check: {host.split('.')[1]} {d}: {type(e).__name__}")
                 out = None
@@ -211,12 +220,15 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         return out
 
     ok = bad = 0
-    named, unmatched = [], []
+    named, unmatched, doubts, corrected = [], [], [], []
     for r in sorted(want, key=lambda r: r["when"]):
         rid = str(r["id"])
-        gl = games(G.AS_HOST[r["sport"]], str(r["when"])[:10])
+        host, gd = G.AS_HOST[r["sport"]], str(r["when"])[:10]
+        gl = games(host, gd)
         if gl is None:
             continue                       # no list this run: not counted as a try
+        if rid in dis and (host, gd) not in fresh:
+            continue                       # a doubt is read again only from a list fetched this run
         m = match(r, gl)
         if not m or m[1] not in FINISHED or None in m[4]:
             missed[rid] = missed.get(rid, 0) + 1
@@ -227,12 +239,20 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         missed.pop(rid, None)
         gid, _, h, a, score = m
         if score == list(r["score"]):
+            if rid in dis:
+                corrected.append(rid)
+            dis.pop(rid, None)
             agree[rid] = str(r["when"])[:10]; ok += 1
         else:
+            reads = (dis.get(rid) or {}).get("reads", 0) + 1
             dis[rid] = {"sport": r["sport"], "date": str(r["when"])[:10], "when": r["when"], "home": r["home"],
                         "away": r["away"], "graded": list(r["score"]), "as": score, "asHome": h, "asAway": a,
-                        "asId": gid, "sim": [_sim(h, r["home"]), _sim(a, r["away"])]}
-            bad += 1; named.append(rid)
+                        "asId": gid, "sim": [_sim(h, r["home"]), _sim(a, r["away"])], "reads": reads,
+                        "readAt": now.strftime("%Y-%m-%dT%H:%MZ")}
+            if reads >= CONFIRM_READS:
+                bad += 1; named.append(rid)
+            else:
+                doubts.append(rid)
     if calls:
         _write(led_path, led)
     _write(path, {"agree": agree, "missed": missed, "disagree": dis, "v": MATCH_V})
@@ -245,7 +265,19 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         e = dis[rid]
         log.append(f"  {e['home']} v {e['away']} {e['date']} graded {e['graded'][0]}-{e['graded'][1]}, "
                    f"API-Sports {e['as'][0]}-{e['as'][1]} ({e['asHome']} v {e['asAway']})")
+    if doubts:
+        log.append(f"  sports check to read again: {len(doubts)}: " + "; ".join(
+            f"{dis[k]['home']} v {dis[k]['away']} graded {dis[k]['graded'][0]}-{dis[k]['graded'][1]}, "
+            f"API-Sports {dis[k]['as'][0]}-{dis[k]['as'][1]}" for k in doubts[:LOG_NAMES]))
+    if corrected:
+        log.append(f"  sports check: {len(corrected)} score(s) API-Sports had given another way now agree")
     return len(want), ok, bad
+
+
+def _doubt(e):
+    """A disagreement read once, to be read again (14 Dec 2026). An entry
+    written before reads were counted has no "reads" and stands as it was."""
+    return "reads" in e and e["reads"] < CONFIRM_READS
 
 
 def disagreements(here=HERE):
@@ -253,6 +285,8 @@ def disagreements(here=HERE):
     date and its UK date (a leg's archived date is the UK day)."""
     out = {}
     for e in ((_load(os.path.join(here, "periods", STATE), {}) or {}).get("disagree") or {}).values():
+        if _doubt(e):
+            continue
         t = G.parse(e.get("when"))
         dates = {e.get("date")}
         if t:
