@@ -4426,6 +4426,25 @@ def board_prices(L):
                                           **({"lop": 1} if lopsided(l) else {})}
     return out
 
+def board_estimates(L, have=()):
+    """14 Dec 2026 (Douglas, on the WTA 125 in Limoges, which no feed prices:
+    "I'm not seeing any odds"; he had asked on 15 Nov for an estimate where a
+    price is missing): {sport|home|away: {p, o}} for every leg with no
+    bookmaker price, o the build's own estimate (the model's price less
+    MARGIN). Kept apart from board_prices on purpose: nothing that reads
+    `prices` (the Short mark, Prime, Upset watch, the college price floor,
+    the slips) ever sees an estimate, and the page marks it Est. `have` is
+    the keys a real or last-known price already covers. Display only."""
+    out = {}
+    for l in L:
+        if not l.get("est") or not l.get("odds"): continue
+        h, a = _lb_sides(l)
+        if not h or not a: continue
+        k = _lb_key(l["sport"], h, a)
+        if k in have: continue
+        out[k] = {"p": l.get("pick"), "o": l["odds"]}
+    return out
+
 PAST_PRICE_DAYS = (-1, 0)   # yesterday's and today's pool files
 
 def past_prices(have, now=None, pool_dir=None):
@@ -5089,6 +5108,7 @@ def main():
                      "avoid": avoid_list(dl),
                      "dropped": sum(1 for e in log if e["at"] == iso(now))})
         report.setdefault("review", {})[d] = days[-1]["review"]
+    prices = {**past_prices(set(), now), **board_prices(L)}
     out = {"generated": iso(now), "bands": BANDS,
            "kinds": [{"name": n, "legs": k, "minChance": f, "risk": RISK.get(n)} for n, k, f, _, _ in GROUP_KINDS + WIDE_KINDS]
                     + [{"name": n, "legs": list(MULT_LEGS), "minChance": f, "risk": RISK.get(n), "target": lo}
@@ -5112,7 +5132,10 @@ def main():
            # 10 Nov 2026: each list pick's William Hill mark, for the page
            "listBooks": list_books_page(L, dates, now),
            # 11 Nov 2026: a bookmaker price for every priced game, every sport
-           "prices": {**past_prices(set(), now), **board_prices(L)},
+           "prices": prices,
+           # 14 Dec 2026: the build's estimate for a game no source priced, marked
+           # Est on the row and never read as a price (board_estimates)
+           "estPrices": board_estimates(L, prices),
            # 12 Nov 2026: the context check's verdict on every read pick, keyed like
            # listBooks, for the Daily List, Starred and the slip checker (display only)
            "contexts": context_page(L + XL),

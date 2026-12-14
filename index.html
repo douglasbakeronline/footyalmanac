@@ -1696,6 +1696,7 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .bkchip.off{color:var(--red);border-color:currentColor}
 .bkchip.none{color:var(--mute);border-style:dashed;font-weight:600}
 .bkchip.past{color:var(--mute)}   /* 19 Nov 2026: the last price before a started game's kick-off */
+.bkchip.est{color:var(--mute);border-style:dashed}   /* 14 Dec 2026: the build's estimate, no bookmaker price (estChip) */
 .conf .bkchip{display:table;margin-left:auto}
 /* 23 Nov 2026: every reserve row says so, so it never reads as a list pick. */
 .resvtag{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px dashed var(--ink-2);border-radius:3px;
@@ -3585,7 +3586,18 @@ function cxOffGame(g, sport){
 function hillChip(sport, home, away){
   const G = window.__GROUPINGS__, k = lbKey(sport, home, away), m = G && G.listBooks && G.listBooks[k];
   if(m && (m.h || m.b || m.c)) return bookChip(m.h ? m.h : m.b ? 0 : m.c ? -1 : null, m.x);
-  return priceChip(G && G.prices && G.prices[k]);
+  const q = G && G.prices && G.prices[k];
+  return q ? priceChip(q) : estChip(G && G.estPrices && G.estPrices[k]);
+}
+/* 14 Dec 2026 (Douglas, on the WTA 125 in Limoges, which no feed prices:
+   "I'm not seeing any odds"): a game no source priced shows the build's own
+   estimate (groupings.board_estimates: the model's price less a typical
+   margin), dashed and marked Est so it never reads as a bookmaker's price.
+   Kept out of G.prices, so no filter, mark or slip ever reads it. */
+function estChip(e){
+  if(!e || !e.o) return "";
+  const who = e.p ? ` for ${ogEsc(e.p)}` : "";
+  return `<span class="bkchip est" title="No bookmaker price found${who}. This is the site's estimate: the model's chance as a price, less a typical bookmaker margin. Not a price any bookmaker offered; check your bookmaker. Display only.">Est<b>${(+e.o).toFixed(2)}</b></span>`;
 }
 /* 11 Nov 2026, Douglas: "We need to get a grip on odds for all games". Every
    game the build priced from a bookmaker (groupings.board_prices), on every

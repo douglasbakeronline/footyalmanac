@@ -285,6 +285,17 @@ class PriceSpend(unittest.TestCase):
         day, month = G.odds_api_caps({"left": 20000, "days": {}}, now)        # a paid plan: 20 days left
         self.assertEqual(day, int((20000 - G.ODDS_API_FLOOR) / 20)); self.assertEqual(month, 20000)
 
+    def test_board_estimates_apart_from_prices(self):
+        L = [{"sport": "nba", "home": "A", "away": "B", "pick": "A", "odds": 1.4},
+             {"sport": "nba", "home": "C", "away": "D", "pick": "C", "odds": 1.2, "est": True},
+             {"sport": "tennis", "players": ["Ana", "Bea"], "pick": "Bea", "odds": 1.3, "est": True},
+             {"sport": "nba", "home": "E", "away": "F", "pick": "E", "odds": 1.6, "est": True},
+             {"sport": "nba", "home": "G", "away": "H", "pick": "G", "est": True}]
+        P = G.board_prices(L)
+        E = G.board_estimates(L, {**P, "nba|e|f": {"o": 1.55, "past": True}})
+        self.assertEqual(E, {"nba|c|d": {"p": "C", "o": 1.2}, "tennis|ana|bea": {"p": "Bea", "o": 1.3}})
+        self.assertFalse(set(E) & set(P))   # an estimate never sits in prices
+
     def test_board_prices_real_prices_only(self):
         L = [{"sport": "nba", "home": "A", "away": "B", "pick": "A", "odds": 1.4, "best": 1.45, "bestBook": "Bet365",
               "books": 6, "bookOdds": {"William Hill": 1.42}, "pricedAt": "t"},

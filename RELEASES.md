@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-est-price-chip: an Est price on rows no bookmaker prices (tag pending)
+
+**What changed:** a game no price source covers now shows the site's own estimate on its row, a dashed grey "Est 1.19" chip, where it showed nothing. Douglas, 14 Dec 2026, on the WTA 125 in Limoges (the whole tennis board this week): "I'm not seeing any odds"; on 15 Nov he had asked for an estimate wherever a price is missing, which only Scale had.
+
+**Evidence:** the 13 Dec 23:05 build (run 49176522804): 15 Limoges matches, none priced. Pinnacle has no Limoges listing ("competition not on the feed"), The Odds API has no key for it ("no key WTA Open BLS de Limoges"), Betfair is still blocked from GitHub's runners and Matchbook has no key. `board_prices` drops estimates by design, so every tennis row had no chip.
+
+**How:** `groupings.board_estimates` writes the build's estimate (the model's price less `MARGIN`) for every leg with no real or last-known price to `groupings-data.js` `estPrices`, a map of its own; `hillChip` in `index.html` falls back to `estChip` only when `prices` has nothing for the game. Nothing that reads `prices` (the Short mark, Prime, Upset watch, the college price floor, the slips, the cards) ever sees an estimate. Checked at 400 and 1280 wide against a Hill chip.
+
+**Files:** `groupings.py`, `index.html`, `tests/test_groupings.py`, `claude/est-price-chip-2026-12-14.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any model number, any price source, `prices`, any card rule.
+
+**Roll back:** `git revert` the merge; the page then shows no chip on unpriced rows again.
+
 ## 2026-12-13-price-band-reread: Card 1.30-1.60 legs, third re-read (tag pending)
 
 **What changed:** a dated note only. No code, rule or page change.
