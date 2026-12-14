@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-calibration-rerun: calibration by band and sport, rerun (tag pending)
+
+**What changed:** nothing a reader sees. A dated note with the rerun of `calibration_bands.py`.
+
+**Evidence:** football check season (2,891 calls) 55%+ +4.8 [+1.8,+7.8], 62%+ +2.7, 70%+ +3.7, 75%+ +1.5 (under-confident, safe side); pooled 62%+ +0.7, 70%+ +1.3. 85%+ tail -19.7 pooled but 5 check calls. Other sports unchanged from 7 Dec: hockey -6.1 and college basketball -1.9 over on the check window, college football +3.8 under, the rest inside noise. Fit-season gaps absent, so Rule 3 fails.
+
+**Files:** `claude/calibration-rerun-2026-12-14.md`, `RELEASES.md`.
+
+**Not changed:** `calibration.json`, `sports.json`, any code.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-14-fdx-comma: Switzerland, Poland and Romania back on the board (tag pending)
 
 **For a reader:** Switzerland's Super League, Poland's Ekstraklasa and Romania's Superliga (and Finland and Ireland when in season) have upcoming fixtures on the board again, rated like any league and eligible for the Daily List on the usual bar. They had been missing since 27 Sep 2026.
