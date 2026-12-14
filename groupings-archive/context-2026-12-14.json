@@ -211,5 +211,31 @@
    }
   ],
   "verdict": "clear"
+ },
+ "UT Martin Skyhawks v Northwestern State Demons|UT Martin Skyhawks": {
+  "at": "2026-12-14T10:01:07Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "UT Martin is 8-4 overall, and its last five include four wins, with a 64-57 loss at South Carolina on December 6. Northwestern State is 4-6 overall and 1-5 on the road. I could not verify league table positions, goals or points for either side, or a full last-six run.",
+  "reads": 1,
+  "reason": "No flags found: UT Martin, 8-4, hosts 4-6 Northwestern State with no reported injuries, and recent form is solid.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Northwestern State visits Savkov and UT Martin - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/northwestern-state-visits-savkov-ut-092532766.html"
+   },
+   {
+    "title": "UT Martin Skyhawks News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/TNMART/ut-martin-skyhawks/"
+   },
+   {
+    "title": "Skyhawks Put Up A Fight But Narrowly Fall At South Carolina - UTM Athletics",
+    "url": "https://utmsports.com/news/2026/12/6/mens-basketball-skyhawks-put-up-a-fight-but-narrowly-fall-at-south-carolina"
+   }
+  ],
+  "verdict": "clear"
  }
 }
