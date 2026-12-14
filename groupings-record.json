@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-14T13:59:19Z",
+ "graded": "2026-12-14T16:10:36Z",
  "overall": {
   "groups": 174,
   "settled": 174,
@@ -760,7 +760,7 @@
    "football|al kuwait|al fahaheel|2026-12-14": 1.12,
    "nba|san antonio spurs|la clippers|2026-12-14": 1.33,
    "nba|detroit pistons|brooklyn nets|2026-12-15": 1.29,
-   "nba|boston celtics|washington wizards|2026-12-15": 1.22,
+   "nba|boston celtics|washington wizards|2026-12-15": 1.25,
    "nba|los angeles lakers|new orleans pelicans|2026-12-15": 1.36,
    "ncaab|ut martin skyhawks|northwestern state demons|2026-12-15": 1.17,
    "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": 1.0,
@@ -795,6 +795,7 @@
    "ncaab|georgia bulldogs|west georgia wolves|2026-12-16": -1,
    "ncaab|rutgers scarlet knights|saint peter's peacocks|2026-12-16": -1,
    "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": -1,
+   "football|beerschot va|club brugge ii|2026-12-16": 1.3,
    "nba|boston celtics|washington wizards|2026-12-17": -1,
    "nba|oklahoma city thunder|sacramento kings|2026-12-17": -1,
    "nba|houston rockets|milwaukee bucks|2026-12-17": -1,
