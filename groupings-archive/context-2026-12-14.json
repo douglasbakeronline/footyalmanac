@@ -1,0 +1,189 @@
+{
+ "Aneta Laboutkova v Lisa Pigato|Lisa Pigato": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: no injury, retirement or withdrawal reported for either player.",
+  "numbers": "Pigato is ranked 115 and seeded sixth. She won 3 of her last 6: lost to Pridankina, beat Friedsam, lost to Minnen, beat Maduzzi, lost to Kubka, beat Montgomery. Laboutkova is ranked 338, reached the Selva Gardena W50 final and lost it 6-4, 7-5 to Urgesi; this is their first meeting.",
+  "reads": 1,
+  "reason": "Pigato, seeded sixth and ranked 115, faces Laboutkova, ranked 338, indoors on hard court; no injury, rotation or travel problem is reported for either player.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lisa Pigato vs Aneta Laboutkova - Flashscore",
+    "url": "https://www.flashscore.co/partido/tenis/laboutkova-aneta-S8EzizKT/pigato-lisa-fg39SFtR/"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Draws - WTA",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   },
+   {
+    "title": "Lisa Pigato: WTA Stats, Results & Analysis - Tennis Abstract",
+    "url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=LisaPigato"
+   },
+   {
+    "title": "Lisa Pigato: Live Scores, Results & Statistics - Tennislive",
+    "url": "https://www.tennislive.net/wta/lisa-pigato/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Boston Celtics v Washington Wizards|Boston Celtics": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Boston rested George and Queta at Brooklyn and both are day-to-day for Monday, while Washington are without Tristan Vukcevic, Jamir Watkins and Justin Champagnie.",
+  "numbers": "Celtics are 17-8, second in the East, and have won five straight. They were 5-5 over their last ten before this run. I found no current Wizards record; they were 4-11 after 15 games and on an eight-game losing streak.",
+  "reads": 1,
+  "reason": "Boston play the second night of a back-to-back, their third game in four nights after Sunday's win at Brooklyn, and Paul George and Neemias Queta are day-to-day.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boston Celtics beat Brooklyn Nets 115-105 in front end of post-NBA Cup back-to-back - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-beat-brooklyn-nets-224716950.html"
+   },
+   {
+    "title": "Celtics dodge obvious trap game vs. Nets thanks to Jayson Tatum explosion",
+    "url": "https://hardwoodhoudini.com/celtics-dodge-obvious-trap-game-nets-thanks-jayson-tatum-explosion"
+   },
+   {
+    "title": "Celtics 115-105 Nets (Dec 13, 2026) Game Recap - ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910098"
+   },
+   {
+    "title": "Washington Wizards vs Boston Celtics Predictions and Free NBA Picks",
+    "url": "https://www.tonyspicks.com/2026/12/12/wizards-vs-celtics-prediction-picks-12-14-26/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Gaziantep FK v Be\u015fikta\u015f|Be\u015fikta\u015f": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Be\u015fikta\u015f are missing suspended Leandro Trossard and injured Wilfred Ndidi and Emmanuel Agbadou, with Du\u0161an Vlahovi\u0107 and Amir Murillo still in treatment; Gaziantep have seven players out, including Fuat Bavuk.",
+  "numbers": "Be\u015fikta\u015f are 4th with 29 points from 14 games (9W 2D 3L, 34 scored, 17 conceded) and have won 4 and drawn 2 of their last 6 league games. Gaziantep are 17th with 8 points (10 scored, 24 conceded), winless in 10 league games and without a home win this season.",
+  "reads": 1,
+  "reason": "Be\u015fikta\u015f are without suspended Trossard and injured Ndidi and Agbadou, and play four days after a 4-0 Europa League defeat at Leverkusen.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Be\u015fikta\u015f are missing three players for the away game at Gaziantep FK",
+    "url": "https://gundembesiktas.com/en/besiktas-gaziantep-fk-deplasmaninda-uc-oyuncudan-yoksun-1818"
+   },
+   {
+    "title": "Preview: Gaziantep vs Besiktas - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/gfk/preview/gaziantep-vs-besiktas-prediction-team-news-lineups_611108.html"
+   },
+   {
+    "title": "Be\u015fikta\u015f Confirm Ndidi Out Of Gaziantep Clash With Hamstring Injury",
+    "url": "https://leadership.ng/besiktas-confirm-ndidi-out-of-gaziantep-clash-with-hamstring-injury/"
+   },
+   {
+    "title": "Bayer Leverkusen 4-0 Be\u015fikta\u015f, Jarell Quansah late brace seals Europa League rout - VAVEL",
+    "url": "https://www.vavel.com/en/football/2026/12/10/1283103-bayer-leverkusen-vs-besiktas-live-latest-score-goals-and-europa-league-updates.html"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Los Angeles Lakers v New Orleans Pelicans|Los Angeles Lakers": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Doncic is out for this game per ESPN's injury page, though other reports still call him day-to-day; Pelicans are missing Dejounte Murray, Bennedict Mathurin and Herb Jones.",
+  "numbers": "Lakers are 18-6 and 8-3 at home, scoring 117.4 and allowing 111.6; their last six were L, W, L, W, W, L, so 3-3. Pelicans are 7-18 and allow 120.8 a game; they lost three straight before their Dec 13 game at Sacramento, whose result I couldn't confirm.",
+  "reads": 1,
+  "reason": "Luka Doncic, averaging 35.9 points, is listed out with a calf contusion, and the Lakers lost 120-119 at home to Utah without him on Dec 10.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pelicans vs. Lakers - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910114/pelicans-lakers"
+   },
+   {
+    "title": "Luka returns to Lakers practice but sits out live action ahead of Pelicans game - Lakers Daily",
+    "url": "https://lakersdaily.com/luka-returns-to-lakers-practice-but-sits-out-live-action-ahead-of-pelicans-game/"
+   },
+   {
+    "title": "New Orleans Pelicans vs Los Angeles Lakers Predictions - Tony's Picks",
+    "url": "https://www.tonyspicks.com/2026/12/12/pelicans-vs-lakers-prediction-picks-12-14-26/"
+   },
+   {
+    "title": "Los Angeles Lakers Roster, Record & Schedule - Hoop Fusion",
+    "url": "https://www.hoop-fusion.com/team/los-angeles-lakers"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Lucrezia Stefanini v Jenny Lim|Lucrezia Stefanini": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no injury, illness, withdrawal or schedule report for either player.",
+  "numbers": "Stefanini is ranked about 110 against Lim's 325 and has won 6 of her last 9 matches; Lim has won 3 of her last 9. I found no reliable last-six sequence or season points total for either player.",
+  "reads": 1,
+  "reason": "Stefanini, ranked about 110, is far above Jenny Lim, ranked about 325, and has won six of her last nine matches; no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Jenny Lim vs Lucrezia Stefanini Flashscore",
+    "url": "https://www.flashscore.co/partido/tenis/lim-jenny-YT8aUj0p/stefanini-lucrezia-bkppJqxo/"
+   },
+   {
+    "title": "Jenny Lim vs Lucrezia Stefanini H2H & Prediction",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Jenny_Lim/Lucrezia_Stefanini/"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Overview",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Player List",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/player-list"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Sport Lisboa e Benfica v Sporting Clube de Braga|Sport Lisboa e Benfica": {
+  "at": "2026-12-14T00:46:07Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Benfica are without the suspended Tom\u00e1s Ara\u00fajo and Jhon Dur\u00e1n and the injured Leandro Barreiro, with Bah and Lenglet doubtful. Braga lack the suspended Gabri Mart\u00ednez, Lagerbielke and Wind.",
+  "numbers": "Benfica are 2nd on 34 points with 38 goals for and 10 against, and have won six league games in a row. Braga are 7th on 21 points with 17 for and 14 against, and lost 1-0 at Brann on Thursday after a seven-game unbeaten run.",
+  "reads": 1,
+  "reason": "Benfica have won six straight league games and ten straight at home, against a Braga side beaten in Norway; only Ara\u00fajo and Dur\u00e1n are suspended.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Benfica vs Braga - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html"
+   },
+   {
+    "title": "Braga Coach Franclim Carvalho Vows Personality for Benfica Trip - Newsy Today",
+    "url": "https://newsy-today.com/braga-coach-franclim-carvalho-vows-personality-for-benfica-trip"
+   },
+   {
+    "title": "2026 Primeira Liga Standings & Table - FOX Sports",
+    "url": "https://www.foxsports.com/soccer/primeria-liga/standings"
+   },
+   {
+    "title": "Benfica vs Braga Prediction, Odds & Betting Tips - MightyTips",
+    "url": "https://www.mightytips.com/football-predictions/benfica-vs-braga-prediction-14-12-2026/"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
