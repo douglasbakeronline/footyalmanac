@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-cup-current-table: cup sides found in their division's table under another spelling (tag pending)
+
+**For a reader:** a cup or Conference League tie whose club the sources spell differently is no longer dropped as unrated when the club is in its league's table this season. Taça de Portugal ties with Marítimo (ESPN "Maritimo", the Primeira Liga's "CS Marítimo") return to the board; NEC Nijmegen (KNVB Beker), FC Lugano and Universitatea Craiova (Conference League) should too. Cups and European ties stay off the Card.
+
+**Evidence:** run 49176522804's "unrated why:" line ("no division" for all four; on the unrated line on every build read since 11 Dec); a sandbox build with the fixtures injected (Maritimo joined to CS Marítimo, 35 unrated names tried across five cups, no false join). `claude/cup-current-table-match-2026-12-14.md`.
+
+**Files:** `build.py` (`current_club_of`, `cur_matched_line`, `domestic_of`'s cup fallback), `tests/test_current_league_of.py`, the note, CLAUDE.md.
+
+**Not changed:** the model, any side already rated, the Card (CARD_RULE 14), the list rule, any record.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-14-est-price-chip: an Est price on rows no bookmaker prices (tag pending)
 
 **What changed:** a game no price source covers now shows the site's own estimate on its row, a dashed grey "Est 1.19" chip, where it showed nothing. Douglas, 14 Dec 2026, on the WTA 125 in Limoges (the whole tennis board this week): "I'm not seeing any odds"; on 15 Nov he had asked for an estimate wherever a price is missing, which only Scale had.

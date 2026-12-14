@@ -763,6 +763,43 @@ def current_league_of(team, tables, ok):
     return max(cands, key=lambda c: (E.LEAGUES[c]["strength"], c)) if cands else None
 
 
+def current_club_of(team, tables, ok):
+    """A cup side's division this season and its name in that table, or
+    (None, None) (14 Dec 2026). current_league_of first (exact name); then the
+    club matcher's own conservative match (S.match_team: one candidate, never
+    a bare city, never a youth side for a senior one) over the names in the
+    eligible current tables. The API-Football wider leagues stay exact-only,
+    as in the prior-season pool. Built for clubs no prior season names under
+    a reachable spelling: ESPN's "Maritimo" in the Taça (openfootball's
+    "CS Marítimo", promoted to the Primeira Liga this season), and NEC
+    Nijmegen, FC Lugano and Universitatea Craiova, unrated in every cup and
+    Conference League build since 10 Dec though their leagues are on file."""
+    cur = current_league_of(team, tables, ok)
+    if cur:
+        return cur, team
+    where = {}
+    for c, tbl in tables.items():
+        if c not in E.LEAGUES or E.LEAGUES[c].get("cup") or c in S.AF_EXTRA or not ok(c):
+            continue
+        for n, row in tbl.items():
+            if (row or {}).get("P"):
+                where.setdefault(n, set()).add(c)
+    alt = S.match_team(team, set(where)) if where else None
+    if not alt:
+        return None, None
+    return max(where[alt], key=lambda c: (E.LEAGUES[c]["strength"], c)), alt
+
+
+def cur_matched_line(found, keep=UNRATED_WHY_KEEP):
+    """14 Dec 2026: the cup sides current_club_of found under another
+    spelling in their division's table, so each join can be checked by eye
+    on the first CI build (rule 6: a wrong match is worse than a miss)."""
+    parts = [f"{team} as {alt} [{code}, {cup}]"
+             for (team, alt, code), cup in sorted(found.items(), key=lambda kv: (kv[1] or "", kv[0]))]
+    more = f"; and {len(parts) - keep} more" if len(parts) > keep else ""
+    return "  cup sides by their current table: " + "; ".join(parts[:keep]) + more
+
+
 def team_leagues(history):
     """Every league each name appears in (team_pool keeps only one)."""
     out = defaultdict(set)
@@ -2110,6 +2147,7 @@ def main():
     leagues_of = team_leagues(history)
     _dom_cache = {}
     _unrated_why = {}       # 13 Dec 2026: (fixture name, code) -> why it is unrated
+    _cur_matched = {}       # 14 Dec 2026: (fixture name, table name, league) -> cup, current_club_of's fuzzy finds
 
     def domestic_of(team, comp=None):
         """The division a club plays in, under either source's spelling.
@@ -2137,10 +2175,14 @@ def main():
                     name, cands = alt, {c for c in leagues_of.get(alt, ()) if ok(c)}
             if not cands and comp and E.LEAGUES.get(comp, {}).get("cup"):
                 # no prior season names the club: its division this season
-                # (current_league_of, 11 Dec 2026), by the fixture's own name
-                cur = current_league_of(team, cur_tables, ok)
+                # (current_league_of, 11 Dec 2026), by the fixture's own name,
+                # or the matcher's conservative match on that table's names
+                # (current_club_of, 14 Dec 2026)
+                cur, cur_as = current_club_of(team, cur_tables, ok)
                 if cur:
-                    name, cands = team, {cur}
+                    name, cands = cur_as, {cur}
+                    if cur_as != team:
+                        _cur_matched[(team, cur_as, cur)] = comp
             if comp in cands and not E.LEAGUES[comp].get("cup"):
                 src = comp                         # a league fixture: its own league first
             elif last_league.get(name) in cands:
@@ -2671,6 +2713,8 @@ def main():
                 "celtic": ({"reasons": reasons, "early": early} if reasons else None),
             })
 
+    if _cur_matched:
+        print(cur_matched_line(_cur_matched), file=sys.stderr)
     if dropped_unrated:
         print(f"  {dropped_unrated} fixture(s) dropped: no rating on file for a side "
               f"(unrated is now a publish gate, not just a display flag)", file=sys.stderr)
