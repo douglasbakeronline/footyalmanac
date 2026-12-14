@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-est-price-untested: the Est chip on list picks with no tested rate (tag pending)
+
+**What changed:** list and reserve picks whose band has no tested rate yet (Liv Boulard v Mariam Bolkvadze at 93% and Maria Timofeeva v Emma Lene at 90%, the top two Limoges picks on 14 Dec) now carry the Est chip too. They never reach the price pool (`context_only`), so the first release left them blank. Douglas, 14 Dec 2026: "Still not see any odds".
+
+**Evidence:** on the 00:58 UTC build, 2 of the 15 Limoges matches were context-only legs with no entry in `prices` or `estPrices`. The 14 Dec matches Pinnacle now lists (Nguyen Tan v Garland, Stefanini v Lim, Laboutkova v Pigato, first priced 00:47 UTC) were already in `prices`.
+
+**Files:** `groupings.py` (`board_estimates` reads the context-only legs, `main` passes `L + XL`), `tests/test_groupings.py`, `claude/est-price-chip-2026-12-14.md`, `RELEASES.md`.
+
+**Not changed:** the pool, every card and slip (context-only legs still never reach them), `prices`.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-14-cup-current-table: cup sides found in their division's table under another spelling (tag pending)
 
 **For a reader:** a cup or Conference League tie whose club the sources spell differently is no longer dropped as unrated when the club is in its league's table this season. Taça de Portugal ties with Marítimo (ESPN "Maritimo", the Primeira Liga's "CS Marítimo") return to the board; NEC Nijmegen (KNVB Beker), FC Lugano and Universitatea Craiova (Conference League) should too. Cups and European ties stay off the Card.

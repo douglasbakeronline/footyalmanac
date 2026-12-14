@@ -4437,11 +4437,16 @@ def board_estimates(L, have=()):
     the keys a real or last-known price already covers. Display only."""
     out = {}
     for l in L:
+        # 14 Dec 2026 (later): a list or reserve pick with no tested rate
+        # (context_only, never priced: Liv Boulard v Mariam Bolkvadze at 93%)
+        # takes the same estimate from its own number
+        if l.get("cxOnly") and not l.get("odds") and l.get("pModel"):
+            l = dict(l, odds=round(1 / (l["pModel"] * MARGIN), 2), est=True)
         if not l.get("est") or not l.get("odds"): continue
         h, a = _lb_sides(l)
         if not h or not a: continue
         k = _lb_key(l["sport"], h, a)
-        if k in have: continue
+        if k in have or k in out: continue
         out[k] = {"p": l.get("pick"), "o": l["odds"]}
     return out
 
@@ -5135,7 +5140,7 @@ def main():
            "prices": prices,
            # 14 Dec 2026: the build's estimate for a game no source priced, marked
            # Est on the row and never read as a price (board_estimates)
-           "estPrices": board_estimates(L, prices),
+           "estPrices": board_estimates(L + XL, prices),
            # 12 Nov 2026: the context check's verdict on every read pick, keyed like
            # listBooks, for the Daily List, Starred and the slip checker (display only)
            "contexts": context_page(L + XL),
