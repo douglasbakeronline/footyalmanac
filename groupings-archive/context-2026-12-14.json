@@ -127,31 +127,31 @@
   "verdict": "caution"
  },
  "Lucrezia Stefanini v Jenny Lim|Lucrezia Stefanini": {
-  "at": "2026-12-14T00:46:07Z",
+  "at": "2026-12-14T05:01:42Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "Nothing significant: I found no injury, illness, withdrawal or schedule report for either player.",
-  "numbers": "Stefanini is ranked about 110 against Lim's 325 and has won 6 of her last 9 matches; Lim has won 3 of her last 9. I found no reliable last-six sequence or season points total for either player.",
-  "reads": 1,
+  "numbers": "WTA ranking: Stefanini 110, Lim 325; no league table applies. Points and goals for/against were not found. Last nine matches: Stefanini won 6, Lim won 3.",
+  "reads": 2,
   "reason": "Stefanini, ranked about 110, is far above Jenny Lim, ranked about 325, and has won six of her last nine matches; no flag applies.",
   "rule": 2,
   "sources": [
-   {
-    "title": "Jenny Lim vs Lucrezia Stefanini Flashscore",
-    "url": "https://www.flashscore.co/partido/tenis/lim-jenny-YT8aUj0p/stefanini-lucrezia-bkppJqxo/"
-   },
    {
     "title": "Jenny Lim vs Lucrezia Stefanini H2H & Prediction",
     "url": "https://www.stevegtennis.com/head-to-head/women/Jenny_Lim/Lucrezia_Stefanini/"
    },
    {
-    "title": "Open BLS de Limoges 2026 Overview",
-    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
+    "title": "Jenny Lim vs Lucrezia Stefanini EN VIVO 14/12/2026",
+    "url": "https://www.flashscore.co/partido/tenis/lim-jenny-YT8aUj0p/stefanini-lucrezia-bkppJqxo/"
    },
    {
-    "title": "Open BLS de Limoges 2026 Player List",
-    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/player-list"
+    "title": "WTA 125 Limoges 2026 : les 16 matchs du 1er tour",
+    "url": "https://www.universtennis.com/2026/12/12/wta-125-limoges-2026-tableau-complet/"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Overview",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
    }
   ],
   "verdict": "clear"

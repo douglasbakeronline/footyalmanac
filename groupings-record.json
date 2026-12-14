@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-14T02:45:42Z",
+ "graded": "2026-12-14T05:03:02Z",
  "overall": {
   "groups": 179,
   "settled": 179,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 200,
-   "won": 170,
-   "rate": 0.85,
+   "n": 201,
+   "won": 171,
+   "rate": 0.8507,
    "quoted": 0.873,
-   "returned": 188.95,
-   "ret": -0.0552
+   "returned": 190.28,
+   "ret": -0.0533
   },
   "notAtBook": {
    "n": 411,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 28,
-     "won": 20,
-     "rate": 0.7143,
-     "quoted": 0.8392,
-     "returned": 23.18,
-     "ret": -0.1721
+     "n": 29,
+     "won": 21,
+     "rate": 0.7241,
+     "quoted": 0.8399,
+     "returned": 24.51,
+     "ret": -0.1548
     },
     "notAtBook": {
      "n": 1,
@@ -760,10 +760,10 @@
    "football|al kuwait|al fahaheel|2026-12-14": 1.11,
    "nba|san antonio spurs|la clippers|2026-12-14": 1.33,
    "nba|detroit pistons|brooklyn nets|2026-12-15": -1,
-   "nba|boston celtics|washington wizards|2026-12-15": -1,
-   "nba|los angeles lakers|new orleans pelicans|2026-12-15": -1,
+   "nba|boston celtics|washington wizards|2026-12-15": 1.18,
+   "nba|los angeles lakers|new orleans pelicans|2026-12-15": 1.4,
    "ncaab|ut martin skyhawks|northwestern state demons|2026-12-15": 1.17,
-   "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": 0,
+   "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": 1.0,
    "ncaab|wyoming cowboys|winthrop eagles|2026-12-15": 1.02,
    "ncaab|stanford cardinal|northern colorado bears|2026-12-15": 1.01,
    "ncaab|ohio state buckeyes|stony brook seawolves|2026-12-15": -1,
@@ -843,12 +843,12 @@
    "zModel": -2.09
   },
   "against": {
-   "legs": 7,
-   "landed": 7,
+   "legs": 8,
+   "landed": 8,
    "rate": 1.0,
-   "model": 0.6811,
-   "fair": 0.6772,
-   "zModel": 1.82
+   "model": 0.7035,
+   "fair": 0.6767,
+   "zModel": 1.86
   },
   "rule2": {
    "clear": {
@@ -868,12 +868,12 @@
     "zModel": -0.9
    },
    "against": {
-    "legs": 7,
-    "landed": 7,
+    "legs": 8,
+    "landed": 8,
     "rate": 1.0,
-    "model": 0.6811,
-    "fair": 0.6772,
-    "zModel": 1.82
+    "model": 0.7035,
+    "fair": 0.6767,
+    "zModel": 1.86
    }
   }
  },
