@@ -218,6 +218,39 @@ def unrated_why(src, prior_name, cur_name, team):
     return f"{src}: no prior as {asked}, {where}"
 
 
+def fdx_next_line(fixtures, start, end, info, fdx=None, keep=8):
+    """14 Dec 2026: the football-data.co.uk leagues' fixtures this run, one
+    line: per league the season's played rows and its unplayed rows inside
+    the window, then what the next-round file held (rows, whether its header
+    is tab-separated, its columns when Country or League is missing, and the
+    Country / League pairs when none is ours). Log only."""
+    fdx = S.FDX if fdx is None else fdx
+    lo, hi = start.isoformat(), end.isoformat()
+    parts = []
+    for c in sorted(fdx):
+        rows = fixtures.get(c) or []
+        played = sum(1 for r in rows if r.get("hg") is not None)
+        ahead = sum(1 for r in rows if r.get("hg") is None and lo <= (r.get("date") or "") <= hi)
+        parts.append(f"{c} {played} played, {ahead} in window")
+    f = info or {}
+    if not f:
+        return "  football-data next round: " + "; ".join(parts) + "; file not read"
+    if not f.get("bytes"):
+        return "  football-data next round: " + "; ".join(parts) + "; file empty or unreachable"
+    ours = {(v[1], v[2]) for v in fdx.values()}
+    mine = sum(n for k, n in f.get("pairs", {}).items() if k in ours)
+    tail = f"; file {f.get('rows', 0)} rows ({f.get('bytes', 0)} bytes), {mine} ours"
+    if not f.get("tabs"):
+        tail += ", header not tab-separated"
+    flds = f.get("fields") or []
+    if "Country" not in flds or "League" not in flds:
+        tail += ", columns: " + ", ".join(flds[:12])
+    if f.get("rows") and not mine:
+        seen = sorted(f.get("pairs", {}).items(), key=lambda kv: (-kv[1], kv[0]))
+        tail += "; pairs: " + "; ".join(f"{k[0]}|{k[1]} {n}" for k, n in seen[:keep])
+    return "  football-data next round: " + "; ".join(parts) + tail
+
+
 def unrated_why_line(named, keep=UNRATED_WHY_KEEP):
     """13 Dec 2026: the reason beside each unrated side outside the
     API-Football wider leagues (one source each, found by exact name, so a
@@ -2021,6 +2054,11 @@ def main():
             if missed:
                 print(f"::warning::{c}: API-Football fixture(s) with no row on the board: "
                       + "; ".join(missed[:8]), file=sys.stderr)
+
+    try:
+        print(fdx_next_line(fixtures, start, end, S.FDX_NEXT.get("file")), file=sys.stderr)
+    except Exception as e:                  # a log line never fails the build
+        print(f"  football-data next round: unreadable ({e})", file=sys.stderr)
 
     stale, stale_watch = stale_leagues(fixtures, start)
     if stale:

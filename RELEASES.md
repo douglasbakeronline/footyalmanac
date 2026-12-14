@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-fdx-next-round: why football-data's leagues never reach the board, named in the build log (tag pending)
+
+**For a reader:** nothing changes on the page yet. Switzerland's, Poland's and Romania's top flights (and Finland and Ireland in season) have had no league fixture on the board since August though their tables fill; the build log now says why, so the next fix can bring them back.
+
+**Evidence:** every `predictions/2026-*.json` read: 0 rows for `ch.1`, `pol.1`, `rou.1`, `fin.1`, `irl.1` from 20 Aug to 14 Dec; the 14 Dec 02:42 build found FC Lugano in `ch.1`'s current table, so the results file reads and the next-round file (`/new_league_fixtures.csv`) does not. `claude/fdx-next-round-missing-2026-12-14.md`.
+
+**Files:** `sources.py` (`fdx_next_read`, `FDX_NEXT`), `build.py` (`fdx_next_line`, "football-data next round:"), `tests/test_fdx_next_line.py`, the note, CLAUDE.md.
+
+**Not changed:** how fixtures are read, any rating, list rule, card or model number. CARD_RULE stays 14.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-14-bookies-doubt-note: the Bookies mark said in words, marked picks moved down (tag pending)
 
 **For a reader:** a Daily List or reserve pick the bookies price well longer than its rating now says so in a line under the row ("Bookies doubt it · weak slip leg", the bookies' price beside what a pick rated that high would cost), and sits at the foot of its day below the unmarked picks. The slip checker reads such a leg as Wary. Douglas, 14 Dec 2026, after the heavy-losses review: "Ok can you mark that somehow".
