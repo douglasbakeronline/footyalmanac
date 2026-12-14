@@ -8,19 +8,12 @@
  },
  "candidate": {
   "kind": "curve",
-  "a": 1.085,
-  "b": -0.2,
-  "describe": "T = 1.085 + -0.2 x (confidence - 0.45)"
+  "a": 1.1,
+  "b": -0.25,
+  "describe": "T = 1.1 + -0.25 x (confidence - 0.45)"
  },
  "excluded": {
   "fit": [
-   {
-    "code": "en.3",
-    "reasons": [
-     "test season 2025-26: 85 of 356 matches dated outside 2025-06-01..2026-07-31 (2025-01-01 to 2025-02-07)",
-     "prior/test overlap: prior ends 2025-05-03, test starts 2025-01-01; 288 prior matches on or after the test start, 85 test matches on or before the prior end, 0 identical in both"
-    ]
-   },
    {
     "code": "es.3",
     "reasons": [
@@ -526,7 +519,6 @@
    {
     "code": "en.3",
     "reasons": [
-     "prior season 2025-26: 85 of 356 matches dated outside 2025-06-01..2026-07-31 (2025-01-01 to 2025-02-07)",
      "no test season"
     ]
    },
@@ -1144,31 +1136,31 @@
   ]
  },
  "fitted": {
-  "a": 1.085,
-  "b": -0.2
+  "a": 1.1,
+  "b": -0.25
  },
  "fitSeason": {
-  "n": 8449,
-  "shipped": 1.0226,
-  "fitted": 1.0226
+  "n": 10952,
+  "shipped": 1.0254,
+  "fitted": 1.0254
  },
  "checkSeason": {
-  "n": 3564,
-  "shipped": 1.0081,
-  "fitted": 1.0081,
-  "delta": 0.0,
-  "sd": 0.0,
-  "pWorse": 0.0,
-  "shippedAcc": 0.5098,
-  "fittedAcc": 0.5098
+  "n": 3761,
+  "shipped": 1.008,
+  "fitted": 1.0082,
+  "delta": 0.0002,
+  "sd": 0.0001,
+  "pWorse": 0.999,
+  "shippedAcc": 0.5068,
+  "fittedAcc": 0.5068
  },
  "gates": {
   "enoughData": true,
-  "notWorse": true,
+  "notWorse": false,
   "worthIt": false
  },
  "pass": false,
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "consecutivePasses": 0,
  "applied": false
 }
