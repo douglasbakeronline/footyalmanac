@@ -1,14 +1,14 @@
 {
- "graded": "2026-12-14T16:10:36Z",
+ "graded": "2026-12-14T21:09:41Z",
  "overall": {
-  "groups": 174,
+  "groups": 176,
   "settled": 174,
   "won": 49,
   "z": -2.47,
   "lost": 125,
-  "pending": 0,
-  "legs": 616,
-  "legsWon": 438,
+  "pending": 2,
+  "legs": 618,
+  "legsWon": 440,
   "returned": 127.33,
   "staked": 174,
   "returnedBest": 131.34,
@@ -19,10 +19,10 @@
   "unitsReturned": 154.23,
   "unitsReturnedBest": 158.63,
   "clv": {
-   "n": 256,
-   "shortened": 94,
-   "drifted": 103,
-   "mean": -0.0022
+   "n": 259,
+   "shortened": 95,
+   "drifted": 105,
+   "mean": -0.0024
   }
  },
  "cardLegsBySport": {
@@ -45,21 +45,21 @@
    "tripwire": false
   },
   "tennis": {
-   "legs": 43,
-   "landed": 23,
-   "expected": 30.73,
-   "rate": 0.5349,
-   "quoted": 0.7145,
-   "z": -2.64,
+   "legs": 44,
+   "landed": 24,
+   "expected": 31.56,
+   "rate": 0.5455,
+   "quoted": 0.7172,
+   "z": -2.57,
    "tripwire": false,
    "floor": 0.75,
    "atFloor": {
-    "legs": 17,
-    "landed": 11,
-    "expected": 13.51,
-    "rate": 0.6471,
-    "quoted": 0.795,
-    "z": -1.51,
+    "legs": 18,
+    "landed": 12,
+    "expected": 14.35,
+    "rate": 0.6667,
+    "quoted": 0.797,
+    "z": -1.38,
     "tripwire": false
    },
    "tripwireAll": false
@@ -75,14 +75,14 @@
   }
  },
  "cardLive": {
-  "groups": 19,
+  "groups": 21,
   "settled": 19,
   "won": 3,
   "z": -2.24,
   "lost": 16,
-  "pending": 0,
-  "legs": 57,
-  "legsWon": 34,
+  "pending": 2,
+  "legs": 58,
+  "legsWon": 35,
   "returned": 8.09,
   "staked": 19,
   "returnedBest": 8.35,
@@ -93,10 +93,10 @@
   "unitsReturned": 16.18,
   "unitsReturnedBest": 16.7,
   "clv": {
-   "n": 32,
-   "shortened": 8,
-   "drifted": 15,
-   "mean": -0.0102
+   "n": 36,
+   "shortened": 9,
+   "drifted": 17,
+   "mean": -0.0111
   }
  },
  "cardLiveRule": 14,
@@ -129,21 +129,21 @@
    "tripwire": false
   },
   "tennis": {
-   "legs": 2,
-   "landed": 0,
-   "expected": 1.62,
-   "rate": 0.0,
-   "quoted": 0.8081,
-   "z": -2.91,
+   "legs": 3,
+   "landed": 1,
+   "expected": 2.45,
+   "rate": 0.3333,
+   "quoted": 0.816,
+   "z": -2.16,
    "tripwire": false,
    "floor": 0.75,
    "atFloor": {
-    "legs": 2,
-    "landed": 0,
-    "expected": 1.62,
-    "rate": 0.0,
-    "quoted": 0.8081,
-    "z": -2.91,
+    "legs": 3,
+    "landed": 1,
+    "expected": 2.45,
+    "rate": 0.3333,
+    "quoted": 0.816,
+    "z": -2.16,
     "tripwire": false
    },
    "tripwireAll": false
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 201,
-   "won": 171,
-   "rate": 0.8507,
-   "quoted": 0.873,
-   "returned": 190.28,
-   "ret": -0.0533
+   "n": 202,
+   "won": 172,
+   "rate": 0.8515,
+   "quoted": 0.8731,
+   "returned": 191.4,
+   "ret": -0.0525
   },
   "notAtBook": {
    "n": 411,
@@ -233,20 +233,20 @@
    "quoted": 0.9188
   },
   "unchecked": {
-   "n": 57,
-   "won": 48,
-   "rate": 0.8421,
-   "quoted": 0.8402
+   "n": 58,
+   "won": 49,
+   "rate": 0.8448,
+   "quoted": 0.8401
   },
   "bySport": {
    "football": {
     "atBook": {
-     "n": 65,
-     "won": 54,
-     "rate": 0.8308,
-     "quoted": 0.8261,
-     "returned": 63.75,
-     "ret": -0.0192
+     "n": 66,
+     "won": 55,
+     "rate": 0.8333,
+     "quoted": 0.8272,
+     "returned": 64.87,
+     "ret": -0.0171
     },
     "notAtBook": {
      "n": 13,
@@ -351,10 +351,10 @@
      "won": 0
     },
     "unchecked": {
-     "n": 8,
-     "won": 6,
-     "rate": 0.75,
-     "quoted": 0.8299
+     "n": 9,
+     "won": 7,
+     "rate": 0.7778,
+     "quoted": 0.8301
     }
    }
   },
@@ -766,30 +766,30 @@
    "ncaab|cincinnati bearcats|stetson hatters|2026-12-15": 1.0,
    "ncaab|wyoming cowboys|winthrop eagles|2026-12-15": 1.01,
    "ncaab|stanford cardinal|northern colorado bears|2026-12-15": 1.01,
-   "ncaab|ohio state buckeyes|stony brook seawolves|2026-12-15": -1,
+   "ncaab|ohio state buckeyes|stony brook seawolves|2026-12-15": 1.02,
    "ncaab|duke blue devils|campbell fighting camels|2026-12-16": -1,
-   "ncaab|uconn huskies|delaware state hornets|2026-12-16": -1,
-   "ncaab|ole miss rebels|youngstown state penguins|2026-12-16": -1,
-   "ncaab|pittsburgh panthers|drexel dragons|2026-12-16": -1,
-   "ncaab|uic flames|indiana state sycamores|2026-12-16": -1,
-   "ncaab|charlotte 49ers|iona gaels|2026-12-16": -1,
-   "ncaab|seton hall pirates|unc greensboro spartans|2026-12-16": -1,
-   "ncaab|high point panthers|north carolina central eagles|2026-12-16": -1,
-   "ncaab|vcu rams|central connecticut blue devils|2026-12-16": -1,
-   "ncaab|texas tech red raiders|incarnate word cardinals|2026-12-16": -1,
-   "ncaab|central arkansas bears|east texas a&m lions|2026-12-16": -1,
-   "ncaab|mississippi state bulldogs|mississippi valley state delta devils|2026-12-16": -1,
-   "ncaab|tulsa golden hurricane|jackson state tigers|2026-12-16": -1,
-   "ncaab|st. thomas tommies|uc san diego tritons|2026-12-16": -1,
-   "ncaab|maryland terrapins|morgan state bears|2026-12-16": -1,
-   "ncaab|saint louis billikens|florida a&m rattlers|2026-12-16": -1,
-   "ncaab|creighton bluejays|mount st. mary's mountaineers|2026-12-16": -1,
-   "ncaab|byu cougars|weber state wildcats|2026-12-16": -1,
-   "ncaab|new mexico lobos|mercer bears|2026-12-16": -1,
-   "ncaab|south carolina gamecocks|clemson tigers|2026-12-16": -1,
-   "ncaab|colorado buffaloes|cal poly mustangs|2026-12-16": -1,
-   "ncaab|wake forest demon deacons|gardner-webb runnin' bulldogs|2026-12-16": -1,
-   "ncaab|seattle u redhawks|austin peay governors|2026-12-16": -1,
+   "ncaab|uconn huskies|delaware state hornets|2026-12-16": 0,
+   "ncaab|ole miss rebels|youngstown state penguins|2026-12-16": 0,
+   "ncaab|pittsburgh panthers|drexel dragons|2026-12-16": 0,
+   "ncaab|uic flames|indiana state sycamores|2026-12-16": 0,
+   "ncaab|charlotte 49ers|iona gaels|2026-12-16": 0,
+   "ncaab|seton hall pirates|unc greensboro spartans|2026-12-16": 0,
+   "ncaab|high point panthers|north carolina central eagles|2026-12-16": 0,
+   "ncaab|vcu rams|central connecticut blue devils|2026-12-16": 0,
+   "ncaab|texas tech red raiders|incarnate word cardinals|2026-12-16": 0,
+   "ncaab|central arkansas bears|east texas a&m lions|2026-12-16": 0,
+   "ncaab|mississippi state bulldogs|mississippi valley state delta devils|2026-12-16": 0,
+   "ncaab|tulsa golden hurricane|jackson state tigers|2026-12-16": 0,
+   "ncaab|st. thomas tommies|uc san diego tritons|2026-12-16": 0,
+   "ncaab|maryland terrapins|morgan state bears|2026-12-16": 0,
+   "ncaab|saint louis billikens|florida a&m rattlers|2026-12-16": 0,
+   "ncaab|creighton bluejays|mount st. mary's mountaineers|2026-12-16": 0,
+   "ncaab|byu cougars|weber state wildcats|2026-12-16": 0,
+   "ncaab|new mexico lobos|mercer bears|2026-12-16": 0,
+   "ncaab|south carolina gamecocks|clemson tigers|2026-12-16": 0,
+   "ncaab|colorado buffaloes|cal poly mustangs|2026-12-16": 0,
+   "ncaab|wake forest demon deacons|gardner-webb runnin' bulldogs|2026-12-16": 0,
+   "ncaab|seattle u redhawks|austin peay governors|2026-12-16": 0,
    "ncaab|rice owls|college of biblical studies ambassadors|2026-12-16": -1,
    "ncaab|columbia lions|norfolk state spartans|2026-12-16": -1,
    "ncaab|georgia bulldogs|west georgia wolves|2026-12-16": -1,
@@ -828,12 +828,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 86,
-   "landed": 66,
-   "rate": 0.7674,
-   "model": 0.8052,
-   "fair": 0.7702,
-   "zModel": -0.92
+   "legs": 88,
+   "landed": 68,
+   "rate": 0.7727,
+   "model": 0.8066,
+   "fair": 0.77,
+   "zModel": -0.83
   },
   "caution": {
    "legs": 85,
@@ -853,12 +853,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 72,
-    "landed": 57,
-    "rate": 0.7917,
-    "model": 0.8208,
-    "fair": 0.7877,
-    "zModel": -0.67
+    "legs": 74,
+    "landed": 59,
+    "rate": 0.7973,
+    "model": 0.8221,
+    "fair": 0.787,
+    "zModel": -0.58
    },
    "caution": {
     "legs": 44,
@@ -880,14 +880,14 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 57,
+   "groups": 59,
    "settled": 57,
    "won": 15,
    "z": -1.96,
    "lost": 42,
-   "pending": 0,
-   "legs": 170,
-   "legsWon": 113,
+   "pending": 2,
+   "legs": 171,
+   "legsWon": 114,
    "returned": 35.84,
    "staked": 57,
    "returnedBest": 36.49,
@@ -898,10 +898,10 @@
    "unitsReturned": 62.74,
    "unitsReturnedBest": 63.78,
    "clv": {
-    "n": 115,
-    "shortened": 35,
-    "drifted": 46,
-    "mean": -0.0073
+    "n": 119,
+    "shortened": 36,
+    "drifted": 48,
+    "mean": -0.0077
    }
   },
   "Card 3x": {
@@ -1197,14 +1197,14 @@
   }
  },
  "card": {
-  "groups": 63,
+  "groups": 65,
   "settled": 63,
   "won": 17,
   "z": -1.54,
   "lost": 46,
-  "pending": 0,
-  "legs": 189,
-  "legsWon": 122,
+  "pending": 2,
+  "legs": 190,
+  "legsWon": 123,
   "returned": 46.7,
   "staked": 63,
   "returnedBest": 47.5,
@@ -1215,10 +1215,10 @@
   "unitsReturned": 71.51,
   "unitsReturnedBest": 72.7,
   "clv": {
-   "n": 130,
-   "shortened": 43,
-   "drifted": 53,
-   "mean": -0.0055
+   "n": 134,
+   "shortened": 44,
+   "drifted": 55,
+   "mean": -0.0059
   }
  },
  "cardWide": {
@@ -1389,8 +1389,8 @@
   "z": -1.83,
   "lost": 21,
   "pending": 0,
-  "legs": 96,
-  "legsWon": 70,
+  "legs": 97,
+  "legsWon": 71,
   "returned": 17.29,
   "staked": 28,
   "returnedBest": 17.83,
@@ -1402,9 +1402,9 @@
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 64,
-   "shortened": 24,
+   "shortened": 25,
    "drifted": 28,
-   "mean": -0.0035
+   "mean": -0.0031
   }
  },
  "cardListLong": {
@@ -1584,14 +1584,14 @@
    }
   },
   "14": {
-   "groups": 19,
+   "groups": 21,
    "settled": 19,
    "won": 3,
    "z": -2.24,
    "lost": 16,
-   "pending": 0,
-   "legs": 57,
-   "legsWon": 34,
+   "pending": 2,
+   "legs": 58,
+   "legsWon": 35,
    "returned": 8.09,
    "staked": 19,
    "returnedBest": 8.35,
@@ -1602,23 +1602,23 @@
    "unitsReturned": 16.18,
    "unitsReturnedBest": 16.7,
    "clv": {
-    "n": 32,
-    "shortened": 8,
-    "drifted": 15,
-    "mean": -0.0102
+    "n": 36,
+    "shortened": 9,
+    "drifted": 17,
+    "mean": -0.0111
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 47,
+   "groups": 49,
    "settled": 47,
    "won": 13,
    "z": -1.45,
    "lost": 34,
-   "pending": 0,
-   "legs": 140,
-   "legsWon": 93,
+   "pending": 2,
+   "legs": 141,
+   "legsWon": 94,
    "returned": 34.48,
    "staked": 47,
    "returnedBest": 35.06,
@@ -1629,10 +1629,10 @@
    "unitsReturned": 59.29,
    "unitsReturnedBest": 60.26,
    "clv": {
-    "n": 84,
-    "shortened": 25,
-    "drifted": 35,
-    "mean": -0.0049
+    "n": 88,
+    "shortened": 26,
+    "drifted": 37,
+    "mean": -0.0055
    }
   },
   "Daytime": {
@@ -1761,9 +1761,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Lucrezia Stefanini",
@@ -1799,8 +1799,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8318,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(6) Lisa Pigato (ITA) bt Aneta Laboutkova (CZE) 4-6 6-3 6-4",
        "opp": 3.13,
        "rule12Fault": null,
        "r12": false
@@ -1813,7 +1813,7 @@
        "when": "2026-12-15T00:00Z",
        "odds": 1.31,
        "best": 1.31,
-       "lastOdds": 1.31,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1822,6 +1822,178 @@
        "status": "pending",
        "result": null,
        "opp": 3.62,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.79,
+     "p": 0.5063,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-14T16:10:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 1,
+     "legsLost": 0,
+     "legsPending": 2,
+     "legs": [
+      {
+       "pick": "Lisa Pigato",
+       "event": "Aneta Laboutkova v Lisa Pigato",
+       "sport": "tennis",
+       "comp": "Open BLS de Limoges Round 1",
+       "when": "2026-12-14T16:10:00Z",
+       "odds": 1.41,
+       "best": 1.41,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8318,
+       "status": "won",
+       "result": "(6) Lisa Pigato (ITA) bt Aneta Laboutkova (CZE) 4-6 6-3 6-4",
+       "opp": 2.97,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Detroit Pistons",
+       "event": "Detroit Pistons v Brooklyn Nets",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-15T00:00Z",
+       "odds": 1.31,
+       "best": 1.31,
+       "lastOdds": 1.28,
+       "lockOdds": 1.28,
+       "lockBest": 1.28,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7876,
+       "status": "pending",
+       "result": null,
+       "opp": 3.62,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Minnesota Timberwolves",
+       "event": "Utah Jazz v Minnesota Timberwolves",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-15T02:00Z",
+       "odds": 1.51,
+       "best": 1.51,
+       "lastOdds": 1.56,
+       "lockOdds": 1.56,
+       "lockBest": 1.56,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7729,
+       "status": "pending",
+       "result": null,
+       "opp": 2.63,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 2,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.97,
+     "p": 0.3534,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-14T20:15:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "Sport Lisboa e Benfica",
+       "event": "Sport Lisboa e Benfica v Sporting Clube de Braga",
+       "sport": "football",
+       "comp": "Primeira Liga",
+       "when": "2026-12-14T20:15:00Z",
+       "odds": 1.4,
+       "best": 1.4,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.6949,
+       "status": "pending",
+       "result": null,
+       "opp": 6.85,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Dallas Mavericks",
+       "event": "Dallas Mavericks v Milwaukee Bucks",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-15T01:00Z",
+       "odds": 1.36,
+       "best": 1.36,
+       "lastOdds": 1.36,
+       "lockOdds": 1.36,
+       "lockBest": 1.36,
+       "lockBook": null,
+       "est": false,
+       "p": 0.76,
+       "status": "pending",
+       "result": null,
+       "opp": 3.28,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Houston Rockets",
+       "event": "Houston Rockets v New York Knicks",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-15T01:30Z",
+       "odds": 1.56,
+       "best": 1.56,
+       "lastOdds": 1.67,
+       "lockOdds": 1.67,
+       "lockBest": 1.67,
+       "lockBook": null,
+       "est": false,
+       "p": 0.6691,
+       "status": "pending",
+       "result": null,
+       "opp": 2.5,
        "rule12Fault": null,
        "r12": false
       }

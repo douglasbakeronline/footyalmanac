@@ -435,10 +435,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.31,
-     "lastOdds": 1.31,
-     "lastBest": 1.31,
-     "lastAt": "2026-12-14T16:09:11Z",
-     "lastPricedAt": "2026-12-14T16:10:25Z"
+     "lastOdds": 1.28,
+     "lastBest": 1.28,
+     "lastAt": "2026-12-14T21:08:12Z",
+     "lastPricedAt": "2026-12-14T21:09:38Z"
     }
    ],
    "tested": 0.4408,
@@ -463,6 +463,1169 @@
    "stake": 0,
    "bookOdds": null,
    "archivedAt": "2026-12-14T13:57:54Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-14T00:46:07Z",
+   "lockAt": "2026-12-14T16:10:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.79,
+   "p": 0.5063,
+   "implied": 0.3586,
+   "bestOdds": 2.79,
+   "legs": [
+    {
+     "sport": "tennis",
+     "event": "Aneta Laboutkova v Lisa Pigato",
+     "pick": "Lisa Pigato",
+     "tour": "WTA",
+     "tournament": "Open BLS de Limoges",
+     "players": [
+      "Aneta Laboutkova",
+      "Lisa Pigato"
+     ],
+     "comp": "Open BLS de Limoges Round 1",
+     "when": "2026-12-14T16:10:00Z",
+     "timeEst": false,
+     "date": "2026-12-14",
+     "id": "187591",
+     "fx": {
+      "id": "187591",
+      "espn": [
+       "Aneta Laboutkova",
+       "Lisa Pigato"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-14",
+      "time": "16:10",
+      "timeTbc": false,
+      "tournament": "Open BLS de Limoges",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Aneta Laboutkova",
+      "playerB": "Lisa Pigato",
+      "ratingA": {
+       "elo": 1746,
+       "matches": 289,
+       "surfaceElo": 1599
+      },
+      "ratingB": {
+       "elo": 2068,
+       "matches": 354,
+       "surfaceElo": 1773
+      },
+      "p": {
+       "a": 0.1682,
+       "b": 0.8318
+      },
+      "pick": "Lisa Pigato",
+      "confidence": 0.8318,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": 115,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.7727,
+       "n": 44,
+       "cumHit": 0.7727,
+       "cumN": 44,
+       "quoted": 0.8231,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.8318,
+     "p": 0.8318,
+     "hit": 0.7727,
+     "n": 44,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.41,
+     "best": 1.41,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 2.97,
+     "draw": null,
+     "margin": 1.0444,
+     "pricedAt": "2026-12-14T16:09:22Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.7092,
+     "pTested": 0.7727,
+     "fair": 0.6791,
+     "edge": -0.0425,
+     "context": {
+      "at": "2026-12-14T00:46:07Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant: no injury, retirement or withdrawal reported for either player.",
+      "numbers": "Pigato is ranked 115 and seeded sixth. She won 3 of her last 6: lost to Pridankina, beat Friedsam, lost to Minnen, beat Maduzzi, lost to Kubka, beat Montgomery. Laboutkova is ranked 338, reached the Selva Gardena W50 final and lost it 6-4, 7-5 to Urgesi; this is their first meeting.",
+      "reads": 1,
+      "reason": "Pigato, seeded sixth and ranked 115, faces Laboutkova, ranked 338, indoors on hard court; no injury, rotation or travel problem is reported for either player.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Lisa Pigato vs Aneta Laboutkova - Flashscore",
+        "url": "https://www.flashscore.co/partido/tenis/laboutkova-aneta-S8EzizKT/pigato-lisa-fg39SFtR/"
+       },
+       {
+        "title": "Open BLS de Limoges 2026 Draws - WTA",
+        "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+       },
+       {
+        "title": "Lisa Pigato: WTA Stats, Results & Analysis - Tennis Abstract",
+        "url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=LisaPigato"
+       },
+       {
+        "title": "Lisa Pigato: Live Scores, Results & Statistics - Tennislive",
+        "url": "https://www.tennislive.net/wta/lisa-pigato/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.36
+    },
+    {
+     "sport": "nba",
+     "event": "Detroit Pistons v Brooklyn Nets",
+     "home": "Detroit Pistons",
+     "away": "Brooklyn Nets",
+     "pick": "Detroit Pistons",
+     "comp": "NBA",
+     "when": "2026-12-15T00:00Z",
+     "date": "2026-12-15",
+     "id": "401910105",
+     "pModel": 0.7876,
+     "p": 0.7876,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910105",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-15T00:00Z",
+      "home": "Detroit Pistons",
+      "away": "Brooklyn Nets",
+      "neutral": false,
+      "pHome": 0.7876,
+      "pick": "Detroit Pistons",
+      "confidence": 0.7876,
+      "tier": "Strong",
+      "eloH": 1585,
+      "eloA": 1392,
+      "gamesH": 290,
+      "gamesA": 270,
+      "hfa": 25,
+      "eloDiff": 217.9,
+      "line": {
+       "spread": -8.5,
+       "total": 213.5,
+       "mlH": -325.0,
+       "mlA": 262.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "108-122",
+        "opp": "Indiana Pacers",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "110-93",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "103-117",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "97-89",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "112-99",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-12-01"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "105-115",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "121-116",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "118-91",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-08"
+       },
+       {
+        "r": "W",
+        "score": "119-111",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "101-109",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-12-01"
+       }
+      ],
+      "recordH": {
+       "w": 15,
+       "l": 9,
+       "d": 0
+      },
+      "recordA": {
+       "w": 8,
+       "l": 16,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-10-30",
+        "home": "Brooklyn Nets",
+        "away": "Detroit Pistons",
+        "score": "94-110"
+       },
+       {
+        "date": "2026-03-10",
+        "home": "Brooklyn Nets",
+        "away": "Detroit Pistons",
+        "score": "100-138"
+       },
+       {
+        "date": "2026-03-07",
+        "home": "Detroit Pistons",
+        "away": "Brooklyn Nets",
+        "score": "105-107"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.31,
+     "margin": 1.0396,
+     "opp": 3.62,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.29,
+      "Bet365": 1.3,
+      "Betfair": 1.33,
+      "BetVictor": 1.29
+     },
+     "pricedAt": "2026-12-14T16:10:25Z",
+     "implied": 0.7634,
+     "pTested": 0.7668,
+     "fair": 0.7343,
+     "edge": -0.0381,
+     "basis": "model",
+     "firstOdds": 1.34,
+     "lastOdds": 1.28,
+     "lastBest": 1.28,
+     "lastAt": "2026-12-14T21:08:12Z",
+     "lastPricedAt": "2026-12-14T21:09:38Z",
+     "lockPrice": {
+      "odds": 1.28,
+      "best": 1.28,
+      "book": null,
+      "at": "2026-12-14T21:08:12Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Utah Jazz v Minnesota Timberwolves",
+     "home": "Utah Jazz",
+     "away": "Minnesota Timberwolves",
+     "pick": "Minnesota Timberwolves",
+     "comp": "NBA",
+     "when": "2026-12-15T02:00Z",
+     "date": "2026-12-15",
+     "id": "401910113",
+     "pModel": 0.7729,
+     "p": 0.7729,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910113",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-15T02:00Z",
+      "home": "Utah Jazz",
+      "away": "Minnesota Timberwolves",
+      "neutral": false,
+      "pHome": 0.2271,
+      "pick": "Minnesota Timberwolves",
+      "confidence": 0.7729,
+      "tier": "Strong",
+      "eloH": 1380,
+      "eloA": 1630,
+      "gamesH": 272,
+      "gamesA": 315,
+      "hfa": 25,
+      "eloDiff": -225.3,
+      "line": {
+       "spread": 4.5,
+       "total": 225.5,
+       "mlH": 163.0,
+       "mlA": -195.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "123-137",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "120-119",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "136-109",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "109-118",
+        "opp": "Portland Trail Blazers",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "W",
+        "score": "114-110",
+        "opp": "Golden State Warriors",
+        "home": false,
+        "date": "2026-12-02"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "131-119",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "106-109",
+        "opp": "Sacramento Kings",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "105-104",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-12-07"
+       },
+       {
+        "r": "W",
+        "score": "124-122",
+        "opp": "LA Clippers",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "113-104",
+        "opp": "Portland Trail Blazers",
+        "home": false,
+        "date": "2026-12-02"
+       }
+      ],
+      "recordH": {
+       "w": 7,
+       "l": 19,
+       "d": 0
+      },
+      "recordA": {
+       "w": 19,
+       "l": 7,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-09",
+        "home": "Minnesota Timberwolves",
+        "away": "Utah Jazz",
+        "score": "115-100"
+       },
+       {
+        "date": "2026-03-19",
+        "home": "Minnesota Timberwolves",
+        "away": "Utah Jazz",
+        "score": "147-111"
+       },
+       {
+        "date": "2026-01-21",
+        "home": "Utah Jazz",
+        "away": "Minnesota Timberwolves",
+        "score": "127-122"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.51,
+     "margin": 1.0425,
+     "opp": 2.63,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.5
+     },
+     "pricedAt": "2026-12-14T16:10:25Z",
+     "implied": 0.6623,
+     "pTested": 0.7668,
+     "fair": 0.6353,
+     "edge": -0.0407,
+     "basis": "model",
+     "firstOdds": 1.5,
+     "lastOdds": 1.56,
+     "lastBest": 1.56,
+     "lastAt": "2026-12-14T21:08:12Z",
+     "lastPricedAt": "2026-12-14T21:09:38Z",
+     "lockPrice": {
+      "odds": 1.56,
+      "best": 1.56,
+      "book": null,
+      "at": "2026-12-14T21:08:12Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-14T16:09:11Z",
+   "archivedAt": "2026-12-14T21:08:12Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 2,
+   "first": "2026-12-14T13:57:54Z",
+   "lockAt": "2026-12-14T20:15:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": 2.85,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.97,
+   "p": 0.3534,
+   "implied": 0.3367,
+   "bestOdds": 2.97,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Sport Lisboa e Benfica v Sporting Clube de Braga",
+     "home": "Sport Lisboa e Benfica",
+     "away": "Sporting Clube de Braga",
+     "side": "h",
+     "pick": "Sport Lisboa e Benfica",
+     "code": "pt.1",
+     "comp": "Primeira Liga",
+     "country": "Portugal",
+     "when": "2026-12-14T20:15:00Z",
+     "date": "2026-12-14",
+     "pModel": 0.6949,
+     "p": 0.6949,
+     "fx": {
+      "u21Side": false,
+      "league": "pt.1",
+      "leagueName": "Primeira Liga",
+      "short": "PRI",
+      "country": "Portugal",
+      "iso": "prt",
+      "tier": 1,
+      "order": 15,
+      "round": "Matchday 14",
+      "cup": false,
+      "date": "2026-12-14",
+      "time": "20:15",
+      "kickoff": "2026-12-14T20:15:00Z",
+      "home": {
+       "name": "Sport Lisboa e Benfica",
+       "att": 1.774,
+       "def": 0.644,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 23,
+        "D": 11,
+        "L": 0,
+        "GF": 74,
+        "GA": 25,
+        "GD": 49,
+        "Pts": 80,
+        "PPG": 2.353
+       },
+       "now": {
+        "P": 13,
+        "W": 11,
+        "D": 1,
+        "L": 1,
+        "GF": 38,
+        "GA": 10,
+        "GD": 28,
+        "Pts": 34,
+        "PPG": 2.615
+       }
+      },
+      "away": {
+       "name": "Sporting Clube de Braga",
+       "att": 1.092,
+       "def": 0.83,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "LWWDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 16,
+        "D": 11,
+        "L": 7,
+        "GF": 64,
+        "GA": 36,
+        "GD": 28,
+        "Pts": 59,
+        "PPG": 1.735
+       },
+       "now": {
+        "P": 13,
+        "W": 6,
+        "D": 3,
+        "L": 4,
+        "GF": 17,
+        "GA": 14,
+        "GD": 3,
+        "Pts": 21,
+        "PPG": 1.615
+       }
+      },
+      "p": {
+       "h": 0.6949,
+       "d": 0.187,
+       "a": 0.118
+      },
+      "xg": [
+       2.36,
+       0.85
+      ],
+      "btts": 0.5332,
+      "over25": 0.5614,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6949,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6432,
+        0.2067,
+        0.1501
+       ],
+       "best": [
+        1.48,
+        4.75,
+        7.0
+       ],
+       "avg": [
+        1.44,
+        4.48,
+        6.17
+       ],
+       "ev": [
+        0.0285,
+        -0.1118,
+        -0.174
+       ]
+      },
+      "rank": 5,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.187,
+     "multOnly": false,
+     "odds": 1.4,
+     "best": 1.4,
+     "books": 10,
+     "opp": 6.85,
+     "draw": 4.99,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.4,
+      "Bet365": 1.4,
+      "Betfair": 1.36,
+      "BetVictor": 1.36
+     },
+     "margin": 1.0617,
+     "pricedAt": "2026-12-14T16:08:09Z",
+     "src": "API-Football, average of 10 bookmakers",
+     "implied": 0.7143,
+     "pTested": 0.6949,
+     "fair": 0.6728,
+     "edge": -0.0581,
+     "context": {
+      "at": "2026-12-14T00:46:07Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Benfica are without the suspended Tomás Araújo and Jhon Durán and the injured Leandro Barreiro, with Bah and Lenglet doubtful. Braga lack the suspended Gabri Martínez, Lagerbielke and Wind.",
+      "numbers": "Benfica are 2nd on 34 points with 38 goals for and 10 against, and have won six league games in a row. Braga are 7th on 21 points with 17 for and 14 against, and lost 1-0 at Brann on Thursday after a seven-game unbeaten run.",
+      "reads": 1,
+      "reason": "Benfica have won six straight league games and ten straight at home, against a Braga side beaten in Norway; only Araújo and Durán are suspended.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Preview: Benfica vs Braga - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html"
+       },
+       {
+        "title": "Braga Coach Franclim Carvalho Vows Personality for Benfica Trip - Newsy Today",
+        "url": "https://newsy-today.com/braga-coach-franclim-carvalho-vows-personality-for-benfica-trip"
+       },
+       {
+        "title": "2026 Primeira Liga Standings & Table - FOX Sports",
+        "url": "https://www.foxsports.com/soccer/primeria-liga/standings"
+       },
+       {
+        "title": "Benfica vs Braga Prediction, Odds & Betting Tips - MightyTips",
+        "url": "https://www.mightytips.com/football-predictions/benfica-vs-braga-prediction-14-12-2026/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.4
+    },
+    {
+     "sport": "nba",
+     "event": "Dallas Mavericks v Milwaukee Bucks",
+     "home": "Dallas Mavericks",
+     "away": "Milwaukee Bucks",
+     "pick": "Dallas Mavericks",
+     "comp": "NBA",
+     "when": "2026-12-15T01:00Z",
+     "date": "2026-12-15",
+     "id": "401910109",
+     "pModel": 0.76,
+     "p": 0.76,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910109",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-15T01:00Z",
+      "home": "Dallas Mavericks",
+      "away": "Milwaukee Bucks",
+      "neutral": false,
+      "pHome": 0.76,
+      "pick": "Dallas Mavericks",
+      "confidence": 0.76,
+      "tier": "Strong",
+      "eloH": 1513,
+      "eloA": 1347,
+      "gamesH": 293,
+      "gamesA": 284,
+      "hfa": 25,
+      "eloDiff": 190.4,
+      "line": {
+       "spread": -7.5,
+       "total": 231.5,
+       "mlH": -279.0,
+       "mlA": 228.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "129-95",
+        "opp": "Portland Trail Blazers",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "122-129",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "96-104",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "101-125",
+        "opp": "Boston Celtics",
+        "home": true,
+        "date": "2026-12-01"
+       },
+       {
+        "r": "W",
+        "score": "113-109",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "103-136",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "119-130",
+        "opp": "Toronto Raptors",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "109-136",
+        "opp": "Utah Jazz",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "114-103",
+        "opp": "New York Knicks",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "132-125",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-01"
+       }
+      ],
+      "recordH": {
+       "w": 13,
+       "l": 10,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 21,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-04-01",
+        "home": "Milwaukee Bucks",
+        "away": "Dallas Mavericks",
+        "score": "123-99"
+       },
+       {
+        "date": "2025-11-11",
+        "home": "Dallas Mavericks",
+        "away": "Milwaukee Bucks",
+        "score": "114-116"
+       },
+       {
+        "date": "2025-03-06",
+        "home": "Milwaukee Bucks",
+        "away": "Dallas Mavericks",
+        "score": "137-107"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.36,
+     "margin": 1.0402,
+     "opp": 3.28,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.33,
+      "Bet365": 1.35,
+      "Betfair": 1.36,
+      "BetVictor": 1.34
+     },
+     "pricedAt": "2026-12-14T16:10:25Z",
+     "implied": 0.7353,
+     "pTested": 0.76,
+     "fair": 0.7069,
+     "edge": -0.0386,
+     "basis": "model",
+     "firstOdds": 1.36,
+     "lastOdds": 1.36,
+     "lastBest": 1.36,
+     "lastAt": "2026-12-14T21:08:12Z",
+     "lastPricedAt": "2026-12-14T21:09:38Z",
+     "lockPrice": {
+      "odds": 1.36,
+      "best": 1.36,
+      "book": null,
+      "at": "2026-12-14T21:08:12Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Houston Rockets v New York Knicks",
+     "home": "Houston Rockets",
+     "away": "New York Knicks",
+     "pick": "Houston Rockets",
+     "comp": "NBA",
+     "when": "2026-12-15T01:30Z",
+     "date": "2026-12-15",
+     "id": "401910111",
+     "pModel": 0.6691,
+     "p": 0.6691,
+     "hit": 0.769,
+     "n": 658,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910111",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-15T01:30Z",
+      "home": "Houston Rockets",
+      "away": "New York Knicks",
+      "neutral": false,
+      "pHome": 0.6691,
+      "pick": "Houston Rockets",
+      "confidence": 0.6691,
+      "tier": "Firm",
+      "eloH": 1639,
+      "eloA": 1552,
+      "gamesH": 284,
+      "gamesA": 322,
+      "hfa": 25,
+      "eloDiff": 111.9,
+      "line": {
+       "spread": -4.5,
+       "total": 212.5,
+       "mlH": -179.0,
+       "mlA": 150.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6776,
+       "n": 183,
+       "cumHit": 0.769,
+       "cumN": 658
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "107-115",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "127-113",
+        "opp": "LA Clippers",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "121-110",
+        "opp": "Phoenix Suns",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "119-114",
+        "opp": "Toronto Raptors",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "r": "W",
+        "score": "110-105",
+        "opp": "Los Angeles Lakers",
+        "home": true,
+        "date": "2026-12-01"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "98-104",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "114-103",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "112-115",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "103-114",
+        "opp": "Milwaukee Bucks",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "117-123",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-02"
+       }
+      ],
+      "recordH": {
+       "w": 19,
+       "l": 6,
+       "d": 0
+      },
+      "recordA": {
+       "w": 13,
+       "l": 12,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-04-01",
+        "home": "Houston Rockets",
+        "away": "New York Knicks",
+        "score": "111-94"
+       },
+       {
+        "date": "2026-02-22",
+        "home": "New York Knicks",
+        "away": "Houston Rockets",
+        "score": "108-106"
+       },
+       {
+        "date": "2025-02-04",
+        "home": "New York Knicks",
+        "away": "Houston Rockets",
+        "score": "124-118"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.56,
+     "margin": 1.041,
+     "opp": 2.5,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.53,
+      "Bet365": 1.56,
+      "Betfair": 1.53,
+      "BetVictor": 1.53
+     },
+     "pricedAt": "2026-12-14T16:10:25Z",
+     "implied": 0.641,
+     "pTested": 0.6691,
+     "fair": 0.6158,
+     "edge": -0.0394,
+     "basis": "model",
+     "firstOdds": 1.56,
+     "lastOdds": 1.67,
+     "lastBest": 1.67,
+     "lastAt": "2026-12-14T21:08:12Z",
+     "lastPricedAt": "2026-12-14T21:09:38Z",
+     "lockPrice": {
+      "odds": 1.67,
+      "best": 1.67,
+      "book": null,
+      "at": "2026-12-14T21:08:12Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-14T16:09:11Z",
+   "archivedAt": "2026-12-14T21:08:12Z"
   }
  ]
 }
