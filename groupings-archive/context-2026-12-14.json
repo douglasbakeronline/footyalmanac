@@ -1,4 +1,30 @@
 {
+ "Al Kuwait v Al Fahaheel|Al Kuwait": {
+  "at": "2026-12-14T08:43:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant; I found no injury, suspension or line-up reports for either side.",
+  "numbers": "Kuwait Club lead the table on 25 points, with six points separating them from their nearest challengers. Fahaheel are seventh on 11 points, with two points from their last five; goals for and against and Kuwait's last six were not found.",
+  "reads": 1,
+  "reason": "Kuwait Club, the league leader on 25 points, hosts seventh-placed Fahaheel, who have two points from five; no injury or rotation reports found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Salmiya denies Qadsia victory with late equalizer (Arab Times)",
+    "url": "https://arabtimesonline.com/news/salmiya-denies-qadsia-victory-with-late-equalizer"
+   },
+   {
+    "title": "Al-Salmiya, Al-Fahaheel share spoils in Zain Premier League (Kuwait Times)",
+    "url": "https://kuwaittimes.com/article/55150/sports/football/al-salmiya-al-fahaheel-share-spoils-in-zain-premier-league/"
+   },
+   {
+    "title": "Al Kuwait - Al Fahaheel Live Score, Odds, Stats (Oddspedia)",
+    "url": "https://oddspedia.com/football/al-kuwait-al-fahaheel-139767"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Aneta Laboutkova v Lisa Pigato|Lisa Pigato": {
   "at": "2026-12-14T00:46:07Z",
   "call": "banker",
