@@ -3,6 +3,25 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-14-sports-check-second-read: a cross-check disagreement read twice before it counts (tag pending)
+
+**What changed.** The US sports and rugby cross-check (`sports_check.py`) now
+reads a score API-Sports gives another way a second time, from a list fetched
+on a later run, before calling it a disagreement. If API-Sports has caught up
+it is dropped as agreed; if not, it stands as before.
+
+**Evidence.** The first three disagreements (12-13 Dec, all rugby) were
+API-Sports short by 2 or 7 points; rugby365 and RugbyPass give ESPN's graded
+scores (Racing 92 52-24 Gloucester, Benetton 43-19 Lyon) at full time.
+`claude/sports-check-second-read-2026-12-14.md`.
+
+**Files.** `sports_check.py` (`CONFIRM_READS`, `_doubt`), `tests/test_sports_check.py`,
+the note, CLAUDE.md.
+
+**Not changed.** No regrade, no Card rule (`CARD_RULE` 14). Older entries stand.
+
+**Roll back.** `CONFIRM_READS = 1`, or `git revert`.
+
 ## 2026-12-14-list-bar: Daily List bar replay rerun (tag pending)
 
 **What changed:** nothing for a reader. A dated note in `claude/daily-list.md`.
