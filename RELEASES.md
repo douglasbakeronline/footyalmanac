@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-nba-legs-reread: Card NBA legs re-read, no change (tag pending)
+
+**What changed:** a note only. Planner flag: Card NBA legs 39 of 58 v 42 expected (z -1.0).
+
+**Evidence:** `cardLegsBySport.nba` 43 of 62 v 45.4 (z -0.69), under the tripwire. Home picks 28 of 45 v 33.2, away 19 of 24 v 17.2; no price band stands out. Post hoc cut, not a gate pass. `claude/card-nba-legs-reread-2026-12-15.md`.
+
+**Files:** claude/card-nba-legs-reread-2026-12-15.md, RELEASES.md.
+
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_RULE` 14, any code.
+
+**Roll back:** delete the note.
+
 ## 2026-12-15-mid-band-reread: Card 1.30-1.60 legs re-read, no change (tag pending)
 
 **What changed:** a note only. HQ's planner flagged Card legs at 1.30-1.60 (55 of 91, z -1.9 v the bookmakers' chance).
