@@ -1,0 +1,56 @@
+{
+ "tennis|gina feistel|greet minnen": {
+  "at": "2026-12-15T03:00:56Z",
+  "away": "Greet Minnen",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Gina Feistel",
+  "news": "nothing significant",
+  "numbers": "Minnen ranked 194 on 2 December, lost to Kartal 6-4 5-7 1-6 in the Angers last 16; Feistel unseeded, ranking not found.",
+  "pick": "Greet Minnen",
+  "reads": 1,
+  "reason": "Minnen, ranked about 194, reached three straight W75 semi-finals and held match points against top seed Kartal in Angers; no injury reported.",
+  "sources": [
+   {
+    "title": "Challenger d'Angers: Greet Minnen eliminee malgre quatre balles de match",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/challenger-dangers-greet-minnen-eliminee-malgre-quatre-balles-de-match-au-bout-de-sa-raquette-HM46VX3YIJGORCKWFKABNPNSCY/"
+   },
+   {
+    "title": "Limoges 125 2026 draw",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-15T17:30:00Z"
+ },
+ "tennis|weronika falkowska|ekaterina alexandrova": {
+  "at": "2026-12-15T03:00:56Z",
+  "away": "Ekaterina Alexandrova",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Weronika Falkowska",
+  "news": "nothing significant",
+  "numbers": "Alexandrova seeded first, 22 wins and 26 losses on tour this season on the page, last played Tokyo late October; Falkowska unseeded, ranking not found.",
+  "pick": "Ekaterina Alexandrova",
+  "reads": 1,
+  "reason": "Alexandrova is the top seed and a past Limoges champion, with no injury or illness reported; her last listed match was in Tokyo in October.",
+  "sources": [
+   {
+    "title": "Limoges 125 2026 draw",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   },
+   {
+    "title": "Ekaterina Alexandrova results 2026",
+    "url": "https://www.rtbf.be/sport/direct/tennis/joueur/68440/ekaterina-alexandrova"
+   },
+   {
+    "title": "Defending champion Alexandrova zips to Limoges 125K title",
+    "url": "https://www.wtatennis.com/news/1543069/defending-champion-alexandrova-zips-to-limoges-125k-title"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-15T14:30:00Z"
+ }
+}
