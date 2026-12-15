@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-withdrawn-untimed-legs: a withdrawn Card group's football leg is settled from an untimed ledger row (tag pending)
+
+**What changed for a reader:** the nightly review's withdrawn Card groups and the Bets tab's withdrawn tally (More numbers) no longer leave FC Porto (13 Dec, won 3-2) and VfB Stuttgart (12 Dec, won 2-1) "pending" for good. The 13 Dec group (Hearts, Union Saint-Gilloise, Porto at 2.50, withdrawn when Porto shortened to 1.14) now reads won. Withdrawn groups from 26 Nov: 6 of 17 won v 6.74 expected, -15.9% at the page's stakes (was 5 of 16, -26.3%).
+
+**Evidence:** the leg kept API-Football's kick-off (20:30Z) while the results ledger keeps openfootball's untimed row (T00:00Z, `timed` False), and `shown_results` matched only the exact start. `claude/withdrawn-untimed-legs-2026-12-15.md`. Tests: five in `tests/test_shown_results_untimed.py` (untimed row read, exact start still first, a timed row at another start never read, another date never read, a duplicate never read); the full suite and `nametest.py` pass.
+
+**Files:** `tools/card_review_post.py` (`shown_results`, `_uk_date`), `tests/test_shown_results_untimed.py`, `claude/withdrawn-untimed-legs-2026-12-15.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the record and every grade; the Card's rule (`CARD_RULE` 14); the hold-band rows' triggers.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-15-mail-withdrawn-card: an emailed Card the page withdrew after the send is settled on the Mailer tab (tag pending)
 
 **What changed for a reader:** the Mailer tab no longer shows 12 Dec's emailed Card 2x (Hertha Berlin, Saracens, Club Deportivo Olimpia, 2.95, two units) as open for good. A Card group the email carried and the page withdrew before its first start is settled from the results ledger leg by leg, marked "withdrawn after the email", and counted in Since the first email: the Card line moves from 2 of 15, -18.80 units, to 2 of 16, -20.80. Beside it, every Scale slip in the tab's slip log read 1.00: the emailed estimated price was overwritten by the estimate flag (`scale_section`); it now shows the estimate (12 Dec's double 1.71).

@@ -1792,6 +1792,15 @@ def _instant(s):
     return t if t.tzinfo else t.replace(tzinfo=_tz.utc)
 
 
+def _uk_date(t):
+    """An aware instant's UK calendar date (Europe/London, BST in summer)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return t.astimezone(ZoneInfo("Europe/London")).date().isoformat()
+    except Exception:
+        return t.date().isoformat()
+
+
 def withdrawn_card_groups(archive, span, now=None):
     """28 Nov 2026: staked Card groups the page published and then took off
     before their first pick started (the publication log's `gone`), and whose
@@ -1949,6 +1958,15 @@ def shown_results(day, picks, rows):
         at = _instant(when) if when else None
         cand = [r for r in rows if r.get("pick") == name and r.get("result") != "duplicate"
                 and ((at is not None and _instant(r.get("start")) == at) if when else lo <= str(r.get("start") or "") < hi)]
+        if not cand and at is not None:
+            # 15 Dec 2026: a football leg timed from API-Football (`whenSrc`)
+            # whose ledger row is openfootball's untimed one (start T00:00Z,
+            # `timed` False) never met it: Porto and Stuttgart read "pending"
+            # for good. An untimed row of the pick on the leg's UTC or UK date
+            # is the same game; a timed row at another start never is.
+            days = {at.date().isoformat(), _uk_date(at)}
+            cand = [r for r in rows if r.get("pick") == name and r.get("result") != "duplicate"
+                    and r.get("timed") is False and str(r.get("date") or str(r.get("start") or "")[:10]) in days]
         cand.sort(key=lambda r: str(r.get("start") or ""))
         res = cand[0].get("result") if cand else None
         out.append((name, res if res in ("won", "lost", "void") else None))
