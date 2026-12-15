@@ -1,0 +1,293 @@
+{
+ "day": "2026-12-15",
+ "sentAt": "2026-12-15T07:10:06Z",
+ "subject": "The Daily List, Tue 15 Dec: 7 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Central Arkansas Bears",
+   "away": "East Texas A&M Lions",
+   "pick": "Central Arkansas Bears",
+   "comp": "NCAA",
+   "start": "2026-12-16T00:30:00Z",
+   "timed": true,
+   "conf": 0.9254,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.1,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Colorado Buffaloes",
+   "away": "Cal Poly Mustangs",
+   "pick": "Colorado Buffaloes",
+   "comp": "NCAA",
+   "start": "2026-12-16T02:00:00Z",
+   "timed": true,
+   "conf": 0.9229,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Seattle U Redhawks",
+   "away": "Austin Peay Governors",
+   "pick": "Seattle U Redhawks",
+   "comp": "NCAA",
+   "start": "2026-12-16T03:00:00Z",
+   "timed": true,
+   "conf": 0.8887,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.09,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Charlotte 49ers",
+   "away": "Iona Gaels",
+   "pick": "Charlotte 49ers",
+   "comp": "NCAA",
+   "start": "2026-12-16T00:00:00Z",
+   "timed": true,
+   "conf": 0.8835,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Dayton Flyers",
+   "away": "UT Rio Grande Valley Vaqueros",
+   "pick": "Dayton Flyers",
+   "comp": "NCAA",
+   "start": "2026-12-16T00:00:00Z",
+   "timed": true,
+   "conf": 0.8572,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.1
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "UIC Flames",
+   "away": "Indiana State Sycamores",
+   "pick": "UIC Flames",
+   "comp": "NCAA",
+   "start": "2026-12-16T00:00:00Z",
+   "timed": true,
+   "conf": 0.8546,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Weronika Falkowska",
+   "away": "Ekaterina Alexandrova",
+   "pick": "Ekaterina Alexandrova",
+   "comp": "WTA · Open BLS de Limoges · Round 1",
+   "start": "2026-12-15T14:30:00Z",
+   "timed": true,
+   "conf": 0.8434,
+   "tested": 0.7778,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 3.09,
+  "hill": null,
+  "stake": 1,
+  "p": 0.2795,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Pars Jonoubi JAM",
+    "event": "Pars Jonoubi JAM v Niroye Zamini",
+    "sport": "football",
+    "comp": "Azadegan League",
+    "when": "2026-12-15T12:30:00Z",
+    "p": 0.6973,
+    "odds": 1.22,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Ekaterina Alexandrova",
+    "event": "Weronika Falkowska v Ekaterina Alexandrova",
+    "sport": "tennis",
+    "comp": "Open BLS de Limoges Round 1",
+    "when": "2026-12-15T14:30:00Z",
+    "p": 0.8434,
+    "odds": 1.12,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Concordia",
+    "event": "Concordia v CSA Steaua Bucureşti",
+    "sport": "football",
+    "comp": "Liga II",
+    "when": "2026-12-15T17:00:00Z",
+    "p": 0.6861,
+    "odds": 1.81,
+    "hill": 1.83,
+    "est": false
+   },
+   {
+    "pick": "Dunfermline Athletic",
+    "event": "Dunfermline Athletic v Greenock Morton",
+    "sport": "football",
+    "comp": "Championship",
+    "when": "2026-12-15T19:45:00Z",
+    "p": 0.6927,
+    "odds": 1.25,
+    "hill": 1.25,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: no picks clear the rule so far, and a group needs 3. A blank day is the rule working.",
+ "edge": [
+  {
+   "pick": "Dunfermline Athletic",
+   "opp": "Greenock Morton",
+   "oppOdds": 10.38,
+   "comp": "Championship",
+   "kickoff": "2026-12-15T19:45:00Z",
+   "odds": 1.24,
+   "best": 1.25
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "t|187592|2026-12-15|Weronika Falkowska|Ekaterina Alexandrova",
+    "sport": "tennis",
+    "pick": "Ekaterina Alexandrova",
+    "home": "Weronika Falkowska",
+    "away": "Ekaterina Alexandrova",
+    "start": "2026-12-15T14:30:00Z",
+    "bet": "In straight sets",
+    "conf": 0.8434,
+    "chance": 0.64,
+    "price": null,
+    "est": 1.45
+   },
+   {
+    "key": "s|401910107|Boston Celtics|Washington Wizards",
+    "sport": "nba",
+    "pick": "Boston Celtics",
+    "home": "Boston Celtics",
+    "away": "Washington Wizards",
+    "start": "2026-12-15T00:30:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8742,
+    "chance": 0.4474,
+    "price": null,
+    "est": 2.07
+   },
+   {
+    "key": "s|401910114|Los Angeles Lakers|New Orleans Pelicans",
+    "sport": "nba",
+    "pick": "Los Angeles Lakers",
+    "home": "Los Angeles Lakers",
+    "away": "New Orleans Pelicans",
+    "start": "2026-12-15T03:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8206,
+    "chance": 0.4474,
+    "price": null,
+    "est": 2.07
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "t|187592|2026-12-15|Weronika Falkowska|Ekaterina Alexandrova",
+     "f|es.cup|2026-12-15|Real Zaragoza|Barcelona"
+    ],
+    "chance": 0.3315,
+    "price": null,
+    "est": 1.81
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "t|187592|2026-12-15|Weronika Falkowska|Ekaterina Alexandrova",
+     "f|es.cup|2026-12-15|Real Zaragoza|Barcelona",
+     "f|sa.1|2026-12-15|Al Ahli|Al Ettifaq"
+    ],
+    "chance": 0.1714,
+    "price": null,
+    "est": 3.03
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "t|187592|2026-12-15|Weronika Falkowska|Ekaterina Alexandrova",
+     "f|es.cup|2026-12-15|Real Zaragoza|Barcelona",
+     "f|sa.1|2026-12-15|Al Ahli|Al Ettifaq",
+     "f|sa.1|2026-12-15|Al Hazem|Al Qadsiah"
+    ],
+    "chance": 0.0807,
+    "price": null,
+    "est": 5.05
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "t|187592|2026-12-15|Weronika Falkowska|Ekaterina Alexandrova",
+     "f|es.cup|2026-12-15|Real Zaragoza|Barcelona",
+     "f|sa.1|2026-12-15|Al Ahli|Al Ettifaq",
+     "f|sa.1|2026-12-15|Al Hazem|Al Qadsiah",
+     "s|401910114|Los Angeles Lakers|New Orleans Pelicans"
+    ],
+    "chance": 0.0361,
+    "price": null,
+    "est": 10.46
+   }
+  ]
+ }
+}
