@@ -1985,6 +1985,30 @@ def _pw_shape(ev):
             "money_line": sorted(ml)[:8] if isinstance(ml, dict) else type(ml).__name__}
 
 
+# 15 Dec 2026: the 11:05 UTC build's same-start sample named three ice
+# hockey games beside an NBA Card leg (Boston Celtics v Washington Wizards)
+# and a college basketball leg (UConn Huskies v Delaware State Hornets), the
+# first three events at that start in feed order, so the 60 NCAA events at
+# the same starts never showed and no spelling could be read. Words of team
+# names too common to tell a game apart.
+PW_LIKE_STOP = {"state", "st", "university", "univ", "u", "city", "united", "rugby", "club", "of", "and", "the"}
+
+
+def _pw_like(ev, names, comp, st, t):
+    """Sort key for a same-start event against a leg (15 Dec 2026): most
+    distinctive name words shared with the leg's sides first (a prefix of
+    four or more letters counts, so "Conn" meets "Connecticut"), then a
+    league sharing a word with the leg's competition (NCAA, NBA), then the
+    nearest start."""
+    def words(xs):
+        return {w for x in xs for w in norm(x).split() if w not in PW_LIKE_STOP and len(w) > 1}
+    mine, theirs = words(names), words([ev.get("home", ""), ev.get("away", "")])
+    hit = sum(1 for w in mine if any(w == x or (min(len(w), len(x)) >= 4 and (w.startswith(x) or x.startswith(w))) for x in theirs))
+    lg = set(norm(str(ev.get("league_name") or "")).split())
+    in_comp = bool(lg & set(norm(comp or "").split()))
+    return (-hit, not in_comp, abs((st - t).total_seconds()) if st and t else 0)
+
+
 PW_SAME_MIN = 15      # an event this close to a leg's start counts as "at the same time"
 PW_SAME_SAMPLE = 4    # not-listed legs named with their same-time events
 
@@ -2007,8 +2031,11 @@ def _pw_same_time(not_listed, events):
     for l, names, t in sorted(not_listed, key=lambda x: x[0].get("when") or "9"):
         if not t: continue
         if last and t > last: after += 1; continue
-        same = [ev for st, ev in starts if abs((st - t).total_seconds()) <= PW_SAME_MIN * 60]
-        for ev in same: leagues[str(ev.get("league_name") or "?")] += 1
+        same = [(st, ev) for st, ev in starts if abs((st - t).total_seconds()) <= PW_SAME_MIN * 60]
+        for _, ev in same: leagues[str(ev.get("league_name") or "?")] += 1
+        # 15 Dec 2026: the closest-looking events first (`_pw_like`), so the
+        # three named are the game under another spelling when it is there
+        same = [ev for st, ev in sorted(same, key=lambda x: _pw_like(x[1], names, l.get("comp") or l.get("tournament"), x[0], t))]
         read.append({"sport": l.get("sport"), "event": " v ".join(names), "when": t.strftime("%d %H:%M"),
                      "same": [f"{ev.get('home', '')} v {ev.get('away', '')} [{ev.get('league_name') or '?'}]" for ev in same[:3]]})
     # 8 Dec 2026: the soonest leg of each sport first, then the soonest of the
