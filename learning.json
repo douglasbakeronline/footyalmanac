@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "families": {
   "cfb": {
    "hooked": true,
@@ -11,7 +11,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -33,7 +32,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -51,20 +49,19 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0284,
-     "n": 3907,
+     "gain": 0.0278,
+     "n": 3920,
      "pWorse": 0.0,
      "pass": true
     },
     "applied": false,
-    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 4056,
+    "priced": 4069,
     "top": {
-     "gain": 0.033,
-     "n": 576,
+     "gain": 0.0327,
+     "n": 578,
      "pWorse": 0.0,
      "pass": true
     },
@@ -72,25 +69,24 @@
    },
    "offset": {
     "all": {
-     "gain": 0.0013,
-     "n": 4958,
-     "pWorse": 0.075,
+     "gain": 0.0012,
+     "n": 4971,
+     "pWorse": 0.084,
      "pass": true
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "picks": 5083,
+    "picks": 5096,
     "top": {
-     "gain": 0.003,
-     "n": 719,
-     "pWorse": 0.079,
+     "gain": 0.0031,
+     "n": 721,
+     "pWorse": 0.074,
      "pass": true
     },
-    "value": 0.1178
+    "value": 0.1153
    }
   },
   "football-cups": {
@@ -103,7 +99,6 @@
      "pass": true
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -125,7 +120,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -136,7 +130,7 @@
      "pWorse": 0.334,
      "pass": false
     },
-    "value": 0.1093
+    "value": 0.1092
    }
   },
   "football-wider": {
@@ -149,7 +143,6 @@
      "pass": true
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": true,
     "passWeekAgo": false,
@@ -165,24 +158,23 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 10990,
-     "pWorse": 0.004,
+     "n": 10991,
+     "pWorse": 0.005,
      "pass": true
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "picks": 11384,
+    "picks": 11385,
     "top": {
      "gain": 0.0006,
      "n": 1639,
      "pWorse": 0.231,
      "pass": true
     },
-    "value": 0.0924
+    "value": 0.0921
    }
   },
   "mlb": {
@@ -195,7 +187,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -217,7 +208,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -235,66 +225,63 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0224,
-     "n": 66,
-     "pWorse": 0.007,
+     "gain": 0.0226,
+     "n": 69,
+     "pWorse": 0.006,
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 166,
+    "priced": 169,
     "top": {
-     "gain": 0.0238,
-     "n": 43,
-     "pWorse": 0.028,
+     "gain": 0.0257,
+     "n": 44,
+     "pWorse": 0.025,
      "pass": false
     },
     "w": 0.65
    },
    "offset": {
     "all": {
-     "gain": -0.0001,
-     "n": 263,
-     "pWorse": 0.514,
+     "gain": 0.0001,
+     "n": 266,
+     "pWorse": 0.444,
      "pass": false
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 370,
+    "picks": 373,
     "top": {
-     "gain": -0.0004,
-     "n": 184,
-     "pWorse": 0.611,
+     "gain": -0.0001,
+     "n": 185,
+     "pWorse": 0.526,
      "pass": false
     },
-    "value": -0.0598
+    "value": -0.0667
    }
   },
   "ncaab": {
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0591,
-     "n": 971,
+     "gain": 0.0597,
+     "n": 974,
      "pWorse": 0.0,
      "pass": true
     },
     "applied": true,
-    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 1095,
+    "priced": 1098,
     "top": {
-     "gain": 0.0652,
-     "n": 769,
+     "gain": 0.0658,
+     "n": 772,
      "pWorse": 0.0,
      "pass": true
     },
@@ -302,25 +289,24 @@
    },
    "offset": {
     "all": {
-     "gain": -0.0007,
-     "n": 1805,
-     "pWorse": 0.772,
+     "gain": -0.0006,
+     "n": 1809,
+     "pWorse": 0.775,
      "pass": false
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1934,
+    "picks": 1938,
     "top": {
-     "gain": -0.0005,
-     "n": 1495,
-     "pWorse": 0.704,
+     "gain": -0.0004,
+     "n": 1499,
+     "pWorse": 0.66,
      "pass": false
     },
-    "value": -0.0595
+    "value": -0.06
    }
   },
   "nfl": {
@@ -333,7 +319,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -344,7 +329,7 @@
      "pWorse": null,
      "pass": false
     },
-    "w": 0.1
+    "w": 0.05
    },
    "offset": {
     "all": {
@@ -355,7 +340,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -366,7 +350,7 @@
      "pWorse": 0.516,
      "pass": false
     },
-    "value": -0.0684
+    "value": -0.0645
    }
   },
   "rugby": {
@@ -379,7 +363,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -401,7 +384,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -425,7 +407,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -447,7 +428,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -471,7 +451,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -493,7 +472,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -504,7 +482,7 @@
      "pWorse": 0.457,
      "pass": false
     },
-    "value": -0.0107
+    "value": -0.0151
    }
   },
   "wnba": {
@@ -517,7 +495,6 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -539,7 +516,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -563,36 +539,36 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-14T22:42:17Z",
+ "generated": "2026-12-15T02:51:18Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8833,
-   "n": 1183,
-   "quoted": 0.8787,
+   "landed": 0.8834,
+   "n": 1184,
+   "quoted": 0.8788,
    "recent": {
-    "landed": 0.8926,
-    "n": 596,
-    "quoted": 0.8997,
-    "z": -0.58
+    "landed": 0.8913,
+    "n": 589,
+    "quoted": 0.8999,
+    "z": -0.71
    },
    "state": "on quote",
    "tag": "Daily List picks",
    "z": 0.5
   },
   {
-   "landed": 0.6885,
-   "n": 2889,
-   "quoted": 0.7116,
+   "landed": 0.6882,
+   "n": 2893,
+   "quoted": 0.7117,
    "recent": {
-    "landed": 0.6714,
-    "n": 1190,
-    "quoted": 0.7169,
-    "z": -3.52
+    "landed": 0.6672,
+    "n": 1181,
+    "quoted": 0.7167,
+    "z": -3.81
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.78
+   "z": -2.81
   },
   {
    "landed": 0.7059,
@@ -687,46 +663,46 @@
    "z": -0.69
   },
   {
-   "landed": 0.6736,
-   "n": 1207,
-   "quoted": 0.6369,
+   "landed": 0.6738,
+   "n": 1211,
+   "quoted": 0.6368,
    "recent": {
-    "landed": 0.6527,
-    "n": 478,
-    "quoted": 0.6436,
-    "z": 0.42
+    "landed": 0.6535,
+    "n": 482,
+    "quoted": 0.6434,
+    "z": 0.47
    },
    "state": "over",
    "tag": "football-core: every pick at 55%+",
-   "z": 2.68
+   "z": 2.71
   },
   {
-   "landed": 0.6362,
-   "n": 800,
+   "landed": 0.6364,
+   "n": 803,
    "quoted": 0.5933,
    "recent": {
-    "landed": 0.6159,
-    "n": 302,
-    "quoted": 0.5949,
-    "z": 0.74
+    "landed": 0.6164,
+    "n": 305,
+    "quoted": 0.595,
+    "z": 0.76
    },
    "state": "over",
    "tag": "football-core: 55-65%",
-   "z": 2.48
+   "z": 2.49
   },
   {
-   "landed": 0.7201,
-   "n": 293,
+   "landed": 0.7211,
+   "n": 294,
    "quoted": 0.6931,
    "recent": {
-    "landed": 0.661,
-    "n": 118,
+    "landed": 0.6639,
+    "n": 119,
     "quoted": 0.6924,
-    "z": -0.74
+    "z": -0.68
    },
    "state": "on quote",
    "tag": "football-core: 65-75%",
-   "z": 1.01
+   "z": 1.04
   },
   {
    "landed": 0.8113,
@@ -771,70 +747,70 @@
    "z": 0.76
   },
   {
-   "landed": 0.6848,
-   "n": 276,
-   "quoted": 0.6843,
+   "landed": 0.6871,
+   "n": 278,
+   "quoted": 0.6842,
    "recent": {
-    "landed": 0.65,
-    "n": 120,
-    "quoted": 0.6868,
-    "z": -0.87
+    "landed": 0.6557,
+    "n": 122,
+    "quoted": 0.6865,
+    "z": -0.74
    },
    "state": "on quote",
    "tag": "football-core: in the reserve",
-   "z": 0.02
+   "z": 0.1
   },
   {
    "landed": 0.6701,
-   "n": 1070,
+   "n": 1073,
    "quoted": 0.6388,
    "recent": {
-    "landed": 0.6466,
-    "n": 416,
-    "quoted": 0.645,
-    "z": 0.07
+    "landed": 0.6468,
+    "n": 419,
+    "quoted": 0.6448,
+    "z": 0.09
    },
    "state": "over",
    "tag": "football-core: home picks",
-   "z": 2.15
+   "z": 2.16
   },
   {
-   "landed": 0.7007,
-   "n": 137,
-   "quoted": 0.6215,
+   "landed": 0.7029,
+   "n": 138,
+   "quoted": 0.6217,
    "recent": {
-    "landed": 0.6935,
-    "n": 62,
-    "quoted": 0.6341,
-    "z": 0.98
+    "landed": 0.6984,
+    "n": 63,
+    "quoted": 0.6342,
+    "z": 1.07
    },
    "state": "on quote",
    "tag": "football-core: away picks",
-   "z": 1.93
+   "z": 1.98
   },
   {
-   "landed": 0.6962,
-   "n": 339,
-   "quoted": 0.6288,
+   "landed": 0.695,
+   "n": 341,
+   "quoted": 0.6285,
    "recent": {
-    "landed": 0.6063,
-    "n": 127,
-    "quoted": 0.6315,
-    "z": -0.6
+    "landed": 0.6047,
+    "n": 129,
+    "quoted": 0.6307,
+    "z": -0.62
    },
    "state": "over",
    "tag": "football-core: blind-spot flag",
-   "z": 2.59
+   "z": 2.57
   },
   {
    "landed": 0.6799,
    "n": 403,
    "quoted": 0.6642,
    "recent": {
-    "landed": 0.6484,
-    "n": 128,
-    "quoted": 0.6545,
-    "z": -0.15
+    "landed": 0.6271,
+    "n": 118,
+    "quoted": 0.6519,
+    "z": -0.58
    },
    "state": "on quote",
    "tag": "football-cups: every pick at 55%+",
@@ -845,10 +821,10 @@
    "n": 232,
    "quoted": 0.5912,
    "recent": {
-    "landed": 0.5921,
-    "n": 76,
+    "landed": 0.5833,
+    "n": 72,
     "quoted": 0.5895,
-    "z": 0.05
+    "z": -0.11
    },
    "state": "on quote",
    "tag": "football-cups: 55-65%",
@@ -859,10 +835,10 @@
    "n": 89,
    "quoted": 0.6898,
    "recent": {
-    "landed": 0.6562,
-    "n": 32,
-    "quoted": 0.6922,
-    "z": -0.44
+    "landed": 0.6207,
+    "n": 29,
+    "quoted": 0.6895,
+    "z": -0.8
    },
    "state": "on quote",
    "tag": "football-cups: 65-75%",
@@ -873,10 +849,10 @@
    "n": 47,
    "quoted": 0.7966,
    "recent": {
-    "landed": 0.75,
-    "n": 12,
-    "quoted": 0.7945,
-    "z": -0.38
+    "landed": 0.6667,
+    "n": 9,
+    "quoted": 0.8001,
+    "z": -1.0
    },
    "state": "thin",
    "tag": "football-cups: 75-85%",
@@ -915,10 +891,10 @@
    "n": 83,
    "quoted": 0.723,
    "recent": {
-    "landed": 0.697,
-    "n": 33,
-    "quoted": 0.708,
-    "z": -0.14
+    "landed": 0.6552,
+    "n": 29,
+    "quoted": 0.7042,
+    "z": -0.58
    },
    "state": "on quote",
    "tag": "football-cups: in the reserve",
@@ -929,10 +905,10 @@
    "n": 333,
    "quoted": 0.6669,
    "recent": {
-    "landed": 0.6792,
-    "n": 106,
-    "quoted": 0.6522,
-    "z": 0.6
+    "landed": 0.66,
+    "n": 100,
+    "quoted": 0.6501,
+    "z": 0.21
    },
    "state": "on quote",
    "tag": "football-cups: home picks",
@@ -943,10 +919,10 @@
    "n": 70,
    "quoted": 0.6514,
    "recent": {
-    "landed": 0.5,
-    "n": 22,
-    "quoted": 0.6653,
-    "z": -1.7
+    "landed": 0.4444,
+    "n": 18,
+    "quoted": 0.6618,
+    "z": -2.02
    },
    "state": "on quote",
    "tag": "football-cups: away picks",
@@ -971,10 +947,10 @@
    "n": 2718,
    "quoted": 0.6476,
    "recent": {
-    "landed": 0.7086,
-    "n": 930,
-    "quoted": 0.6518,
-    "z": 3.7
+    "landed": 0.7101,
+    "n": 928,
+    "quoted": 0.6519,
+    "z": 3.79
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
@@ -985,10 +961,10 @@
    "n": 1634,
    "quoted": 0.5922,
    "recent": {
-    "landed": 0.6541,
-    "n": 532,
-    "quoted": 0.5911,
-    "z": 2.96
+    "landed": 0.6566,
+    "n": 530,
+    "quoted": 0.591,
+    "z": 3.08
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
@@ -1069,10 +1045,10 @@
    "n": 2369,
    "quoted": 0.6502,
    "recent": {
-    "landed": 0.7068,
-    "n": 805,
-    "quoted": 0.6546,
-    "z": 3.17
+    "landed": 0.7077,
+    "n": 804,
+    "quoted": 0.6547,
+    "z": 3.22
    },
    "state": "on quote",
    "tag": "football-wider: home picks",
@@ -1083,10 +1059,10 @@
    "n": 349,
    "quoted": 0.6297,
    "recent": {
-    "landed": 0.72,
-    "n": 125,
-    "quoted": 0.6339,
-    "z": 2.02
+    "landed": 0.7258,
+    "n": 124,
+    "quoted": 0.6338,
+    "z": 2.15
    },
    "state": "over",
    "tag": "football-wider: away picks",
@@ -1123,18 +1099,18 @@
    "z": 1.69
   },
   {
-   "landed": 0.6645,
-   "n": 313,
-   "quoted": 0.6849,
+   "landed": 0.6624,
+   "n": 314,
+   "quoted": 0.6852,
    "recent": {
-    "landed": 0.6159,
-    "n": 151,
-    "quoted": 0.6948,
-    "z": -2.15
+    "landed": 0.604,
+    "n": 149,
+    "quoted": 0.6943,
+    "z": -2.44
    },
    "state": "on quote",
    "tag": "nba: every pick at 55%+",
-   "z": -0.79
+   "z": -0.89
   },
   {
    "landed": 0.6032,
@@ -1155,28 +1131,28 @@
    "n": 106,
    "quoted": 0.6958,
    "recent": {
-    "landed": 0.5294,
-    "n": 51,
-    "quoted": 0.6956,
-    "z": -2.58
+    "landed": 0.52,
+    "n": 50,
+    "quoted": 0.6959,
+    "z": -2.71
    },
    "state": "on quote",
    "tag": "nba: 65-75%",
    "z": -1.22
   },
   {
-   "landed": 0.7879,
-   "n": 66,
+   "landed": 0.7761,
+   "n": 67,
    "quoted": 0.7908,
    "recent": {
-    "landed": 0.6944,
-    "n": 36,
-    "quoted": 0.7908,
-    "z": -1.42
+    "landed": 0.6571,
+    "n": 35,
+    "quoted": 0.7909,
+    "z": -1.95
    },
    "state": "on quote",
    "tag": "nba: 75-85%",
-   "z": -0.06
+   "z": -0.3
   },
   {
    "landed": 0.8,
@@ -1207,32 +1183,32 @@
    "z": -0.41
   },
   {
-   "landed": 0.6774,
-   "n": 186,
-   "quoted": 0.7015,
+   "landed": 0.6738,
+   "n": 187,
+   "quoted": 0.7019,
    "recent": {
-    "landed": 0.5914,
-    "n": 93,
-    "quoted": 0.7022,
-    "z": -2.35
+    "landed": 0.5714,
+    "n": 91,
+    "quoted": 0.7015,
+    "z": -2.73
    },
    "state": "on quote",
    "tag": "nba: in the reserve",
-   "z": -0.72
+   "z": -0.85
   },
   {
-   "landed": 0.767,
-   "n": 1751,
-   "quoted": 0.785,
+   "landed": 0.7667,
+   "n": 1753,
+   "quoted": 0.7851,
    "recent": {
-    "landed": 0.7418,
-    "n": 1131,
-    "quoted": 0.7847,
-    "z": -3.7
+    "landed": 0.7391,
+    "n": 1123,
+    "quoted": 0.7843,
+    "z": -3.88
    },
    "state": "on quote",
    "tag": "ncaab: every pick at 55%+",
-   "z": -1.92
+   "z": -1.97
   },
   {
    "landed": 0.6069,
@@ -1253,80 +1229,80 @@
    "n": 405,
    "quoted": 0.6993,
    "recent": {
-    "landed": 0.6298,
-    "n": 262,
+    "landed": 0.6284,
+    "n": 261,
     "quoted": 0.698,
-    "z": -2.41
+    "z": -2.46
    },
    "state": "on quote",
    "tag": "ncaab: 65-75%",
    "z": -1.98
   },
   {
-   "landed": 0.75,
-   "n": 388,
+   "landed": 0.7481,
+   "n": 389,
    "quoted": 0.8008,
    "recent": {
-    "landed": 0.6847,
-    "n": 222,
-    "quoted": 0.8012,
-    "z": -4.36
+    "landed": 0.6773,
+    "n": 220,
+    "quoted": 0.8013,
+    "z": -4.62
    },
    "state": "under",
    "tag": "ncaab: 75-85%",
-   "z": -2.51
+   "z": -2.61
   },
   {
-   "landed": 0.9281,
-   "n": 640,
+   "landed": 0.9282,
+   "n": 641,
    "quoted": 0.9209,
    "recent": {
-    "landed": 0.9231,
-    "n": 429,
-    "quoted": 0.9237,
-    "z": -0.05
+    "landed": 0.9222,
+    "n": 424,
+    "quoted": 0.9239,
+    "z": -0.13
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
    "z": 0.69
   },
   {
-   "landed": 0.9279,
-   "n": 638,
-   "quoted": 0.9211,
+   "landed": 0.928,
+   "n": 639,
+   "quoted": 0.9212,
    "recent": {
-    "landed": 0.9227,
-    "n": 427,
-    "quoted": 0.924,
-    "z": -0.1
+    "landed": 0.9218,
+    "n": 422,
+    "quoted": 0.9242,
+    "z": -0.19
    },
    "state": "on quote",
    "tag": "ncaab: on the Daily List",
    "z": 0.65
   },
   {
-   "landed": 0.691,
-   "n": 903,
+   "landed": 0.6903,
+   "n": 904,
    "quoted": 0.7357,
    "recent": {
-    "landed": 0.645,
-    "n": 555,
-    "quoted": 0.732,
-    "z": -4.68
+    "landed": 0.6413,
+    "n": 552,
+    "quoted": 0.7319,
+    "z": -4.86
    },
    "state": "under",
    "tag": "ncaab: in the reserve",
-   "z": -3.08
+   "z": -3.13
   },
   {
    "landed": 0.6692,
    "n": 133,
    "quoted": 0.691,
    "recent": {
-    "landed": 0.6667,
-    "n": 54,
-    "quoted": 0.6966,
-    "z": -0.49
+    "landed": 0.6604,
+    "n": 53,
+    "quoted": 0.6986,
+    "z": -0.62
    },
    "state": "on quote",
    "tag": "nfl: every pick at 55%+",
@@ -1337,10 +1313,10 @@
    "n": 50,
    "quoted": 0.6053,
    "recent": {
-    "landed": 0.4737,
-    "n": 19,
-    "quoted": 0.6061,
-    "z": -1.18
+    "landed": 0.4444,
+    "n": 18,
+    "quoted": 0.607,
+    "z": -1.41
    },
    "state": "on quote",
    "tag": "nfl: 55-65%",
@@ -1519,10 +1495,10 @@
    "n": 431,
    "quoted": 0.6733,
    "recent": {
-    "landed": 0.7917,
-    "n": 24,
-    "quoted": 0.6852,
-    "z": 1.15
+    "landed": 0.7727,
+    "n": 22,
+    "quoted": 0.6805,
+    "z": 0.95
    },
    "state": "on quote",
    "tag": "tennis-atp: every pick at 55%+",
@@ -1533,10 +1509,10 @@
    "n": 206,
    "quoted": 0.5981,
    "recent": {
-    "landed": 0.8333,
-    "n": 12,
-    "quoted": 0.6094,
-    "z": 1.59
+    "landed": 0.8182,
+    "n": 11,
+    "quoted": 0.6058,
+    "z": 1.44
    },
    "state": "on quote",
    "tag": "tennis-atp: 55-65%",
@@ -1561,10 +1537,10 @@
    "n": 71,
    "quoted": 0.7919,
    "recent": {
-    "landed": 0.8,
-    "n": 5,
-    "quoted": 0.7893,
-    "z": 0.06
+    "landed": 0.75,
+    "n": 4,
+    "quoted": 0.7805,
+    "z": -0.15
    },
    "state": "on quote",
    "tag": "tennis-atp: 75-85%",
@@ -1589,10 +1565,10 @@
    "n": 44,
    "quoted": 0.8198,
    "recent": {
-    "landed": 0.75,
-    "n": 4,
-    "quoted": 0.8461,
-    "z": -0.53
+    "landed": 0.6667,
+    "n": 3,
+    "quoted": 0.8534,
+    "z": -0.92
    },
    "state": "thin",
    "tag": "tennis-atp: on the Daily List",
@@ -1603,10 +1579,10 @@
    "n": 169,
    "quoted": 0.7028,
    "recent": {
-    "landed": 0.8333,
-    "n": 12,
-    "quoted": 0.6922,
-    "z": 1.07
+    "landed": 0.8182,
+    "n": 11,
+    "quoted": 0.6961,
+    "z": 0.89
    },
    "state": "on quote",
    "tag": "tennis-atp: in the reserve",
@@ -1617,10 +1593,10 @@
    "n": 784,
    "quoted": 0.6834,
    "recent": {
-    "landed": 0.701,
-    "n": 97,
-    "quoted": 0.7041,
-    "z": -0.07
+    "landed": 0.6848,
+    "n": 92,
+    "quoted": 0.7066,
+    "z": -0.47
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
@@ -1631,10 +1607,10 @@
    "n": 380,
    "quoted": 0.5983,
    "recent": {
-    "landed": 0.7179,
-    "n": 39,
-    "quoted": 0.6,
-    "z": 1.51
+    "landed": 0.6944,
+    "n": 36,
+    "quoted": 0.601,
+    "z": 1.15
    },
    "state": "on quote",
    "tag": "tennis-wta: 55-65%",
@@ -1645,10 +1621,10 @@
    "n": 207,
    "quoted": 0.6966,
    "recent": {
-    "landed": 0.5556,
-    "n": 27,
-    "quoted": 0.6932,
-    "z": -1.55
+    "landed": 0.5385,
+    "n": 26,
+    "quoted": 0.692,
+    "z": -1.7
    },
    "state": "on quote",
    "tag": "tennis-wta: 65-75%",
@@ -1659,10 +1635,10 @@
    "n": 121,
    "quoted": 0.7925,
    "recent": {
-    "landed": 0.7895,
-    "n": 19,
-    "quoted": 0.8066,
-    "z": -0.19
+    "landed": 0.7778,
+    "n": 18,
+    "quoted": 0.8071,
+    "z": -0.32
    },
    "state": "on quote",
    "tag": "tennis-wta: 75-85%",
@@ -1687,10 +1663,10 @@
    "n": 99,
    "quoted": 0.8346,
    "recent": {
-    "landed": 0.8333,
-    "n": 30,
-    "quoted": 0.8445,
-    "z": -0.17
+    "landed": 0.8276,
+    "n": 29,
+    "quoted": 0.8461,
+    "z": -0.28
    },
    "state": "on quote",
    "tag": "tennis-wta: on the Daily List",
@@ -1701,10 +1677,10 @@
    "n": 267,
    "quoted": 0.6958,
    "recent": {
-    "landed": 0.6,
-    "n": 35,
-    "quoted": 0.6793,
-    "z": -1.01
+    "landed": 0.5882,
+    "n": 34,
+    "quoted": 0.6779,
+    "z": -1.12
    },
    "state": "on quote",
    "tag": "tennis-wta: in the reserve",
@@ -1743,12 +1719,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.7973,
-   "n": 74,
-   "quoted": 0.8221,
+   "landed": 0.7895,
+   "n": 76,
+   "quoted": 0.8216,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": -0.58
+   "z": -0.76
   },
   {
    "landed": 0.75,
@@ -1760,11 +1736,11 @@
   },
   {
    "landed": 1.0,
-   "n": 8,
-   "quoted": 0.7035,
+   "n": 9,
+   "quoted": 0.6955,
    "state": "thin",
    "tag": "Context check: avoid",
-   "z": 1.86
+   "z": 2.01
   }
  ]
 }
