@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-mail-withdrawn-card: an emailed Card the page withdrew after the send is settled on the Mailer tab (tag pending)
+
+**What changed for a reader:** the Mailer tab no longer shows 12 Dec's emailed Card 2x (Hertha Berlin, Saracens, Club Deportivo Olimpia, 2.95, two units) as open for good. A Card group the email carried and the page withdrew before its first start is settled from the results ledger leg by leg, marked "withdrawn after the email", and counted in Since the first email: the Card line moves from 2 of 15, -18.80 units, to 2 of 16, -20.80.
+
+**Evidence:** the page withdrew that group at 11:57 UTC on 12 Dec (Olimpia 4.07 points under the bookmakers' chance at 1.39), after the 07:00 send; the record never grades a withdrawn group, so every build since logged "mailbox 2026-12-12 (sent): ... Card open". On the ledger Hertha drew 1-1 and Saracens lost 26-29. `claude/mail-withdrawn-card-2026-12-15.md`. Tests: five in `tests/test_mail_withdrawn_card.py` (lost, won with a void leg and Hill's price, open, a same-named replacement, the graded group kept); the full suite and `nametest.py` pass; the Mailer tab checked at 1280 and 400px with no script errors.
+
+**Files:** `mail_page.py` (`withdrawn_group`, `same_picks`, `_teams`, `from_sent`, `_slip`), `index.html` (`renderMailbox`), `tests/test_mail_withdrawn_card.py`, `claude/mail-withdrawn-card-2026-12-15.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the record and every grade; `cardWithdrawn`; `CARD_RULE` stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-15-pinnwire-sample-order: Pinnacle's same-start sample names the closest-looking games first (tag pending)
 
 **What changed:** nothing a reader sees. The build log's "pinnwire misses:" line names, beside each leg Pinnacle lists under no name of its own, three events at the same start. They were the first three in feed order; now the closest-looking come first (shared name words, then the leg's own league, then the nearest start, `groupings._pw_like`).
