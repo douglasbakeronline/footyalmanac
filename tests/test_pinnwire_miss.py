@@ -241,6 +241,36 @@ class PinnWireCompetitionRead(unittest.TestCase):
         self.assertIn("; tennis Rei Sakamoto v Moise Kouame 09 01:00 = nothing", G.pinnwire_why_line(run(L, evs)))
 
 
+class PinnWireSameTimeOrder(unittest.TestCase):
+    """15 Dec 2026: the same-start sample names the closest-looking events
+    first, not the first three in feed order (three ice hockey games had sat
+    beside an NBA Card leg and a college leg on the 11:05 UTC build)."""
+
+    def test_like_named_game_before_feed_order(self):
+        l = dict(leg("UConn Huskies", "Delaware State Hornets", when="2026-12-16T00:00:00Z", p=0.95), sport="ncaab", comp="NCAA")
+        at = "2026-12-16T00:00:00Z"
+        evs = [dict(ev("Toronto Marlies", "Laval Rocket", starts=at), league_name="USA - American Hockey League"),
+               dict(ev("Columbus Blue Jackets", "Carolina Hurricanes", starts=at), league_name="NHL"),
+               dict(ev("New Jersey Devils", "New York Rangers", starts=at), league_name="NHL"),
+               dict(ev("Kent State", "Akron", starts="2026-12-16T00:10:00Z"), league_name="NCAA"),
+               dict(ev("Connecticut", "Delaware St", starts=at), league_name="NCAA")]
+        same = run([l], evs)["noGameAt"]["sample"][0]["same"]
+        self.assertEqual(same[0], "Connecticut v Delaware St [NCAA]")
+        # then the competition's own league, before the hockey
+        self.assertEqual(same[1], "Kent State v Akron [NCAA]")
+
+    def test_league_of_the_competition_before_others(self):
+        l = dict(leg("Boston Celtics", "Washington Wizards", when="2026-12-17T00:00:00Z", p=0.88), sport="nba", comp="NBA")
+        at = "2026-12-17T00:00:00Z"
+        evs = [dict(ev("Chicoutimi Sagueneens", "Quebec Remparts", starts=at), league_name="Canada - QMJHL"),
+               dict(ev("Charlotte Hornets", "Miami Heat", starts=at), league_name="NBA")]
+        same = run([l], evs)["noGameAt"]["sample"][0]["same"]
+        self.assertEqual(same[0], "Charlotte Hornets v Miami Heat [NBA]")
+
+    def test_common_words_do_not_count(self):
+        self.assertEqual(G._pw_like({"home": "Kent State", "away": "Ohio State"}, ["Iowa State", "Penn State"], "NCAA", None, None)[0], 0)
+
+
 class PinnWireCollegeSpelling(unittest.TestCase):
     def test_umkc_prices_kansas_city(self):
         # 8 Dec 2026 11:05 UTC build: "UMKC v Denver [NCAA]" at the board's 23:30 start
