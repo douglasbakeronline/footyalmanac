@@ -97,8 +97,8 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0801,
-     "n": 740,
+     "gain": 0.08,
+     "n": 741,
      "pWorse": 0.0,
      "pass": true
     },
@@ -107,7 +107,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 916,
+    "priced": 917,
     "top": {
      "gain": 0.0248,
      "n": 138,
@@ -118,9 +118,9 @@
    },
    "offset": {
     "all": {
-     "gain": 0.0011,
-     "n": 1403,
-     "pWorse": 0.184,
+     "gain": 0.001,
+     "n": 1404,
+     "pWorse": 0.202,
      "pass": true
     },
     "applied": false,
@@ -129,7 +129,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1503,
+    "picks": 1504,
     "top": {
      "gain": 0.0014,
      "n": 224,
@@ -144,7 +144,7 @@
    "market": {
     "all": {
      "gain": 0.0203,
-     "n": 4885,
+     "n": 4888,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,11 +153,11 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "priced": 5223,
+    "priced": 5226,
     "top": {
-     "gain": 0.0085,
-     "n": 676,
-     "pWorse": 0.177,
+     "gain": 0.0089,
+     "n": 677,
+     "pWorse": 0.18,
      "pass": true
     },
     "w": 1.0
@@ -165,8 +165,8 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11007,
-     "pWorse": 0.006,
+     "n": 11012,
+     "pWorse": 0.009,
      "pass": true
     },
     "applied": false,
@@ -175,11 +175,11 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "picks": 11401,
+    "picks": 11406,
     "top": {
      "gain": 0.0006,
-     "n": 1639,
-     "pWorse": 0.231,
+     "n": 1641,
+     "pWorse": 0.254,
      "pass": true
     },
     "value": 0.0921
@@ -487,8 +487,8 @@
    "offset": {
     "all": {
      "gain": -0.001,
-     "n": 908,
-     "pWorse": 0.855,
+     "n": 909,
+     "pWorse": 0.857,
      "pass": false
     },
     "applied": false,
@@ -497,11 +497,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1023,
+    "picks": 1024,
     "top": {
      "gain": 0.0001,
-     "n": 546,
-     "pWorse": 0.443,
+     "n": 547,
+     "pWorse": 0.445,
      "pass": false
     },
     "value": -0.0151
@@ -563,36 +563,36 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-15T16:57:19Z",
+ "generated": "2026-12-15T19:31:54Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8838,
-   "n": 1188,
-   "quoted": 0.8789,
+   "landed": 0.8839,
+   "n": 1189,
+   "quoted": 0.8788,
    "recent": {
-    "landed": 0.8921,
-    "n": 593,
-    "quoted": 0.8999,
-    "z": -0.65
+    "landed": 0.8923,
+    "n": 594,
+    "quoted": 0.8998,
+    "z": -0.63
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.54
+   "z": 0.55
   },
   {
-   "landed": 0.6881,
-   "n": 2898,
+   "landed": 0.6879,
+   "n": 2900,
    "quoted": 0.7116,
    "recent": {
-    "landed": 0.6669,
-    "n": 1186,
-    "quoted": 0.7166,
-    "z": -3.84
+    "landed": 0.6667,
+    "n": 1188,
+    "quoted": 0.7165,
+    "z": -3.86
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.83
+   "z": -2.84
   },
   {
    "landed": 0.7059,
@@ -967,18 +967,18 @@
    "z": 0.52
   },
   {
-   "landed": 0.6613,
-   "n": 2719,
+   "landed": 0.6612,
+   "n": 2721,
    "quoted": 0.6476,
    "recent": {
-    "landed": 0.7094,
-    "n": 929,
+    "landed": 0.7089,
+    "n": 931,
     "quoted": 0.6518,
-    "z": 3.75
+    "z": 3.72
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.52
+   "z": 1.51
   },
   {
    "landed": 0.6049,
@@ -995,18 +995,18 @@
    "z": 1.05
   },
   {
-   "landed": 0.7044,
-   "n": 734,
-   "quoted": 0.6931,
+   "landed": 0.7038,
+   "n": 736,
+   "quoted": 0.693,
    "recent": {
-    "landed": 0.7463,
-    "n": 272,
-    "quoted": 0.6932,
-    "z": 1.9
+    "landed": 0.7445,
+    "n": 274,
+    "quoted": 0.6931,
+    "z": 1.85
    },
    "state": "on quote",
    "tag": "football-wider: 65-75%",
-   "z": 0.66
+   "z": 0.64
   },
   {
    "landed": 0.8132,
@@ -1051,32 +1051,32 @@
    "z": -0.07
   },
   {
-   "landed": 0.6661,
-   "n": 560,
+   "landed": 0.6655,
+   "n": 562,
    "quoted": 0.6761,
    "recent": {
-    "landed": 0.7458,
-    "n": 177,
-    "quoted": 0.6792,
-    "z": 1.9
+    "landed": 0.743,
+    "n": 179,
+    "quoted": 0.6791,
+    "z": 1.84
    },
    "state": "on quote",
    "tag": "football-wider: in the reserve",
-   "z": -0.51
+   "z": -0.54
   },
   {
-   "landed": 0.657,
-   "n": 2370,
+   "landed": 0.6568,
+   "n": 2372,
    "quoted": 0.6502,
    "recent": {
-    "landed": 0.7068,
-    "n": 805,
-    "quoted": 0.6545,
-    "z": 3.17
+    "landed": 0.7063,
+    "n": 807,
+    "quoted": 0.6546,
+    "z": 3.15
    },
    "state": "on quote",
    "tag": "football-wider: home picks",
-   "z": 0.7
+   "z": 0.69
   },
   {
    "landed": 0.6905,
@@ -1613,18 +1613,18 @@
    "z": 0.38
   },
   {
-   "landed": 0.6658,
-   "n": 787,
-   "quoted": 0.6831,
+   "landed": 0.6662,
+   "n": 788,
+   "quoted": 0.6833,
    "recent": {
-    "landed": 0.6632,
-    "n": 95,
-    "quoted": 0.7033,
-    "z": -0.88
+    "landed": 0.6667,
+    "n": 96,
+    "quoted": 0.7048,
+    "z": -0.84
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -1.07
+   "z": -1.05
   },
   {
    "landed": 0.5666,
@@ -1655,18 +1655,18 @@
    "z": -0.79
   },
   {
-   "landed": 0.8017,
-   "n": 121,
-   "quoted": 0.7925,
+   "landed": 0.8033,
+   "n": 122,
+   "quoted": 0.7929,
    "recent": {
-    "landed": 0.7778,
-    "n": 18,
-    "quoted": 0.8071,
-    "z": -0.32
+    "landed": 0.7895,
+    "n": 19,
+    "quoted": 0.809,
+    "z": -0.22
    },
    "state": "on quote",
    "tag": "tennis-wta: 75-85%",
-   "z": 0.25
+   "z": 0.28
   },
   {
    "landed": 0.9342,
@@ -1683,18 +1683,18 @@
    "z": 1.03
   },
   {
-   "landed": 0.8182,
-   "n": 99,
-   "quoted": 0.8346,
+   "landed": 0.82,
+   "n": 100,
+   "quoted": 0.8347,
    "recent": {
-    "landed": 0.8276,
-    "n": 29,
-    "quoted": 0.8461,
-    "z": -0.28
+    "landed": 0.8333,
+    "n": 30,
+    "quoted": 0.846,
+    "z": -0.19
    },
    "state": "on quote",
    "tag": "tennis-wta: on the Daily List",
-   "z": -0.45
+   "z": -0.4
   },
   {
    "landed": 0.6716,
@@ -1743,12 +1743,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.7895,
-   "n": 76,
-   "quoted": 0.8216,
+   "landed": 0.7922,
+   "n": 77,
+   "quoted": 0.8219,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": -0.76
+   "z": -0.71
   },
   {
    "landed": 0.7609,
