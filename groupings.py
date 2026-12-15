@@ -3037,7 +3037,15 @@ CX_LIST_MIN = None   # 12 Nov 2026: Daily List picks at 75%+ got a context read 
 CX_LIST = True
 CX_RESERVE_MIN = 0.70
 CX_ODDS_MIN = 1.10
-CARD_CONTEXT_DOUBT = True
+# 15 Dec 2026: the pre-registered calls tripwire fired (card_review_post
+# CALLS_REVIEW_AT 50): 54 settled doubts and avoids landed 80% against the
+# model's 79% (review of 15 Dec; it had fired on 13 and 14 Dec too, with no
+# session acting). Doubts alone 34 of 45 (76% v 80%, z -0.83), avoids 9 of 9.
+# So a doubt no longer keeps a pick off any slip; an avoid still does. The
+# one switch: context_review.off_slips reads it (slip.py, scale.py, notify.py),
+# the page and the email read `cxDoubt` in groupings-data.js. True restores
+# "Not for slips" on a doubt. claude/context-doubt-off-2026-12-15.md.
+CARD_CONTEXT_DOUBT = False
 
 def rated_p(l):
     """A leg's published rating: the page's number, which the context check's
@@ -5144,6 +5152,9 @@ def main():
            # 12 Nov 2026: the context check's verdict on every read pick, keyed like
            # listBooks, for the Daily List, Starred and the slip checker (display only)
            "contexts": context_page(L + XL),
+           # 15 Dec 2026: whether a doubt is Not for slips (CARD_CONTEXT_DOUBT);
+           # the page and the email read it, so one switch moves every slip
+           "cxDoubt": CARD_CONTEXT_DOUBT,
            # 14 Nov 2026: when the context check is paused for the API's usage
            # limit, the time it resumes, so the page says no pick is being read
            "contextPaused": (report.get("context") or {}).get("paused")}

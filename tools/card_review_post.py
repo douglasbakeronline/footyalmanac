@@ -550,7 +550,16 @@ def calls_section(r):
     if n:
         landed = sum(t["landed"] for t in off) / n
         model = sum(t["model"] * t["legs"] for t in off) / n
-    if n >= CALLS_REVIEW_AT and landed >= model:
+    try:
+        import groupings as G
+        doubt_on = bool(G.CARD_CONTEXT_DOUBT)
+    except Exception:
+        doubt_on = True
+    if n >= CALLS_REVIEW_AT and landed >= model and not doubt_on:
+        # 15 Dec 2026: the switch made, so the line reports it, not a task
+        out.append(f"Calls tripwire fired and acted on (15 Dec 2026): `CARD_CONTEXT_DOUBT = False`, a doubt is no longer Not for slips; "
+                   f"an avoid still is. Tonight {n} doubts and avoids landed {landed * 100:.0f}% v the model's {model * 100:.0f}%.")
+    elif n >= CALLS_REVIEW_AT and landed >= model:
         out.append(f"**Calls tripwire fired: {n} doubts and avoids landed {landed * 100:.0f}%, at or above the model's "
                    f"{model * 100:.0f}%. The next build session sets `CARD_CONTEXT_DOUBT = False` (note, release) and tells Douglas.**")
     elif n >= CALLS_REVIEW_AT:
@@ -1467,7 +1476,7 @@ def fd_beats(x):
     return (not x.get("identical")) and (x.get("perDay") or 0) > 0 and x.get("pWorse") is not None and x["pWorse"] <= GATE_P
 
 
-def fd_gate_lines(rep, hist):
+def fd_gate_lines(rep, hist, rep_close=None):
     """12 Nov 2026: both sides of the gate in one place. CLAUDE.md's rule
     needs a variant to beat live on the pool (p(worse) <= 0.30 on 100+ legs)
     and on both football-data seasons (fit and check). Until now the review
@@ -1494,6 +1503,13 @@ def fd_gate_lines(rep, hist):
         fd_ok = all(fd_beats(by.get(k) or {}) for k in ("fit", "check")) and "fit" in by and "check" in by
         if all(x.get("identical") for _, x, _ in fd):
             verdict = "no football-data read (identical to live there)"
+        elif pool_ok and fd_ok and rep_close is not None and not _ahead(rep_close, v):
+            # 15 Dec 2026: the pool read is at the first real price; a variant
+            # behind live at the last pre-start price is not a pass, the
+            # reading rule 14's verdict, comp3's and pay15's rows already use
+            # (`ladder` on 15 Dec: +0.34, p 0.283 first; -1.04, p 0.977 last).
+            # claude/card-gate-last-price-2026-12-15.md
+            verdict = f"fails: at the last pre-start price {_pool(rep_close, v).replace(f'`{v}` ', '')}"
         elif pool_ok and fd_ok:
             verdict = "**passes**"; passed.append(v)
         else:
@@ -1511,7 +1527,11 @@ def fd_gate_lines(rep, hist):
     if refused:
         out.append("Ahead on the pool but behind live on football-data in at least one season, so not a candidate however the pool reads: " + ", ".join(refused) + ".")
     if passed:
-        out.append("**Full gate passed: " + ", ".join(passed) + ". The next build session changes the rule (CARD_RULE bump with these numbers, note, release).**")
+        if rep_close is None:
+            out.append("Gate passed at the first price: " + ", ".join(passed) + ". No last-price replay tonight, so this is not yet a pass: "
+                       "a rule changes only when the variant is ahead at both the first and the last pre-start price.")
+        else:
+            out.append("**Full gate passed: " + ", ".join(passed) + " (ahead at both the first and the last pre-start price). The next build session changes the rule (CARD_RULE bump with these numbers, note, release).**")
     return out + [""]
 
 
@@ -2077,7 +2097,7 @@ def review_body():
             lines += ["Built nothing on these days, so ahead of live only by live's losses (not a read): " + ", ".join(empty) + ".", ""]
         split = lead_split_line(rep["variants"], [v for v, _ in cands] + near)
         if split: lines += split + [""]
-        lines += fd_gate_lines(rep, load("card-legs-history.json"))
+        lines += fd_gate_lines(rep, load("card-legs-history.json"), rep_close=rep_close if (rep_close or {}).get("variants") else None)
     if pt.get("timing"):
         t = pt["timing"]
         lines += [f"## Price timing ({pt['legs']} Card-rule legs)", f"- first price to last pre-start price: drifted {t['drifted']}, shortened {t['shortened']}, unchanged {t['unchanged']}; mean move {t['meanMovePct']:+.2f}% ({t['read']})"]

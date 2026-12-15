@@ -238,10 +238,24 @@ class BothSidesOfTheGate(unittest.TestCase):
     def test_identical_has_no_read(self):
         self.assertIn("| m7core | +0.90 | 0.2 | 12 | identical | identical | no football-data read", "\n".join(P.fd_gate_lines(self.REP, self.HIST)))
 
+    CLOSE = {"variants": {"live": {"legs": 20}, "good": {"legs": 110, "vsLivePerDay": 0.3, "pWorse": 0.2}}}
+
     def test_full_pass_says_act(self):
-        out = "\n".join(P.fd_gate_lines(self.REP, self.HIST))
+        out = "\n".join(P.fd_gate_lines(self.REP, self.HIST, rep_close=self.CLOSE))
         self.assertIn("| good | +0.50 | 0.1 | 120 | +0.20, 0.2 | +0.10, 0.25 | **passes** |", out)
-        self.assertIn("**Full gate passed: good.", out)
+        self.assertIn("**Full gate passed: good (ahead at both", out)
+
+    def test_behind_at_the_last_price_is_not_a_pass(self):
+        # 15 Dec 2026: `ladder` passed at the first price, -1.04 a day at the last
+        close = {"variants": {"good": {"legs": 112, "vsLivePerDay": -1.04, "pWorse": 0.977}}}
+        out = "\n".join(P.fd_gate_lines(self.REP, self.HIST, rep_close=close))
+        self.assertIn("| good | +0.50 | 0.1 | 120 | +0.20, 0.2 | +0.10, 0.25 | fails: at the last pre-start price v live -1.04 a day, p(worse) 0.977, 112 legs |", out)
+        self.assertNotIn("Full gate passed", out)
+
+    def test_no_last_price_read_is_not_yet_a_pass(self):
+        out = "\n".join(P.fd_gate_lines(self.REP, self.HIST))
+        self.assertIn("Gate passed at the first price: good. No last-price replay tonight", out)
+        self.assertNotIn("Full gate passed", out)
 
     def test_one_season_missing_fails(self):
         h = {"seasons": {"fit": self.HIST["seasons"]["fit"]}}
