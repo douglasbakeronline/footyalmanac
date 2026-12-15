@@ -15,6 +15,57 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge.
 
+## 2026-12-15-nba-legs-reread: Card NBA legs re-read, no change (tag pending)
+
+**What changed:** a note only. Planner flag: Card NBA legs 39 of 58 v 42 expected (z -1.0).
+
+**Evidence:** `cardLegsBySport.nba` 43 of 62 v 45.4 (z -0.69), under the tripwire. Home picks 28 of 45 v 33.2, away 19 of 24 v 17.2; no price band stands out. Post hoc cut, not a gate pass. `claude/card-nba-legs-reread-2026-12-15.md`.
+
+**Files:** claude/card-nba-legs-reread-2026-12-15.md, RELEASES.md.
+
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_RULE` 14, any code.
+
+**Roll back:** delete the note.
+
+## 2026-12-15-mid-band-reread: Card 1.30-1.60 legs re-read, no change (tag pending)
+
+**What changed:** a note only. HQ's planner flagged Card legs at 1.30-1.60 (55 of 91, z -1.9 v the bookmakers' chance).
+
+**Evidence:** on the ledger the rule's 130 legs in the band landed 88 v the model's 92.3 (z -0.84, -2.2% flat); 1.60-1.90 is weaker (z -1.66). Under the nightly row's due line (150 legs, z -2). `m7short`, `m7cap160`, `m7floor130` already replayed and rejected.
+
+**Files:** claude/card-mid-band-reread-2026-12-15.md.
+
+**Not changed:** `CARD_ODDS`, `CARD_RULE` 14, any code.
+
+**Roll back:** delete the note.
+
+## 2026-12-14-sports-check-second-read: a cross-check disagreement read twice before it counts (tag pending)
+
+**What changed.** The US sports and rugby cross-check (`sports_check.py`) now
+reads a score API-Sports gives another way a second time, from a list fetched
+on a later run, before calling it a disagreement. If API-Sports has caught up
+it is dropped as agreed; if not, it stands as before.
+
+**Evidence.** The first three disagreements (12-13 Dec, all rugby) were
+API-Sports short by 2 or 7 points; rugby365 and RugbyPass give ESPN's graded
+scores (Racing 92 52-24 Gloucester, Benetton 43-19 Lyon) at full time.
+`claude/sports-check-second-read-2026-12-14.md`.
+
+**Files.** `sports_check.py` (`CONFIRM_READS`, `_doubt`), `tests/test_sports_check.py`,
+the note, CLAUDE.md.
+
+**Not changed.** No regrade, no Card rule (`CARD_RULE` 14). Older entries stand.
+
+**Roll back.** `CONFIRM_READS = 1`, or `git revert`.
+
+## 2026-12-14-list-bar: Daily List bar replay rerun (tag pending)
+
+**What changed:** nothing for a reader. A dated note in `claude/daily-list.md`.
+**Evidence:** `tools/list_bar_replay.py`, fit season 8,951 win picks, 80% bar n=111 hit 82.0%; paired bootstrap vs 80%: 70% -4.5 (-9.9 to +1.0), 75% -1.5, 77.5% +0.4 (-3.0 to +3.6), 85% -11.7 (-21.1 to -3.4). Check season 2,888 picks, 80% n=20; 77.5% +5.3 (-2.6 to +13.9). No league has 30 calls at 80%.
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+**Not changed:** `LIST_MIN`, no per-league bars.
+**Roll back:** revert the commit.
+
 ## 2026-12-14-fdx-comma: Switzerland, Poland and Romania back on the board (tag pending)
 
 **For a reader:** Switzerland's Super League, Poland's Ekstraklasa and Romania's Superliga (and Finland and Ireland when in season) have upcoming fixtures on the board again, rated like any league and eligible for the Daily List on the usual bar. They had been missing since 27 Sep 2026.
