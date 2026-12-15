@@ -103,6 +103,7 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/context-doubt-off-2026-12-15.md` | The calls tripwire acted on (15 Dec 2026): `CARD_CONTEXT_DOUBT = False`, one switch for every slip, the page (`cxDoubt`, `cxDoubtOff`) and the email (`cx_off_call`); doubts 34 of 45 v 80%, avoids 9 of 9. Beside it the review's `ladder` "pass" refused at the last price (-1.04 a day, p 0.977) and as held, and `fd_gate_lines` now needs both prices. Read before touching what a doubt does or a gate line. |
 | `claude/fdx-next-round-missing-2026-12-14.md` | Switzerland's, Poland's and Romania's top flights (and Finland and Ireland in season), read only from football-data.co.uk (`sources.FDX`), have had no league fixture on the board since August: the results file reads, the next-round file (`fdx_upcoming`) is comma-separated and was read as tab-separated, fixed 14 Dec 2026 (`_fdx_delim`); the build log's "football-data next round:" line (`build.fdx_next_line`, `sources.fdx_next_read`) names the file's rows, delimiter, columns and Country / League pairs. Read before touching `fdx_upcoming` or chasing those leagues. |
 | `claude/cup-current-table-match-2026-12-14.md` | A cup side no prior season names found in its division's current table by the club matcher's conservative match when the exact name misses (`build.current_club_of`, "cup sides by their current table:" in the build log): ESPN's "Maritimo" as openfootball's "CS Marítimo" (Taça), NEC Nijmegen, FC Lugano and Universitatea Craiova expected. Read before touching `domestic_of`'s cup fallback. |
 | `claude/est-price-chip-2026-12-14.md` | A game no price source covers shows the build's estimate on its row (`groupings.board_estimates`, `groupings-data.js` `estPrices`, `estChip`, dashed "Est"), kept out of `prices` so no filter, mark, slip or card reads it; why the Limoges WTA 125 had no prices (Pinnacle and The Odds API do not list it). Read before touching `board_prices` or the row's price chip. |
@@ -751,7 +752,11 @@ far, on `groupings-record.json` at 9 Nov (41 full-rule groups) and
   forward as `cardContext.rule2`; at 50 settled doubts and avoids landing at
   or above the model's number the next session sets `CARD_CONTEXT_DOUBT =
   False` and tells Douglas (`card_review_post.calls_section`,
-  `claude/context-calls-2026-12-06.md`).
+  `claude/context-calls-2026-12-06.md`). Fired and acted on 15 Dec 2026 (54
+  at 80% v the model's 79%; doubts alone 34 of 45 v 80%, avoids 9 of 9):
+  `CARD_CONTEXT_DOUBT` False, so a doubt is Not for slips nowhere (every
+  slip, the page through `cxDoubt`, the email); an avoid still is
+  (`claude/context-doubt-off-2026-12-15.md`).
 - **Tennis on the Card at 85%+ (CARD_RULE 10, 11 Nov 2026, Douglas after
   Casper Ruud lost at 1.22: "Tennis score must go lower", then "Both").** The
   owner's call: graded tennis is on quote from 70% up, the Card's tennis legs

@@ -18,6 +18,18 @@ MORNING = datetime(2026, 12, 5, 7, 40, tzinfo=timezone.utc)
 SRC = [{"title": "WhoScored preview", "url": "https://www.whoscored.com/matches/1984212/preview"}]
 
 
+
+# 15 Dec 2026: these tests pin the doubt as Not for slips, the switch's True
+# state; CARD_CONTEXT_DOUBT is False live since the calls tripwire fired
+# (tests/test_context_doubt_off.py pins that).
+_DOUBT = None
+def setUpModule():
+    global _DOUBT
+    import groupings as _G
+    _DOUBT = mock.patch.object(_G, "CARD_CONTEXT_DOUBT", True); _DOUBT.start()
+def tearDownModule():
+    _DOUBT.stop()
+
 def reply(obj):
     return {"content": [{"type": "server_tool_use", "name": "web_search"},
                         {"type": "text", "text": "Here you go:\n" + json.dumps(obj)}]}

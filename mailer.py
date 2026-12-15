@@ -301,7 +301,7 @@ def likely_winner(g, sport, G, now):
     if book_gap(g, sport, G): return False
     if college_tier(g, now) in ("caution", "leave"): return False
     c = ((G or {}).get("contexts") or {}).get(lb_key(sport, name_of(g.get("home")), name_of(g.get("away"))))
-    return not (c and (c.get("verdict") == "against" or cx_call(c) in ("doubt", "avoid")))
+    return not (c and (c.get("verdict") == "against" or cx_off_call(c, G)))
 
 
 # 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre: "Yes build all"): the context
@@ -318,10 +318,18 @@ def cx_call(c):
     return CX_CALLS.get((c or {}).get("verdict")) if rule >= 2 else None
 
 
+def cx_off_call(c, G):
+    """A call that is Not for slips: an avoid, or a doubt while the build says
+    so (groupings-data.js `cxDoubt`, groupings.CARD_CONTEXT_DOUBT; off since
+    15 Dec 2026). A file from before the flag reads as it did."""
+    k = cx_call(c)
+    return k == "avoid" or (k == "doubt" and (G or {}).get("cxDoubt", True) is not False)
+
+
 def cx_off(g, sport, G):
     """The context read of a pick marked Not for slips, else None."""
     c = ((G or {}).get("contexts") or {}).get(lb_key(sport, name_of(g.get("home")), name_of(g.get("away"))))
-    return c if cx_call(c) in ("doubt", "avoid") else None
+    return c if cx_off_call(c, G) else None
 
 
 def list_price(it, G):

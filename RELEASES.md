@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-context-doubt-off: a doubt from the context check is no longer Not for slips; the review's gate reads the last price (tag pending)
+
+**What changed for a reader:** a pick the context check calls a doubt keeps its "Doubt" chip and its read, but no longer drops to the foot of its day, loses the ⭐ or the "Not for slips" line, and can again be a leg of the Card, the Daily 2x, the List card, the Bets slip and Scale's groups; the email and the briefing stop listing it apart. An avoid is unchanged. The nightly Card review's gate now needs a variant ahead of live at the last pre-start price as well as the first before it says "Full gate passed".
+
+**Evidence:** the calls tripwire pre-registered on 6 Dec fired on 13, 14 and 15 Dec unacted: 54 settled doubts and avoids landed 80% v the model's 79% (doubts 34 of 45, 76% v 80%, z -0.83; avoids 9 of 9). The review's "Full gate passed: ladder" (pool +0.34 a day, p 0.283, 119 legs, first price) does not survive the last price (-1.04 a day, p(worse) 0.977) or the page's hold (-0.52, p 0.797), so no Card rule changed. `claude/context-doubt-off-2026-12-15.md`. Tests: 2,258 pass (new `tests/test_context_doubt_off.py`, three gate tests); `nametest.py` all clear; the page loads with no script errors at 1280 and 400px and the changed functions were run under each flag.
+
+**Files:** `groupings.py` (`CARD_CONTEXT_DOUBT` False, `cxDoubt` in groupings-data.js), `context_review.py` (`doubt_off`, `off_slips`), `mailer.py` (`cx_off_call`), `index.html` (`cxDoubtOff`, `cxOff`, `ogContext`), `tools/card_review_post.py` (`fd_gate_lines(rep_close=)`, `calls_section`), `tests/test_context_doubt_off.py`, `tests/test_card_review_post.py`, `tests/test_context_calls.py`, `tests/test_context_desk.py`, `tests/test_context_unreadable.py` (pinned at the switch's True state), `claude/context-doubt-off-2026-12-15.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_RULE` stays 14; `CARD_BUILD` (the 2x alone); an avoid's veto; the context check's reads and calls.
+
+**Roll back:** `git revert` the merge, or `groupings.CARD_CONTEXT_DOUBT = True` alone to make a doubt Not for slips everywhere again.
+
 ## 2026-12-15-sports-check-stale-list: a game graded at full time is never checked against a list cached before it (tag pending)
 
 **What changed:** nothing a reader sees. The results cross-check (`sports_check.py`, #472) checks each graded NBA, NFL, MLB, WNBA and rugby game against API-Sports' list of its date, cached for two hours. A game ESPN had graded could be matched against a list cached before its full time, read "not finished", and counted as a try; after two tries (`MAX_TRIES`) it is never looked for again. Now such a game reads its date's list again once a run, and when no fresh list can be had (allowance spent) no try is counted. The log says how many were left for the next run.

@@ -471,10 +471,23 @@ def call_of(c):
     return CALL_OF.get(c.get("verdict"))
 
 
+def doubt_off():
+    """Whether a doubt is Not for slips (groupings.CARD_CONTEXT_DOUBT, False
+    since 15 Dec 2026 when the calls tripwire fired); True if groupings cannot
+    be read, the rule as first built."""
+    try:
+        import groupings as G
+        return bool(G.CARD_CONTEXT_DOUBT)
+    except Exception:
+        return True
+
+
 def off_slips(c):
     """True when the check says a pick does not belong on an accumulator: a
-    RULE 2 doubt or avoid. An older "caution" hedged and is not one."""
-    return call_of(c) in ("doubt", "avoid")
+    RULE 2 avoid, or a doubt while groupings.CARD_CONTEXT_DOUBT. An older
+    "caution" hedged and is not one."""
+    k = call_of(c)
+    return k == "avoid" or (k == "doubt" and doubt_off())
 
 
 def sides_of(l):
