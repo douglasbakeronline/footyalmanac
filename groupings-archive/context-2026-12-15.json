@@ -1,0 +1,118 @@
+{
+ "Cleveland Cavaliers v San Antonio Spurs|San Antonio Spurs": {
+  "at": "2026-12-15T02:49:56Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Spurs are missing De'Aaron Fox (hamstring, several weeks), Keldon Johnson (hamstring), Luke Kornet (personal) and Jayden Quaintance (knee), with Dylan Harper's ankle questionable; Cleveland are missing only Tomlin and Omier.",
+  "numbers": "Spurs are 21-5 and first in the West, scoring about 117 and allowing about 107 a game, with four straight wins and a 4-1 last five. Cavaliers are 10-15 (7-7 at home) and 7.5 games off the East lead, scoring 114.9 and allowing 117.9, with seven losses in their last eight.",
+  "reads": 1,
+  "reason": "Spurs are without Fox, Keldon Johnson and Kornet, with Harper doubtful, and play on one day's rest in Cleveland, having won only once without them.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Spurs Make Call on Dylan Harper After One Missed Game - Athlon",
+    "url": "https://athlonsports.com/nba/cleveland-cavaliers/san-antonio-spurs-vs-cleveland-cavaliers-injury-report-december-15-2026"
+   },
+   {
+    "title": "Victor Wembanyama, league-best Spurs visit reeling Cavaliers - CBS Sports",
+    "url": "https://www.cbssports.com/nba/gametracker/preview/NBA_20261215_SA@CLE/"
+   },
+   {
+    "title": "San Antonio Spurs at Cleveland Cavaliers preview: how to watch, standings and injuries",
+    "url": "https://wire.report/article/san-antonio-spurs-at-cleveland-cavaliers-preview-2026-12-15"
+   },
+   {
+    "title": "Spurs at Cavaliers Tue, Dec 15: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-15-sas-at-cle"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Gina Feistel v Greet Minnen|Greet Minnen": {
+  "at": "2026-12-15T03:00:56Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Minnen ranked 194 on 2 December, lost to Kartal 6-4 5-7 1-6 in the Angers last 16; Feistel unseeded, ranking not found.",
+  "reads": 1,
+  "reason": "Minnen, ranked about 194, reached three straight W75 semi-finals and held match points against top seed Kartal in Angers; no injury reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Challenger d'Angers: Greet Minnen eliminee malgre quatre balles de match",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/challenger-dangers-greet-minnen-eliminee-malgre-quatre-balles-de-match-au-bout-de-sa-raquette-HM46VX3YIJGORCKWFKABNPNSCY/"
+   },
+   {
+    "title": "Limoges 125 2026 draw",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Portland Trail Blazers v Denver Nuggets|Portland Trail Blazers": {
+  "at": "2026-12-15T02:49:56Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Portland are missing Holiday (shoulder), Sharpe (knee) and Krejci (ankle), Lillard (calf) is doubtful and Toumani Camara (illness) is questionable, while Denver are missing only Spencer Jones (thumb).",
+  "numbers": "Portland are 15-10 and sixth in the West, 3-4 since Lillard went down, and on a three-game losing streak. Denver are 13-10 and ninth, having won their last game 137-123 at Utah, and have not beaten a team with a winning record since Nov. 20.",
+  "reads": 1,
+  "reason": "Portland have lost three straight and are without guards Jrue Holiday, Shaedon Sharpe and Vit Krejci, with Damian Lillard doubtful, and sit only three places above Denver.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Trail Blazers Change Damian Lillard's Status Before Nuggets Game - Athlon",
+    "url": "https://athlonsports.com/nba/portland-trail-blazers/denver-nuggets-vs-portland-trail-blazers-injury-report-december-15-2026"
+   },
+   {
+    "title": "Damian Lillard Still Doubtful for Nuggets Game - Blazer's Edge",
+    "url": "https://www.blazersedge.com/trail-blazers-news/119775/portland-trail-blazers-denver-nuggets-injury-report-damian-lillard-jrue-holiday"
+   },
+   {
+    "title": "Nuggets at Trail Blazers Tue, Dec 15 - Hoops Nightly",
+    "url": "https://hoopsnightly.com/games/2026-12-15-den-at-por"
+   },
+   {
+    "title": "Nuggets vs. Trail Blazers (16 Dec, 2026) - ESPN (AU)",
+    "url": "https://www.espn.com.au/nba/game/_/gameId/401910116/nuggets-trail-blazers"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Weronika Falkowska v Ekaterina Alexandrova|Ekaterina Alexandrova": {
+  "at": "2026-12-15T03:00:56Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Alexandrova seeded first, 22 wins and 26 losses on tour this season on the page, last played Tokyo late October; Falkowska unseeded, ranking not found.",
+  "reads": 1,
+  "reason": "Alexandrova is the top seed and a past Limoges champion, with no injury or illness reported; her last listed match was in Tokyo in October.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Limoges 125 2026 draw",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   },
+   {
+    "title": "Ekaterina Alexandrova results 2026",
+    "url": "https://www.rtbf.be/sport/direct/tennis/joueur/68440/ekaterina-alexandrova"
+   },
+   {
+    "title": "Defending champion Alexandrova zips to Limoges 125K title",
+    "url": "https://www.wtatennis.com/news/1543069/defending-champion-alexandrova-zips-to-limoges-125k-title"
+   }
+  ],
+  "verdict": "clear"
+ }
+}

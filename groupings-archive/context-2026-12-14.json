@@ -1,4 +1,30 @@
 {
+ "Al Kuwait v Al Fahaheel|Al Kuwait": {
+  "at": "2026-12-14T08:43:58Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant; I found no injury, suspension or line-up reports for either side.",
+  "numbers": "Kuwait Club lead the table on 25 points, with six points separating them from their nearest challengers. Fahaheel are seventh on 11 points, with two points from their last five; goals for and against and Kuwait's last six were not found.",
+  "reads": 1,
+  "reason": "Kuwait Club, the league leader on 25 points, hosts seventh-placed Fahaheel, who have two points from five; no injury or rotation reports found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Salmiya denies Qadsia victory with late equalizer (Arab Times)",
+    "url": "https://arabtimesonline.com/news/salmiya-denies-qadsia-victory-with-late-equalizer"
+   },
+   {
+    "title": "Al-Salmiya, Al-Fahaheel share spoils in Zain Premier League (Kuwait Times)",
+    "url": "https://kuwaittimes.com/article/55150/sports/football/al-salmiya-al-fahaheel-share-spoils-in-zain-premier-league/"
+   },
+   {
+    "title": "Al Kuwait - Al Fahaheel Live Score, Odds, Stats (Oddspedia)",
+    "url": "https://oddspedia.com/football/al-kuwait-al-fahaheel-139767"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Aneta Laboutkova v Lisa Pigato|Lisa Pigato": {
   "at": "2026-12-14T00:46:07Z",
   "call": "banker",
@@ -182,6 +208,28 @@
    {
     "title": "Benfica vs Braga Prediction, Odds & Betting Tips - MightyTips",
     "url": "https://www.mightytips.com/football-predictions/benfica-vs-braga-prediction-14-12-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UT Martin Skyhawks v Northwestern State Demons|UT Martin Skyhawks": {
+  "at": "2026-12-14T16:09:11Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no new injury, illness or suspension report for this game was found.",
+  "numbers": "UT Martin is 8-4, 3-0 at home, allows 69.7 points per game and sits 178th on Barttorvik. Northwestern State is 4-6, 1-5 on the road, averages 72.3 points and sits 265th on Barttorvik. Last-six results for both sides were not found.",
+  "reads": 2,
+  "reason": "No flags found: UT Martin, 8-4, hosts 4-6 Northwestern State with no reported injuries, and recent form is solid.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Northwestern State visits Savkov and UT Martin - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/northwestern-state-visits-savkov-ut-092532766.html"
+   },
+   {
+    "title": "Northwestern State vs UT Martin Prediction & Odds for Monday",
+    "url": "https://www.predictem.com/college-basketball/northwestern-state-at-ut-martin-prediction-odds/"
    }
   ],
   "verdict": "clear"

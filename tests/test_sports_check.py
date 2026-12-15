@@ -59,18 +59,64 @@ class Build(unittest.TestCase):
             self.assertEqual(len(f.urls), 1)
             self.assertIn("/games?date=2026-11-30", f.urls[0])
 
+    def clear_cache(self, here):
+        cache = os.path.join(here, ".afcache")
+        for n in os.listdir(cache):
+            if n.startswith("apisports2-"):
+                os.remove(os.path.join(cache, n))
+
     def test_disagreement_named_then_dropped_on_regrade(self):
         with tempfile.TemporaryDirectory() as here:
             graded(here, [row(score=(0, 0))])
             log = []
-            self.assertEqual(self.run_once(here, Fetcher({"v1.basketball.api-sports.io": [bball()]}), log), (1, 0, 1))
+            f = Fetcher({"v1.basketball.api-sports.io": [bball()]})
+            self.assertEqual(self.run_once(here, f, log), (1, 0, 0))     # first read: a doubt
             e = self.state(here)["disagree"]["1"]
-            self.assertEqual((e["graded"], e["as"], e["asId"], e["sim"]), ([0, 0], [123, 132], 77, [1.0, 1.0]))
+            self.assertEqual((e["graded"], e["as"], e["reads"]), ([0, 0], [123, 132], 1))
+            self.assertTrue(any("to read again: 1" in l for l in log), log)
+            self.assertEqual(SC.disagreements(here), {})
+            self.clear_cache(here)
+            log = []
+            self.assertEqual(self.run_once(here, f, log), (1, 0, 1))     # second, fresh read confirms
+            e = self.state(here)["disagree"]["1"]
+            self.assertEqual((e["graded"], e["as"], e["asId"], e["sim"], e["reads"]), ([0, 0], [123, 132], 77, [1.0, 1.0], 2))
             self.assertTrue(any("graded 0-0, API-Sports 123-132" in l for l in log), log)
             self.assertIn(("2026-11-30", "Utah Jazz", "Los Angeles Lakers"), SC.disagreements(here))
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))          # confirmed: not asked again
             graded(here, [row()])                     # regraded
             self.run_once(here, Fetcher({}))
             self.assertEqual(self.state(here)["disagree"], {})
+
+    def test_doubt_cleared_when_source_catches_up(self):
+        # 14 Dec 2026: Racing 92 52-24 Gloucester read 52-22 by API-Sports
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row("9", "rugby", "Racing 92", "Gloucester Rugby", (52, 24), "2026-11-30T17:30Z")])
+            def rug(a):
+                return {"id": 54289, "date": "2026-11-30T17:30:00+00:00", "status": {"short": "FT"},
+                        "teams": {"home": {"name": "Racing 92"}, "away": {"name": "Gloucester"}},
+                        "scores": {"home": 52, "away": a}}
+            self.assertEqual(self.run_once(here, Fetcher({"v1.rugby.api-sports.io": [rug(22)]})), (1, 0, 0))
+            stale = Fetcher({"v1.rugby.api-sports.io": [rug(24)]})
+            self.assertEqual(self.run_once(here, stale), (1, 0, 0))        # cached list: not read again
+            self.assertEqual(stale.urls, [])
+            self.clear_cache(here)
+            log = []
+            self.assertEqual(self.run_once(here, stale, log), (1, 1, 0))
+            st = self.state(here)
+            self.assertEqual((st["disagree"], st["agree"]), ({}, {"9": "2026-11-30"}))
+            self.assertTrue(any("now agree" in l for l in log), log)
+
+    def test_old_entry_without_reads_stands(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row(score=(0, 0))])
+            os.makedirs(os.path.join(here, "periods"))
+            json.dump({"agree": {}, "missed": {}, "v": SC.MATCH_V, "disagree": {"1": {
+                "sport": "nba", "date": "2026-11-30", "when": "2026-11-30T21:00Z", "home": "Utah Jazz",
+                "away": "Los Angeles Lakers", "graded": [0, 0], "as": [123, 132]}}},
+                open(os.path.join(here, "periods", SC.STATE), "w"))
+            f = Fetcher({"v1.basketball.api-sports.io": [bball()]})
+            self.assertEqual(self.run_once(here, f), (0, 0, 0))
+            self.assertIn(("2026-11-30", "Utah Jazz", "Los Angeles Lakers"), SC.disagreements(here))
 
     def test_american_football_shape_and_swapped_sides(self):
         with tempfile.TemporaryDirectory() as here:
