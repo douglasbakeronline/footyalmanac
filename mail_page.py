@@ -205,6 +205,50 @@ def leg_st(leg, graded):
     return "open"
 
 
+def _teams(event):
+    """(home, away) from a leg's "Home v Away" event; (None, None) when it does not split once."""
+    parts = str(event or "").split(" v ")
+    return (parts[0], parts[1]) if len(parts) == 2 else (None, None)
+
+
+def same_picks(g, graded):
+    """True when the graded group holds the emailed group's picks: a group
+    withdrawn after the email and replaced the same day takes its name and
+    seq, so (day, name, seq) alone would grade the email against other legs."""
+    pk = lambda x: sorted((l.get("pick"), l.get("event") or "") for l in (x or {}).get("legs") or [])
+    return pk(g) == pk(graded)
+
+
+def withdrawn_group(g, LX):
+    """15 Dec 2026: a Card group the email carried that the record never
+    graded: the page withdrew it after the 07:00 send, before its first start
+    (12 Dec: Hertha Berlin, Saracens, Club Deportivo Olimpia, sent at 07:00,
+    withdrawn 11:57 on a value-demand miss, lost), so it read "open" on the
+    Mailer tab for good and stayed out of Since the first email. A reader who
+    backed it from the email still holds it, so each leg is settled from the
+    results ledger (ledger_result, the same pick at the pair's nearest meeting)
+    and the group from its legs as a bookmaker would: a lost leg loses it, a
+    void leg drops out of the price, every other leg won pays the product of
+    the emailed prices (Hill's where the email gave it). Marked `withdrawn`;
+    nothing here reaches the record (Rule 1)."""
+    legs, paid = [], 1.0
+    for l in g.get("legs") or []:
+        home, away = _teams(l.get("event"))
+        st, _ = ledger_result(LX, {"sport": l.get("sport"), "home": home, "away": away,
+                                   "pick": l.get("pick"), "start": l.get("when")}) if home else (None, None)
+        st = st if st in ("won", "lost", "void") else "open"
+        if st == "won": paid *= float(l.get("hill") or l.get("odds") or 1)
+        legs.append({**l, "st": st})
+    states = [l["st"] for l in legs]
+    if "lost" in states: st = "lost"
+    elif not states or "open" in states: st = "open"
+    elif all(s == "void" for s in states): st = "void"
+    else: st = "won"
+    return {"name": g.get("name"), "seq": g.get("seq") or 1, "odds": g.get("odds"), "hill": g.get("hill"),
+            "stake": g.get("stake") or 1, "p": g.get("p"), "short": bool(g.get("short")),
+            "st": st, "paid": round(paid, 2) if st == "won" else None, "withdrawn": True, "legs": legs}
+
+
 # ---------------------------------------------------------------- one day
 
 def slim_group(g, graded):
@@ -227,7 +271,10 @@ def scale_section(sc, by):
         gg = S.grade_group({**g, "legs": list(g.get("legs") or [])}, by) if by else {"state": "pending"}
         st = gg["state"] if gg["state"] in ("won", "lost", "void") else "open"
         paid = gg.get("ret") if gg.get("ret") is not None else gg.get("estRet")
-        groups.append({**g, "st": st, "paid": paid, "est": gg.get("ret") is None and paid is not None,
+        # 15 Dec 2026: the emailed estimate kept as estPrice; "est" is the flag, and
+        # had overwritten the price, so every Scale slip in the record read 1.00
+        groups.append({**g, "st": st, "paid": paid, "estPrice": g.get("est") if not isinstance(g.get("est"), bool) else None,
+                       "est": gg.get("ret") is None and paid is not None,
                        "legs": list(g.get("legs") or []),
                        "legStates": [SCALE_ST.get((by.get(k) or {}).get("state"), "open") for k in g.get("legs") or []]})
     return {"picks": picks, "groups": groups}
@@ -245,7 +292,11 @@ def from_sent(snap, LR, GR, ER, LX=None, SC=None):
         lst.append({**it, "st": st, "score": score})
     daily = snap.get("daily")
     daily = slim_group(daily, GR.get((day, "Daily 2x", daily.get("seq") or 1))) if daily else None
-    cards = [slim_group(g, GR.get((day, g.get("name"), g.get("seq") or 1))) for g in snap.get("cards") or []]
+    cards = []
+    for g in snap.get("cards") or []:
+        graded = GR.get((day, g.get("name"), g.get("seq") or 1))
+        if graded and not same_picks(g, graded): graded = None   # a replacement under the same name and seq
+        cards.append(slim_group(g, graded) if graded or not LX else withdrawn_group(g, LX))
     edge = []
     for e in snap.get("edge") or []:
         k = M.parse_utc(e.get("kickoff"))
@@ -358,8 +409,10 @@ def _slip(day, kind, g, est=False):
     legs = g.get("legs") or []
     lstates = g.get("legStates") or [l.get("st") for l in legs if isinstance(l, dict)]
     return {"day": day, "kind": kind, "name": g.get("name"), "seq": g.get("seq") or 1, "st": g.get("st") or "open",
-            "odds": g.get("hill") or g.get("odds") or g.get("price") or g.get("est"), "paid": round(paid, 2) if paid else None,
+            "odds": g.get("hill") or g.get("odds") or g.get("price") or g.get("estPrice")
+                    or (g.get("est") if not isinstance(g.get("est"), bool) else None), "paid": round(paid, 2) if paid else None,
             "stake": stake, "legs": len(legs), "lostLegs": sum(1 for x in lstates if x == "lost"), "est": bool(est),
+            "withdrawn": bool(g.get("withdrawn")),
             "net": round(stake * (paid - 1), 2) if g.get("st") == "won" else (-stake if g.get("st") == "lost" else 0.0),
             "picks": [l.get("pick") for l in legs if isinstance(l, dict)]}
 

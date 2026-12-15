@@ -9356,7 +9356,7 @@ function renderMailbox(){
       return `<section class="mb-sec"><h3>${title} ${pill(g.st)}<span class="o">${odds}</span></h3>
         ${g.legs.map(l => row(l.st, hm(l.when), `<b>${esc(l.pick)}</b>`, [sportEmoji(l.sport), esc(l.event || "")].filter(Boolean).join(" · "),
           l.hill ? (+l.hill).toFixed(2) : l.odds ? (+l.odds).toFixed(2) : "")).join("")}
-        <p class="why">${g.legs.length} picks${g.stake > 1 ? ` · ${g.stake} units` : " · 1 unit"}${g.st === "won" && g.paid ? ` · paid ${(+g.paid).toFixed(2)}` : ""}${g.short ? " · short of 2x that day" : ""}</p></section>`;
+        <p class="why">${g.legs.length} picks${g.stake > 1 ? ` · ${g.stake} units` : " · 1 unit"}${g.st === "won" && g.paid ? ` · paid ${(+g.paid).toFixed(2)}` : ""}${g.short ? " · short of 2x that day" : ""}${g.withdrawn ? " · withdrawn from the page after this email, before its first start: not in the record, settled here as sent" : ""}</p></section>`;
     };
     // the summary: what the email recommended, and how it went
     const rec = [];
@@ -9414,7 +9414,7 @@ function renderMailbox(){
       <span><b>${esc(b.name)}</b> · ${short(b.day)}<small>${b.picks.map(esc).join(", ")}</small></span>
       <span class="n up">${units(b.net)}<small>paid ${(+b.paid).toFixed(2)}${b.stake > 1 ? ` · ${b.stake} units` : ""}</small></span></li>`).join("");
     const slip = s => `<div class="mb-slip"><span class="d">${short(s.day)}</span>
-      <span><b>${esc(s.name)}</b>${s.seq > 1 ? ` (${s.seq})` : ""}<small>${s.legs} picks${s.st === "lost" && s.lostLegs ? ` · lost on ${s.lostLegs}` : ""}${s.est ? " · estimated price" : ""}${s.picks && s.picks.length ? " · " + s.picks.map(esc).join(", ") : ""}</small></span>
+      <span><b>${esc(s.name)}</b>${s.seq > 1 ? ` (${s.seq})` : ""}<small>${s.legs} picks${s.st === "lost" && s.lostLegs ? ` · lost on ${s.lostLegs}` : ""}${s.est ? " · estimated price" : ""}${s.withdrawn ? " · withdrawn after the email" : ""}${s.picks && s.picks.length ? " · " + s.picks.map(esc).join(", ") : ""}</small></span>
       <span class="o">${s.odds ? (+s.odds).toFixed(2) : ""}</span>${pill(s.st)}</div>`;
     const won = (R.slips || []).filter(s => s.st === "won").length, settled = (R.slips || []).filter(s => s.st === "won" || s.st === "lost").length;
     rec.innerHTML = `<div class="mb-all-h"><b>Since the first email</b><span>${short(R.from)} to ${short(R.to)} · ${R.sent} email${R.sent === 1 ? "" : "s"} · ${won} of ${settled} slips won</span></div>
