@@ -144,7 +144,7 @@
    "market": {
     "all": {
      "gain": 0.0203,
-     "n": 4873,
+     "n": 4878,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,7 +153,7 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "priced": 5211,
+    "priced": 5216,
     "top": {
      "gain": 0.0085,
      "n": 676,
@@ -165,8 +165,8 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 10991,
-     "pWorse": 0.005,
+     "n": 10996,
+     "pWorse": 0.008,
      "pass": true
     },
     "applied": false,
@@ -175,7 +175,7 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "picks": 11385,
+    "picks": 11390,
     "top": {
      "gain": 0.0006,
      "n": 1639,
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-15T13:14:34Z",
+ "generated": "2026-12-15T14:48:16Z",
  "rule": 1,
  "tags": [
   {
@@ -967,32 +967,32 @@
    "z": 0.52
   },
   {
-   "landed": 0.6615,
-   "n": 2718,
+   "landed": 0.6613,
+   "n": 2719,
    "quoted": 0.6476,
    "recent": {
-    "landed": 0.7101,
-    "n": 928,
-    "quoted": 0.6519,
-    "z": 3.79
+    "landed": 0.7094,
+    "n": 929,
+    "quoted": 0.6518,
+    "z": 3.75
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.54
+   "z": 1.52
   },
   {
-   "landed": 0.6053,
-   "n": 1634,
-   "quoted": 0.5922,
+   "landed": 0.6049,
+   "n": 1635,
+   "quoted": 0.5921,
    "recent": {
-    "landed": 0.6566,
-    "n": 530,
-    "quoted": 0.591,
-    "z": 3.08
+    "landed": 0.6554,
+    "n": 531,
+    "quoted": 0.5909,
+    "z": 3.02
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
-   "z": 1.08
+   "z": 1.05
   },
   {
    "landed": 0.7044,
@@ -1065,18 +1065,18 @@
    "z": -0.51
   },
   {
-   "landed": 0.6572,
-   "n": 2369,
+   "landed": 0.657,
+   "n": 2370,
    "quoted": 0.6502,
    "recent": {
-    "landed": 0.7077,
-    "n": 804,
-    "quoted": 0.6547,
-    "z": 3.22
+    "landed": 0.7068,
+    "n": 805,
+    "quoted": 0.6545,
+    "z": 3.17
    },
    "state": "on quote",
    "tag": "football-wider: home picks",
-   "z": 0.73
+   "z": 0.7
   },
   {
    "landed": 0.6905,

@@ -1,4 +1,37 @@
 {
+ "Al Ahli v Al Ettifaq|Al Ahli": {
+  "at": "2026-12-15T14:47:23Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Ziyad Al-Johani is suspended for Al Ahli and Busic reports fatigue after three games in a week, while Al Ettifaq are without the injured Jordan Larsson.",
+  "numbers": "Al Ahli are 4th on 31 points from 15 games with 37 scored and 23 conceded, and have won all seven home league games. Al Ettifaq are 7th on 22 points with 21 scored and 22 conceded; their latest league form is W L L D W and Al Ahli's is D W W W L.",
+  "reads": 1,
+  "reason": "Al Ahli fly to Kuwait for a Super Cup semi-final against Al-Qadsiah four days later, Busic says his players are fatigued, and Al Ettifaq sit only three places below.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bousic: Fatigue haunts Al-Ahli, and we will fight against Al-Ettifaq to win",
+    "url": "https://www.ysscores.com/en/news/14122875/bousic-fatigue-haunts-al-ahli-and-we-will-fight-against-al-ettifaq-to-win"
+   },
+   {
+    "title": "Al-Ahli releases tickets for match against Al-Qadsiah in Saudi Super Cup",
+    "url": "https://www.ysscores.com/en/news/14122001/al-ahli-releases-tickets-for-match-against-al-qadsiah-in-saudi-super-cup"
+   },
+   {
+    "title": "Saudi Pro League Table 2026/2027 - Goal",
+    "url": "https://www.goal.com/en-sa/competition/saudi-pro-league/table/ea0h6cf3bhl698hkxhpulh2zz"
+   },
+   {
+    "title": "Al Ahli SC vs Al Ettifaq Prediction - Telecom Asia",
+    "url": "https://www.telecomasia.net/sports-betting/tips/football/al-ahli-sc-vs-al-ettifaq-prediction-for-the-match-on-14-december-2026/"
+   }
+  ],
+  "verdict": "against"
+ },
  "Central Arkansas Bears v East Texas A&M Lions|Central Arkansas Bears": {
   "at": "2026-12-15T11:08:06Z",
   "call": "banker",
@@ -199,6 +232,36 @@
    {
     "title": "Limoges 125 2026 draw",
     "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Monmouth Hawks v Siena Saints|Siena Saints": {
+  "at": "2026-12-15T14:47:23Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Siena: 9-3, 2-0 in MAAC, 88.3 points scored per game, 4-3 on the road, last four won. Monmouth: 1-10, allows 77.3 points per game and is outscored by 13.2 per game, 0-2 at home, last eight lost.",
+  "reads": 1,
+  "reason": "Siena, 9-3 on a four-game win streak, faces Monmouth, 1-10 and eight straight losses, with no reported absences.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Siena visits Spartalis and Monmouth - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/siena-visits-spartalis-monmouth-092218738.html"
+   },
+   {
+    "title": "Siena vs Monmouth Basketball Prediction & Pick - Bang the Book",
+    "url": "https://bangthebook.com/siena-saints-vs-monmouth-hawks-prediction-2026-12-15/"
+   },
+   {
+    "title": "Siena Saints Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2561/siena-saints"
+   },
+   {
+    "title": "Siena Saints News - College Basketball",
+    "url": "https://www.foxsports.com/college-basketball/siena-saints-team"
    }
   ],
   "verdict": "clear"

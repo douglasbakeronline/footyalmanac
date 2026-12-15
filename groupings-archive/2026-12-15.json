@@ -532,10 +532,10 @@
      "basis": "model",
      "tier": "reserve",
      "firstOdds": 1.81,
-     "lastOdds": 1.85,
+     "lastOdds": 1.89,
      "lastBest": 1.91,
-     "lastAt": "2026-12-15T13:13:54Z",
-     "lastPricedAt": "2026-12-15T12:38:12Z"
+     "lastAt": "2026-12-15T14:47:23Z",
+     "lastPricedAt": "2026-12-15T14:46:43Z"
     },
     {
      "sport": "football",
@@ -744,8 +744,8 @@
      "firstOdds": 1.25,
      "lastOdds": 1.25,
      "lastBest": 1.27,
-     "lastAt": "2026-12-15T13:13:54Z",
-     "lastPricedAt": "2026-12-15T12:38:12Z"
+     "lastAt": "2026-12-15T14:47:23Z",
+     "lastPricedAt": "2026-12-15T14:46:43Z"
     }
    ],
    "tested": 0.3401,
