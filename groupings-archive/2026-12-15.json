@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-15",
+ "published": "2026-12-15T12:39:04Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 3.09,
+   "p": 0.2795,
+   "pFair": 0.2308,
+   "implied": 0.3235,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Pars Jonoubi JAM v Niroye Zamini",
+     "home": "Pars Jonoubi JAM",
+     "away": "Niroye Zamini",
+     "side": "h",
+     "pick": "Pars Jonoubi JAM",
+     "code": "af.291",
+     "comp": "Azadegan League",
+     "country": "Iran",
+     "when": "2026-12-15T12:30:00Z",
+     "date": "2026-12-15",
+     "pModel": 0.6973,
+     "p": 0.6973,
+     "fx": {
+      "u21Side": false,
+      "league": "af.291",
+      "leagueName": "Azadegan League",
+      "short": "AZA",
+      "country": "Iran",
+      "iso": "irn",
+      "tier": 2,
+      "order": 501,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-15",
+      "time": "12:30",
+      "kickoff": "2026-12-15T12:30:00Z",
+      "home": {
+       "name": "Pars Jonoubi JAM",
+       "att": 1.466,
+       "def": 0.674,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Azadegan League",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 34,
+        "W": 16,
+        "D": 12,
+        "L": 6,
+        "GF": 44,
+        "GA": 22,
+        "GD": 22,
+        "Pts": 60,
+        "PPG": 1.765
+       },
+       "now": {
+        "P": 12,
+        "W": 8,
+        "D": 4,
+        "L": 0,
+        "GF": 17,
+        "GA": 5,
+        "GD": 12,
+        "Pts": 28,
+        "PPG": 2.333
+       }
+      },
+      "away": {
+       "name": "Niroye Zamini",
+       "att": 0.807,
+       "def": 1.241,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Azadegan League",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "LLLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 33,
+        "W": 7,
+        "D": 12,
+        "L": 14,
+        "GF": 25,
+        "GA": 31,
+        "GD": -6,
+        "Pts": 33,
+        "PPG": 1.0
+       },
+       "now": {
+        "P": 12,
+        "W": 3,
+        "D": 1,
+        "L": 8,
+        "GF": 7,
+        "GA": 15,
+        "GD": -8,
+        "Pts": 10,
+        "PPG": 0.833
+       }
+      },
+      "p": {
+       "h": 0.6973,
+       "d": 0.2299,
+       "a": 0.0729
+      },
+      "xg": [
+       1.72,
+       0.37
+      ],
+      "btts": 0.4267,
+      "over25": 0.4514,
+      "score": [
+       1,
+       0
+      ],
+      "confidence": 0.6973,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7337,
+        0.1772,
+        0.0891
+       ],
+       "best": [
+        1.22,
+        5.05,
+        10.05
+       ],
+       "avg": [
+        1.22,
+        5.05,
+        10.05
+       ],
+       "ev": [
+        -0.1493,
+        0.161,
+        -0.2674
+       ],
+       "src": "API-Football",
+       "books": 2
+      },
+      "rank": 3,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6793,
+       "n": 2254,
+       "cumHit": 0.7483,
+       "cumN": 5916,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7483,
+     "n": 5916,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2299,
+     "multOnly": false,
+     "odds": 1.22,
+     "best": 1.22,
+     "books": 2,
+     "opp": 10.05,
+     "draw": 5.05,
+     "bestBook": null,
+     "bookOdds": {},
+     "margin": 1.1172,
+     "pricedAt": "2026-12-15T02:49:04Z",
+     "src": "API-Football, average of 2 bookmakers",
+     "implied": 0.8197,
+     "pTested": 0.6793,
+     "fair": 0.7337,
+     "edge": -0.1713,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.22
+    },
+    {
+     "sport": "tennis",
+     "event": "Weronika Falkowska v Ekaterina Alexandrova",
+     "pick": "Ekaterina Alexandrova",
+     "tour": "WTA",
+     "tournament": "Open BLS de Limoges",
+     "players": [
+      "Weronika Falkowska",
+      "Ekaterina Alexandrova"
+     ],
+     "comp": "Open BLS de Limoges Round 1",
+     "when": "2026-12-15T14:30:00Z",
+     "timeEst": false,
+     "date": "2026-12-15",
+     "id": "187592",
+     "fx": {
+      "id": "187592",
+      "espn": [
+       "Weronika Falkowska",
+       "Ekaterina Alexandrova"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-15",
+      "time": "14:30",
+      "timeTbc": false,
+      "tournament": "Open BLS de Limoges",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Weronika Falkowska",
+      "playerB": "Ekaterina Alexandrova",
+      "ratingA": {
+       "elo": 1912,
+       "matches": 378,
+       "surfaceElo": 1795
+      },
+      "ratingB": {
+       "elo": 2224,
+       "matches": 429,
+       "surfaceElo": 2041
+      },
+      "p": {
+       "a": 0.1566,
+       "b": 0.8434
+      },
+      "pick": "Ekaterina Alexandrova",
+      "confidence": 0.8434,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": 32,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.7778,
+       "n": 45,
+       "cumHit": 0.7778,
+       "cumN": 45,
+       "quoted": 0.8233,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": true,
+      "reserve": false
+     },
+     "pModel": 0.8434,
+     "p": 0.8434,
+     "hit": 0.7778,
+     "n": 45,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.12,
+     "best": 1.12,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 6.35,
+     "draw": null,
+     "margin": 1.0495,
+     "pricedAt": "2026-12-15T04:04:20Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8929,
+     "pTested": 0.7778,
+     "fair": 0.8508,
+     "edge": -0.1289,
+     "context": {
+      "at": "2026-12-15T03:00:56Z",
+      "by": "desk",
+      "call": "banker",
+      "flags": [],
+      "model": "desk",
+      "news": "nothing significant",
+      "numbers": "Alexandrova seeded first, 22 wins and 26 losses on tour this season on the page, last played Tokyo late October; Falkowska unseeded, ranking not found.",
+      "reads": 1,
+      "reason": "Alexandrova is the top seed and a past Limoges champion, with no injury or illness reported; her last listed match was in Tokyo in October.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Limoges 125 2026 draw",
+        "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
+       },
+       {
+        "title": "Ekaterina Alexandrova results 2026",
+        "url": "https://www.rtbf.be/sport/direct/tennis/joueur/68440/ekaterina-alexandrova"
+       },
+       {
+        "title": "Defending champion Alexandrova zips to Limoges 125K title",
+        "url": "https://www.wtatennis.com/news/1543069/defending-champion-alexandrova-zips-to-limoges-125k-title"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.12,
+     "lastOdds": 1.12,
+     "lastBest": 1.12,
+     "lastAt": "2026-12-15T12:39:04Z",
+     "lastPricedAt": "2026-12-15T12:39:17Z"
+    },
+    {
+     "sport": "football",
+     "event": "Concordia v CSA Steaua Bucureşti",
+     "home": "Concordia",
+     "away": "CSA Steaua Bucureşti",
+     "side": "h",
+     "pick": "Concordia",
+     "code": "af.284",
+     "comp": "Liga II",
+     "country": "Romania",
+     "when": "2026-12-15T17:00:00Z",
+     "date": "2026-12-15",
+     "pModel": 0.6861,
+     "p": 0.6861,
+     "fx": {
+      "u21Side": false,
+      "league": "af.284",
+      "leagueName": "Liga II",
+      "short": "LIG",
+      "country": "Romania",
+      "iso": "rou",
+      "tier": 2,
+      "order": 548,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-15",
+      "time": "17:00",
+      "kickoff": "2026-12-15T17:00:00Z",
+      "home": {
+       "name": "Concordia",
+       "att": 1.421,
+       "def": 0.935,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga II",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "WWWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 28,
+        "W": 12,
+        "D": 5,
+        "L": 11,
+        "GF": 39,
+        "GA": 29,
+        "GD": 10,
+        "Pts": 41,
+        "PPG": 1.464
+       },
+       "now": {
+        "P": 16,
+        "W": 10,
+        "D": 1,
+        "L": 5,
+        "GF": 40,
+        "GA": 23,
+        "GD": 17,
+        "Pts": 31,
+        "PPG": 1.938
+       }
+      },
+      "away": {
+       "name": "CSA Steaua Bucureşti",
+       "att": 0.907,
+       "def": 1.064,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Liga II",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "DLLWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 31,
+        "W": 15,
+        "D": 4,
+        "L": 12,
+        "GF": 49,
+        "GA": 46,
+        "GD": 3,
+        "Pts": 49,
+        "PPG": 1.581
+       },
+       "now": {
+        "P": 16,
+        "W": 3,
+        "D": 5,
+        "L": 8,
+        "GF": 18,
+        "GA": 25,
+        "GD": -7,
+        "Pts": 14,
+        "PPG": 0.875
+       }
+      },
+      "p": {
+       "h": 0.6861,
+       "d": 0.1838,
+       "a": 0.13
+      },
+      "xg": [
+       2.47,
+       0.97
+      ],
+      "btts": 0.5532,
+      "over25": 0.5798,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6861,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.5039,
+        0.2465,
+        0.2496
+       ],
+       "best": [
+        1.85,
+        3.9,
+        3.7
+       ],
+       "avg": [
+        1.81,
+        3.7,
+        3.66
+       ],
+       "ev": [
+        0.2693,
+        -0.2832,
+        -0.519
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6793,
+       "n": 2254,
+       "cumHit": 0.7483,
+       "cumN": 5916,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7483,
+     "n": 5916,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1838,
+     "multOnly": false,
+     "odds": 1.81,
+     "best": 1.85,
+     "books": 9,
+     "opp": 3.66,
+     "draw": 3.7,
+     "bestBook": "Betfair",
+     "bookOdds": {
+      "William Hill": 1.83,
+      "Bet365": 1.83,
+      "Betfair": 1.85,
+      "BetVictor": 1.8
+     },
+     "margin": 1.0958,
+     "pricedAt": "2026-12-15T02:49:04Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.5525,
+     "pTested": 0.6793,
+     "fair": 0.5042,
+     "edge": -0.0874,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.81,
+     "lastOdds": 1.85,
+     "lastBest": 1.91,
+     "lastAt": "2026-12-15T12:39:04Z",
+     "lastPricedAt": "2026-12-15T12:38:12Z"
+    },
+    {
+     "sport": "football",
+     "event": "Dunfermline Athletic v Greenock Morton",
+     "home": "Dunfermline Athletic",
+     "away": "Greenock Morton",
+     "side": "h",
+     "pick": "Dunfermline Athletic",
+     "code": "sco.2",
+     "comp": "Championship",
+     "country": "Scotland",
+     "when": "2026-12-15T19:45:00Z",
+     "date": "2026-12-15",
+     "pModel": 0.6927,
+     "p": 0.6927,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.2",
+      "leagueName": "Championship",
+      "short": "SC2",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 2,
+      "order": 105,
+      "round": "2026-27-scottish-championship",
+      "cup": false,
+      "date": "2026-12-15",
+      "time": "19:45",
+      "kickoff": "2026-12-15T19:45:00Z",
+      "home": {
+       "name": "Dunfermline Athletic",
+       "att": 1.111,
+       "def": 0.618,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "WDWDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 14,
+        "D": 9,
+        "L": 13,
+        "GF": 52,
+        "GA": 41,
+        "GD": 11,
+        "Pts": 51,
+        "PPG": 1.417
+       },
+       "now": {
+        "P": 17,
+        "W": 8,
+        "D": 8,
+        "L": 1,
+        "GF": 23,
+        "GA": 8,
+        "GD": 15,
+        "Pts": 32,
+        "PPG": 1.882
+       }
+      },
+      "away": {
+       "name": "Greenock Morton",
+       "att": 0.973,
+       "def": 1.331,
+       "played": 16,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "WWLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 8,
+        "D": 14,
+        "L": 14,
+        "GF": 36,
+        "GA": 52,
+        "GD": -16,
+        "Pts": 38,
+        "PPG": 1.056
+       },
+       "now": {
+        "P": 16,
+        "W": 5,
+        "D": 1,
+        "L": 10,
+        "GF": 20,
+        "GA": 29,
+        "GD": -9,
+        "Pts": 16,
+        "PPG": 1.0
+       }
+      },
+      "p": {
+       "h": 0.6927,
+       "d": 0.2028,
+       "a": 0.1045
+      },
+      "xg": [
+       2.1,
+       0.66
+      ],
+      "btts": 0.4948,
+      "over25": 0.5199,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.6927,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7304,
+        0.179,
+        0.0906
+       ],
+       "best": [
+        1.27,
+        5.0,
+        10.5
+       ],
+       "avg": [
+        1.25,
+        5.12,
+        10.12
+       ],
+       "ev": [
+        -0.1203,
+        0.014,
+        0.0973
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 4,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.25,
+       "best": 1.27,
+       "opp": 10.12,
+       "fair": 0.7304,
+       "model": 0.6927,
+       "rule": 2
+      }
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.2028,
+     "multOnly": false,
+     "odds": 1.25,
+     "best": 1.27,
+     "books": 8,
+     "opp": 10.12,
+     "draw": 5.12,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.27,
+      "BetVictor": 1.25
+     },
+     "margin": 1.0909,
+     "pricedAt": "2026-12-15T02:49:04Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.8,
+     "pTested": 0.6927,
+     "fair": 0.7333,
+     "edge": -0.1341,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.25,
+     "lastOdds": 1.25,
+     "lastBest": 1.27,
+     "lastAt": "2026-12-15T12:39:04Z",
+     "lastPricedAt": "2026-12-15T12:38:12Z"
+    }
+   ],
+   "tested": 0.3401,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 3.21,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-15T05:02:40Z",
+   "checked": "2026-12-15T05:02:40Z",
+   "lockAt": "2026-12-15T12:30:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-15T12:39:04Z"
+  }
+ ]
+}
