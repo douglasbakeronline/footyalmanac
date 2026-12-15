@@ -1,4 +1,34 @@
 {
+ "Central Arkansas Bears v East Texas A&M Lions|Central Arkansas Bears": {
+  "at": "2026-12-15T11:08:06Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Covers lists no injuries for Central Arkansas, and the Bears' preview names no absences; East Texas A&M's coach is Jaret von Rosenberg in his ninth season.",
+  "numbers": "Central Arkansas are 7-4 and East Texas A&M are 4-6, with the Lions 0-2 in Southland play. I found no goals or points for and against, no table position for the Bears, and no last-six results for either side.",
+  "reads": 1,
+  "reason": "Bears at home, 7-4, with no reported injuries, against a 4-6 Lions side that has lost its last three games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Central Arkansas Bears Injury Report, Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   },
+   {
+    "title": "Preview: Bears Play Three Games this Week, UCA Athletics",
+    "url": "https://ucasports.com/news/2026/12/14/mens-basketball-preview-bears-play-three-games-this-week.aspx"
+   },
+   {
+    "title": "East Texas A&M Lions vs Central Arkansas Bears Prediction, Doc's Sports",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/east-texas-a-m-lions-vs-central-arkansas-bears-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "East Texas A&M Lions Scores, Stats and Highlights, ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2837/east-texas-am-lions"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Cleveland Cavaliers v San Antonio Spurs|San Antonio Spurs": {
   "at": "2026-12-15T02:49:56Z",
   "call": "avoid",
@@ -31,6 +61,94 @@
    }
   ],
   "verdict": "against"
+ },
+ "Dayton Flyers v UT Rio Grande Valley Vaqueros|Dayton Flyers": {
+  "at": "2026-12-15T11:08:06Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Malcolm Thomas has missed several straight games with an ankle injury, while UTRGV's Jace Posey leads them with 15.7 points per game and no UTRGV absences were reported.",
+  "numbers": "Dayton are 5-6 overall and 3-4 at home, averaging 77.7 points; their last home win was 87-43 over Loyola-Maryland. UTRGV are 6-4 overall and 3-3 on the road, averaging 75.0 points; I found no goals-against or reliable last-six data for either side.",
+  "reads": 1,
+  "reason": "Dayton's 5-6 record trails the Vaqueros' 6-4, Dayton is on a two-game losing skid, and Malcolm Thomas is out with an ankle injury.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Men's Basketball Wraps Up Road Stretch Tuesday at Dayton - UTRGV Athletics",
+    "url": "https://goutrgv.com/news/2026/12/14/mens-basketball-mens-basketball-wraps-up-road-stretch-tuesday-at-dayton.aspx"
+   },
+   {
+    "title": "UT Rio Grande Valley vs Dayton Basketball Prediction",
+    "url": "https://bangthebook.com/ut-rio-grande-valley-vaqueros-vs-dayton-flyers-prediction-2026-12-15/"
+   },
+   {
+    "title": "Dayton basketball: Flyers fall at Florida State despite making 15 3-pointers - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/dayton-basketball-flyers-fall-florida-020100267.html"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 14, 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Duquesne Dukes v Delaware Blue Hens|Duquesne Dukes": {
+  "at": "2026-12-15T11:08:06Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no current injury report for Duquesne, and the only injury items I found were from earlier seasons.",
+  "numbers": "Duquesne is 8-3, averaging 72.3 points and allowing 65.4, and is 6-0 at home; Delaware is 7-4 with a three-game win streak. I could not find league position or Duquesne's last six results for this season.",
+  "reads": 1,
+  "reason": "Duquesne is 8-3 and unbeaten at home, with no current injury or form flag found against the Dukes.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "How to Watch Duquesne Dukes vs. Delaware Fightin' Blue Hens",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/15/how-to-watch-duquesne-dukes-vs-delaware-fightin-blue-hens-live-stream-or-on-tv/"
+   },
+   {
+    "title": "Delaware vs Duquesne Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/delaware-blue-hens-vs-duquesne-dukes-prediction-2026-12-15/"
+   },
+   {
+    "title": "Delaware vs Duquesne Prediction 12/15/2026 Today's College Basketball Picks",
+    "url": "https://pickdawgz.com/college-basketball-picks/delaware-vs-duquesne-prediction-12-15-2026-todays-college-basketball-picks/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "East Tennessee State Buccaneers v Northern Kentucky Norse|East Tennessee State Buccaneers": {
+  "at": "2026-12-15T11:08:06Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Jordan McCullum has a season-ending knee injury, and Brayden Crump missed an exhibition, but no current absence or rotation news was found for this game.",
+  "numbers": "East Tennessee State are 7-5 and average 76.6 points, allowing 70.0 per home game, with six wins from seven at home. Northern Kentucky are 7-5, scoring 77.4 per game and allowing 77.2 at home, with a 3-2 road record. League table positions were not found, and the last-six sequences are incomplete.",
+  "reads": 1,
+  "reason": "No flags found: ETSU have won six of seven home games, and their key absence, Jordan McCullum, is already part of a 7-5 season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Northern Kentucky vs ETSU Picks: Tuesday Freedom Hall Odds",
+    "url": "https://www.predictem.com/uncategorized/northern-kentucky-at-etsu-prediction-odds/"
+   },
+   {
+    "title": "Northern Kentucky vs East Tennessee State Basketball Prediction",
+    "url": "https://bangthebook.com/northern-kentucky-norse-vs-east-tennessee-state-buccaneers-prediction-2026-12-15/"
+   },
+   {
+    "title": "Northern Kentucky Norse vs East Tennessee State Buccaneers Prediction, 12/15/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/northern-kentucky-norse-vs-east-tennessee-state-buccaneers-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Betting East Tennessee State - Northern Kentucky",
+    "url": "https://gainblers.com/ca/bets/basketball/usa/ncaa-basket/easttennesseestate-northernkentucky/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Gina Feistel v Greet Minnen|Greet Minnen": {
   "at": "2026-12-15T03:00:56Z",
@@ -88,32 +206,62 @@
   ],
   "verdict": "against"
  },
+ "UIC Flames v Indiana State Sycamores|UIC Flames": {
+  "at": "2026-12-15T11:08:06Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: UIC's injury report lists no injuries, and no coaching change, rest or travel issue was reported.",
+  "numbers": "UIC is 8-3 (1-0 MVC), 7-0 at home, averaging 79.3 points and outscoring opponents by 15.6 per game. Indiana State is 5-6, averaging 74.7 points and shooting 33% from three; its goals-against and last six results were not found.",
+  "reads": 1,
+  "reason": "UIC is unbeaten at home and has no reported injuries, and no flag applies. Indiana State is 5-6 and 1-1 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Indiana State visits UIC following Washington's 21-point showing - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/indiana-state-visits-uic-following-092446376.html"
+   },
+   {
+    "title": "Indiana State Sycamores vs UIC Flames Prediction & Odds \u2013 December 15, 2026",
+    "url": "https://bangthebook.com/indiana-state-sycamores-vs-uic-flames-prediction-2026-12-15/"
+   },
+   {
+    "title": "UIC Flames Injuries - Yahoo Sports",
+    "url": "https://sports.yahoo.com/ncaab/teams/uic/injuries/"
+   },
+   {
+    "title": "UIC Flames Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/uic-flames/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Weronika Falkowska v Ekaterina Alexandrova|Ekaterina Alexandrova": {
-  "at": "2026-12-15T07:07:22Z",
+  "at": "2026-12-15T11:08:06Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "nothing significant",
-  "numbers": "Alexandrova is world No. 32 and seed 1; Falkowska is world No. 240. I found no current last-six results, goals or league table for either player, so those points are unverified.",
-  "reads": 2,
+  "numbers": "Alexandrova is ranked 32 and Falkowska 240. Alexandrova's 2026 year-to-date record is 23-26, and Falkowska's is 49-26. Last-six results and games won or lost were not found for either player.",
+  "reads": 3,
   "reason": "Alexandrova is the top seed and a past Limoges champion, with no injury or illness reported; her last listed match was in Tokyo in October.",
   "rule": 2,
   "sources": [
-   {
-    "title": "2026 Open de Limoges",
-    "url": "https://en.wikipedia.org/wiki/2026_Open_de_Limoges"
-   },
-   {
-    "title": "Open BLS de Limoges 2026 Draws",
-    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
-   },
    {
     "title": "Open BLS de Limoges 2026 Overview",
     "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
    },
    {
-    "title": "Tennis Explorer: Limoges",
-    "url": "https://www.tennisexplorer.com/limoges/2026/wta-women/"
+    "title": "Ekaterina Alexandrova vs Weronika Falkowska \u00b7 Round 1 \u00b7 WTA 125K Limoges",
+    "url": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/e-alexandrova-vs-w-falkowska-2026-12-15"
+   },
+   {
+    "title": "Ekaterina Alexandrova vs Weronika Falkowska H2H & Prediction",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Weronika_Falkowska/"
+   },
+   {
+    "title": "Limoges WTA 125 Entry List 2026: Players & Storylines",
+    "url": "https://www.crushrushnews.com/2026/12/10/limoges-wta-125-entry-list-2026/"
    }
   ],
   "verdict": "clear"
