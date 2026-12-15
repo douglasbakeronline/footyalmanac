@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-15T05:03:12Z",
+ "graded": "2026-12-15T07:08:07Z",
  "overall": {
   "groups": 176,
   "settled": 176,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 208,
-   "won": 176,
-   "rate": 0.8462,
-   "quoted": 0.8737,
-   "returned": 195.67,
-   "ret": -0.0593
+   "n": 209,
+   "won": 177,
+   "rate": 0.8469,
+   "quoted": 0.8735,
+   "returned": 197.03,
+   "ret": -0.0573
   },
   "notAtBook": {
    "n": 411,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 31,
-     "won": 22,
-     "rate": 0.7097,
-     "quoted": 0.8392,
-     "returned": 25.76,
-     "ret": -0.169
+     "n": 32,
+     "won": 23,
+     "rate": 0.7188,
+     "quoted": 0.8389,
+     "returned": 27.12,
+     "ret": -0.1525
     },
     "notAtBook": {
      "n": 1,
@@ -763,16 +763,16 @@
    "ncaab|ohio state buckeyes|stony brook seawolves|2026-12-15": 1.02,
    "ncaab|duke blue devils|campbell fighting camels|2026-12-16": 0,
    "ncaab|uconn huskies|delaware state hornets|2026-12-16": 0,
-   "ncaab|ole miss rebels|youngstown state penguins|2026-12-16": 0,
-   "ncaab|pittsburgh panthers|drexel dragons|2026-12-16": 0,
-   "ncaab|uic flames|indiana state sycamores|2026-12-16": 0,
-   "ncaab|charlotte 49ers|iona gaels|2026-12-16": 0,
-   "ncaab|seton hall pirates|unc greensboro spartans|2026-12-16": 0,
-   "ncaab|high point panthers|north carolina central eagles|2026-12-16": 0,
+   "ncaab|ole miss rebels|youngstown state penguins|2026-12-16": 1.0,
+   "ncaab|pittsburgh panthers|drexel dragons|2026-12-16": 1.02,
+   "ncaab|uic flames|indiana state sycamores|2026-12-16": 1.11,
+   "ncaab|charlotte 49ers|iona gaels|2026-12-16": 1.07,
+   "ncaab|seton hall pirates|unc greensboro spartans|2026-12-16": 1.01,
+   "ncaab|high point panthers|north carolina central eagles|2026-12-16": 1.0,
    "ncaab|vcu rams|central connecticut blue devils|2026-12-16": 1.0,
    "ncaab|texas tech red raiders|incarnate word cardinals|2026-12-16": 0,
    "ncaab|central arkansas bears|east texas a&m lions|2026-12-16": 0,
-   "ncaab|mississippi state bulldogs|mississippi valley state delta devils|2026-12-16": 0,
+   "ncaab|mississippi state bulldogs|mississippi valley state delta devils|2026-12-16": 1.0,
    "ncaab|tulsa golden hurricane|jackson state tigers|2026-12-16": 0,
    "ncaab|st. thomas tommies|uc san diego tritons|2026-12-16": 0,
    "ncaab|maryland terrapins|morgan state bears|2026-12-16": 0,
@@ -845,12 +845,12 @@
    "zModel": -0.99
   },
   "caution": {
-   "legs": 86,
-   "landed": 59,
-   "rate": 0.686,
-   "model": 0.7747,
-   "fair": 0.7174,
-   "zModel": -2.04
+   "legs": 87,
+   "landed": 60,
+   "rate": 0.6897,
+   "model": 0.7754,
+   "fair": 0.7177,
+   "zModel": -1.98
   },
   "against": {
    "legs": 9,
@@ -870,12 +870,12 @@
     "zModel": -0.76
    },
    "caution": {
-    "legs": 45,
-    "landed": 34,
-    "rate": 0.7556,
-    "model": 0.803,
-    "fair": 0.7582,
-    "zModel": -0.83
+    "legs": 46,
+    "landed": 35,
+    "rate": 0.7609,
+    "model": 0.8036,
+    "fair": 0.7578,
+    "zModel": -0.76
    },
    "against": {
     "legs": 9,

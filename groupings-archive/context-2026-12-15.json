@@ -89,28 +89,31 @@
   "verdict": "against"
  },
  "Weronika Falkowska v Ekaterina Alexandrova|Ekaterina Alexandrova": {
-  "at": "2026-12-15T03:00:56Z",
-  "by": "desk",
+  "at": "2026-12-15T07:07:22Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "nothing significant",
-  "numbers": "Alexandrova seeded first, 22 wins and 26 losses on tour this season on the page, last played Tokyo late October; Falkowska unseeded, ranking not found.",
-  "reads": 1,
+  "numbers": "Alexandrova is world No. 32 and seed 1; Falkowska is world No. 240. I found no current last-six results, goals or league table for either player, so those points are unverified.",
+  "reads": 2,
   "reason": "Alexandrova is the top seed and a past Limoges champion, with no injury or illness reported; her last listed match was in Tokyo in October.",
   "rule": 2,
   "sources": [
    {
-    "title": "Limoges 125 2026 draw",
+    "title": "2026 Open de Limoges",
+    "url": "https://en.wikipedia.org/wiki/2026_Open_de_Limoges"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Draws",
     "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026/draws"
    },
    {
-    "title": "Ekaterina Alexandrova results 2026",
-    "url": "https://www.rtbf.be/sport/direct/tennis/joueur/68440/ekaterina-alexandrova"
+    "title": "Open BLS de Limoges 2026 Overview",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
    },
    {
-    "title": "Defending champion Alexandrova zips to Limoges 125K title",
-    "url": "https://www.wtatennis.com/news/1543069/defending-champion-alexandrova-zips-to-limoges-125k-title"
+    "title": "Tennis Explorer: Limoges",
+    "url": "https://www.tennisexplorer.com/limoges/2026/wta-women/"
    }
   ],
   "verdict": "clear"
