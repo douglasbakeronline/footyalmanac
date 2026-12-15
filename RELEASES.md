@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-pinnwire-sample-order: Pinnacle's same-start sample names the closest-looking games first (tag pending)
+
+**What changed:** nothing a reader sees. The build log's "pinnwire misses:" line names, beside each leg Pinnacle lists under no name of its own, three events at the same start. They were the first three in feed order; now the closest-looking come first (shared name words, then the leg's own league, then the nearest start, `groupings._pw_like`).
+
+**Evidence:** the 15 Dec 11:05 UTC build set three ice hockey games beside Boston Celtics v Washington Wizards (88%, Card-reachable) and UConn Huskies v Delaware State Hornets, with 60 NCAA events at the same starts unseen, so no NBA kick-off or college spelling could be read. `claude/pinnwire-sample-order-2026-12-15.md`. Tests: three new in `tests/test_pinnwire_miss.py`; the full suite and `nametest.py` pass.
+
+**Files:** `groupings.py` (`_pw_like`, `PW_LIKE_STOP`, `_pw_same_time`), `tests/test_pinnwire_miss.py`, `claude/pinnwire-sample-order-2026-12-15.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** how Pinnacle matches or prices a leg; the league counts; `CARD_RULE` stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-15-context-doubt-off: a doubt from the context check is no longer Not for slips; the review's gate reads the last price (tag pending)
 
 **What changed for a reader:** a pick the context check calls a doubt keeps its "Doubt" chip and its read, but no longer drops to the foot of its day, loses the ⭐ or the "Not for slips" line, and can again be a leg of the Card, the Daily 2x, the List card, the Bets slip and Scale's groups; the email and the briefing stop listing it apart. An avoid is unchanged. The nightly Card review's gate now needs a variant ahead of live at the last pre-start price as well as the first before it says "Full gate passed".
