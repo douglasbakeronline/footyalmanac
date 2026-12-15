@@ -128,6 +128,32 @@ class Build(unittest.TestCase):
             f = Fetcher({"v1.american-football.api-sports.io": [nfl()], "v1.rugby.api-sports.io": [rugby]})
             self.assertEqual(self.run_once(here, f), (2, 2, 0))
 
+    def test_cached_list_before_full_time_fetched_again(self):
+        # 15 Dec 2026: five NBA games graded by ESPN were read "not finished"
+        # at 04:03 UTC from a list cached at 02:50, before full time, with 0
+        # calls; two such runs inside CACHE_TTL would have given them up.
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            self.run_once(here, Fetcher({"v1.basketball.api-sports.io": [bball(st="Q4")]}))
+            self.assertEqual(self.state(here)["missed"], {"1": 1})          # a fresh list: one try
+            f = Fetcher({"v1.basketball.api-sports.io": [bball()]})
+            self.assertEqual(self.run_once(here, f), (1, 1, 0))            # cached Q4: read again, agrees
+            self.assertEqual(len(f.urls), 1)
+            st = self.state(here)
+            self.assertEqual((st["missed"], st["agree"]), ({}, {"1": "2026-11-30"}))
+
+    def test_cached_list_before_full_time_not_a_try_without_calls(self):
+        with tempfile.TemporaryDirectory() as here:
+            graded(here, [row()])
+            self.run_once(here, Fetcher({"v1.basketball.api-sports.io": [bball(st="Q4")]}))
+            cache = os.path.join(here, ".afcache")
+            json.dump({"day": NOW.astimezone(SC.G.ZoneInfo("Europe/London")).date().isoformat(),
+                       "used": {"v1.basketball.api-sports.io": SC.G.AS_DAY}},
+                      open(os.path.join(cache, "apisports-ledger.json"), "w"))
+            for _ in range(3):                         # allowance spent: the cached list is all there is
+                self.run_once(here, Fetcher({"v1.basketball.api-sports.io": [bball()]}))
+            self.assertEqual(self.state(here)["missed"], {"1": 1})
+
     def test_unfinished_or_unmatched_tried_twice_then_left(self):
         with tempfile.TemporaryDirectory() as here:
             graded(here, [row()])

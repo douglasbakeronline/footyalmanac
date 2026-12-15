@@ -184,16 +184,16 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
     led = _load(led_path, {}) or {}
     if led.get("day") != uk_day:
         led = {"day": uk_day, "used": {}}
-    lists, calls, last, fresh = {}, 0, {}, set()
+    lists, calls, last, fresh, reread = {}, 0, {}, set(), set()
 
-    def games(host, d):
+    def games(host, d, force=False):
         nonlocal calls
-        if (host, d) in lists:
+        if (host, d) in lists and not force:
             return lists[(host, d)]
         cpath = os.path.join(cache_dir, f"apisports2-{host.split('.')[1]}-results-{d}.json")
         out = None
         try:
-            if time.time() - os.path.getmtime(cpath) < CACHE_TTL:
+            if not force and time.time() - os.path.getmtime(cpath) < CACHE_TTL:
                 out = json.load(open(cpath))
         except (OSError, ValueError):
             pass
@@ -216,11 +216,13 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
             except Exception as e:
                 log.append(f"sports check: {host.split('.')[1]} {d}: {type(e).__name__}")
                 out = None
+        if out is None and force:
+            return lists.get((host, d))    # no fresh list: keep the cached one for the date's other games
         lists[(host, d)] = out
         return out
 
     ok = bad = 0
-    named, unmatched, doubts, corrected = [], [], [], []
+    named, unmatched, doubts, corrected, stale = [], [], [], [], []
     for r in sorted(want, key=lambda r: r["when"]):
         rid = str(r["id"])
         host, gd = G.AS_HOST[r["sport"]], str(r["when"])[:10]
@@ -230,6 +232,17 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         if rid in dis and (host, gd) not in fresh:
             continue                       # a doubt is read again only from a list fetched this run
         m = match(r, gl)
+        if m and (m[1] not in FINISHED or None in m[4]) and (host, gd) not in fresh:
+            # 15 Dec 2026: a game ESPN has graded, listed unfinished in a list
+            # cached before its full time: read the list again once this run,
+            # and count no try when no fresh list can be had.
+            if (host, gd) not in reread:
+                reread.add((host, gd))
+                gl = games(host, gd, force=True) or gl
+                m = match(r, gl)
+            if (host, gd) not in fresh and (not m or m[1] not in FINISHED or None in m[4]):
+                stale.append(rid)
+                continue
         if not m or m[1] not in FINISHED or None in m[4]:
             missed[rid] = missed.get(rid, 0) + 1
             why = "not finished" if m else "no game"
@@ -257,7 +270,8 @@ def build(here=HERE, now=None, cache_dir=None, fetch=None, log=None):
         _write(led_path, led)
     _write(path, {"agree": agree, "missed": missed, "disagree": dis, "v": MATCH_V})
     log.append(f"sports check: {len(want)} graded game(s) looked for, {ok} agree, {bad} scored another way"
-               f" by API-Sports, {calls} call(s)")
+               f" by API-Sports, {calls} call(s)"
+               + (f", {len(stale)} unfinished in a list cached before full time (no try counted)" if stale else ""))
     if unmatched:
         # 6 Dec 2026: named, so a spelling can be mapped from the log (AS_SPELLINGS)
         log.append(f"  sports check unmatched: {len(unmatched)}: " + "; ".join(unmatched[:LOG_NAMES]))

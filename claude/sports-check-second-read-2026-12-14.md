@@ -33,3 +33,15 @@ No Card rule touched; `CARD_RULE` stays 14. Roll back with `CONFIRM_READS = 1`.
 **Watch.** If confirmed disagreements keep showing ESPN right, the
 cross-check is telling us about API-Sports, not the grades; worth a third
 source before any score is ever changed.
+
+## A list cached before full time (15 Dec 2026)
+
+The 04:03 UTC build read five graded NBA games as "not finished" with 0 calls:
+the 02:46 build had cached the 15 Dec list (`CACHE_TTL` two hours) before
+those games ended. Each such read counted a try, so two builds inside the
+cache window would have given up games ESPN had already graded. A graded
+game listed unfinished in a cached list now reads the list again once a run
+(`games(force=True)`, one call a product a date at most); with the allowance
+spent no try is counted ("N unfinished in a list cached before full time" in
+the log). Only one game had ever been given up (Vannes v Bayonne, rugby, a
+name), so nothing was lost before the fix.
