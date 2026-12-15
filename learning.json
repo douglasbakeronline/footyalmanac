@@ -144,7 +144,7 @@
    "market": {
     "all": {
      "gain": 0.0203,
-     "n": 4878,
+     "n": 4885,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,7 +153,7 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "priced": 5216,
+    "priced": 5223,
     "top": {
      "gain": 0.0085,
      "n": 676,
@@ -165,8 +165,8 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 10996,
-     "pWorse": 0.008,
+     "n": 11007,
+     "pWorse": 0.006,
      "pass": true
     },
     "applied": false,
@@ -175,7 +175,7 @@
     "on": false,
     "pass": true,
     "passWeekAgo": false,
-    "picks": 11390,
+    "picks": 11401,
     "top": {
      "gain": 0.0006,
      "n": 1639,
@@ -487,8 +487,8 @@
    "offset": {
     "all": {
      "gain": -0.001,
-     "n": 907,
-     "pWorse": 0.857,
+     "n": 908,
+     "pWorse": 0.855,
      "pass": false
     },
     "applied": false,
@@ -497,7 +497,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1022,
+    "picks": 1023,
     "top": {
      "gain": 0.0001,
      "n": 546,
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-15T15:28:34Z",
+ "generated": "2026-12-15T16:04:03Z",
  "rule": 1,
  "tags": [
   {
@@ -1613,32 +1613,32 @@
    "z": 0.38
   },
   {
-   "landed": 0.6667,
-   "n": 786,
-   "quoted": 0.6832,
+   "landed": 0.6658,
+   "n": 787,
+   "quoted": 0.6831,
    "recent": {
-    "landed": 0.6702,
-    "n": 94,
-    "quoted": 0.7048,
-    "z": -0.76
+    "landed": 0.6632,
+    "n": 95,
+    "quoted": 0.7033,
+    "z": -0.88
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -1.02
+   "z": -1.07
   },
   {
-   "landed": 0.5681,
-   "n": 382,
-   "quoted": 0.5985,
+   "landed": 0.5666,
+   "n": 383,
+   "quoted": 0.5984,
    "recent": {
-    "landed": 0.6579,
-    "n": 38,
-    "quoted": 0.6022,
-    "z": 0.7
+    "landed": 0.641,
+    "n": 39,
+    "quoted": 0.6012,
+    "z": 0.51
    },
    "state": "on quote",
    "tag": "tennis-wta: 55-65%",
-   "z": -1.21
+   "z": -1.27
   },
   {
    "landed": 0.6715,

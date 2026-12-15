@@ -126,33 +126,33 @@
   "verdict": "against"
  },
  "Dayton Flyers v UT Rio Grande Valley Vaqueros|Dayton Flyers": {
-  "at": "2026-12-15T11:08:06Z",
+  "at": "2026-12-15T16:03:24Z",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Malcolm Thomas has missed several straight games with an ankle injury, while UTRGV's Jace Posey leads them with 15.7 points per game and no UTRGV absences were reported.",
-  "numbers": "Dayton are 5-6 overall and 3-4 at home, averaging 77.7 points; their last home win was 87-43 over Loyola-Maryland. UTRGV are 6-4 overall and 3-3 on the road, averaging 75.0 points; I found no goals-against or reliable last-six data for either side.",
-  "reads": 1,
+  "news": "Malcolm Thomas is out with an ankle injury for Dayton, and Devon Pryor is listed as questionable for UTRGV.",
+  "numbers": "Dayton is 5-6 overall and 3-4 at home, averaging 77.7 points per game and allowing 73.6. UTRGV is 6-4 (2-0 Southland), averaging 75.0 points per game and allowing about 74.6; their last-six results weren't found.",
+  "reads": 2,
   "reason": "Dayton's 5-6 record trails the Vaqueros' 6-4, Dayton is on a two-game losing skid, and Malcolm Thomas is out with an ankle injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Men's Basketball Wraps Up Road Stretch Tuesday at Dayton - UTRGV Athletics",
-    "url": "https://goutrgv.com/news/2026/12/14/mens-basketball-mens-basketball-wraps-up-road-stretch-tuesday-at-dayton.aspx"
+    "title": "UTRGV Basketball Closes Road Stretch at Dayton on Tuesday - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/14/utrgv-basketball-closes-road-stretch-at-dayton-on-tuesday"
    },
    {
-    "title": "UT Rio Grande Valley vs Dayton Basketball Prediction",
-    "url": "https://bangthebook.com/ut-rio-grande-valley-vaqueros-vs-dayton-flyers-prediction-2026-12-15/"
+    "title": "Texas-Rio Grande Valley Vaqueros at Dayton Flyers AI Computer Pick & NCAA Basketball Prediction 12/15/26",
+    "url": "https://www.capperspicks.com/free-picks/ai/texas-rio-grande-valley-vaqueros-vs-dayton-flyers-pick-ncaa-basketball-prediction-preview-odds-12-15-2026/"
    },
    {
-    "title": "Dayton basketball: Flyers fall at Florida State despite making 15 3-pointers - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/dayton-basketball-flyers-fall-florida-020100267.html"
+    "title": "Dayton Flyers host the UT Rio Grande Valley Vaqueros in out-of-conference game - NewsBreak",
+    "url": "https://www.newsbreak.com/news/5068781111158-dayton-flyers-host-the-ut-rio-grande-valley-vaqueros-in-out-of-conference-game"
    },
    {
-    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 14, 2026",
-    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+    "title": "Dayton Flyers lose 81-77 to South Florida at UD Arena - WHIO TV 7 and WHIO Radio",
+    "url": "https://www.whio.com/news/local/second-half-rally-falls-short-dayton-loses-home-south-florida/XJRXQFNOMJF53MSRSL6Z2ECQRU/"
    }
   ],
   "verdict": "caution"
