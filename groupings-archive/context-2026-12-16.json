@@ -1,0 +1,35 @@
+{
+ "Richards Bay v Orlando Pirates|Orlando Pirates": {
+  "at": "2026-12-15T08:38:08Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Pirates are without captain Nkosinathi Sibisi (out for the rest of the year) and suspended Sbangani Zulu, so Mpho Chabatsane is set for a rare start, and Thapelo Mokobodi is a doubt.",
+  "numbers": "Pirates are second on 28 points from 10 league games with 23 scored and 2 conceded, and have won nine of their last 11. Richards Bay are 16th on 7 points from 11 with 13 scored and 24 conceded, one win in 18 but unbeaten in their last two (a 1-0 win over Marumo Gallants, then a 1-1 draw with TS Galaxy).",
+  "reads": 1,
+  "reason": "Pirates lack captain Nkosinathi Sibisi and suspended Sbangani Zulu, so both first-choice centre-backs are out, and they play a Champions League tie in Cameroon four days later.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Richards Bay vs Orlando Pirates Predictions - bets.co.za",
+    "url": "https://www.bets.co.za/soccer/south-african-premier-division/richards-bay-vs-orlando-pirates-predictions-20261214-0009/"
+   },
+   {
+    "title": "Suspension Blow For Pirates Defender - iDiski Times",
+    "url": "https://www.idiskitimes.co.za/betway-premiership/suspension-blow-for-pirates-defender/"
+   },
+   {
+    "title": "Sibisi Out For Months As Pirates Confirm Injury Update - SoccerLaduma",
+    "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/orlando-pirates-confirm-nkosinathi-sibisi-surgery-and-lengthy-spell-on-sidelines"
+   },
+   {
+    "title": "Orlando Pirates' CAF Champions League group explained - Afrik-Foot",
+    "url": "https://www.afrik-foot.com/en-za/orlando-pirates-caf-champions-league-group-c-explained"
+   }
+  ],
+  "verdict": "against"
+ }
+}
