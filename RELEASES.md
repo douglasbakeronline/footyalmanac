@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-mid-band-reread: Card 1.30-1.60 legs re-read, no change (tag pending)
+
+**What changed:** a note only. HQ's planner flagged Card legs at 1.30-1.60 (55 of 91, z -1.9 v the bookmakers' chance).
+
+**Evidence:** on the ledger the rule's 130 legs in the band landed 88 v the model's 92.3 (z -0.84, -2.2% flat); 1.60-1.90 is weaker (z -1.66). Under the nightly row's due line (150 legs, z -2). `m7short`, `m7cap160`, `m7floor130` already replayed and rejected.
+
+**Files:** claude/card-mid-band-reread-2026-12-15.md.
+
+**Not changed:** `CARD_ODDS`, `CARD_RULE` 14, any code.
+
+**Roll back:** delete the note.
+
 ## 2026-12-14-sports-check-second-read: a cross-check disagreement read twice before it counts (tag pending)
 
 **What changed.** The US sports and rugby cross-check (`sports_check.py`) now
