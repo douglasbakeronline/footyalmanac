@@ -271,7 +271,10 @@ def scale_section(sc, by):
         gg = S.grade_group({**g, "legs": list(g.get("legs") or [])}, by) if by else {"state": "pending"}
         st = gg["state"] if gg["state"] in ("won", "lost", "void") else "open"
         paid = gg.get("ret") if gg.get("ret") is not None else gg.get("estRet")
-        groups.append({**g, "st": st, "paid": paid, "est": gg.get("ret") is None and paid is not None,
+        # 15 Dec 2026: the emailed estimate kept as estPrice; "est" is the flag, and
+        # had overwritten the price, so every Scale slip in the record read 1.00
+        groups.append({**g, "st": st, "paid": paid, "estPrice": g.get("est") if not isinstance(g.get("est"), bool) else None,
+                       "est": gg.get("ret") is None and paid is not None,
                        "legs": list(g.get("legs") or []),
                        "legStates": [SCALE_ST.get((by.get(k) or {}).get("state"), "open") for k in g.get("legs") or []]})
     return {"picks": picks, "groups": groups}
@@ -406,7 +409,8 @@ def _slip(day, kind, g, est=False):
     legs = g.get("legs") or []
     lstates = g.get("legStates") or [l.get("st") for l in legs if isinstance(l, dict)]
     return {"day": day, "kind": kind, "name": g.get("name"), "seq": g.get("seq") or 1, "st": g.get("st") or "open",
-            "odds": g.get("hill") or g.get("odds") or g.get("price") or g.get("est"), "paid": round(paid, 2) if paid else None,
+            "odds": g.get("hill") or g.get("odds") or g.get("price") or g.get("estPrice")
+                    or (g.get("est") if not isinstance(g.get("est"), bool) else None), "paid": round(paid, 2) if paid else None,
             "stake": stake, "legs": len(legs), "lostLegs": sum(1 for x in lstates if x == "lost"), "est": bool(est),
             "withdrawn": bool(g.get("withdrawn")),
             "net": round(stake * (paid - 1), 2) if g.get("st") == "won" else (-stake if g.get("st") == "lost" else 0.0),

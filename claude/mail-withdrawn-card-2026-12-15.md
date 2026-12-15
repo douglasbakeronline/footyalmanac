@@ -31,6 +31,14 @@ A reader who placed it from the email lost two units the tab did not show.
   after this email, before its first start: not in the record, settled here
   as sent", and the slip list "withdrawn after the email".
 
+## Beside it: Scale slips at 1.00
+
+Every Scale group in Since the first email's slip log showed a price of
+1.00: `scale_section` set `est` to a flag (estimated or not) over the emailed
+estimated price, and `_slip` read the flag as the price. The estimate is now
+kept as `estPrice` and shown (12 Dec's double 1.71, 15 Dec's fivefold 10.46).
+Returns were never affected: `paid` came from `scale.grade_group`.
+
 ## The numbers
 
 Since the first email (26 Nov to 15 Dec, 20 sent): the Card line moves from

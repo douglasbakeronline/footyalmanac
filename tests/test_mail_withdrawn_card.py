@@ -76,5 +76,15 @@ class WithdrawnCard(unittest.TestCase):
         self.assertEqual(g["st"], "won")
 
 
+class ScaleSlipPrice(unittest.TestCase):
+
+    def test_an_estimated_scale_group_keeps_its_price_in_the_slip_log(self):
+        d = {"day": "2026-12-12", "source": "sent", "list": [], "daily": None, "cards": [], "edge": [],
+             "scale": B.scale_section({"picks": [], "groups": [{"kind": 2, "name": "Scale double", "chance": 0.44,
+                                                                 "price": None, "est": 1.71, "legs": []}]}, {})}
+        rec = B.mail_record([d])
+        self.assertEqual(rec["slips"][0]["odds"], 1.71)
+
+
 if __name__ == "__main__":
     unittest.main()
