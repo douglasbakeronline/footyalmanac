@@ -29,6 +29,36 @@
   ],
   "verdict": "clear"
  },
+ "Charlotte 49ers v Iona Gaels|Charlotte 49ers": {
+  "at": "2026-12-15T13:13:54Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing current confirmed; a Charlotte injury page lists no injuries, but it is undated and unverified for this game.",
+  "numbers": "Not found: no current-season position, points, goals for or against, or last-six results for either side. The only record figures located are older or from a different season.",
+  "reads": 1,
+  "reason": "No reliable current 2026-27 standings, form, or confirmed team news found for this fixture, so no call can be made.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Charlotte 49ers Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/charlotte-49ers/injuries"
+   },
+   {
+    "title": "Charlotte vs Iona scores & predictions",
+    "url": "https://www.sofascore.com/basketball/match/charlotte-49ers-iona-gaels/NBBszgK"
+   },
+   {
+    "title": "Iona Gaels News, Videos, Schedules, Roster, Stats - Yahoo Sports",
+    "url": "https://sports.yahoo.com/ncaab/teams/iona/"
+   },
+   {
+    "title": "Charlotte 49ers News - College Basketball",
+    "url": "https://www.foxsports.com/college-basketball/charlotte-49ers-team"
+   }
+  ],
+  "verdict": "unread"
+ },
  "Cleveland Cavaliers v San Antonio Spurs|San Antonio Spurs": {
   "at": "2026-12-15T02:49:56Z",
   "call": "avoid",
