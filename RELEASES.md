@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-15-sports-check-stale-list: a game graded at full time is never checked against a list cached before it (tag pending)
+
+**What changed:** nothing a reader sees. The results cross-check (`sports_check.py`, #472) checks each graded NBA, NFL, MLB, WNBA and rugby game against API-Sports' list of its date, cached for two hours. A game ESPN had graded could be matched against a list cached before its full time, read "not finished", and counted as a try; after two tries (`MAX_TRIES`) it is never looked for again. Now such a game reads its date's list again once a run, and when no fresh list can be had (allowance spent) no try is counted. The log says how many were left for the next run.
+
+**Evidence:** the 15 Dec 04:03 UTC build read five graded NBA games (Celtics v Wizards, Bulls v Heat, Mavericks v Bucks, Grizzlies v Warriors, Rockets v Knicks) as "not finished" with 0 calls, from the list cached by the 02:46 build; each sits at one try, so a second build inside the cache window would have dropped all five from the check, Card legs among them. Two tests (`tests/test_sports_check.py`): a cached Q4 list read again and agreeing on one call; the allowance spent, three runs, still one try.
+
+**Files:** `sports_check.py`, `tests/test_sports_check.py`, `claude/sports-check-second-read-2026-12-14.md`, `claude/fdx-next-round-missing-2026-12-14.md` (the fix's first in-window read), `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** no grade, no Card rule (`CARD_RULE` stays 14), `CACHE_TTL`, `MAX_TRIES`, `CONFIRM_READS`.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-14-calibration-rerun: calibration by band and sport, rerun (tag pending)
 
 **What changed:** nothing a reader sees. A dated note with the rerun of `calibration_bands.py`.

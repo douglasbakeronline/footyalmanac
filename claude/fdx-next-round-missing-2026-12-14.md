@@ -50,3 +50,11 @@ leagues in season (Switzerland, Poland and Romania play to about 20 Dec).
 The file carries only the next round, so these leagues fill mostly
 weekends, as the September release said. They reach the Daily List only
 through the usual bar (a tested rate of 80%+ on games never tuned on).
+
+## First in-window read (14-15 Dec 2026)
+
+The builds of 14 Dec 21:06 and 22:39 UTC read "22 ours" and put one Polish
+and one Romanian game, both on 14 Dec, in the window and the archive
+(`predictions/2026-12-14.json`). On 15 Dec 04:03 the file still held that
+played round, so "0 in window" is expected: the next round appears when
+football-data refreshes the file, usually before the weekend. No change.
