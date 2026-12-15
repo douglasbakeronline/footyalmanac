@@ -15,6 +15,18 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the commit.
 
+## 2026-12-14-serie-d-c-4th: Serie D Girone C fourth look, no change (tag pending)
+
+**What changed:** nothing on the page or the model. A dated note records that the Serie D Girone C shortfall (54 of 99, z -2.0) still cannot be tested.
+
+**Evidence:** no `af.*` file in `history/`, no af.428 results in `cache/` or `current/`, no `API_FOOTBALL_KEY` in the run; the scoreboard is off limits (Rule 1).
+
+**Files:** `claude/serie-d-girone-c-4th-look-2026-12-14.md`, `RELEASES.md`.
+
+**Not changed:** `home-advantage.json`, `HOME_MULT`, any draw handling.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-15-nba-legs-reread: Card NBA legs re-read, no change (tag pending)
 
 **What changed:** a note only. Planner flag: Card NBA legs 39 of 58 v 42 expected (z -1.0).
