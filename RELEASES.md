@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-edge-eighth: edge over the price re-tested, still none (tag pending)
+
+**What changed for a reader:** nothing on the page. A dated note records the eighth run of the model-v-bookmaker edge test.
+
+**Evidence:** legs 2, 4 and 6 points above the bookmakers' fair chance landed -0.8 / -1.2 / -1.9 on fit (n 6,393 / 3,902 / 2,429) and -1.0 / -1.6 / -1.4 on check (n 1,864 / 1,180 / 765); no cell with 250+ legs positive on both seasons; the control landed +2.4 / +1.3. `claude/odds-edge-retest-2026-12-16.md`.
+
+**Files:** `claude/odds-edge-retest-2026-12-16.md`, `claude/odds-groupings.md`, `RELEASES.md`.
+
+**Not changed:** every rule and constant; no value-leg rule.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-stale-postponed: the stale-fixtures warning names API-Football's postponements (tag pending)
 
 **What changed for a reader:** nothing on the page. The build log's "unplayed fixture(s) dated before ... are not on the board" warning now marks a row API-Football lists postponed, cancelled, abandoned or suspended ("(PST at API-Football)") and counts them in its headline, so a session reads the unmarked rows as the possible missing results.
