@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-fidelity-short: the review's Fidelity block names the last week only (tag pending)
+
+**What changed for a reader:** the nightly Card review keeps fitting GitHub's limit. Its "Why the replay did not rebuild" block named every differing group since 19 Nov (42 lines, 10,559 characters on #807) and grew about 500 characters a day; #807 stood 168 characters under `BODY_MAX`. Groups of the last seven settled days are named; earlier ones are counted in the tally and one closing line.
+
+**Evidence:** #807: 33 of the 42 lines fall before 9 Dec, 8,197 characters, so the body falls to about 55,800. `claude/review-fidelity-short-2026-12-16.md`. Tests: `tests/test_review_fidelity_why.py` `TestOlderDaysCounted`.
+
+**Files:** `tools/card_review_post.py` (`FIDELITY_FULL_DAYS`, `fidelity_why(full_days=)`), `tests/test_review_fidelity_why.py`, `claude/review-fidelity-short-2026-12-16.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the tally's counts, the Fidelity line, every Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-withdrawn-short: the review names older withdrawn Card groups in short (tag pending)
 
 **What changed for a reader:** the nightly Card review fits whole again. Its "Withdrawn after publication" line, 4,768 characters on 16 Dec, names groups from the last three days in full and earlier ones by their picks' results alone, so Football markets and Briefing pushes, cut from #807 to fit GitHub's limit, come back.

@@ -5,7 +5,7 @@ engineer. Run by card-review.yml; needs GH_TOKEN and REPO. Standard library
 only (gh CLI for the API)."""
 import json, os, subprocess, sys
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 REPO = os.environ.get("REPO", "douglasbakeronline/footyalmanac")
 today = datetime.now(timezone.utc).date().isoformat()
@@ -1392,7 +1392,15 @@ def _page_read(day, picks, archive="groupings-archive"):
     return f"{head}: never all clear together (clear in: {each}); last read {last}"
 
 
-def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archive"):
+# 16 Dec 2026 (night): the block below named every differing group from the
+# live rule's first day, about 500 characters more each day; the 16 Dec review
+# stood 168 characters under BODY_MAX. Groups of the last FIDELITY_FULL_DAYS
+# settled days are named; earlier ones are counted in the tally and in one
+# closing line (claude/review-fidelity-short-2026-12-16.md).
+FIDELITY_FULL_DAYS = 7
+
+
+def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archive", full_days=None):
     """24 Nov 2026 (evening): why each group differs between the page and the
     replay's live row on the live rule's settled days, read on the replay's
     own leg faults (card_replay `legFaults`) at first and at last pre-start
@@ -1415,9 +1423,18 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
     if "legFaults" in cl and all("picks" in g for g in cl.get("groupList") or []): prices.append(("last pre-start", cl))
     rp = {d: [sorted(g["picks"]) for g in live.get("groupList") or [] if g.get("date") == d] for d in alld}
     tally, page_lines, rep_lines = Counter(), [], []
+    full_days = FIDELITY_FULL_DAYS if full_days is None else full_days
+    cut = (date.fromisoformat(alld[-1]) - timedelta(days=full_days - 1)).isoformat() if alld else ""
+    older = {"page": 0, "replay": 0, "days": []}
     for d in alld:
+        named = d >= cut
         for picks in pub.get(d, []):
             if picks in rp[d]: continue
+            if not named:
+                held = _pool_held(d, archive) if any(p not in ((live.get("legFaults") or {}).get(d) or {}) for p in picks) else {}
+                tally[_why_group(picks, (live.get("legFaults") or {}).get(d) or {}, held)[0]] += 1
+                older["page"] += 1; older["days"].append(d)
+                continue
             reads = []
             held = _pool_held(d, archive) if any(p not in ((live.get("legFaults") or {}).get(d) or {}) for p in picks) else {}
             for label, r in prices:
@@ -1429,6 +1446,9 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
                               + ": " + "; ".join(reads))
         for picks in rp[d]:
             if picks in pub.get(d, []): continue
+            if not named:
+                older["replay"] += 1; older["days"].append(d)
+                continue
             reads = []
             for label, r in prices[1:]:
                 faults = (r.get("legFaults") or {}).get(d) or {}
@@ -1437,9 +1457,9 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
             pr = _page_read(d, picks, archive)
             if pr: reads.append(pr)
             rep_lines.append(f"{d[5:]} {', '.join(picks)}" + (": " + "; ".join(reads) if reads else ""))
-    if not page_lines and not rep_lines: return []
+    if not page_lines and not rep_lines and not older["days"]: return []
     out = []
-    if page_lines:
+    if tally:
         n = sum(tally.values())
         out.append(f"Why the replay did not rebuild {n} of the page's group(s), read at first prices: "
                    f"{tally['price']} a pick refused at that price, {tally['choice']} every pick clear (the replay grouped the same legs "
@@ -1447,8 +1467,12 @@ def fidelity_why(rec, rep, rep_close=None, today_=None, archive="groupings-archi
                    + (f"{tally['held']} a pick in the pool the replay could not settle or price, " if tally["held"] else "")
                    + (f"{tally['moved']} a pick whose game moved to another day (the replay reads it there), " if tally["moved"] else "")
                    + f"{tally['missing']} a pick not in the pool.")
-        out += [f"- page: {x}" for x in page_lines]
+    out += [f"- page: {x}" for x in page_lines]
     out += [f"- replay at first prices, not on the page: {x}" for x in rep_lines]
+    if older["days"]:
+        out.append(f"- earlier, {min(older['days'])[5:]} to {max(older['days'])[5:]}: {older['page']} page group(s) and "
+                   f"{older['replay']} replay-only group(s) differ, counted above, not named "
+                   f"(the last {full_days} days are named in full)")
     return out
 
 
