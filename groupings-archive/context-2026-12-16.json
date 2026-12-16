@@ -30,53 +30,73 @@
   "verdict": "clear"
  },
  "Beerschot VA v Club Brugge II|Beerschot VA": {
-  "at": "2026-12-16T05:04:23Z",
-  "call": null,
+  "at": "2026-12-16T12:44:47Z",
+  "by": "desk",
+  "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing reliable found: no injury, suspension or line-up reports for either side, and no confirmed team news.",
-  "numbers": "Club Brugge II sit 12th on 13 points from 12 games (3 wins, 4 draws, 5 losses, 18 for, 25 against) on a Flashscore snapshot, with a recent run listed as LWDLL. I found no reliable current table, goals or last six for Beerschot VA.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Beerschot 1st, played 13, 36 points, goals 36-12, home six wins from six; won 2-1 at Seraing on 12 December. Club NXT 12th of 15, played 12, 13 points, goals 18-25, one win in their last five.",
   "reads": 1,
-  "reason": "I could not find current team news or this season's full table for Beerschot, so the pick cannot be checked properly and should stay off any accumulator.",
+  "reason": "Beerschot lead the table with twelve wins from thirteen and six from six at home; Club NXT sit twelfth of fifteen and lost at Lokeren.",
   "rule": 2,
   "sources": [
    {
-    "title": "Beerschot VA vs Club Brugge II: where to watch, live stream and TV channel",
-    "url": "https://www.footaz.net/match/beerschot-va-vs-club-brugge-ii/"
+    "title": "Stand 2e klasse 2026/2027",
+    "url": "https://www.voetbalkrant.com/belgie/2e-klasse/stand"
    },
    {
-    "title": "Challenger Pro League 2026/2027 standings - Flashscore",
-    "url": "https://www.flashscore.co.za/soccer/belgium/challenger-pro-league/standings/SMoGqfCb/standings/overall/"
+    "title": "Challenger Pro League: le Beerschot enregistre un nouveau succes a Seraing",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/challenger-pro-league-le-beerschot-enregistre-un-nouveau-succes-a-seraing-hasselt-domine-les-rsca-futures-N4XZNA4SORA6FC4MPXV54OS6DY/"
+   },
+   {
+    "title": "Beerschot v Club Brugge NXT",
+    "url": "https://www.fotmob.com/matches/beerschot-vs-club-brugge-nxt/jp0a1enl"
    }
   ],
+  "verdict": "clear"
+ },
+ "Boise State Broncos v Utah Valley Wolverines|Boise State Broncos": {
+  "at": "2026-12-16T13:00:06Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current record, results or team news could be found for this game.",
+  "rule": 2,
+  "sources": [],
   "verdict": "unread"
  },
  "Boston Celtics v Washington Wizards|Boston Celtics": {
-  "at": "2026-12-16T00:56:17Z",
+  "at": "2026-12-16T12:48:24Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Tatum and Robinson are back from rest and Pritchard is probable, with only Derrick White doubtful for rest; Wizards are without Champagnie, Vukcevic and Watkins, and Sarr is questionable.",
-  "numbers": "Celtics 18-8, top of the East, 7-2 at home, on a nine-game winning streak (the Cup final included). Wizards 9-17, 13th in the East, 5-9 away, lost six of their last 10 with a 27th-ranked net rating of -6.3. Points for and against were not found for either side.",
+  "model": "desk",
+  "news": "Tatum, Pritchard and Mitchell Robinson sat out Monday for rest or personal reasons and are listed day-to-day; Washington are without Vukcevic, Champagnie and Watkins.",
+  "numbers": "Celtics 18-8 on the last table found, 1st in the East, winners of their last five listed games including 134-103 over Washington. Wizards 9-17, 13th in the East, two wins in their last five.",
   "reads": 1,
-  "reason": "Tatum and Robinson are cleared to return, only Derrick White is doubtful for rest, and Boston has won nine straight, including 134-103 on Monday, against a 9-17 Wizards side.",
+  "reason": "Boston lead the East, beat Washington 134-103 on Monday while resting Tatum, and have had a day off; the Wizards are 9-17.",
   "rule": 2,
   "sources": [
    {
-    "title": "Wizards vs. Celtics Injury Report - Athlon Sports",
-    "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
+    "title": "Washington Wizards at Boston Celtics, game page",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
    },
    {
-    "title": "Boston Celtics provide encouraging injury update after NBA Cup win - Basketnews",
-    "url": "https://basketnews.com/news-261325-boston-celtics-provide-encouraging-injury-update-after-nba-cup-win.html"
+    "title": "Wizards vs Celtics scoreboard and schedules",
+    "url": "https://www.si.com/nba/scoreboard/wizards-vs-celtics-12-14-2026-1833"
    },
    {
-    "title": "Wizards at Celtics preview - Bullets Forever",
-    "url": "https://www.bulletsforever.com/washington-wizards-preview/74817/wizards-at-celtics-preview-washington-gets-second-chance-in-boston"
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
    },
    {
-    "title": "Derrick White status update ahead of Washington - TalkBasket",
-    "url": "https://www.talkbasket.net/234306-derrick-white-status-update-ahead-of-washington"
+    "title": "Wizards v Celtics prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5647/washington-wizards-v-boston-celtics"
    }
   ],
   "verdict": "clear"
@@ -113,32 +133,67 @@
   ],
   "verdict": "caution"
  },
- "Castell\u00f3n v Albacete|Castell\u00f3n": {
-  "at": "2026-12-16T11:10:12Z",
+ "Butler Bulldogs v South Carolina Upstate Spartans|Butler Bulldogs": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Brignani is out long-term, Orozco and Nieto are reported injured, Rodrigo Rego is doubtful, Fran Castillo is back in training, and Castell\u00f3n may rotate.",
-  "numbers": "Castell\u00f3n are first in Segunda with 43 points from 18 games, have 7 goals for and none against in the Copa, and have won their last four across league and cup. Albacete are 17th, have 5 goals for and 1 against in the Copa, and I found no reliable last-six record for either side.",
-  "reads": 2,
-  "reason": "Leaders Castell\u00f3n host 17th-placed Albacete, unbeaten in 11 and winning most games, with only long-term absentee Brignani out.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Butler 6-5, home 6-1. South Carolina Upstate 5-8, away 1-6.",
+  "reads": 1,
+  "reason": "Butler are only 6-5 but 6-1 at home; South Carolina Upstate are 5-8 with one win in seven away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Castell\u00f3n y Albacete aspiran a los octavos de final para medirse a un Primera - Infobae",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/15/castellon-y-albacete-aspiran-a-los-octavos-de-final-para-medirse-a-un-primera/"
+    "title": "South Carolina Upstate at Butler Bulldogs, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478744-south-carolina-upstate-spartans-at-butler-bulldogs-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Castell\u00f3n v Albacete|Castell\u00f3n": {
+  "at": "2026-12-16T12:51:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; line-ups were not published when read",
+  "numbers": "League table not found. Castell\u00f3n: five wins and a draw in their last six, three straight 2-0 home wins. Albacete: three wins, two draws and a defeat in their last six, drew 3-3 at Almer\u00eda on 11 December.",
+  "reads": 1,
+  "reason": "Castell\u00f3n have won five of their last six, including 4-1 at C\u00f3rdoba on Sunday, and beat Albacete 2-0 at home in September.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Castellon vs Albacete, Copa del Rey",
+    "url": "https://www.sportsmole.co.uk/football/copa-del-rey/castellon-vs-albecete_game_271395.html"
    },
    {
-    "title": "Castell\u00f3n y Albacete se juegan en Castalia el pase a octavos de la Copa del Rey - VAVEL Espa\u00f1a",
-    "url": "https://www.vavel.com/es/futbol/2026/12/16/1284009-castellon-y-albacete-se-juegan-el-pase-en-castalia.html"
+    "title": "Castell\u00f3n vs Albacete (Copa del Rey)",
+    "url": "https://ontourfootball.com/fixtures/castell-n-vs-albacete-2026-12-16"
    },
    {
-    "title": "Castell\u00f3n vs Albacete Prediction, Betting Tips, Lineups & Odds",
-    "url": "https://www.sportsgambler.com/betting-tips/football/castellon-vs-albacete-prediction-lineups-odds-2026-12-16/"
-   },
+    "title": "Castell\u00f3n vs Albacete",
+    "url": "https://gidstats.com/football/copa-del-rey/2026-12-16-1654366-castellon-vs-albacete/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Chattanooga Mocs v South Carolina State Bulldogs|Chattanooga Mocs": {
+  "at": "2026-12-16T12:44:47Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Chattanooga 7-4, home 5-2, away 2-2. South Carolina State 4-7, home 2-2, away 2-5.",
+  "reads": 1,
+  "reason": "Chattanooga are 7-4 and 5-2 at home; South Carolina State are 4-7 and have lost five of seven away.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "Pablo Hern\u00e1ndez recibe al Albacete de Etxeberria en Castalia",
-    "url": "https://www.elgoldigital.com/futbol/copa-del-rey/castellon-albacete-copa-del-rey-castalia-pablo-hernandez-etxeberria"
+    "title": "South Carolina State at Chattanooga, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478746-south-carolina-state-bulldogs-at-tennessee-chattanooga-mocs-2026-12-16/"
    }
   ],
   "verdict": "clear"
@@ -173,37 +228,89 @@
   ],
   "verdict": "clear"
  },
- "Houston Rockets v Milwaukee Bucks|Houston Rockets": {
-  "at": "2026-12-16T00:56:17Z",
-  "call": "doubt",
-  "flags": [
-   "absence"
-  ],
-  "model": "claude-sonnet-5-5",
-  "news": "VanVleet is out with knee management and Sengun is listed out or questionable with illness; Bucks are without Myles Turner, with Kyle Kuzma and Jaime Jaquez Jr. also out.",
-  "numbers": "Houston are 19-7, 4th in the West and 13-2 at home, with 7-3 over the last 10 and a last six of L, L, W, W, W, W. Milwaukee are 5-22, 15th in the East, 1-12 away, on a four-game losing streak and allowing 118.8 points a game.",
+ "Florida State Seminoles v Jacksonville Dolphins|Florida State Seminoles": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Florida State 8-3, home 6-1. Jacksonville 4-8, away 0-5.",
   "reads": 1,
-  "reason": "Fred VanVleet is out and MVP candidate Alperen Sengun is ill and doubtful; Houston lost to the Knicks without both, though the Bucks are 5-22.",
+  "reason": "Florida State are 8-3 and 6-1 at home; Jacksonville are 4-8 and have lost all five away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Milwaukee faces Houston, aims to break 4-game skid - ABC News",
-    "url": "https://abcnews.com/Sports/wireStory/milwaukee-faces-houston-aims-break-4-game-skid-138932906"
-   },
-   {
-    "title": "Rockets' Alperen Sengun: Iffy for Wednesday's tilt vs. Bucks - CBS Sports",
-    "url": "https://www.cbssports.com/fantasy/basketball/news/rockets-alperen-sengun-iffy-for-wednesdays-tilt-vs-bucks/"
-   },
-   {
-    "title": "Knicks 113-107 Rockets (Dec 14, 2026) Game Recap - ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910111"
-   },
-   {
-    "title": "Milwaukee Bucks Look to Snap Four-Game Losing Streak vs. Houston Rockets - ByteWire News",
-    "url": "https://bytewire.news/milwaukee-bucks-look-to-snap-four-game-losing-streak-vs-houston-rockets/"
+    "title": "Jacksonville at Florida State Seminoles, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478738-jacksonville-dolphins-at-florida-state-seminoles-2026-12-16/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
+ },
+ "Georgetown Hoyas v Sacred Heart Pioneers|Georgetown Hoyas": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Georgetown 8-3, home 7-1. Sacred Heart 4-7, away 2-3.",
+  "reads": 1,
+  "reason": "Georgetown are 8-3 and 7-1 at home; Sacred Heart are 4-7.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sacred Heart at Georgetown Hoyas, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478739-sacred-heart-pioneers-at-georgetown-hoyas-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Georgia Bulldogs v West Georgia Wolves|Georgia Bulldogs": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Georgia 8-3, home 6-0. West Georgia 4-7, away 0-6.",
+  "reads": 1,
+  "reason": "Georgia are 8-3 and have won all six at home; West Georgia are 4-7 and have lost all six away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "West Georgia at Georgia Bulldogs, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478742-west-georgia-wolves-at-georgia-bulldogs-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Houston Rockets v Milwaukee Bucks|Houston Rockets": {
+  "at": "2026-12-16T12:44:47Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Alperen Sengun is listed day-to-day for Houston; Milwaukee list Jaime Jaquez out and Myles Turner out or day-to-day.",
+  "numbers": "Rockets 19-7, 4th in the West, 7-3 in their last ten but beaten in the last two. Bucks 5-22, 15th in the East, 4-6 in their last ten, four straight defeats.",
+  "reads": 1,
+  "reason": "Houston are 19-7 and fourth in the West with two days' rest; Milwaukee are 5-22 and have lost four in a row.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Milwaukee Bucks at Houston Rockets, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330398-milwaukee-bucks-at-houston-rockets-2026-12-16/"
+   },
+   {
+    "title": "Bucks v Rockets prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5658/milwaukee-bucks-v-houston-rockets"
+   },
+   {
+    "title": "New York at Houston: Injury Report",
+    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+   }
+  ],
+  "verdict": "clear"
  },
  "Julia Avdeeva v Shuai Zhang|Shuai Zhang": {
   "at": "2026-12-16T03:05:54Z",
@@ -235,38 +342,318 @@
   ],
   "verdict": "clear"
  },
- "New Orleans Pelicans v New York Knicks|New York Knicks": {
-  "at": "2026-12-16T00:56:17Z",
-  "call": "avoid",
-  "flags": [
-   "form",
-   "travel"
-  ],
-  "model": "claude-sonnet-5-5",
-  "news": "Knicks are without Miles McBride and Jordan Clarkson, Mohamed Diawara is day-to-day and Jalen Brunson's wrist is a concern; Pelicans are without Bennedict Mathurin and Karlo Matkovic.",
-  "numbers": "Knicks are 14-12, 7th in the East, scoring 2,843 and conceding 2,763 points, 7-6 away, 4-6 in their last 10 and 2-3 in their last five. Pelicans are 8-19, 12th in the West, scoring 114.4 and conceding 120.8 per game, 2-8 in their last 10 and on a 4-game home losing streak.",
+ "Liv Boulard v Lisa Pigato|Lisa Pigato": {
+  "at": "2026-12-16T12:44:47Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Pigato seeded 6, ranked 115, won round one 4-6 6-3 6-4. Boulard unseeded qualifier, ranking not found, led 6-1 when her round-one match ended by retirement.",
   "reads": 1,
-  "reason": "Knicks have won only two of their last six and play on one day's rest after Monday's game in Houston. Brunson's wrist is also a worry, and McBride and Clarkson are out.",
+  "reason": "Pigato is the sixth seed, ranked 115, and won her opener in three sets; Boulard is a qualifier who advanced when her opponent retired.",
   "rule": 2,
   "sources": [
    {
-    "title": "Knicks vs. Pelicans Injury Report: 5 Players Ruled Out - Athlon",
-    "url": "https://athlonsports.com/nba/new-orleans-pelicans/new-york-knicks-vs-new-orleans-pelicans-injury-report-december-16-2026"
+    "title": "Limoges 125 2026 main draw",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
    },
    {
-    "title": "Knicks vs. Pelicans (Dec 16, 2026) Pregame - ESPN",
-    "url": "https://www.espn.com/nba/preview/_/gameId/401910126"
-   },
-   {
-    "title": "Knicks Standings 2026-27: New York Knicks Record & Atlantic",
-    "url": "https://standingstoday.com/nba/teams/new-york-knicks/"
-   },
-   {
-    "title": "New Orleans Pelicans Conference Standings - NBA",
-    "url": "https://www.foxsports.com/nba/new-orleans-pelicans-team-standings"
+    "title": "Limoges 125 2026 order of play",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/OP.pdf"
    }
   ],
-  "verdict": "against"
+  "verdict": "clear"
+ },
+ "Louisiana Ragin' Cajuns v UL Monroe Warhawks|Louisiana Ragin' Cajuns": {
+  "at": "2026-12-16T13:00:06Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current record, results or team news could be found for this game.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Louisville Cardinals v Long Island University Sharks|Louisville Cardinals": {
+  "at": "2026-12-16T12:46:00Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Louisville 7-4, home 3-1, lost 68-66 to Kentucky on 12 December. Long Island 2-10, away 0-7.",
+  "reads": 1,
+  "reason": "Louisville are 7-4 and lost to Kentucky by two on Saturday; Long Island are 2-10 and have lost all seven away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Long Island at Louisville, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478725-long-island-sharks-at-louisville-cardinals-2026-12-16/"
+   },
+   {
+    "title": "Louisville v Kentucky, 12 Dec 2026",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261212_LVILLE@UK/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Hurricanes v Alcorn State Braves|Miami Hurricanes": {
+  "at": "2026-12-16T12:44:47Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Miami 9-3, home 7-0, beat Alabama 101-68 on 2 December. Alcorn State 0-11, away 0-9.",
+  "reads": 1,
+  "reason": "Miami are 9-3 and unbeaten in seven at home, with a 33-point win over Alabama this month; Alcorn State have lost all eleven.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Alcorn State at Miami, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478716-alcorn-state-braves-at-miami-hurricanes-2026-12-16/"
+   },
+   {
+    "title": "Alabama at Miami, 2 Dec 2026",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261202_BAMA@MIAMI/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Minnesota Golden Gophers v Texas Southern Tigers|Minnesota Golden Gophers": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Minnesota 7-4, home 4-1. Texas Southern 1-9, away 0-7.",
+  "reads": 1,
+  "reason": "Minnesota are 7-4 and 4-1 at home; Texas Southern are 1-9 and have lost all seven away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Texas Southern at Minnesota Golden Gophers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478728-texas-southern-tigers-at-minnesota-golden-gophers-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "New Orleans Pelicans v New York Knicks|New York Knicks": {
+  "at": "2026-12-16T12:51:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Knicks list Jordan Clarkson out and Miles McBride day-to-day; Pelicans list Mathurin and Matkovic out.",
+  "numbers": "Knicks 14-12, 7th in the East, won their last game. Pelicans 8-19, 12th in the West, lost their last game.",
+  "reads": 1,
+  "reason": "New York are 14-12 and seventh in the East after a day off; New Orleans are 8-19 and missing Bennedict Mathurin.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Knicks v Pelicans prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5656/new-york-knicks-v-new-orleans-pelicans"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "New York at Houston: Injury Report",
+    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "North Texas Mean Green v Winthrop Eagles|North Texas Mean Green": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "North Texas 7-4, home 5-1. Winthrop 3-10, away 1-6.",
+  "reads": 1,
+  "reason": "North Texas are 7-4 and 5-1 at home; Winthrop are 3-10 with one win in seven away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Winthrop at North Texas Mean Green, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522581-winthrop-eagles-at-north-texas-mean-green-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Northwestern Wildcats v Mercyhurst Lakers|Northwestern Wildcats": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Northwestern 5-6, home 4-3. Mercyhurst 7-7, away 2-7.",
+  "reads": 1,
+  "reason": "Northwestern have a losing record at 5-6 and are only 4-3 at home; Mercyhurst are 7-7, though 2-7 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mercyhurst at Northwestern Wildcats, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478723-mercyhurst-lakers-at-northwestern-wildcats-2026-12-16/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Oklahoma City Thunder v Sacramento Kings|Oklahoma City Thunder": {
+  "at": "2026-12-16T12:48:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Jalen Williams, Holmgren and Wallace are long-term absentees and Hartenstein is day-to-day; Gilgeous-Alexander is fit and scored 32 on Sunday.",
+  "numbers": "Thunder 13-12, 10th in the West, three wins in their last five, beat Toronto 116-110 on 13 December. Kings 3-21, 15th in the West.",
+  "reads": 1,
+  "reason": "Oklahoma City are only 13-12 and tenth in the West, with Jalen Williams, Chet Holmgren and Cason Wallace out; Sacramento are bottom at 3-21.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oklahoma City Thunder team page",
+    "url": "https://www.squawka.com/ca/nba/teams/oklahoma-city-thunder/"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "Kings v Thunder prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5657/sacramento-kings-v-oklahoma-city-thunder"
+   },
+   {
+    "title": "OKC Thunder v Phoenix Suns preview, December 10 2026",
+    "url": "https://www.news9.com/oklahoma-city-thunder/okc-thunder-phoenix-suns-preview-december-10-2026-how-to-watch"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Oklahoma State Cowboys v Oral Roberts Golden Eagles|Oklahoma State Cowboys": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Oklahoma State 8-3, home 7-0. Oral Roberts 6-4, away 1-3.",
+  "reads": 1,
+  "reason": "Oklahoma State are 8-3 and have won all seven at home; Oral Roberts are 6-4 but 1-3 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oral Roberts at Oklahoma State, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478724-oral-roberts-golden-eagles-at-oklahoma-state-cowboys-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Oregon Ducks v Southern Jaguars|Oregon Ducks": {
+  "at": "2026-12-16T12:46:00Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Oregon 6-5, home 5-1. Southern 2-8, away 0-8.",
+  "reads": 1,
+  "reason": "Oregon are only 6-5 but 5-1 at home; Southern are 2-8 and have lost all eight away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern at Oregon, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522580-southern-jaguars-at-oregon-ducks-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Orlando Magic v Cleveland Cavaliers|Orlando Magic": {
+  "at": "2026-12-16T12:51:20Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "desk",
+  "news": "Banchero, Wagner and Isaac are out for Orlando with no return before 23 December; Cleveland list only Tomlin out.",
+  "numbers": "Magic 13-11, 6th in the East, home 2-7, four wins in their last five including 118-105 at Cleveland on 6 December. Cavaliers 10-16, 11th in the East, four straight defeats, lost 117-113 to San Antonio on 15 December.",
+  "reads": 1,
+  "reason": "Orlando are without Paolo Banchero, Franz Wagner and Jonathan Isaac and are 2-7 at home; Cleveland have lost four straight and played last night.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cleveland Cavaliers at Orlando Magic, game page",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "Cavaliers v Magic prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5651/cleveland-cavaliers-v-orlando-magic"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Queens University Royals v UNC Asheville Bulldogs|Queens University Royals": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Queens 6-7, home 2-0. UNC Asheville 5-7, away 2-5.",
+  "reads": 1,
+  "reason": "Queens have a losing record at 6-7, barely better than UNC Asheville at 5-7, and no bookmaker line was posted.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UNC Asheville at Queens, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478745-unc-asheville-bulldogs-at-queens-royals-2026-12-16/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Rice Owls v College of Biblical Studies Ambassadors|Rice Owls": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; the latest schedule page found was from 4 December",
+  "numbers": "Rice 6-3 on 4 December, fifth in the American, last six: five wins then a 118-115 defeat at Arkansas State. College of Biblical Studies 0-5 on the same page.",
+  "reads": 1,
+  "reason": "Rice were 6-3 at the start of December with five wins in six; College of Biblical Studies had lost all five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Rice Owls basketball schedule",
+    "url": "https://www.foxsports.com/college-basketball/rice-owls-team-schedule"
+   },
+   {
+    "title": "Rice Owls schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/242/rice-owls"
+   }
+  ],
+  "verdict": "clear"
  },
  "Richards Bay v Orlando Pirates|Orlando Pirates": {
   "at": "2026-12-15T08:38:08Z",
@@ -301,92 +688,324 @@
   ],
   "verdict": "against"
  },
- "S\u0259bail v Baku Sportinq|S\u0259bail": {
-  "at": "2026-12-16T07:09:25Z",
+ "Rutgers Scarlet Knights v Saint Peter's Peacocks|Rutgers Scarlet Knights": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was found for either side.",
-  "numbers": "Sabail are fourth with 19 points from ten rounds, and in their last five they scored 15 and conceded 9. Baku Sportinq are 10th on 1 point and have lost 9 of their last 10 matches; I found no reliable season goal totals for them.",
-  "reads": 2,
-  "reason": "Sabail sit fourth and Baku Sportinq are bottom on one point, with no reported injuries, suspensions or manager change found for either side.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Rutgers 6-4, home 5-1. Saint Peter's 2-7, away 1-5.",
+  "reads": 1,
+  "reason": "Rutgers are 6-4 and 5-1 at home; Saint Peter's are 2-7 with one win in six away.",
   "rule": 2,
   "sources": [
    {
-    "title": "\u0421\u0430\u0431\u0430\u0438\u043b \u2014 \u0411\u0430\u043a\u0443 \u0421\u043f\u043e\u0440\u0442\u0438\u043d\u0433: \u043f\u0440\u043e\u0433\u043d\u043e\u0437 \u043d\u0430 \u043c\u0430\u0442\u0447 16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026",
-    "url": "https://tribuna.1xbet.kz/prognozy/16-12-2026-sabail-vs-baku-sporting"
-   },
-   {
-    "title": "Baku Sporting vs Zaqatala FK Prediction, Stats, H2H - 08 Dec 2026",
-    "url": "https://www.forebet.com/en/football/matches/baku-sporting-zaqatala-fk-2529813"
+    "title": "Saint Peter's at Rutgers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522579-saint-peter-s-peacocks-at-rutgers-scarlet-knights-2026-12-16/"
    }
   ],
   "verdict": "clear"
  },
- "Temple Owls v Dartmouth Big Green|Temple Owls": {
-  "at": "2026-12-16T09:34:11Z",
-  "call": "doubt",
-  "flags": [
-   "other"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Marsh's wrist flare-up in the 72-68 win over St. Bonaventure is the main concern; Temple's injury report listed no injuries, and Dartmouth's head coach is Brett MacConnell in his first season.",
-  "numbers": "Dartmouth are 5-5 and first in the Ivy League, averaging 83.0 points and allowing 71.0. I found no current Temple table position, season scoring or conceding totals, or full six-game record.",
+ "Saint Joseph's Hawks v Maryland Eastern Shore Hawks|Saint Joseph's Hawks": {
+  "at": "2026-12-16T12:46:00Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Saint Joseph's 8-2, home 6-0. Maryland Eastern Shore 2-12, away 0-9.",
   "reads": 1,
-  "reason": "Temple guard Jordan Marsh reaggravated his left wrist and played only four second-half minutes; Temple also lost 87-55 at St. John's three days earlier.",
+  "reason": "Saint Joseph's are 8-2 and unbeaten in six at home; Maryland Eastern Shore are 2-12 and have lost all nine away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Owls come back 15 points against Bonnies, win back-to-back",
-    "url": "https://temple-news.com/owls-come-back-15-points-against-bonnies-win-back-to-back/"
+    "title": "Maryland Eastern Shore at Saint Joseph's, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478722-maryland-eastern-shore-hawks-at-saint-joseph-s-hawks-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "St. Bonaventure Bonnies v UAlbany Great Danes|St. Bonaventure Bonnies": {
+  "at": "2026-12-16T12:59:28Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "St. Bonaventure 8-3, home 4-1. UAlbany 4-9, away 2-4.",
+  "reads": 1,
+  "reason": "St. Bonaventure are 8-3 and 4-1 at home; UAlbany are 4-9 and have lost four of six away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Albany at St. Bonaventure, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478736-albany-great-danes-at-st-bonaventure-bonnies-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Syracuse Orange v Canisius Golden Griffins|Syracuse Orange": {
+  "at": "2026-12-16T12:46:00Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Syracuse 8-2, home 7-0. Canisius 4-8, away 1-4.",
+  "reads": 1,
+  "reason": "Syracuse are 8-2 and have won all seven at home; Canisius are 4-8 with one win in five away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Canisius at Syracuse, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478737-canisius-golden-griffins-at-syracuse-orange-2026-12-16/"
    },
    {
-    "title": "The Temple News",
-    "url": "https://temple-news.com/"
-   },
+    "title": "Syracuse scheduled to face Canisius on Dec. 16",
+    "url": "https://cuse.com/news/2026/7/24/mens-basketball-syracuse-scheduled-to-face-canisius-on-dec-16"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "S\u0259bail v Baku Sportinq|S\u0259bail": {
+  "at": "2026-12-16T12:51:20Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current table, results or team news could be found for this Azerbaijani second-tier game.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Temple Owls v Dartmouth Big Green|Temple Owls": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Temple 5-6, home 2-2. Dartmouth 6-5, away 3-3.",
+  "reads": 1,
+  "reason": "Temple have a losing record at 5-6 and are 2-2 at home; Dartmouth are 6-5 and level at 3-3 away.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "Dartmouth Big Green Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/team/_/id/159/dartmouth-big-green"
-   },
+    "title": "Dartmouth at Temple, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478721-dartmouth-big-green-at-temple-owls-2026-12-16/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Tennessee Volunteers v Morehead State Eagles|Tennessee Volunteers": {
+  "at": "2026-12-16T12:46:00Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Tennessee 8-3, home 6-0. Morehead State 5-7, away 0-5.",
+  "reads": 1,
+  "reason": "Tennessee are 8-3 and have won all six at home; Morehead State are 5-7 and have lost all five away.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "Temple Owls Injuries 2026-2027 - Updated NCAAB Injury Report",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/temple-owls/injuries"
+    "title": "Morehead State at Tennessee, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478741-morehead-state-eagles-at-tennessee-volunteers-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas Longhorns v Memphis Tigers|Texas Longhorns": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Texas 11-0, home 6-0. Memphis 7-4, away 0-2.",
+  "reads": 1,
+  "reason": "Texas are unbeaten at 11-0 with six home wins; Memphis are 7-4 and have lost both true away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Memphis at Texas Longhorns, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478740-memphis-tigers-at-texas-longhorns-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas State Bobcats v San Francisco Dons|Texas State Bobcats": {
+  "at": "2026-12-16T13:00:06Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Texas State last six: wins over Louisiana Tech twice, Nicholls, UTRGV and North Texas, a 73-51 defeat at Houston. San Francisco's record not found.",
+  "reads": 1,
+  "reason": "Texas State have won five of their last six, losing only at Houston, and beat North Texas 83-73 on Sunday.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Texas State Bobcats 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/texas-state-bobcats-schedule"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "The Citadel Bulldogs v Toccoa Falls Eagles|The Citadel Bulldogs": {
+  "at": "2026-12-16T12:59:28Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "The Citadel 5-6; last six: home wins over South Carolina State and USC Upstate, then defeats at High Point, Charleston Southern, Western Carolina and Georgia Tech. Toccoa Falls record not found.",
+  "reads": 1,
+  "reason": "The Citadel are 5-6 and have lost their last four, all away, winning only two of their last six.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "The Citadel Bulldogs schedule, results and records 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/the-citadel-bulldogs"
    }
   ],
   "verdict": "caution"
  },
  "Toronto Raptors v San Antonio Spurs|San Antonio Spurs": {
-  "at": "2026-12-16T00:56:17Z",
-  "call": "avoid",
+  "at": "2026-12-16T12:51:20Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "rotation",
-   "absence"
+   "rotation"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Spurs are without Fox (hamstring, several weeks), Johnson, Kornet and Jayden Quaintance, with Harper (ankle) day-to-day, while Toronto lacks Kawhi Leonard and RJ Barrett.",
-  "numbers": "Spurs were first in the West and the NBA-best 21-5 before the Cleveland game, 10-2 on the road, scoring 117.2 and conceding 106.7 a game, on a four-game winning streak. Raptors are 8-13 (4-7 at home) and lost 116-110 to Thunder on Dec 13; I couldn't confirm their last six or the Cleveland result.",
+  "model": "desk",
+  "news": "Spurs list De'Aaron Fox, Dylan Harper, Keldon Johnson, Luke Kornet and Jayden Quaintance out; Toronto are without Kawhi Leonard and Trayce Jackson-Davis.",
+  "numbers": "Spurs 21-5 or 22-5 and 1st in the West, 8-2 in their last ten, won 117-113 at Cleveland on 15 December. Raptors 10-15, 8th in the East, 5-5 in their last ten, two straight defeats.",
   "reads": 1,
-  "reason": "Spurs play the second night of a back-to-back after Cleveland, with De'Aaron Fox out for weeks and Dylan Harper's ankle and Keldon Johnson and Luke Kornet also out.",
+  "reason": "San Antonio won at Cleveland last night, so this is the second night of a back-to-back, with Fox, Harper, Keldon Johnson and Kornet out.",
   "rule": 2,
   "sources": [
    {
-    "title": "Spurs vs. Raptors (Dec 16, 2026) - ESPN (AU)",
-    "url": "https://www.espn.com.au/nba/game/_/gameId/401910123/spurs-raptors"
+    "title": "San Antonio Spurs at Toronto Raptors, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330393-san-antonio-spurs-at-toronto-raptors-2026-12-16/"
    },
    {
-    "title": "Spurs at Raptors Wed, Dec 16: TV, time, how to watch",
-    "url": "https://hoopsnightly.com/games/2026-12-16-sas-at-tor"
+    "title": "Cleveland Cavaliers at Orlando Magic, game page with Cavaliers results",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
    },
    {
-    "title": "Tuesday's fantasy hoops adds and NBA bets - ESPN",
-    "url": "https://www.espn.com/fantasy/basketball/story/_/id/50790217/fantasy-basketball-tips-nba-betting-picks-today"
-   },
-   {
-    "title": "Wembanyama leads San Antonio against Cleveland after 46-point showing - ABC News",
-    "url": "https://abcnews.com/Sports/wireStory/wembanyama-leads-san-antonio-cleveland-after-46-point-138898414"
+    "title": "Spurs v Raptors prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5653/san-antonio-spurs-v-toronto-raptors"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
+ },
+ "UCF Knights v Florida International Panthers|UCF Knights": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UCF 7-4, home 6-1. Florida International 6-4, away 2-2.",
+  "reads": 1,
+  "reason": "UCF are 7-4 and 6-1 at home; Florida International are a respectable 6-4 but have played only four away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Florida International at UCF Knights, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478715-florida-international-panthers-at-ucf-knights-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Utah Utes v Portland Pilots|Utah Utes": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Utah 5-5, home 5-3. Portland 6-6, away 3-1.",
+  "reads": 1,
+  "reason": "Utah are only 5-5 and have lost three at home; Portland are 6-6 and have won three of four away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Portland at Utah, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478726-portland-pilots-at-utah-utes-2026-12-16/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "West Virginia Mountaineers v Northern Arizona Lumberjacks|West Virginia Mountaineers": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "West Virginia 9-2, home 6-0. Northern Arizona 5-6, away 1-5.",
+  "reads": 1,
+  "reason": "West Virginia are 9-2 and have won all six at home; Northern Arizona are 5-6 with one win in six away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Northern Arizona at West Virginia Mountaineers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478714-northern-arizona-lumberjacks-at-west-virginia-mountaineers-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Western Kentucky Hilltoppers v Lipscomb Bisons|Western Kentucky Hilltoppers": {
+  "at": "2026-12-16T12:52:41Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Western Kentucky 7-4, home 5-0. Lipscomb 5-8, away 1-7.",
+  "reads": 1,
+  "reason": "Western Kentucky are 7-4 and have won all five at home; Lipscomb are 5-8 with one win in eight away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lipscomb at Western Kentucky Hilltoppers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478720-lipscomb-bisons-at-western-kentucky-hilltoppers-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Wright State Raiders v Stetson Hatters|Wright State Raiders": {
+  "at": "2026-12-16T12:58:54Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Wright State 8-3, home 4-0. Stetson 3-8, away 0-8.",
+  "reads": 1,
+  "reason": "Wright State are 8-3 and unbeaten in four at home; Stetson are 3-8 and have lost all eight away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Stetson at Wright State, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478713-stetson-hatters-at-wright-state-raiders-2026-12-16/"
+   }
+  ],
+  "verdict": "clear"
  },
  "\u015eahda\u011f v \u015eimal|\u015eahda\u011f": {
   "at": "2026-12-16T03:05:54Z",

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T11:45:04Z",
+ "graded": "2026-12-16T16:04:20Z",
  "overall": {
   "groups": 169,
   "settled": 168,
@@ -7,8 +7,8 @@
   "z": -2.55,
   "lost": 121,
   "pending": 1,
-  "legs": 583,
-  "legsWon": 414,
+  "legs": 585,
+  "legsWon": 416,
   "returned": 119.08,
   "staked": 168,
   "returnedBest": 122.63,
@@ -20,7 +20,7 @@
   "unitsReturnedBest": 149.92,
   "clv": {
    "n": 266,
-   "shortened": 97,
+   "shortened": 98,
    "drifted": 108,
    "mean": -0.0024
   }
@@ -774,7 +774,7 @@
    "ncaab|columbia lions|norfolk state spartans|2026-12-16": 1.08,
    "ncaab|georgia bulldogs|west georgia wolves|2026-12-16": 1.0,
    "ncaab|rutgers scarlet knights|saint peter's peacocks|2026-12-16": 1.01,
-   "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": 1.01,
+   "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": 1.02,
    "football|beerschot va|club brugge ii|2026-12-16": 1.25,
    "nba|boston celtics|washington wizards|2026-12-17": 1.15,
    "nba|oklahoma city thunder|sacramento kings|2026-12-17": 1.12,
@@ -860,12 +860,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 97,
-   "landed": 75,
-   "rate": 0.7732,
-   "model": 0.805,
-   "fair": 0.77,
-   "zModel": -0.82
+   "legs": 99,
+   "landed": 77,
+   "rate": 0.7778,
+   "model": 0.8033,
+   "fair": 0.7686,
+   "zModel": -0.66
   },
   "caution": {
    "legs": 88,
@@ -885,12 +885,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 83,
-    "landed": 66,
-    "rate": 0.7952,
-    "model": 0.8185,
-    "fair": 0.7851,
-    "zModel": -0.57
+    "legs": 85,
+    "landed": 68,
+    "rate": 0.8,
+    "model": 0.8162,
+    "fair": 0.7831,
+    "zModel": -0.4
    },
    "caution": {
     "legs": 47,
@@ -1421,8 +1421,8 @@
   "z": -1.91,
   "lost": 22,
   "pending": 1,
-  "legs": 101,
-  "legsWon": 73,
+  "legs": 103,
+  "legsWon": 75,
   "returned": 17.29,
   "staked": 29,
   "returnedBest": 17.83,
@@ -1434,9 +1434,9 @@
   "unitsReturnedBest": 17.83,
   "clv": {
    "n": 71,
-   "shortened": 26,
+   "shortened": 27,
    "drifted": 31,
-   "mean": -0.0037
+   "mean": -0.0036
   }
  },
  "cardListLong": {
@@ -1793,9 +1793,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 5,
+     "legsPending": 4,
      "legs": [
       {
        "pick": "Shuai Zhang",
@@ -1811,8 +1811,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7363,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(4) Zhang Shuai (CHN) bt Julia Avdeeva (RUS) 6-1 6-3",
        "opp": 4.76,
        "rule12Fault": null,
        "r12": false
@@ -1845,7 +1845,7 @@
        "when": "2026-12-16T19:00:00Z",
        "odds": 1.26,
        "best": 1.3,
-       "lastOdds": 1.27,
+       "lastOdds": 1.24,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1865,7 +1865,7 @@
        "when": "2026-12-17T00:00Z",
        "odds": 1.16,
        "best": 1.16,
-       "lastOdds": 1.16,
+       "lastOdds": 1.18,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1925,9 +1925,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Pars Jonoubi JAM",
@@ -1943,8 +1943,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.6973,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 10.05,
        "rule12Fault": null,
        "r12": false
