@@ -115,6 +115,75 @@
   "sport": "ncaab",
   "start": "2026-12-16T23:00:00Z"
  },
+ "ncaab|rice owls|college of biblical studies ambassadors": {
+  "at": "2026-12-16T12:58:54Z",
+  "away": "College of Biblical Studies Ambassadors",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Rice Owls",
+  "news": "nothing significant; the latest schedule page found was from 4 December",
+  "numbers": "Rice 6-3 on 4 December, fifth in the American, last six: five wins then a 118-115 defeat at Arkansas State. College of Biblical Studies 0-5 on the same page.",
+  "pick": "Rice Owls",
+  "reads": 1,
+  "reason": "Rice were 6-3 at the start of December with five wins in six; College of Biblical Studies had lost all five.",
+  "sources": [
+   {
+    "title": "2026-27 Rice Owls basketball schedule",
+    "url": "https://www.foxsports.com/college-basketball/rice-owls-team-schedule"
+   },
+   {
+    "title": "Rice Owls schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/242/rice-owls"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T17:00:00Z"
+ },
+ "ncaab|rutgers scarlet knights|saint peter's peacocks": {
+  "at": "2026-12-16T12:58:54Z",
+  "away": "Saint Peter's Peacocks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Rutgers Scarlet Knights",
+  "news": "nothing significant",
+  "numbers": "Rutgers 6-4, home 5-1. Saint Peter's 2-7, away 1-5.",
+  "pick": "Rutgers Scarlet Knights",
+  "reads": 1,
+  "reason": "Rutgers are 6-4 and 5-1 at home; Saint Peter's are 2-7 with one win in six away.",
+  "sources": [
+   {
+    "title": "Saint Peter's at Rutgers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522579-saint-peter-s-peacocks-at-rutgers-scarlet-knights-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T23:30:00Z"
+ },
+ "ncaab|temple owls|dartmouth big green": {
+  "at": "2026-12-16T12:58:54Z",
+  "away": "Dartmouth Big Green",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Temple Owls",
+  "news": "nothing significant",
+  "numbers": "Temple 5-6, home 2-2. Dartmouth 6-5, away 3-3.",
+  "pick": "Temple Owls",
+  "reads": 1,
+  "reason": "Temple have a losing record at 5-6 and are 2-2 at home; Dartmouth are 6-5 and level at 3-3 away.",
+  "sources": [
+   {
+    "title": "Dartmouth at Temple, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478721-dartmouth-big-green-at-temple-owls-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T23:30:00Z"
+ },
  "tennis|liv boulard|lisa pigato": {
   "at": "2026-12-16T12:44:47Z",
   "away": "Lisa Pigato",
