@@ -1,0 +1,1024 @@
+{
+ "date": "2026-12-16",
+ "published": "2026-12-16T11:10:12Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.38,
+   "p": 0.3178,
+   "pFair": 0.311,
+   "implied": 0.4207,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "tennis",
+     "event": "Julia Avdeeva v Shuai Zhang",
+     "pick": "Shuai Zhang",
+     "tour": "WTA",
+     "tournament": "Open BLS de Limoges",
+     "players": [
+      "Julia Avdeeva",
+      "Shuai Zhang"
+     ],
+     "comp": "Open BLS de Limoges Round 1",
+     "when": "2026-12-16T10:30:00Z",
+     "timeEst": false,
+     "date": "2026-12-16",
+     "id": "187599",
+     "fx": {
+      "id": "187599",
+      "espn": [
+       "Julia Avdeeva",
+       "Zhang Shuai"
+      ],
+      "tour": "WTA",
+      "date": "2026-12-16",
+      "time": "10:30",
+      "timeTbc": false,
+      "tournament": "Open BLS de Limoges",
+      "round": "Round 1",
+      "surface": "Hard",
+      "playerA": "Julia Avdeeva",
+      "playerB": "Shuai Zhang",
+      "ratingA": {
+       "elo": 1891,
+       "matches": 336,
+       "surfaceElo": 1775
+      },
+      "ratingB": {
+       "elo": 2078,
+       "matches": 360,
+       "surfaceElo": 1934
+      },
+      "p": {
+       "a": 0.2637,
+       "b": 0.7363
+      },
+      "pick": "Shuai Zhang",
+      "confidence": 0.7363,
+      "tier": "Strong",
+      "rankA": null,
+      "rankB": 95,
+      "rankAdjusted": false,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.6667,
+       "n": 96,
+       "cumHit": 0.6667,
+       "cumN": 96,
+       "quoted": 0.7235,
+       "rateSource": "live"
+      },
+      "rateSource": "live",
+      "list": false,
+      "reserve": true
+     },
+     "pModel": 0.7363,
+     "p": 0.7363,
+     "hit": 0.6667,
+     "n": 96,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "tennisListOff": false,
+     "odds": 1.2,
+     "best": 1.2,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 4.76,
+     "draw": null,
+     "margin": 1.0427,
+     "pricedAt": "2026-12-16T04:53:27Z",
+     "src": "Pinnacle (PinnWire)",
+     "implied": 0.8333,
+     "pTested": 0.6667,
+     "fair": 0.7992,
+     "edge": -0.2,
+     "context": {
+      "at": "2026-12-16T03:05:54Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant: no injury, withdrawal or illness report found for either player in the latest pages.",
+      "numbers": "Zhang: seed 4, WTA ranking about 95, 7 wins in her last 10 matches. Avdeeva: unseeded qualifier, WTA ranking about 191 to 201, 3 wins in her last 10. League position, points and goals are not applicable to this individual sport and were not found.",
+      "reads": 2,
+      "reason": "Shuai Zhang is the seeded 4th player, ranked about 95, against Julia Avdeeva, a qualifier ranked about 191; no injury or form flag found.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "2026 Open de Limoges",
+        "url": "https://en.wikipedia.org/wiki/2026_Open_de_Limoges"
+       },
+       {
+        "title": "Open BLS de Limoges 2026 Overview",
+        "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
+       },
+       {
+        "title": "Julia Avdeeva vs Shuai Zhang H2H & Prediction",
+        "url": "https://www.stevegtennis.com/head-to-head/women/Julia_Avdeeva/Shuai_Zhang/"
+       },
+       {
+        "title": "Shuai Zhang vs Julia Avdeeva EN VIVO 14/12/2026",
+        "url": "https://www.flashscore.co/partido/tenis/julia-avdeeva-j572Ekuh/zhang-shuai-OY0ZExo5/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.2
+    },
+    {
+     "sport": "football",
+     "event": "Səbail v Baku Sportinq",
+     "home": "Səbail",
+     "away": "Baku Sportinq",
+     "side": "h",
+     "pick": "Səbail",
+     "code": "af.418",
+     "comp": "Birinci Dasta",
+     "country": "Azerbaijan",
+     "when": "2026-12-16T14:30:00Z",
+     "date": "2026-12-16",
+     "pModel": 0.7197,
+     "p": 0.7197,
+     "fx": {
+      "u21Side": false,
+      "league": "af.418",
+      "leagueName": "Birinci Dasta",
+      "short": "BIR",
+      "country": "Azerbaijan",
+      "iso": "aze",
+      "tier": 2,
+      "order": 426,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-16",
+      "time": "14:30",
+      "kickoff": "2026-12-16T14:30:00Z",
+      "home": {
+       "name": "Səbail",
+       "att": 1.278,
+       "def": 0.751,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Birinci Dasta",
+       "form": {
+        "pts": 8,
+        "max": 15,
+        "seq": "LDDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 27,
+        "W": 14,
+        "D": 8,
+        "L": 5,
+        "GF": 46,
+        "GA": 21,
+        "GD": 25,
+        "Pts": 50,
+        "PPG": 1.852
+       },
+       "now": {
+        "P": 10,
+        "W": 5,
+        "D": 4,
+        "L": 1,
+        "GF": 21,
+        "GA": 11,
+        "GD": 10,
+        "Pts": 19,
+        "PPG": 1.9
+       }
+      },
+      "away": {
+       "name": "Baku Sportinq",
+       "att": 0.727,
+       "def": 1.05,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Birinci Dasta",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "LDLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 27,
+        "W": 13,
+        "D": 10,
+        "L": 4,
+        "GF": 40,
+        "GA": 23,
+        "GD": 17,
+        "Pts": 49,
+        "PPG": 1.815
+       },
+       "now": {
+        "P": 10,
+        "W": 1,
+        "D": 1,
+        "L": 8,
+        "GF": 5,
+        "GA": 20,
+        "GD": -15,
+        "Pts": 4,
+        "PPG": 0.4
+       }
+      },
+      "p": {
+       "h": 0.7197,
+       "d": 0.1873,
+       "a": 0.093
+      },
+      "xg": [
+       2.23,
+       0.65
+      ],
+      "btts": 0.4962,
+      "over25": 0.5316,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7197,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7536,
+        0.1748,
+        0.0716
+       ],
+       "best": [
+        1.22,
+        5.5,
+        10.0
+       ],
+       "avg": [
+        1.21,
+        5.22,
+        12.75
+       ],
+       "ev": [
+        -0.122,
+        0.0301,
+        -0.07
+       ],
+       "src": "API-Football",
+       "books": 4
+      },
+      "rank": 4,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1873,
+     "multOnly": false,
+     "odds": 1.21,
+     "best": 1.22,
+     "books": 4,
+     "opp": 12.75,
+     "draw": 5.22,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.22
+     },
+     "margin": 1.0949,
+     "pricedAt": "2026-12-16T05:03:12Z",
+     "src": "API-Football, average of 4 bookmakers",
+     "implied": 0.8264,
+     "pTested": 0.7197,
+     "fair": 0.7548,
+     "edge": -0.1292,
+     "context": {
+      "at": "2026-12-16T00:56:17Z",
+      "call": null,
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing confirmed: no current injury, suspension, line-up or manager information was found for either side.",
+      "numbers": "Səbail are listed 4th and Baku Sportinq 11th in the league, per one current preview page. Points, goals for and against, and last-six results for both sides were not confirmed by a current source.",
+      "reads": 1,
+      "reason": "I could not find reliable current team news or full recent form for this 16 December 2026 fixture, so I cannot call it safely.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Sabail FC vs Baku Sportinq FK Live Stream - Stats and Predictions",
+        "url": "https://www.footballstreams.com/matches/sabail-fc-vs-baku-sportinq-fk-20261216/"
+       },
+       {
+        "title": "Сабаил - Баку Спортинг: прогнозы 16 декабря 2026",
+        "url": "https://kushvsporte.ru/event/7175722-sabail-baku-sporting"
+       },
+       {
+        "title": "Сабаіл - Баку Спарцінг",
+        "url": "https://by.tribuna.com/be/football/match/baku-sportinq-vs-sabail/"
+       },
+       {
+        "title": "Səbail FK vs Baku Sporting FK live score, H2H and lineups",
+        "url": "https://www.sofascore.com/football/match/baku-sporting-fk-sebail-fk/JCRbsijWd"
+       }
+      ],
+      "verdict": "unread"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.21,
+     "lastOdds": 1.21,
+     "lastBest": 1.18,
+     "lastAt": "2026-12-16T11:10:12Z",
+     "lastPricedAt": "2026-12-16T11:09:07Z"
+    },
+    {
+     "sport": "football",
+     "event": "Beerschot VA v Club Brugge II",
+     "home": "Beerschot VA",
+     "away": "Club Brugge II",
+     "side": "h",
+     "pick": "Beerschot VA",
+     "code": "af.145",
+     "comp": "Challenger Pro League",
+     "country": "Belgium",
+     "when": "2026-12-16T19:00:00Z",
+     "date": "2026-12-16",
+     "pModel": 0.8155,
+     "p": 0.8155,
+     "fx": {
+      "u21Side": false,
+      "league": "af.145",
+      "leagueName": "Challenger Pro League",
+      "short": "CHA",
+      "country": "Belgium",
+      "iso": "bel",
+      "tier": 2,
+      "order": 429,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-16",
+      "time": "19:00",
+      "kickoff": "2026-12-16T19:00:00Z",
+      "home": {
+       "name": "Beerschot VA",
+       "att": 1.414,
+       "def": 0.687,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Challenger Pro League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 32,
+        "W": 19,
+        "D": 7,
+        "L": 6,
+        "GF": 52,
+        "GA": 31,
+        "GD": 21,
+        "Pts": 64,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 13,
+        "W": 12,
+        "D": 0,
+        "L": 1,
+        "GF": 36,
+        "GA": 12,
+        "GD": 24,
+        "Pts": 36,
+        "PPG": 2.769
+       }
+      },
+      "away": {
+       "name": "Club Brugge II",
+       "att": 0.884,
+       "def": 1.208,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Challenger Pro League",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "LLDWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 32,
+        "W": 5,
+        "D": 6,
+        "L": 21,
+        "GF": 33,
+        "GA": 55,
+        "GD": -22,
+        "Pts": 21,
+        "PPG": 0.656
+       },
+       "now": {
+        "P": 12,
+        "W": 3,
+        "D": 4,
+        "L": 5,
+        "GF": 18,
+        "GA": 25,
+        "GD": -7,
+        "Pts": 13,
+        "PPG": 1.083
+       }
+      },
+      "p": {
+       "h": 0.8155,
+       "d": 0.1242,
+       "a": 0.0603
+      },
+      "xg": [
+       2.96,
+       0.73
+      ],
+      "btts": 0.5206,
+      "over25": 0.5971,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8155,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7218,
+        0.1642,
+        0.1139
+       ],
+       "best": [
+        1.3,
+        5.75,
+        8.5
+       ],
+       "avg": [
+        1.26,
+        5.55,
+        8.01
+       ],
+       "ev": [
+        0.0602,
+        -0.2858,
+        -0.4875
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 2,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8075,
+       "n": 644,
+       "cumHit": 0.853,
+       "cumN": 1272,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.853,
+     "n": 1272,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1242,
+     "multOnly": false,
+     "odds": 1.26,
+     "best": 1.3,
+     "books": 8,
+     "opp": 8.01,
+     "draw": 5.55,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.3,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "margin": 1.096,
+     "pricedAt": "2026-12-16T05:03:12Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.7937,
+     "pTested": 0.8075,
+     "fair": 0.7242,
+     "edge": -0.0875,
+     "context": {
+      "at": "2026-12-16T05:04:23Z",
+      "call": null,
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing reliable found: no injury, suspension or line-up reports for either side, and no confirmed team news.",
+      "numbers": "Club Brugge II sit 12th on 13 points from 12 games (3 wins, 4 draws, 5 losses, 18 for, 25 against) on a Flashscore snapshot, with a recent run listed as LWDLL. I found no reliable current table, goals or last six for Beerschot VA.",
+      "reads": 1,
+      "reason": "I could not find current team news or this season's full table for Beerschot, so the pick cannot be checked properly and should stay off any accumulator.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Beerschot VA vs Club Brugge II: where to watch, live stream and TV channel",
+        "url": "https://www.footaz.net/match/beerschot-va-vs-club-brugge-ii/"
+       },
+       {
+        "title": "Challenger Pro League 2026/2027 standings - Flashscore",
+        "url": "https://www.flashscore.co.za/soccer/belgium/challenger-pro-league/standings/SMoGqfCb/standings/overall/"
+       }
+      ],
+      "verdict": "unread"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.26,
+     "lastOdds": 1.27,
+     "lastBest": 1.3,
+     "lastAt": "2026-12-16T11:10:12Z",
+     "lastPricedAt": "2026-12-16T11:09:07Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Boston Celtics v Washington Wizards",
+     "home": "Boston Celtics",
+     "away": "Washington Wizards",
+     "pick": "Boston Celtics",
+     "comp": "NBA",
+     "when": "2026-12-17T00:00Z",
+     "date": "2026-12-17",
+     "id": "401910117",
+     "pModel": 0.8802,
+     "p": 0.8802,
+     "hit": 0.8816,
+     "n": 76,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910117",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-17T00:00Z",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "neutral": false,
+      "pHome": 0.8802,
+      "pick": "Boston Celtics",
+      "confidence": 0.8802,
+      "tier": "Strong",
+      "eloH": 1668,
+      "eloA": 1356,
+      "gamesH": 310,
+      "gamesA": 272,
+      "hfa": 25,
+      "eloDiff": 337.4,
+      "line": {
+       "spread": -11.5,
+       "total": 218.5,
+       "mlH": -630.0,
+       "mlA": 464.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8816,
+       "n": 76,
+       "cumHit": 0.8816,
+       "cumN": 76
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "134-103",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "115-105",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "94-84",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "111-97",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-09"
+       },
+       {
+        "r": "W",
+        "score": "117-103",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-12-06"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "103-134",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "90-96",
+        "opp": "Charlotte Hornets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "106-105",
+        "opp": "Indiana Pacers",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "115-112",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "121-125",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-04"
+       }
+      ],
+      "recordH": {
+       "w": 19,
+       "l": 8,
+       "d": 0
+      },
+      "recordA": {
+       "w": 9,
+       "l": 17,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-12-15",
+        "home": "Boston Celtics",
+        "away": "Washington Wizards",
+        "score": "134-103"
+       },
+       {
+        "date": "2026-11-25",
+        "home": "Washington Wizards",
+        "away": "Boston Celtics",
+        "score": "116-131"
+       },
+       {
+        "date": "2026-03-14",
+        "home": "Boston Celtics",
+        "away": "Washington Wizards",
+        "score": "111-100"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.16,
+     "margin": 1.0394,
+     "opp": 5.64,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.15,
+      "Bet365": 1.15,
+      "Betfair": 1.17,
+      "BetVictor": 1.14
+     },
+     "pricedAt": "2026-12-16T05:20:21Z",
+     "implied": 0.8621,
+     "pTested": 0.8802,
+     "fair": 0.8294,
+     "edge": -0.0379,
+     "context": {
+      "at": "2026-12-16T00:56:17Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Tatum and Robinson are back from rest and Pritchard is probable, with only Derrick White doubtful for rest; Wizards are without Champagnie, Vukcevic and Watkins, and Sarr is questionable.",
+      "numbers": "Celtics 18-8, top of the East, 7-2 at home, on a nine-game winning streak (the Cup final included). Wizards 9-17, 13th in the East, 5-9 away, lost six of their last 10 with a 27th-ranked net rating of -6.3. Points for and against were not found for either side.",
+      "reads": 1,
+      "reason": "Tatum and Robinson are cleared to return, only Derrick White is doubtful for rest, and Boston has won nine straight, including 134-103 on Monday, against a 9-17 Wizards side.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Wizards vs. Celtics Injury Report - Athlon Sports",
+        "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
+       },
+       {
+        "title": "Boston Celtics provide encouraging injury update after NBA Cup win - Basketnews",
+        "url": "https://basketnews.com/news-261325-boston-celtics-provide-encouraging-injury-update-after-nba-cup-win.html"
+       },
+       {
+        "title": "Wizards at Celtics preview - Bullets Forever",
+        "url": "https://www.bulletsforever.com/washington-wizards-preview/74817/wizards-at-celtics-preview-washington-gets-second-chance-in-boston"
+       },
+       {
+        "title": "Derrick White status update ahead of Washington - TalkBasket",
+        "url": "https://www.talkbasket.net/234306-derrick-white-status-update-ahead-of-washington"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.16,
+     "lastOdds": 1.16,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-16T11:10:12Z",
+     "lastPricedAt": "2026-12-16T11:11:08Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Oklahoma City Thunder v Sacramento Kings",
+     "home": "Oklahoma City Thunder",
+     "away": "Sacramento Kings",
+     "pick": "Oklahoma City Thunder",
+     "comp": "NBA",
+     "when": "2026-12-17T01:00Z",
+     "date": "2026-12-17",
+     "id": "401910127",
+     "pModel": 0.8356,
+     "p": 0.8356,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910127",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-17T01:00Z",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "neutral": false,
+      "pHome": 0.8356,
+      "pick": "Oklahoma City Thunder",
+      "confidence": 0.8356,
+      "tier": "Strong",
+      "eloH": 1537,
+      "eloA": 1289,
+      "gamesH": 320,
+      "gamesA": 273,
+      "hfa": 25,
+      "eloDiff": 273.1,
+      "line": {
+       "spread": -14.5,
+       "total": 227.5,
+       "mlH": -840.0,
+       "mlA": 578.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "116-110",
+        "opp": "Toronto Raptors",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "123-104",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "113-117",
+        "opp": "Los Angeles Lakers",
+        "home": true,
+        "date": "2026-12-07"
+       },
+       {
+        "r": "L",
+        "score": "111-119",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "W",
+        "score": "109-101",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-01"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "110-122",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-14"
+       },
+       {
+        "r": "W",
+        "score": "109-106",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "102-115",
+        "opp": "Denver Nuggets",
+        "home": false,
+        "date": "2026-12-07"
+       },
+       {
+        "r": "L",
+        "score": "101-116",
+        "opp": "Phoenix Suns",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "r": "L",
+        "score": "105-113",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-01"
+       }
+      ],
+      "recordH": {
+       "w": 13,
+       "l": 12,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 21,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-16",
+        "home": "Sacramento Kings",
+        "away": "Oklahoma City Thunder",
+        "score": "103-125"
+       },
+       {
+        "date": "2025-11-20",
+        "home": "Oklahoma City Thunder",
+        "away": "Sacramento Kings",
+        "score": "113-99"
+       },
+       {
+        "date": "2025-11-08",
+        "home": "Sacramento Kings",
+        "away": "Oklahoma City Thunder",
+        "score": "101-132"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.12,
+     "margin": 1.0403,
+     "opp": 6.78,
+     "src": "ESPN, DraftKings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Paddy Power": 1.1,
+      "William Hill": 1.1,
+      "888sport": 1.1,
+      "BetVictor": 1.09,
+      "Sky Bet": 1.11,
+      "Betway": 1.08,
+      "Coral": 1.1,
+      "Ladbrokes": 1.1,
+      "Betfair": 1.13
+     },
+     "pricedAt": "2026-12-16T05:20:21Z",
+     "implied": 0.8929,
+     "pTested": 0.8356,
+     "fair": 0.8583,
+     "edge": -0.0641,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.12,
+     "lastOdds": 1.14,
+     "lastBest": 1.14,
+     "lastAt": "2026-12-16T11:10:12Z",
+     "lastPricedAt": "2026-12-16T11:11:08Z"
+    }
+   ],
+   "tested": 0.361,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.47,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-16T05:19:45Z",
+   "checked": "2026-12-16T05:19:45Z",
+   "lockAt": "2026-12-16T10:30:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-16T11:10:12Z"
+  }
+ ]
+}
