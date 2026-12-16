@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-weakest-sport-read: the weakest other sport read, no change (tag pending)
+
+**What changed:** a dated note only. No model, page or pipeline change.
+**Evidence:** `tools/confidence_review.py` and a split of `sports-graded.json` at 29 Nov. Tennis -0.4 SE, NBA -1.0, NFL -1.0 (60-70% band 30 of 58, z -2.1), college basketball -1.0 overall; its neutral-court shortfall (z -2.65 before the 28 Nov fix) is on quote since (58 picks, 70.7% v 67.1%). No cell is 2 SE under on 100+ picks after the fix; a fix for the NFL band or college 60-70% would be fitted on the live record (Rule 1).
+**Files:** `claude/weakest-sport-read-2026-12-16.md`, `RELEASES.md`.
+**Not changed:** every model, curve and list rule.
+
 ## 2026-12-16-deploy-latest-main: a queued deploy run builds on the tip of main (tag pending)
 
 **What changed for a reader:** nothing on the page. A build that waited behind another no longer undoes the first one's archive commit, so a withdrawn Card group keeps the reason it was withdrawn and the publication log keeps when a group was first shown.
