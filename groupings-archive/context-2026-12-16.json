@@ -124,22 +124,22 @@
   "verdict": "caution"
  },
  "Julia Avdeeva v Shuai Zhang|Shuai Zhang": {
-  "at": "2026-12-16T00:56:17Z",
+  "at": "2026-12-16T03:05:54Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no injury, withdrawal or illness report found for either player, though no confirmed late news was located.",
-  "numbers": "Zhang is ranked 95 and won 7 of her last 10 matches; Avdeeva is ranked 191 and won 3 of her last 10. Last-six results and season records were not found for either player.",
-  "reads": 1,
+  "news": "Nothing significant: no injury, withdrawal or illness report found for either player in the latest pages.",
+  "numbers": "Zhang: seed 4, WTA ranking about 95, 7 wins in her last 10 matches. Avdeeva: unseeded qualifier, WTA ranking about 191 to 201, 3 wins in her last 10. League position, points and goals are not applicable to this individual sport and were not found.",
+  "reads": 2,
   "reason": "Shuai Zhang is the seeded 4th player, ranked about 95, against Julia Avdeeva, a qualifier ranked about 191; no injury or form flag found.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026 Open de Limoges - Wikipedia",
+    "title": "2026 Open de Limoges",
     "url": "https://en.wikipedia.org/wiki/2026_Open_de_Limoges"
    },
    {
-    "title": "Open BLS de Limoges 2026 Overview - WTA",
+    "title": "Open BLS de Limoges 2026 Overview",
     "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
    },
    {
@@ -147,8 +147,8 @@
     "url": "https://www.stevegtennis.com/head-to-head/women/Julia_Avdeeva/Shuai_Zhang/"
    },
    {
-    "title": "Shuai Zhang vs. Julia Avdeeva Odds & Prediction, Dec 16",
-    "url": "https://kalshi.com/markets/kxwtachallengermatch/zhang-vs-avdeeva/kxwtachallengermatch-26dec16zhaavd"
+    "title": "Shuai Zhang vs Julia Avdeeva EN VIVO 14/12/2026",
+    "url": "https://www.flashscore.co/partido/tenis/julia-avdeeva-j572Ekuh/zhang-shuai-OY0ZExo5/"
    }
   ],
   "verdict": "clear"
@@ -283,13 +283,13 @@
   "verdict": "against"
  },
  "\u015eahda\u011f v \u015eimal|\u015eahda\u011f": {
-  "at": "2026-12-16T00:56:17Z",
+  "at": "2026-12-16T03:05:54Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found; I found no confirmed line-ups, injury reports, or suspensions for this fixture.",
-  "numbers": "\u015eahda\u011f are first with 22 points after 10 rounds and had conceded only four goals by that stage; their current last-six run and goal tallies were not confirmed. \u015eimal are sixth on 11 points, and their 2026/27 goals and last six were not confirmed.",
-  "reads": 1,
+  "news": "Nothing significant found; no confirmed line-ups, injury reports or suspensions for this fixture were reported in the last 24 hours.",
+  "numbers": "\u015eahda\u011f: 1st, 22 points. \u015eimal: 6th, 11 points. Current-season goals and last-six form were not confirmed for either side.",
+  "reads": 2,
   "reason": "Table leaders \u015eahda\u011f host sixth-placed \u015eimal; no injury, suspension, rotation, or manager change was reported for either side.",
   "rule": 2,
   "sources": [
@@ -298,16 +298,8 @@
     "url": "https://oddsbook.com/football/azerbaijan/birinci-dasta/sahdag-vs-simal/1630483/"
    },
    {
-    "title": "Fuzuli M\u0259mm\u0259dov interview (Apasport)",
-    "url": "https://apasport.az/azerbaycan/sifirdan-zirveye-zirveden-premyer-liqaya-fuzuli-memmedovla-musahibe-237981"
-   },
-   {
-    "title": "\u015eahda\u011f Qusar 6:0 win over Zaqatala (\u0130dman v\u0259 Biz)",
-    "url": "https://www.idman.biz/az/news/az-football/160299"
-   },
-   {
-    "title": "\u015eahda\u011f Qusar: Fixtures, Squad & Results",
-    "url": "https://www.worldfootball.net/teams/sahdag-qusar/"
+    "title": "\u015eahda\u011f Qusar FK vs \u015eimal FK live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/simal-fk-sahdag-qusar-fk/fjWdsAMie"
    }
   ],
   "verdict": "clear"
