@@ -29,6 +29,28 @@
   ],
   "verdict": "clear"
  },
+ "Beerschot VA v Club Brugge II|Beerschot VA": {
+  "at": "2026-12-16T05:04:23Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing reliable found: no injury, suspension or line-up reports for either side, and no confirmed team news.",
+  "numbers": "Club Brugge II sit 12th on 13 points from 12 games (3 wins, 4 draws, 5 losses, 18 for, 25 against) on a Flashscore snapshot, with a recent run listed as LWDLL. I found no reliable current table, goals or last six for Beerschot VA.",
+  "reads": 1,
+  "reason": "I could not find current team news or this season's full table for Beerschot, so the pick cannot be checked properly and should stay off any accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Beerschot VA vs Club Brugge II: where to watch, live stream and TV channel",
+    "url": "https://www.footaz.net/match/beerschot-va-vs-club-brugge-ii/"
+   },
+   {
+    "title": "Challenger Pro League 2026/2027 standings - Flashscore",
+    "url": "https://www.flashscore.co.za/soccer/belgium/challenger-pro-league/standings/SMoGqfCb/standings/overall/"
+   }
+  ],
+  "verdict": "unread"
+ },
  "Boston Celtics v Washington Wizards|Boston Celtics": {
   "at": "2026-12-16T00:56:17Z",
   "call": "banker",

@@ -282,7 +282,7 @@
    "market": {
     "all": {
      "gain": 0.0594,
-     "n": 1005,
+     "n": 1006,
      "pWorse": 0.0,
      "pass": true
     },
@@ -291,10 +291,10 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 1129,
+    "priced": 1130,
     "top": {
-     "gain": 0.0658,
-     "n": 799,
+     "gain": 0.0656,
+     "n": 800,
      "pWorse": 0.0,
      "pass": true
     },
@@ -303,7 +303,7 @@
    "offset": {
     "all": {
      "gain": -0.0007,
-     "n": 1849,
+     "n": 1850,
      "pWorse": 0.805,
      "pass": false
     },
@@ -313,10 +313,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1978,
+    "picks": 1979,
     "top": {
-     "gain": -0.0004,
-     "n": 1535,
+     "gain": -0.0005,
+     "n": 1536,
      "pWorse": 0.683,
      "pass": false
     },
@@ -563,22 +563,22 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-16T04:54:15Z",
+ "generated": "2026-12-16T05:06:16Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.886,
-   "n": 1211,
+   "landed": 0.8861,
+   "n": 1212,
    "quoted": 0.8802,
    "recent": {
-    "landed": 0.8954,
-    "n": 593,
+    "landed": 0.8956,
+    "n": 594,
     "quoted": 0.9017,
-    "z": -0.52
+    "z": -0.51
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.64
+   "z": 0.65
   },
   {
    "landed": 0.6887,
@@ -1221,14 +1221,14 @@
    "z": -0.77
   },
   {
-   "landed": 0.7697,
-   "n": 1789,
+   "landed": 0.7698,
+   "n": 1790,
    "quoted": 0.7866,
    "recent": {
-    "landed": 0.7423,
-    "n": 1133,
-    "quoted": 0.785,
-    "z": -3.7
+    "landed": 0.7425,
+    "n": 1134,
+    "quoted": 0.7851,
+    "z": -3.69
    },
    "state": "on quote",
    "tag": "ncaab: every pick at 55%+",
@@ -1277,32 +1277,32 @@
    "z": -2.64
   },
   {
-   "landed": 0.9308,
-   "n": 665,
+   "landed": 0.9309,
+   "n": 666,
    "quoted": 0.9221,
    "recent": {
-    "landed": 0.9233,
-    "n": 430,
+    "landed": 0.9234,
+    "n": 431,
     "quoted": 0.9261,
-    "z": -0.23
+    "z": -0.21
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
-   "z": 0.85
+   "z": 0.86
   },
   {
-   "landed": 0.9306,
-   "n": 663,
-   "quoted": 0.9224,
+   "landed": 0.9307,
+   "n": 664,
+   "quoted": 0.9223,
    "recent": {
-    "landed": 0.9229,
-    "n": 428,
-    "quoted": 0.9265,
-    "z": -0.29
+    "landed": 0.9231,
+    "n": 429,
+    "quoted": 0.9264,
+    "z": -0.27
    },
    "state": "on quote",
    "tag": "ncaab: on the Daily List",
-   "z": 0.8
+   "z": 0.82
   },
   {
    "landed": 0.6915,

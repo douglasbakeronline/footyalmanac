@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T04:54:05Z",
+ "graded": "2026-12-16T05:06:04Z",
  "overall": {
   "groups": 171,
   "settled": 171,
@@ -227,9 +227,9 @@
    "ret": -0.0544
   },
   "notAtBook": {
-   "n": 427,
-   "won": 400,
-   "rate": 0.9368,
+   "n": 428,
+   "won": 401,
+   "rate": 0.9369,
    "quoted": 0.9199
   },
   "unchecked": {
@@ -293,9 +293,9 @@
      "ret": -0.0569
     },
     "notAtBook": {
-     "n": 405,
-     "won": 379,
-     "rate": 0.9358,
+     "n": 406,
+     "won": 380,
+     "rate": 0.936,
      "quoted": 0.9225
     },
     "unchecked": {
@@ -771,15 +771,15 @@
    "ncaab|wake forest demon deacons|gardner-webb runnin' bulldogs|2026-12-16": 0,
    "ncaab|seattle u redhawks|austin peay governors|2026-12-16": 0,
    "ncaab|rice owls|college of biblical studies ambassadors|2026-12-16": -1,
-   "ncaab|columbia lions|norfolk state spartans|2026-12-16": 0,
-   "ncaab|georgia bulldogs|west georgia wolves|2026-12-16": 0,
-   "ncaab|rutgers scarlet knights|saint peter's peacocks|2026-12-16": 0,
-   "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": 0,
+   "ncaab|columbia lions|norfolk state spartans|2026-12-16": 1.08,
+   "ncaab|georgia bulldogs|west georgia wolves|2026-12-16": 1.0,
+   "ncaab|rutgers scarlet knights|saint peter's peacocks|2026-12-16": 1.01,
+   "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": 1.01,
    "football|beerschot va|club brugge ii|2026-12-16": 1.25,
    "nba|boston celtics|washington wizards|2026-12-17": 1.15,
-   "nba|oklahoma city thunder|sacramento kings|2026-12-17": -1,
-   "nba|houston rockets|milwaukee bucks|2026-12-17": -1,
-   "ncaab|miami hurricanes|alcorn state braves|2026-12-17": 0,
+   "nba|oklahoma city thunder|sacramento kings|2026-12-17": 1.1,
+   "nba|houston rockets|milwaukee bucks|2026-12-17": 1.08,
+   "ncaab|miami hurricanes|alcorn state braves|2026-12-17": 1.0,
    "ncaab|toledo rockets|oakland golden grizzlies|2026-12-17": 0,
    "ncaab|the citadel bulldogs|toccoa falls eagles|2026-12-17": -1,
    "ncaab|wright state raiders|stetson hatters|2026-12-17": 0,
@@ -787,8 +787,8 @@
    "ncaab|ucf knights|florida international panthers|2026-12-17": -1,
    "ncaab|saint joseph's hawks|maryland eastern shore hawks|2026-12-17": 0,
    "ncaab|james madison dukes|georgia state panthers|2026-12-17": 0,
-   "ncaab|st. bonaventure bonnies|ualbany great danes|2026-12-17": 0,
-   "ncaab|syracuse orange|canisius golden griffins|2026-12-17": 0,
+   "ncaab|st. bonaventure bonnies|ualbany great danes|2026-12-17": 1.02,
+   "ncaab|syracuse orange|canisius golden griffins|2026-12-17": 1.0,
    "ncaab|florida state seminoles|jacksonville dolphins|2026-12-17": 0,
    "ncaab|butler bulldogs|south carolina upstate spartans|2026-12-17": 0,
    "ncaab|chattanooga mocs|south carolina state bulldogs|2026-12-17": 0,
