@@ -117,6 +117,30 @@ class TestMovedInPool(unittest.TestCase):
         self.assertIn("- page: 11-28 A, B, U: at first prices in the pool, no result on file yet: U", out)
 
 
+class TestOlderDaysCounted(unittest.TestCase):
+    """16 Dec 2026 (night): the block named every differing group from rule
+    14's first day and grew about 500 characters a day; the review stood 168
+    characters under BODY_MAX. Groups of the last FIDELITY_FULL_DAYS days are
+    named; earlier ones are counted in the tally and in one closing line."""
+    def test_older_groups_counted_not_named(self):
+        rec = {"cardLiveRule": 14, "days": [
+            {"date": "2026-11-21", "groups": [grp(["A", "B", "C"]), grp(["D", "E", "F"], status="lost")]},
+            {"date": "2026-11-30", "groups": [grp(["J", "K", "L"])]}]}
+        r = rep([("2026-11-21", ["A", "B", "C"]), ("2026-11-21", ["A", "D", "Q"]), ("2026-11-30", ["J", "K", "M"])],
+                {"2026-11-21": {p: "" for p in "ABCDEFQ"}, "2026-11-30": {p: "" for p in "JKLM"}})
+        r["to"] = "2026-12-01"
+        out = C.fidelity_why(rec, r, None, today_="2026-12-01", archive="/nonexistent", full_days=3)
+        self.assertIn("did not rebuild 2 of the page's group(s)", out[0])          # both days counted
+        self.assertIn("- page: 11-30 J, K, L: at first prices every pick clear", out)
+        self.assertFalse(any("D, E, F" in x or "A, D, Q" in x for x in out))      # the older day not named
+        self.assertEqual(out[-1], "- earlier, 11-21 to 11-21: 1 page group(s) and 1 replay-only group(s) differ, "
+                                  "counted above, not named (the last 3 days are named in full)")
+
+    def test_all_named_inside_the_window(self):
+        out = C.fidelity_why(REC, FIRST, CLOSE, today_="2026-11-24", archive="/nonexistent", full_days=7)
+        self.assertFalse(any(x.startswith("- earlier") for x in out))
+
+
 class TestLegFaults(unittest.TestCase):
     def test_reason_without_the_name_and_sport_off_left_out(self):
         G = R.G
