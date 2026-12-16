@@ -607,7 +607,25 @@ def af_same(af_name, board_name):
     # score, and a name that reduces to a bare city never counts.
     import sources as S
     na, nb = S._norm(af_name or ""), S._norm(board_name or "")
-    return bool(na) and na == nb and not S._bare_place(na)
+    if bool(na) and na == nb and not S._bare_place(na): return True
+    # 16 Dec 2026 (03:14 UTC build): Brighton & Hove Albion v Chelsea, Women's
+    # Super League, noFixture beside "Brighton W v Chelsea W". API-Football
+    # marks a women's side with a trailing " W"; "Chelsea W" already read as
+    # Chelsea (one name inside the other), "Brighton W" and "Tottenham W" did
+    # not. The suffix is dropped and the same reads asked again; the other
+    # name and the kick-off must still agree, as before.
+    base = _women_base(af_name)
+    return bool(base) and af_same(base, board_name)
+
+
+def _women_base(name):
+    """API-Football's women's spelling without its " W" ("Brighton W" ->
+    "Brighton"), else None. Only the exact trailing token, never a W inside
+    a name."""
+    n = (name or "").strip()
+    if n.endswith(" W") and len(n) > 2:
+        return n[:-2].strip() or None
+    return None
 
 def _next_day(d):
     from datetime import date as _date
