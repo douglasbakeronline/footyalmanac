@@ -1,0 +1,56 @@
+{
+ "football|beerschot va|club brugge ii": {
+  "at": "2026-12-16T12:44:47Z",
+  "away": "Club Brugge II",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Beerschot VA",
+  "news": "nothing significant",
+  "numbers": "Beerschot 1st, played 13, 36 points, goals 36-12, home six wins from six; won 2-1 at Seraing on 12 December. Club NXT 12th of 15, played 12, 13 points, goals 18-25, one win in their last five.",
+  "pick": "Beerschot VA",
+  "reads": 1,
+  "reason": "Beerschot lead the table with twelve wins from thirteen and six from six at home; Club NXT sit twelfth of fifteen and lost at Lokeren.",
+  "sources": [
+   {
+    "title": "Stand 2e klasse 2026/2027",
+    "url": "https://www.voetbalkrant.com/belgie/2e-klasse/stand"
+   },
+   {
+    "title": "Challenger Pro League: le Beerschot enregistre un nouveau succes a Seraing",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/challenger-pro-league-le-beerschot-enregistre-un-nouveau-succes-a-seraing-hasselt-domine-les-rsca-futures-N4XZNA4SORA6FC4MPXV54OS6DY/"
+   },
+   {
+    "title": "Beerschot v Club Brugge NXT",
+    "url": "https://www.fotmob.com/matches/beerschot-vs-club-brugge-nxt/jp0a1enl"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-16T19:00:00Z"
+ },
+ "tennis|liv boulard|lisa pigato": {
+  "at": "2026-12-16T12:44:47Z",
+  "away": "Lisa Pigato",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Liv Boulard",
+  "news": "nothing significant",
+  "numbers": "Pigato seeded 6, ranked 115, won round one 4-6 6-3 6-4. Boulard unseeded qualifier, ranking not found, led 6-1 when her round-one match ended by retirement.",
+  "pick": "Lisa Pigato",
+  "reads": 1,
+  "reason": "Pigato is the sixth seed, ranked 115, and won her opener in three sets; Boulard is a qualifier who advanced when her opponent retired.",
+  "sources": [
+   {
+    "title": "Limoges 125 2026 main draw",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Limoges 125 2026 order of play",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/OP.pdf"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-16T16:30:00Z"
+ }
+}

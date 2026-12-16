@@ -1,0 +1,77 @@
+{
+ "nba|houston rockets|milwaukee bucks": {
+  "at": "2026-12-16T12:44:47Z",
+  "away": "Milwaukee Bucks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Houston Rockets",
+  "news": "Alperen Sengun is listed day-to-day for Houston; Milwaukee list Jaime Jaquez out and Myles Turner out or day-to-day.",
+  "numbers": "Rockets 19-7, 4th in the West, 7-3 in their last ten but beaten in the last two. Bucks 5-22, 15th in the East, 4-6 in their last ten, four straight defeats.",
+  "pick": "Houston Rockets",
+  "reads": 1,
+  "reason": "Houston are 19-7 and fourth in the West with two days' rest; Milwaukee are 5-22 and have lost four in a row.",
+  "sources": [
+   {
+    "title": "Milwaukee Bucks at Houston Rockets, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330398-milwaukee-bucks-at-houston-rockets-2026-12-16/"
+   },
+   {
+    "title": "Bucks v Rockets prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5658/milwaukee-bucks-v-houston-rockets"
+   },
+   {
+    "title": "New York at Houston: Injury Report",
+    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T01:30:00Z"
+ },
+ "ncaab|chattanooga mocs|south carolina state bulldogs": {
+  "at": "2026-12-16T12:44:47Z",
+  "away": "South Carolina State Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Chattanooga Mocs",
+  "news": "nothing significant",
+  "numbers": "Chattanooga 7-4, home 5-2, away 2-2. South Carolina State 4-7, home 2-2, away 2-5.",
+  "pick": "Chattanooga Mocs",
+  "reads": 1,
+  "reason": "Chattanooga are 7-4 and 5-2 at home; South Carolina State are 4-7 and have lost five of seven away.",
+  "sources": [
+   {
+    "title": "South Carolina State at Chattanooga, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478746-south-carolina-state-bulldogs-at-tennessee-chattanooga-mocs-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:30:00Z"
+ },
+ "ncaab|miami hurricanes|alcorn state braves": {
+  "at": "2026-12-16T12:44:47Z",
+  "away": "Alcorn State Braves",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Miami Hurricanes",
+  "news": "nothing significant",
+  "numbers": "Miami 9-3, home 7-0, beat Alabama 101-68 on 2 December. Alcorn State 0-11, away 0-9.",
+  "pick": "Miami Hurricanes",
+  "reads": 1,
+  "reason": "Miami are 9-3 and unbeaten in seven at home, with a 33-point win over Alabama this month; Alcorn State have lost all eleven.",
+  "sources": [
+   {
+    "title": "Alcorn State at Miami, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478716-alcorn-state-braves-at-miami-hurricanes-2026-12-16/"
+   },
+   {
+    "title": "Alabama at Miami, 2 Dec 2026",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261202_BAMA@MIAMI/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ }
+}
