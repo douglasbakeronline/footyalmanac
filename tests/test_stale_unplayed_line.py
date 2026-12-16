@@ -40,5 +40,43 @@ class StaleLine(unittest.TestCase):
         self.assertIn("none recent", s)
 
 
+def _fx(day, st, home, away):
+    return {"fixture": {"date": f"{day}T11:00:00+00:00", "status": {"short": st}},
+            "teams": {"home": {"name": home}, "away": {"name": away}}}
+
+
+class StalePostponed(unittest.TestCase):
+    # 16 Dec 2026: Zlín v Plzeň (cze.1, 14 Dec) was postponed and had been
+    # read every build as a possible missing result.
+    rows = [("cze.1", "2026-12-14", "FC Fastav Zlín", "Viktoria Plzeň"),
+            ("sco.1", "2026-12-13", "Celtic", "Hibernian"),
+            ("nl.1", "2026-12-06", "ADO Den Haag", "SBV Excelsior")]
+
+    def test_marks_postponed_pair_only(self):
+        fx = [_fx("2026-12-14", "PST", "FK Zlin", "Plzen"),
+              _fx("2026-12-13", "NS", "Celtic", "Hibernian"),
+              _fx("2026-12-06", "PST", "Ajax", "SBV Excelsior")]
+        dead = build.stale_postponed(self.rows, fx)
+        self.assertEqual(dead, {self.rows[0]: "PST"})
+        s = build.stale_unplayed_line(self.rows, date(2026, 12, 15), dead)
+        self.assertIn("Viktoria Plzeň (PST at API-Football)", s)
+        self.assertIn("1 listed postponed or off by API-Football", s)
+        self.assertNotIn("Hibernian (", s)
+
+    def test_played_listing_wins(self):
+        fx = [_fx("2026-12-14", "PST", "FK Zlin", "Plzen"),
+              _fx("2026-12-12", "FT", "FK Zlin", "Plzen")]
+        self.assertEqual(build.stale_postponed(self.rows[:1], fx), {})
+
+    def test_outside_near_days(self):
+        fx = [_fx("2026-12-01", "PST", "FK Zlin", "Plzen")]
+        self.assertEqual(build.stale_postponed(self.rows[:1], fx), {})
+
+    def test_no_dead_keeps_old_wording(self):
+        s = build.stale_unplayed_line(self.rows, date(2026, 12, 15), {})
+        self.assertNotIn("listed postponed", s)
+        self.assertIn("the source may hold a postponed date: cze.1", s)
+
+
 if __name__ == "__main__":
     unittest.main()

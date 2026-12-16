@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-stale-postponed: the stale-fixtures warning names API-Football's postponements (tag pending)
+
+**What changed for a reader:** nothing on the page. The build log's "unplayed fixture(s) dated before ... are not on the board" warning now marks a row API-Football lists postponed, cancelled, abandoned or suspended ("(PST at API-Football)") and counts them in its headline, so a session reads the unmarked rows as the possible missing results.
+
+**Evidence:** the 15 Dec 21:05 UTC build named Zlín v Plzeň (cze.1, 14 Dec) and Saint Johnstone v Rangers among eight core rows; both had been chased as missing results, and Zlín v Plzeň was postponed. `claude/stale-postponed-mark-2026-12-16.md`. Tests: four more in `tests/test_stale_unplayed_line.py` (only the postponed pair marked, a played listing wins, a listing outside 3 days not read, the old wording kept with nothing marked); the full suite and `nametest.py` pass; the fast build runs.
+
+**Files:** `build.py` (`stale_postponed`, `_stale_tokens`, `STALE_DEAD_*`, `stale_unplayed_line(dead=)`), `tests/test_stale_unplayed_line.py`, `claude/stale-postponed-mark-2026-12-16.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the board, the ratings, the fills, the record; the Card's rule (`CARD_RULE` 14). No API call is added (cached day files only).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-15-withdrawn-untimed-legs: a withdrawn Card group's football leg is settled from an untimed ledger row (tag pending)
 
 **What changed for a reader:** the nightly review's withdrawn Card groups and the Bets tab's withdrawn tally (More numbers) no longer leave FC Porto (13 Dec, won 3-2) and VfB Stuttgart (12 Dec, won 2-1) "pending" for good. The 13 Dec group (Hearts, Union Saint-Gilloise, Porto at 2.50, withdrawn when Porto shortened to 1.14) now reads won. Withdrawn groups from 26 Nov: 6 of 17 won v 6.74 expected, -15.9% at the page's stakes (was 5 of 16, -26.3%).

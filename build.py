@@ -2759,7 +2759,12 @@ def main():
         if why_line:
             print(why_line, file=sys.stderr)
     if stale_unplayed:
-        print(stale_unplayed_line(stale_unplayed, start), file=sys.stderr)
+        try:
+            dead = stale_postponed(stale_unplayed, S.af_cached_fixtures(
+                start - timedelta(days=STALE_DEAD_BACK), start + timedelta(days=STALE_DEAD_NEAR)))
+        except Exception:                # a log line: never stop the board
+            dead = {}
+        print(stale_unplayed_line(stale_unplayed, start, dead), file=sys.stderr)
 
     # Backstop against the same fixture arriving from two competitions or two
     # sources. Keyed on the teams and the date, so a genuine two-legged tie on
@@ -2976,7 +2981,58 @@ STALE_SHOW = 12       # rows named in the warning
 STALE_OLD_DAYS = 180  # older than this: most likely a past season's leftover
 
 
-def stale_unplayed_line(rows, start):
+# 16 Dec 2026: the warning named Czech, Scottish and Dutch rows every build
+# (Zlín v Plzeň, Celtic v Hibernian, Saint Johnstone v Rangers) and sessions
+# chased each as a possible missing result; Zlín v Plzeň was postponed (the
+# Chance Liga's listing: "Reporté"). API-Football's cached day files carry the
+# status, so a row it lists postponed, cancelled, abandoned or suspended
+# (sources.AF_DEAD) within STALE_DEAD_NEAR days of the row's date says so.
+# Log only, no call: the day files are the ones the build has already read.
+STALE_DEAD_BACK = 60   # days before the window the cached files are read for
+STALE_DEAD_NEAR = 3    # days either side of the row's date
+STALE_GENERIC = {"fc", "fk", "sk", "cf", "ac", "afc", "sc", "cd", "club", "united", "city",
+                 "real", "sporting", "athletic", "de", "the", "and", "1905"}
+
+
+def _stale_tokens(name):
+    return {t for t in S._norm(name or "").split() if len(t) >= 4 and t not in STALE_GENERIC}
+
+
+def stale_postponed(rows, fixtures):
+    """{(league, date, home, away): status} for the stale rows API-Football's
+    cached fixtures list as postponed or worse: same pair, home and away each
+    sharing a distinctive word with the board's name, within STALE_DEAD_NEAR
+    days. A pair listed both dead and played (a re-arranged game) is not marked."""
+    by_day = defaultdict(list)
+    for f in fixtures:
+        when = ((f.get("fixture") or {}).get("date") or "")[:10]
+        st = ((f.get("fixture") or {}).get("status") or {}).get("short")
+        tm = f.get("teams") or {}
+        h, a = ((tm.get("home") or {}).get("name"), (tm.get("away") or {}).get("name"))
+        if when and h and a:
+            by_day[when].append((st, _stale_tokens(h), _stale_tokens(a)))
+    out = {}
+    for row in rows:
+        code, d, home, away = row
+        th, ta = _stale_tokens(home), _stale_tokens(away)
+        if not th or not ta:
+            continue
+        try:
+            d0 = date.fromisoformat(d)
+        except (TypeError, ValueError):
+            continue
+        seen = set()
+        for k in range(-STALE_DEAD_NEAR, STALE_DEAD_NEAR + 1):
+            for st, fh, fa in by_day.get((d0 + timedelta(days=k)).isoformat(), []):
+                if th & fh and ta & fa:
+                    seen.add(st)
+        dead = seen & S.AF_DEAD
+        if dead and not (seen & S.AF_PLAYED):
+            out[row] = sorted(dead)[0]
+    return out
+
+
+def stale_unplayed_line(rows, start, dead=None):
     """The warning for unplayed fixtures dated before the window, newest first
     (26 Nov 2026: it named the first 12 in league order, so two 2024 and 2025
     Australian and Belarusian leftovers took places while this month's
@@ -2992,13 +3048,17 @@ def stale_unplayed_line(rows, start):
     core = [r for r in recent if not str(r[0]).startswith("af.")]
     recent = core + [r for r in recent if str(r[0]).startswith("af.")]
     old = len(rows) - len(recent)
-    named = "; ".join(f"{c} {d} {h} v {a}" for c, d, h, a in recent[:STALE_SHOW])
+    dead = dead or {}
+    named = "; ".join(f"{c} {d} {h} v {a}" + (f" ({dead[(c, d, h, a)]} at API-Football)"
+                                             if (c, d, h, a) in dead else "")
+                      for c, d, h, a in recent[:STALE_SHOW])
     more = len(recent) - min(len(recent), STALE_SHOW)
     tail = (f"; and {more} more" if more else "") + (
         f"; {old} more dated over {STALE_OLD_DAYS} days back (most likely a past season's file)" if old else "")
     return (f"::warning::{len(rows)} unplayed fixture(s) dated before {start} "
             f"are not on the board ({len(core)} outside the wider af.* leagues, named first); "
-            f"the source may hold a postponed date: "
+            + (f"{len(dead)} listed postponed or off by API-Football; " if dead else "")
+            + f"the source may hold a postponed date: "
             + (named or "none recent") + tail)
 
 if __name__ == "__main__":
