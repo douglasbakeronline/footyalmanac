@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T20:30:21Z",
+ "graded": "2026-12-16T21:10:09Z",
  "overall": {
   "groups": 170,
   "settled": 168,
@@ -7,8 +7,8 @@
   "z": -2.55,
   "lost": 121,
   "pending": 2,
-  "legs": 587,
-  "legsWon": 418,
+  "legs": 589,
+  "legsWon": 420,
   "returned": 119.08,
   "staked": 168,
   "returnedBest": 122.63,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 216,
-   "won": 184,
-   "rate": 0.8519,
-   "quoted": 0.8757,
-   "returned": 204.24,
-   "ret": -0.0544
+   "n": 217,
+   "won": 185,
+   "rate": 0.8525,
+   "quoted": 0.8755,
+   "returned": 205.49,
+   "ret": -0.053
   },
   "notAtBook": {
    "n": 429,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 66,
-     "won": 55,
-     "rate": 0.8333,
-     "quoted": 0.8272,
-     "returned": 64.87,
-     "ret": -0.0171
+     "n": 67,
+     "won": 56,
+     "rate": 0.8358,
+     "quoted": 0.827,
+     "returned": 66.12,
+     "ret": -0.0131
     },
     "notAtBook": {
      "n": 13,
@@ -860,12 +860,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 102,
-   "landed": 80,
-   "rate": 0.7843,
-   "model": 0.8054,
-   "fair": 0.7698,
-   "zModel": -0.56
+   "legs": 103,
+   "landed": 81,
+   "rate": 0.7864,
+   "model": 0.8055,
+   "fair": 0.7691,
+   "zModel": -0.51
   },
   "caution": {
    "legs": 88,
@@ -885,12 +885,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 88,
-    "landed": 71,
-    "rate": 0.8068,
-    "model": 0.8183,
-    "fair": 0.7841,
-    "zModel": -0.29
+    "legs": 89,
+    "landed": 72,
+    "rate": 0.809,
+    "model": 0.8182,
+    "fair": 0.7832,
+    "zModel": -0.23
    },
    "caution": {
     "legs": 47,
@@ -1421,8 +1421,8 @@
   "z": -1.91,
   "lost": 22,
   "pending": 1,
-  "legs": 104,
-  "legsWon": 76,
+  "legs": 105,
+  "legsWon": 77,
   "returned": 17.29,
   "staked": 29,
   "returnedBest": 17.83,
@@ -1446,8 +1446,8 @@
   "z": 1.46,
   "lost": 1,
   "pending": 1,
-  "legs": 20,
-  "legsWon": 19,
+  "legs": 21,
+  "legsWon": 20,
   "returned": 6.36,
   "staked": 4,
   "returnedBest": 6.87,
@@ -1793,9 +1793,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Shuai Zhang",
@@ -1851,8 +1851,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8155,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-0",
        "opp": 8.01,
        "rule12Fault": null,
        "r12": false
@@ -1919,9 +1919,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Lisa Pigato",
@@ -1957,8 +1957,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8155,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "4-0",
        "opp": 8.55,
        "rule12Fault": null,
        "r12": false
