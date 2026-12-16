@@ -320,3 +320,7 @@ Check season 4,476 legs. Legs 2, 4 and 6 points above fair landed -1.5 / -2.1 / 
 ## Leg properties, seventh look (8 Dec 2026)
 
 No new rule. Pool about 115 real-priced football 65%+ legs, under the 250 the Rule 3 gates need; no outcomes read. See `claude/leg-property-seventh-2026-12-08.md`.
+
+## Edge over the price, eighth run (16 Dec 2026)
+
+Check season 4,785 legs. Legs 2, 4 and 6 points above fair landed -0.8 / -1.2 / -1.9 on fit (n 6,393 / 3,902 / 2,429) and -1.0 / -1.6 / -1.4 on check (n 1,864 / 1,180 / 765); no cell with 250+ legs positive on both seasons; control +2.4 / +1.3. There is no edge and no value-leg rule. See `claude/odds-edge-retest-2026-12-16.md`.
