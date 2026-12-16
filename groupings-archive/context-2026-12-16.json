@@ -143,6 +143,36 @@
   ],
   "verdict": "clear"
  },
+ "Columbia Lions v Norfolk State Spartans|Columbia Lions": {
+  "at": "2026-12-16T09:00:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant reported for either side in the sources found.",
+  "numbers": "Columbia are 8-4 overall and 4-3 at home, averaging 74.4 points and allowing 68.7 over their last 10 (7-3); their last-six record was not found. Norfolk State are 4-10, 0-8 on the road, scoring 67.4 per game; their last-six record and Ivy-style standings were not found.",
+  "reads": 1,
+  "reason": "Columbia host a 4-10 Norfolk State side on an eight-game road losing streak, with no absences or other flags found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Norfolk State plays Columbia on 8-game road skid - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/norfolk-state-plays-columbia-8-092252297.html"
+   },
+   {
+    "title": "2026-27 Columbia Lions Basketball Schedule & Scores - FOX Sports",
+    "url": "https://www.foxsports.com/college-basketball/columbia-lions-team-schedule"
+   },
+   {
+    "title": "Norfolk State Spartans 2026-27 Regular Season NCAAM Fixtures - ESPN",
+    "url": "https://www.espn.in/mens-college-basketball/team/schedule/_/id/2450"
+   },
+   {
+    "title": "Columbia Lions men's basketball - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Lions_men%27s_basketball"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Houston Rockets v Milwaukee Bucks|Houston Rockets": {
   "at": "2026-12-16T00:56:17Z",
   "call": "doubt",
