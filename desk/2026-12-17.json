@@ -1,32 +1,24 @@
 {
  "nba|boston celtics|washington wizards": {
-  "at": "2026-12-16T12:48:24Z",
+  "at": "2026-12-16T20:51:57Z",
   "away": "Washington Wizards",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Boston Celtics",
-  "news": "Tatum, Pritchard and Mitchell Robinson sat out Monday for rest or personal reasons and are listed day-to-day; Washington are without Vukcevic, Champagnie and Watkins.",
-  "numbers": "Celtics 18-8 on the last table found, 1st in the East, winners of their last five listed games including 134-103 over Washington. Wizards 9-17, 13th in the East, two wins in their last five.",
+  "news": "Jayson Tatum and Mitchell Robinson return to the rotation after sitting out Monday's win over Washington.",
+  "numbers": "Celtics 18-8, first in the East, beat Washington 134-103 on Monday without three regulars. Wizards 9-17.",
   "pick": "Boston Celtics",
-  "reads": 1,
+  "reads": 2,
   "reason": "Boston lead the East, beat Washington 134-103 on Monday while resting Tatum, and have had a day off; the Wizards are 9-17.",
   "sources": [
    {
-    "title": "Washington Wizards at Boston Celtics, game page",
-    "url": "https://africa.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
+    "title": "Celtics get Jayson Tatum back for December 16 rematch with Wizards",
+    "url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-back-december-221255794.html"
    },
    {
-    "title": "Wizards vs Celtics scoreboard and schedules",
-    "url": "https://www.si.com/nba/scoreboard/wizards-vs-celtics-12-14-2026-1833"
-   },
-   {
-    "title": "NBA Injuries",
-    "url": "https://www.espn.com/nba/injuries?mm-view=app"
-   },
-   {
-    "title": "Wizards v Celtics prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5647/washington-wizards-v-boston-celtics"
+    "title": "Celtics injury report for Wednesday's game v Wizards",
+    "url": "https://sports.yahoo.com/nba/articles/celtics-injury-report-starter-added-215143645.html"
    }
   ],
   "sport": "nba",
@@ -91,7 +83,7 @@
   "start": "2026-12-17T01:00:00Z"
  },
  "nba|oklahoma city thunder|sacramento kings": {
-  "at": "2026-12-16T12:48:24Z",
+  "at": "2026-12-16T20:51:57Z",
   "away": "Sacramento Kings",
   "by": "desk",
   "call": "doubt",
@@ -99,27 +91,19 @@
    "standing"
   ],
   "home": "Oklahoma City Thunder",
-  "news": "Jalen Williams, Holmgren and Wallace are long-term absentees and Hartenstein is day-to-day; Gilgeous-Alexander is fit and scored 32 on Sunday.",
-  "numbers": "Thunder 13-12, 10th in the West, three wins in their last five, beat Toronto 116-110 on 13 December. Kings 3-21, 15th in the West.",
+  "news": "Jalen Williams, Holmgren, Wallace and Sorber are out and Hartenstein is questionable with back spasms; Gilgeous-Alexander is not on the report. Kings list Ben Simmons out and Keegan Murray day-to-day.",
+  "numbers": "Thunder 13-12, 10th in the West, 7-4 at home, 4-6 in their last ten, won their last two. Kings 3-21.",
   "pick": "Oklahoma City Thunder",
-  "reads": 1,
+  "reads": 2,
   "reason": "Oklahoma City are only 13-12 and tenth in the West, with Jalen Williams, Chet Holmgren and Cason Wallace out; Sacramento are bottom at 3-21.",
   "sources": [
    {
-    "title": "Oklahoma City Thunder team page",
-    "url": "https://www.squawka.com/ca/nba/teams/oklahoma-city-thunder/"
+    "title": "Oklahoma City Thunder announce injury report v Sacramento Kings, 16 Dec",
+    "url": "https://sports.yahoo.com/nba/articles/oklahoma-city-thunder-announce-injury-172715640.html"
    },
    {
-    "title": "NBA Injuries",
-    "url": "https://www.espn.com/nba/injuries?mm-view=app"
-   },
-   {
-    "title": "Kings v Thunder prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5657/sacramento-kings-v-oklahoma-city-thunder"
-   },
-   {
-    "title": "OKC Thunder v Phoenix Suns preview, December 10 2026",
-    "url": "https://www.news9.com/oklahoma-city-thunder/okc-thunder-phoenix-suns-preview-december-10-2026-how-to-watch"
+    "title": "Kings v Thunder injury report, 16 Dec",
+    "url": "https://1340thegame.iheart.com/content/2026-12-16-kings-vs-thunder-injury-report-dec-16/"
    }
   ],
   "sport": "nba",
@@ -157,7 +141,7 @@
   "start": "2026-12-17T00:00:00Z"
  },
  "nba|toronto raptors|san antonio spurs": {
-  "at": "2026-12-16T12:51:20Z",
+  "at": "2026-12-16T20:51:57Z",
   "away": "San Antonio Spurs",
   "by": "desk",
   "call": "doubt",
@@ -165,23 +149,15 @@
    "rotation"
   ],
   "home": "Toronto Raptors",
-  "news": "Spurs list De'Aaron Fox, Dylan Harper, Keldon Johnson, Luke Kornet and Jayden Quaintance out; Toronto are without Kawhi Leonard and Trayce Jackson-Davis.",
-  "numbers": "Spurs 21-5 or 22-5 and 1st in the West, 8-2 in their last ten, won 117-113 at Cleveland on 15 December. Raptors 10-15, 8th in the East, 5-5 in their last ten, two straight defeats.",
+  "news": "Wembanyama (glute) and Harper (ankle) are questionable; Fox, Tobias Harris, Keldon Johnson, Kornet and Quaintance are out. Toronto are without Kawhi Leonard and Jackson-Davis, with Murray-Boyles questionable.",
+  "numbers": "Spurs 22-5, won at Cleveland on Tuesday. Raptors 10-15, eighth in the East, lost 110-99 at Charlotte last time out.",
   "pick": "San Antonio Spurs",
-  "reads": 1,
+  "reads": 2,
   "reason": "San Antonio won at Cleveland last night, so this is the second night of a back-to-back, with Fox, Harper, Keldon Johnson and Kornet out.",
   "sources": [
    {
-    "title": "San Antonio Spurs at Toronto Raptors, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/nba/14330393-san-antonio-spurs-at-toronto-raptors-2026-12-16/"
-   },
-   {
-    "title": "Cleveland Cavaliers at Orlando Magic, game page with Cavaliers results",
-    "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
-   },
-   {
-    "title": "Spurs v Raptors prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5653/san-antonio-spurs-v-toronto-raptors"
+    "title": "Spurs-Raptors injury report: Wemby and Harper questionable, five Spurs out",
+    "url": "https://airalamo.com/spurs-raptors-injury-report-wemby-and-harper-are-questionable-five-spurs-are-out-and-kawhi-sits-again"
    }
   ],
   "sport": "nba",
