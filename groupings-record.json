@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T09:02:03Z",
+ "graded": "2026-12-16T09:10:06Z",
  "overall": {
   "groups": 171,
   "settled": 171,
@@ -777,8 +777,8 @@
    "ncaab|georgetown hoyas|sacred heart pioneers|2026-12-16": 1.01,
    "football|beerschot va|club brugge ii|2026-12-16": 1.25,
    "nba|boston celtics|washington wizards|2026-12-17": 1.15,
-   "nba|oklahoma city thunder|sacramento kings|2026-12-17": 1.1,
-   "nba|houston rockets|milwaukee bucks|2026-12-17": 1.08,
+   "nba|oklahoma city thunder|sacramento kings|2026-12-17": 1.12,
+   "nba|houston rockets|milwaukee bucks|2026-12-17": 1.1,
    "ncaab|miami hurricanes|alcorn state braves|2026-12-17": 1.0,
    "ncaab|toledo rockets|oakland golden grizzlies|2026-12-17": 0,
    "ncaab|the citadel bulldogs|toccoa falls eagles|2026-12-17": -1,
@@ -789,7 +789,7 @@
    "ncaab|james madison dukes|georgia state panthers|2026-12-17": 0,
    "ncaab|st. bonaventure bonnies|ualbany great danes|2026-12-17": 1.02,
    "ncaab|syracuse orange|canisius golden griffins|2026-12-17": 1.0,
-   "ncaab|florida state seminoles|jacksonville dolphins|2026-12-17": 0,
+   "ncaab|florida state seminoles|jacksonville dolphins|2026-12-17": 1.01,
    "ncaab|butler bulldogs|south carolina upstate spartans|2026-12-17": 0,
    "ncaab|chattanooga mocs|south carolina state bulldogs|2026-12-17": 0,
    "ncaab|western kentucky hilltoppers|lipscomb bisons|2026-12-17": 0,
@@ -1356,7 +1356,7 @@
   }
  },
  "cardWithdrawn": {
-  "groups": 20,
+  "groups": 21,
   "settled": 17,
   "won": 6,
   "expected": 6.7364,
