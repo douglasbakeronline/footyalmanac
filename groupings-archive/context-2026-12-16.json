@@ -29,6 +29,163 @@
   ],
   "verdict": "clear"
  },
+ "Boston Celtics v Washington Wizards|Boston Celtics": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Tatum and Robinson are back from rest and Pritchard is probable, with only Derrick White doubtful for rest; Wizards are without Champagnie, Vukcevic and Watkins, and Sarr is questionable.",
+  "numbers": "Celtics 18-8, top of the East, 7-2 at home, on a nine-game winning streak (the Cup final included). Wizards 9-17, 13th in the East, 5-9 away, lost six of their last 10 with a 27th-ranked net rating of -6.3. Points for and against were not found for either side.",
+  "reads": 1,
+  "reason": "Tatum and Robinson are cleared to return, only Derrick White is doubtful for rest, and Boston has won nine straight, including 134-103 on Monday, against a 9-17 Wizards side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Wizards vs. Celtics Injury Report - Athlon Sports",
+    "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
+   },
+   {
+    "title": "Boston Celtics provide encouraging injury update after NBA Cup win - Basketnews",
+    "url": "https://basketnews.com/news-261325-boston-celtics-provide-encouraging-injury-update-after-nba-cup-win.html"
+   },
+   {
+    "title": "Wizards at Celtics preview - Bullets Forever",
+    "url": "https://www.bulletsforever.com/washington-wizards-preview/74817/wizards-at-celtics-preview-washington-gets-second-chance-in-boston"
+   },
+   {
+    "title": "Derrick White status update ahead of Washington - TalkBasket",
+    "url": "https://www.talkbasket.net/234306-derrick-white-status-update-ahead-of-washington"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Brooklyn Nets v Dallas Mavericks|Dallas Mavericks": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Irving (thumb fracture) is listed day-to-day, P.J. Washington (hand) and Jett Howard (knee) are doubtful, and Dereck Lively II is out; Brooklyn are without Moritz Wagner and Nolan Traore, and Trey Murphy III is day-to-day.",
+  "numbers": "Dallas are 14-10 and were eighth in the West before beating Milwaukee on Monday; they scored 2592 and conceded 2575 in their first 23 games, and went 3-3 in their last six. Brooklyn are 8-16 and 13th in the East, scoring 111.0 and conceding 116.8, and one source says they have won four of their last five.",
+  "reads": 1,
+  "reason": "Dallas played Monday in Dallas and flies to Brooklyn on one day's rest, with Kyrie Irving unsure with a thumb fracture, against a Nets side that has won four of five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mavericks vs. Nets (Dec 16, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910122/mavericks-nets"
+   },
+   {
+    "title": "Mavericks Announce Kyrie Irving News on Tuesday - Athlon",
+    "url": "https://athlonsports.com/nba/dallas-mavericks/kyrie-irving-injury-status-mavericks-nets-december-16-2026"
+   },
+   {
+    "title": "Mavericks at Nets Prediction and Odds for Dec. 16",
+    "url": "https://og.com/learn/mavericks-at-nets-prediction"
+   },
+   {
+    "title": "Bucks' Rollins and Mavericks' Washington ejected after late-game altercation",
+    "url": "https://www.chron.com/sports/article/bucks-rollins-and-mavericks-washington-ejected-22581634.php"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Houston Rockets v Milwaukee Bucks|Houston Rockets": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "VanVleet is out with knee management and Sengun is listed out or questionable with illness; Bucks are without Myles Turner, with Kyle Kuzma and Jaime Jaquez Jr. also out.",
+  "numbers": "Houston are 19-7, 4th in the West and 13-2 at home, with 7-3 over the last 10 and a last six of L, L, W, W, W, W. Milwaukee are 5-22, 15th in the East, 1-12 away, on a four-game losing streak and allowing 118.8 points a game.",
+  "reads": 1,
+  "reason": "Fred VanVleet is out and MVP candidate Alperen Sengun is ill and doubtful; Houston lost to the Knicks without both, though the Bucks are 5-22.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Milwaukee faces Houston, aims to break 4-game skid - ABC News",
+    "url": "https://abcnews.com/Sports/wireStory/milwaukee-faces-houston-aims-break-4-game-skid-138932906"
+   },
+   {
+    "title": "Rockets' Alperen Sengun: Iffy for Wednesday's tilt vs. Bucks - CBS Sports",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/rockets-alperen-sengun-iffy-for-wednesdays-tilt-vs-bucks/"
+   },
+   {
+    "title": "Knicks 113-107 Rockets (Dec 14, 2026) Game Recap - ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910111"
+   },
+   {
+    "title": "Milwaukee Bucks Look to Snap Four-Game Losing Streak vs. Houston Rockets - ByteWire News",
+    "url": "https://bytewire.news/milwaukee-bucks-look-to-snap-four-game-losing-streak-vs-houston-rockets/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Julia Avdeeva v Shuai Zhang|Shuai Zhang": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, withdrawal or illness report found for either player, though no confirmed late news was located.",
+  "numbers": "Zhang is ranked 95 and won 7 of her last 10 matches; Avdeeva is ranked 191 and won 3 of her last 10. Last-six results and season records were not found for either player.",
+  "reads": 1,
+  "reason": "Shuai Zhang is the seeded 4th player, ranked about 95, against Julia Avdeeva, a qualifier ranked about 191; no injury or form flag found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026 Open de Limoges - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Open_de_Limoges"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Overview - WTA",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
+   },
+   {
+    "title": "Julia Avdeeva vs Shuai Zhang H2H & Prediction",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Julia_Avdeeva/Shuai_Zhang/"
+   },
+   {
+    "title": "Shuai Zhang vs. Julia Avdeeva Odds & Prediction, Dec 16",
+    "url": "https://kalshi.com/markets/kxwtachallengermatch/zhang-vs-avdeeva/kxwtachallengermatch-26dec16zhaavd"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "New Orleans Pelicans v New York Knicks|New York Knicks": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Knicks are without Miles McBride and Jordan Clarkson, Mohamed Diawara is day-to-day and Jalen Brunson's wrist is a concern; Pelicans are without Bennedict Mathurin and Karlo Matkovic.",
+  "numbers": "Knicks are 14-12, 7th in the East, scoring 2,843 and conceding 2,763 points, 7-6 away, 4-6 in their last 10 and 2-3 in their last five. Pelicans are 8-19, 12th in the West, scoring 114.4 and conceding 120.8 per game, 2-8 in their last 10 and on a 4-game home losing streak.",
+  "reads": 1,
+  "reason": "Knicks have won only two of their last six and play on one day's rest after Monday's game in Houston. Brunson's wrist is also a worry, and McBride and Clarkson are out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Knicks vs. Pelicans Injury Report: 5 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/new-orleans-pelicans/new-york-knicks-vs-new-orleans-pelicans-injury-report-december-16-2026"
+   },
+   {
+    "title": "Knicks vs. Pelicans (Dec 16, 2026) Pregame - ESPN",
+    "url": "https://www.espn.com/nba/preview/_/gameId/401910126"
+   },
+   {
+    "title": "Knicks Standings 2026-27: New York Knicks Record & Atlantic",
+    "url": "https://standingstoday.com/nba/teams/new-york-knicks/"
+   },
+   {
+    "title": "New Orleans Pelicans Conference Standings - NBA",
+    "url": "https://www.foxsports.com/nba/new-orleans-pelicans-team-standings"
+   }
+  ],
+  "verdict": "against"
+ },
  "Richards Bay v Orlando Pirates|Orlando Pirates": {
   "at": "2026-12-15T08:38:08Z",
   "call": "avoid",
@@ -61,5 +218,98 @@
    }
   ],
   "verdict": "against"
+ },
+ "S\u0259bail v Baku Sportinq|S\u0259bail": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing confirmed: no current injury, suspension, line-up or manager information was found for either side.",
+  "numbers": "S\u0259bail are listed 4th and Baku Sportinq 11th in the league, per one current preview page. Points, goals for and against, and last-six results for both sides were not confirmed by a current source.",
+  "reads": 1,
+  "reason": "I could not find reliable current team news or full recent form for this 16 December 2026 fixture, so I cannot call it safely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sabail FC vs Baku Sportinq FK Live Stream - Stats and Predictions",
+    "url": "https://www.footballstreams.com/matches/sabail-fc-vs-baku-sportinq-fk-20261216/"
+   },
+   {
+    "title": "\u0421\u0430\u0431\u0430\u0438\u043b - \u0411\u0430\u043a\u0443 \u0421\u043f\u043e\u0440\u0442\u0438\u043d\u0433: \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u044b 16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026",
+    "url": "https://kushvsporte.ru/event/7175722-sabail-baku-sporting"
+   },
+   {
+    "title": "\u0421\u0430\u0431\u0430\u0456\u043b - \u0411\u0430\u043a\u0443 \u0421\u043f\u0430\u0440\u0446\u0456\u043d\u0433",
+    "url": "https://by.tribuna.com/be/football/match/baku-sportinq-vs-sabail/"
+   },
+   {
+    "title": "S\u0259bail FK vs Baku Sporting FK live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/baku-sporting-fk-sebail-fk/JCRbsijWd"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Toronto Raptors v San Antonio Spurs|San Antonio Spurs": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "absence"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Spurs are without Fox (hamstring, several weeks), Johnson, Kornet and Jayden Quaintance, with Harper (ankle) day-to-day, while Toronto lacks Kawhi Leonard and RJ Barrett.",
+  "numbers": "Spurs were first in the West and the NBA-best 21-5 before the Cleveland game, 10-2 on the road, scoring 117.2 and conceding 106.7 a game, on a four-game winning streak. Raptors are 8-13 (4-7 at home) and lost 116-110 to Thunder on Dec 13; I couldn't confirm their last six or the Cleveland result.",
+  "reads": 1,
+  "reason": "Spurs play the second night of a back-to-back after Cleveland, with De'Aaron Fox out for weeks and Dylan Harper's ankle and Keldon Johnson and Luke Kornet also out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Spurs vs. Raptors (Dec 16, 2026) - ESPN (AU)",
+    "url": "https://www.espn.com.au/nba/game/_/gameId/401910123/spurs-raptors"
+   },
+   {
+    "title": "Spurs at Raptors Wed, Dec 16: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-16-sas-at-tor"
+   },
+   {
+    "title": "Tuesday's fantasy hoops adds and NBA bets - ESPN",
+    "url": "https://www.espn.com/fantasy/basketball/story/_/id/50790217/fantasy-basketball-tips-nba-betting-picks-today"
+   },
+   {
+    "title": "Wembanyama leads San Antonio against Cleveland after 46-point showing - ABC News",
+    "url": "https://abcnews.com/Sports/wireStory/wembanyama-leads-san-antonio-cleveland-after-46-point-138898414"
+   }
+  ],
+  "verdict": "against"
+ },
+ "\u015eahda\u011f v \u015eimal|\u015eahda\u011f": {
+  "at": "2026-12-16T00:56:17Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found; I found no confirmed line-ups, injury reports, or suspensions for this fixture.",
+  "numbers": "\u015eahda\u011f are first with 22 points after 10 rounds and had conceded only four goals by that stage; their current last-six run and goal tallies were not confirmed. \u015eimal are sixth on 11 points, and their 2026/27 goals and last six were not confirmed.",
+  "reads": 1,
+  "reason": "Table leaders \u015eahda\u011f host sixth-placed \u015eimal; no injury, suspension, rotation, or manager change was reported for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "\u015eahda\u011f vs \u015eimal: Fixture",
+    "url": "https://oddsbook.com/football/azerbaijan/birinci-dasta/sahdag-vs-simal/1630483/"
+   },
+   {
+    "title": "Fuzuli M\u0259mm\u0259dov interview (Apasport)",
+    "url": "https://apasport.az/azerbaycan/sifirdan-zirveye-zirveden-premyer-liqaya-fuzuli-memmedovla-musahibe-237981"
+   },
+   {
+    "title": "\u015eahda\u011f Qusar 6:0 win over Zaqatala (\u0130dman v\u0259 Biz)",
+    "url": "https://www.idman.biz/az/news/az-football/160299"
+   },
+   {
+    "title": "\u015eahda\u011f Qusar: Fixtures, Squad & Results",
+    "url": "https://www.worldfootball.net/teams/sahdag-qusar/"
+   }
+  ],
+  "verdict": "clear"
  }
 }
