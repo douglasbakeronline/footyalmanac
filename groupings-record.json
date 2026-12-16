@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T03:15:49Z",
+ "graded": "2026-12-16T04:54:05Z",
  "overall": {
   "groups": 171,
   "settled": 171,
@@ -227,10 +227,10 @@
    "ret": -0.0544
   },
   "notAtBook": {
-   "n": 421,
-   "won": 395,
-   "rate": 0.9382,
-   "quoted": 0.9198
+   "n": 427,
+   "won": 400,
+   "rate": 0.9368,
+   "quoted": 0.9199
   },
   "unchecked": {
    "n": 58,
@@ -293,10 +293,10 @@
      "ret": -0.0569
     },
     "notAtBook": {
-     "n": 399,
-     "won": 374,
-     "rate": 0.9373,
-     "quoted": 0.9224
+     "n": 405,
+     "won": 379,
+     "rate": 0.9358,
+     "quoted": 0.9225
     },
     "unchecked": {
      "n": 13,
@@ -876,12 +876,12 @@
    "zModel": -1.9
   },
   "against": {
-   "legs": 10,
-   "landed": 10,
+   "legs": 11,
+   "landed": 11,
    "rate": 1.0,
-   "model": 0.6923,
-   "fair": 0.6735,
-   "zModel": 2.14
+   "model": 0.6962,
+   "fair": 0.6739,
+   "zModel": 2.22
   },
   "rule2": {
    "clear": {
@@ -901,12 +901,12 @@
     "zModel": -0.65
    },
    "against": {
-    "legs": 10,
-    "landed": 10,
+    "legs": 11,
+    "landed": 11,
     "rate": 1.0,
-    "model": 0.6923,
-    "fair": 0.6735,
-    "zModel": 2.14
+    "model": 0.6962,
+    "fair": 0.6739,
+    "zModel": 2.22
    }
   }
  },

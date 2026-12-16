@@ -91,6 +91,36 @@
   ],
   "verdict": "caution"
  },
+ "Castell\u00f3n v Albacete|Castell\u00f3n": {
+  "at": "2026-12-16T04:52:51Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Brignani is out long-term with a cruciate injury, Rodrigo Rego is a doubt, Fran Castillo has returned to training, and Castell\u00f3n will give fringe players a chance in this cup tie.",
+  "numbers": "Castell\u00f3n are league leaders in Segunda with 6 wins from their last 7 games and 4 wins from their last 5; their goals for and against this season were not found. Albacete are 17th in Segunda with 18 points, beat Las Palmas 2-1 last round, and have failed to win any of their last 3 away games; their goals were not found.",
+  "reads": 1,
+  "reason": "Leaders Castell\u00f3n host 17th-placed Albacete, unbeaten in 11 and winning most games, with only long-term absentee Brignani out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Castell\u00f3n vs Albacete Prediction, Betting Tips, Lineups & Odds",
+    "url": "https://www.sportsgambler.com/betting-tips/football/castellon-vs-albacete-prediction-lineups-odds-2026-12-16/"
+   },
+   {
+    "title": "Castell\u00f3n y Albacete se juegan en Castalia el pase a octavos de la Copa del Rey - VAVEL Espa\u00f1a",
+    "url": "https://www.vavel.com/es/futbol/2026/12/16/1284009-castellon-y-albacete-se-juegan-el-pase-en-castalia.html"
+   },
+   {
+    "title": "Castell\u00f3n vs Albacete: Predicci\u00f3n, Noticias de Equipos y Alineaciones (Copa del Rey 16/12)",
+    "url": "https://www.ceroacero.es/noticias/castellon-vs-albacete-prediccion-noticias-de-equipos-y-alineaciones-copa-del-rey-16-12/1287376"
+   },
+   {
+    "title": "Pablo Hern\u00e1ndez pone sobre aviso al Castell\u00f3n antes de recibir al Albacete",
+    "url": "https://www.eldigitaldealbacete.com/2026/12/15/pablo-hernandez-pone-sobre-aviso-al-castellon-antes-de-recibir-al-albacete-nos-van-a-exigir-mucho/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Houston Rockets v Milwaukee Bucks|Houston Rockets": {
   "at": "2026-12-16T00:56:17Z",
   "call": "doubt",
