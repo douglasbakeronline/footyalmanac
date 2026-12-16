@@ -104,6 +104,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 16 Dec 2026: a run queued behind another (the pages concurrency group)
+      # checked out the commit that triggered it, so it built on archives
+      # older than main and its archive commit overlaid them on main: on
+      # 13 Dec the 00:57 push run, started at 01:02, undid the 00:50 run's
+      # 00:59 publication log (two withdrawn Card groups lost their reasons);
+      # 4 of the 100 builds from 9 to 16 Dec built on a base behind main.
+      # On main, build on its tip; the triggering commit is always in it.
+      # claude/deploy-stale-base-2026-12-16.md
+      - name: Build on the tip of main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch --depth=1 origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "queued behind another run: building on main $(git rev-parse --short FETCH_HEAD), not $(git rev-parse --short HEAD)"
+            git checkout -q --detach FETCH_HEAD
+          fi
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
