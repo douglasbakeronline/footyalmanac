@@ -1,4 +1,37 @@
 {
+ "nba|boston celtics|washington wizards": {
+  "at": "2026-12-16T12:48:24Z",
+  "away": "Washington Wizards",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boston Celtics",
+  "news": "Tatum, Pritchard and Mitchell Robinson sat out Monday for rest or personal reasons and are listed day-to-day; Washington are without Vukcevic, Champagnie and Watkins.",
+  "numbers": "Celtics 18-8 on the last table found, 1st in the East, winners of their last five listed games including 134-103 over Washington. Wizards 9-17, 13th in the East, two wins in their last five.",
+  "pick": "Boston Celtics",
+  "reads": 1,
+  "reason": "Boston lead the East, beat Washington 134-103 on Monday while resting Tatum, and have had a day off; the Wizards are 9-17.",
+  "sources": [
+   {
+    "title": "Washington Wizards at Boston Celtics, game page",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
+   },
+   {
+    "title": "Wizards vs Celtics scoreboard and schedules",
+    "url": "https://www.si.com/nba/scoreboard/wizards-vs-celtics-12-14-2026-1833"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "Wizards v Celtics prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5647/washington-wizards-v-boston-celtics"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T00:00:00Z"
+ },
  "nba|houston rockets|milwaukee bucks": {
   "at": "2026-12-16T12:44:47Z",
   "away": "Milwaukee Bucks",
@@ -27,6 +60,41 @@
   ],
   "sport": "nba",
   "start": "2026-12-17T01:30:00Z"
+ },
+ "nba|oklahoma city thunder|sacramento kings": {
+  "at": "2026-12-16T12:48:24Z",
+  "away": "Sacramento Kings",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Oklahoma City Thunder",
+  "news": "Jalen Williams, Holmgren and Wallace are long-term absentees and Hartenstein is day-to-day; Gilgeous-Alexander is fit and scored 32 on Sunday.",
+  "numbers": "Thunder 13-12, 10th in the West, three wins in their last five, beat Toronto 116-110 on 13 December. Kings 3-21, 15th in the West.",
+  "pick": "Oklahoma City Thunder",
+  "reads": 1,
+  "reason": "Oklahoma City are only 13-12 and tenth in the West, with Jalen Williams, Chet Holmgren and Cason Wallace out; Sacramento are bottom at 3-21.",
+  "sources": [
+   {
+    "title": "Oklahoma City Thunder team page",
+    "url": "https://www.squawka.com/ca/nba/teams/oklahoma-city-thunder/"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "Kings v Thunder prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5657/sacramento-kings-v-oklahoma-city-thunder"
+   },
+   {
+    "title": "OKC Thunder v Phoenix Suns preview, December 10 2026",
+    "url": "https://www.news9.com/oklahoma-city-thunder/okc-thunder-phoenix-suns-preview-december-10-2026-how-to-watch"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T01:00:00Z"
  },
  "ncaab|chattanooga mocs|south carolina state bulldogs": {
   "at": "2026-12-16T12:44:47Z",
