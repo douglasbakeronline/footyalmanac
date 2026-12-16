@@ -187,6 +187,27 @@
   "sport": "nba",
   "start": "2026-12-17T00:30:00Z"
  },
+ "ncaab|butler bulldogs|south carolina upstate spartans": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "South Carolina Upstate Spartans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Butler Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Butler 6-5, home 6-1. South Carolina Upstate 5-8, away 1-6.",
+  "pick": "Butler Bulldogs",
+  "reads": 1,
+  "reason": "Butler are only 6-5 but 6-1 at home; South Carolina Upstate are 5-8 with one win in seven away.",
+  "sources": [
+   {
+    "title": "South Carolina Upstate at Butler Bulldogs, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478744-south-carolina-upstate-spartans-at-butler-bulldogs-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
  "ncaab|chattanooga mocs|south carolina state bulldogs": {
   "at": "2026-12-16T12:44:47Z",
   "away": "South Carolina State Bulldogs",
@@ -207,6 +228,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:30:00Z"
+ },
+ "ncaab|florida state seminoles|jacksonville dolphins": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Jacksonville Dolphins",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Florida State Seminoles",
+  "news": "nothing significant",
+  "numbers": "Florida State 8-3, home 6-1. Jacksonville 4-8, away 0-5.",
+  "pick": "Florida State Seminoles",
+  "reads": 1,
+  "reason": "Florida State are 8-3 and 6-1 at home; Jacksonville are 4-8 and have lost all five away.",
+  "sources": [
+   {
+    "title": "Jacksonville at Florida State Seminoles, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478738-jacksonville-dolphins-at-florida-state-seminoles-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
  },
  "ncaab|louisville cardinals|long island university sharks": {
   "at": "2026-12-16T12:46:00Z",
@@ -257,6 +299,71 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|minnesota golden gophers|texas southern tigers": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Texas Southern Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Minnesota Golden Gophers",
+  "news": "nothing significant",
+  "numbers": "Minnesota 7-4, home 4-1. Texas Southern 1-9, away 0-7.",
+  "pick": "Minnesota Golden Gophers",
+  "reads": 1,
+  "reason": "Minnesota are 7-4 and 4-1 at home; Texas Southern are 1-9 and have lost all seven away.",
+  "sources": [
+   {
+    "title": "Texas Southern at Minnesota Golden Gophers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478728-texas-southern-tigers-at-minnesota-golden-gophers-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:30:00Z"
+ },
+ "ncaab|north texas mean green|winthrop eagles": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Winthrop Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "North Texas Mean Green",
+  "news": "nothing significant",
+  "numbers": "North Texas 7-4, home 5-1. Winthrop 3-10, away 1-6.",
+  "pick": "North Texas Mean Green",
+  "reads": 1,
+  "reason": "North Texas are 7-4 and 5-1 at home; Winthrop are 3-10 with one win in seven away.",
+  "sources": [
+   {
+    "title": "Winthrop at North Texas Mean Green, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522581-winthrop-eagles-at-north-texas-mean-green-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:00:00Z"
+ },
+ "ncaab|northwestern wildcats|mercyhurst lakers": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Mercyhurst Lakers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Northwestern Wildcats",
+  "news": "nothing significant",
+  "numbers": "Northwestern 5-6, home 4-3. Mercyhurst 7-7, away 2-7.",
+  "pick": "Northwestern Wildcats",
+  "reads": 1,
+  "reason": "Northwestern have a losing record at 5-6 and are only 4-3 at home; Mercyhurst are 7-7, though 2-7 away.",
+  "sources": [
+   {
+    "title": "Mercyhurst at Northwestern Wildcats, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478723-mercyhurst-lakers-at-northwestern-wildcats-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:00:00Z"
  },
  "ncaab|oregon ducks|southern jaguars": {
   "at": "2026-12-16T12:46:00Z",
@@ -345,5 +452,89 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T01:00:00Z"
+ },
+ "ncaab|texas longhorns|memphis tigers": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Memphis Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Texas Longhorns",
+  "news": "nothing significant",
+  "numbers": "Texas 11-0, home 6-0. Memphis 7-4, away 0-2.",
+  "pick": "Texas Longhorns",
+  "reads": 1,
+  "reason": "Texas are unbeaten at 11-0 with six home wins; Memphis are 7-4 and have lost both true away games.",
+  "sources": [
+   {
+    "title": "Memphis at Texas Longhorns, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478740-memphis-tigers-at-texas-longhorns-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T02:00:00Z"
+ },
+ "ncaab|ucf knights|florida international panthers": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Florida International Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UCF Knights",
+  "news": "nothing significant",
+  "numbers": "UCF 7-4, home 6-1. Florida International 6-4, away 2-2.",
+  "pick": "UCF Knights",
+  "reads": 1,
+  "reason": "UCF are 7-4 and 6-1 at home; Florida International are a respectable 6-4 but have played only four away.",
+  "sources": [
+   {
+    "title": "Florida International at UCF Knights, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478715-florida-international-panthers-at-ucf-knights-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|west virginia mountaineers|northern arizona lumberjacks": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Northern Arizona Lumberjacks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "West Virginia Mountaineers",
+  "news": "nothing significant",
+  "numbers": "West Virginia 9-2, home 6-0. Northern Arizona 5-6, away 1-5.",
+  "pick": "West Virginia Mountaineers",
+  "reads": 1,
+  "reason": "West Virginia are 9-2 and have won all six at home; Northern Arizona are 5-6 with one win in six away.",
+  "sources": [
+   {
+    "title": "Northern Arizona at West Virginia Mountaineers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478714-northern-arizona-lumberjacks-at-west-virginia-mountaineers-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|western kentucky hilltoppers|lipscomb bisons": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Lipscomb Bisons",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Western Kentucky Hilltoppers",
+  "news": "nothing significant",
+  "numbers": "Western Kentucky 7-4, home 5-0. Lipscomb 5-8, away 1-7.",
+  "pick": "Western Kentucky Hilltoppers",
+  "reads": 1,
+  "reason": "Western Kentucky are 7-4 and have won all five at home; Lipscomb are 5-8 with one win in eight away.",
+  "sources": [
+   {
+    "title": "Lipscomb at Western Kentucky Hilltoppers, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478720-lipscomb-bisons-at-western-kentucky-hilltoppers-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:30:00Z"
  }
 }

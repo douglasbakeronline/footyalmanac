@@ -73,6 +73,48 @@
   "sport": "football",
   "start": "2026-12-16T14:30:00Z"
  },
+ "ncaab|georgetown hoyas|sacred heart pioneers": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "Sacred Heart Pioneers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgetown Hoyas",
+  "news": "nothing significant",
+  "numbers": "Georgetown 8-3, home 7-1. Sacred Heart 4-7, away 2-3.",
+  "pick": "Georgetown Hoyas",
+  "reads": 1,
+  "reason": "Georgetown are 8-3 and 7-1 at home; Sacred Heart are 4-7.",
+  "sources": [
+   {
+    "title": "Sacred Heart at Georgetown Hoyas, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478739-sacred-heart-pioneers-at-georgetown-hoyas-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T23:30:00Z"
+ },
+ "ncaab|georgia bulldogs|west georgia wolves": {
+  "at": "2026-12-16T12:52:41Z",
+  "away": "West Georgia Wolves",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgia Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Georgia 8-3, home 6-0. West Georgia 4-7, away 0-6.",
+  "pick": "Georgia Bulldogs",
+  "reads": 1,
+  "reason": "Georgia are 8-3 and have won all six at home; West Georgia are 4-7 and have lost all six away.",
+  "sources": [
+   {
+    "title": "West Georgia at Georgia Bulldogs, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478742-west-georgia-wolves-at-georgia-bulldogs-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T23:00:00Z"
+ },
  "tennis|liv boulard|lisa pigato": {
   "at": "2026-12-16T12:44:47Z",
   "away": "Lisa Pigato",
