@@ -61,6 +61,35 @@
   "sport": "nba",
   "start": "2026-12-17T01:30:00Z"
  },
+ "nba|new orleans pelicans|new york knicks": {
+  "at": "2026-12-16T12:51:20Z",
+  "away": "New York Knicks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "New Orleans Pelicans",
+  "news": "Knicks list Jordan Clarkson out and Miles McBride day-to-day; Pelicans list Mathurin and Matkovic out.",
+  "numbers": "Knicks 14-12, 7th in the East, won their last game. Pelicans 8-19, 12th in the West, lost their last game.",
+  "pick": "New York Knicks",
+  "reads": 1,
+  "reason": "New York are 14-12 and seventh in the East after a day off; New Orleans are 8-19 and missing Bennedict Mathurin.",
+  "sources": [
+   {
+    "title": "Knicks v Pelicans prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5656/new-york-knicks-v-new-orleans-pelicans"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "New York at Houston: Injury Report",
+    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T01:00:00Z"
+ },
  "nba|oklahoma city thunder|sacramento kings": {
   "at": "2026-12-16T12:48:24Z",
   "away": "Sacramento Kings",
@@ -95,6 +124,68 @@
   ],
   "sport": "nba",
   "start": "2026-12-17T01:00:00Z"
+ },
+ "nba|orlando magic|cleveland cavaliers": {
+  "at": "2026-12-16T12:51:20Z",
+  "away": "Cleveland Cavaliers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Orlando Magic",
+  "news": "Banchero, Wagner and Isaac are out for Orlando with no return before 23 December; Cleveland list only Tomlin out.",
+  "numbers": "Magic 13-11, 6th in the East, home 2-7, four wins in their last five including 118-105 at Cleveland on 6 December. Cavaliers 10-16, 11th in the East, four straight defeats, lost 117-113 to San Antonio on 15 December.",
+  "pick": "Orlando Magic",
+  "reads": 1,
+  "reason": "Orlando are without Paolo Banchero, Franz Wagner and Jonathan Isaac and are 2-7 at home; Cleveland have lost four straight and played last night.",
+  "sources": [
+   {
+    "title": "Cleveland Cavaliers at Orlando Magic, game page",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
+   },
+   {
+    "title": "NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries?mm-view=app"
+   },
+   {
+    "title": "Cavaliers v Magic prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5651/cleveland-cavaliers-v-orlando-magic"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "nba|toronto raptors|san antonio spurs": {
+  "at": "2026-12-16T12:51:20Z",
+  "away": "San Antonio Spurs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Toronto Raptors",
+  "news": "Spurs list De'Aaron Fox, Dylan Harper, Keldon Johnson, Luke Kornet and Jayden Quaintance out; Toronto are without Kawhi Leonard and Trayce Jackson-Davis.",
+  "numbers": "Spurs 21-5 or 22-5 and 1st in the West, 8-2 in their last ten, won 117-113 at Cleveland on 15 December. Raptors 10-15, 8th in the East, 5-5 in their last ten, two straight defeats.",
+  "pick": "San Antonio Spurs",
+  "reads": 1,
+  "reason": "San Antonio won at Cleveland last night, so this is the second night of a back-to-back, with Fox, Harper, Keldon Johnson and Kornet out.",
+  "sources": [
+   {
+    "title": "San Antonio Spurs at Toronto Raptors, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330393-san-antonio-spurs-at-toronto-raptors-2026-12-16/"
+   },
+   {
+    "title": "Cleveland Cavaliers at Orlando Magic, game page with Cavaliers results",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
+   },
+   {
+    "title": "Spurs v Raptors prediction, NBA Dec 16, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5653/san-antonio-spurs-v-toronto-raptors"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-17T00:30:00Z"
  },
  "ncaab|chattanooga mocs|south carolina state bulldogs": {
   "at": "2026-12-16T12:44:47Z",
