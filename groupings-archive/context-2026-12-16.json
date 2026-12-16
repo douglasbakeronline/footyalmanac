@@ -272,34 +272,26 @@
   "verdict": "against"
  },
  "S\u0259bail v Baku Sportinq|S\u0259bail": {
-  "at": "2026-12-16T00:56:17Z",
-  "call": null,
+  "at": "2026-12-16T07:09:25Z",
+  "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing confirmed: no current injury, suspension, line-up or manager information was found for either side.",
-  "numbers": "S\u0259bail are listed 4th and Baku Sportinq 11th in the league, per one current preview page. Points, goals for and against, and last-six results for both sides were not confirmed by a current source.",
-  "reads": 1,
-  "reason": "I could not find reliable current team news or full recent form for this 16 December 2026 fixture, so I cannot call it safely.",
+  "news": "Nothing significant was found for either side.",
+  "numbers": "Sabail are fourth with 19 points from ten rounds, and in their last five they scored 15 and conceded 9. Baku Sportinq are 10th on 1 point and have lost 9 of their last 10 matches; I found no reliable season goal totals for them.",
+  "reads": 2,
+  "reason": "Sabail sit fourth and Baku Sportinq are bottom on one point, with no reported injuries, suspensions or manager change found for either side.",
   "rule": 2,
   "sources": [
    {
-    "title": "Sabail FC vs Baku Sportinq FK Live Stream - Stats and Predictions",
-    "url": "https://www.footballstreams.com/matches/sabail-fc-vs-baku-sportinq-fk-20261216/"
+    "title": "\u0421\u0430\u0431\u0430\u0438\u043b \u2014 \u0411\u0430\u043a\u0443 \u0421\u043f\u043e\u0440\u0442\u0438\u043d\u0433: \u043f\u0440\u043e\u0433\u043d\u043e\u0437 \u043d\u0430 \u043c\u0430\u0442\u0447 16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026",
+    "url": "https://tribuna.1xbet.kz/prognozy/16-12-2026-sabail-vs-baku-sporting"
    },
    {
-    "title": "\u0421\u0430\u0431\u0430\u0438\u043b - \u0411\u0430\u043a\u0443 \u0421\u043f\u043e\u0440\u0442\u0438\u043d\u0433: \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u044b 16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026",
-    "url": "https://kushvsporte.ru/event/7175722-sabail-baku-sporting"
-   },
-   {
-    "title": "\u0421\u0430\u0431\u0430\u0456\u043b - \u0411\u0430\u043a\u0443 \u0421\u043f\u0430\u0440\u0446\u0456\u043d\u0433",
-    "url": "https://by.tribuna.com/be/football/match/baku-sportinq-vs-sabail/"
-   },
-   {
-    "title": "S\u0259bail FK vs Baku Sporting FK live score, H2H and lineups",
-    "url": "https://www.sofascore.com/football/match/baku-sporting-fk-sebail-fk/JCRbsijWd"
+    "title": "Baku Sporting vs Zaqatala FK Prediction, Stats, H2H - 08 Dec 2026",
+    "url": "https://www.forebet.com/en/football/matches/baku-sporting-zaqatala-fk-2529813"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  },
  "Toronto Raptors v San Antonio Spurs|San Antonio Spurs": {
   "at": "2026-12-16T00:56:17Z",
