@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T03:07:24Z",
+ "graded": "2026-12-16T03:15:49Z",
  "overall": {
   "groups": 171,
   "settled": 171,
@@ -1356,7 +1356,7 @@
   }
  },
  "cardWithdrawn": {
-  "groups": 19,
+  "groups": 20,
   "settled": 17,
   "won": 6,
   "expected": 6.7364,
