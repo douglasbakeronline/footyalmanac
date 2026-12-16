@@ -49,6 +49,31 @@
   "sport": "ncaab",
   "start": "2026-12-17T00:30:00Z"
  },
+ "ncaab|louisville cardinals|long island university sharks": {
+  "at": "2026-12-16T12:46:00Z",
+  "away": "Long Island University Sharks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Louisville Cardinals",
+  "news": "nothing significant",
+  "numbers": "Louisville 7-4, home 3-1, lost 68-66 to Kentucky on 12 December. Long Island 2-10, away 0-7.",
+  "pick": "Louisville Cardinals",
+  "reads": 1,
+  "reason": "Louisville are 7-4 and lost to Kentucky by two on Saturday; Long Island are 2-10 and have lost all seven away.",
+  "sources": [
+   {
+    "title": "Long Island at Louisville, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478725-long-island-sharks-at-louisville-cardinals-2026-12-16/"
+   },
+   {
+    "title": "Louisville v Kentucky, 12 Dec 2026",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261212_LVILLE@UK/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T02:00:00Z"
+ },
  "ncaab|miami hurricanes|alcorn state braves": {
   "at": "2026-12-16T12:44:47Z",
   "away": "Alcorn State Braves",
@@ -73,5 +98,93 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|oregon ducks|southern jaguars": {
+  "at": "2026-12-16T12:46:00Z",
+  "away": "Southern Jaguars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oregon Ducks",
+  "news": "nothing significant",
+  "numbers": "Oregon 6-5, home 5-1. Southern 2-8, away 0-8.",
+  "pick": "Oregon Ducks",
+  "reads": 1,
+  "reason": "Oregon are only 6-5 but 5-1 at home; Southern are 2-8 and have lost all eight away.",
+  "sources": [
+   {
+    "title": "Southern at Oregon, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522580-southern-jaguars-at-oregon-ducks-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T03:30:00Z"
+ },
+ "ncaab|saint joseph's hawks|maryland eastern shore hawks": {
+  "at": "2026-12-16T12:46:00Z",
+  "away": "Maryland Eastern Shore Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Joseph's Hawks",
+  "news": "nothing significant",
+  "numbers": "Saint Joseph's 8-2, home 6-0. Maryland Eastern Shore 2-12, away 0-9.",
+  "pick": "Saint Joseph's Hawks",
+  "reads": 1,
+  "reason": "Saint Joseph's are 8-2 and unbeaten in six at home; Maryland Eastern Shore are 2-12 and have lost all nine away.",
+  "sources": [
+   {
+    "title": "Maryland Eastern Shore at Saint Joseph's, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478722-maryland-eastern-shore-hawks-at-saint-joseph-s-hawks-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|syracuse orange|canisius golden griffins": {
+  "at": "2026-12-16T12:46:00Z",
+  "away": "Canisius Golden Griffins",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Syracuse Orange",
+  "news": "nothing significant",
+  "numbers": "Syracuse 8-2, home 7-0. Canisius 4-8, away 1-4.",
+  "pick": "Syracuse Orange",
+  "reads": 1,
+  "reason": "Syracuse are 8-2 and have won all seven at home; Canisius are 4-8 with one win in five away.",
+  "sources": [
+   {
+    "title": "Canisius at Syracuse, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478737-canisius-golden-griffins-at-syracuse-orange-2026-12-16/"
+   },
+   {
+    "title": "Syracuse scheduled to face Canisius on Dec. 16",
+    "url": "https://cuse.com/news/2026/7/24/mens-basketball-syracuse-scheduled-to-face-canisius-on-dec-16"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|tennessee volunteers|morehead state eagles": {
+  "at": "2026-12-16T12:46:00Z",
+  "away": "Morehead State Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Tennessee Volunteers",
+  "news": "nothing significant",
+  "numbers": "Tennessee 8-3, home 6-0. Morehead State 5-7, away 0-5.",
+  "pick": "Tennessee Volunteers",
+  "reads": 1,
+  "reason": "Tennessee are 8-3 and have won all six at home; Morehead State are 5-7 and have lost all five away.",
+  "sources": [
+   {
+    "title": "Morehead State at Tennessee, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478741-morehead-state-eagles-at-tennessee-volunteers-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:00:00Z"
  }
 }
