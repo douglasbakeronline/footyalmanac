@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-review-body-limit: the nightly Card review fits GitHub's issue limit (tag pending)
+
+**What changed for a reader:** the nightly Card review issue is posted again. On 16 Dec none of six runs posted it: the body ran to 65,568 characters, over GitHub's 65,536, and the refusal was silent. A body over 64,000 now drops whole sections from the end and names them with a link to the run's log, which prints the review whole; a refused post turns the run red.
+
+**Evidence:** run 49789459970 (body 65,568); #794, 15 Dec, at 65,516. `claude/review-body-limit-2026-12-16.md`. Tests: five in `tests/test_card_review_post.py` (`FitBody`).
+
+**Files:** `tools/card_review_post.py` (`fit_body`, `BODY_MAX`, `run_url`, `gh` warns on a refused write), `tests/test_card_review_post.py`, `claude/review-body-limit-2026-12-16.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** every section's content and number; every Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-weakest-sport-read: the weakest other sport read, no change (tag pending)
 
 **What changed:** a dated note only. No model, page or pipeline change.

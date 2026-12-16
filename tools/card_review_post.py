@@ -18,7 +18,47 @@ def load(p):
 
 def gh(*args):
     r = subprocess.run(["gh", "api", *args], capture_output=True, text=True)
+    if r.returncode != 0 and "-X" in args:
+        # 16 Dec 2026: a refused write was silent, so the day's review went
+        # unposted (body over GitHub's limit) on every run with no sign of it.
+        msg = " ".join(((r.stderr or "") + " " + (r.stdout or "")).split())[:300]
+        print(f"::warning::gh api {args[1] if len(args) > 1 else ''} {args[2] if len(args) > 2 else ''} refused: {msg}")
     return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+
+
+# GitHub refuses an issue body over 65,536 characters (HTTP 422). The 16 Dec
+# 2026 review ran to 65,568 and was posted by none of the day's six runs; the
+# 15 Dec body had been 65,516. Room is kept for the refreshed line.
+BODY_MAX = 64000
+
+
+def run_url():
+    srv, rep, rid = (os.environ.get(k) for k in ("GITHUB_SERVER_URL", "GITHUB_REPOSITORY", "GITHUB_RUN_ID"))
+    return f"{srv}/{rep}/actions/runs/{rid}" if srv and rep and rid else ""
+
+
+def fit_body(body, limit=BODY_MAX, url=""):
+    """The body cut to fit an issue: whole sections dropped from the end, the
+    dropped headings named and where the full review is (the run's log prints
+    it whole). A body that fits comes back unchanged."""
+    if len(body) <= limit:
+        return body
+    parts = body.split("\n## ")
+    head = lambda s: s.split("\n", 1)[0].strip()
+    where = f" [this run's log]({url}) (step \"Post the review\")" if url else " the run's log (step \"Post the review\")"
+    def note(dropped):
+        return ("\n\n## Cut to fit the issue\n\nGitHub takes 65,536 characters; this review ran to "
+                f"{len(body):,}. The full review is in{where}. Sections left out here: "
+                + "; ".join(dropped) + ".")
+    keep = len(parts)
+    while keep > 1:
+        kept = "\n## ".join(parts[:keep])
+        txt = kept + note([head(x) for x in parts[keep:]])
+        if keep < len(parts) and len(txt) <= limit:
+            return txt
+        keep -= 1
+    cut = note(["everything after the first " + f"{limit // 2:,} characters"])
+    return body[:limit - len(cut)] + cut
 
 
 def ensure_label(name, colour, desc):
@@ -2210,7 +2250,8 @@ def unrefreshed(body):
 
 
 def main():
-    body = review_body()
+    full = review_body()
+    body = fit_body(full, url=run_url())
     f = load("integrity.json").get("findings", [])
     title = f"Card review {today}"
     issue = posted_issue(title)
@@ -2226,7 +2267,7 @@ def main():
             print(f"{title} was already posted; its body was refreshed with this run's read.")
         else:
             print(f"{title} is already posted and unchanged; nothing posted this run (FORCE_POST=1 posts anyway).")
-        print(body)
+        print(full)
         return
     ensure_label("card-review", "c8102e", "The nightly Card review")
     ensure_label("office-backlog", "0e8a16", "A task for the office sprint")
@@ -2234,12 +2275,16 @@ def main():
     if isinstance(posted, dict) and posted.get("number"):
         closed = close_older(title)
         if closed: print(f"closed the older card-review issue(s): {', '.join('#' + str(n) for n in closed)}")
+    failed = posted is None
     if f:
         fb = "\n".join(f"- `{x['check']}` " + " ".join(f"{k}={v}" for k, v in x.items() if k != "check") for x in f[:30])
         gh("-X", "POST", f"repos/{REPO}/issues", "-f", f"title=Card integrity: {len(f)} finding(s) on {today}",
            "-f", f"body=The nightly checker (tools/card_integrity.py) found:\n\n{fb}\n\nFix the cause in the pipeline (grading, pricing or archiving), not the record by hand; add a test that would have caught it. Deliverable: a change that passes the gates.",
            "-f", "labels[]=office-backlog", "-f", "labels[]=agent:engineer")
-    print(body)
+    print(full)
+    if failed:
+        print(f"::error::{title} was not posted (see the warning above); the full review is printed here.")
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
