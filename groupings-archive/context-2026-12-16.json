@@ -323,6 +323,38 @@
   ],
   "verdict": "clear"
  },
+ "Temple Owls v Dartmouth Big Green|Temple Owls": {
+  "at": "2026-12-16T09:34:11Z",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Marsh's wrist flare-up in the 72-68 win over St. Bonaventure is the main concern; Temple's injury report listed no injuries, and Dartmouth's head coach is Brett MacConnell in his first season.",
+  "numbers": "Dartmouth are 5-5 and first in the Ivy League, averaging 83.0 points and allowing 71.0. I found no current Temple table position, season scoring or conceding totals, or full six-game record.",
+  "reads": 1,
+  "reason": "Temple guard Jordan Marsh reaggravated his left wrist and played only four second-half minutes; Temple also lost 87-55 at St. John's three days earlier.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Owls come back 15 points against Bonnies, win back-to-back",
+    "url": "https://temple-news.com/owls-come-back-15-points-against-bonnies-win-back-to-back/"
+   },
+   {
+    "title": "The Temple News",
+    "url": "https://temple-news.com/"
+   },
+   {
+    "title": "Dartmouth Big Green Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/159/dartmouth-big-green"
+   },
+   {
+    "title": "Temple Owls Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/temple-owls/injuries"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Toronto Raptors v San Antonio Spurs|San Antonio Spurs": {
   "at": "2026-12-16T00:56:17Z",
   "call": "avoid",
