@@ -25,58 +25,50 @@
   "start": "2026-12-17T00:00:00Z"
  },
  "nba|houston rockets|milwaukee bucks": {
-  "at": "2026-12-16T12:44:47Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Milwaukee Bucks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Houston Rockets",
-  "news": "Alperen Sengun is listed day-to-day for Houston; Milwaukee list Jaime Jaquez out and Myles Turner out or day-to-day.",
-  "numbers": "Rockets 19-7, 4th in the West, 7-3 in their last ten but beaten in the last two. Bucks 5-22, 15th in the East, 4-6 in their last ten, four straight defeats.",
+  "news": "Sengun is questionable with illness and VanVleet day-to-day with a knee problem; Milwaukee list Myles Turner and Jaime Jaquez out and Kuzma day-to-day.",
+  "numbers": "Rockets 19-7, beaten in their last two, the latest by New York on Monday. Bucks 5-22.",
   "pick": "Houston Rockets",
-  "reads": 1,
+  "reads": 2,
   "reason": "Houston are 19-7 and fourth in the West with two days' rest; Milwaukee are 5-22 and have lost four in a row.",
   "sources": [
    {
-    "title": "Milwaukee Bucks at Houston Rockets, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/nba/14330398-milwaukee-bucks-at-houston-rockets-2026-12-16/"
+    "title": "Is Alperen Sengun playing tonight? Rockets v Bucks injury report",
+    "url": "https://sports.yahoo.com/nba/articles/alperen-sengun-playing-tonight-rockets-161607388.html"
    },
    {
-    "title": "Bucks v Rockets prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5658/milwaukee-bucks-v-houston-rockets"
-   },
-   {
-    "title": "New York at Houston: Injury Report",
-    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+    "title": "Bucks v Rockets injury report, 16 Dec",
+    "url": "https://foxsports1070.iheart.com/content/2026-12-16-bucks-vs-rockets-injury-report-dec-16/"
    }
   ],
   "sport": "nba",
   "start": "2026-12-17T01:30:00Z"
  },
  "nba|new orleans pelicans|new york knicks": {
-  "at": "2026-12-16T12:51:20Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "New York Knicks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "New Orleans Pelicans",
-  "news": "Knicks list Jordan Clarkson out and Miles McBride day-to-day; Pelicans list Mathurin and Matkovic out.",
-  "numbers": "Knicks 14-12, 7th in the East, won their last game. Pelicans 8-19, 12th in the West, lost their last game.",
+  "news": "Knicks list Clarkson, McBride and Diawara out, with none of their starters on the report; Pelicans list Mathurin and Matkovic out.",
+  "numbers": "Knicks 14-12, won at Houston on Monday. Pelicans 8-19, lost at the Lakers on Monday.",
   "pick": "New York Knicks",
-  "reads": 1,
+  "reads": 2,
   "reason": "New York are 14-12 and seventh in the East after a day off; New Orleans are 8-19 and missing Bennedict Mathurin.",
   "sources": [
    {
-    "title": "Knicks v Pelicans prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5656/new-york-knicks-v-new-orleans-pelicans"
+    "title": "Pelicans v Knicks injury report and game preview, 16 Dec",
+    "url": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026"
    },
    {
-    "title": "NBA Injuries",
-    "url": "https://www.espn.com/nba/injuries?mm-view=app"
-   },
-   {
-    "title": "New York at Houston: Injury Report",
-    "url": "https://www.teamrankings.com/nba/matchup/knicks-rockets-2026-12-14/injuries"
+    "title": "Knicks v Pelicans injury report",
+    "url": "https://sports.yahoo.com/nba/articles/knicks-vs-pelicans-injury-report-231431183.html"
    }
   ],
   "sport": "nba",
@@ -110,7 +102,7 @@
   "start": "2026-12-17T01:00:00Z"
  },
  "nba|orlando magic|cleveland cavaliers": {
-  "at": "2026-12-16T12:51:20Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Cleveland Cavaliers",
   "by": "desk",
   "call": "doubt",
@@ -118,23 +110,19 @@
    "absence"
   ],
   "home": "Orlando Magic",
-  "news": "Banchero, Wagner and Isaac are out for Orlando with no return before 23 December; Cleveland list only Tomlin out.",
-  "numbers": "Magic 13-11, 6th in the East, home 2-7, four wins in their last five including 118-105 at Cleveland on 6 December. Cavaliers 10-16, 11th in the East, four straight defeats, lost 117-113 to San Antonio on 15 December.",
+  "news": "Banchero, Franz Wagner, Isaac, Nelson and Penda are all listed out for Orlando; Cleveland list only Tomlin out.",
+  "numbers": "Magic 13-11, 2-7 at home. Cavaliers 10-16, 3-8 away, four straight defeats, lost 117-113 to San Antonio on Tuesday.",
   "pick": "Orlando Magic",
-  "reads": 1,
+  "reads": 2,
   "reason": "Orlando are without Paolo Banchero, Franz Wagner and Jonathan Isaac and are 2-7 at home; Cleveland have lost four straight and played last night.",
   "sources": [
    {
+    "title": "Cavaliers v Magic injury report, 16 Dec",
+    "url": "https://969thegame.iheart.com/content/2026-12-16-cavaliers-vs-magic-injury-report-dec-16/"
+   },
+   {
     "title": "Cleveland Cavaliers at Orlando Magic, game page",
     "url": "https://africa.espn.com/nba/game/_/gameId/401910121/cavaliers-magic"
-   },
-   {
-    "title": "NBA Injuries",
-    "url": "https://www.espn.com/nba/injuries?mm-view=app"
-   },
-   {
-    "title": "Cavaliers v Magic prediction, NBA Dec 16, 2026",
-    "url": "https://www.legz.com.au/nba/matches/5651/cleveland-cavaliers-v-orlando-magic"
    }
   ],
   "sport": "nba",
@@ -163,19 +151,53 @@
   "sport": "nba",
   "start": "2026-12-17T00:30:00Z"
  },
+ "ncaab|arkansas state red wolves|south alabama jaguars": {
+  "at": "2026-12-16T20:55:09Z",
+  "away": "South Alabama Jaguars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Arkansas State Red Wolves",
+  "news": "South Alabama guard Aaron Goldstein is out for the season with a knee injury; nothing listed for Arkansas State.",
+  "numbers": "Arkansas State 9-3, six straight home wins, lost 96-84 to St. Thomas on Saturday. South Alabama 7-5, four wins in their last five.",
+  "pick": "Arkansas State Red Wolves",
+  "reads": 1,
+  "reason": "Arkansas State are 9-3 with six straight home wins, though an eight-game run ended on Saturday; South Alabama are 7-5 and without Goldstein.",
+  "sources": [
+   {
+    "title": "South Alabama at Arkansas State prediction, 16 Dec 2026",
+    "url": "https://athlonsports.com/college-basketball/south-alabama-jaguars-at-arkansas-state-red-wolves-ncaab-prediction-picks-odds-dec16-2026"
+   },
+   {
+    "title": "Arkansas State v South Alabama prediction",
+    "url": "https://www.bleachernation.com/picks/2026/12/16/arkansas-state-vs-south-alabama-prediction-picks-and-betting-odds-wednesday-december-16-2026/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:00:00Z"
+ },
  "ncaab|boise state broncos|utah valley wolverines": {
-  "at": "2026-12-16T13:00:06Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Utah Valley Wolverines",
   "by": "desk",
-  "call": "unread",
+  "call": "banker",
   "flags": [],
   "home": "Boise State Broncos",
-  "news": "not found",
-  "numbers": "not found",
+  "news": "nothing significant",
+  "numbers": "Boise State 8-3, five straight home wins. Utah Valley 6-4.",
   "pick": "Boise State Broncos",
-  "reads": 1,
-  "reason": "No current record, results or team news could be found for this game.",
-  "sources": [],
+  "reads": 2,
+  "reason": "Boise State are 8-3 and have won their last five at home; Utah Valley are 6-4 and lost by 20 to Pacific.",
+  "sources": [
+   {
+    "title": "Boise State v Utah Valley prediction, 16 Dec 2026",
+    "url": "https://www.bleachernation.com/picks/2026/12/16/boise-state-vs-utah-valley-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/"
+   },
+   {
+    "title": "Utah Valley v Boise State prediction",
+    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/utah-valley-vs-boise-state-prediction-12-15-12-16-2026/"
+   }
+  ],
   "sport": "ncaab",
   "start": "2026-12-17T02:00:00Z"
  },
@@ -242,19 +264,78 @@
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
  },
+ "ncaab|hampton pirates|mid atlantic christian mustangs": {
+  "at": "2026-12-16T20:55:09Z",
+  "away": "Mid Atlantic Christian Mustangs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Hampton Pirates",
+  "news": "nothing significant",
+  "numbers": "Hampton 2-9, home 2-0, last six: beat Norfolk State, then defeats to Wake Forest, Howard, American, Radford and UMass Lowell. Mid-Atlantic Christian have lost their last eight.",
+  "pick": "Hampton Pirates",
+  "reads": 1,
+  "reason": "Hampton are 2-9 with one win in their last six, though both wins came at home; Mid-Atlantic Christian have lost eight straight.",
+  "sources": [
+   {
+    "title": "Hampton men's basketball schedule and results",
+    "url": "https://hamptonpirates.com/sports/mbball/schedule"
+   },
+   {
+    "title": "Mid-Atlantic Christian v Hampton match page",
+    "url": "https://www.365scores.com/en-us/basketball/match/ncaab-d-i-7630/hampton-mid-atlantic-christian-1575-28570-7630"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|james madison dukes|georgia state panthers": {
+  "at": "2026-12-16T20:55:09Z",
+  "away": "Georgia State Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "James Madison Dukes",
+  "news": "nothing significant",
+  "numbers": "James Madison 7-4, one win in three since a six-game winning run ended. Georgia State 5-7, beat Texas Southern 85-80 on Saturday.",
+  "pick": "James Madison Dukes",
+  "reads": 1,
+  "reason": "James Madison are 7-4 and beat North Carolina A&T last week; Georgia State are 5-7.",
+  "sources": [
+   {
+    "title": "Georgia State at James Madison prediction, 16 Dec 2026",
+    "url": "https://athlonsports.com/college-basketball/georgia-state-panthers-at-james-madison-dukes-ncaab-prediction-picks-odds-dec16-2026"
+   },
+   {
+    "title": "James Madison v Georgia State prediction",
+    "url": "https://www.bleachernation.com/picks/2026/12/16/james-madison-vs-georgia-state-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
  "ncaab|louisiana ragin' cajuns|ul monroe warhawks": {
-  "at": "2026-12-16T13:00:06Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "UL Monroe Warhawks",
   "by": "desk",
-  "call": "unread",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
   "home": "Louisiana Ragin' Cajuns",
-  "news": "not found",
-  "numbers": "not found",
+  "news": "nothing significant",
+  "numbers": "Louisiana 3-7, home 2-4. UL Monroe 2-11, away 0-7, six straight defeats.",
   "pick": "Louisiana Ragin' Cajuns",
-  "reads": 1,
-  "reason": "No current record, results or team news could be found for this game.",
-  "sources": [],
+  "reads": 2,
+  "reason": "Louisiana have a losing record at 3-7 and are 2-4 at home; UL Monroe are worse at 2-11, with six straight defeats.",
+  "sources": [
+   {
+    "title": "UL Monroe at Louisiana, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605190-louisiana-monroe-warhawks-at-louisiana-lafayette-ragin-cajuns-2026-12-16/"
+   }
+  ],
   "sport": "ncaab",
   "start": "2026-12-17T01:00:00Z"
  },
@@ -351,7 +432,7 @@
   "start": "2026-12-17T01:00:00Z"
  },
  "ncaab|northwestern wildcats|mercyhurst lakers": {
-  "at": "2026-12-16T12:52:41Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Mercyhurst Lakers",
   "by": "desk",
   "call": "doubt",
@@ -359,15 +440,15 @@
    "standing"
   ],
   "home": "Northwestern Wildcats",
-  "news": "nothing significant",
-  "numbers": "Northwestern 5-6, home 4-3. Mercyhurst 7-7, away 2-7.",
+  "news": "Northwestern have lost three straight and last won on 27 November; no injuries reported for either side.",
+  "numbers": "Northwestern 5-6, three straight defeats, the last 90-74 at Michigan; last win on 27 November. Mercyhurst 7-7, beat a Division III side on Monday.",
   "pick": "Northwestern Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Northwestern have a losing record at 5-6 and are only 4-3 at home; Mercyhurst are 7-7, though 2-7 away.",
   "sources": [
    {
-    "title": "Mercyhurst at Northwestern Wildcats, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478723-mercyhurst-lakers-at-northwestern-wildcats-2026-12-16/"
+    "title": "Northwestern seeks to end skid v Mercyhurst",
+    "url": "https://www.theticket.com/2026/12/16/northwestern-seeks-to-end-skid-build-on-positives-vs-mercyhurst/"
    }
   ],
   "sport": "ncaab",
@@ -416,7 +497,7 @@
   "start": "2026-12-17T03:30:00Z"
  },
  "ncaab|queens university royals|unc asheville bulldogs": {
-  "at": "2026-12-16T12:58:54Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "UNC Asheville Bulldogs",
   "by": "desk",
   "call": "doubt",
@@ -425,14 +506,14 @@
   ],
   "home": "Queens University Royals",
   "news": "nothing significant",
-  "numbers": "Queens 6-7, home 2-0. UNC Asheville 5-7, away 2-5.",
+  "numbers": "Queens 6-7, scoring 81.8 a game and conceding 91.0. UNC Asheville 5-7, scoring 80.4 and conceding 80.2.",
   "pick": "Queens University Royals",
-  "reads": 1,
+  "reads": 2,
   "reason": "Queens have a losing record at 6-7, barely better than UNC Asheville at 5-7, and no bookmaker line was posted.",
   "sources": [
    {
-    "title": "UNC Asheville at Queens, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478745-unc-asheville-bulldogs-at-queens-royals-2026-12-16/"
+    "title": "Queens v UNC Asheville prediction, 16 Dec 2026",
+    "url": "https://www.bleachernation.com/picks/2026/12/16/queens-vs-unc-asheville-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/"
    }
   ],
   "sport": "ncaab",
@@ -454,6 +535,37 @@
    {
     "title": "Maryland Eastern Shore at Saint Joseph's, 16 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478722-maryland-eastern-shore-hawks-at-saint-joseph-s-hawks-2026-12-16/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|south florida bulls|alabama crimson tide": {
+  "at": "2026-12-16T20:55:09Z",
+  "away": "Alabama Crimson Tide",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "South Florida Bulls",
+  "news": "Alabama are without Bouie, Bristow and Davis-Fleming, all week-to-week, with Jaxon Richardson doubtful; Aden Holloway scored 30 on Saturday.",
+  "numbers": "Alabama 7-4, away 0-1, beat St. John's 90-83 on Saturday. South Florida 8-3, home 6-0, five straight wins including Dayton.",
+  "pick": "Alabama Crimson Tide",
+  "reads": 1,
+  "reason": "South Florida have the better record at 8-3, are unbeaten in six at home and have won five straight; Alabama are 7-4 and winless away.",
+  "sources": [
+   {
+    "title": "Alabama at South Florida, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478743-alabama-crimson-tide-at-south-florida-bulls-2026-12-16/"
+   },
+   {
+    "title": "Alabama basketball to miss at least three players v South Florida",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html"
+   },
+   {
+    "title": "USF brings momentum into Wednesday clash with Alabama",
+    "url": "https://gousfbulls.com/news/2026/12/15/mens-basketball-usf-basketball-brings-momentum-into-wednesday-clash-with-alabama-in-yuengling-center"
    }
   ],
   "sport": "ncaab",
@@ -527,49 +639,49 @@
   "start": "2026-12-17T01:00:00Z"
  },
  "ncaab|texas longhorns|memphis tigers": {
-  "at": "2026-12-16T12:52:41Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Memphis Tigers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Texas Longhorns",
-  "news": "nothing significant",
-  "numbers": "Texas 11-0, home 6-0. Memphis 7-4, away 0-2.",
+  "news": "Texas transfer Mikey Lewis is a game-time decision for a possible debut after a foot injury; nothing reported for Memphis.",
+  "numbers": "Texas 11-0, beat Miami in overtime last weekend. Memphis 7-4, lost their last two, at Baylor and to Grand Canyon.",
   "pick": "Texas Longhorns",
-  "reads": 1,
+  "reads": 2,
   "reason": "Texas are unbeaten at 11-0 with six home wins; Memphis are 7-4 and have lost both true away games.",
   "sources": [
    {
-    "title": "Memphis at Texas Longhorns, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478740-memphis-tigers-at-texas-longhorns-2026-12-16/"
+    "title": "Memphis preview: Texas gets decent home game",
+    "url": "https://www.on3.com/teams/texas-longhorns/news/memphis-preview-texas-basketball-gets-decent-home-game-potential-mikey-lewis-debut/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-17T02:00:00Z"
  },
  "ncaab|texas state bobcats|san francisco dons": {
-  "at": "2026-12-16T13:00:06Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "San Francisco Dons",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Texas State Bobcats",
   "news": "nothing significant",
-  "numbers": "Texas State last six: wins over Louisiana Tech twice, Nicholls, UTRGV and North Texas, a 73-51 defeat at Houston. San Francisco's record not found.",
+  "numbers": "Texas State listed at 13-1 with nine straight home wins. San Francisco 8-4.",
   "pick": "Texas State Bobcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Texas State have won five of their last six, losing only at Houston, and beat North Texas 83-73 on Sunday.",
   "sources": [
    {
-    "title": "Texas State Bobcats 2026-27 schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/texas-state-bobcats-schedule"
+    "title": "San Francisco v Texas State predictions, 16 Dec",
+    "url": "https://ticket760.iheart.com/content/2026-12-16-san-francisco-vs-texas-state-predictions-dec-16/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-17T01:30:00Z"
  },
  "ncaab|the citadel bulldogs|toccoa falls eagles": {
-  "at": "2026-12-16T12:59:28Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Toccoa Falls Eagles",
   "by": "desk",
   "call": "doubt",
@@ -578,42 +690,42 @@
   ],
   "home": "The Citadel Bulldogs",
   "news": "nothing significant",
-  "numbers": "The Citadel 5-6; last six: home wins over South Carolina State and USC Upstate, then defeats at High Point, Charleston Southern, Western Carolina and Georgia Tech. Toccoa Falls record not found.",
+  "numbers": "The Citadel 5-6, home 4-0, four straight away defeats, the last 71-62 at Georgia Tech. Toccoa Falls 4-8, won their last two.",
   "pick": "The Citadel Bulldogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "The Citadel are 5-6 and have lost their last four, all away, winning only two of their last six.",
   "sources": [
    {
-    "title": "The Citadel Bulldogs schedule, results and records 2026-2027",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/the-citadel-bulldogs"
+    "title": "Bulldogs return home for midweek matchup against Toccoa Falls",
+    "url": "https://citadelsports.com/news/2026/12/15/basketball-preview-bulldogs-return-home-for-midweek-matchup-against-toccoa-falls"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
  },
  "ncaab|ucf knights|florida international panthers": {
-  "at": "2026-12-16T12:52:41Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Florida International Panthers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "UCF Knights",
-  "news": "nothing significant",
-  "numbers": "UCF 7-4, home 6-1. Florida International 6-4, away 2-2.",
+  "news": "UCF forward Isaiah Malone is out for the season with a knee injury; nothing reported for Florida International.",
+  "numbers": "UCF 7-4, lost 82-80 at Indiana on Saturday after three straight wins. Florida International 6-4, lost 92-73 to Xavier, three wins in seven.",
   "pick": "UCF Knights",
-  "reads": 1,
+  "reads": 2,
   "reason": "UCF are 7-4 and 6-1 at home; Florida International are a respectable 6-4 but have played only four away.",
   "sources": [
    {
-    "title": "Florida International at UCF Knights, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478715-florida-international-panthers-at-ucf-knights-2026-12-16/"
+    "title": "FIU at UCF prediction, 16 Dec 2026",
+    "url": "https://athlonsports.com/college-basketball/florida-international-panthers-at-ucf-knights-ncaab-prediction-picks-odds-dec16-2026"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
  },
  "ncaab|utah utes|portland pilots": {
-  "at": "2026-12-16T12:58:54Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Portland Pilots",
   "by": "desk",
   "call": "doubt",
@@ -622,14 +734,14 @@
   ],
   "home": "Utah Utes",
   "news": "nothing significant",
-  "numbers": "Utah 5-5, home 5-3. Portland 6-6, away 3-1.",
+  "numbers": "Utah 5-5, beat Abilene Christian 100-96 on Sunday. Portland 6-6, 3-1 in true away games, lost 89-72 to Eastern Washington on Sunday.",
   "pick": "Utah Utes",
-  "reads": 1,
+  "reads": 2,
   "reason": "Utah are only 5-5 and have lost three at home; Portland are 6-6 and have won three of four away.",
   "sources": [
    {
-    "title": "Portland at Utah, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478726-portland-pilots-at-utah-utes-2026-12-16/"
+    "title": "Utah searches for more consistent effort in clash v Portland",
+    "url": "https://www.921theticket.com/2026/12/16/utah-searches-for-more-consistent-effort-in-clash-vs-portland/"
    }
   ],
   "sport": "ncaab",

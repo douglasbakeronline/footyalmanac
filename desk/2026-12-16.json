@@ -115,6 +115,31 @@
   "sport": "ncaab",
   "start": "2026-12-16T23:00:00Z"
  },
+ "ncaab|penn state nittany lions|ut martin skyhawks": {
+  "at": "2026-12-16T20:55:09Z",
+  "away": "UT Martin Skyhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Penn State Nittany Lions",
+  "news": "nothing significant",
+  "numbers": "Penn State 7-4, home 6-1, lost their last two. UT Martin 8-5, away 3-3.",
+  "pick": "Penn State Nittany Lions",
+  "reads": 1,
+  "reason": "Penn State are 7-4 and 6-1 at home despite two straight defeats; UT Martin are 8-5 and level at 3-3 away.",
+  "sources": [
+   {
+    "title": "UT Martin at Penn State, 16 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478727-tennessee-martin-skyhawks-at-penn-state-nittany-lions-2026-12-16/"
+   },
+   {
+    "title": "UT Martin v Penn State game page",
+    "url": "https://statsniper.com/leagues/ncaab/game/2026-12-16/utm-vs-psu/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-16T23:30:00Z"
+ },
  "ncaab|rice owls|college of biblical studies ambassadors": {
   "at": "2026-12-16T12:58:54Z",
   "away": "College of Biblical Studies Ambassadors",
@@ -162,7 +187,7 @@
   "start": "2026-12-16T23:30:00Z"
  },
  "ncaab|temple owls|dartmouth big green": {
-  "at": "2026-12-16T12:58:54Z",
+  "at": "2026-12-16T20:55:09Z",
   "away": "Dartmouth Big Green",
   "by": "desk",
   "call": "doubt",
@@ -170,15 +195,15 @@
    "standing"
   ],
   "home": "Temple Owls",
-  "news": "nothing significant",
-  "numbers": "Temple 5-6, home 2-2. Dartmouth 6-5, away 3-3.",
+  "news": "Temple's Jordan Marsh returned on Saturday after missing a game and is listed questionable by one outlet.",
+  "numbers": "Temple 5-6, two straight wins, beat St. Bonaventure 72-68 on Saturday. Dartmouth 6-5, beat New Hampshire 87-75 on Saturday.",
   "pick": "Temple Owls",
-  "reads": 1,
+  "reads": 2,
   "reason": "Temple have a losing record at 5-6 and are 2-2 at home; Dartmouth are 6-5 and level at 3-3 away.",
   "sources": [
    {
-    "title": "Dartmouth at Temple, 16 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14478721-dartmouth-big-green-at-temple-owls-2026-12-16/"
+    "title": "Dartmouth at Temple prediction, 16 Dec 2026",
+    "url": "https://athlonsports.com/college-basketball/dartmouth-big-green-at-temple-owls-ncaab-prediction-picks-odds-dec16-2026"
    }
   ],
   "sport": "ncaab",
