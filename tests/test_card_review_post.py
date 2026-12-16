@@ -368,7 +368,11 @@ class CloseOlder(unittest.TestCase):
             return None
         with mock.patch.object(P, "load", return_value={}), mock.patch.object(P, "gh", side_effect=gh), \
              mock.patch("builtins.print"):
-            P.main()
+            try:
+                P.main()
+            except SystemExit:
+                # 16 Dec 2026: a refused review post ends the step red
+                self.exited = True
         return [a[2].rsplit("/", 1)[1] for a in calls if a[:2] == ("-X", "PATCH") and "state=closed" in a]
 
     def test_older_reviews_closed_once_tonights_is_posted(self):
@@ -380,6 +384,7 @@ class CloseOlder(unittest.TestCase):
 
     def test_nothing_closed_when_the_post_failed(self):
         self.assertEqual(self.run_main([{"number": 476, "title": "Card review 2026-11-22"}], created=None), [])
+        self.assertTrue(getattr(self, "exited", False))
 
 
 class HeldSection(unittest.TestCase):
@@ -402,3 +407,46 @@ class HeldSection(unittest.TestCase):
 
     def test_nothing_without_a_read(self):
         self.assertEqual(P.held_section({}), [])
+
+
+class FitBody(unittest.TestCase):
+    """16 Dec 2026: GitHub refuses an issue body over 65,536 characters; the
+    day's review ran to 65,568 and none of six runs posted it."""
+    def body(self):
+        return "# Card review\n\n## Integrity: 0\n\n" + "\n\n".join(
+            f"## Section {i}\n\n" + ("x" * 900) for i in range(10))
+
+    def test_short_body_unchanged(self):
+        b = self.body()
+        self.assertEqual(P.fit_body(b, limit=len(b)), b)
+
+    def test_long_body_drops_whole_sections_from_the_end(self):
+        b = self.body()
+        out = P.fit_body(b, limit=5000, url="https://x/runs/1")
+        self.assertLessEqual(len(out), 5000)
+        self.assertIn("## Integrity: 0", out)
+        self.assertIn("## Section 0", out)
+        self.assertNotIn("## Section 9\n", out)
+        self.assertIn("Sections left out here:", out)
+        self.assertIn("Section 9", out.split("Sections left out here:")[1])
+        self.assertIn("https://x/runs/1", out)
+        self.assertNotIn("x" * 901, out)
+
+    def test_one_huge_section_is_cut_hard(self):
+        out = P.fit_body("# T\n\n## A\n\n" + "y" * 10000, limit=3000)
+        self.assertLessEqual(len(out), 3000)
+        self.assertIn("Cut to fit the issue", out)
+
+    def test_real_limit_leaves_room_for_the_refreshed_line(self):
+        b = "# T\n\n" + "\n\n".join(f"## S{i}\n\n" + "z" * 5000 for i in range(14))
+        out = P.refreshed(P.fit_body(b), "2026-12-16 12:00")
+        self.assertLess(len(out), 65536)
+
+    def test_a_refused_post_fails_the_run(self):
+        files = {"groupings-record.json": {}}
+        def gh(*a):
+            return [] if a and "issues?" in a[0] else None
+        with mock.patch.object(P, "load", side_effect=lambda p: files.get(p, {})), \
+             mock.patch.object(P, "gh", side_effect=gh), mock.patch("builtins.print"):
+            with self.assertRaises(SystemExit):
+                P.main()
