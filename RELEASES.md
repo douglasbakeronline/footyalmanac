@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-leg-property-eighth: Leg properties, eighth look (tag pending)
+
+**What changed:** nothing for a reader. A dated note recording that no leg-selection rule can be tested yet.
+
+**Evidence:** the pool holds 141 real-priced football 65%+ legs (51 daily files), under the 250 the Rule 3 gates need. No outcomes read (Rule 1). Football-data scans and the 16 Dec edge retest already show no property holding on both seasons.
+
+**Files:** `claude/leg-property-eighth-2026-12-16.md`, `claude/odds-groupings.md`, `RELEASES.md`.
+
+**Not changed:** every model, Card and groupings constant.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-edge-eighth: edge over the price re-tested, still none (tag pending)
 
 **What changed for a reader:** nothing on the page. A dated note records the eighth run of the model-v-bookmaker edge test.
