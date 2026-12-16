@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-deploy-latest-main: a queued deploy run builds on the tip of main (tag pending)
+
+**What changed for a reader:** nothing on the page. A build that waited behind another no longer undoes the first one's archive commit, so a withdrawn Card group keeps the reason it was withdrawn and the publication log keeps when a group was first shown.
+
+**Evidence:** two 13 Dec Card groups read "no longer clear of the rule" with no reason in the 15 Dec review. The 00:50 UTC run had logged both reasons (commit 3173469); the 00:57 run, queued by the `pages` concurrency group, built on its 00:57 push commit and its archive step overlaid the older publication log on main (b2b297d). 4 of the 100 successful deploy runs from 9 to 16 Dec built on a base behind main. `claude/deploy-stale-base-2026-12-16.md`. Tests: `tests/test_deploy_latest_main.py`.
+
+**Files:** `.github/workflows/deploy.yml` (the build job's "Build on the tip of main" step), `tests/test_deploy_latest_main.py`, `claude/deploy-stale-base-2026-12-16.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** every model and Card constant (`CARD_RULE` 14); the archive step's retry loop; the 13 Dec log entries (bot-written).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-af-women-suffix: API-Football's women's " W" read in the one-fixture price fallback (tag pending)
 
 **What changed for a reader:** Women's Super League games of Brighton and Tottenham can now take an API-Football price on their row; they had read noFixture beside "Brighton W v Chelsea W".
