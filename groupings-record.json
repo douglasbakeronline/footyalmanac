@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-16T18:25:46Z",
+ "graded": "2026-12-16T20:21:21Z",
  "overall": {
   "groups": 170,
   "settled": 168,
@@ -7,8 +7,8 @@
   "z": -2.55,
   "lost": 121,
   "pending": 2,
-  "legs": 586,
-  "legsWon": 417,
+  "legs": 587,
+  "legsWon": 418,
   "returned": 119.08,
   "staked": 168,
   "returnedBest": 122.63,
@@ -227,10 +227,10 @@
    "ret": -0.0544
   },
   "notAtBook": {
-   "n": 428,
-   "won": 401,
-   "rate": 0.9369,
-   "quoted": 0.9199
+   "n": 429,
+   "won": 402,
+   "rate": 0.9371,
+   "quoted": 0.92
   },
   "unchecked": {
    "n": 58,
@@ -293,10 +293,10 @@
      "ret": -0.0569
     },
     "notAtBook": {
-     "n": 406,
-     "won": 380,
-     "rate": 0.936,
-     "quoted": 0.9225
+     "n": 407,
+     "won": 381,
+     "rate": 0.9361,
+     "quoted": 0.9226
     },
     "unchecked": {
      "n": 13,
@@ -788,7 +788,7 @@
    "ncaab|saint joseph's hawks|maryland eastern shore hawks|2026-12-17": 0,
    "ncaab|james madison dukes|georgia state panthers|2026-12-17": 0,
    "ncaab|st. bonaventure bonnies|ualbany great danes|2026-12-17": 1.02,
-   "ncaab|syracuse orange|canisius golden griffins|2026-12-17": 1.0,
+   "ncaab|syracuse orange|canisius golden griffins|2026-12-17": 0,
    "ncaab|florida state seminoles|jacksonville dolphins|2026-12-17": 1.01,
    "ncaab|butler bulldogs|south carolina upstate spartans|2026-12-17": 0,
    "ncaab|chattanooga mocs|south carolina state bulldogs|2026-12-17": 0,
@@ -803,11 +803,11 @@
    "ncaab|louisville cardinals|long island university sharks|2026-12-17": -1,
    "ncaab|boise state broncos|utah valley wolverines|2026-12-17": 0,
    "ncaab|oregon ducks|southern jaguars|2026-12-17": 0,
-   "ncaab|murray state racers|illinois state redbirds|2026-12-17": -1,
+   "ncaab|murray state racers|illinois state redbirds|2026-12-17": 0,
    "nfl|los angeles chargers|san francisco 49ers|2026-12-18": 1.15,
    "rugby|ulster|ospreys|2026-12-18": -1,
    "rugby|munster|scarlets|2026-12-18": -1,
-   "ncaab|nebraska cornhuskers|mount st. mary's mountaineers|2026-12-18": -1,
+   "ncaab|nebraska cornhuskers|mount st. mary's mountaineers|2026-12-18": 0,
    "ncaab|texas a&m aggies|holy cross crusaders|2026-12-18": -1,
    "ncaab|liberty flames|coppin state eagles|2026-12-18": -1,
    "ncaab|duke blue devils|grambling tigers|2026-12-18": -1,
@@ -815,7 +815,7 @@
    "ncaab|central arkansas bears|champion christian tigers|2026-12-18": -1,
    "ncaab|iowa hawkeyes|bethune-cookman wildcats|2026-12-18": -1,
    "ncaab|oklahoma sooners|jackson state tigers|2026-12-18": -1,
-   "ncaab|oregon state beavers|cleveland state vikings|2026-12-18": -1,
+   "ncaab|oregon state beavers|cleveland state vikings|2026-12-18": 0,
    "ncaab|vanderbilt commodores|southern indiana screaming eagles|2026-12-18": -1,
    "ncaab|indiana hoosiers|missouri tigers|2026-12-18": -1,
    "ncaab|stony brook seawolves|new haven chargers|2026-12-18": -1,
@@ -860,12 +860,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 100,
-   "landed": 78,
-   "rate": 0.78,
-   "model": 0.8025,
-   "fair": 0.7686,
-   "zModel": -0.58
+   "legs": 102,
+   "landed": 80,
+   "rate": 0.7843,
+   "model": 0.8054,
+   "fair": 0.7698,
+   "zModel": -0.56
   },
   "caution": {
    "legs": 88,
@@ -885,12 +885,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 86,
-    "landed": 69,
-    "rate": 0.8023,
-    "model": 0.8151,
-    "fair": 0.7829,
-    "zModel": -0.32
+    "legs": 88,
+    "landed": 71,
+    "rate": 0.8068,
+    "model": 0.8183,
+    "fair": 0.7841,
+    "zModel": -0.29
    },
    "caution": {
     "legs": 47,
@@ -1446,8 +1446,8 @@
   "z": 1.46,
   "lost": 1,
   "pending": 1,
-  "legs": 19,
-  "legsWon": 18,
+  "legs": 20,
+  "legsWon": 19,
   "returned": 6.36,
   "staked": 4,
   "returnedBest": 6.87,
@@ -1919,9 +1919,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 5,
+     "legsPending": 4,
      "legs": [
       {
        "pick": "Lisa Pigato",
@@ -1937,8 +1937,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.9208,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "(6) Lisa Pigato (ITA) bt Liv Boulard (FRA) 6-4 6-1",
        "opp": 7.04,
        "rule12Fault": null,
        "r12": false
