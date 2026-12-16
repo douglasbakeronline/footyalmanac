@@ -1955,21 +1955,37 @@ def withdrawn_tally(archive="groupings-archive", today_=None, now=None, ledger=N
                      "unitsStaked": s1, "unitsReturned": b1}}
 
 
-def withdrawn_lines(span, archive="groupings-archive", now=None, ledger=None):
+# 16 Dec 2026: the withdrawn-group line had grown to 4,768 characters (16
+# groups over 14 days, each with its shown and withdrawn times and why) and,
+# with it, the review past GitHub's issue limit (claude/review-body-limit-2026-12-16.md).
+# Groups of the last WITHDRAWN_FULL_DAYS days of the span are named in full;
+# earlier ones by their picks' results alone. Every group is still counted.
+WITHDRAWN_FULL_DAYS = 3
+
+
+def withdrawn_lines(span, archive="groupings-archive", now=None, ledger=None, full_days=None):
     """The review's line for withdrawn_card_groups, each group with its picks'
-    results on the ledger and the return at the last price the page showed."""
+    results on the ledger and the return at the last price the page showed;
+    groups older than the span's last `full_days` days in short (16 Dec 2026)."""
     w = withdrawn_card_groups(archive, span, now)
     if not w: return []
     rows = _ledger_rows() if ledger is None else ledger
     items, tally, staked, back, exp = _withdrawn_settled(w, rows)
-    named = []
+    full_days = WITHDRAWN_FULL_DAYS if full_days is None else full_days
+    recent = set(span[-full_days:]) if full_days > 0 else set()
+    named, short = [], []
     for g, res, v in items:
         hm = lambda s: str(s or "")[5:16].replace("T", " ")
+        if g["day"] not in recent:
+            short.append(f"{g['day'][5:]} ({', '.join(f'{n} {r or 'pending'}' for n, r in res)}): {v or 'not settled'}")
+            continue
         named.append(f"{g['day']} {g['name']} ({', '.join(f'{n} {r or 'pending'}' for n, r in res)})"
                      + (f" at {g['price']:.2f}" if g["price"] else "")
                      + (f", shown {hm(g['first'])}" if g["first"] else ", shown") + f" to its withdrawal {hm(g['gone'])} UTC"
                      + (f" over {g['builds']} build(s)" if g["builds"] else "")
                      + (f": {g['why']}" if g["why"] else "") + f": {v or 'not settled'}")
+    if short:
+        named.append(f"earlier, in short: {'; '.join(short)}")
     line = (f"Withdrawn after publication: {len(w)} Card group(s) the page published and took off before the first pick "
             f"started, its picks in no archived group (the publication log's `gone`): {'; '.join(named)}. A reader who backed "
             "one when it was shown still holds it; none is in the record or the counts above (Rule 1). On the results ledger: "
