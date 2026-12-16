@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-af-women-suffix: API-Football's women's " W" read in the one-fixture price fallback (tag pending)
+
+**What changed for a reader:** Women's Super League games of Brighton and Tottenham can now take an API-Football price on their row; they had read noFixture beside "Brighton W v Chelsea W".
+
+**Evidence:** the 16 Dec 03:14 UTC build's "football noFixture:" line (Brighton & Hove Albion v Chelsea, 19 Dec). Other clubs already matched because their short name sits inside the board name. `claude/af-women-suffix-2026-12-16.md`. Tests: four in `tests/test_af_women_suffix.py`.
+
+**Files:** `groupings.py` (`af_same`, `_women_base`), `tests/test_af_women_suffix.py`, `claude/af-women-suffix-2026-12-16.md`, `RELEASES.md`.
+
+**Not changed:** every model and Card constant (`CARD_RULE` 14); the kick-off and both-names tests.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-leg-property-eighth: Leg properties, eighth look (tag pending)
 
 **What changed:** nothing for a reader. A dated note recording that no leg-selection rule can be tested yet.
