@@ -169,6 +169,21 @@ class TestWithdrawn(unittest.TestCase):
         self.assertIn("1 won, 0 lost, 0 not settled; settled 1 won v 0.48 expected, +155.0% at the page's stakes", out)
         self.assertNotIn("never reached the archive", out)
 
+    def test_older_groups_in_short(self):
+        # 16 Dec 2026: a group older than the span's last WITHDRAWN_FULL_DAYS
+        # days is named by its picks' results alone, and still counted
+        rows = [{"pick": "Q", "start": "2026-11-27T14:20:00Z", "result": "won"},
+                {"pick": "P", "start": "2026-11-28T00:30:00Z", "result": "won"}]
+        with tempfile.TemporaryDirectory() as t:
+            self._setup(t)
+            out = "\n".join(C.live_days_section(t, today_="2026-12-02", days=8, now="2026-12-02T09:00:00Z", ledger=rows))
+            full = "\n".join(C.withdrawn_lines(["2026-11-27"], t, now="2026-12-02T09:00:00Z", ledger=rows, full_days=0))
+        self.assertIn("Withdrawn after publication: 1 Card group(s)", out)
+        self.assertIn("earlier, in short: 11-27 (Q won, P won): won.", out)
+        self.assertNotIn("shown 11-26 20:11", out)
+        self.assertIn("settled 1 won v 0.48 expected, +155.0% at the page's stakes", out)
+        self.assertIn("earlier, in short: 11-27 (Q won, P won): won.", full)
+
     def test_pending_and_none(self):
         with tempfile.TemporaryDirectory() as t:
             self._setup(t)

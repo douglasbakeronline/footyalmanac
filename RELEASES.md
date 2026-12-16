@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-16-withdrawn-short: the review names older withdrawn Card groups in short (tag pending)
+
+**What changed for a reader:** the nightly Card review fits whole again. Its "Withdrawn after publication" line, 4,768 characters on 16 Dec, names groups from the last three days in full and earlier ones by their picks' results alone, so Football markets and Briefing pushes, cut from #807 to fit GitHub's limit, come back.
+
+**Evidence:** #807's body ran to 65,569 before the cut; the shorter line saves about 2,600 characters on the same groups. `claude/review-withdrawn-short-2026-12-16.md`. Test: `tests/test_review_live_days.py` `test_older_groups_in_short`.
+
+**Files:** `tools/card_review_post.py` (`WITHDRAWN_FULL_DAYS`, `withdrawn_lines(full_days=)`), `tests/test_review_live_days.py`, `claude/review-withdrawn-short-2026-12-16.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** every count and return in the line; `withdrawn_tally`; every Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-review-body-limit: the nightly Card review fits GitHub's issue limit (tag pending)
 
 **What changed for a reader:** the nightly Card review issue is posted again. On 16 Dec none of six runs posted it: the body ran to 65,568 characters, over GitHub's 65,536, and the refusal was silent. A body over 64,000 now drops whole sections from the end and names them with a link to the run's log, which prints the review whole; a refused post turns the run red.
