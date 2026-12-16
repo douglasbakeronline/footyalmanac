@@ -187,6 +187,22 @@
   "sport": "nba",
   "start": "2026-12-17T00:30:00Z"
  },
+ "ncaab|boise state broncos|utah valley wolverines": {
+  "at": "2026-12-16T13:00:06Z",
+  "away": "Utah Valley Wolverines",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Boise State Broncos",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Boise State Broncos",
+  "reads": 1,
+  "reason": "No current record, results or team news could be found for this game.",
+  "sources": [],
+  "sport": "ncaab",
+  "start": "2026-12-17T02:00:00Z"
+ },
  "ncaab|butler bulldogs|south carolina upstate spartans": {
   "at": "2026-12-16T12:52:41Z",
   "away": "South Carolina Upstate Spartans",
@@ -249,6 +265,22 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
+ },
+ "ncaab|louisiana ragin' cajuns|ul monroe warhawks": {
+  "at": "2026-12-16T13:00:06Z",
+  "away": "UL Monroe Warhawks",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Louisiana Ragin' Cajuns",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Louisiana Ragin' Cajuns",
+  "reads": 1,
+  "reason": "No current record, results or team news could be found for this game.",
+  "sources": [],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:00:00Z"
  },
  "ncaab|louisville cardinals|long island university sharks": {
   "at": "2026-12-16T12:46:00Z",
@@ -538,6 +570,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T02:00:00Z"
+ },
+ "ncaab|texas state bobcats|san francisco dons": {
+  "at": "2026-12-16T13:00:06Z",
+  "away": "San Francisco Dons",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Texas State Bobcats",
+  "news": "nothing significant",
+  "numbers": "Texas State last six: wins over Louisiana Tech twice, Nicholls, UTRGV and North Texas, a 73-51 defeat at Houston. San Francisco's record not found.",
+  "pick": "Texas State Bobcats",
+  "reads": 1,
+  "reason": "Texas State have won five of their last six, losing only at Houston, and beat North Texas 83-73 on Sunday.",
+  "sources": [
+   {
+    "title": "Texas State Bobcats 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/texas-state-bobcats-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T01:30:00Z"
  },
  "ncaab|the citadel bulldogs|toccoa falls eagles": {
   "at": "2026-12-16T12:59:28Z",
