@@ -1,4 +1,40 @@
 {
+ "football|johor darul takzim|sabah fa": {
+  "at": "2026-12-17T20:49:38Z",
+  "away": "Sabah FA",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "travel"
+  ],
+  "home": "Johor Darul Takzim",
+  "news": "No injury or suspension is reported for either side; Johor's game in Bandung kicked off late after heavy rain and a floodlight failure, and league leaders Selangor follow on 23 December.",
+  "numbers": "Johor are second with 24 points from eight league games, 32 goals scored and none conceded, and unbeaten in their last six in all competitions. Sabah are fifth with 13 points from ten, 15 scored and 14 conceded, with three defeats in their last five.",
+  "pick": "Johor Darul Takzim",
+  "reads": 1,
+  "reason": "Johor drew 0-0 at Persib Bandung in the ASEAN Club Championship on Thursday night and host Sabah under a day later, so changes are likely.",
+  "sources": [
+   {
+    "title": "Shopee Cup Group B: Persib Bandung 0-0 Johor Darul Ta'zim FC",
+    "url": "https://aseanutdfc.com/asean-club-championship/2026/news/shopee-cup-group-b-persib-bandung-0-0-johor-darul-tazim-fc-"
+   },
+   {
+    "title": "Persib Bandung share points with Group B leaders Johor Darul Ta'zim FC",
+    "url": "https://www.aseanfootball.org/v3/persib-bandung-share-points-with-asean-club-championship-shopee-cup-group-b-leaders-johor-darul-tazim-fc-in-bandung-sell-out/"
+   },
+   {
+    "title": "Sabah table and standings 2026/2027",
+    "url": "https://www.goal.com/en-my/team/sabah/table/9f1ds2v2ztia6zvkggq3zk217"
+   },
+   {
+    "title": "Johor Darul Ta'zim vs Sabah FC",
+    "url": "https://www.sofascore.com/football/match/sabah-fc-johor-darul-tazim/CqbsEqb"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-18T09:30:00Z"
+ },
  "ncaab|central arkansas bears|champion christian tigers": {
   "at": "2026-12-17T20:49:02Z",
   "away": "Champion Christian Tigers",
@@ -60,37 +96,60 @@
   "start": "2026-12-18T01:00:00Z"
  },
  "ncaab|houston christian huskies|nicholls colonels": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:38Z",
   "away": "Nicholls Colonels",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Houston Christian Huskies",
-  "news": "nothing significant; no injuries are reported for either side, and Houston Christian return from a ten-day break",
-  "numbers": "Houston Christian are 7-3, scoring 83.7 and allowing 70.9 a game, with three wins in their last six but two straight away defeats. Nicholls are 2-9, scoring 68.4 and allowing 76.2; both are 0-2 in the Southland.",
+  "news": "nothing significant; no injury is listed for either side",
+  "numbers": "Houston Christian are 7-3, 3-1 at home, but lost their last two. Nicholls are 2-9, 0-5 away, on seven straight defeats.",
   "pick": "Houston Christian Huskies",
-  "reads": 1,
+  "reads": 2,
   "reason": "Houston Christian are 7-3 and 3-1 at home; Nicholls are 2-9, have lost seven straight and are winless away, with no injuries reported.",
   "sources": [
    {
-    "title": "Nicholls State Colonels vs Houston Christian Huskies game overview",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
-   },
-   {
-    "title": "How to Watch Houston Christian Huskies vs. Nicholls State Colonels",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-houston-christian-huskies-vs-nicholls-state-colonels-live-stream-or-on-tv/"
-   },
-   {
-    "title": "Nicholls vs Houston Christian Prediction and Odds",
-    "url": "https://www.predictem.com/college-basketball/nicholls-at-houston-christian-picks-prediction/"
-   },
-   {
-    "title": "Nicholls vs Houston Christian Basketball Prediction",
-    "url": "https://bangthebook.com/nicholls-colonels-vs-houston-christian-huskies-prediction-2026-12-17/"
+    "title": "Nicholls State Colonels at Houston Christian Huskies, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522585-nicholls-state-colonels-at-houston-christian-huskies-2026-12-17/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-18T01:30:00Z"
+ },
+ "ncaab|howard bison|north carolina a&t aggies": {
+  "at": "2026-12-17T20:49:38Z",
+  "away": "North Carolina A&T Aggies",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Howard Bison",
+  "news": "nothing significant; no injury is listed for either side, and Howard go to UTEP on Sunday",
+  "numbers": "Howard are 6-6, 4-2 at home, with three wins in their last six and home defeats to Loyola Chicago and Towson in the last week. North Carolina A&T are 7-4 but lost their last two, 91-76 at Furman on Saturday.",
+  "pick": "Howard Bison",
+  "reads": 1,
+  "reason": "Howard are 6-6 and lost their last two at home, by 29 to Towson on Monday; North Carolina A&T have the better record at 7-4.",
+  "sources": [
+   {
+    "title": "North Carolina A&T Aggies at Howard Bison prediction, Dec. 17, 2026",
+    "url": "https://athlonsports.com/college-basketball/north-carolina-at-aggies-at-howard-bison-ncaab-prediction-picks-odds-dec17-2026"
+   },
+   {
+    "title": "Womack's 23 lead Towson over Howard 78-49",
+    "url": "https://abcnews.com/Sports/wireStory/womacks-23-lead-towson-howard-78-49-138929656"
+   },
+   {
+    "title": "Howard Bison Schedule 2026-27",
+    "url": "https://www.cbssports.com/college-basketball/teams/HOW/howard-bison/schedule/"
+   },
+   {
+    "title": "NC A&T vs Howard Odds, Picks and Best Bet for Thursday",
+    "url": "https://www.predictem.com/college-basketball/north-carolina-at-at-howard-prediction-odds/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T01:00:00Z"
  },
  "ncaab|iowa hawkeyes|bethune-cookman wildcats": {
   "at": "2026-12-17T20:49:02Z",
@@ -187,29 +246,29 @@
   "start": "2026-12-18T02:00:00Z"
  },
  "ncaab|oregon state beavers|cleveland state vikings": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:38Z",
   "away": "Cleveland State Vikings",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Oregon State Beavers",
-  "news": "nothing significant; no injury is reported for either side, and Oregon State next play New Mexico on Monday",
-  "numbers": "Oregon State are 12-0 and 9-0 at home, scoring 92.0 and allowing 74.3 a game, and beat Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 74.0 and allowing 75.0.",
+  "news": "nothing significant; neither club's preview lists an absence, and Cleveland State last played at home on Sunday",
+  "numbers": "Oregon State are 12-0 and 9-0 at home, beating Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 67.6 a game on the road against 81.4 at home.",
   "pick": "Oregon State Beavers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Oregon State are unbeaten at 12-0 with nine home wins after beating Arizona State; Cleveland State are 6-5 and three time zones from home.",
   "sources": [
    {
-    "title": "Cleveland State vs. Oregon State Predictions, Dec. 17",
-    "url": "https://wncoam.iheart.com/content/2026-12-17-cleveland-state-vs-oregon-state-predictions-dec-17/"
+    "title": "Beavers to Host Cleveland State",
+    "url": "https://osubeavers.com/news/2026/12/16/mens-basketball-beavers-to-host-cleveland-state"
    },
    {
-    "title": "Cleveland State vs Oregon State Odds and Prediction 12/17",
-    "url": "https://www.predictem.com/college-basketball/cleveland-state-at-oregon-state-prediction-odds/"
+    "title": "Cleveland State Men's Basketball Heads Out to Oregon State",
+    "url": "https://csuvikings.com/news/2026/12/16/cleveland-state-mens-basketball-heads-out-to-oregon-state.aspx"
    },
    {
-    "title": "2026-27 Men's Basketball Schedule, Oregon State",
-    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
+    "title": "Oregon State vs. Cleveland State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/oregon-state-vs-cleveland-state-free-live-stream-tv-channel-how-to-watch/"
    }
   ],
   "sport": "ncaab",
