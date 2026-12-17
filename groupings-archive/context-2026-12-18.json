@@ -1,4 +1,36 @@
 {
+ "Brooklyn Nets v Orlando Magic|Orlando Magic": {
+  "at": "2026-12-17T23:00:05Z",
+  "call": "avoid",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Magic list Banchero, Franz Wagner (third straight miss), Isaac, Penda and Nelson as out; Brooklyn are missing only Nolan Traore and Moritz Wagner, who was due back Dec 18.",
+  "numbers": "Orlando are 13-12 and 6th or 7th in the East, scoring 107.9 and conceding 109.5, with a 10-4 road record and a Cleveland loss in their last game after six wins in seven. Brooklyn are 9-17 and 12th, scoring 111.2 and conceding 116.7, 2-9 at home, 6-4 in their last ten and on a one-game losing streak.",
+  "reads": 1,
+  "reason": "Orlando are without both star forwards, Paolo Banchero and Franz Wagner, plus Jonathan Isaac and Noah Penda, and were routed 130-112 by Cleveland in their last game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Magic at Nets Friday, December 18: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-18-orl-at-bkn"
+   },
+   {
+    "title": "Magic Announce Franz Wagner Injury Update Before Nets Game - Athlon",
+    "url": "https://athlonsports.com/nba/orlando-magic/franz-wagner-injury-status-magic-nets-december-18-2026"
+   },
+   {
+    "title": "Orlando Magic's Defense Falters in Loss to Cleveland Cavaliers",
+    "url": "https://www.nba.com/magic/news/orlando-magics-defense-falters-in-loss-to-cleveland-cavaliers-20261216"
+   },
+   {
+    "title": "Eastern Conference Standings 2026-27: NBA",
+    "url": "https://elitesportsstats.com/nba/standings/eastern-conference"
+   }
+  ],
+  "verdict": "against"
+ },
  "FC Bayern M\u00fcnchen v SV Werder Bremen|FC Bayern M\u00fcnchen": {
   "at": "2026-12-17T14:38:58Z",
   "call": "avoid",
