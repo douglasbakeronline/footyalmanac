@@ -32,5 +32,34 @@ class StarRule(unittest.TestCase):
         self.assertTrue(SR.strict({"sport": "nfl", "star": True, "conf": 0.81}))
 
 
+class Verdict(unittest.TestCase):
+    def rep(self, star, strict, drop):
+        rows = lambda won, n, c: [{"won": i < won, "conf": c} for i in range(n)]
+        part = {"star": SR.tally(rows(*star)), "strict85": SR.tally(rows(*strict)), "starNot85": SR.tally(rows(*drop))}
+        return {"live": part, "replay": part}
+
+    def test_tally_quoted(self):
+        t = SR.tally([{"won": True, "conf": 0.8}, {"won": False, "conf": 0.8}])
+        self.assertEqual(t["quoted"], 1.6)
+        self.assertAlmostEqual(t["z"], -0.6 / (0.32 ** 0.5), places=2)
+
+    def test_before_the_read(self):
+        v = SR.verdict(self.rep((9, 10, 0.8), (10, 10, 0.9), (4, 5, 0.8)), today="2026-12-01")
+        self.assertIn("8 so far", v)
+
+    def test_ahead_as_quoted(self):
+        v = SR.verdict(self.rep((90, 100, 0.85), (78, 80, 0.9), (16, 20, 0.8)), today="2026-12-17")
+        self.assertIn("goes to Douglas", v)
+        self.assertIn("land as quoted", v)
+
+    def test_ahead_under_quote(self):
+        v = SR.verdict(self.rep((90, 100, 0.85), (80, 80, 0.9), (10, 20, 0.8)), today="2026-12-17")
+        self.assertIn("under their own quotes", v)
+
+    def test_not_ahead(self):
+        v = SR.verdict(self.rep((95, 100, 0.85), (70, 80, 0.9), (16, 20, 0.8)), today="2026-12-17")
+        self.assertIn("star stays", v)
+
+
 if __name__ == "__main__":
     unittest.main()

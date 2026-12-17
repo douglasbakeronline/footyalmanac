@@ -375,11 +375,12 @@ def star_section():
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import star_record as SR
-        body = SR.lines(SR.report("."))
+        rep = SR.report(".")
+        body = SR.lines(rep)
+        read = SR.verdict(rep)   # 17 Dec 2026: the 14-day read, written by the review
     except Exception as e:   # advisory: never stop the review over it
         return ["## Likely winner star", f"Not read: {type(e).__name__}: {e}", ""]
-    return ["## Likely winner star (live rule v football and tennis at 85%+)", ""] + body + [
-        "Read beside each other at 14 days live; the variant is put to Douglas only if it is ahead on both spans.", ""]
+    return ["## Likely winner star (live rule v football and tennis at 85%+)", ""] + body + [read, ""]
 
 
 def ties_section():
