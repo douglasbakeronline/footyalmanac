@@ -2824,8 +2824,9 @@ def main():
                 prices = O.af_prices({x for x in days if x <= date.today() + timedelta(days=4)}, log=olog)
                 idx = O.af_fixture_index(days)
                 keys = {id(g): g for g in rest}
-                hit = O.match_af([(k, _ko(g), g["date"], g["home"]["name"], g["away"]["name"])
-                                  for k, g in keys.items()], idx)
+                other = []
+                hit = O.match_af([(k, _ko(g), g["date"], g["home"]["name"], g["away"]["name"], g.get("league"))
+                                  for k, g in keys.items()], idx, refused=other)
                 n = 0
                 for k, fid in hit.items():
                     row = prices.get(fid)
@@ -2836,8 +2837,16 @@ def main():
                     g["market"] = dict(O.market_block(row, mp), src="API-Football", books=row["books"])
                     n += 1
                 odds_meta["afPriced"] = n
+                odds_meta["afOtherComp"] = len(other)
                 print(f"odds: API-Football priced {n} more of {len(rest)} fixtures "
-                      f"({len(prices)} prices on file, {len(hit)} fixtures matched)", file=sys.stderr)
+                      f"({len(prices)} prices on file, {len(hit)} fixtures matched, "
+                      f"{len(other)} left unmatched rather than take another competition's fixture)", file=sys.stderr)
+                if other:
+                    # 17 Dec 2026 (claude/af-match-league-guard-2026-12-17.md): named, so a
+                    # guard refusing a real match (a league id or country spelt another way) shows
+                    print("  ODDS another competition's fixture refused: " + "; ".join(
+                        f"{keys[k]['league']} {keys[k]['home']['name']} v {keys[k]['away']['name']}"
+                        for k in other[:8]) + (f" (+{len(other) - 8})" if len(other) > 8 else ""), file=sys.stderr)
         except Exception as e:
             olog.append(f"API-Football odds failed: {type(e).__name__}: {e}")
         for line in olog[:8]:

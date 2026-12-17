@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-17-af-match-league: API-Football matches kept to the game's own competition (tag pending)
+
+**What changed for a reader:** a football row whose own fixture API-Football does not list no longer takes the price (or the half-time score) of another league's game whose names look alike. Such a row now shows no API-Football price rather than a wrong one, so its price chip, Bookies mark and Upset watch reading follow.
+
+**Evidence:** all eight graded results `periods/disagree.json` named on 17 Dec as "scored another way" were wrong matches through `odds.match_af`, none a wrong grade: Mintack v Tonnerre (Cameroon) read Manacor v Porreres (Spain), Kastoria v Vatolakkos (Gamma Ethniki) Kalamata v Levadiakos, Sportivo Trinidense v Deportivo Recoleta (Paraguay) Deportivo Lara v Fundación Lara (Venezuela), names at 0.50 to 0.60. `build.py` and `markets.py` price through the same matcher with no full-time check. A candidate is now refused when the board league's API-Football id is known and differs (seven of the eight), or when the names are not both 0.8+ and the countries differ (the eighth). `claude/af-match-league-guard-2026-12-17.md`.
+
+**Files:** `odds.py` (`af_fixture_index` carries league id and country, `af_league_id`, `_other_competition`, `MATCH_STRONG`, `match_af(refused=)`), `build.py` (passes the league, logs the refusals), `markets.py`, `periods.py` (`cached_days` carries id and country, `MATCH_V`: older disagreements looked for again), `tests/test_af_match_league_guard.py`, `claude/af-match-league-guard-2026-12-17.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** the Card's pricing (`groupings.price_football` does not use `match_af`) and every Card constant (`CARD_RULE` 14); grading; any model.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-17-pinnwire-sport: Pinnacle's miss reads kept to the leg's own sport (tag pending)
 
 **What changed for a reader:** nothing on the page. The build log's "pinnwire noGame:" and "pinnwire misses:" lines name only events of the unpriced leg's own sport beside it. The 17 Dec 11:39 UTC build had named twelve football Premiership games as the rugby Premiership's competition and Aberdeen v Celtic beside Boston Celtics, so no session could tell a spelling from a competition Pinnacle does not carry.
