@@ -1858,6 +1858,7 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
             report["pinnwire"] = {"error": type(e).__name__}; return
     matched = 0
     miss = []
+    sids = _pw_sport_ids(L, events)
     # 7 Dec 2026: every unmatched leg's reason by sport, not only the
     # Card-reachable ones (`missBy`), and the shape of the first event that
     # had the game but no money line (`noPriceShape`): Pinnacle matched 0 of
@@ -1893,15 +1894,16 @@ def price_pinnwire(L, dates, report, cache_dir=None, fetch=None):
         if not l.get("odds"):
             miss_by[l.get("sport") or "?"][why] += 1
             if why == "noGame": not_listed.append((l, names, t))
-            if card_reach_other(l): miss.append(_pw_miss(l, events, t, why))
+            if card_reach_other(l): miss.append(_pw_miss(l, events, t, why, sids))
     report["pinnwire"] = {"calls": calls, "events": len(events), "legs": len(want), "matched": matched}
     if miss_by:
         report["pinnwire"]["missBy"] = {sp: dict(c) for sp, c in sorted(miss_by.items())}
         report["pinnwire"]["eventSports"] = _pw_event_sports(events)
+        if sids: report["pinnwire"]["sportIds"] = sids
     if shape is not None:
         report["pinnwire"]["noPriceShape"] = shape
     if not_listed:
-        report["pinnwire"]["noGameAt"] = _pw_same_time(not_listed, events)
+        report["pinnwire"]["noGameAt"] = _pw_same_time(not_listed, events, sids)
     if miss:
         miss.sort(key=lambda m: (m["when"] or "9", -m["pModel"]))
         report["pinnwire"].update(noGame=miss[:NOFIXTURE_KEEP], noGameN=len(miss))
@@ -1942,10 +1944,54 @@ def pw_same(api, board):
 PW_NEAR_H = 48   # events this close to the leg's start may be named beside it
 
 
-def _pw_miss(l, events, t, why):
+def _pw_sid(ev):
+    """An event's sport as the feed gives it (PW_SPORT_KEYS), a string, or None."""
+    k = next((ev.get(f) for f in PW_SPORT_KEYS if ev.get(f) not in (None, "")), None)
+    return None if k is None else str(k)
+
+
+def _pw_sport_ids(L, events):
+    """The feed's sport for each board sport, read from the events whose two
+    names are a board game's, either order, any day (17 Dec 2026): the 11:39
+    UTC build's "pinnwire noGame:" line named Northern Irish and Scottish
+    football Premierships as the rugby Premiership's competition, and Aberdeen
+    v Celtic beside Boston Celtics, as nothing told the feed's sports apart.
+    Every leg the build holds counts, football's too (Pinnacle is never asked
+    for football, but its games tell the feed's soccer id). Board sport ->
+    the id most of its matched events carry; a sport with none is left out."""
+    by = defaultdict(Counter)
+    idx = {}
+    for ev in events:
+        sid = _pw_sid(ev)
+        if sid is None: continue
+        h, a = norm(ev.get("home", "")), norm(ev.get("away", ""))
+        if h and a: idx.setdefault(frozenset((h, a)), Counter())[sid] += 1
+    for l in L:
+        names = l.get("players") or [l.get("home"), l.get("away")]
+        if not l.get("sport") or len(names) != 2 or not all(names): continue
+        c = idx.get(frozenset((norm(names[0]), norm(names[1]))))
+        if c: by[l["sport"]].update(c)
+    return {sp: c.most_common(1)[0][0] for sp, c in sorted(by.items())}
+
+
+def _pw_of_sport(ev, sport, sids):
+    """Whether an event may be named beside a leg of `sport`: of that sport's
+    id when the feed's matches told it, else of no id another board sport
+    holds; an event with no sport field, or no ids read, always may."""
+    if not sids: return True
+    sid = _pw_sid(ev)
+    if sid is None: return True
+    mine = sids.get(sport)
+    if mine is not None: return sid == mine
+    return sid not in set(sids.values())
+
+
+def _pw_miss(l, events, t, why, sids=None):
     """One Card-reachable leg Pinnacle left unpriced: the events within
-    PW_NEAR_H of its start sharing one of its names (`near`, first four)."""
+    PW_NEAR_H of its start sharing one of its names (`near`, first four),
+    of the leg's own sport where the feed tells it (`_pw_of_sport`)."""
     names = [n for n in (l.get("players") or [l.get("home"), l.get("away")]) if n]
+    events = [ev for ev in events if _pw_of_sport(ev, l.get("sport"), sids)]
     near = []
     for ev in events:
         h, a = ev.get("home", ""), ev.get("away", "")
@@ -2031,7 +2077,7 @@ PW_SAME_MIN = 15      # an event this close to a leg's start counts as "at the s
 PW_SAME_SAMPLE = 4    # not-listed legs named with their same-time events
 
 
-def _pw_same_time(not_listed, events):
+def _pw_same_time(not_listed, events, sids=None):
     """The legs Pinnacle does not list by name, read against the events that
     start at the same time whatever their names (7 Dec 2026, evening): the
     17:08 UTC build left 80 college basketball legs "not listed" with 139
@@ -2050,10 +2096,13 @@ def _pw_same_time(not_listed, events):
         if not t: continue
         if last and t > last: after += 1; continue
         same = [(st, ev) for st, ev in starts if abs((st - t).total_seconds()) <= PW_SAME_MIN * 60]
+        # 17 Dec 2026: the sample's events of the leg's own sport where the
+        # feed tells it (`_pw_of_sport`); `leagues` keeps every event at the start
         for _, ev in same: leagues[str(ev.get("league_name") or "?")] += 1
         # 15 Dec 2026: the closest-looking events first (`_pw_like`), so the
         # three named are the game under another spelling when it is there
-        same = [ev for st, ev in sorted(same, key=lambda x: _pw_like(x[1], names, l.get("comp") or l.get("tournament"), x[0], t))]
+        same = [ev for st, ev in sorted(same, key=lambda x: _pw_like(x[1], names, l.get("comp") or l.get("tournament"), x[0], t))
+                if _pw_of_sport(ev, l.get("sport"), sids)]
         read.append({"sport": l.get("sport"), "event": " v ".join(names), "when": t.strftime("%d %H:%M"),
                      "same": [f"{ev.get('home', '')} v {ev.get('away', '')} [{ev.get('league_name') or '?'}]" for ev in same[:3]]})
     # 8 Dec 2026: the soonest leg of each sport first, then the soonest of the
@@ -2091,6 +2140,8 @@ def pinnwire_why_line(r):
         for sp, ws in r["missBy"].items())
     es = r.get("eventSports")
     line += " | events by sport: " + (", ".join(f"{k} {v}" for k, v in es.items()) if es else "no sport field")
+    if r.get("sportIds"):
+        line += " (read as " + ", ".join(f"{sp} {k}" for sp, k in r["sportIds"].items()) + ")"
     at = r.get("noGameAt")
     if at:
         lg = at.get("leagues") or {}
