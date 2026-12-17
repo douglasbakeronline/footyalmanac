@@ -352,28 +352,31 @@
   "verdict": "clear"
  },
  "Murray State Racers v Illinois State Redbirds|Murray State Racers": {
-  "at": "2026-12-17T12:54:51Z",
-  "by": "desk",
+  "at": "2026-12-17T16:08:13Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Murray State's leading rebounder Brigham Rogers was listed questionable; Illinois State's Noah Cleveland missed the last game with a head injury but is likely to return, and Demarion Burch is out.",
-  "numbers": "Murray State are 11-1 and 6-0 at home, scoring 87.8 and allowing 68.0 a game, on six straight wins. Illinois State are 7-5 and 1-4 away, scoring 83.5 and allowing 68.8; this is the league opener for both.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: a Murray State injury report lists no injuries, and Illinois State's Noah Cleveland and Demarion Burch are not relevant to the Racers pick.",
+  "numbers": "Murray State are 11-1 and 6-0 at home, averaging 87.8 points per game. Illinois State are 7-5, 1-4 on the road, and have won four of their last five.",
+  "reads": 2,
   "reason": "Murray State are 11-1, unbeaten in six at home and on six straight wins; Illinois State are 7-5 with one win in five away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Illinois State vs. Murray State Basketball Prediction",
-    "url": "https://vsin.com/college-basketball/illinois-state-vs-murray-state-basketball-prediction-thursday-december-17-2026/"
+    "title": "Murray State Racers Injuries 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers/injuries"
    },
    {
-    "title": "Illinois State vs Murray State Prediction: MVC Opener Pick",
-    "url": "https://www.predictem.com/college-basketball/illinois-state-at-murray-state-picks-prediction/"
+    "title": "National Television Matchup Kicks Off MVC Play Thursday Night",
+    "url": "https://goracers.com/news/2026/12/16/mens-basketball-national-television-matchup-kicks-off-mvc-play-thursday-night"
    },
    {
-    "title": "Illinois State vs Murray State Prediction 12/17/2026",
-    "url": "https://pickdawgz.com/college-basketball-picks/illinois-state-vs-murray-state-prediction-12-17-2026-todays-college-basketball-picks/"
+    "title": "Murray State vs. Illinois State Basketball Dunkel Predictions - Dec. 17",
+    "url": "https://www.dunkelindex.com/news/murray-state-illinois-state-ncaa-basketball-dunkel-predictions-12-17-2026"
+   },
+   {
+    "title": "Illinois State vs Murray State Free NCAAB Picks and Prediction",
+    "url": "https://www.tonyspicks.com/2026/12/15/illinois-state-vs-murray-state-prediction-picks-12-17-26/"
    }
   ],
   "verdict": "clear"
