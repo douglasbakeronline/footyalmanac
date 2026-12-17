@@ -37,6 +37,8 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "tools"))
+from itertools import chain
+
 import groupings as G
 
 GATE = {"legs": 100, "pLoss": 0.30}
@@ -55,10 +57,20 @@ def summary(legs, seed=7):
     best = sum(max(l.get("best") or l["odds"], l["odds"]) for l in legs if l["won"]) / n - 1
     by = defaultdict(list)
     for l in legs: by[l["day"]].append(l)
+    # 17 Dec 2026: each day's leg count and winning odds listed once, so a
+    # resample walks day lists rather than rebuilding every leg (18.7 s of the
+    # nightly review's 31 s). The same draws in the same order as before.
     days = list(by); rnd = random.Random(seed); vals = []
+    cnt = {d: len(by[d]) for d in days}
+    wins = {d: [l["odds"] for l in by[d] if l["won"]] for d in days}
+    choice = rnd.choice
     for _ in range(2000):
-        pick = [l for _ in days for l in by[rnd.choice(days)]]
-        vals.append(sum(l["odds"] for l in pick if l["won"]) / len(pick) - 1 if pick else 0)
+        drawn = [choice(days) for _ in days]
+        k = sum(cnt[d] for d in drawn)
+        # one sum() over the same odds in the same order: Python's sum rounds
+        # floats its own (compensated) way, so the result is as before
+        p = sum(chain.from_iterable(wins[d] for d in drawn))
+        vals.append(p / k - 1 if k else 0)
     return {"n": n, "landed": round(w / n, 3), "quoted": round(q / n, 3), "z": round((w - q) / math.sqrt(var), 2) if var else None,
             "return": round(ret, 3), "returnBest": round(best, 3), "pLoss": round(sum(v <= 0 for v in vals) / len(vals), 3),
             "avgOdds": round(sum(l["odds"] for l in legs) / n, 2)}

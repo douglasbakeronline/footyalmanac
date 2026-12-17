@@ -48,5 +48,29 @@ class EdgeSports(unittest.TestCase):
         self.assertTrue(any(x.startswith("| all sports |") for x in out))
 
 
+class BootstrapUnchanged(unittest.TestCase):
+    """17 Dec 2026: summary's day bootstrap walks per-day lists instead of
+    rebuilding every leg; the p(return <= 0) must be the old one exactly."""
+    @staticmethod
+    def old_ploss(legs, seed=7):
+        import random
+        from collections import defaultdict
+        by = defaultdict(list)
+        for l in legs: by[l["day"]].append(l)
+        days = list(by); rnd = random.Random(seed); vals = []
+        for _ in range(2000):
+            pick = [l for _ in days for l in by[rnd.choice(days)]]
+            vals.append(sum(l["odds"] for l in pick if l["won"]) / len(pick) - 1 if pick else 0)
+        return round(sum(v <= 0 for v in vals) / len(vals), 3)
+
+    def test_same_as_the_leg_by_leg_resample(self):
+        import random
+        r = random.Random(3)
+        for trial in range(5):
+            legs = [leg(odds=round(r.uniform(1.1, 2.0), 2), won=r.random() < 0.6,
+                        day=f"2026-11-{10 + r.randrange(12):02d}") for _ in range(40 + trial * 7)]
+            self.assertEqual(ES.summary(legs)["pLoss"], self.old_ploss(legs))
+
+
 if __name__ == "__main__":
     unittest.main()
