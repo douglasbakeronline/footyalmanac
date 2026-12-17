@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-17-short-band: Card legs priced 1.00-1.30, re-read (tag pending)
+
+**What changed:** a note only. HQ's planner flagged 36 of 50 landed v 39.5 expected (z -1.2) at 1.00-1.30. The ledger's own read for the live rule's legs at 1.15-1.30 is 42 of 53 v 42.96 on the model (z -0.34). This is `m7floor130`, already pre-registered; football-data pooled +0.20 units a day v live, p(worse) 0.258, ahead in 1 of 2 seasons; pool under 100 legs.
+**Evidence:** `claude/card-price-band-short-2026-12-17.md`.
+**Files:** that note, RELEASES.md.
+**Not changed:** `CARD_ODDS`, `CARD_RULE`, any model number.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-16-fidelity-short: the review's Fidelity block names the last week only (tag pending)
 
 **What changed for a reader:** the nightly Card review keeps fitting GitHub's limit. Its "Why the replay did not rebuild" block named every differing group since 19 Nov (42 lines, 10,559 characters on #807) and grew about 500 characters a day; #807 stood 168 characters under `BODY_MAX`. Groups of the last seven settled days are named; earlier ones are counted in the tally and one closing line.
