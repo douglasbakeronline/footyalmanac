@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-17-five-seasons: every Card variant on five football-data seasons (tag pending)
+
+**What changed:** a note only. Ten Card variants registered since 12 Nov had never been read beyond the two football-data seasons the nightly review uses. `card-legs-history.yml` run by hand with 2022-23, 2023-24 and 2024-25 (run 49977582378) reads every rule 7 variant on five seasons. `m7opp5` (the opposition at 5.0+) is the one ahead on the long run: four seasons of five, pooled +0.09 units a day, p(worse) 0.041 on 606 legs, beside the pool's +0.39, p 0.006 on 84 legs. It still misses the written gate (fit season p(worse) 0.37; pool under 100 legs). `m7near5` holds in 3 of 5 at p 0.30; `ladder` and `pay3` lead by staking more; the rest show nothing.
+
+**Evidence:** `claude/card-five-seasons-variants-2026-12-17.md` (numbers from the run's log).
+
+**Files:** that note, `CLAUDE.md` (notes index), `RELEASES.md`.
+
+**Not changed:** every Card constant (`CARD_RULE` 14), `card-legs-history.json`, the review.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-17-short-band: Card legs priced 1.00-1.30, re-read (tag pending)
 
 **What changed:** a note only. HQ's planner flagged 36 of 50 landed v 39.5 expected (z -1.2) at 1.00-1.30. The ledger's own read for the live rule's legs at 1.15-1.30 is 42 of 53 v 42.96 on the model (z -0.34). This is `m7floor130`, already pre-registered; football-data pooled +0.20 units a day v live, p(worse) 0.258, ahead in 1 of 2 seasons; pool under 100 legs.
