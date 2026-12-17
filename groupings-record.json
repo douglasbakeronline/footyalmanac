@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-17T01:52:45Z",
+ "graded": "2026-12-17T02:26:35Z",
  "overall": {
   "groups": 170,
   "settled": 168,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 221,
-   "won": 189,
-   "rate": 0.8552,
-   "quoted": 0.8767,
-   "returned": 209.6,
-   "ret": -0.0516
+   "n": 224,
+   "won": 192,
+   "rate": 0.8571,
+   "quoted": 0.878,
+   "returned": 212.63,
+   "ret": -0.0508
   },
   "notAtBook": {
-   "n": 432,
-   "won": 405,
-   "rate": 0.9375,
-   "quoted": 0.9199
+   "n": 438,
+   "won": 410,
+   "rate": 0.9361,
+   "quoted": 0.9203
   },
   "unchecked": {
    "n": 58,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 117,
-     "won": 105,
-     "rate": 0.8974,
-     "quoted": 0.9175,
-     "returned": 110.68,
-     "ret": -0.054
+     "n": 120,
+     "won": 108,
+     "rate": 0.9,
+     "quoted": 0.9189,
+     "returned": 113.71,
+     "ret": -0.0524
     },
     "notAtBook": {
-     "n": 410,
-     "won": 384,
-     "rate": 0.9366,
-     "quoted": 0.9225
+     "n": 416,
+     "won": 389,
+     "rate": 0.9351,
+     "quoted": 0.9228
     },
     "unchecked": {
      "n": 13,
@@ -845,20 +845,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 110,
-   "landed": 88,
-   "rate": 0.8,
-   "model": 0.8079,
-   "fair": 0.773,
-   "zModel": -0.22
+   "legs": 119,
+   "landed": 96,
+   "rate": 0.8067,
+   "model": 0.8191,
+   "fair": 0.7867,
+   "zModel": -0.37
   },
   "caution": {
-   "legs": 90,
-   "landed": 63,
-   "rate": 0.7,
-   "model": 0.7763,
-   "fair": 0.7196,
-   "zModel": -1.8
+   "legs": 93,
+   "landed": 66,
+   "rate": 0.7097,
+   "model": 0.7736,
+   "fair": 0.7205,
+   "zModel": -1.53
   },
   "against": {
    "legs": 13,
@@ -870,20 +870,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 96,
-    "landed": 79,
-    "rate": 0.8229,
-    "model": 0.8201,
-    "fair": 0.7865,
-    "zModel": 0.08
+    "legs": 105,
+    "landed": 87,
+    "rate": 0.8286,
+    "model": 0.8317,
+    "fair": 0.8008,
+    "zModel": -0.09
    },
    "caution": {
-    "legs": 49,
-    "landed": 38,
-    "rate": 0.7755,
-    "model": 0.8035,
-    "fair": 0.7595,
-    "zModel": -0.51
+    "legs": 52,
+    "landed": 41,
+    "rate": 0.7885,
+    "model": 0.7971,
+    "fair": 0.7594,
+    "zModel": -0.16
    },
    "against": {
     "legs": 13,

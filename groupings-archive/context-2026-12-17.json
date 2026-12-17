@@ -1,0 +1,32 @@
+{
+ "GOR Mahia v Ulinzi Stars|GOR Mahia": {
+  "at": "2026-12-17T02:25:07Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Gor Mahia forward Patrick Essombe faces a minimum six-week absence with injury, but he is not confirmed as a first-choice starter; Ulinzi have appointed Stephen Ochola as head coach.",
+  "numbers": "Gor Mahia are described as current league leaders and scored ten, conceding two, across their last five wins, though another report gives their last five as two wins and three losses. Ulinzi Stars were placed 14th in a recent preview, with five wins, one draw and one loss in their last seven league games, but that record conflicts with another report of 3-1-1.",
+  "reads": 1,
+  "reason": "Gor Mahia are league leaders on a five-match winning run, while Ulinzi Stars lost 3-0 to KCB and have a poor record against them.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Gor Mahia Title Race: Five Wins and Battle With KCB",
+    "url": "https://blog.ke.sportpesa.com/2026/12/14/gor-mahia-title-race"
+   },
+   {
+    "title": "Patrick Essombe injury: Gor Mahia Update, Recovery & Team News",
+    "url": "https://blog.ke.sportpesa.com/2026/12/16/patrick-essombe-injury"
+   },
+   {
+    "title": "Gor Mahia v Ulinzi Stars: what time is kick-off and where is it played?",
+    "url": "https://afreeque.com/en/football/match/gor-mahia-ulinzi-stars-2026-12-17"
+   },
+   {
+    "title": "Gor Mahia chase top spot as they tackle Mara as KCB battle Ulinzi",
+    "url": "https://www.standardmedia.co.ke/football/article/2001564133/gor-mahia-chase-top-spot-as-they-tackle-mara-as-kcb-battle-ulinzi"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
