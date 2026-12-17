@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-17",
+ "published": "2026-12-17T12:58:59Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.02,
+   "p": 0.4118,
+   "pFair": 0.3874,
+   "implied": 0.4962,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Công An Nhân Dân v Hai Phong",
+     "home": "Công An Nhân Dân",
+     "away": "Hai Phong",
+     "side": "h",
+     "pick": "Công An Nhân Dân",
+     "code": "af.340",
+     "comp": "V.League 1",
+     "country": "Vietnam",
+     "when": "2026-12-17T12:15:00Z",
+     "date": "2026-12-17",
+     "pModel": 0.685,
+     "p": 0.685,
+     "fx": {
+      "u21Side": false,
+      "league": "af.340",
+      "leagueName": "V.League 1",
+      "short": "V.L",
+      "country": "Vietnam",
+      "iso": "vnm",
+      "tier": 2,
+      "order": 623,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-17",
+      "time": "12:15",
+      "kickoff": "2026-12-17T12:15:00Z",
+      "home": {
+       "name": "Công An Nhân Dân",
+       "att": 1.293,
+       "def": 0.643,
+       "played": 10,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "V.League 1",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "DWDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2026/27",
+       "last": {
+        "P": 26,
+        "W": 20,
+        "D": 4,
+        "L": 2,
+        "GF": 58,
+        "GA": 22,
+        "GD": 36,
+        "Pts": 64,
+        "PPG": 2.462
+       },
+       "now": {
+        "P": 10,
+        "W": 6,
+        "D": 3,
+        "L": 1,
+        "GF": 15,
+        "GA": 6,
+        "GD": 9,
+        "Pts": 21,
+        "PPG": 2.1
+       }
+      },
+      "away": {
+       "name": "Hai Phong",
+       "att": 1.244,
+       "def": 1.169,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "V.League 1",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "DLWLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2026/27",
+       "last": {
+        "P": 26,
+        "W": 9,
+        "D": 5,
+        "L": 12,
+        "GF": 37,
+        "GA": 36,
+        "GD": 1,
+        "Pts": 32,
+        "PPG": 1.231
+       },
+       "now": {
+        "P": 11,
+        "W": 5,
+        "D": 1,
+        "L": 5,
+        "GF": 21,
+        "GA": 19,
+        "GD": 2,
+        "Pts": 16,
+        "PPG": 1.455
+       }
+      },
+      "p": {
+       "h": 0.685,
+       "d": 0.1887,
+       "a": 0.1263
+      },
+      "xg": [
+       2.38,
+       0.91
+      ],
+      "btts": 0.5416,
+      "over25": 0.5671,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.685,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7238,
+        0.1727,
+        0.1035
+       ],
+       "best": [
+        1.25,
+        5.0,
+        9.0
+       ],
+       "avg": [
+        1.25,
+        5.23,
+        8.73
+       ],
+       "ev": [
+        -0.1437,
+        -0.0565,
+        0.1367
+       ],
+       "src": "API-Football",
+       "books": 5
+      },
+      "rank": 8,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6793,
+       "n": 2254,
+       "cumHit": 0.7483,
+       "cumN": 5916,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7483,
+     "n": 5916,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1887,
+     "multOnly": false,
+     "odds": 1.25,
+     "best": 1.25,
+     "books": 5,
+     "opp": 8.73,
+     "draw": 5.23,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.25
+     },
+     "margin": 1.107,
+     "pricedAt": "2026-12-17T05:42:48Z",
+     "src": "API-Football, average of 5 bookmakers",
+     "implied": 0.8,
+     "pTested": 0.6793,
+     "fair": 0.7227,
+     "edge": -0.1509,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.25
+    },
+    {
+     "sport": "football",
+     "event": "GOR Mahia v Ulinzi Stars",
+     "home": "GOR Mahia",
+     "away": "Ulinzi Stars",
+     "side": "h",
+     "pick": "GOR Mahia",
+     "code": "af.276",
+     "comp": "FKF Premier League",
+     "country": "Kenya",
+     "when": "2026-12-17T16:00:00Z",
+     "date": "2026-12-17",
+     "pModel": 0.7203,
+     "p": 0.7203,
+     "fx": {
+      "u21Side": false,
+      "league": "af.276",
+      "leagueName": "FKF Premier League",
+      "short": "FKF",
+      "country": "Kenya",
+      "iso": "ken",
+      "tier": 2,
+      "order": 522,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-17",
+      "time": "16:00",
+      "kickoff": "2026-12-17T16:00:00Z",
+      "home": {
+       "name": "GOR Mahia",
+       "att": 1.457,
+       "def": 0.702,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "FKF Premier League",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 20,
+        "D": 9,
+        "L": 5,
+        "GF": 50,
+        "GA": 22,
+        "GD": 28,
+        "Pts": 69,
+        "PPG": 2.029
+       },
+       "now": {
+        "P": 11,
+        "W": 9,
+        "D": 1,
+        "L": 1,
+        "GF": 19,
+        "GA": 7,
+        "GD": 12,
+        "Pts": 28,
+        "PPG": 2.545
+       }
+      },
+      "away": {
+       "name": "Ulinzi Stars",
+       "att": 0.907,
+       "def": 1.155,
+       "played": 12,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "FKF Premier League",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "DDLDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 33,
+        "W": 11,
+        "D": 8,
+        "L": 14,
+        "GF": 34,
+        "GA": 35,
+        "GD": -1,
+        "Pts": 41,
+        "PPG": 1.242
+       },
+       "now": {
+        "P": 12,
+        "W": 1,
+        "D": 7,
+        "L": 4,
+        "GF": 10,
+        "GA": 16,
+        "GD": -6,
+        "Pts": 10,
+        "PPG": 0.833
+       }
+      },
+      "p": {
+       "h": 0.7203,
+       "d": 0.1964,
+       "a": 0.0834
+      },
+      "xg": [
+       2.07,
+       0.54
+      ],
+      "btts": 0.4707,
+      "over25": 0.5053,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7203,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6451,
+        0.234,
+        0.1209
+       ],
+       "best": [
+        1.4,
+        3.9,
+        7.0
+       ],
+       "avg": [
+        1.39,
+        3.83,
+        7.42
+       ],
+       "ev": [
+        0.0084,
+        -0.234,
+        -0.4162
+       ],
+       "src": "API-Football",
+       "books": 3
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7405,
+       "n": 1426,
+       "cumHit": 0.7908,
+       "cumN": 3662,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.7908,
+     "n": 3662,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1964,
+     "multOnly": false,
+     "odds": 1.39,
+     "best": 1.4,
+     "books": 3,
+     "opp": 7.42,
+     "draw": 3.83,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.4
+     },
+     "margin": 1.1151,
+     "pricedAt": "2026-12-17T05:42:48Z",
+     "src": "API-Football, average of 3 bookmakers",
+     "implied": 0.7194,
+     "pTested": 0.7203,
+     "fair": 0.6451,
+     "edge": -0.1033,
+     "context": {
+      "at": "2026-12-17T02:25:07Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Gor Mahia forward Patrick Essombe faces a minimum six-week absence with injury, but he is not confirmed as a first-choice starter; Ulinzi have appointed Stephen Ochola as head coach.",
+      "numbers": "Gor Mahia are described as current league leaders and scored ten, conceding two, across their last five wins, though another report gives their last five as two wins and three losses. Ulinzi Stars were placed 14th in a recent preview, with five wins, one draw and one loss in their last seven league games, but that record conflicts with another report of 3-1-1.",
+      "reads": 1,
+      "reason": "Gor Mahia are league leaders on a five-match winning run, while Ulinzi Stars lost 3-0 to KCB and have a poor record against them.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Gor Mahia Title Race: Five Wins and Battle With KCB",
+        "url": "https://blog.ke.sportpesa.com/2026/12/14/gor-mahia-title-race"
+       },
+       {
+        "title": "Patrick Essombe injury: Gor Mahia Update, Recovery & Team News",
+        "url": "https://blog.ke.sportpesa.com/2026/12/16/patrick-essombe-injury"
+       },
+       {
+        "title": "Gor Mahia v Ulinzi Stars: what time is kick-off and where is it played?",
+        "url": "https://afreeque.com/en/football/match/gor-mahia-ulinzi-stars-2026-12-17"
+       },
+       {
+        "title": "Gor Mahia chase top spot as they tackle Mara as KCB battle Ulinzi",
+        "url": "https://www.standardmedia.co.ke/football/article/2001564133/gor-mahia-chase-top-spot-as-they-tackle-mara-as-kcb-battle-ulinzi"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.39,
+     "lastOdds": 1.39,
+     "lastBest": 1.4,
+     "lastAt": "2026-12-17T12:58:59Z",
+     "lastPricedAt": "2026-12-17T11:07:31Z"
+    },
+    {
+     "sport": "nfl",
+     "event": "Los Angeles Chargers v San Francisco 49ers",
+     "home": "Los Angeles Chargers",
+     "away": "San Francisco 49ers",
+     "pick": "San Francisco 49ers",
+     "comp": "NFL",
+     "when": "2026-12-18T01:15Z",
+     "date": "2026-12-18",
+     "id": "401873124",
+     "pModel": 0.8347,
+     "p": 0.8347,
+     "hit": 0.8065,
+     "n": 31,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401873124",
+      "sport": "nfl",
+      "label": "NFL",
+      "feed": "football/nfl",
+      "when": "2026-12-18T01:15Z",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "neutral": false,
+      "pHome": 0.1653,
+      "pick": "San Francisco 49ers",
+      "confidence": 0.8347,
+      "tier": "Strong",
+      "eloH": 1381,
+      "eloA": 1712,
+      "gamesH": 66,
+      "gamesA": 69,
+      "hfa": 50,
+      "eloDiff": -281.3,
+      "line": {
+       "spread": 10.5,
+       "total": 50.5,
+       "mlH": 470.0,
+       "mlA": -640.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8065,
+       "n": 31,
+       "cumHit": 0.8065,
+       "cumN": 31
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "41-18",
+        "opp": "Las Vegas Raiders",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "12-20",
+        "opp": "Tampa Bay Buccaneers",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "10-35",
+        "opp": "New England Patriots",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "L",
+        "score": "24-27",
+        "opp": "New York Jets",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "W",
+        "score": "23-20",
+        "opp": "Baltimore Ravens",
+        "home": false,
+        "date": "2026-11-17"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "27-12",
+        "opp": "Los Angeles Rams",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "33-23",
+        "opp": "New York Giants",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "20-17",
+        "opp": "Seattle Seahawks",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "35-10",
+        "opp": "Minnesota Vikings",
+        "home": true,
+        "date": "2026-11-23"
+       },
+       {
+        "r": "W",
+        "score": "46-40",
+        "opp": "Dallas Cowboys",
+        "home": false,
+        "date": "2026-11-15"
+       }
+      ],
+      "recordH": {
+       "w": 2,
+       "l": 11,
+       "d": 0
+      },
+      "recordA": {
+       "w": 12,
+       "l": 1,
+       "d": 0
+      },
+      "h2h": [],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.16,
+     "margin": 1.0375,
+     "opp": 5.7,
+     "src": "ESPN, Draft Kings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Paddy Power": 1.14,
+      "888sport": 1.12,
+      "William Hill": 1.12,
+      "Betway": 1.17,
+      "Ladbrokes": 1.14,
+      "Coral": 1.14,
+      "BetVictor": 1.12,
+      "Betfair": 1.17
+     },
+     "pricedAt": "2026-12-17T05:45:38Z",
+     "implied": 0.8621,
+     "pTested": 0.8065,
+     "fair": 0.8309,
+     "edge": -0.0645,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.16,
+     "lastOdds": 1.16,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-17T12:58:59Z",
+     "lastPricedAt": "2026-12-17T13:00:01Z"
+    }
+   ],
+   "tested": 0.4601,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.03,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-17T05:43:59Z",
+   "checked": "2026-12-17T05:43:59Z",
+   "lockAt": "2026-12-17T12:15:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-17T12:58:59Z"
+  }
+ ]
+}

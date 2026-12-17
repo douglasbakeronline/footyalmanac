@@ -1,83 +1,172 @@
 {
  "Benfica v Tondela|Benfica": {
-  "at": "2026-12-17T06:50:49Z",
+  "at": "2026-12-17T12:55:45Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
   "model": "desk",
-  "news": "Silva confirmed changes with about 72 hours since Braga; Dur\u00e1n is back in the squad after a leg knock and suspension, Barreiro and Lenglet are listed out, and Rio Ave away follows on Monday.",
-  "numbers": "Benfica have won five of their last six: 3-2 Braga, 6-1 OFI, 4-0 at Nacional, 4-0 Famalic\u00e3o, 0-4 at Plzen, 3-1 at Torreense; league position not found. Tondela, in the second tier, have one defeat and two draws in their last three, losing 4-0 at Lusit\u00e2nia Lourosa on 12 December, after winning 5-1 at AVS in the last round.",
-  "reads": 1,
+  "news": "Probable line-ups have Samuel Soares in goal with Pavlidis, Prestianni, Rafa and Sudakov starting; Dur\u00e1n and Ara\u00fajo are back from suspension, and no new absence is reported.",
+  "numbers": "Benfica have scored 17 goals in their last four games, beat Braga 3-2 at the weekend and have 14 wins from 17 meetings. Tondela, of the second tier, lost heavily at Lusit\u00e2nia de Lourosa and have slipped out of the promotion play-off places.",
+  "reads": 2,
   "reason": "Marco Silva says there will naturally be rotation three days after the 3-2 win over Braga; Dur\u00e1n returns and Sudakov should start.",
   "rule": 2,
   "sources": [
    {
-    "title": "Marco Silva: antevis\u00e3o Benfica v Tondela, oitavos de final da Ta\u00e7a de Portugal",
-    "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-marco-silva-antevisao-benfica-tondela-oitavos-de-final-da-taca-de-portugal"
+    "title": "Ta\u00e7a volta \u00e0 Luz 20 meses depois",
+    "url": "https://diadejogo.pt/noticias/taca-volta-a-luz-20-meses-depois-2026-12-17"
    },
    {
-    "title": "Marco Silva esclarece Lukebakio e confirma regresso aos convocados",
-    "url": "https://www.abola.pt/noticias/marco-silva-esclarece-lukebakio-e-confirma-regresso-aos-convocados-2026121613261837158"
+    "title": "Benfica x Tondela: Onde Assistir e Prov\u00e1vel 11 Inicial",
+    "url": "https://observador.pt/prognosticos/onde-assistir-benfica-tondela-17-12/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Central Arkansas Bears v Champion Christian Tigers|Central Arkansas Bears": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; no absence is reported, though this is the Bears' second of three games in five days, with Oral Roberts away on Saturday",
+  "numbers": "Central Arkansas are 8-4, 5-0 at home and on three straight wins, having beaten Colorado away and East Texas A&M 93-87. Champion Christian are 5-5 and ended a five-game losing run last time out.",
+  "reads": 1,
+  "reason": "Central Arkansas are 8-4, unbeaten in five at home and beat East Texas A&M on Tuesday; Champion Christian are 5-5 with one win in six.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Bears Play Three Games this Week",
+    "url": "https://ucasports.com/news/2026/12/14/mens-basketball-preview-bears-play-three-games-this-week.aspx"
    },
    {
-    "title": "Benfica vs Tondela",
-    "url": "https://sportiko.ai/pt/matches/154818-benfica-vs-tondela"
+    "title": "Central Arkansas men's basketball schedule",
+    "url": "https://ucasports.com/sports/mens-basketball/schedule"
    },
    {
-    "title": "Benfica vs Tondela",
-    "url": "https://starting11.com/fixtures/benfica-vs-tondela"
+    "title": "Champion Christian Tigers scores, stats and highlights",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/3134/champion-christian-tigers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Duke Blue Devils v Grambling Tigers|Duke Blue Devils": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "Leading scorer Patrick Ngongba is questionable with a high ankle sprain after six minutes against Campbell on Tuesday, a game Duke won 80-69 using freshmen; Texas Tech at Madison Square Garden follows on Monday.",
+  "numbers": "Duke are 9-2 and ranked sixth, with six straight wins, scoring 81.7 and allowing 64.1 a game. Grambling are 6-5, allowing 75.5 a game and scoring 68.6 away from home.",
+  "reads": 2,
+  "reason": "Duke meet Texas Tech in New York four days later and leading scorer Patrick Ngongba is questionable with an ankle sprain, so changes are likely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 6 Duke could be missing Patrick Ngongba II vs. Grambling State",
+    "url": "https://www.yardbarker.com/college_basketball/articles/no_6_duke_could_be_missing_patrick_ngongba_ii_vs_grambling_state/s1_17048_44723530"
+   },
+   {
+    "title": "How to watch Duke basketball vs Grambling State today",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-duke-basketball-vs-grambling-110342189.html"
+   },
+   {
+    "title": "Grambling vs Duke College Basketball Picks and Odds",
+    "url": "https://www.predictem.com/college-basketball/grambling-vs-duke-college-basketball-picks-odds-dec-17/"
+   },
+   {
+    "title": "How to Watch Duke Blue Devils vs. Grambling Tigers",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-duke-blue-devils-vs-grambling-tigers-live-stream-or-on-tv/"
    }
   ],
   "verdict": "caution"
  },
  "GOR Mahia v Ulinzi Stars|GOR Mahia": {
-  "at": "2026-12-17T11:08:37Z",
+  "at": "2026-12-17T12:45:31Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "manager"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Ulinzi Stars appointed Stephen Ochola as new head coach on December 14, with Evans Amwoka as assistant; no confirmed line-ups were found.",
-  "numbers": "Gor Mahia sit second in the league; I could not confirm their points, goals or last-six record from a current source. Ulinzi are 16th of 18 with 10 points from 12 matches, one win, seven draws and four defeats.",
+  "model": "desk",
+  "news": "Ochola's first game back in charge of Ulinzi after the 3-0 loss to KCB; Gor are without Patrick Essombe, Ebenezer Adu-Kwaw and Samuel Kapen, all longer-term injuries, and beat Mara Sugar 1-0 on Saturday.",
+  "numbers": "Gor Mahia are second with 28 points from 11 games, 19 scored and seven conceded, on five straight league wins. Ulinzi have 10 points from 12 games, one win all season and none in seven.",
   "reads": 2,
   "reason": "Ulinzi replaced Mulinge Ndeto with Stephen Ochola on Monday after a 3-0 loss to KCB; Gor Mahia are second with five straight league wins.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ulinzi Stars appoint Stephen Ochola as new head coach",
-    "url": "https://citizen.digital/article/ulinzi-stars-appoint-stephen-ochola-asew-head-coach-n395637"
+    "title": "Ochola faces baptism of fire as Ulinzi visit title-chasing Gor",
+    "url": "https://www.the-star.co.ke/sports/football/2026-12-17-ochola-faces-baptism-of-fire-as-ulinzi-visit-title-chasing-gor"
    },
    {
-    "title": "Gor Mahia FC live score, schedule & player stats",
-    "url": "https://www.sofascore.com/football/team/gor-mahia-fc/134306"
+    "title": "FKFPL: Top spot on offer as Gor Mahia face threatened Ulinzi Stars",
+    "url": "https://www.mozzartsport.co.ke/football/news/fkfpl-top-spot-on-offer-as-gor-mahia-face-threatened-ulinzi-stars/71405"
+   },
+   {
+    "title": "Gor Mahia eye top spot as Ulinzi Stars begin new era under Ochola",
+    "url": "https://blog.ke.sportpesa.com/2026/12/17/gor-mahia-eye-top-spot-as-ulinzi-stars-begin-new-era-under-ochola/"
    }
   ],
   "verdict": "caution"
  },
  "Houston Christian Huskies v Nicholls Colonels|Houston Christian Huskies": {
-  "at": "2026-12-17T11:43:54Z",
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: Houston Christian returns from a 10-day break, and I found no injury, suspension or coaching-change reports for either side.",
-  "numbers": "Houston Christian is 7-3 overall and 0-2 in the Southland, 3-1 at home, and on a two-game losing streak. Nicholls is 2-9 overall and 0-2 in the Southland. Points for and against and the full last-six run were not found for either side.",
+  "model": "desk",
+  "news": "nothing significant; no injuries are reported for either side, and Houston Christian return from a ten-day break",
+  "numbers": "Houston Christian are 7-3, scoring 83.7 and allowing 70.9 a game, with three wins in their last six but two straight away defeats. Nicholls are 2-9, scoring 68.4 and allowing 76.2; both are 0-2 in the Southland.",
   "reads": 1,
-  "reason": "Houston Christian is 7-3 with a 10-day break and no reported injuries, against a 2-9 Nicholls side; no flag applies.",
+  "reason": "Houston Christian are 7-3 and 3-1 at home; Nicholls are 2-9, have lost seven straight and are winless away, with no injuries reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "HCU Men's Basketball Hosts Nicholls, UNO in Southland Doubleheaders - BVM Sports",
-    "url": "https://bvmsports.com/2026/12/16/hcu-mens-basketball-hosts-nicholls-uno-in-southland-doubleheaders/"
+    "title": "Nicholls State Colonels vs Houston Christian Huskies game overview",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
    },
    {
-    "title": "2026-27 Men's Basketball Schedule - Houston Christian University Athletics",
-    "url": "https://hcuhuskies.com/sports/mens-basketball/schedule/2026-27"
+    "title": "How to Watch Houston Christian Huskies vs. Nicholls State Colonels",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-houston-christian-huskies-vs-nicholls-state-colonels-live-stream-or-on-tv/"
    },
    {
-    "title": "Nicholls vs Houston Christian Prediction & Odds - Predictem",
+    "title": "Nicholls vs Houston Christian Prediction and Odds",
     "url": "https://www.predictem.com/college-basketball/nicholls-at-houston-christian-picks-prediction/"
+   },
+   {
+    "title": "Nicholls vs Houston Christian Basketball Prediction",
+    "url": "https://bangthebook.com/nicholls-colonels-vs-houston-christian-huskies-prediction-2026-12-17/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Iowa Hawkeyes v Bethune-Cookman Wildcats|Iowa Hawkeyes": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant for Iowa; Bethune-Cookman's leading scorer Daniel Perez-Rouzan has not played in the last two games",
+  "numbers": "Iowa are 7-4, scoring 77.9 and allowing 63.9 a game, with losses to Indiana and Iowa State last week. Bethune-Cookman are 1-9, allowing 83.0 a game, and lost 70-42 at Virginia last time out.",
+  "reads": 1,
+  "reason": "Iowa are 7-4 and beat Western Illinois 76-49 on Sunday; Bethune-Cookman are 1-9, have lost five straight away and their leading scorer missed two games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Iowa turns focus to offense in encounter vs. Bethune-Cookman",
+    "url": "https://fieldlevelmedia.com/ncaab/iowa-turns-focus-to-offense-in-encounter-vs-bethune-cookman/"
+   },
+   {
+    "title": "Iowa vs. Bethune-Cookman: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/iowa-vs-bethune-cookman-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Bethune-Cookman Wildcats vs Iowa Hawkeyes prediction",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/bethune-cookman-wildcats-vs-iowa-hawkeyes-prediction-12-17-2026-college-basketball-picks-best-bets-odds.html"
    }
   ],
   "verdict": "clear"
@@ -116,93 +205,220 @@
   ],
   "verdict": "against"
  },
- "Los Angeles Chargers v San Francisco 49ers|San Francisco 49ers": {
-  "at": "2026-12-17T11:43:54Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Cornerback Deommodore Lenoir (knee sprain) is out for the 49ers, while Mike Evans, Dre Greenlaw, Dominick Puni and Deebo Samuel are listed as questionable; the Chargers are missing linebacker Daiyan Henley and running back Kimani Vidal.",
-  "numbers": "San Francisco are 12-1, first in the NFC West, with 396 points scored and 258 conceded, and are 8-0 at home and 4-1 on the road. The Chargers are 2-11, 30th overall, with 231 scored and 339 conceded, and are 0-6 at home, having lost six straight.",
+ "Liberty Flames v Coppin State Eagles|Liberty Flames": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "nothing significant on injuries for either side; Liberty last played on 11 December and host Dayton on Saturday",
+  "numbers": "Liberty are 7-4 and 4-0 at home, with three wins in their last six and two straight. Coppin State are 3-10, scoring 64.8 and allowing 72.2 a game, and lost 89-47 at West Virginia on Sunday.",
   "reads": 1,
-  "reason": "The 49ers are 12-1 on a five-game winning streak, with only cornerback Deommodore Lenoir ruled out and no coaching change or travel problem.",
+  "reason": "Liberty host Dayton two days later, a far better test, so changes are possible; Coppin State are 3-10 and winless in true away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "49ers vs. Chargers final injury report: Deommodore Lenoir ruled out for Thursday",
-    "url": "https://49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday"
+    "title": "Liberty vs. Coppin State: Flames Look to Keep Home Momentum Rolling",
+    "url": "https://www.aseaofred.com/liberty-vs-coppin-state-flames-look-to-keep-home-momentum-rolling/"
+   },
+   {
+    "title": "Coppin State vs Liberty Prediction: Eagles at Flames Pick",
+    "url": "https://www.predictem.com/college-basketball/coppin-state-at-liberty-prediction-odds-dec-17/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, Liberty University",
+    "url": "https://libertyflames.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Los Angeles Chargers v San Francisco 49ers|San Francisco 49ers": {
+  "at": "2026-12-17T12:45:31Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Cornerback Deommodore Lenoir is out with a knee sprain; Mike Evans, Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable, and Brock Purdy is not on the injury report. Both sides played on Sunday.",
+  "numbers": "The 49ers are 12-1, have won six in a row and clinched the NFC West by beating the Rams 27-12. The Chargers are 2-11 and beat the Raiders with 41 points last week.",
+  "reads": 1,
+  "reason": "San Francisco are 12-1 on six straight wins with the top seed still to secure, the Chargers are 2-11, and only cornerback Deommodore Lenoir is out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lenoir Ruled OUT, Four Questionable vs. Chargers",
+    "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+   },
+   {
+    "title": "49ers-Chargers Final Injury Report: Everyone is Healthy With One Exception",
+    "url": "https://www.si.com/nfl/49ers/onsi/49ers-chargers-final-injury-report-everyone-healthy-one-exception"
+   },
+   {
+    "title": "49ers vs Chargers prediction, odds, spread, injuries and trends for NFL Week 15",
+    "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
    },
    {
     "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
     "url": "https://sports.yahoo.com/nfl/articles/mike-evans-questionable-deommodore-lenoir-215507412.html"
-   },
-   {
-    "title": "49ers vs. Chargers: free picks & statistics 12/18/2026",
-    "url": "https://basketball.realgm.com/betting/picks/san-francisco-49ers-vs-los-angeles-chargers-prediction-12-17-2026/"
-   },
-   {
-    "title": "49ers Standings 2026: San Francisco 49ers Record & NFC West",
-    "url": "https://standingstoday.com/nfl/teams/san-francisco-49ers/"
    }
   ],
   "verdict": "clear"
  },
  "Mia Ristic v Ekaterina Alexandrova|Ekaterina Alexandrova": {
-  "at": "2026-12-17T06:50:49Z",
+  "at": "2026-12-17T12:45:31Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; no injury or retirement is reported for Alexandrova, whose first-round win took 85 minutes",
-  "numbers": "Alexandrova, ranked 32, has won four of her last six matches; before Limoges she last played in Tokyo on 28 October, losing to Rakhimova in three sets. Risti\u0107, ranked 180, beat Iatcenko 6-2 7-5 in round one; they have not met before.",
-  "reads": 1,
+  "news": "nothing significant; no injury, withdrawal or doubles commitment is reported for Alexandrova and the match stays on today's schedule",
+  "numbers": "Alexandrova is ranked 32 and won her Limoges opener 6-3 6-3 on 15 December; Ristic is ranked 180 and beat Iatcenko 6-2 7-5. They have never met.",
+  "reads": 2,
   "reason": "Alexandrova is top seed, ranked 32, a three-time Limoges champion, and beat Falkowska 6-3 6-3 on Tuesday; Risti\u0107 is ranked 180.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026 WTA Limoges 125 draw and results",
-    "url": "https://www.tennisabstract.com/current/2026WTALimoges125.html"
+    "title": "Ekaterina Alexandrova vs Mia Ristic head to head",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Mia_Ristic/"
    },
    {
-    "title": "Open BLS de Limoges 2026 main draw",
-    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
-   },
-   {
-    "title": "Ekaterina Alexandrova vs Weronika Falkowska head to head",
-    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Weronika_Falkowska/"
-   },
-   {
-    "title": "Tableau WTA 125 Limoges 2026",
-    "url": "https://universtennis.com/2026/12/14/wta-125-limoges-2026-tableau-complet"
+    "title": "Ekaterina Alexandrova live score and schedule",
+    "url": "https://www.sofascore.com/tennis/player/alexandrova-ekaterina/67759"
    }
   ],
   "verdict": "clear"
  },
  "Murray State Racers v Illinois State Redbirds|Murray State Racers": {
-  "at": "2026-12-17T11:08:37Z",
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Murray State starter Brigham Rogers was listed as questionable, and Illinois State's Noah Cleveland was expected back from a head injury; Burch has been out since mid-November.",
-  "numbers": "Murray State is 11-1 and second in the MVC (ESPN snapshot), averaging 86.7 points and allowing 67.4, with recent wins over Chicago State and UAPB and one loss, to Wisconsin 93-83. I could not find Illinois State's 2026-27 record, goals or last six.",
+  "model": "desk",
+  "news": "Murray State's leading rebounder Brigham Rogers was listed questionable; Illinois State's Noah Cleveland missed the last game with a head injury but is likely to return, and Demarion Burch is out.",
+  "numbers": "Murray State are 11-1 and 6-0 at home, scoring 87.8 and allowing 68.0 a game, on six straight wins. Illinois State are 7-5 and 1-4 away, scoring 83.5 and allowing 68.8; this is the league opener for both.",
   "reads": 1,
-  "reason": "Murray State is 11-1 with no reported injuries beyond a questionable starter; Illinois State's Burch has been out since November.",
+  "reason": "Murray State are 11-1, unbeaten in six at home and on six straight wins; Illinois State are 7-5 with one win in five away games.",
   "rule": 2,
   "sources": [
    {
+    "title": "Illinois State vs. Murray State Basketball Prediction",
+    "url": "https://vsin.com/college-basketball/illinois-state-vs-murray-state-basketball-prediction-thursday-december-17-2026/"
+   },
+   {
     "title": "Illinois State vs Murray State Prediction: MVC Opener Pick",
-    "url": "https://predictem.com/uncategorized/illinois-state-at-murray-state-picks-prediction"
+    "url": "https://www.predictem.com/college-basketball/illinois-state-at-murray-state-picks-prediction/"
    },
    {
-    "title": "Murray State Racers Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/team/_/id/93/murray-state-racers"
+    "title": "Illinois State vs Murray State Prediction 12/17/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/illinois-state-vs-murray-state-prediction-12-17-2026-todays-college-basketball-picks/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Nebraska Cornhuskers v Mount St. Mary's Mountaineers|Nebraska Cornhuskers": {
+  "at": "2026-12-17T12:45:31Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; Trevan Leonhardt missed the Missouri game with illness but practised fully and Fred Hoiberg expects him back",
+  "numbers": "Nebraska are 10-1 on three straight wins, scoring 86.6 and allowing 68.4 a game. Mount St. Mary's are 3-8, scoring 63.1 and allowing 76.0, and are on the last leg of a five-game road trip.",
+  "reads": 1,
+  "reason": "Nebraska are 10-1 and ranked 21st, at home to a Mount St. Mary's side with three wins that lost by 32 at Creighton on Tuesday.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "How to Watch No. 21 Nebraska Men's Basketball vs. Mount St. Mary's",
+    "url": "https://www.si.com/college/nebraska/basketball/how-to-watch-no-21-nebraska-men-s-basketball-vs-mount-st-mary-s-with-preview-breakdown-tv-channel-2026"
    },
    {
-    "title": "Murray State Racers Scores, Stats and Highlights - ESPN (AU)",
-    "url": "https://www.espn.com.au/mens-college-basketball/team/_/id/93/murray-state-racers"
+    "title": "Nebraska vs. Mount St. Mary's: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/nebraska-vs-mount-st-marys-free-live-stream-tv-channel-how-to-watch/"
    },
    {
-    "title": "2026\u201327 Murray State Racers men's basketball team",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Murray_State_Racers_men's_basketball_team"
+    "title": "Mount St. Mary's at Nebraska Odds and College Basketball Pick",
+    "url": "https://www.predictem.com/college-basketball/mount-st-marys-at-nebraska-odds-college-basketball-pick/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Oklahoma Sooners v Jackson State Tigers|Oklahoma Sooners": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Reserve Duke Brennan remains out, possibly until February; leading scorer Xzayvier Brown is back after missing the Alabama State game, which Oklahoma won 86-45. The Sooners next play on Tuesday.",
+  "numbers": "Oklahoma are 7-4 and 5-2 at home, with three wins in their last six, scoring 73.5 and allowing 65.5 a game. Jackson State are 2-8, scoring 61.9 and allowing 86.4, on five straight road defeats.",
+  "reads": 1,
+  "reason": "Oklahoma are 7-4 on two straight wins with leading scorer Xzayvier Brown back; Jackson State are 2-8 and lost by 20 at Tulsa on Tuesday.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oklahoma vs. Jackson State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/oklahoma-vs-jackson-state-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Jackson State at Oklahoma Prediction: Thursday CBB Picks",
+    "url": "https://www.predictem.com/uncategorized/jackson-state-at-oklahoma-picks-prediction-dec-17/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, University of Oklahoma",
+    "url": "https://soonersports.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Oregon State Beavers v Cleveland State Vikings|Oregon State Beavers": {
+  "at": "2026-12-17T12:54:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; no injury is reported for either side, and Oregon State next play New Mexico on Monday",
+  "numbers": "Oregon State are 12-0 and 9-0 at home, scoring 92.0 and allowing 74.3 a game, and beat Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 74.0 and allowing 75.0.",
+  "reads": 1,
+  "reason": "Oregon State are unbeaten at 12-0 with nine home wins after beating Arizona State; Cleveland State are 6-5 and three time zones from home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cleveland State vs. Oregon State Predictions, Dec. 17",
+    "url": "https://wncoam.iheart.com/content/2026-12-17-cleveland-state-vs-oregon-state-predictions-dec-17/"
+   },
+   {
+    "title": "Cleveland State vs Oregon State Odds and Prediction 12/17",
+    "url": "https://www.predictem.com/college-basketball/cleveland-state-at-oregon-state-prediction-odds/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, Oregon State",
+    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas A&M Aggies v Holy Cross Crusaders|Texas A&M Aggies": {
+  "at": "2026-12-17T12:45:31Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; leading scorer PJ Haggerty is back from a broken finger, and the Aggies last played on Saturday and next play on Monday",
+  "numbers": "Texas A&M are 10-1, 7-0 at home, with four straight wins, scoring 95.1 and allowing 72.5 a game. Holy Cross are 3-9, scoring 67.7 and allowing 74.5.",
+  "reads": 1,
+  "reason": "Texas A&M are 10-1, unbeaten in seven at home and on four straight wins; Holy Cross are 3-9 and no Aggies absence is reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "How to Watch Texas A&M Aggies vs. Holy Cross Crusaders",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-texas-am-aggies-vs-holy-cross-crusaders-live-stream-or-on-tv/"
+   },
+   {
+    "title": "Holy Cross vs Texas A&M College Basketball Prediction",
+    "url": "https://www.predictem.com/college-basketball/holy-cross-vs-texas-am-college-basketball-prediction/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, Texas A&M",
+    "url": "https://12thman.com/sports/mens-basketball/schedule"
    }
   ],
   "verdict": "clear"
