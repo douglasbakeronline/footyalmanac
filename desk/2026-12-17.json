@@ -1,6 +1,6 @@
 {
  "football|benfica|tondela": {
-  "at": "2026-12-17T06:50:49Z",
+  "at": "2026-12-17T12:55:45Z",
   "away": "Tondela",
   "by": "desk",
   "call": "doubt",
@@ -8,27 +8,19 @@
    "rotation"
   ],
   "home": "Benfica",
-  "news": "Silva confirmed changes with about 72 hours since Braga; Durán is back in the squad after a leg knock and suspension, Barreiro and Lenglet are listed out, and Rio Ave away follows on Monday.",
-  "numbers": "Benfica have won five of their last six: 3-2 Braga, 6-1 OFI, 4-0 at Nacional, 4-0 Famalicão, 0-4 at Plzen, 3-1 at Torreense; league position not found. Tondela, in the second tier, have one defeat and two draws in their last three, losing 4-0 at Lusitânia Lourosa on 12 December, after winning 5-1 at AVS in the last round.",
+  "news": "Probable line-ups have Samuel Soares in goal with Pavlidis, Prestianni, Rafa and Sudakov starting; Durán and Araújo are back from suspension, and no new absence is reported.",
+  "numbers": "Benfica have scored 17 goals in their last four games, beat Braga 3-2 at the weekend and have 14 wins from 17 meetings. Tondela, of the second tier, lost heavily at Lusitânia de Lourosa and have slipped out of the promotion play-off places.",
   "pick": "Benfica",
-  "reads": 1,
+  "reads": 2,
   "reason": "Marco Silva says there will naturally be rotation three days after the 3-2 win over Braga; Durán returns and Sudakov should start.",
   "sources": [
    {
-    "title": "Marco Silva: antevisão Benfica v Tondela, oitavos de final da Taça de Portugal",
-    "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-marco-silva-antevisao-benfica-tondela-oitavos-de-final-da-taca-de-portugal"
+    "title": "Taça volta à Luz 20 meses depois",
+    "url": "https://diadejogo.pt/noticias/taca-volta-a-luz-20-meses-depois-2026-12-17"
    },
    {
-    "title": "Marco Silva esclarece Lukebakio e confirma regresso aos convocados",
-    "url": "https://www.abola.pt/noticias/marco-silva-esclarece-lukebakio-e-confirma-regresso-aos-convocados-2026121613261837158"
-   },
-   {
-    "title": "Benfica vs Tondela",
-    "url": "https://sportiko.ai/pt/matches/154818-benfica-vs-tondela"
-   },
-   {
-    "title": "Benfica vs Tondela",
-    "url": "https://starting11.com/fixtures/benfica-vs-tondela"
+    "title": "Benfica x Tondela: Onde Assistir e Provável 11 Inicial",
+    "url": "https://observador.pt/prognosticos/onde-assistir-benfica-tondela-17-12/"
    }
   ],
   "sport": "football",
