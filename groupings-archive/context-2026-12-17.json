@@ -58,14 +58,14 @@
   "verdict": "caution"
  },
  "Central Arkansas Bears v Champion Christian Tigers|Central Arkansas Bears": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; no absence is reported, though this is the Bears' second of three games in five days, with Oral Roberts away on Saturday",
-  "numbers": "Central Arkansas are 8-4, 5-0 at home and on three straight wins, having beaten Colorado away and East Texas A&M 93-87. Champion Christian are 5-5 and ended a five-game losing run last time out.",
-  "reads": 1,
+  "news": "nothing significant; no absence is reported, and the Bears go to Oral Roberts on Saturday",
+  "numbers": "Central Arkansas are 8-4 and 5-0 at home, beating East Texas A&M 93-87 on Tuesday and Colorado 72-70 away on Saturday. Champion Christian are 5-5, their last win ending a five-game losing run.",
+  "reads": 2,
   "reason": "Central Arkansas are 8-4, unbeaten in five at home and beat East Texas A&M on Tuesday; Champion Christian are 5-5 with one win in six.",
   "rule": 2,
   "sources": [
@@ -74,45 +74,41 @@
     "url": "https://ucasports.com/news/2026/12/14/mens-basketball-preview-bears-play-three-games-this-week.aspx"
    },
    {
-    "title": "Central Arkansas men's basketball schedule",
-    "url": "https://ucasports.com/sports/mens-basketball/schedule"
-   },
-   {
-    "title": "Champion Christian Tigers scores, stats and highlights",
-    "url": "https://www.espn.com/mens-college-basketball/team/_/id/3134/champion-christian-tigers"
+    "title": "2026-27 Men's Basketball Schedule - Central Arkansas",
+    "url": "https://ucasports.com/sports/mens-basketball/schedule/2026-27"
    }
   ],
   "verdict": "clear"
  },
  "Duke Blue Devils v Grambling Tigers|Duke Blue Devils": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
   "model": "desk",
-  "news": "Leading scorer Patrick Ngongba is questionable with a high ankle sprain after six minutes against Campbell on Tuesday, a game Duke won 80-69 using freshmen; Texas Tech at Madison Square Garden follows on Monday.",
-  "numbers": "Duke are 9-2 and ranked sixth, with six straight wins, scoring 81.7 and allowing 64.1 a game. Grambling are 6-5, allowing 75.5 a game and scoring 68.6 away from home.",
-  "reads": 2,
+  "news": "Duke had not ruled Patrick Ngongba out by Thursday afternoon, though local reports expect him to sit after imaging on his ankle; Joaquim Boumtje Boumtje would start at centre. No other Duke absence is reported.",
+  "numbers": "Duke are 9-2 and ranked sixth, with six straight wins including 80-69 over Campbell on Tuesday. Grambling are 6-5 and have won their last two, after losing 93-62 at Texas and 88-59 at Kentucky.",
+  "reads": 3,
   "reason": "Duke meet Texas Tech in New York four days later and leading scorer Patrick Ngongba is questionable with an ankle sprain, so changes are likely.",
   "rule": 2,
   "sources": [
    {
     "title": "No. 6 Duke could be missing Patrick Ngongba II vs. Grambling State",
-    "url": "https://www.yardbarker.com/college_basketball/articles/no_6_duke_could_be_missing_patrick_ngongba_ii_vs_grambling_state/s1_17048_44723530"
+    "url": "https://fieldlevelmedia.com/ncaab/no-6-duke-could-be-missing-patrick-ngongba-ii-vs-grambling-state/"
    },
    {
-    "title": "How to watch Duke basketball vs Grambling State today",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-duke-basketball-vs-grambling-110342189.html"
+    "title": "Duke basketball vs. Grambling: how to watch, odds, injuries",
+    "url": "https://balldurham.com/duke-basketball-vs-gramling-how-to-watch-odds-injuries-more-in-final-buy-game"
    },
    {
-    "title": "Grambling vs Duke College Basketball Picks and Odds",
-    "url": "https://www.predictem.com/college-basketball/grambling-vs-duke-college-basketball-picks-odds-dec-17/"
+    "title": "Next Up - Grambling State",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/next-grambling-state-134800885.html"
    },
    {
-    "title": "How to Watch Duke Blue Devils vs. Grambling Tigers",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-duke-blue-devils-vs-grambling-tigers-live-stream-or-on-tv/"
+    "title": "How To Watch Duke Basketball's Home Matchup Against Grambling",
+    "url": "https://www.si.com/college/duke/blue-devils-how-watch-basketball-home-matchup-against-grambling"
    }
   ],
   "verdict": "caution"
@@ -147,90 +143,72 @@
   "verdict": "caution"
  },
  "Houston Christian Huskies v Nicholls Colonels|Houston Christian Huskies": {
-  "at": "2026-12-17T20:34:51Z",
-  "call": "doubt",
-  "flags": [
-   "standing"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "nothing significant",
-  "numbers": "Houston Christian are 7-3 and 10th with 17 points, averaging 83.7 points and outscoring opponents by 12.8 per game; they have lost their last two. Nicholls are 2-9 and 11th with 13 points, averaging 68.4 points, allowing 76.2, and have lost seven straight and every road game.",
-  "reads": 2,
-  "reason": "Houston Christian sit only one place above Nicholls in the table, so the standing flag applies; no absences or line-up news were found.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Houston Christian Huskies vs Nicholls State Colonels Prediction Today",
-    "url": "https://scores24.live/en/basketball/m-18-12-2026-houston-christian-huskies-nicholls-state-colonels-prediction"
-   },
-   {
-    "title": "Nicholls vs. Houston Christian: Time, TV and Preview",
-    "url": "https://ballexclusives.com/houston-christian-hosts-nicholls-on-thursday/"
-   },
-   {
-    "title": "Nicholls vs Houston Christian Basketball Prediction",
-    "url": "https://bangthebook.com/nicholls-colonels-vs-houston-christian-huskies-prediction-2026-12-17/"
-   },
-   {
-    "title": "Nicholls State Colonels vs Houston Christian Huskies Prediction, 12/17/2026",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/nicholls-state-colonels-vs-houston-christian-huskies-prediction-12-17-2026-college-basketball-picks-best-bets-odds.html"
-   }
-  ],
-  "verdict": "caution"
- },
- "Howard Bison v North Carolina A&T Aggies|Howard Bison": {
-  "at": "2026-12-17T17:14:34Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: the preview pages list no player statuses for either side.",
-  "numbers": "Howard is 6-6 overall and 3-2 at home, scoring 71.8 and conceding 72.2 per game, with a 5-5 last ten. North Carolina A&T is 7-4 overall and 2-3 away, scoring 77.5 and conceding 68.1 per game. Neither side's last six results or league table position was confirmed.",
-  "reads": 2,
-  "reason": "Howard is favoured at home, but its two-game losing streak and 5-5 last ten are the only concerns; no injuries reported.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "N.C. A&T plays Howard for non-conference matchup - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/n-c-t-plays-howard-092327434.html"
-   },
-   {
-    "title": "Howard vs. N.C. A&T: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/howard-vs-n-c-at-start-time-streaming-live-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "North Carolina A&T Aggies vs Howard Basketball Prediction",
-    "url": "https://bangthebook.com/north-carolina-a-t-aggies-vs-howard-bison-prediction-2026-12-17/"
-   },
-   {
-    "title": "Howard vs. N.C. A&T Basketball Dunkel Predictions - Dec. 17",
-    "url": "https://www.dunkelindex.com/news/howard-n-c-a-t-ncaa-basketball-dunkel-predictions-12-17-2026"
-   }
-  ],
-  "verdict": "clear"
- },
- "Iowa Hawkeyes v Bethune-Cookman Wildcats|Iowa Hawkeyes": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:38Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant for Iowa; Bethune-Cookman's leading scorer Daniel Perez-Rouzan has not played in the last two games",
-  "numbers": "Iowa are 7-4, scoring 77.9 and allowing 63.9 a game, with losses to Indiana and Iowa State last week. Bethune-Cookman are 1-9, allowing 83.0 a game, and lost 70-42 at Virginia last time out.",
+  "news": "nothing significant; no injury is listed for either side",
+  "numbers": "Houston Christian are 7-3, 3-1 at home, but lost their last two. Nicholls are 2-9, 0-5 away, on seven straight defeats.",
+  "reads": 2,
+  "reason": "Houston Christian are 7-3 and 3-1 at home; Nicholls are 2-9, have lost seven straight and are winless away, with no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Nicholls State Colonels at Houston Christian Huskies, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522585-nicholls-state-colonels-at-houston-christian-huskies-2026-12-17/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Howard Bison v North Carolina A&T Aggies|Howard Bison": {
+  "at": "2026-12-17T20:49:38Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant; no injury is listed for either side, and Howard go to UTEP on Sunday",
+  "numbers": "Howard are 6-6, 4-2 at home, with three wins in their last six and home defeats to Loyola Chicago and Towson in the last week. North Carolina A&T are 7-4 but lost their last two, 91-76 at Furman on Saturday.",
   "reads": 1,
+  "reason": "Howard are 6-6 and lost their last two at home, by 29 to Towson on Monday; North Carolina A&T have the better record at 7-4.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "North Carolina A&T Aggies at Howard Bison prediction, Dec. 17, 2026",
+    "url": "https://athlonsports.com/college-basketball/north-carolina-at-aggies-at-howard-bison-ncaab-prediction-picks-odds-dec17-2026"
+   },
+   {
+    "title": "Womack's 23 lead Towson over Howard 78-49",
+    "url": "https://abcnews.com/Sports/wireStory/womacks-23-lead-towson-howard-78-49-138929656"
+   },
+   {
+    "title": "Howard Bison Schedule 2026-27",
+    "url": "https://www.cbssports.com/college-basketball/teams/HOW/howard-bison/schedule/"
+   },
+   {
+    "title": "NC A&T vs Howard Odds, Picks and Best Bet for Thursday",
+    "url": "https://www.predictem.com/college-basketball/north-carolina-at-at-howard-prediction-odds/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Iowa Hawkeyes v Bethune-Cookman Wildcats|Iowa Hawkeyes": {
+  "at": "2026-12-17T20:49:02Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; no absence is listed for either side",
+  "numbers": "Iowa are 7-4 and won last time out; Bethune-Cookman are 1-9.",
+  "reads": 2,
   "reason": "Iowa are 7-4 and beat Western Illinois 76-49 on Sunday; Bethune-Cookman are 1-9, have lost five straight away and their leading scorer missed two games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Iowa turns focus to offense in encounter vs. Bethune-Cookman",
-    "url": "https://fieldlevelmedia.com/ncaab/iowa-turns-focus-to-offense-in-encounter-vs-bethune-cookman/"
-   },
-   {
-    "title": "Iowa vs. Bethune-Cookman: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/iowa-vs-bethune-cookman-free-live-stream-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Bethune-Cookman Wildcats vs Iowa Hawkeyes prediction",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/bethune-cookman-wildcats-vs-iowa-hawkeyes-prediction-12-17-2026-college-basketball-picks-best-bets-odds.html"
+    "title": "Bethune-Cookman Wildcats at Iowa Hawkeyes, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478749-bethune-cookman-wildcats-at-iowa-hawkeyes-2026-12-17/"
    }
   ],
   "verdict": "clear"
@@ -270,56 +248,57 @@
   "verdict": "against"
  },
  "Liberty Flames v Coppin State Eagles|Liberty Flames": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "rotation"
   ],
   "model": "desk",
-  "news": "nothing significant on injuries for either side; Liberty last played on 11 December and host Dayton on Saturday",
-  "numbers": "Liberty are 7-4 and 4-0 at home, with three wins in their last six and two straight. Coppin State are 3-10, scoring 64.8 and allowing 72.2 a game, and lost 89-47 at West Virginia on Sunday.",
-  "reads": 1,
+  "news": "nothing new on injuries for either side; Dayton visit Liberty on Saturday",
+  "numbers": "Liberty are 7-4; Coppin State are 3-10 and have not won away.",
+  "reads": 2,
   "reason": "Liberty host Dayton two days later, a far better test, so changes are possible; Coppin State are 3-10 and winless in true away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Liberty vs. Coppin State: Flames Look to Keep Home Momentum Rolling",
-    "url": "https://www.aseaofred.com/liberty-vs-coppin-state-flames-look-to-keep-home-momentum-rolling/"
+    "title": "Coppin State Eagles at Liberty Flames, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522583-coppin-state-eagles-at-liberty-flames-2026-12-17/"
    },
    {
-    "title": "Coppin State vs Liberty Prediction: Eagles at Flames Pick",
-    "url": "https://www.predictem.com/college-basketball/coppin-state-at-liberty-prediction-odds-dec-17/"
-   },
-   {
-    "title": "2026-27 Men's Basketball Schedule, Liberty University",
-    "url": "https://libertyflames.com/sports/mens-basketball/schedule"
+    "title": "Coppin St at Liberty matchup",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/eagles-flames-2026-12-17/simulation"
    }
   ],
   "verdict": "caution"
  },
  "Los Angeles Chargers v San Francisco 49ers|San Francisco 49ers": {
-  "at": "2026-12-17T17:25:21Z",
+  "at": "2026-12-17T20:49:02Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Cornerback Deommodore Lenoir is ruled out with a knee injury; Mike Evans, Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable, and Brock Purdy is playing.",
-  "numbers": "San Francisco are 12-1 with six straight wins and the top seed still to secure; the Chargers are 2-11, per the earlier check. Goals for and against were not re-verified.",
+  "model": "desk",
+  "news": "No change since the final report: Lenoir is out with a knee sprain; Mike Evans, Deebo Samuel, Dre Greenlaw and Dominick Puni remain questionable and Brock Purdy is not listed. The Chargers are without Kimani Vidal and Daiyan Henley. Both sides played on Sunday.",
+  "numbers": "San Francisco are 12-1 and NFC West champions, 396 points for and 258 against, with wins in each of their last five. The Chargers are 2-11 and 0-6 at home, 231 for and 339 against, though they won 41-18 at Las Vegas on Sunday.",
   "reads": 2,
   "reason": "San Francisco are 12-1 on six straight wins with the top seed still to secure, the Chargers are 2-11, and only cornerback Deommodore Lenoir is out.",
   "rule": 2,
   "sources": [
    {
-    "title": "49ers vs. Chargers final injury report: Deommodore Lenoir ruled out for Thursday",
-    "url": "https://www.49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday/"
+    "title": "FINAL 49ers vs Chargers Injury Reports",
+    "url": "https://www.sportsbettingdime.com/uncategorized/final-49ers-vs-chargers-injury-reports-updates-on-deebo-evans-greenlaw-tre-harris-derwin-james/"
    },
    {
-    "title": "49ers vs Chargers: Time, Channel and Injury Report for Thursday Night Football Week 15",
-    "url": "https://www.el-balad.com/17076536"
+    "title": "49ers visit Chargers on Thursday Night Football in Week 15",
+    "url": "https://wire.report/article/49ers-visit-chargers-on-thursday-night-football-in-week-15-2026-12-17"
    },
    {
-    "title": "Chargers Issue Injury Report for Thursday's Game vs. 49ers",
-    "url": "https://sports.yahoo.com/nfl/articles/chargers-issue-injury-report-thursday-042941158.html"
+    "title": "49ers vs. Chargers (Dec 17, 2026) - ESPN",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers"
+   },
+   {
+    "title": "49ers injury report vs. Chargers",
+    "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-report-vs-chargers-164141539.html"
    }
   ],
   "verdict": "clear"
@@ -348,139 +327,116 @@
   "verdict": "clear"
  },
  "Murray State Racers v Illinois State Redbirds|Murray State Racers": {
-  "at": "2026-12-17T16:08:13Z",
+  "at": "2026-12-17T20:49:38Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: a Murray State injury report lists no injuries, and Illinois State's Noah Cleveland and Demarion Burch are not relevant to the Racers pick.",
-  "numbers": "Murray State are 11-1 and 6-0 at home, averaging 87.8 points per game. Illinois State are 7-5, 1-4 on the road, and have won four of their last five.",
+  "model": "desk",
+  "news": "Thursday's previews give no status for Murray State's Brigham Rogers; Illinois State's Noah Cleveland is unclear after a head injury and Malik Messina-Moore is back.",
+  "numbers": "Murray State are 11-1 and beat Santa Clara 83-65 on Sunday. Illinois State are 7-5 with four wins in five, beating North Dakota State 94-73 on Sunday.",
   "reads": 2,
   "reason": "Murray State are 11-1, unbeaten in six at home and on six straight wins; Illinois State are 7-5 with one win in five away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Murray State Racers Injuries 2026-2027",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers/injuries"
+    "title": "Illinois State Redbirds at Murray State Racers prediction, Dec. 17, 2026",
+    "url": "https://athlonsports.com/college-basketball/illinois-state-redbirds-at-murray-state-racers-ncaab-prediction-picks-odds-dec17-2026"
    },
    {
-    "title": "National Television Matchup Kicks Off MVC Play Thursday Night",
-    "url": "https://goracers.com/news/2026/12/16/mens-basketball-national-television-matchup-kicks-off-mvc-play-thursday-night"
+    "title": "Illinois State vs Murray State Prediction, Pick, Odds for Thursday, Dec. 17",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-state-vs-murray-state-110014338.html"
    },
    {
-    "title": "Murray State vs. Illinois State Basketball Dunkel Predictions - Dec. 17",
-    "url": "https://www.dunkelindex.com/news/murray-state-illinois-state-ncaa-basketball-dunkel-predictions-12-17-2026"
-   },
-   {
-    "title": "Illinois State vs Murray State Free NCAAB Picks and Prediction",
-    "url": "https://www.tonyspicks.com/2026/12/15/illinois-state-vs-murray-state-prediction-picks-12-17-26/"
+    "title": "Murray State vs. Illinois State Prediction",
+    "url": "https://www.bleachernation.com/picks/2026/12/17/murray-state-vs-illinois-state-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-17-2026/"
    }
   ],
   "verdict": "clear"
  },
  "Nebraska Cornhuskers v Mount St. Mary's Mountaineers|Nebraska Cornhuskers": {
-  "at": "2026-12-17T12:45:31Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; Trevan Leonhardt missed the Missouri game with illness but practised fully and Fred Hoiberg expects him back",
-  "numbers": "Nebraska are 10-1 on three straight wins, scoring 86.6 and allowing 68.4 a game. Mount St. Mary's are 3-8, scoring 63.1 and allowing 76.0, and are on the last leg of a five-game road trip.",
-  "reads": 1,
+  "news": "nothing significant; no new absence is reported for Nebraska, whose freshman Lanier has been out with a knee sprain since late November",
+  "numbers": "Nebraska are 10-1 and beat Missouri 83-75 in overtime on 12 December. Mount St. Mary's are 3-8.",
+  "reads": 2,
   "reason": "Nebraska are 10-1 and ranked 21st, at home to a Mount St. Mary's side with three wins that lost by 32 at Creighton on Tuesday.",
   "rule": 2,
   "sources": [
    {
-    "title": "How to Watch No. 21 Nebraska Men's Basketball vs. Mount St. Mary's",
-    "url": "https://www.si.com/college/nebraska/basketball/how-to-watch-no-21-nebraska-men-s-basketball-vs-mount-st-mary-s-with-preview-breakdown-tv-channel-2026"
+    "title": "No. 21 Huskers Return Home to Face Mount St. Mary's",
+    "url": "https://huskers.com/news/2026/12/15/no-21-huskers-return-home-to-face-mount-st-marys"
    },
    {
-    "title": "Nebraska vs. Mount St. Mary's: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/nebraska-vs-mount-st-marys-free-live-stream-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Mount St. Mary's at Nebraska Odds and College Basketball Pick",
-    "url": "https://www.predictem.com/college-basketball/mount-st-marys-at-nebraska-odds-college-basketball-pick/"
+    "title": "Mount St. Mary's Mountaineers at Nebraska Cornhuskers, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478747-mount-st-mary-s-mountaineers-at-nebraska-cornhuskers-2026-12-17/"
    }
   ],
   "verdict": "clear"
  },
  "Oklahoma Sooners v Jackson State Tigers|Oklahoma Sooners": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Reserve Duke Brennan remains out, possibly until February; leading scorer Xzayvier Brown is back after missing the Alabama State game, which Oklahoma won 86-45. The Sooners next play on Tuesday.",
-  "numbers": "Oklahoma are 7-4 and 5-2 at home, with three wins in their last six, scoring 73.5 and allowing 65.5 a game. Jackson State are 2-8, scoring 61.9 and allowing 86.4, on five straight road defeats.",
-  "reads": 1,
+  "news": "nothing new; no fresh absence is listed for Oklahoma",
+  "numbers": "Oklahoma are 7-4; Jackson State are 2-8. Xzayvier Brown averages 15.1 points and 4.9 assists.",
+  "reads": 2,
   "reason": "Oklahoma are 7-4 on two straight wins with leading scorer Xzayvier Brown back; Jackson State are 2-8 and lost by 20 at Tulsa on Tuesday.",
   "rule": 2,
   "sources": [
    {
-    "title": "Oklahoma vs. Jackson State: how to watch",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/oklahoma-vs-jackson-state-free-live-stream-tv-channel-how-to-watch/"
-   },
-   {
-    "title": "Jackson State at Oklahoma Prediction: Thursday CBB Picks",
-    "url": "https://www.predictem.com/uncategorized/jackson-state-at-oklahoma-picks-prediction-dec-17/"
-   },
-   {
-    "title": "2026-27 Men's Basketball Schedule, University of Oklahoma",
-    "url": "https://soonersports.com/sports/mens-basketball/schedule"
+    "title": "Jackson State Tigers at Oklahoma Sooners, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478753-jackson-state-tigers-at-oklahoma-sooners-2026-12-17/"
    }
   ],
   "verdict": "clear"
  },
  "Oregon State Beavers v Cleveland State Vikings|Oregon State Beavers": {
-  "at": "2026-12-17T12:54:51Z",
+  "at": "2026-12-17T20:49:38Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; no injury is reported for either side, and Oregon State next play New Mexico on Monday",
-  "numbers": "Oregon State are 12-0 and 9-0 at home, scoring 92.0 and allowing 74.3 a game, and beat Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 74.0 and allowing 75.0.",
-  "reads": 1,
+  "news": "nothing significant; neither club's preview lists an absence, and Cleveland State last played at home on Sunday",
+  "numbers": "Oregon State are 12-0 and 9-0 at home, beating Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 67.6 a game on the road against 81.4 at home.",
+  "reads": 2,
   "reason": "Oregon State are unbeaten at 12-0 with nine home wins after beating Arizona State; Cleveland State are 6-5 and three time zones from home.",
   "rule": 2,
   "sources": [
    {
-    "title": "Cleveland State vs. Oregon State Predictions, Dec. 17",
-    "url": "https://wncoam.iheart.com/content/2026-12-17-cleveland-state-vs-oregon-state-predictions-dec-17/"
+    "title": "Beavers to Host Cleveland State",
+    "url": "https://osubeavers.com/news/2026/12/16/mens-basketball-beavers-to-host-cleveland-state"
    },
    {
-    "title": "Cleveland State vs Oregon State Odds and Prediction 12/17",
-    "url": "https://www.predictem.com/college-basketball/cleveland-state-at-oregon-state-prediction-odds/"
+    "title": "Cleveland State Men's Basketball Heads Out to Oregon State",
+    "url": "https://csuvikings.com/news/2026/12/16/cleveland-state-mens-basketball-heads-out-to-oregon-state.aspx"
    },
    {
-    "title": "2026-27 Men's Basketball Schedule, Oregon State",
-    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
+    "title": "Oregon State vs. Cleveland State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/oregon-state-vs-cleveland-state-free-live-stream-tv-channel-how-to-watch/"
    }
   ],
   "verdict": "clear"
  },
  "Texas A&M Aggies v Holy Cross Crusaders|Texas A&M Aggies": {
-  "at": "2026-12-17T12:45:31Z",
+  "at": "2026-12-17T20:49:02Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; leading scorer PJ Haggerty is back from a broken finger, and the Aggies last played on Saturday and next play on Monday",
-  "numbers": "Texas A&M are 10-1, 7-0 at home, with four straight wins, scoring 95.1 and allowing 72.5 a game. Holy Cross are 3-9, scoring 67.7 and allowing 74.5.",
-  "reads": 1,
+  "news": "nothing significant; no absence is listed for Texas A&M",
+  "numbers": "Texas A&M are 10-1; Holy Cross are 3-9. Haggerty averages 20.1 points a game.",
+  "reads": 2,
   "reason": "Texas A&M are 10-1, unbeaten in seven at home and on four straight wins; Holy Cross are 3-9 and no Aggies absence is reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "How to Watch Texas A&M Aggies vs. Holy Cross Crusaders",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-texas-am-aggies-vs-holy-cross-crusaders-live-stream-or-on-tv/"
-   },
-   {
-    "title": "Holy Cross vs Texas A&M College Basketball Prediction",
-    "url": "https://www.predictem.com/college-basketball/holy-cross-vs-texas-am-college-basketball-prediction/"
-   },
-   {
-    "title": "2026-27 Men's Basketball Schedule, Texas A&M",
-    "url": "https://12thman.com/sports/mens-basketball/schedule"
+    "title": "Holy Cross Crusaders at Texas A&M Aggies, 17 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478748-holy-cross-crusaders-at-texas-a-m-aggies-2026-12-17/"
    }
   ],
   "verdict": "clear"

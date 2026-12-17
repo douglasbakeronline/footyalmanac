@@ -610,10 +610,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.16,
-     "lastOdds": 1.17,
-     "lastBest": 1.17,
-     "lastAt": "2026-12-17T20:34:51Z",
-     "lastPricedAt": "2026-12-17T20:36:24Z"
+     "lastOdds": 1.18,
+     "lastBest": 1.18,
+     "lastAt": "2026-12-17T21:00:52Z",
+     "lastPricedAt": "2026-12-17T21:01:34Z"
     }
    ],
    "tested": 0.4601,

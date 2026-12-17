@@ -33,6 +33,40 @@
   ],
   "verdict": "against"
  },
+ "Johor Darul Takzim v Sabah FA|Johor Darul Takzim": {
+  "at": "2026-12-17T20:49:38Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "travel"
+  ],
+  "model": "desk",
+  "news": "No injury or suspension is reported for either side; Johor's game in Bandung kicked off late after heavy rain and a floodlight failure, and league leaders Selangor follow on 23 December.",
+  "numbers": "Johor are second with 24 points from eight league games, 32 goals scored and none conceded, and unbeaten in their last six in all competitions. Sabah are fifth with 13 points from ten, 15 scored and 14 conceded, with three defeats in their last five.",
+  "reads": 1,
+  "reason": "Johor drew 0-0 at Persib Bandung in the ASEAN Club Championship on Thursday night and host Sabah under a day later, so changes are likely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Shopee Cup Group B: Persib Bandung 0-0 Johor Darul Ta'zim FC",
+    "url": "https://aseanutdfc.com/asean-club-championship/2026/news/shopee-cup-group-b-persib-bandung-0-0-johor-darul-tazim-fc-"
+   },
+   {
+    "title": "Persib Bandung share points with Group B leaders Johor Darul Ta'zim FC",
+    "url": "https://www.aseanfootball.org/v3/persib-bandung-share-points-with-asean-club-championship-shopee-cup-group-b-leaders-johor-darul-tazim-fc-in-bandung-sell-out/"
+   },
+   {
+    "title": "Sabah table and standings 2026/2027",
+    "url": "https://www.goal.com/en-my/team/sabah/table/9f1ds2v2ztia6zvkggq3zk217"
+   },
+   {
+    "title": "Johor Darul Ta'zim vs Sabah FC",
+    "url": "https://www.sofascore.com/football/match/sabah-fc-johor-darul-tazim/CqbsEqb"
+   }
+  ],
+  "verdict": "against"
+ },
  "Washington Wizards v New York Knicks|New York Knicks": {
   "at": "2026-12-17T20:34:51Z",
   "call": "doubt",
