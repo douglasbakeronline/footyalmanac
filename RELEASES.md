@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+
+## 2026-12-17-band-5055-fifth: Football 50-55% band, fifth read, no change (tag pending)
+
+**What changed:** nothing for readers. A dated note records the planner's 17 Dec flag (652 of 1,151 v 605.0, z +2.8).
+**Evidence:** fit season 2025-26 on quote in the band (52.4 v 52.3, n 815); bend rejected on 17 Nov (check gain -0.0003, p(worse) 0.94); the gap is 2026-27's shift, spread across groups.
+**Files:** `claude/band-50-55-fifth-read-2026-12-17.md`.
+**Not changed:** `calibration.json`, any code.
+**Roll back:** delete the note.
+
 ## 2026-12-17-star-85-read: the review makes the ⭐ 85% read it was due (tag pending)
 
 **What changed for a reader:** nothing on the page. The nightly Card review's "Likely winner star" section ends with the read the 23 Nov note pre-registered for 14 days live (due 7 Dec, never made): whether the football-and-tennis-at-85% variant is ahead of the star on both spans, and whether the stars it would drop land under their own quotes.
