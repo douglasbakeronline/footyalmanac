@@ -506,6 +506,35 @@
   "sport": "ncaab",
   "start": "2026-12-17T01:30:00Z"
  },
+ "ncaab|murray state racers|illinois state redbirds": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Illinois State Redbirds",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Murray State Racers",
+  "news": "Murray State's leading rebounder Brigham Rogers was listed questionable; Illinois State's Noah Cleveland missed the last game with a head injury but is likely to return, and Demarion Burch is out.",
+  "numbers": "Murray State are 11-1 and 6-0 at home, scoring 87.8 and allowing 68.0 a game, on six straight wins. Illinois State are 7-5 and 1-4 away, scoring 83.5 and allowing 68.8; this is the league opener for both.",
+  "pick": "Murray State Racers",
+  "reads": 1,
+  "reason": "Murray State are 11-1, unbeaten in six at home and on six straight wins; Illinois State are 7-5 with one win in five away games.",
+  "sources": [
+   {
+    "title": "Illinois State vs. Murray State Basketball Prediction",
+    "url": "https://vsin.com/college-basketball/illinois-state-vs-murray-state-basketball-prediction-thursday-december-17-2026/"
+   },
+   {
+    "title": "Illinois State vs Murray State Prediction: MVC Opener Pick",
+    "url": "https://www.predictem.com/college-basketball/illinois-state-at-murray-state-picks-prediction/"
+   },
+   {
+    "title": "Illinois State vs Murray State Prediction 12/17/2026",
+    "url": "https://pickdawgz.com/college-basketball-picks/illinois-state-vs-murray-state-prediction-12-17-2026-todays-college-basketball-picks/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-17T23:00:00Z"
+ },
  "ncaab|north texas mean green|winthrop eagles": {
   "at": "2026-12-16T20:57:46Z",
   "away": "Winthrop Eagles",

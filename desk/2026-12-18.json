@@ -1,16 +1,47 @@
 {
- "ncaab|duke blue devils|grambling tigers": {
-  "at": "2026-12-17T12:45:31Z",
-  "away": "Grambling Tigers",
+ "ncaab|central arkansas bears|champion christian tigers": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Champion Christian Tigers",
   "by": "desk",
   "call": "banker",
   "flags": [],
+  "home": "Central Arkansas Bears",
+  "news": "nothing significant; no absence is reported, though this is the Bears' second of three games in five days, with Oral Roberts away on Saturday",
+  "numbers": "Central Arkansas are 8-4, 5-0 at home and on three straight wins, having beaten Colorado away and East Texas A&M 93-87. Champion Christian are 5-5 and ended a five-game losing run last time out.",
+  "pick": "Central Arkansas Bears",
+  "reads": 1,
+  "reason": "Central Arkansas are 8-4, unbeaten in five at home and beat East Texas A&M on Tuesday; Champion Christian are 5-5 with one win in six.",
+  "sources": [
+   {
+    "title": "Preview: Bears Play Three Games this Week",
+    "url": "https://ucasports.com/news/2026/12/14/mens-basketball-preview-bears-play-three-games-this-week.aspx"
+   },
+   {
+    "title": "Central Arkansas men's basketball schedule",
+    "url": "https://ucasports.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "Champion Christian Tigers scores, stats and highlights",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/3134/champion-christian-tigers"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T01:30:00Z"
+ },
+ "ncaab|duke blue devils|grambling tigers": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Grambling Tigers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "home": "Duke Blue Devils",
-  "news": "Leading scorer Patrick Ngongba is questionable with a high ankle sprain after six minutes against Campbell, a game Duke still won 80-69; no other Duke player is reported out, and Texas Tech in New York follows on Monday.",
+  "news": "Leading scorer Patrick Ngongba is questionable with a high ankle sprain after six minutes against Campbell on Tuesday, a game Duke won 80-69 using freshmen; Texas Tech at Madison Square Garden follows on Monday.",
   "numbers": "Duke are 9-2 and ranked sixth, with six straight wins, scoring 81.7 and allowing 64.1 a game. Grambling are 6-5, allowing 75.5 a game and scoring 68.6 away from home.",
   "pick": "Duke Blue Devils",
-  "reads": 1,
-  "reason": "Duke are 9-2 on six straight wins and beat Campbell on Tuesday after Patrick Ngongba went off early; he is questionable and Grambling are 6-5.",
+  "reads": 2,
+  "reason": "Duke meet Texas Tech in New York four days later and leading scorer Patrick Ngongba is questionable with an ankle sprain, so changes are likely.",
   "sources": [
    {
     "title": "No. 6 Duke could be missing Patrick Ngongba II vs. Grambling State",
@@ -31,6 +62,99 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-18T01:00:00Z"
+ },
+ "ncaab|houston christian huskies|nicholls colonels": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Nicholls Colonels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Houston Christian Huskies",
+  "news": "nothing significant; no injuries are reported for either side, and Houston Christian return from a ten-day break",
+  "numbers": "Houston Christian are 7-3, scoring 83.7 and allowing 70.9 a game, with three wins in their last six but two straight away defeats. Nicholls are 2-9, scoring 68.4 and allowing 76.2; both are 0-2 in the Southland.",
+  "pick": "Houston Christian Huskies",
+  "reads": 1,
+  "reason": "Houston Christian are 7-3 and 3-1 at home; Nicholls are 2-9, have lost seven straight and are winless away, with no injuries reported.",
+  "sources": [
+   {
+    "title": "Nicholls State Colonels vs Houston Christian Huskies game overview",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
+   },
+   {
+    "title": "How to Watch Houston Christian Huskies vs. Nicholls State Colonels",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-houston-christian-huskies-vs-nicholls-state-colonels-live-stream-or-on-tv/"
+   },
+   {
+    "title": "Nicholls vs Houston Christian Prediction and Odds",
+    "url": "https://www.predictem.com/college-basketball/nicholls-at-houston-christian-picks-prediction/"
+   },
+   {
+    "title": "Nicholls vs Houston Christian Basketball Prediction",
+    "url": "https://bangthebook.com/nicholls-colonels-vs-houston-christian-huskies-prediction-2026-12-17/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T01:30:00Z"
+ },
+ "ncaab|iowa hawkeyes|bethune-cookman wildcats": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Bethune-Cookman Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Iowa Hawkeyes",
+  "news": "nothing significant for Iowa; Bethune-Cookman's leading scorer Daniel Perez-Rouzan has not played in the last two games",
+  "numbers": "Iowa are 7-4, scoring 77.9 and allowing 63.9 a game, with losses to Indiana and Iowa State last week. Bethune-Cookman are 1-9, allowing 83.0 a game, and lost 70-42 at Virginia last time out.",
+  "pick": "Iowa Hawkeyes",
+  "reads": 1,
+  "reason": "Iowa are 7-4 and beat Western Illinois 76-49 on Sunday; Bethune-Cookman are 1-9, have lost five straight away and their leading scorer missed two games.",
+  "sources": [
+   {
+    "title": "Iowa turns focus to offense in encounter vs. Bethune-Cookman",
+    "url": "https://fieldlevelmedia.com/ncaab/iowa-turns-focus-to-offense-in-encounter-vs-bethune-cookman/"
+   },
+   {
+    "title": "Iowa vs. Bethune-Cookman: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/iowa-vs-bethune-cookman-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Bethune-Cookman Wildcats vs Iowa Hawkeyes prediction",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/bethune-cookman-wildcats-vs-iowa-hawkeyes-prediction-12-17-2026-college-basketball-picks-best-bets-odds.html"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T02:00:00Z"
+ },
+ "ncaab|liberty flames|coppin state eagles": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Coppin State Eagles",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Liberty Flames",
+  "news": "nothing significant on injuries for either side; Liberty last played on 11 December and host Dayton on Saturday",
+  "numbers": "Liberty are 7-4 and 4-0 at home, with three wins in their last six and two straight. Coppin State are 3-10, scoring 64.8 and allowing 72.2 a game, and lost 89-47 at West Virginia on Sunday.",
+  "pick": "Liberty Flames",
+  "reads": 1,
+  "reason": "Liberty host Dayton two days later, a far better test, so changes are possible; Coppin State are 3-10 and winless in true away games.",
+  "sources": [
+   {
+    "title": "Liberty vs. Coppin State: Flames Look to Keep Home Momentum Rolling",
+    "url": "https://www.aseaofred.com/liberty-vs-coppin-state-flames-look-to-keep-home-momentum-rolling/"
+   },
+   {
+    "title": "Coppin State vs Liberty Prediction: Eagles at Flames Pick",
+    "url": "https://www.predictem.com/college-basketball/coppin-state-at-liberty-prediction-odds-dec-17/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, Liberty University",
+    "url": "https://libertyflames.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T00:00:00Z"
  },
  "ncaab|nebraska cornhuskers|mount st. mary's mountaineers": {
   "at": "2026-12-17T12:45:31Z",
@@ -60,6 +184,64 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-18T00:00:00Z"
+ },
+ "ncaab|oklahoma sooners|jackson state tigers": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Jackson State Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oklahoma Sooners",
+  "news": "Reserve Duke Brennan remains out, possibly until February; leading scorer Xzayvier Brown is back after missing the Alabama State game, which Oklahoma won 86-45. The Sooners next play on Tuesday.",
+  "numbers": "Oklahoma are 7-4 and 5-2 at home, with three wins in their last six, scoring 73.5 and allowing 65.5 a game. Jackson State are 2-8, scoring 61.9 and allowing 86.4, on five straight road defeats.",
+  "pick": "Oklahoma Sooners",
+  "reads": 1,
+  "reason": "Oklahoma are 7-4 on two straight wins with leading scorer Xzayvier Brown back; Jackson State are 2-8 and lost by 20 at Tulsa on Tuesday.",
+  "sources": [
+   {
+    "title": "Oklahoma vs. Jackson State: how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/oklahoma-vs-jackson-state-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Jackson State at Oklahoma Prediction: Thursday CBB Picks",
+    "url": "https://www.predictem.com/uncategorized/jackson-state-at-oklahoma-picks-prediction-dec-17/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, University of Oklahoma",
+    "url": "https://soonersports.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T02:00:00Z"
+ },
+ "ncaab|oregon state beavers|cleveland state vikings": {
+  "at": "2026-12-17T12:54:51Z",
+  "away": "Cleveland State Vikings",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oregon State Beavers",
+  "news": "nothing significant; no injury is reported for either side, and Oregon State next play New Mexico on Monday",
+  "numbers": "Oregon State are 12-0 and 9-0 at home, scoring 92.0 and allowing 74.3 a game, and beat Arizona State 83-81 on Monday. Cleveland State are 6-5, scoring 74.0 and allowing 75.0.",
+  "pick": "Oregon State Beavers",
+  "reads": 1,
+  "reason": "Oregon State are unbeaten at 12-0 with nine home wins after beating Arizona State; Cleveland State are 6-5 and three time zones from home.",
+  "sources": [
+   {
+    "title": "Cleveland State vs. Oregon State Predictions, Dec. 17",
+    "url": "https://wncoam.iheart.com/content/2026-12-17-cleveland-state-vs-oregon-state-predictions-dec-17/"
+   },
+   {
+    "title": "Cleveland State vs Oregon State Odds and Prediction 12/17",
+    "url": "https://www.predictem.com/college-basketball/cleveland-state-at-oregon-state-prediction-odds/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule, Oregon State",
+    "url": "https://osubeavers.com/sports/mens-basketball/schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T02:30:00Z"
  },
  "ncaab|texas a&m aggies|holy cross crusaders": {
   "at": "2026-12-17T12:45:31Z",
