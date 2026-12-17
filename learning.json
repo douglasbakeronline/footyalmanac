@@ -487,7 +487,7 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 920,
+     "n": 921,
      "pWorse": 0.866,
      "pass": false
     },
@@ -497,11 +497,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1035,
+    "picks": 1036,
     "top": {
      "gain": 0.0001,
-     "n": 553,
-     "pWorse": 0.452,
+     "n": 554,
+     "pWorse": 0.454,
      "pass": false
     },
     "value": -0.019
@@ -563,22 +563,22 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-17T16:09:46Z",
+ "generated": "2026-12-17T16:51:12Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8881,
-   "n": 1242,
-   "quoted": 0.8815,
+   "landed": 0.8882,
+   "n": 1243,
+   "quoted": 0.8814,
    "recent": {
-    "landed": 0.9035,
-    "n": 601,
-    "quoted": 0.9029,
-    "z": 0.05
+    "landed": 0.9037,
+    "n": 602,
+    "quoted": 0.9028,
+    "z": 0.07
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.74
+   "z": 0.75
   },
   {
    "landed": 0.6896,
@@ -1613,18 +1613,18 @@
    "z": 0.38
   },
   {
-   "landed": 0.6683,
-   "n": 799,
-   "quoted": 0.6829,
+   "landed": 0.6687,
+   "n": 800,
+   "quoted": 0.6831,
    "recent": {
-    "landed": 0.66,
-    "n": 100,
-    "quoted": 0.7046,
-    "z": -1.01
+    "landed": 0.6634,
+    "n": 101,
+    "quoted": 0.7058,
+    "z": -0.97
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -0.91
+   "z": -0.9
   },
   {
    "landed": 0.5696,
@@ -1655,18 +1655,18 @@
    "z": -0.7
   },
   {
-   "landed": 0.8033,
-   "n": 122,
-   "quoted": 0.7929,
+   "landed": 0.8049,
+   "n": 123,
+   "quoted": 0.7932,
    "recent": {
-    "landed": 0.7895,
-    "n": 19,
-    "quoted": 0.809,
-    "z": -0.22
+    "landed": 0.8,
+    "n": 20,
+    "quoted": 0.8101,
+    "z": -0.12
    },
    "state": "on quote",
    "tag": "tennis-wta: 75-85%",
-   "z": 0.28
+   "z": 0.32
   },
   {
    "landed": 0.9351,
@@ -1683,18 +1683,18 @@
    "z": 1.05
   },
   {
-   "landed": 0.8218,
-   "n": 101,
+   "landed": 0.8235,
+   "n": 102,
    "quoted": 0.8356,
    "recent": {
-    "landed": 0.8387,
-    "n": 31,
-    "quoted": 0.8484,
-    "z": -0.15
+    "landed": 0.8438,
+    "n": 32,
+    "quoted": 0.8479,
+    "z": -0.07
    },
    "state": "on quote",
    "tag": "tennis-wta: on the Daily List",
-   "z": -0.38
+   "z": -0.33
   },
   {
    "landed": 0.674,
@@ -1743,12 +1743,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.8403,
-   "n": 119,
+   "landed": 0.8417,
+   "n": 120,
    "quoted": 0.8381,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": 0.07
+   "z": 0.11
   },
   {
    "landed": 0.7833,
