@@ -43,6 +43,7 @@ LOOKBACK = 180       # days of graded fixtures looked for on each run (10 until 
                      # now fills older day files' half times once, HT_BACK_DAYS, so the season fills in)
 MISSED = "missed.json"   # fixtures tried against a day file with half times and not matched: never tried again
 DISAGREE = "disagree.json"  # 25 Nov 2026 (#472): graded results API-Football scores another way, named
+MATCH_V = 2              # 17 Dec 2026: disagreements matched with odds.match_af's competition guard
 LOG_NAMES = 5            # disagreements named in the build log
 
 
@@ -81,8 +82,10 @@ def key_of(g):
 
 
 def cached_days(cache_dir, dates):
-    """{fid: (kick-off datetime, home, away, [ht h, ht a], [ft h, ft a])} from
-    the day files already on disk for these dates. No network."""
+    """{fid: (kick-off datetime, home, away, [ht h, ht a], [ft h, ft a],
+    league id, country)} from the day files already on disk for these dates.
+    No network. The league id and country (17 Dec 2026) let odds.match_af
+    refuse another competition's fixture."""
     import sources as S
     out = {}
     for d in dates:
@@ -103,7 +106,8 @@ def cached_days(cache_dir, dates):
             except ValueError:
                 t = None
             out[str(f["fixture"]["id"])] = (t, f["teams"]["home"]["name"], f["teams"]["away"]["name"],
-                                            [ht["home"], ht["away"]], [ft.get("home"), ft.get("away")])
+                                            [ht["home"], ht["away"]], [ft.get("home"), ft.get("away")],
+                                            (f.get("league") or {}).get("id"), (f.get("league") or {}).get("country"))
     return out
 
 
@@ -144,6 +148,10 @@ def build(here=HERE, today=None, cache_dir=None, log=None):
     results = {key_of(g): list(g["result"]) for g in graded}
     old_dis = _load(dpath, {}) or {}
     disagree = {k: v for k, v in old_dis.items() if results.get(k) == list(v.get("graded") or [])}
+    # 17 Dec 2026: a disagreement named before odds.match_af refused another
+    # competition's fixture (no "v") is looked for again under the guard; all
+    # eight on file then were such matches (claude/af-match-league-guard-2026-12-17.md).
+    disagree = {k: v for k, v in disagree.items() if (v.get("v") or 1) >= MATCH_V}
     retry = {k for k in old_dis if k not in disagree and k in results}
     missed = {k: d for k, d in missed.items() if k not in retry}
     want = [g for g in graded if key_of(g) not in have and key_of(g) not in missed and key_of(g) not in disagree]
@@ -160,24 +168,24 @@ def build(here=HERE, today=None, cache_dir=None, log=None):
         log.append("periods: no cached day files with half-time scores yet" if not days else
                    "periods: no new graded fixtures on days with half-time scores")
         return len(want), 0, []
-    index = [(fid, t, h, a) for fid, (t, h, a, _, _) in days.items()]
+    index = [(fid, t, h, a, lid, country) for fid, (t, h, a, _, _, lid, country) in days.items()]
 
     def ko(g):
         try:
             return datetime.fromisoformat(str(g.get("kickoff")).replace("Z", "+00:00")) if g.get("kickoff") else None
         except ValueError:
             return None
-    hit = O.match_af([(i, ko(g), g["date"], g["home"], g["away"]) for i, g in enumerate(want)], index)
+    hit = O.match_af([(i, ko(g), g["date"], g["home"], g["away"], g.get("league")) for i, g in enumerate(want)], index)
     found, bad, touched = 0, 0, set()
     for i, fid in hit.items():
         g = want[i]
-        t, h, a, ht, ft = days[fid]
+        t, h, a, ht, ft = days[fid][:5]
         if list(ft) != list(g["result"]):
             # the full time disagrees with the graded result: not kept as a half
             # time, but named (25 Nov 2026, #472) as a second source's read of the
             # score: a wrong grade, or a wrong match, for a person to tell apart
             bad += 1
-            disagree[key_of(g)] = {"graded": list(g["result"]), "af": list(ft), "fid": int(fid),
+            disagree[key_of(g)] = {"graded": list(g["result"]), "af": list(ft), "fid": int(fid), "v": MATCH_V,
                                    "afHome": h, "afAway": a, "sim": [round(O.name_sim(g["home"], h), 2),
                                                                     round(O.name_sim(g["away"], a), 2)]}
             continue

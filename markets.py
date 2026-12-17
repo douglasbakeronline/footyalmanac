@@ -452,7 +452,8 @@ def build(now=None, here=HERE, fetch=True, log=None):
             for d in days:
                 prices.update(odds_day(d, log=log))
             idx = O.af_fixture_index({d + timedelta(days=o) for d in days for o in (-1, 0, 1)})
-            hit = O.match_af([(i, parse_utc(g.get("kickoff")), g["date"], g["home"], g["away"]) for i, g in enumerate(games)], idx)
+            hit = O.match_af([(i, parse_utc(g.get("kickoff")), g["date"], g["home"], g["away"], g.get("league"))
+                              for i, g in enumerate(games)], idx)
             by_fid = {i: prices.get(fid) for i, fid in hit.items()}
             log.append(f"markets: {len(hit)} of {len(games)} fixtures matched to API-Football, "
                        f"{sum(1 for v in by_fid.values() if v)} with a market price")

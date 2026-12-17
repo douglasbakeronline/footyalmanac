@@ -451,7 +451,10 @@ def af_odds_day(d, log=None, now=None):
 
 def af_fixture_index(dates):
     """API-Football's own fixtures on these UTC dates (the build's cached day
-    pool, normally no calls): [(fid, kick-off, home, away)]."""
+    pool, normally no calls): [(fid, kick-off, home, away, league id,
+    country)]. The league id and country (17 Dec 2026) let match_af refuse a
+    fixture from another competition; a day file written before 20 Oct 2026
+    carries no country (None)."""
     out = []
     for d in sorted(dates):
         try:
@@ -464,33 +467,99 @@ def af_fixture_index(dates):
                 t = datetime.fromisoformat(when.replace("Z", "+00:00")) if when else None
             except ValueError:
                 t = None
-            out.append((str(f["fixture"]["id"]), t, f["teams"]["home"]["name"], f["teams"]["away"]["name"]))
+            lg = f.get("league") or {}
+            out.append((str(f["fixture"]["id"]), t, f["teams"]["home"]["name"], f["teams"]["away"]["name"],
+                        lg.get("id"), lg.get("country")))
     return out
 
 
-def match_af(games, index):
+# 17 Dec 2026 (claude/af-match-league-guard-2026-12-17.md): match_af took any
+# fixture of the day whose names cleared 0.5, whatever its competition, so a
+# game API-Football's day pool did not list took another country's: Mintack v
+# Tonnerre (Cameroon's Elite Two) read Manacor v Porreres (Spain), Kastoria v
+# Vatolakkos (Gamma Ethniki) read Kalamata v Levadiakos, Sportivo Trinidense v
+# Deportivo Recoleta (Paraguay) read Deportivo Lara v Fundacion Lara
+# (Venezuela). All eight graded results periods.py named as "scored another
+# way" were such matches, and build.py and markets.py attach prices through
+# the same matcher. A candidate is now refused when the board's league has a
+# known API-Football id and the fixture's is another, or when the names are
+# not both strong (MATCH_STRONG) and the countries differ.
+MATCH_STRONG = 0.8
+_NO_COUNTRY = {"Europe", "World", "International", "Asia", "Africa", "CONCACAF", "South America", "Oceania"}
+
+
+def af_league_id(code):
+    """API-Football's league id for a board league code, or None when the
+    build has none on file: af.<id>, sources.AF and the hand-set lists, a
+    league's own afId."""
+    if not code:
+        return None
+    if code.startswith("af.") and code[3:].isdigit():
+        return int(code[3:])
+    for table in (S.AF, S.AF_UNTIMED, S.AF_RETIME, S.AF_CONFIRM, S.AF_LAG,
+                  getattr(S, "AF_RESCHEDULE", {})):
+        lid = table.get(code) if isinstance(table, dict) else None
+        if lid:
+            return int(lid)
+    lid = (E.LEAGUES.get(code) or {}).get("afId")
+    return int(lid) if lid else None
+
+
+def _board_country(code):
+    c = (E.LEAGUES.get(code) or {}).get("country") if code else None
+    return None if not c or c in _NO_COUNTRY else E.canon_country(c)
+
+
+def _other_competition(code, lid, country, sh, sa, want=None, mine=None):
+    """True when an index fixture plainly belongs to another competition than
+    the board league `code` (see MATCH_STRONG above). `want` and `mine`, the
+    league's id and country, may be passed in when already looked up."""
+    want = af_league_id(code) if want is None else want
+    if want and lid and int(lid) != want:
+        return True
+    mine = _board_country(code) if mine is None else mine
+    if mine and country and country not in _NO_COUNTRY and E.canon_country(country) != mine:
+        return min(sh, sa) < MATCH_STRONG
+    return False
+
+
+def match_af(games, index, refused=None):
     """{key: fid} for games = [(key, kick-off datetime or None, date str, home,
-    away)]. A fixture matches on both names (name_sim >= 0.5 each) and a
-    kick-off within 90 minutes, or the same date when the board has no time.
-    Ambiguous or reused fixtures are dropped: a wrong price misleads."""
+    away[, board league code])]. A fixture matches on both names (name_sim >=
+    0.5 each) and a kick-off within 90 minutes, or the same date when the board
+    has no time; with a league code, never a fixture of another competition
+    (_other_competition). Index rows are (fid, kick-off, home, away[, league
+    id, country]). Ambiguous or reused fixtures are dropped: a wrong price
+    misleads. `refused`, a list, collects the keys left unmatched that a
+    fixture of another competition would otherwise have taken."""
     by_date = {}
-    for fid, t, h, a in index:
+    for row in index:
+        fid, t, h, a = row[:4]
+        lid, country = (tuple(row[4:6]) + (None, None))[:2]
         if t:
-            by_date.setdefault(t.date().isoformat(), []).append((fid, t, h, a))
+            by_date.setdefault(t.date().isoformat(), []).append((fid, t, h, a, lid, country))
     out, used = {}, set()
-    for key, t, d, h, a in games:
+    for g in games:
+        key, t, d, h, a = g[:5]
+        code = g[5] if len(g) > 5 else None
+        want, mine = (af_league_id(code) or 0, _board_country(code) or "") if code else (0, "")
         d0 = date.fromisoformat(d)
         cands = [c for off in (0, -1, 1) for c in by_date.get((d0 + timedelta(days=off)).isoformat(), [])]
-        scored = []
-        for fid, ft, fh, fa in cands:
+        scored, other = [], False
+        for fid, ft, fh, fa, lid, country in cands:
             if t and abs((t - ft).total_seconds()) > 5400:
                 continue
             if not t and ft.date() != d0:
                 continue
             sh, sa = name_sim(h, fh), name_sim(a, fa)
             if min(sh, sa) >= 0.5:
-                scored.append((sh + sa, fid))
+                if code and _other_competition(code, lid, country, sh, sa, want, mine):
+                    other = True
+                else:
+                    scored.append((sh + sa, fid))
         scored.sort(reverse=True)
+        if not scored and other and refused is not None:
+            refused.append(key)
         if not scored or (len(scored) > 1 and scored[0][0] - scored[1][0] < 0.25):
             continue
         fid = scored[0][1]
