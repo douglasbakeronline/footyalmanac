@@ -1,6 +1,6 @@
 {
 "note": "API-Football's current season per wider league (sources.af_refresh_seasons); written by the build.",
-"checked": 1797224398,
+"checked": 1797486060,
 "seasons": {
 "af.100": {
 "current": 2026,
@@ -833,7 +833,7 @@
 },
 "af.263": {
 "current": 2026,
-"split": false,
+"split": true,
 "years": [
 2016,
 2017,
@@ -1027,7 +1027,7 @@
 },
 "af.291": {
 "current": 2026,
-"split": false,
+"split": true,
 "years": [
 2016,
 2017,
@@ -1533,7 +1533,7 @@
 },
 "af.371": {
 "current": 2026,
-"split": false,
+"split": true,
 "years": [
 2016,
 2017,
@@ -1818,7 +1818,7 @@
 },
 "af.404": {
 "current": 2026,
-"split": false,
+"split": true,
 "years": [
 2016,
 2017,
@@ -3358,7 +3358,7 @@
 ]
 },
 "af.845": {
-"current": 2025,
+"current": 2026,
 "split": true,
 "years": [
 2020,
@@ -3366,7 +3366,8 @@
 2022,
 2023,
 2024,
-2025
+2025,
+2026
 ]
 },
 "af.846": {
