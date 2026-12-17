@@ -298,32 +298,27 @@
   "verdict": "caution"
  },
  "Los Angeles Chargers v San Francisco 49ers|San Francisco 49ers": {
-  "at": "2026-12-17T12:45:31Z",
-  "by": "desk",
+  "at": "2026-12-17T17:25:21Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Cornerback Deommodore Lenoir is out with a knee sprain; Mike Evans, Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable, and Brock Purdy is not on the injury report. Both sides played on Sunday.",
-  "numbers": "The 49ers are 12-1, have won six in a row and clinched the NFC West by beating the Rams 27-12. The Chargers are 2-11 and beat the Raiders with 41 points last week.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Cornerback Deommodore Lenoir is ruled out with a knee injury; Mike Evans, Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable, and Brock Purdy is playing.",
+  "numbers": "San Francisco are 12-1 with six straight wins and the top seed still to secure; the Chargers are 2-11, per the earlier check. Goals for and against were not re-verified.",
+  "reads": 2,
   "reason": "San Francisco are 12-1 on six straight wins with the top seed still to secure, the Chargers are 2-11, and only cornerback Deommodore Lenoir is out.",
   "rule": 2,
   "sources": [
    {
-    "title": "Lenoir Ruled OUT, Four Questionable vs. Chargers",
-    "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+    "title": "49ers vs. Chargers final injury report: Deommodore Lenoir ruled out for Thursday",
+    "url": "https://www.49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday/"
    },
    {
-    "title": "49ers-Chargers Final Injury Report: Everyone is Healthy With One Exception",
-    "url": "https://www.si.com/nfl/49ers/onsi/49ers-chargers-final-injury-report-everyone-healthy-one-exception"
+    "title": "49ers vs Chargers: Time, Channel and Injury Report for Thursday Night Football Week 15",
+    "url": "https://www.el-balad.com/17076536"
    },
    {
-    "title": "49ers vs Chargers prediction, odds, spread, injuries and trends for NFL Week 15",
-    "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
-   },
-   {
-    "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
-    "url": "https://sports.yahoo.com/nfl/articles/mike-evans-questionable-deommodore-lenoir-215507412.html"
+    "title": "Chargers Issue Injury Report for Thursday's Game vs. 49ers",
+    "url": "https://sports.yahoo.com/nfl/articles/chargers-issue-injury-report-thursday-042941158.html"
    }
   ],
   "verdict": "clear"
