@@ -1,0 +1,251 @@
+{
+ "day": "2026-12-17",
+ "sentAt": "2026-12-17T07:10:05Z",
+ "subject": "The Daily List, Thu 17 Dec: 4 picks",
+ "list": [
+  {
+   "sport": "football",
+   "home": "Benfica",
+   "away": "Tondela",
+   "pick": "Benfica",
+   "comp": "Portugal Taça de Portugal",
+   "start": "2026-12-17T20:45:00Z",
+   "timed": true,
+   "conf": 0.9031,
+   "tested": null,
+   "px": null,
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "nfl",
+   "home": "Los Angeles Chargers",
+   "away": "San Francisco 49ers",
+   "pick": "San Francisco 49ers",
+   "comp": "NFL",
+   "start": "2026-12-18T01:15:00Z",
+   "timed": true,
+   "conf": 0.8347,
+   "tested": 0.8065,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "tennis",
+   "home": "Mia Ristic",
+   "away": "Ekaterina Alexandrova",
+   "pick": "Ekaterina Alexandrova",
+   "comp": "WTA · Open BLS de Limoges · Round 2",
+   "start": "2026-12-17T14:30:00Z",
+   "timed": true,
+   "conf": 0.8319,
+   "tested": 0.7826,
+   "px": {
+    "label": "Avg",
+    "price": 1.06,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Kauno Zalgiris",
+   "away": "SC Freiburg",
+   "pick": "SC Freiburg",
+   "comp": "Europe Conference League",
+   "start": "2026-12-17T20:00:00Z",
+   "timed": true,
+   "conf": 0.8186,
+   "tested": null,
+   "px": null,
+   "star": false,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.02,
+  "hill": null,
+  "stake": 1,
+  "p": 0.4118,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Công An Nhân Dân",
+    "event": "Công An Nhân Dân v Hai Phong",
+    "sport": "football",
+    "comp": "V.League 1",
+    "when": "2026-12-17T12:15:00Z",
+    "p": 0.685,
+    "odds": 1.25,
+    "hill": 1.25,
+    "est": false
+   },
+   {
+    "pick": "GOR Mahia",
+    "event": "GOR Mahia v Ulinzi Stars",
+    "sport": "football",
+    "comp": "FKF Premier League",
+    "when": "2026-12-17T16:00:00Z",
+    "p": 0.7203,
+    "odds": 1.39,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "San Francisco 49ers",
+    "event": "Los Angeles Chargers v San Francisco 49ers",
+    "sport": "nfl",
+    "comp": "NFL",
+    "when": "2026-12-18T01:15Z",
+    "p": 0.8347,
+    "odds": 1.16,
+    "hill": 1.12,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: no picks clear the rule so far, and a group needs 3. A blank day is the rule working.",
+ "edge": [],
+ "scale": {
+  "picks": [
+   {
+    "key": "f|pt.cup|2026-12-17|Benfica|Tondela",
+    "sport": "football",
+    "pick": "Benfica",
+    "home": "Benfica",
+    "away": "Tondela",
+    "start": "2026-12-17T20:45:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.9031,
+    "chance": 0.7229,
+    "price": null,
+    "est": 1.2
+   },
+   {
+    "key": "t|187613|2026-12-17|Mia Ristic|Ekaterina Alexandrova",
+    "sport": "tennis",
+    "pick": "Ekaterina Alexandrova",
+    "home": "Mia Ristic",
+    "away": "Ekaterina Alexandrova",
+    "start": "2026-12-17T14:30:00Z",
+    "bet": "In straight sets",
+    "conf": 0.8319,
+    "chance": 0.6447,
+    "price": null,
+    "est": 1.44
+   },
+   {
+    "key": "f|eu.ec|2026-12-17|Kauno Zalgiris|SC Freiburg",
+    "sport": "football",
+    "pick": "SC Freiburg",
+    "home": "Kauno Zalgiris",
+    "away": "SC Freiburg",
+    "start": "2026-12-17T20:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8186,
+    "chance": 0.5954,
+    "price": 1.73,
+    "est": null
+   },
+   {
+    "key": "s|401910117|Boston Celtics|Washington Wizards",
+    "sport": "nba",
+    "pick": "Boston Celtics",
+    "home": "Boston Celtics",
+    "away": "Washington Wizards",
+    "start": "2026-12-17T00:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8802,
+    "chance": 0.45,
+    "price": null,
+    "est": 2.06
+   },
+   {
+    "key": "s|401910127|Oklahoma City Thunder|Sacramento Kings",
+    "sport": "nba",
+    "pick": "Oklahoma City Thunder",
+    "home": "Oklahoma City Thunder",
+    "away": "Sacramento Kings",
+    "start": "2026-12-17T01:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8356,
+    "chance": 0.45,
+    "price": null,
+    "est": 2.06
+   },
+   {
+    "key": "s|401910128|Houston Rockets|Milwaukee Bucks",
+    "sport": "nba",
+    "pick": "Houston Rockets",
+    "home": "Houston Rockets",
+    "away": "Milwaukee Bucks",
+    "start": "2026-12-17T01:30:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8614,
+    "chance": 0.45,
+    "price": null,
+    "est": 2.06
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|pt.cup|2026-12-17|Benfica|Tondela",
+     "f|es.cup|2026-12-17|Real Ávila|Real Madrid"
+    ],
+    "chance": 0.5178,
+    "price": null,
+    "est": 1.45
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|pt.cup|2026-12-17|Benfica|Tondela",
+     "f|es.cup|2026-12-17|Real Ávila|Real Madrid",
+     "t|187613|2026-12-17|Mia Ristic|Ekaterina Alexandrova"
+    ],
+    "chance": 0.3338,
+    "price": null,
+    "est": 2.09
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|pt.cup|2026-12-17|Benfica|Tondela",
+     "f|es.cup|2026-12-17|Real Ávila|Real Madrid",
+     "t|187613|2026-12-17|Mia Ristic|Ekaterina Alexandrova",
+     "f|sa.1|2026-12-17|Al Hilal|Abha"
+    ],
+    "chance": 0.2076,
+    "price": null,
+    "est": 2.93
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|pt.cup|2026-12-17|Benfica|Tondela",
+     "f|es.cup|2026-12-17|Real Ávila|Real Madrid",
+     "t|187613|2026-12-17|Mia Ristic|Ekaterina Alexandrova",
+     "f|sa.1|2026-12-17|Al Hilal|Abha",
+     "f|af.340|2026-12-17|Công An Nhân Dân|Hai Phong"
+    ],
+    "chance": 0.1035,
+    "price": null,
+    "est": 5.09
+   }
+  ]
+ }
+}
