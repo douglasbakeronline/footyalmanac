@@ -1,6 +1,6 @@
 {
 "note": "Domestic cups found on API-Football by sources.af_refresh_cups; written by the build.",
-"checked": 1797282344,
+"checked": 1797546702,
 "cups": [
 {
 "code": "afc.707",
@@ -14,7 +14,7 @@
 "id": 514,
 "name": "Coupe Nationale",
 "country": "Algeria",
-"season": 2025
+"season": 2026
 },
 {
 "code": "afc.832",
@@ -63,7 +63,7 @@
 "id": 517,
 "name": "Trofeo de Campeones de la Superliga",
 "country": "Argentina",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.709",
@@ -175,7 +175,7 @@
 "id": 73,
 "name": "Copa Do Brasil",
 "country": "Brazil",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.1097",
@@ -539,7 +539,7 @@
 "id": 1209,
 "name": "Guangdong - Hong Kong Cup",
 "country": "Hong Kong",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.1051",
@@ -588,7 +588,7 @@
 "id": 168,
 "name": "League Cup",
 "country": "Iceland",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.814",
