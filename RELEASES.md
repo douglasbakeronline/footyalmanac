@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-17-star-85-read: the review makes the ⭐ 85% read it was due (tag pending)
+
+**What changed for a reader:** nothing on the page. The nightly Card review's "Likely winner star" section ends with the read the 23 Nov note pre-registered for 14 days live (due 7 Dec, never made): whether the football-and-tennis-at-85% variant is ahead of the star on both spans, and whether the stars it would drop land under their own quotes.
+
+**Evidence:** at 17 Dec (24 days live) the variant is ahead on both spans (live 94% v 93%, replayed 93% v 90%), so it goes to Douglas; but the stars it would drop land as quoted (live 44 of 55 v 44.1, z -0.02; replayed 126 of 157 v 125.1, z +0.17), so it only keeps the stronger picks. The session's read: keep the star. List picks with no star land under quote (live 56 of 75 v 65.5, z -3.34): the star's checks pick out the weak ones. `claude/star-85-read-2026-12-17.md`.
+
+**Files:** `tools/star_record.py` (`tally` `quoted` / `z`, `verdict`, `READ_DAYS`), `tools/card_review_post.py` (`star_section`), `tests/test_star_record.py`, `claude/star-85-read-2026-12-17.md`, `CLAUDE.md`.
+
+**Not changed:** the star on the page (`likelyWinner`), every Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-17-af-match-league: API-Football matches kept to the game's own competition (tag pending)
 
 **What changed for a reader:** a football row whose own fixture API-Football does not list no longer takes the price (or the half-time score) of another league's game whose names look alike. Such a row now shows no API-Football price rather than a wrong one, so its price chip, Bookies mark and Upset watch reading follow.

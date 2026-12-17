@@ -24,9 +24,10 @@ The rule here follows the page's, from the archived rows:
 The context check is not applied (paused to 1 Dec, and not archived on rows).
 Standard library only.
 """
-import glob, json, os, re, sys
+import datetime, glob, json, math, os, re, sys
 
 LIVE_FROM = "2026-11-23"     # the star went live this day
+READ_DAYS = 14               # the pre-registered read: the two side by side at 14 days live
 REPLAY_FROM = "2026-09-28"
 FB_MAX = 1.40
 GAP = 0.10
@@ -120,9 +121,15 @@ def strict(r):
 
 
 def tally(rows):
+    """Landed and the sum of the quoted chances (`quoted`), with z against
+    the quotes, so a cut can be read as landing under its own numbers or
+    merely as weaker picks (17 Dec 2026)."""
     n = len(rows)
     w = sum(1 for r in rows if r["won"])
-    return {"n": n, "won": w, "rate": round(w / n, 4) if n else None}
+    q = sum(r["conf"] for r in rows)
+    v = sum(r["conf"] * (1 - r["conf"]) for r in rows)
+    return {"n": n, "won": w, "rate": round(w / n, 4) if n else None,
+            "quoted": round(q, 2), "z": round((w - q) / math.sqrt(v), 2) if v > 0 else None}
 
 
 def report(root=".", since=REPLAY_FROM, live_from=LIVE_FROM):
@@ -142,6 +149,39 @@ def report(root=".", since=REPLAY_FROM, live_from=LIVE_FROM):
 
 def _fmt(t):
     return f"{t['won']} of {t['n']} ({t['rate'] * 100:.0f}%)" if t.get("n") else "none"
+
+
+def verdict(rep, today=None, live_from=LIVE_FROM, read_days=READ_DAYS):
+    """The read pre-registered on 23 Nov (claude/likely-winner-star-2026-11-23.md):
+    at 14 days live, the variant goes to Douglas only if it lands at a higher
+    rate than the star on both spans. Beside it, whether the stars it would
+    drop land under their own quotes: if they land as quoted, the variant only
+    keeps the stronger picks (the confidence already says so), it does not
+    take off a mark that misleads. One line; advisory, nothing acts on it."""
+    today = today or datetime.date.today().isoformat()
+    try:
+        days = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(live_from)).days
+    except ValueError:
+        days = 0
+    if days < read_days:
+        return f"Read beside each other at {read_days} days live ({days} so far); the variant is put to Douglas only if it is ahead on both spans."
+    ahead, drop = [], []
+    for span in ("live", "replay"):
+        p = rep.get(span) or {}
+        s, k, d = p.get("star") or {}, p.get("strict85") or {}, p.get("starNot85") or {}
+        if s.get("rate") is not None and k.get("rate") is not None:
+            ahead.append(k["rate"] > s["rate"])
+        if d.get("n"):
+            drop.append(f"{span} {d['won']} of {d['n']} v {d['quoted']:.1f} quoted (z {d['z']:+.2f})" if d.get("z") is not None else f"{span} {d['n']}")
+    both = len(ahead) == 2 and all(ahead)
+    under = any((((rep.get(sp) or {}).get("starNot85") or {}).get("z") or 0) <= -2 for sp in ("live", "replay"))
+    head = (f"**{days} days live: the variant is ahead of the star on both spans, so it goes to Douglas.**" if both
+            else f"{days} days live: the variant is not ahead of the star on both spans; the star stays and nothing goes to Douglas.")
+    if not drop:
+        return head
+    tail = ("they land under their own quotes, so the star misleads on them" if under
+            else "they land as quoted, so the variant keeps the stronger picks rather than taking off a mark that misleads")
+    return f"{head} The stars it would drop: {'; '.join(drop)}: {tail}."
 
 
 def lines(rep):
