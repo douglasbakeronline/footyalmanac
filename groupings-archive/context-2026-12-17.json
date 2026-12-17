@@ -178,34 +178,34 @@
   "verdict": "clear"
  },
  "Howard Bison v North Carolina A&T Aggies|Howard Bison": {
-  "at": "2026-12-17T14:38:58Z",
-  "call": null,
+  "at": "2026-12-17T17:14:34Z",
+  "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "The latest check returned no player statuses for either side, so injury and lineup news is unconfirmed.",
-  "numbers": "Howard is 6-6, averaging 71.8 points scored and 72.2 allowed, and 3-2 at home; North Carolina A&T is 7-4, averaging 77.5 scored and 68.1 allowed, and 2-3 on the road. Neither side's last six results or league position were found, though Howard's last two were home losses to Loyola Chicago and Towson.",
-  "reads": 1,
-  "reason": "No confirmed team news or recent six-game form found for Howard, so this pick cannot be verified for an accumulator.",
+  "news": "Nothing significant: the preview pages list no player statuses for either side.",
+  "numbers": "Howard is 6-6 overall and 3-2 at home, scoring 71.8 and conceding 72.2 per game, with a 5-5 last ten. North Carolina A&T is 7-4 overall and 2-3 away, scoring 77.5 and conceding 68.1 per game. Neither side's last six results or league table position was confirmed.",
+  "reads": 2,
+  "reason": "Howard is favoured at home, but its two-game losing streak and 5-5 last ten are the only concerns; no injuries reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "North Carolina A&T vs Howard Basketball Prediction",
-    "url": "https://bangthebook.com/north-carolina-a-t-aggies-vs-howard-bison-prediction-2026-12-17/"
+    "title": "N.C. A&T plays Howard for non-conference matchup - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/n-c-t-plays-howard-092327434.html"
    },
    {
-    "title": "Howard vs. N.C. A&T: Start Time, Streaming Live, TV Channel, How to Watch",
+    "title": "Howard vs. N.C. A&T: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
     "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/howard-vs-n-c-at-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "North Carolina A&T Aggies vs Howard Basketball Prediction",
+    "url": "https://bangthebook.com/north-carolina-a-t-aggies-vs-howard-bison-prediction-2026-12-17/"
    },
    {
     "title": "Howard vs. N.C. A&T Basketball Dunkel Predictions - Dec. 17",
     "url": "https://www.dunkelindex.com/news/howard-n-c-a-t-ncaa-basketball-dunkel-predictions-12-17-2026"
-   },
-   {
-    "title": "North Carolina A&T vs. Howard prediction favors Bison on Dec. 17, 2026",
-    "url": "https://www.dimers.com/cbb/news/north-carolina-at-vs-howard-prediction-12-17-2026-ac"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  },
  "Iowa Hawkeyes v Bethune-Cookman Wildcats|Iowa Hawkeyes": {
   "at": "2026-12-17T12:54:51Z",
