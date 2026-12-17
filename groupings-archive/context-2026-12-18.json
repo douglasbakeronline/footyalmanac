@@ -1,0 +1,36 @@
+{
+ "FC Bayern M\u00fcnchen v SV Werder Bremen|FC Bayern M\u00fcnchen": {
+  "at": "2026-12-17T14:38:58Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "form",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Bayern are without Kane, Neuer, Musiala and Saibari, with Laimer also out, and Kimmich is suspended. Olise, Karl and D\u00edaz are doubts, while Bremen lack suspended captain Friedl and the injured Deman.",
+  "numbers": "Bayern are 4th with 26 points from 13 games and a goal record of 32 for, 13 against. They lost their last two games, at Hoffenheim and at Slavia Prague in the Champions League. Bremen are 7th with 19 points and a record of 25 for, 23 against. They are winless in three, have taken 4 points from their last 15, and lost 3-0 at Leverkusen last time out.",
+  "reads": 1,
+  "reason": "Bayern have lost two straight, won two of their last seven, and lack Kane, Neuer, Musiala and the suspended Kimmich. Fourth is only three places above seventh-placed Bremen.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bayern Munich vs Werder Bremen Bundesliga preview: Wounded Die Roten look to snap slump against Die Werderaner (Goal)",
+    "url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4"
+   },
+   {
+    "title": "Bayern Munich v Werder Bremen LIVE 18/12/2026 (Flashscore)",
+    "url": "https://www.flashscore.com/match/football/bayern-munich-nVp0wiqd/werder-bremen-Ig1f1fy3/"
+   },
+   {
+    "title": "Bayern Munich vs Werder Bremen Preview, prediction, injury news & lineups (Khel Now)",
+    "url": "https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612"
+   },
+   {
+    "title": "Bayern Munich Host Werder Bremen on Friday Amid Two Defeats (Archyde)",
+    "url": "https://www.archyde.com/bayern-munich-host-werder-bremen-on-friday-amid-two-defeats/"
+   }
+  ],
+  "verdict": "against"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-17T13:00:04Z",
+ "graded": "2026-12-17T14:41:04Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -2.15,
   "lost": 118,
   "pending": 1,
-  "legs": 579,
-  "legsWon": 415,
+  "legs": 580,
+  "legsWon": 416,
   "returned": 123.5,
   "staked": 167,
   "returnedBest": 127.19,
@@ -21,8 +21,8 @@
   "clv": {
    "n": 269,
    "shortened": 98,
-   "drifted": 108,
-   "mean": -0.0024
+   "drifted": 109,
+   "mean": -0.0025
   }
  },
  "cardLegsBySport": {
@@ -1407,8 +1407,8 @@
   "z": -1.62,
   "lost": 22,
   "pending": 1,
-  "legs": 107,
-  "legsWon": 79,
+  "legs": 108,
+  "legsWon": 80,
   "returned": 19.67,
   "staked": 30,
   "returnedBest": 20.3,
@@ -1421,8 +1421,8 @@
   "clv": {
    "n": 73,
    "shortened": 27,
-   "drifted": 31,
-   "mean": -0.0034
+   "drifted": 32,
+   "mean": -0.0038
   }
  },
  "cardListLong": {
@@ -1779,9 +1779,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Công An Nhân Dân",
@@ -1797,8 +1797,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.685,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-1",
        "opp": 8.73,
        "rule12Fault": null,
        "r12": false
@@ -1811,7 +1811,7 @@
        "when": "2026-12-17T16:00:00Z",
        "odds": 1.39,
        "best": 1.4,
-       "lastOdds": 1.39,
+       "lastOdds": 1.44,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,

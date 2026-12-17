@@ -1,4 +1,37 @@
 {
+ "Al Riyadh v Al Ittihad|Al Ittihad": {
+  "at": "2026-12-17T14:38:58Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Al Ittihad are missing R\u00edos, Al-Mousa and Kadesh, while Roger Fernandes and Hamed Al-Ghamdi are out with cruciate ligament injuries until February.",
+  "numbers": "Al Ittihad are 5th with 29 points from 14 games (8W 5D 1L, 25 scored, 14 conceded); their last six in all competitions are L, W, W, D, L, D, with the 1-1 Ahli draw most recent. Al Riyadh are 15th with 13 points from 14 (3W 4D 7L); they have won once in their last five league games, conceded 14 in that run, and drew 0-0 with Abha last time.",
+  "reads": 1,
+  "reason": "Al Ittihad are without Richard R\u00edos, Saad Al-Mousa and Hassan Kadesh, plus two cruciate-injury absentees, and have won only two of their last six games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "\u0627\u0644\u063a\u064a\u0627\u0628\u0627\u062a \u062a\u064f\u0631\u0628\u0643 \u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0642\u0628\u0644 \u0645\u0648\u0627\u062c\u0647\u0629 \u0627\u0644\u0631\u064a\u0627\u0636",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A8%D9%83-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-779070"
+   },
+   {
+    "title": "Absences disrupt Al Ittihad's plans ahead of Al Riyadh clash",
+    "url": "https://www.ysscores.com/en/news/14123968/absences-disrupt-al-ittihads-plans-ahead-of-al-riyadh-clash"
+   },
+   {
+    "title": "Al Riyadh vs Al Ittihad: Where to Watch, TV Channel, Live Stream and Kick-Off Time",
+    "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-riyadh-v-al-ittihad/bltabe097826ec5f6c7"
+   },
+   {
+    "title": "Al Ittihad fixtures, results & Saudi League table",
+    "url": "https://football-live-score.com/en/team/6328"
+   }
+  ],
+  "verdict": "against"
+ },
  "Benfica v Tondela|Benfica": {
   "at": "2026-12-17T12:55:45Z",
   "by": "desk",
@@ -143,6 +176,36 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Howard Bison v North Carolina A&T Aggies|Howard Bison": {
+  "at": "2026-12-17T14:38:58Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "The latest check returned no player statuses for either side, so injury and lineup news is unconfirmed.",
+  "numbers": "Howard is 6-6, averaging 71.8 points scored and 72.2 allowed, and 3-2 at home; North Carolina A&T is 7-4, averaging 77.5 scored and 68.1 allowed, and 2-3 on the road. Neither side's last six results or league position were found, though Howard's last two were home losses to Loyola Chicago and Towson.",
+  "reads": 1,
+  "reason": "No confirmed team news or recent six-game form found for Howard, so this pick cannot be verified for an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "North Carolina A&T vs Howard Basketball Prediction",
+    "url": "https://bangthebook.com/north-carolina-a-t-aggies-vs-howard-bison-prediction-2026-12-17/"
+   },
+   {
+    "title": "Howard vs. N.C. A&T: Start Time, Streaming Live, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/howard-vs-n-c-at-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Howard vs. N.C. A&T Basketball Dunkel Predictions - Dec. 17",
+    "url": "https://www.dunkelindex.com/news/howard-n-c-a-t-ncaa-basketball-dunkel-predictions-12-17-2026"
+   },
+   {
+    "title": "North Carolina A&T vs. Howard prediction favors Bison on Dec. 17, 2026",
+    "url": "https://www.dimers.com/cbb/news/north-carolina-at-vs-howard-prediction-12-17-2026-ac"
+   }
+  ],
+  "verdict": "unread"
  },
  "Iowa Hawkeyes v Bethune-Cookman Wildcats|Iowa Hawkeyes": {
   "at": "2026-12-17T12:54:51Z",
