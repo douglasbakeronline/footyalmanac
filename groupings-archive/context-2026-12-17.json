@@ -147,35 +147,36 @@
   "verdict": "caution"
  },
  "Houston Christian Huskies v Nicholls Colonels|Houston Christian Huskies": {
-  "at": "2026-12-17T12:54:51Z",
-  "by": "desk",
-  "call": "banker",
-  "flags": [],
-  "model": "desk",
-  "news": "nothing significant; no injuries are reported for either side, and Houston Christian return from a ten-day break",
-  "numbers": "Houston Christian are 7-3, scoring 83.7 and allowing 70.9 a game, with three wins in their last six but two straight away defeats. Nicholls are 2-9, scoring 68.4 and allowing 76.2; both are 0-2 in the Southland.",
-  "reads": 1,
-  "reason": "Houston Christian are 7-3 and 3-1 at home; Nicholls are 2-9, have lost seven straight and are winless away, with no injuries reported.",
+  "at": "2026-12-17T20:34:51Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Houston Christian are 7-3 and 10th with 17 points, averaging 83.7 points and outscoring opponents by 12.8 per game; they have lost their last two. Nicholls are 2-9 and 11th with 13 points, averaging 68.4 points, allowing 76.2, and have lost seven straight and every road game.",
+  "reads": 2,
+  "reason": "Houston Christian sit only one place above Nicholls in the table, so the standing flag applies; no absences or line-up news were found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Nicholls State Colonels vs Houston Christian Huskies game overview",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
+    "title": "Houston Christian Huskies vs Nicholls State Colonels Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-18-12-2026-houston-christian-huskies-nicholls-state-colonels-prediction"
    },
    {
-    "title": "How to Watch Houston Christian Huskies vs. Nicholls State Colonels",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/17/how-to-watch-houston-christian-huskies-vs-nicholls-state-colonels-live-stream-or-on-tv/"
-   },
-   {
-    "title": "Nicholls vs Houston Christian Prediction and Odds",
-    "url": "https://www.predictem.com/college-basketball/nicholls-at-houston-christian-picks-prediction/"
+    "title": "Nicholls vs. Houston Christian: Time, TV and Preview",
+    "url": "https://ballexclusives.com/houston-christian-hosts-nicholls-on-thursday/"
    },
    {
     "title": "Nicholls vs Houston Christian Basketball Prediction",
     "url": "https://bangthebook.com/nicholls-colonels-vs-houston-christian-huskies-prediction-2026-12-17/"
+   },
+   {
+    "title": "Nicholls State Colonels vs Houston Christian Huskies Prediction, 12/17/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/nicholls-state-colonels-vs-houston-christian-huskies-prediction-12-17-2026-college-basketball-picks-best-bets-odds.html"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Howard Bison v North Carolina A&T Aggies|Howard Bison": {
   "at": "2026-12-17T17:14:34Z",

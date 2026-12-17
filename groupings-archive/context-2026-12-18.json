@@ -32,5 +32,37 @@
    }
   ],
   "verdict": "against"
+ },
+ "Washington Wizards v New York Knicks|New York Knicks": {
+  "at": "2026-12-17T20:34:51Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Knicks: Mohamed Diawara, Miles McBride and Jordan Clarkson are listed out, but the Brunson-Anunoby-Towns-Hart-Bridges starting five is expected; Wizards: Tristan Vukcevic, Justin Champagnie and Jamir Watkins are out.",
+  "numbers": "Knicks 15-12, sixth in the East, 8-6 away, 4-6 in their last 10, roughly 3-3 in their last six, and won their last two. Wizards 9-18, 13th in the East, 4-6 in their last 10, lost their last three, and are about 105.9 points per game over their last 10.",
+  "reads": 1,
+  "reason": "Knicks play on one day of rest after winning 114-113 at New Orleans, minus guards McBride and Clarkson, and the 9-18 Wizards beat them on Dec 6.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Knicks at Wizards Fri, Dec 18: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-18-nyk-at-was"
+   },
+   {
+    "title": "Knicks vs Wizards Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/new-york-knicks-vs-washington-wizards-prediction-2026-12-18"
+   },
+   {
+    "title": "Knicks 114-113 Pelicans (Dec 16, 2026) Game Recap - ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910126"
+   },
+   {
+    "title": "Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans",
+    "url": "https://www.kmjnow.com/2026/12/16/jalen-brunson-hits-go-ahead-jumper-to-lift-knicks-past-pelicans/"
+   }
+  ],
+  "verdict": "caution"
  }
 }

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-17T17:25:58Z",
+ "graded": "2026-12-17T20:37:05Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -21,7 +21,7 @@
   "clv": {
    "n": 269,
    "shortened": 98,
-   "drifted": 109,
+   "drifted": 110,
    "mean": -0.0025
   }
  },
@@ -777,15 +777,15 @@
    "rugby|munster|scarlets|2026-12-18": -1,
    "ncaab|nebraska cornhuskers|mount st. mary's mountaineers|2026-12-18": 0,
    "ncaab|texas a&m aggies|holy cross crusaders|2026-12-18": 0,
-   "ncaab|liberty flames|coppin state eagles|2026-12-18": 1.02,
+   "ncaab|liberty flames|coppin state eagles|2026-12-18": 1.01,
    "ncaab|duke blue devils|grambling tigers|2026-12-18": 0,
    "ncaab|houston christian huskies|nicholls colonels|2026-12-18": 0,
    "ncaab|central arkansas bears|champion christian tigers|2026-12-18": -1,
    "ncaab|iowa hawkeyes|bethune-cookman wildcats|2026-12-18": 1.01,
-   "ncaab|oklahoma sooners|jackson state tigers|2026-12-18": 1.0,
+   "ncaab|oklahoma sooners|jackson state tigers|2026-12-18": 1.01,
    "ncaab|oregon state beavers|cleveland state vikings|2026-12-18": 0,
-   "ncaab|vanderbilt commodores|southern indiana screaming eagles|2026-12-18": -1,
-   "ncaab|indiana hoosiers|missouri tigers|2026-12-18": -1,
+   "ncaab|vanderbilt commodores|southern indiana screaming eagles|2026-12-18": 0,
+   "ncaab|indiana hoosiers|missouri tigers|2026-12-18": 0,
    "ncaab|stony brook seawolves|new haven chargers|2026-12-18": -1,
    "football|fc barcelona|real sociedad de fútbol|2026-12-19": 1.12,
    "nba|boston celtics|utah jazz|2026-12-19": -1,
@@ -795,14 +795,14 @@
    "rugby|la rochelle|castres olympique|2026-12-19": -1,
    "rugby|northampton saints|exeter chiefs|2026-12-19": -1,
    "ncaab|norfolk state spartans|virginia lynchburg dragons|2026-12-19": -1,
-   "ncaab|pittsburgh panthers|georgia state panthers|2026-12-19": -1,
+   "ncaab|pittsburgh panthers|georgia state panthers|2026-12-19": 0,
    "ncaab|wichita state shockers|south carolina state bulldogs|2026-12-19": -1,
    "ncaab|tulane green wave|mississippi valley state delta devils|2026-12-19": -1,
-   "ncaab|kansas state wildcats|little rock trojans|2026-12-19": -1,
-   "ncaab|uc santa barbara gauchos|weber state wildcats|2026-12-19": -1,
+   "ncaab|kansas state wildcats|little rock trojans|2026-12-19": 0,
+   "ncaab|uc santa barbara gauchos|weber state wildcats|2026-12-19": 0,
    "ncaab|idaho vandals|northwest indian redhawks|2026-12-19": -1,
-   "ncaab|missouri state bears|iowa state cyclones|2026-12-19": -1,
-   "ncaab|saint mary's gaels|iona gaels|2026-12-19": -1,
+   "ncaab|missouri state bears|iowa state cyclones|2026-12-19": 0,
+   "ncaab|saint mary's gaels|iona gaels|2026-12-19": 0,
    "ncaab|pacific tigers|southern jaguars|2026-12-19": -1,
    "ncaab|st. bonaventure bonnies|mercyhurst lakers|2026-12-19": -1,
    "ncaab|pennsylvania quakers|monmouth hawks|2026-12-19": -1,
@@ -1421,8 +1421,8 @@
   "clv": {
    "n": 73,
    "shortened": 27,
-   "drifted": 32,
-   "mean": -0.0038
+   "drifted": 33,
+   "mean": -0.0039
   }
  },
  "cardListLong": {
@@ -1781,7 +1781,7 @@
      "paidLock": null,
      "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Công An Nhân Dân",
@@ -1817,8 +1817,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7203,
-       "status": "pending",
-       "result": null,
+       "status": "void",
+       "result": "postponed",
        "opp": 7.42,
        "rule12Fault": null,
        "r12": false
@@ -1831,7 +1831,7 @@
        "when": "2026-12-18T01:15Z",
        "odds": 1.16,
        "best": 1.16,
-       "lastOdds": 1.16,
+       "lastOdds": 1.17,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
