@@ -35,7 +35,7 @@
   "start": "2026-12-17T20:45:00Z"
  },
  "football|gor mahia|ulinzi stars": {
-  "at": "2026-12-17T06:50:49Z",
+  "at": "2026-12-17T12:45:31Z",
   "away": "Ulinzi Stars",
   "by": "desk",
   "call": "doubt",
@@ -43,27 +43,23 @@
    "manager"
   ],
   "home": "GOR Mahia",
-  "news": "Ochola takes his first game back in charge of Ulinzi; Gor's wide forward Patrick Essombe is out for at least six weeks with an ankle fracture, and Gor's Wednesday game at Shabana was postponed.",
-  "numbers": "Gor Mahia are second with 28 points from 11, goals 19-7, a point behind KCB, and have won their last five, 1-0 at Mara Sugar on 12 December. Ulinzi Stars are 16th with 10 points from 12, goals 10-16, one win all season and none in six away.",
+  "news": "Ochola's first game back in charge of Ulinzi after the 3-0 loss to KCB; Gor are without Patrick Essombe, Ebenezer Adu-Kwaw and Samuel Kapen, all longer-term injuries, and beat Mara Sugar 1-0 on Saturday.",
+  "numbers": "Gor Mahia are second with 28 points from 11 games, 19 scored and seven conceded, on five straight league wins. Ulinzi have 10 points from 12 games, one win all season and none in seven.",
   "pick": "GOR Mahia",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ulinzi replaced Mulinge Ndeto with Stephen Ochola on Monday after a 3-0 loss to KCB; Gor Mahia are second with five straight league wins.",
   "sources": [
    {
-    "title": "Ulinzi Stars appoint Stephen Ochola as new head coach",
-    "url": "https://citizen.digital/article/ulinzi-stars-appoint-stephen-ochola-asew-head-coach-n395637"
+    "title": "Ochola faces baptism of fire as Ulinzi visit title-chasing Gor",
+    "url": "https://www.the-star.co.ke/sports/football/2026-12-17-ochola-faces-baptism-of-fire-as-ulinzi-visit-title-chasing-gor"
    },
    {
-    "title": "Stephen Ochola Ulinzi Stars: third spell, career and coaching staff",
-    "url": "https://blog.ke.sportpesa.com/2026/12/15/stephen-ochola-ulinzi-stars/"
+    "title": "FKFPL: Top spot on offer as Gor Mahia face threatened Ulinzi Stars",
+    "url": "https://www.mozzartsport.co.ke/football/news/fkfpl-top-spot-on-offer-as-gor-mahia-face-threatened-ulinzi-stars/71405"
    },
    {
-    "title": "Patrick Essombe injury: Gor Mahia update",
-    "url": "https://blog.ke.sportpesa.com/2026/12/16/patrick-essombe-injury/"
-   },
-   {
-    "title": "Gor Mahia vs Ulinzi Stars, 17 December 2026",
-    "url": "https://footballpredictions.ai/football-predictions/gor-mahia-vs-ulinzi-stars-predictions-tips-17-dec-2026/"
+    "title": "Gor Mahia eye top spot as Ulinzi Stars begin new era under Ochola",
+    "url": "https://blog.ke.sportpesa.com/2026/12/17/gor-mahia-eye-top-spot-as-ulinzi-stars-begin-new-era-under-ochola/"
    }
   ],
   "sport": "football",
@@ -907,36 +903,28 @@
   "start": "2026-12-17T00:00:00Z"
  },
  "tennis|mia ristic|ekaterina alexandrova": {
-  "at": "2026-12-17T06:50:49Z",
+  "at": "2026-12-17T12:45:31Z",
   "away": "Ekaterina Alexandrova",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Mia Ristic",
-  "news": "nothing significant; no injury or retirement is reported for Alexandrova, whose first-round win took 85 minutes",
-  "numbers": "Alexandrova, ranked 32, has won four of her last six matches; before Limoges she last played in Tokyo on 28 October, losing to Rakhimova in three sets. Ristić, ranked 180, beat Iatcenko 6-2 7-5 in round one; they have not met before.",
+  "news": "nothing significant; no injury, withdrawal or doubles commitment is reported for Alexandrova and the match stays on today's schedule",
+  "numbers": "Alexandrova is ranked 32 and won her Limoges opener 6-3 6-3 on 15 December; Ristic is ranked 180 and beat Iatcenko 6-2 7-5. They have never met.",
   "pick": "Ekaterina Alexandrova",
-  "reads": 1,
+  "reads": 2,
   "reason": "Alexandrova is top seed, ranked 32, a three-time Limoges champion, and beat Falkowska 6-3 6-3 on Tuesday; Ristić is ranked 180.",
   "sources": [
    {
-    "title": "2026 WTA Limoges 125 draw and results",
-    "url": "https://www.tennisabstract.com/current/2026WTALimoges125.html"
+    "title": "Ekaterina Alexandrova vs Mia Ristic head to head",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Mia_Ristic/"
    },
    {
-    "title": "Open BLS de Limoges 2026 main draw",
-    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
-   },
-   {
-    "title": "Ekaterina Alexandrova vs Weronika Falkowska head to head",
-    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Weronika_Falkowska/"
-   },
-   {
-    "title": "Tableau WTA 125 Limoges 2026",
-    "url": "https://universtennis.com/2026/12/14/wta-125-limoges-2026-tableau-complet"
+    "title": "Ekaterina Alexandrova live score and schedule",
+    "url": "https://www.sofascore.com/tennis/player/alexandrova-ekaterina/67759"
    }
   ],
   "sport": "tennis",
-  "start": "2026-12-17T14:30:00Z"
+  "start": "2026-12-17T15:30:00Z"
  }
 }
