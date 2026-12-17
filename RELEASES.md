@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-17-pinnwire-sport: Pinnacle's miss reads kept to the leg's own sport (tag pending)
+
+**What changed for a reader:** nothing on the page. The build log's "pinnwire noGame:" and "pinnwire misses:" lines name only events of the unpriced leg's own sport beside it. The 17 Dec 11:39 UTC build had named twelve football Premiership games as the rugby Premiership's competition and Aberdeen v Celtic beside Boston Celtics, so no session could tell a spelling from a competition Pinnacle does not carry.
+
+**Evidence:** run 50044261525's log; the feed numbers its sports (`sport_id`), and the board's own games on the feed (football's included) tell which id is which (`_pw_sport_ids`). `claude/pinnwire-sport-scope-2026-12-17.md`.
+
+**Files:** `groupings.py` (`_pw_sid`, `_pw_sport_ids`, `_pw_of_sport`; `_pw_miss`, `_pw_same_time`, `pinnwire_why_line`, `price_pinnwire` pass the ids), `tests/test_pinnwire_sport_scope.py`, `claude/pinnwire-sport-scope-2026-12-17.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** how Pinnacle matches and prices a leg (`pw_same`, the kick-off test); every Card constant (`CARD_RULE` 14).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-17-review-speed: the Card review and the test suite run faster (tag pending)
 
 **What changed for a reader:** nothing on the page or in the review's numbers. The test suite runs in about 73 s instead of 314 s, so every pull request's Tests check, and so every session's merge, lands about four minutes sooner; the nightly Card review builds about 17 s faster.
