@@ -1,4 +1,110 @@
 {
+ "football|benfica|tondela": {
+  "at": "2026-12-17T06:50:49Z",
+  "away": "Tondela",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Benfica",
+  "news": "Silva confirmed changes with about 72 hours since Braga; Durán is back in the squad after a leg knock and suspension, Barreiro and Lenglet are listed out, and Rio Ave away follows on Monday.",
+  "numbers": "Benfica have won five of their last six: 3-2 Braga, 6-1 OFI, 4-0 at Nacional, 4-0 Famalicão, 0-4 at Plzen, 3-1 at Torreense; league position not found. Tondela, in the second tier, have one defeat and two draws in their last three, losing 4-0 at Lusitânia Lourosa on 12 December, after winning 5-1 at AVS in the last round.",
+  "pick": "Benfica",
+  "reads": 1,
+  "reason": "Marco Silva says there will naturally be rotation three days after the 3-2 win over Braga; Durán returns and Sudakov should start.",
+  "sources": [
+   {
+    "title": "Marco Silva: antevisão Benfica v Tondela, oitavos de final da Taça de Portugal",
+    "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-marco-silva-antevisao-benfica-tondela-oitavos-de-final-da-taca-de-portugal"
+   },
+   {
+    "title": "Marco Silva esclarece Lukebakio e confirma regresso aos convocados",
+    "url": "https://www.abola.pt/noticias/marco-silva-esclarece-lukebakio-e-confirma-regresso-aos-convocados-2026121613261837158"
+   },
+   {
+    "title": "Benfica vs Tondela",
+    "url": "https://sportiko.ai/pt/matches/154818-benfica-vs-tondela"
+   },
+   {
+    "title": "Benfica vs Tondela",
+    "url": "https://starting11.com/fixtures/benfica-vs-tondela"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-17T20:45:00Z"
+ },
+ "football|gor mahia|ulinzi stars": {
+  "at": "2026-12-17T06:50:49Z",
+  "away": "Ulinzi Stars",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "home": "GOR Mahia",
+  "news": "Ochola takes his first game back in charge of Ulinzi; Gor's wide forward Patrick Essombe is out for at least six weeks with an ankle fracture, and Gor's Wednesday game at Shabana was postponed.",
+  "numbers": "Gor Mahia are second with 28 points from 11, goals 19-7, a point behind KCB, and have won their last five, 1-0 at Mara Sugar on 12 December. Ulinzi Stars are 16th with 10 points from 12, goals 10-16, one win all season and none in six away.",
+  "pick": "GOR Mahia",
+  "reads": 1,
+  "reason": "Ulinzi replaced Mulinge Ndeto with Stephen Ochola on Monday after a 3-0 loss to KCB; Gor Mahia are second with five straight league wins.",
+  "sources": [
+   {
+    "title": "Ulinzi Stars appoint Stephen Ochola as new head coach",
+    "url": "https://citizen.digital/article/ulinzi-stars-appoint-stephen-ochola-asew-head-coach-n395637"
+   },
+   {
+    "title": "Stephen Ochola Ulinzi Stars: third spell, career and coaching staff",
+    "url": "https://blog.ke.sportpesa.com/2026/12/15/stephen-ochola-ulinzi-stars/"
+   },
+   {
+    "title": "Patrick Essombe injury: Gor Mahia update",
+    "url": "https://blog.ke.sportpesa.com/2026/12/16/patrick-essombe-injury/"
+   },
+   {
+    "title": "Gor Mahia vs Ulinzi Stars, 17 December 2026",
+    "url": "https://footballpredictions.ai/football-predictions/gor-mahia-vs-ulinzi-stars-predictions-tips-17-dec-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-17T16:00:00Z"
+ },
+ "football|kauno zalgiris|sc freiburg": {
+  "at": "2026-12-17T06:50:49Z",
+  "away": "SC Freiburg",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "home": "Kauno Zalgiris",
+  "news": "Matanović, 14 goals in 23 games, took a blow to the foot at Mainz and misses out; Scherhant and Muslija are also out, Höler is expected up front, and a win sends Freiburg straight to the round of 16.",
+  "numbers": "Freiburg are fourth in the league phase with 12 points from five, goals 8-7, third in the Bundesliga and unbeaten in eleven, winning 4-1 at Mainz on Sunday. Kauno Žalgiris are 35th of 36 with 3 points, goals 4-14, and lost 3-1 at Egnatia last week; their domestic season is over.",
+  "pick": "SC Freiburg",
+  "reads": 1,
+  "reason": "Top scorer Matanović is out with a foot injury and Freiburg host Stuttgart in Sunday's derby, so Schuster is expected to make several changes.",
+  "sources": [
+   {
+    "title": "SC Freiburg: Matanovic fällt in Conference League aus",
+    "url": "https://sport.sky.de/fussball/artikel/sc-freiburg-matanovic-faellt-in-conference-league-aus-schuster-hofft-auf-stuttgart-spiel/13624601/34942"
+   },
+   {
+    "title": "SC Freiburg Aufstellung heute gegen Kaunas: Matanović fällt aus, Schuster rotiert",
+    "url": "https://www.fussballnationalmannschaft.net/sc-freiburg-aufstellung-heute-kaunas-conference-league-123357335.html"
+   },
+   {
+    "title": "SC Freiburg in Kaunas ohne Matanovic",
+    "url": "https://www.lkz.de/%c3%bcberregionales/stuttgart-s%C3%BCdwest_artikel,-sc-freiburg-in-kaunas-ohne-matanovic-_arid,894295.html"
+   },
+   {
+    "title": "Freiburg nach Sieg gegen Panathinaikos vor Achtelfinal-Einzug",
+    "url": "https://ran.joyn.de/sports/fussball/conference-league/conference-league-vier-minuten-reichen-freiburg-nach-sieg-gegen-panathinaikos-vor-achtelfinal-einzug-226541"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-17T20:00:00Z"
+ },
  "nba|boston celtics|washington wizards": {
   "at": "2026-12-16T20:51:57Z",
   "away": "Washington Wizards",
@@ -799,5 +905,38 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-17T00:00:00Z"
+ },
+ "tennis|mia ristic|ekaterina alexandrova": {
+  "at": "2026-12-17T06:50:49Z",
+  "away": "Ekaterina Alexandrova",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Mia Ristic",
+  "news": "nothing significant; no injury or retirement is reported for Alexandrova, whose first-round win took 85 minutes",
+  "numbers": "Alexandrova, ranked 32, has won four of her last six matches; before Limoges she last played in Tokyo on 28 October, losing to Rakhimova in three sets. Ristić, ranked 180, beat Iatcenko 6-2 7-5 in round one; they have not met before.",
+  "pick": "Ekaterina Alexandrova",
+  "reads": 1,
+  "reason": "Alexandrova is top seed, ranked 32, a three-time Limoges champion, and beat Falkowska 6-3 6-3 on Tuesday; Ristić is ranked 180.",
+  "sources": [
+   {
+    "title": "2026 WTA Limoges 125 draw and results",
+    "url": "https://www.tennisabstract.com/current/2026WTALimoges125.html"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 main draw",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Ekaterina Alexandrova vs Weronika Falkowska head to head",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Ekaterina_Alexandrova/Weronika_Falkowska/"
+   },
+   {
+    "title": "Tableau WTA 125 Limoges 2026",
+    "url": "https://universtennis.com/2026/12/14/wta-125-limoges-2026-tableau-complet"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-17T14:30:00Z"
  }
 }
