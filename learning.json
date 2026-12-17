@@ -487,8 +487,8 @@
    "offset": {
     "all": {
      "gain": -0.001,
-     "n": 917,
-     "pWorse": 0.856,
+     "n": 918,
+     "pWorse": 0.865,
      "pass": false
     },
     "applied": false,
@@ -497,11 +497,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1032,
+    "picks": 1033,
     "top": {
      "gain": 0.0001,
-     "n": 552,
-     "pWorse": 0.432,
+     "n": 553,
+     "pWorse": 0.452,
      "pass": false
     },
     "value": -0.019
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-17T07:08:09Z",
+ "generated": "2026-12-17T11:10:46Z",
  "rule": 1,
  "tags": [
   {
@@ -581,18 +581,18 @@
    "z": 0.74
   },
   {
-   "landed": 0.6896,
-   "n": 2948,
+   "landed": 0.6897,
+   "n": 2949,
    "quoted": 0.7117,
    "recent": {
-    "landed": 0.6704,
-    "n": 1171,
+    "landed": 0.6706,
+    "n": 1172,
     "quoted": 0.7162,
-    "z": -3.52
+    "z": -3.5
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.68
+   "z": -2.66
   },
   {
    "landed": 0.7065,
@@ -1613,18 +1613,18 @@
    "z": 0.38
   },
   {
-   "landed": 0.6671,
-   "n": 796,
+   "landed": 0.6675,
+   "n": 797,
    "quoted": 0.6833,
    "recent": {
-    "landed": 0.6495,
-    "n": 97,
-    "quoted": 0.708,
-    "z": -1.31
+    "landed": 0.6531,
+    "n": 98,
+    "quoted": 0.7075,
+    "z": -1.22
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -1.01
+   "z": -0.98
   },
   {
    "landed": 0.5674,
@@ -1641,18 +1641,18 @@
    "z": -1.24
   },
   {
-   "landed": 0.673,
-   "n": 211,
-   "quoted": 0.6969,
+   "landed": 0.6745,
+   "n": 212,
+   "quoted": 0.6967,
    "recent": {
-    "landed": 0.5357,
-    "n": 28,
-    "quoted": 0.6947,
-    "z": -1.83
+    "landed": 0.5517,
+    "n": 29,
+    "quoted": 0.6936,
+    "z": -1.66
    },
    "state": "on quote",
    "tag": "tennis-wta: 65-75%",
-   "z": -0.76
+   "z": -0.7
   },
   {
    "landed": 0.8033,
@@ -1697,18 +1697,18 @@
    "z": -0.38
   },
   {
-   "landed": 0.6728,
-   "n": 272,
-   "quoted": 0.6958,
+   "landed": 0.674,
+   "n": 273,
+   "quoted": 0.6957,
    "recent": {
-    "landed": 0.5294,
-    "n": 34,
-    "quoted": 0.6833,
-    "z": -1.93
+    "landed": 0.5429,
+    "n": 35,
+    "quoted": 0.6827,
+    "z": -1.78
    },
    "state": "on quote",
    "tag": "tennis-wta: in the reserve",
-   "z": -0.83
+   "z": -0.79
   },
   {
    "landed": 0.7778,

@@ -33,16 +33,15 @@
   "verdict": "caution"
  },
  "GOR Mahia v Ulinzi Stars|GOR Mahia": {
-  "at": "2026-12-17T06:50:49Z",
-  "by": "desk",
+  "at": "2026-12-17T11:08:37Z",
   "call": "doubt",
   "flags": [
    "manager"
   ],
-  "model": "desk",
-  "news": "Ochola takes his first game back in charge of Ulinzi; Gor's wide forward Patrick Essombe is out for at least six weeks with an ankle fracture, and Gor's Wednesday game at Shabana was postponed.",
-  "numbers": "Gor Mahia are second with 28 points from 11, goals 19-7, a point behind KCB, and have won their last five, 1-0 at Mara Sugar on 12 December. Ulinzi Stars are 16th with 10 points from 12, goals 10-16, one win all season and none in six away.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Ulinzi Stars appointed Stephen Ochola as new head coach on December 14, with Evans Amwoka as assistant; no confirmed line-ups were found.",
+  "numbers": "Gor Mahia sit second in the league; I could not confirm their points, goals or last-six record from a current source. Ulinzi are 16th of 18 with 10 points from 12 matches, one win, seven draws and four defeats.",
+  "reads": 2,
   "reason": "Ulinzi replaced Mulinge Ndeto with Stephen Ochola on Monday after a 3-0 loss to KCB; Gor Mahia are second with five straight league wins.",
   "rule": 2,
   "sources": [
@@ -51,16 +50,8 @@
     "url": "https://citizen.digital/article/ulinzi-stars-appoint-stephen-ochola-asew-head-coach-n395637"
    },
    {
-    "title": "Stephen Ochola Ulinzi Stars: third spell, career and coaching staff",
-    "url": "https://blog.ke.sportpesa.com/2026/12/15/stephen-ochola-ulinzi-stars/"
-   },
-   {
-    "title": "Patrick Essombe injury: Gor Mahia update",
-    "url": "https://blog.ke.sportpesa.com/2026/12/16/patrick-essombe-injury/"
-   },
-   {
-    "title": "Gor Mahia vs Ulinzi Stars, 17 December 2026",
-    "url": "https://footballpredictions.ai/football-predictions/gor-mahia-vs-ulinzi-stars-predictions-tips-17-dec-2026/"
+    "title": "Gor Mahia FC live score, schedule & player stats",
+    "url": "https://www.sofascore.com/football/team/gor-mahia-fc/134306"
    }
   ],
   "verdict": "caution"
@@ -126,6 +117,36 @@
    {
     "title": "Tableau WTA 125 Limoges 2026",
     "url": "https://universtennis.com/2026/12/14/wta-125-limoges-2026-tableau-complet"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Murray State Racers v Illinois State Redbirds|Murray State Racers": {
+  "at": "2026-12-17T11:08:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Murray State starter Brigham Rogers was listed as questionable, and Illinois State's Noah Cleveland was expected back from a head injury; Burch has been out since mid-November.",
+  "numbers": "Murray State is 11-1 and second in the MVC (ESPN snapshot), averaging 86.7 points and allowing 67.4, with recent wins over Chicago State and UAPB and one loss, to Wisconsin 93-83. I could not find Illinois State's 2026-27 record, goals or last six.",
+  "reads": 1,
+  "reason": "Murray State is 11-1 with no reported injuries beyond a questionable starter; Illinois State's Burch has been out since November.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Illinois State vs Murray State Prediction: MVC Opener Pick",
+    "url": "https://predictem.com/uncategorized/illinois-state-at-murray-state-picks-prediction"
+   },
+   {
+    "title": "Murray State Racers Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/93/murray-state-racers"
+   },
+   {
+    "title": "Murray State Racers Scores, Stats and Highlights - ESPN (AU)",
+    "url": "https://www.espn.com.au/mens-college-basketball/team/_/id/93/murray-state-racers"
+   },
+   {
+    "title": "2026\u201327 Murray State Racers men's basketball team",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Murray_State_Racers_men's_basketball_team"
    }
   ],
   "verdict": "clear"
