@@ -14,6 +14,26 @@ P.clean_window_reports = lambda *a, **k: ({}, {})
 # 9 Dec 2026 (evening): and the held read of the gated variants (held_reports)
 P.held_reports = lambda *a, **k: {}
 
+# 17 Dec 2026: the sections that read the archived pool, the ledger's star
+# picks and the ties index took 271 s of the suite's 314 s here (each
+# P.main() rebuilt them from the repo's real archive, 13 to 27 s a test).
+# These tests read the body's other sections; each heavy section has its own
+# test file (test_edge_sports, test_card_funnel, test_card_ties,
+# test_star_record). Stubbed for this module only, restored after it.
+_HEAVY = ("edge_section", "funnel_section", "ties_section", "star_section")
+_REAL_HEAVY = {}
+
+
+def setUpModule():
+    for name in _HEAVY:
+        _REAL_HEAVY[name] = getattr(P, name)
+        setattr(P, name, lambda *a, **k: [])
+
+
+def tearDownModule():
+    for name, fn in _REAL_HEAVY.items():
+        setattr(P, name, fn)
+
 
 def post_with(record):
     files = {"groupings-record.json": record}
