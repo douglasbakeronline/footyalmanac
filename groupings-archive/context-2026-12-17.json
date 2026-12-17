@@ -56,6 +56,32 @@
   ],
   "verdict": "caution"
  },
+ "Houston Christian Huskies v Nicholls Colonels|Houston Christian Huskies": {
+  "at": "2026-12-17T11:43:54Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: Houston Christian returns from a 10-day break, and I found no injury, suspension or coaching-change reports for either side.",
+  "numbers": "Houston Christian is 7-3 overall and 0-2 in the Southland, 3-1 at home, and on a two-game losing streak. Nicholls is 2-9 overall and 0-2 in the Southland. Points for and against and the full last-six run were not found for either side.",
+  "reads": 1,
+  "reason": "Houston Christian is 7-3 with a 10-day break and no reported injuries, against a 2-9 Nicholls side; no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "HCU Men's Basketball Hosts Nicholls, UNO in Southland Doubleheaders - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/16/hcu-mens-basketball-hosts-nicholls-uno-in-southland-doubleheaders/"
+   },
+   {
+    "title": "2026-27 Men's Basketball Schedule - Houston Christian University Athletics",
+    "url": "https://hcuhuskies.com/sports/mens-basketball/schedule/2026-27"
+   },
+   {
+    "title": "Nicholls vs Houston Christian Prediction & Odds - Predictem",
+    "url": "https://www.predictem.com/college-basketball/nicholls-at-houston-christian-picks-prediction/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Kauno Zalgiris v SC Freiburg|SC Freiburg": {
   "at": "2026-12-17T06:50:49Z",
   "by": "desk",
@@ -89,6 +115,36 @@
    }
   ],
   "verdict": "against"
+ },
+ "Los Angeles Chargers v San Francisco 49ers|San Francisco 49ers": {
+  "at": "2026-12-17T11:43:54Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Cornerback Deommodore Lenoir (knee sprain) is out for the 49ers, while Mike Evans, Dre Greenlaw, Dominick Puni and Deebo Samuel are listed as questionable; the Chargers are missing linebacker Daiyan Henley and running back Kimani Vidal.",
+  "numbers": "San Francisco are 12-1, first in the NFC West, with 396 points scored and 258 conceded, and are 8-0 at home and 4-1 on the road. The Chargers are 2-11, 30th overall, with 231 scored and 339 conceded, and are 0-6 at home, having lost six straight.",
+  "reads": 1,
+  "reason": "The 49ers are 12-1 on a five-game winning streak, with only cornerback Deommodore Lenoir ruled out and no coaching change or travel problem.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "49ers vs. Chargers final injury report: Deommodore Lenoir ruled out for Thursday",
+    "url": "https://49erswebzone.com/articles/206241-chargers-injury-report-deommodore-thursday"
+   },
+   {
+    "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
+    "url": "https://sports.yahoo.com/nfl/articles/mike-evans-questionable-deommodore-lenoir-215507412.html"
+   },
+   {
+    "title": "49ers vs. Chargers: free picks & statistics 12/18/2026",
+    "url": "https://basketball.realgm.com/betting/picks/san-francisco-49ers-vs-los-angeles-chargers-prediction-12-17-2026/"
+   },
+   {
+    "title": "49ers Standings 2026: San Francisco 49ers Record & NFC West",
+    "url": "https://standingstoday.com/nfl/teams/san-francisco-49ers/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Mia Ristic v Ekaterina Alexandrova|Ekaterina Alexandrova": {
   "at": "2026-12-17T06:50:49Z",
