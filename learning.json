@@ -394,9 +394,9 @@
    },
    "offset": {
     "all": {
-     "gain": -0.0124,
-     "n": 22,
-     "pWorse": 0.935,
+     "gain": -0.0104,
+     "n": 25,
+     "pWorse": 0.918,
      "pass": false
     },
     "applied": false,
@@ -405,11 +405,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 133,
+    "picks": 136,
     "top": {
-     "gain": -0.0141,
-     "n": 15,
-     "pWorse": 0.956,
+     "gain": -0.011,
+     "n": 18,
+     "pWorse": 0.819,
      "pass": false
     },
     "value": 0.0341
@@ -563,32 +563,32 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-18T22:31:56Z",
+ "generated": "2026-12-18T23:02:33Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8894,
-   "n": 1257,
+   "landed": 0.8896,
+   "n": 1259,
    "quoted": 0.8819,
    "recent": {
-    "landed": 0.9036,
-    "n": 591,
-    "quoted": 0.9028,
-    "z": 0.07
+    "landed": 0.9039,
+    "n": 593,
+    "quoted": 0.9027,
+    "z": 0.1
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.84
+   "z": 0.86
   },
   {
-   "landed": 0.6902,
-   "n": 2966,
+   "landed": 0.6903,
+   "n": 2967,
    "quoted": 0.7115,
    "recent": {
-    "landed": 0.6745,
-    "n": 1155,
-    "quoted": 0.7152,
-    "z": -3.1
+    "landed": 0.6747,
+    "n": 1156,
+    "quoted": 0.7153,
+    "z": -3.09
    },
    "state": "under",
    "tag": "Reserve picks",
@@ -1417,18 +1417,18 @@
    "z": -1.52
   },
   {
-   "landed": 0.757,
-   "n": 107,
-   "quoted": 0.7324,
+   "landed": 0.7636,
+   "n": 110,
+   "quoted": 0.736,
    "recent": {
-    "landed": 0.6579,
-    "n": 38,
-    "quoted": 0.7268,
-    "z": -0.99
+    "landed": 0.6829,
+    "n": 41,
+    "quoted": 0.7369,
+    "z": -0.82
    },
    "state": "on quote",
    "tag": "rugby: every pick at 55%+",
-   "z": 0.59
+   "z": 0.68
   },
   {
    "landed": 0.6,
@@ -1459,60 +1459,60 @@
    "z": 1.03
   },
   {
-   "landed": 0.7941,
-   "n": 34,
-   "quoted": 0.799,
+   "landed": 0.8,
+   "n": 35,
+   "quoted": 0.7993,
    "recent": {
-    "landed": 0.5556,
-    "n": 9,
-    "quoted": 0.7901,
-    "z": -1.73
+    "landed": 0.6,
+    "n": 10,
+    "quoted": 0.792,
+    "z": -1.5
    },
    "state": "thin",
    "tag": "rugby: 75-85%",
-   "z": -0.07
+   "z": 0.01
   },
   {
-   "landed": 0.9444,
-   "n": 18,
-   "quoted": 0.9017,
+   "landed": 0.95,
+   "n": 20,
+   "quoted": 0.9008,
    "recent": {
-    "landed": 0.875,
-    "n": 8,
-    "quoted": 0.9119,
-    "z": -0.37
+    "landed": 0.9,
+    "n": 10,
+    "quoted": 0.9079,
+    "z": -0.09
    },
    "state": "thin",
    "tag": "rugby: 85-100%",
-   "z": 0.61
+   "z": 0.74
   },
   {
-   "landed": 0.9512,
-   "n": 41,
-   "quoted": 0.8471,
+   "landed": 0.9535,
+   "n": 43,
+   "quoted": 0.8492,
    "recent": {
-    "landed": 0.8889,
-    "n": 9,
-    "quoted": 0.902,
-    "z": -0.13
+    "landed": 0.9091,
+    "n": 11,
+    "quoted": 0.9003,
+    "z": 0.1
    },
    "state": "thin",
    "tag": "rugby: on the Daily List",
-   "z": 1.88
+   "z": 1.94
   },
   {
-   "landed": 0.6522,
-   "n": 46,
-   "quoted": 0.6966,
+   "landed": 0.6596,
+   "n": 47,
+   "quoted": 0.699,
    "recent": {
-    "landed": 0.5789,
-    "n": 19,
-    "quoted": 0.7234,
-    "z": -1.42
+    "landed": 0.6,
+    "n": 20,
+    "quoted": 0.7277,
+    "z": -1.29
    },
    "state": "thin",
    "tag": "rugby: in the reserve",
-   "z": -0.66
+   "z": -0.59
   },
   {
    "landed": 0.6752,
@@ -1751,12 +1751,12 @@
    "z": 0.37
   },
   {
-   "landed": 0.7969,
-   "n": 64,
-   "quoted": 0.7981,
+   "landed": 0.806,
+   "n": 67,
+   "quoted": 0.801,
    "state": "on quote",
    "tag": "Context check: doubt",
-   "z": -0.02
+   "z": 0.11
   },
   {
    "landed": 0.875,
