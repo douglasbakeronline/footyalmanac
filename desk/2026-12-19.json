@@ -45,6 +45,31 @@
   "sport": "nba",
   "start": "2026-12-19T01:00:00Z"
  },
+ "nba|san antonio spurs|chicago bulls": {
+  "at": "2026-12-18T12:55:15Z",
+  "away": "Chicago Bulls",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "San Antonio Spurs",
+  "news": "Fox has been out with a hamstring injury since 11 December and is expected to miss multiple weeks; Keldon Johnson and Quaintance are also out, Kornet and Tobias Harris day-to-day, Wembanyama not listed. Chicago list Caleb Wilson out and Essengue day-to-day.",
+  "numbers": "Spurs 23-5, home 11-3, 8-2 in their last ten, six straight wins. Bulls 11-15, away 5-6, 7-3 in their last ten, won last time out.",
+  "pick": "San Antonio Spurs",
+  "reads": 1,
+  "reason": "San Antonio are 23-5 with six straight wins, three of them since losing Fox, and 11-3 at home; Chicago are 11-15.",
+  "sources": [
+   {
+    "title": "Chicago Bulls at San Antonio Spurs, SportBusy",
+    "url": "https://www.sportbusy.com/games/nba/14330414-chicago-bulls-at-san-antonio-spurs-2026-12-18/"
+   },
+   {
+    "title": "Spurs' De'Aaron Fox to miss multiple weeks, Field Level Media",
+    "url": "https://fieldlevelmedia.com/nba/report-spurs-deaaron-fox-hamstring-to-miss-multiple-weeks/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
  "nba|washington wizards|new york knicks": {
   "at": "2026-12-18T12:53:07Z",
   "away": "New York Knicks",
@@ -116,6 +141,29 @@
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
  },
+ "ncaab|idaho vandals|northwest indian redhawks": {
+  "at": "2026-12-18T12:55:15Z",
+  "away": "Northwest Indian RedHawks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Idaho Vandals",
+  "news": "No team news found; Idaho have not played since 12 December and go to Arizona State on Wednesday.",
+  "numbers": "Idaho last six: beat Dickinson State 88-47, lost 69-61 at Washington State, 76-74 at Northern Colorado and 78-71 at Portland State, beat North Dakota State 93-68, lost 94-87 at South Dakota State. No record found for Northwest Indian.",
+  "pick": "Idaho Vandals",
+  "reads": 1,
+  "reason": "Idaho have won only two of their last six, losing at Washington State, Northern Colorado, Portland State and South Dakota State.",
+  "sources": [
+   {
+    "title": "Idaho 2026-27 schedule, FantasyData",
+    "url": "https://fantasydata.com/ncaa-basketball/idaho-vandals-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T02:00:00Z"
+ },
  "ncaab|kansas state wildcats|little rock trojans": {
   "at": "2026-12-18T12:53:04Z",
   "away": "Little Rock Trojans",
@@ -186,6 +234,33 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T02:30:00Z"
+ },
+ "ncaab|norfolk state spartans|virginia lynchburg dragons": {
+  "at": "2026-12-18T12:55:15Z",
+  "away": "Virginia Lynchburg Dragons",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Norfolk State Spartans",
+  "news": "No team news found; Norfolk State played at Columbia on Wednesday and go to Drexel on Tuesday.",
+  "numbers": "Norfolk State 4-10 to 12 December: lost at Washington, Seattle, Campbell and Hampton, beat Florida A&M and Newport News Apprentice; Wednesday's result at Columbia not found. No record found for Virginia Lynchburg.",
+  "pick": "Norfolk State Spartans",
+  "reads": 1,
+  "reason": "Norfolk State were 4-10 at last count, with two wins in six, and play on one day's rest after Wednesday's game at Columbia.",
+  "sources": [
+   {
+    "title": "Norfolk State 2026-27 schedule, FantasyData",
+    "url": "https://fantasydata.com/ncaa-basketball/norfolk-state-spartans-schedule"
+   },
+   {
+    "title": "Norfolk State hosts Virginia Lynchburg, BVM Sports",
+    "url": "https://bvmsports.com/2026/12/10/norfolk-state-mens-basketball-hosts-youth-sports-night-against-virginia-lynchburg/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|pacific tigers|southern jaguars": {
   "at": "2026-12-18T12:53:07Z",

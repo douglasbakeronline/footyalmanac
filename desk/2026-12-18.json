@@ -278,6 +278,29 @@
   "sport": "ncaab",
   "start": "2026-12-18T23:00:00Z"
  },
+ "ncaab|gardner-webb runnin' bulldogs|toccoa falls eagles": {
+  "at": "2026-12-18T12:55:15Z",
+  "away": "Toccoa Falls Eagles",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Gardner-Webb Runnin' Bulldogs",
+  "news": "No team news found; Gardner-Webb were due to play Wake Forest on Wednesday and go to Georgia on Sunday.",
+  "numbers": "Gardner-Webb 3-7 to 5 December: lost to UNC Greensboro, VMI, Bowling Green and Queens, beat North Carolina Central and Bob Jones; results against Campbell and Wake Forest not found. No record found for Toccoa Falls.",
+  "pick": "Gardner-Webb Runnin' Bulldogs",
+  "reads": 1,
+  "reason": "Gardner-Webb were 3-7 at last count and play on one day's rest after facing Wake Forest on Wednesday, with Georgia away on Sunday.",
+  "sources": [
+   {
+    "title": "Gardner-Webb 2026-27 schedule, ESPN",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2241"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T23:00:00Z"
+ },
  "ncaab|houston christian huskies|nicholls colonels": {
   "at": "2026-12-17T20:49:38Z",
   "away": "Nicholls Colonels",
