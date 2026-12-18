@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-18-pool-replay-done-again: backlog #154 already shipped; note only (tag pending)
+
+**What changed:** nothing in code. Backlog #154 (replay every variant on the archived pool) was done on 9 Nov 2026 and re-confirmed on 25 Nov; it was queued again.
+**Evidence:** `tools/card_replay.py` reads `pool_legs()` from `POOL_FROM` (30 Oct 2026), football-data rows before; `VARIANTS` holds live and the named variants; paired by day with a bootstrap; `tests/test_card_pool_replay.py` (14 tests, synthetic pool file) passes.
+**Files:** `RELEASES.md`.
+**Not changed:** the replay, any Card rule (`CARD_RULE` 14), the model, the page.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-value-miss-wording: a value-demand miss said in numbers that differ (tag pending)
 
 **What changed:** a Card group withdrawn because a pick missed the value demand by a few hundredths of a point now says so in numbers that differ. The Bets tab's withdrawn note and the push had read "the model (66%) sees no value at the bookmakers' 66%", and the nightly review "missed the value demand by 0.0 point(s) (model 65.5% v the bookmakers' 65.5%)". Chances now print to one or two decimals when whole points tie (`groupings.pct_pair`), and the review's margin to two decimals when one shows nothing.
