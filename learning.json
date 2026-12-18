@@ -52,7 +52,7 @@
    "market": {
     "all": {
      "gain": 0.0276,
-     "n": 3965,
+     "n": 3967,
      "pWorse": 0.0,
      "pass": true
     },
@@ -61,7 +61,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 4114,
+    "priced": 4116,
     "top": {
      "gain": 0.0332,
      "n": 589,
@@ -73,8 +73,8 @@
    "offset": {
     "all": {
      "gain": 0.0012,
-     "n": 5016,
-     "pWorse": 0.084,
+     "n": 5018,
+     "pWorse": 0.086,
      "pass": true
     },
     "applied": false,
@@ -83,7 +83,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "picks": 5141,
+    "picks": 5143,
     "top": {
      "gain": 0.0033,
      "n": 732,
@@ -487,7 +487,7 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 922,
+     "n": 923,
      "pWorse": 0.868,
      "pass": false
     },
@@ -497,11 +497,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1037,
+    "picks": 1038,
     "top": {
      "gain": 0.0001,
-     "n": 554,
-     "pWorse": 0.454,
+     "n": 555,
+     "pWorse": 0.464,
      "pass": false
     },
     "value": -0.0124
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-18T11:22:48Z",
+ "generated": "2026-12-18T12:55:51Z",
  "rule": 1,
  "tags": [
   {
@@ -581,18 +581,18 @@
    "z": 0.81
   },
   {
-   "landed": 0.6899,
-   "n": 2960,
+   "landed": 0.69,
+   "n": 2961,
    "quoted": 0.7116,
    "recent": {
-    "landed": 0.6736,
-    "n": 1149,
-    "quoted": 0.7155,
-    "z": -3.18
+    "landed": 0.6739,
+    "n": 1150,
+    "quoted": 0.7154,
+    "z": -3.15
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.64
+   "z": -2.62
   },
   {
    "landed": 0.7065,
@@ -1613,32 +1613,32 @@
    "z": 0.38
   },
   {
-   "landed": 0.6687,
-   "n": 800,
+   "landed": 0.6692,
+   "n": 801,
    "quoted": 0.6831,
    "recent": {
-    "landed": 0.6633,
-    "n": 98,
-    "quoted": 0.7059,
-    "z": -0.96
+    "landed": 0.6667,
+    "n": 99,
+    "quoted": 0.7051,
+    "z": -0.87
    },
    "state": "on quote",
    "tag": "tennis-wta: every pick at 55%+",
-   "z": -0.9
+   "z": -0.87
   },
   {
-   "landed": 0.5696,
-   "n": 388,
+   "landed": 0.5707,
+   "n": 389,
    "quoted": 0.598,
    "recent": {
-    "landed": 0.6053,
-    "n": 38,
-    "quoted": 0.5961,
-    "z": 0.12
+    "landed": 0.6154,
+    "n": 39,
+    "quoted": 0.5967,
+    "z": 0.24
    },
    "state": "on quote",
    "tag": "tennis-wta: 55-65%",
-   "z": -1.14
+   "z": -1.1
   },
   {
    "landed": 0.6745,
@@ -1697,18 +1697,18 @@
    "z": -0.33
   },
   {
-   "landed": 0.674,
-   "n": 273,
-   "quoted": 0.6957,
+   "landed": 0.6752,
+   "n": 274,
+   "quoted": 0.6954,
    "recent": {
-    "landed": 0.5588,
-    "n": 34,
-    "quoted": 0.6815,
-    "z": -1.54
+    "landed": 0.5714,
+    "n": 35,
+    "quoted": 0.6798,
+    "z": -1.38
    },
    "state": "on quote",
    "tag": "tennis-wta: in the reserve",
-   "z": -0.79
+   "z": -0.73
   },
   {
    "landed": 0.7778,

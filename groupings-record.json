@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-18T11:22:38Z",
+ "graded": "2026-12-18T12:55:40Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -8146,7 +8146,7 @@
        "status": "won",
        "result": "2-1",
        "opp": 5.5,
-       "rule12Fault": "Şanlıurfaspor: the model (62%) sees no value at the bookmakers' 62%",
+       "rule12Fault": "Şanlıurfaspor: the model (61.6%) sees no value at the bookmakers' 62.3%",
        "r12": "derived"
       },
       {
@@ -8378,7 +8378,7 @@
        "status": "won",
        "result": "107-128",
        "opp": 3.2,
-       "rule12Fault": "Phoenix Suns: the model (70%) sees no value at the bookmakers' 70%",
+       "rule12Fault": "Phoenix Suns: the model (69.8%) sees no value at the bookmakers' 70.0%",
        "r12": "derived"
       }
      ]
