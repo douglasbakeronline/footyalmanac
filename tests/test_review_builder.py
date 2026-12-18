@@ -44,6 +44,15 @@ class TestBuilderTally(unittest.TestCase):
         b = C.builder_tally(rows, rec("A", "D", "G"), since="2026-12-08", perms=300)
         self.assertEqual(a, b)
 
+    def test_price_chance_beside_the_model(self):
+        # 18 Dec 2026: each side carries the first price's implied chance, so the
+        # row tells a shortfall against the model from one against the market
+        rows = [leg("A", "lost", o=1.35), leg("B", "lost", o=1.60), leg("C", o=1.80)]
+        t = C.builder_tally(rows, rec("A", "B"), since="2026-12-08", perms=50)
+        self.assertAlmostEqual(t["chosen"]["price"], 1 / 1.35 + 1 / 1.60, places=2)
+        self.assertAlmostEqual(t["other"]["price"], 1 / 1.80, places=2)
+        self.assertLess(t["chosen"]["zPrice"], 0)
+
     def test_missing_inputs(self):
         self.assertEqual(C.builder_tally([], rec("A")), {})
         self.assertEqual(C.builder_tally([leg("A")], {}), {})
@@ -75,6 +84,16 @@ class TestBuilderRow(unittest.TestCase):
         r = self.rows({"forward": {}, "window": dict(self.read(56, 33, 41.9, 0.12), since="2026-10-29")})
         self.assertIn("none settled", r[0])
         self.assertIn("from 2026-10-29", r[0])
+
+    def test_row_names_the_price(self):
+        b = self.read(60, 35, 45.0, 0.01)
+        b["chosen"].update(price=43.0, zPrice=-2.5)
+        r = self.rows({"forward": b, "window": {}})
+        self.assertIn("the price's 43.0 (z -2.50)", r[0])
+
+    def test_row_without_a_price_reads_as_before(self):
+        r = self.rows({"forward": self.read(60, 35, 45.0, 0.01), "window": {}})
+        self.assertNotIn("the price's", r[0])
 
     def test_no_row_without_a_read(self):
         self.assertEqual(self.rows(None), [])

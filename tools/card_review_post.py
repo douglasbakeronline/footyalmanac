@@ -1101,9 +1101,11 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
 
         def says(b):
             c, o = b["chosen"], b["other"]
-            return (f"chosen {c['n']} legs landed {c['landed']} v the model's {c['model']:.1f} (z {c['z']:+.2f}), "
+            pr = lambda x: (f" and the price's {x['price']:.1f} (z {x['zPrice']:+.2f})"
+                            if x.get("price") is not None and x.get("zPrice") is not None else "")
+            return (f"chosen {c['n']} legs landed {c['landed']} v the model's {c['model']:.1f} (z {c['z']:+.2f}){pr(c)}, "
                     f"{c['ret'] * 100:+.1f}% flat; the rule's other {o['n']} landed {o['landed']} v {o['model']:.1f}"
-                    + (f" (z {o['z']:+.2f})" if o.get("z") is not None else "")
+                    + (f" (z {o['z']:+.2f})" if o.get("z") is not None else "") + pr(o)
                     + f"; same-day random draws as bad {b['p']:.2f} of the time")
         n = (fw.get("chosen") or {}).get("n", 0)
         due = n >= BUILDER_AT and fw.get("p") is not None and fw["p"] <= BUILDER_P and fw["chosen"]["landed"] < fw["chosen"]["model"]
@@ -1815,8 +1817,13 @@ def builder_tally(rows=None, rec=None, since=PRICE_BAND_FROM, perms=BUILDER_PERM
         n = len(rs); w = sum(r["result"] == "won" for r in rs)
         m = sum(r["conf"] for r in rs); v = sum(r["conf"] * (1 - r["conf"]) for r in rs)
         ret = sum((r["first"]["o"] - 1) if r["result"] == "won" else -1 for r in rs)
+        # 18 Dec 2026: the first price's implied chance beside the model's, so a
+        # shortfall on both reads as the choosing, on the model alone as the model
+        # (claude/card-builder-price-2026-12-18.md)
+        q = [1 / r["first"]["o"] for r in rs]; pv = sum(x * (1 - x) for x in q if x < 1)
         return {"n": n, "landed": w, "model": round(m, 2), "z": round((w - m) / v ** 0.5, 2) if v > 0 else None,
-                "ret": round(ret / n, 4) if n else None}
+                "ret": round(ret / n, 4) if n else None,
+                "price": round(sum(q), 2), "zPrice": round((w - sum(q)) / pv ** 0.5, 2) if pv > 0 else None}
     byday = {}
     for r in adm: byday.setdefault(r["date"], []).append(r)
     resid = lambda r: (r["result"] == "won") - r["conf"]
