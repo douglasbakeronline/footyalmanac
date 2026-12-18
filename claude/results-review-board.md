@@ -294,3 +294,20 @@ Independent source this time: ESPN's public scoreboards were reachable from the 
 Handling re-read: `sports.NOT_PLAYED` statuses, ties void, tennis walkover by note or status void, an unplayed priced pair void. `tests/test_grading_unplayed.py` (3 Dec) pins these and still applies. Tennis was not re-checked against an outside source this run (the 18 Nov first-set retirement policy question is still Douglas's).
 
 **Not changed:** any grader, model, record file.
+
+## Grading audit, 18 Dec 2026 (Susie, Results Auditor)
+
+**Outcome: report only. No grading bug found, no code change.** The evidence does not fail a gate; there was nothing to fix.
+
+Independent source: ESPN's public scoreboards (reachable from the sandbox today). Sample 283 graded results, 13 to 18 Dec:
+
+- Football: 134 graded rows matched by normalised club names to ESPN's `soccer/all` board. **133 agree on the full-time score.** The one difference is es.w1 Granada v Athletic Club (13 Dec, 0-2 graded): my lookup matched ESPN's men's Granada v Athletic Club of 17 Dec (0-6), a different fixture on the same names, so a checker collision, not a grading error.
+- US sports, college and rugby (12 to 18 Dec, matched by ESPN event id): 114 found and complete, **113 agree on both scores**. VCU 82 Florida Atlantic 71 (neutral site) is listed by ESPN with the sides swapped (FAU "home"); the winner and margin agree, so grading is right. 214 more rows sit on another UTC day than the lookup used (not checked).
+- Tennis: 37 graded matches 10 to 18 Dec, 33 matched to ESPN's ATP and WTA boards by player pair, **33 agree on the winner**, 4 not found.
+- `periods/sports-check.json` (API-Sports): 171 agree, 3 disagree, all rugby (Racing 92 52-24 Gloucester, Benetton 43-19 Lyon, Cheetahs 26-29 Dragons). ESPN agrees with the graded score on all three; API-Sports is the one off (52-22, 36-19, 19-29). Winners agree in each, so no grade is affected.
+
+Whole-file consistency, every row: football 19,772 graded, `actual` matches `result`, `won == (pick == actual)`, no scoreline over 15 goals, no duplicate league/date/pair, none published at or after kick-off except `legacy-unverified`. Sports 3,323 rows: winner and `ok` agree with the score on all, no pick published after the start, 6 ties and 23 not played void. Tennis 1,642 rows: winner is one of the pair and `ok` agrees on all; 26 void (12 walkovers by note, 14 where the priced pair did not play, each read by hand and correct); retirements graded by design.
+
+Handling re-read (`sports.NOT_PLAYED`, ties void, tennis walkover by note, `played_by_both`): unchanged and pinned by `tests/test_grading_unplayed.py`. The 18 Nov first-set retirement policy question remains Douglas's.
+
+**Not changed:** any grader, model or record file.

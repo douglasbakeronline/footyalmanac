@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-grading-audit: Grading audit, 18 Dec (tag pending)
+
+**What changed:** nothing a reader sees. Results audit written up in `claude/results-review-board.md`.
+
+**Evidence:** 283 graded results checked against ESPN, 13 to 18 Dec: football 133 of 134 agree (the one difference is a name collision with a different fixture), US sports, college and rugby 113 of 114 (one neutral-site home/away listing swap, winner agrees), tennis 33 of 33 winners. API-Sports' three rugby score disagreements are API-Sports' error: ESPN matches the graded scores. Whole-file consistency clean on 19,772 football, 3,323 sports and 1,642 tennis rows; 29 sports and 26 tennis void rows read and correct.
+
+**Files:** `claude/results-review-board.md`, `RELEASES.md`.
+
+**Not changed:** any grader, model or record file.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-tennis-card-legs-ninth: Card tennis legs 9/18 v 13.9, read again; note only (tag pending)
 
 **What changed:** nothing in code. A dated note, `claude/tennis-card-legs-ninth-read-2026-12-18.md`.
