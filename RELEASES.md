@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-tennis-card-legs-ninth: Card tennis legs 9/18 v 13.9, read again; note only (tag pending)
+
+**What changed:** nothing in code. A dated note, `claude/tennis-card-legs-ninth-read-2026-12-18.md`.
+**Evidence:** `cardLegsBySport.tennis`: 44 legs 24 landed v 31.56 (z -2.57); at the 75% floor 18 legs 12 v 14.35 (z -1.38), under the 50-leg tripwire. Ledger tennis picks at 75%+ landed 95 of 111 v 92.3 quoted. No tennis price history for Rule 3 (18 pool legs v 250 needed).
+**Files:** `RELEASES.md`, `claude/tennis-card-legs-ninth-read-2026-12-18.md`.
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_SPORT_MIN`, any rule or model.
+**Roll back:** `git revert` the merge.
+
 
 ## 2026-12-18-pool-replay-done-again: backlog #154 already shipped; note only (tag pending)
 
