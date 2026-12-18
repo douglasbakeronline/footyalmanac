@@ -1,20 +1,26 @@
 {
  "nba|boston celtics|utah jazz": {
-  "at": "2026-12-18T12:51:00Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "Utah Jazz",
   "by": "desk",
-  "call": "banker",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "home": "Boston Celtics",
-  "news": "Payton Pritchard is out and Derrick White and Paul George are day-to-day for Boston, with Jayson Tatum not listed; Utah list Darryn Peterson and Josh Green out.",
-  "numbers": "Celtics 19-8, home 9-2, 8-2 in their last ten, seven straight wins. Jazz 7-21, away 4-9, 4-6 in their last ten, three straight defeats.",
+  "news": "Boston list Payton Pritchard out and Baylor Scheierman day-to-day, with Tatum, White and Paul George carrying no status; Utah list Darryn Peterson and Josh Green out.",
+  "numbers": "Boston 19-8, seven straight wins, home 9-2, beat Washington 119-114 on 17 December. Utah 7-21, lost three in a row, away 4-9.",
   "pick": "Boston Celtics",
-  "reads": 1,
-  "reason": "Boston are 19-8 with seven straight wins and 9-2 at home; Utah are 7-21 and have lost three in a row.",
+  "reads": 2,
+  "reason": "Boston beat Washington on Thursday night, so this is the second night of a back-to-back; Pritchard is out, though Utah are 7-21.",
   "sources": [
    {
-    "title": "Utah Jazz at Boston Celtics, SportBusy",
+    "title": "Utah Jazz at Boston Celtics, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330406-utah-jazz-at-boston-celtics-2026-12-18/"
+   },
+   {
+    "title": "New York Knicks @ Washington Wizards",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910135/knicks-wizards"
    }
   ],
   "sport": "nba",
@@ -71,21 +77,27 @@
   "start": "2026-12-19T01:00:00Z"
  },
  "nba|washington wizards|new york knicks": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "New York Knicks",
   "by": "desk",
-  "call": "banker",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "home": "Washington Wizards",
-  "news": "Knicks list Clarkson and McBride out and Diawara day-to-day, with Brunson, Towns and Anunoby not on the list; Wizards list Watkins, Vukcevic and Champagnie out.",
-  "numbers": "Knicks 15-12, away 8-6, 4-6 in their last ten, won their last two. Wizards 9-18, home 4-8, 3-7 in their last ten, three straight defeats.",
+  "news": "Knicks list Clarkson out and McBride and Diawara as game-time decisions, with Brunson, Towns and Anunoby not listed; Wizards list Vukcevic, Champagnie and Watkins out.",
+  "numbers": "New York 15-12, away 8-6, two straight wins, won 114-113 at New Orleans on 17 December. Washington 9-18, home 4-8, lost three in a row.",
   "pick": "New York Knicks",
-  "reads": 1,
-  "reason": "New York are 15-12 with two straight wins and 8-6 away; Washington are 9-18 and have lost three in a row.",
+  "reads": 2,
+  "reason": "New York won at New Orleans on Thursday and play again a night later; Washington also played Thursday, losing at Boston, their third straight defeat.",
   "sources": [
    {
-    "title": "New York Knicks at Washington Wizards, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330405-new-york-knicks-at-washington-wizards-2026-12-18/"
+    "title": "New York Knicks @ Washington Wizards",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910135/knicks-wizards"
+   },
+   {
+    "title": "Knicks vs Wizards Live Score (19 Dec, 2026)",
+    "url": "https://surprisesports.com/scores/nba/knicks-vs-wizards-401910135"
    }
   ],
   "sport": "nba",

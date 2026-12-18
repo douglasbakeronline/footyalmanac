@@ -139,25 +139,21 @@
   "start": "2026-12-18T09:30:00Z"
  },
  "football|police|la horquetta rangers": {
-  "at": "2026-12-18T06:57:15Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "La Horquetta Rangers",
   "by": "desk",
   "call": "unread",
   "flags": [],
   "home": "Police",
-  "news": "No team news found for either side, and listings disagree on which side is at home.",
-  "numbers": "Police 4th with one game played, a 2-1 win. La Horquetta Rangers 13th of 13 with one game played, a 0-3 loss to Eagles on 12 Dec; their 4 Dec game was postponed.",
+  "news": "No team news found for either side; one listing shows La Horquetta as the home side.",
+  "numbers": "",
   "pick": "Police",
-  "reads": 1,
-  "reason": "Each side has played only one league game this season and no team news, line-ups or venue could be confirmed.",
+  "reads": 2,
+  "reason": "No table, form or team news could be found for either side, and listings still disagree on which side is at home.",
   "sources": [
    {
-    "title": "La Horquetta Rangers standings, matches and scores, Futbol24",
-    "url": "https://www.futbol24.com/team/Trinidad--Tobago/La-Horquetta-Rangers"
-   },
-   {
-    "title": "La Horquetta Rangers vs Police FC, Sport Schedule",
-    "url": "https://sportschedule.tv/sport_event/la-horquetta-rangers-vs-police-fc"
+    "title": "La Horquetta v Police, TT Premier League 2026/2027",
+    "url": "https://us.soccerway.com/game/la-horquetta-GSC7hOKE/police-neoWDPu4/"
    }
   ],
   "sport": "football",
@@ -256,7 +252,7 @@
   "start": "2026-12-18T01:00:00Z"
  },
  "ncaab|florida gators|grand canyon lopes": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "Grand Canyon Lopes",
   "by": "desk",
   "call": "doubt",
@@ -264,22 +260,30 @@
    "standing"
   ],
   "home": "Florida Gators",
-  "news": "No team news found for either side; the game is at Jacksonville Veterans Memorial Arena.",
-  "numbers": "Florida 9-2, home 4-1. Grand Canyon 10-1, home 7-0, away 1-1.",
+  "news": "Todd Golden said on 8 December he did not expect guard Boogie Fland that week and gave no return date; no other player is listed out for either side.",
+  "numbers": "Florida 9-2, won four of their last five, losing 63-74 to Duke on 1 December. Grand Canyon 10-1.",
   "pick": "Florida Gators",
-  "reads": 1,
+  "reads": 2,
   "reason": "Grand Canyon have the better record at 10-1 against Florida's 9-2, and the game is in Jacksonville, not on Florida's own court.",
   "sources": [
    {
-    "title": "Grand Canyon v Florida, SportBusy",
+    "title": "Florida's Todd Golden Provides Injury Update on Boogie Fland",
+    "url": "https://roundtable.io/sports/ncaa/florida/mbb/floridas-todd-golden-provides-injury-update-on-boogie-fland"
+   },
+   {
+    "title": "Grand Canyon at Florida, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14605192-grand-canyon-antelopes-at-florida-gators-2026-12-18/"
+   },
+   {
+    "title": "Men's basketball returns to Jacksonville Hoops Showdown",
+    "url": "https://floridagators.com/news/2026/8/11/mens-basketball-returns-to-jacksonville-hoops-showdown"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-18T23:00:00Z"
  },
  "ncaab|gardner-webb runnin' bulldogs|toccoa falls eagles": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "Toccoa Falls Eagles",
   "by": "desk",
   "call": "doubt",
@@ -290,7 +294,7 @@
   "news": "No team news found; Gardner-Webb were due to play Wake Forest on Wednesday and go to Georgia on Sunday.",
   "numbers": "Gardner-Webb 3-7 to 5 December: lost to UNC Greensboro, VMI, Bowling Green and Queens, beat North Carolina Central and Bob Jones; results against Campbell and Wake Forest not found. No record found for Toccoa Falls.",
   "pick": "Gardner-Webb Runnin' Bulldogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Gardner-Webb were 3-7 at last count and play on one day's rest after facing Wake Forest on Wednesday, with Georgia away on Sunday.",
   "sources": [
    {
@@ -358,29 +362,29 @@
   "start": "2026-12-18T01:00:00Z"
  },
  "ncaab|indiana hoosiers|missouri tigers": {
-  "at": "2026-12-18T06:53:03Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "Missouri Tigers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Indiana Hoosiers",
-  "news": "Indiana list only reserves Karvala and Moody out; Missouri are without Mark Mitchell, ruled ineligible on Tuesday, plus Carey and Boateng.",
-  "numbers": "Indiana 12-0 (8-0 home), ranked 13th, last six all won including 91-71 at Iowa and 82-80 v UCF. Missouri 7-4, last six L L L W W W, losing 64-97 to Kansas and 75-83 to Nebraska.",
+  "news": "Indiana list only Karvala and Moody out, with nothing newer; Missouri are without Mark Mitchell, ruled ineligible on 15 December, plus Carey and Boateng.",
+  "numbers": "Indiana 12-0, home 8-0, last win 82-80 over UCF on 12 December. Missouri 7-4, lost to Pittsburgh, Kansas and Nebraska in their last three.",
   "pick": "Indiana Hoosiers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Indiana are unbeaten in twelve and eight from eight at home; Missouri have lost three straight and forward Mark Mitchell was ruled ineligible.",
   "sources": [
    {
-    "title": "Mizzou prepares for pair of ranked tests without Mark Mitchell, ABC17",
+    "title": "Mizzou prepares for pair of ranked tests without All-SEC forward Mark Mitchell",
     "url": "https://abc17news.com/sports/2026/12/16/mizzou-prepares-for-pair-ranked-tests-without-all-sec-forward-mark-mitchell/"
    },
    {
-    "title": "Missouri at Indiana matchup, Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
+    "title": "Missouri at Indiana, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
    },
    {
-    "title": "Missouri at Indiana, Sportbusy",
-    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
+    "title": "Missouri v Indiana matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
    }
   ],
   "sport": "ncaab",
@@ -510,21 +514,25 @@
   "start": "2026-12-18T02:30:00Z"
  },
  "ncaab|stony brook seawolves|new haven chargers": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "New Haven Chargers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Stony Brook Seawolves",
-  "news": "No team news found for either side.",
-  "numbers": "Stony Brook 9-3, home 7-0. New Haven 6-6, away 0-4.",
+  "news": "No player is listed as injured, out or doubtful for either side on the game pages.",
+  "numbers": "Stony Brook 9-3, home 7-0, away 2-3. New Haven 6-6, home 5-2, away 0-4.",
   "pick": "Stony Brook Seawolves",
-  "reads": 1,
+  "reads": 2,
   "reason": "Stony Brook are 9-3 and unbeaten in seven at home; New Haven are 6-6 and have lost all four away.",
   "sources": [
    {
-    "title": "New Haven at Stony Brook, SportBusy",
+    "title": "New Haven at Stony Brook, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14522586-new-haven-chargers-at-stony-brook-seawolves-2026-12-18/"
+   },
+   {
+    "title": "New Haven at Stony Brook: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/chargers-seawolves-2026-12-18/simulation"
    }
   ],
   "sport": "ncaab",
@@ -552,29 +560,25 @@
   "start": "2026-12-18T00:00:00Z"
  },
  "ncaab|vanderbilt commodores|southern indiana screaming eagles": {
-  "at": "2026-12-18T06:50:52Z",
+  "at": "2026-12-18T20:44:31Z",
   "away": "Southern Indiana Screaming Eagles",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Vanderbilt Commodores",
-  "news": "Vanderbilt guard Gabe Nesmith has been out with an ankle injury since 1 November, before the unbeaten run; no injuries reported for Southern Indiana.",
-  "numbers": "Vanderbilt 11-0 (8-0 home), last six all won including 82-67 at Notre Dame and 109-59 v West Georgia. Southern Indiana 4-8 (1-6 away), last six W W L L L L, lost 61-97 at Texas.",
+  "news": "No player is listed as injured, out or doubtful for either side on the game pages.",
+  "numbers": "Vanderbilt 11-0, home 8-0, away 3-0, last three wins by 50, 17 and 15. Southern Indiana 4-8, home 3-2, away 1-6, beat Bellarmine by 7 on 16 December.",
   "pick": "Vanderbilt Commodores",
-  "reads": 1,
+  "reads": 2,
   "reason": "Unbeaten Vanderbilt have won all eleven, eight at home, and host a Southern Indiana side with four wins from twelve; no starter newly out.",
   "sources": [
    {
-    "title": "Southern Indiana at Vanderbilt matchup, Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390034"
-   },
-   {
-    "title": "S Indiana at Vanderbilt: point spread analysis, TeamRankings",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/screaming-eagles-commodores-2026-12-18/ats-analysis"
-   },
-   {
-    "title": "Southern Indiana at Vanderbilt, Sportbusy",
+    "title": "Southern Indiana at Vanderbilt, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478755-southern-indiana-screaming-eagles-at-vanderbilt-commodores-2026-12-18/"
+   },
+   {
+    "title": "S Indiana at Vanderbilt: Point Spread Analysis",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/screaming-eagles-commodores-2026-12-18/ats-analysis"
    }
   ],
   "sport": "ncaab",
