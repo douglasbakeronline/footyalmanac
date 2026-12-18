@@ -174,7 +174,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|air force falcons|alabama state hornets": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Alabama State Hornets",
   "by": "desk",
   "call": "banker",
@@ -183,7 +183,7 @@
   "news": "No team news found for either side.",
   "numbers": "Air Force 6-5, home 5-1, away 0-4. Alabama State 4-8, away 2-7.",
   "pick": "Air Force Falcons",
-  "reads": 1,
+  "reads": 2,
   "reason": "Air Force are 6-5 and 5-1 at home; Alabama State are 4-8 and have lost seven of nine away.",
   "sources": [
    {
@@ -195,7 +195,7 @@
   "start": "2026-12-19T01:30:00Z"
  },
  "ncaab|charleston cougars|northern colorado bears": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Northern Colorado Bears",
   "by": "desk",
   "call": "banker",
@@ -204,7 +204,7 @@
   "news": "No team news found for either side.",
   "numbers": "Charleston 7-5: lost 75-65 at Charlotte, 98-79 to Davidson and 81-74 at Belmont this month. Northern Colorado 6-6: beat Idaho and Eastern Washington, then lost 92-80 at Stanford.",
   "pick": "Charleston Cougars",
-  "reads": 1,
+  "reads": 2,
   "reason": "Charleston are 7-5 but have lost their last three Division I games; Northern Colorado are 6-6 and lost at Stanford this week.",
   "sources": [
    {
@@ -224,7 +224,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|idaho vandals|northwest indian redhawks": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Northwest Indian RedHawks",
   "by": "desk",
   "call": "doubt",
@@ -235,7 +235,7 @@
   "news": "No team news found; Idaho have not played since 12 December and go to Arizona State on Wednesday.",
   "numbers": "Idaho last six: beat Dickinson State 88-47, lost 69-61 at Washington State, 76-74 at Northern Colorado and 78-71 at Portland State, beat North Dakota State 93-68, lost 94-87 at South Dakota State. No record found for Northwest Indian.",
   "pick": "Idaho Vandals",
-  "reads": 1,
+  "reads": 2,
   "reason": "Idaho have won only two of their last six, losing at Washington State, Northern Colorado, Portland State and South Dakota State.",
   "sources": [
    {
@@ -247,7 +247,7 @@
   "start": "2026-12-19T02:00:00Z"
  },
  "ncaab|kansas state wildcats|little rock trojans": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Little Rock Trojans",
   "by": "desk",
   "call": "doubt",
@@ -255,14 +255,14 @@
    "standing"
   ],
   "home": "Kansas State Wildcats",
-  "news": "No team news found for either side.",
-  "numbers": "Kansas State 5-6, home 4-2. Little Rock 5-7, away 1-5.",
+  "news": "No injuries are listed for either side and nothing newer was found.",
+  "numbers": "Kansas State 5-6, home 4-2. Little Rock 5-7, away 1-5, lost 93-99 at home to Southern Illinois on 12 December.",
   "pick": "Kansas State Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Kansas State have a losing record at 5-6, barely better than Little Rock at 5-7, though Little Rock have won once in six away.",
   "sources": [
    {
-    "title": "Little Rock at Kansas State, SportBusy",
+    "title": "Little Rock at Kansas State, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478769-arkansas-little-rock-trojans-at-kansas-state-wildcats-2026-12-18/"
    }
   ],
@@ -270,7 +270,7 @@
   "start": "2026-12-19T01:00:00Z"
  },
  "ncaab|lsu tigers|high point panthers": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "High Point Panthers",
   "by": "desk",
   "call": "doubt",
@@ -278,14 +278,14 @@
    "standing"
   ],
   "home": "LSU Tigers",
-  "news": "No team news found for either side.",
-  "numbers": "LSU listed at 10-0, home 6-0. High Point listed at 13-0, home 9-0, away 1-0.",
+  "news": "No injuries are listed for either side and nothing newer was found.",
+  "numbers": "LSU 10-0, home 6-0. High Point 13-0, home 9-0, away 1-0.",
   "pick": "LSU Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "High Point arrive unbeaten at 13-0, a better record than LSU's ten wins without defeat, so the table does not separate them.",
   "sources": [
    {
-    "title": "High Point at LSU, SportBusy",
+    "title": "High Point at LSU, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478757-high-point-panthers-at-lsu-tigers-2026-12-18/"
    }
   ],
@@ -293,32 +293,32 @@
   "start": "2026-12-19T01:00:00Z"
  },
  "ncaab|missouri state bears|iowa state cyclones": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Iowa State Cyclones",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Missouri State Bears",
-  "news": "No injuries reported for either side; the game is on a neutral court in Kansas City.",
-  "numbers": "Iowa State 8-3: beat Alcorn State 96-50, Purdue 69-43, Iowa 73-61 away and NC Central 93-42 since losing to St. John's. Missouri State 5-5, lost 66-58 at Tarleton State last time out.",
+  "news": "Iowa State list Wiggins out for the season and Toure out, both long-standing; Missouri State's Trey Williams has missed three games with a viral infection and his status is unknown. Neutral court in Kansas City.",
+  "numbers": "Iowa State 8-3, four straight wins, beat Purdue 69-43, Iowa 73-61 and North Carolina Central 93-42. Missouri State 5-5, five straight defeats, lost 58-66 at Tarleton State on 12 December.",
   "pick": "Iowa State Cyclones",
-  "reads": 1,
+  "reads": 2,
   "reason": "Iowa State are 8-3 with four straight wins, including Purdue by 26 and at Iowa; Missouri State are 5-5 and lost at Tarleton State.",
   "sources": [
    {
-    "title": "Iowa State v Missouri State, SportBusy",
-    "url": "https://www.sportbusy.com/games/ncaam/14478770-iowa-state-cyclones-at-missouri-state-bears-2026-12-18/"
+    "title": "Iowa State v Missouri State matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390817"
    },
    {
-    "title": "Iowa State v Missouri State, ESPN Deportes",
-    "url": "https://espndeportes.espn.com/basquetbol/colegial-hombres/juego/_/juegoId/401909780/iowa-state-missouri-st"
+    "title": "Iowa State at Missouri State, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478770-iowa-state-cyclones-at-missouri-state-bears-2026-12-18/"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-19T02:30:00Z"
  },
  "ncaab|norfolk state spartans|virginia lynchburg dragons": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Virginia Lynchburg Dragons",
   "by": "desk",
   "call": "doubt",
@@ -329,7 +329,7 @@
   "news": "No team news found; Norfolk State played at Columbia on Wednesday and go to Drexel on Tuesday.",
   "numbers": "Norfolk State 4-10 to 12 December: lost at Washington, Seattle, Campbell and Hampton, beat Florida A&M and Newport News Apprentice; Wednesday's result at Columbia not found. No record found for Virginia Lynchburg.",
   "pick": "Norfolk State Spartans",
-  "reads": 1,
+  "reads": 2,
   "reason": "Norfolk State were 4-10 at last count, with two wins in six, and play on one day's rest after Wednesday's game at Columbia.",
   "sources": [
    {
@@ -345,7 +345,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|pacific tigers|southern jaguars": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Southern Jaguars",
   "by": "desk",
   "call": "banker",
@@ -354,7 +354,7 @@
   "news": "No team news found for either side.",
   "numbers": "Pacific 8-5, home 5-0. Southern 2-9, away 0-9.",
   "pick": "Pacific Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pacific are 8-5 and unbeaten in five at home; Southern are 2-9 and have lost all nine away.",
   "sources": [
    {
@@ -366,7 +366,7 @@
   "start": "2026-12-19T04:00:00Z"
  },
  "ncaab|pittsburgh panthers|georgia state panthers": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Georgia State Panthers",
   "by": "desk",
   "call": "banker",
@@ -375,7 +375,7 @@
   "news": "No team news found for either side.",
   "numbers": "Pittsburgh 11-1, home 6-0. Georgia State 5-8, away 1-4, lost last time out.",
   "pick": "Pittsburgh Panthers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pittsburgh are 11-1 and unbeaten in six at home; Georgia State are 5-8 with one win in five away.",
   "sources": [
    {
@@ -387,7 +387,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|richmond spiders|william & mary tribe": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "William & Mary Tribe",
   "by": "desk",
   "call": "banker",
@@ -396,7 +396,7 @@
   "news": "No team news found for either side.",
   "numbers": "Richmond 8-4, home 5-0. William & Mary 7-5, home 5-0, away 1-5.",
   "pick": "Richmond Spiders",
-  "reads": 1,
+  "reads": 2,
   "reason": "Richmond are 8-4 and unbeaten in five at home; William & Mary are 7-5 but have one win in six away.",
   "sources": [
    {
@@ -408,7 +408,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|saint mary's gaels|iona gaels": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Iona Gaels",
   "by": "desk",
   "call": "banker",
@@ -417,7 +417,7 @@
   "news": "No team news found for either side.",
   "numbers": "Saint Mary's 9-4, home 8-0. Iona 6-7, away 0-6, lost last time out.",
   "pick": "Saint Mary's Gaels",
-  "reads": 1,
+  "reads": 2,
   "reason": "Saint Mary's are 9-4 and unbeaten in eight at home; Iona are 6-7 and have lost all six away.",
   "sources": [
    {
@@ -429,20 +429,24 @@
   "start": "2026-12-19T03:00:00Z"
  },
  "ncaab|southern illinois salukis|northern iowa panthers": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Northern Iowa Panthers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Southern Illinois Salukis",
-  "news": "No team news found for either side.",
-  "numbers": "Southern Illinois 6-5, home 4-1. Northern Iowa 5-7, home 5-0, away 0-5.",
+  "news": "No injuries are reported for either side, and neither has played since 12 December.",
+  "numbers": "Southern Illinois 6-5, home 4-1, won their last three including 99-93 at Little Rock. Northern Iowa 5-7, away 0-5, lost 79-89 at UC Irvine on 11 December.",
   "pick": "Southern Illinois Salukis",
-  "reads": 1,
+  "reads": 2,
   "reason": "Southern Illinois are 6-5 and 4-1 at home; Northern Iowa are 5-7 and have lost all five away.",
   "sources": [
    {
-    "title": "Northern Iowa at Southern Illinois, SportBusy",
+    "title": "Northern Iowa at Southern Illinois matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/393984"
+   },
+   {
+    "title": "Northern Iowa at Southern Illinois, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14489786-northern-iowa-panthers-at-southern-illinois-salukis-2026-12-18/"
    }
   ],
@@ -450,7 +454,7 @@
   "start": "2026-12-19T01:00:00Z"
  },
  "ncaab|stanford cardinal|san josé state spartans": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "San José State Spartans",
   "by": "desk",
   "call": "banker",
@@ -459,7 +463,7 @@
   "news": "No team news found for either side.",
   "numbers": "Stanford 8-4, home 8-0, beat Northern Colorado 92-80 this week. San Jose State 7-4, home 5-2, away 1-1.",
   "pick": "Stanford Cardinal",
-  "reads": 1,
+  "reads": 2,
   "reason": "Stanford are 8-4 and unbeaten in eight at home, beating Northern Colorado 92-80 this week; San Jose State are 7-4.",
   "sources": [
    {
@@ -475,7 +479,7 @@
   "start": "2026-12-19T03:00:00Z"
  },
  "ncaab|tulane green wave|mississippi valley state delta devils": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Mississippi Valley State Delta Devils",
   "by": "desk",
   "call": "banker",
@@ -484,7 +488,7 @@
   "news": "No team news found for either side.",
   "numbers": "Tulane 6-6, home 5-2. Mississippi Valley State 0-10, all ten away.",
   "pick": "Tulane Green Wave",
-  "reads": 1,
+  "reads": 2,
   "reason": "Tulane are only 6-6 but 5-2 at home; Mississippi Valley State have lost all ten games this season, every one away.",
   "sources": [
    {
@@ -496,7 +500,7 @@
   "start": "2026-12-19T00:30:00Z"
  },
  "ncaab|uc santa barbara gauchos|weber state wildcats": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "Weber State Wildcats",
   "by": "desk",
   "call": "banker",
@@ -505,7 +509,7 @@
   "news": "No team news found for either side.",
   "numbers": "UC Santa Barbara 9-1, home 6-0, won their last two. Weber State 4-8, away 1-6, lost last time out.",
   "pick": "UC Santa Barbara Gauchos",
-  "reads": 1,
+  "reads": 2,
   "reason": "UC Santa Barbara are 9-1 and unbeaten in six at home; Weber State are 4-8 with one win in seven away.",
   "sources": [
    {
@@ -517,7 +521,7 @@
   "start": "2026-12-19T02:00:00Z"
  },
  "ncaab|valparaiso beacons|siu edwardsville cougars": {
-  "at": "2026-12-18T12:51:00Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "SIU Edwardsville Cougars",
   "by": "desk",
   "call": "banker",
@@ -526,7 +530,7 @@
   "news": "No team news found for either side.",
   "numbers": "Valparaiso 7-4, led by JT Pettigrew and Rakim Chaney at about 16 points a game each. SIU Edwardsville 7-6, led by Jalen Haynes at 23.1 points a game.",
   "pick": "Valparaiso Beacons",
-  "reads": 1,
+  "reads": 2,
   "reason": "Valparaiso are 7-4 and at home to a 7-6 SIU Edwardsville side; no absence is reported for either team.",
   "sources": [
    {
@@ -542,7 +546,7 @@
   "start": "2026-12-19T00:00:00Z"
  },
  "ncaab|wichita state shockers|south carolina state bulldogs": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "away": "South Carolina State Bulldogs",
   "by": "desk",
   "call": "banker",
@@ -551,7 +555,7 @@
   "news": "No team news found for either side.",
   "numbers": "Wichita State 10-2, home 8-0. South Carolina State 4-8, away 2-6.",
   "pick": "Wichita State Shockers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Wichita State are 10-2 and unbeaten in eight at home; South Carolina State are 4-8 and have lost six of eight away.",
   "sources": [
    {
