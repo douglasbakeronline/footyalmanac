@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-championship-schedule: Championship opponent-adjusted ratings rejected; note only (tag pending)
+
+**What changed:** nothing in the model. A dated note, `claude/championship-schedule-2026-12-18.md`, and the tool that reproduces it.
+**Evidence:** en.2 walk-forward, paired bootstrap, live curve: opponent-adjusted season ratings are worse in every season at both mixes (2025-26 fit +0.0003 / +0.0010, p(worse) 0.69 / 0.76; 2024-25 +0.0002 / +0.0009; 2023-24 +0.0007 / +0.0016; 2026-27 confirm, 95 games, +0.0028 / +0.0061). Fails the gain gate on every season.
+**Files:** `RELEASES.md`, `claude/championship-schedule-2026-12-18.md`, `tools/championship_schedule.py`.
+**Not changed:** `engine.py`, any constant, calibration, the page.
+
 ## 2026-12-19-apisports-copy-age: API-Sports misses say how old their copy is (tag pending)
 
 **What changed:** the build log only. An "apiSports noGame:" miss read from an odds copy this build did not fetch says when that copy was read and whether the day's allowance kept it unread ("no bookmaker lists it yet), copy read 18 16:05 UTC, allowance spent"), and the "prices:" line names API-Sports' calls today per product against `AS_DAY`.
