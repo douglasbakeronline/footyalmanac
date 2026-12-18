@@ -1,0 +1,48 @@
+{
+ "nba|boston celtics|utah jazz": {
+  "at": "2026-12-18T12:51:00Z",
+  "away": "Utah Jazz",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boston Celtics",
+  "news": "Payton Pritchard is out and Derrick White and Paul George are day-to-day for Boston, with Jayson Tatum not listed; Utah list Darryn Peterson and Josh Green out.",
+  "numbers": "Celtics 19-8, home 9-2, 8-2 in their last ten, seven straight wins. Jazz 7-21, away 4-9, 4-6 in their last ten, three straight defeats.",
+  "pick": "Boston Celtics",
+  "reads": 1,
+  "reason": "Boston are 19-8 with seven straight wins and 9-2 at home; Utah are 7-21 and have lost three in a row.",
+  "sources": [
+   {
+    "title": "Utah Jazz at Boston Celtics, SportBusy",
+    "url": "https://www.sportbusy.com/games/nba/14330406-utah-jazz-at-boston-celtics-2026-12-18/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-19T00:30:00Z"
+ },
+ "ncaab|valparaiso beacons|siu edwardsville cougars": {
+  "at": "2026-12-18T12:51:00Z",
+  "away": "SIU Edwardsville Cougars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Valparaiso Beacons",
+  "news": "No team news found for either side.",
+  "numbers": "Valparaiso 7-4, led by JT Pettigrew and Rakim Chaney at about 16 points a game each. SIU Edwardsville 7-6, led by Jalen Haynes at 23.1 points a game.",
+  "pick": "Valparaiso Beacons",
+  "reads": 1,
+  "reason": "Valparaiso are 7-4 and at home to a 7-6 SIU Edwardsville side; no absence is reported for either team.",
+  "sources": [
+   {
+    "title": "SIU Edwardsville at Valparaiso, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14522591-southern-illinois-edwardsville-cougars-at-valparaiso-beacons-2026-12-18/"
+   },
+   {
+    "title": "SIU Edwardsville at Valparaiso, TeamRankings",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/cougars-beacons-2026-12-18/simulation"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:00:00Z"
+ }
+}
