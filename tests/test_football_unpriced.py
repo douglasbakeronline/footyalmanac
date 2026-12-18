@@ -201,6 +201,22 @@ class FootballUnpriced(unittest.TestCase):
         self.assertEqual(r["matched"], 1)
         self.assertNotIn("miss", r)
 
+    def test_af_spellings_romania(self):
+        """18 Dec 2026 (12:55 to 16:13 UTC builds): football-data's Liga I short
+        forms noFixture beside API-Football's full names: Univ. Craiova v Otelul
+        (78%, Card-reachable) and UTA Arad v U. Cluj. The other Craiova club
+        (FC U Craiova 1948) is never taken for Univ. Craiova."""
+        t = date.today().isoformat()
+        book = [{"bookmakers": [{"name": "Book A", "bets": [{"id": 1, "values": [
+            {"value": "Home", "odd": "1.40"}, {"value": "Draw", "odd": "4.3"}, {"value": "Away", "odd": "7.3"}]}]}]}]
+        day = [fx(130, t, "Universitatea Craiova", "O\u0163elul", hour=18), fx(131, t, "Uta Arad", "Universitatea Cluj", hour=15)]
+        L = [leg(t, "Univ. Craiova", "Otelul", "Liga I", hour=18), leg(t, "UTA Arad", "U. Cluj", "Liga I", hour=15)]
+        r = self.run_price(L, day, {130: book, 131: book})
+        self.assertEqual(r["matched"], 2)
+        self.assertNotIn("miss", r)
+        self.assertFalse(G.af_same("FC U Craiova 1948", "Univ. Craiova"))
+        self.assertFalse(G.af_same("CFR Cluj", "U. Cluj"))
+
     def test_af_spellings_26_nov(self):
         """26 Nov 2026 00:14 build: four board names noFixture beside their fixture
         (WSG Wattens, Rennes, Los Angeles FC, Dynamo), each club's every pool row
