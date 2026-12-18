@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-18T00:34:54Z",
+ "graded": "2026-12-18T01:35:01Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -227,10 +227,10 @@
    "ret": -0.0485
   },
   "notAtBook": {
-   "n": 450,
-   "won": 420,
-   "rate": 0.9333,
-   "quoted": 0.9203
+   "n": 451,
+   "won": 421,
+   "rate": 0.9335,
+   "quoted": 0.9202
   },
   "unchecked": {
    "n": 58,
@@ -293,10 +293,10 @@
      "ret": -0.0524
     },
     "notAtBook": {
-     "n": 428,
-     "won": 399,
-     "rate": 0.9322,
-     "quoted": 0.9227
+     "n": 429,
+     "won": 400,
+     "rate": 0.9324,
+     "quoted": 0.9226
     },
     "unchecked": {
      "n": 13,
@@ -779,8 +779,8 @@
    "ncaab|indiana hoosiers|missouri tigers|2026-12-18": 0,
    "ncaab|stony brook seawolves|new haven chargers|2026-12-18": -1,
    "football|fc barcelona|real sociedad de fútbol|2026-12-19": 1.12,
-   "nba|boston celtics|utah jazz|2026-12-19": -1,
-   "nba|san antonio spurs|chicago bulls|2026-12-19": -1,
+   "nba|boston celtics|utah jazz|2026-12-19": 1.12,
+   "nba|san antonio spurs|chicago bulls|2026-12-19": 1.12,
    "rugby|cardiff blues|dragons|2026-12-19": -1,
    "rugby|leicester tigers|sale sharks|2026-12-19": -1,
    "rugby|la rochelle|castres olympique|2026-12-19": -1,
@@ -853,12 +853,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 134,
-   "landed": 110,
-   "rate": 0.8209,
-   "model": 0.8262,
+   "legs": 135,
+   "landed": 111,
+   "rate": 0.8222,
+   "model": 0.8266,
    "fair": 0.7933,
-   "zModel": -0.17
+   "zModel": -0.14
   },
   "caution": {
    "legs": 101,
@@ -878,12 +878,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 120,
-    "landed": 101,
-    "rate": 0.8417,
-    "model": 0.8381,
-    "fair": 0.8065,
-    "zModel": 0.11
+    "legs": 121,
+    "landed": 102,
+    "rate": 0.843,
+    "model": 0.8384,
+    "fair": 0.8063,
+    "zModel": 0.14
    },
    "caution": {
     "legs": 60,

@@ -1,4 +1,34 @@
 {
+ "Alice Tubello v Ekaterina Alexandrova|Ekaterina Alexandrova": {
+  "at": "2026-12-18T01:33:11Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: Alexandrova's back injury that forced withdrawals from Charleston and Madrid was in April, and no current injury report for this match was found.",
+  "numbers": "Alexandrova is ranked 32 and Tubello 143 per Flashscore; Alexandrova's 2026 singles record is 23-26 on ESPN. Her 2026 back-injury withdrawals were in April and she has played events since, so they do not count as current absences.",
+  "reads": 1,
+  "reason": "Alexandrova, ranked about 32 against Tubello's 143, has no current injury or fatigue flag, so she has no flagged reason to lose.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ekaterina Alexandrova vs Alice Tubello live 18/12/2026 (Flashscore)",
+    "url": "https://www.flashscore.co/partido/tenis/alexandrova-ekaterina-dzbgeEFF/tubello-alice-Y5L9UXnn/"
+   },
+   {
+    "title": "Ekaterina Alexandrova Tournament Results (ESPN)",
+    "url": "https://www.espn.com/tennis/player/results/_/id/3182/ekaterina-alexandrova"
+   },
+   {
+    "title": "Anisimova, Alexandrova withdraw from Madrid due to injury (WTA)",
+    "url": "https://www.wtatennis.com/news/4490725/anisimova-alexandrova-withdraw-from-madrid-due-to-injury"
+   },
+   {
+    "title": "Alice Tubello vs Ekaterina Alexandrova H2H & Prediction",
+    "url": "https://www.stevegtennis.com/head-to-head/women/Alice_Tubello/Ekaterina_Alexandrova/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Brooklyn Nets v Orlando Magic|Orlando Magic": {
   "at": "2026-12-17T23:00:05Z",
   "call": "avoid",
@@ -131,6 +161,38 @@
    }
   ],
   "verdict": "against"
+ },
+ "Newcastle Falcons v Bath Rugby|Bath Rugby": {
+  "at": "2026-12-18T01:33:11Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Bath get Guy Pepper (captain) and Kepu Tuipulotu back, and Finn Russell and Will Stuart start after being rested in Europe. Winters and Offiah are out, and Newcastle make six changes with Christian Wade returning.",
+  "numbers": "Bath are 6th with 17 points from 6 games (3 won, 3 lost, points difference minus 23, 188 for and 211 against). Newcastle are 10th with 9 points (1 won, 5 lost, 142 for and 212 against). Bath's last league games read lost, won, lost, and they beat Cardiff 40-35 in Europe last weekend. Newcastle lost 53-21 at Gloucester, then beat Castres 52-38 in Europe.",
+  "reads": 1,
+  "reason": "Bath are only sixth of ten with three league defeats, so the table doesn't back them, even though bottom side Newcastle have won once and Bath named Russell and Arundell.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Team news: 50 up for Elliott against Bath - Newcastle Red Bulls",
+    "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+   },
+   {
+    "title": "Bath Rugby injury and availability latest for Newcastle Red Bulls - Yahoo Sports",
+    "url": "https://uk.sports.yahoo.com/news/bath-rugby-injury-availablity-latest-211828425.html"
+   },
+   {
+    "title": "Gallagher Prem Standings 2026-27 - ESPN",
+    "url": "https://www.espn.com/rugby/standings/_/league/267979"
+   },
+   {
+    "title": "The Prem team news: Christian Wade on try quest as Newcastle host Bath",
+    "url": "https://uk.headtopics.com/news/the-prem-team-news-christian-wade-on-try-quest-as-90825786"
+   }
+  ],
+  "verdict": "caution"
  },
  "Washington Wizards v New York Knicks|New York Knicks": {
   "at": "2026-12-17T20:34:51Z",
