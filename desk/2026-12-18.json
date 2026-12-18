@@ -218,6 +218,35 @@
   "sport": "ncaab",
   "start": "2026-12-18T01:00:00Z"
  },
+ "ncaab|indiana hoosiers|missouri tigers": {
+  "at": "2026-12-18T06:53:03Z",
+  "away": "Missouri Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Indiana Hoosiers",
+  "news": "Indiana list only reserves Karvala and Moody out; Missouri are without Mark Mitchell, ruled ineligible on Tuesday, plus Carey and Boateng.",
+  "numbers": "Indiana 12-0 (8-0 home), ranked 13th, last six all won including 91-71 at Iowa and 82-80 v UCF. Missouri 7-4, last six L L L W W W, losing 64-97 to Kansas and 75-83 to Nebraska.",
+  "pick": "Indiana Hoosiers",
+  "reads": 1,
+  "reason": "Indiana are unbeaten in twelve and eight from eight at home; Missouri have lost three straight and forward Mark Mitchell was ruled ineligible.",
+  "sources": [
+   {
+    "title": "Mizzou prepares for pair of ranked tests without Mark Mitchell, ABC17",
+    "url": "https://abc17news.com/sports/2026/12/16/mizzou-prepares-for-pair-ranked-tests-without-all-sec-forward-mark-mitchell/"
+   },
+   {
+    "title": "Missouri at Indiana matchup, Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
+   },
+   {
+    "title": "Missouri at Indiana, Sportbusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T22:30:00Z"
+ },
  "ncaab|iowa hawkeyes|bethune-cookman wildcats": {
   "at": "2026-12-17T20:49:02Z",
   "away": "Bethune-Cookman Wildcats",
@@ -423,5 +452,55 @@
   ],
   "sport": "nfl",
   "start": "2026-12-18T01:15:00Z"
+ },
+ "tennis|alice tubello|ekaterina alexandrova": {
+  "at": "2026-12-18T06:53:03Z",
+  "away": "Ekaterina Alexandrova",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Alice Tubello",
+  "news": "Nothing significant: neither player appears in the draw sheet's withdrawals and retirements notes.",
+  "numbers": "Alexandrova is seeded one and ranked 32, winning 6-3 6-3 and 7-5 6-2. Tubello is unseeded and beat Teichmann 6-7 6-4 6-1 and Sorribes Tormo 6-3 6-1.",
+  "pick": "Ekaterina Alexandrova",
+  "reads": 1,
+  "reason": "Top seed Alexandrova beat Falkowska and Ristic in straight sets; Tubello is unseeded, though she beat Teichmann and Sorribes Tormo this week.",
+  "sources": [
+   {
+    "title": "Limoges 125 main draw, WTA",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Open BLS de Limoges tournament rounds, CoreTennis",
+    "url": "https://www.coretennis.net/majic/pageServer/0r0100000c/en/tid/137284/Tournament-Rounds.html"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-18T14:30:00Z"
+ },
+ "tennis|jenny lim|shuai zhang": {
+  "at": "2026-12-18T06:53:03Z",
+  "away": "Shuai Zhang",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Jenny Lim",
+  "news": "Nothing significant: neither player appears in the draw sheet's withdrawals and retirements notes.",
+  "numbers": "Zhang is seeded four and ranked 95, winning 6-1 6-3 and 6-2 6-4 this week. Lim is an unseeded wildcard who beat Stefanini 6-4 6-4 and qualifier Kucmova 6-1 6-1.",
+  "pick": "Shuai Zhang",
+  "reads": 1,
+  "reason": "Fourth seed Zhang beat Avdeeva and Valdmannova in straight sets and meets wildcard Lim; no injury, retirement or withdrawal noted for either player.",
+  "sources": [
+   {
+    "title": "Limoges 125 main draw, WTA",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Open BLS de Limoges tournament rounds, CoreTennis",
+    "url": "https://www.coretennis.net/majic/pageServer/0r0100000c/en/tid/137284/Tournament-Rounds.html"
+   }
+  ],
+  "sport": "tennis",
+  "start": "2026-12-18T13:00:00Z"
  }
 }
