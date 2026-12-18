@@ -581,6 +581,14 @@ AF_SPELLINGS = {
     # 10 Dec 2026 (08:27 UTC build): Viking FK v Hamarkameratene, 13 Dec,
     # noFixture beside "Viking v Ham-Kam" (the club's own short name).
     "Hamarkameratene": "Ham-Kam",                          # Eliteserien
+    # 18 Dec 2026 (every build 12:55 to 16:13 UTC): football-data's Liga I
+    # short forms (Romania reaches the board from football-data alone,
+    # sources.FDX, since the 14 Dec next-round fix) noFixture beside
+    # API-Football's full names: Univ. Craiova v Otelul (21 Dec, 78%,
+    # Card-reachable) and UTA Arad v U. Cluj. The build's bulk match prices
+    # both on its fuzzy score; the Card's exact match did not.
+    "Univ. Craiova": "Universitatea Craiova",              # Liga I
+    "U. Cluj": "Universitatea Cluj",                       # Liga I
 }
 
 

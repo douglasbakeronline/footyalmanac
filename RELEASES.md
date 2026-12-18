@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-romania-spellings: Liga I's short names priced for the Card (tag pending)
+
+**What changed:** two football-data Liga I spellings in `groupings.AF_SPELLINGS`: "Univ. Craiova" (API-Football "Universitatea Craiova") and "U. Cluj" ("Universitatea Cluj"). Every build from 12:55 to 16:13 UTC on 18 Dec named both under "football noFixture:" beside their own fixture, so Univ. Craiova v Otelul (21 Dec, 78%, Card-reachable) sat in "football Card unpriced:" and the pool as an estimate while the board row beside it carried API-Football's price (the build's bulk match reads a fuzzy score; the Card's one-fixture match is exact). Romania reaches the board only since the 14 Dec next-round fix, so more of these clubs' legs are coming.
+**Evidence:** the 18 Dec build logs; on the pool from 30 Oct the two Romanian rows left unpriced are exactly these clubs' (33 others priced).
+**Tests:** `tests/test_football_unpriced.py` `test_af_spellings_romania` (both pairs priced; FC U Craiova 1948 and CFR Cluj never taken for them); nametest and the full suite pass.
+**Files:** `groupings.py`, `tests/test_football_unpriced.py`, `RELEASES.md`.
+**Not changed:** any model, constant or Card rule (`CARD_RULE` 14); the build's bulk matcher.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-office-review: office review and next week's priorities (tag pending)
 
 **What changed:** nothing a reader sees. `claude/office-review-2026-12-18.md` covers 10 to 18 Dec.
