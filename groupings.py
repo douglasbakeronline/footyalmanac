@@ -1966,12 +1966,43 @@ def _pw_sport_ids(L, events):
         if sid is None: continue
         h, a = norm(ev.get("home", "")), norm(ev.get("away", ""))
         if h and a: idx.setdefault(frozenset((h, a)), Counter())[sid] += 1
+    # 18 Dec 2026: a board game the feed spells another way (the board's
+    # Newcastle Falcons v Bath Rugby, Pinnacle's Newcastle Red Bulls v Bath)
+    # is read through pw_same against the events starting within PW_SID_H of
+    # it, so rugby's id is told as soon as one of its games is priced: the
+    # 18 Dec 01:35 build read none and named basketball and hockey Lions,
+    # Dragons and Bulls beside every URC leg
+    by_hour = defaultdict(list)
+    for ev in events:
+        if _pw_sid(ev) is None: continue
+        st = parse(ev.get("starts") or ev.get("start_ts"))
+        if st: by_hour[int(st.timestamp() // 3600)].append((st, ev))
     for l in L:
         names = l.get("players") or [l.get("home"), l.get("away")]
         if not l.get("sport") or len(names) != 2 or not all(names): continue
         c = idx.get(frozenset((norm(names[0]), norm(names[1]))))
+        if not c: c = _pw_spelt(names, parse(l.get("when")), by_hour)
         if c: by[l["sport"]].update(c)
     return {sp: c.most_common(1)[0][0] for sp, c in sorted(by.items())}
+
+
+PW_SID_H = 3   # a spelt-another-way event this close to a board game's start is that game
+
+
+def _pw_spelt(names, t, by_hour):
+    """The sport ids of events within PW_SID_H of `t` whose two names are the
+    board game's under pw_same, either order (a Counter, empty when none)."""
+    c = Counter()
+    if not t: return c
+    h0 = int(t.timestamp() // 3600)
+    for h in range(h0 - PW_SID_H, h0 + PW_SID_H + 1):
+        for st, ev in by_hour.get(h, ()):
+            if abs((st - t).total_seconds()) > PW_SID_H * 3600: continue
+            a, b = ev.get("home", ""), ev.get("away", "")
+            if (pw_same(a, names[0]) and pw_same(b, names[1])) or \
+                    (pw_same(a, names[1]) and pw_same(b, names[0])):
+                c[_pw_sid(ev)] += 1
+    return c
 
 
 def _pw_of_sport(ev, sport, sids):
