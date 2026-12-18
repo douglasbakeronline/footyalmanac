@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-17T23:01:03Z",
+ "graded": "2026-12-18T00:34:54Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -359,15 +359,6 @@
    }
   },
   "picks": {
-   "ncaab|the citadel bulldogs|south carolina upstate spartans|2026-11-26": 0,
-   "ncaab|george mason patriots|longwood lancers|2026-11-26": 0,
-   "ncaab|nc state wolfpack|norfolk state spartans|2026-11-26": 0,
-   "ncaab|wisconsin badgers|northeastern huskies|2026-11-26": 0,
-   "ncaab|montana state bobcats|northwest indian redhawks|2026-11-26": -1,
-   "ncaab|new mexico lobos|mississippi valley state delta devils|2026-11-26": 0,
-   "ncaab|utsa roadrunners|army black knights|2026-11-26": 1.1,
-   "football|real estelí|rancho santana|2026-11-26": 1.11,
-   "football|managua|walter ferretti|2026-11-26": 1.83,
    "football|diriangén|matagalpa|2026-11-27": 1.22,
    "ncaab|vanderbilt commodores|southern jaguars|2026-11-27": 1.0,
    "ncaab|missouri tigers|arkansas-pine bluff golden lions|2026-11-27": 0,
@@ -841,7 +832,23 @@
    "ncaab|saint louis billikens|jackson state tigers|2026-12-20": -1,
    "ncaab|nebraska cornhuskers|fairleigh dickinson knights|2026-12-20": -1,
    "ncaab|tennessee volunteers|marist red foxes|2026-12-20": -1,
-   "ncaab|north texas mean green|bethune-cookman wildcats|2026-12-20": -1
+   "ncaab|north texas mean green|bethune-cookman wildcats|2026-12-20": -1,
+   "nba|new orleans pelicans|san antonio spurs|2026-12-21": -1,
+   "ncaab|missouri tigers|illinois fighting illini|2026-12-21": -1,
+   "ncaab|unc greensboro spartans|carolina university bruins|2026-12-21": -1,
+   "ncaab|winthrop eagles|toccoa falls eagles|2026-12-21": -1,
+   "ncaab|miami hurricanes|south carolina upstate spartans|2026-12-21": -1,
+   "ncaab|morehead state eagles|kentucky christian knights|2026-12-21": -1,
+   "ncaab|texas a&m aggies|north florida ospreys|2026-12-21": -1,
+   "ncaab|florida international panthers|trinity college of jacksonville eagles|2026-12-21": -1,
+   "ncaab|notre dame fighting irish|le moyne dolphins|2026-12-21": -1,
+   "ncaab|michigan wolverines|detroit mercy titans|2026-12-21": -1,
+   "ncaab|east carolina pirates|virginia lynchburg dragons|2026-12-21": -1,
+   "ncaab|vanderbilt commodores|milwaukee panthers|2026-12-21": -1,
+   "ncaab|western illinois leathernecks|east west phantoms|2026-12-21": -1,
+   "ncaab|virginia tech hokies|vmi keydets|2026-12-21": -1,
+   "ncaab|purdue boilermakers|california baptist lancers|2026-12-21": -1,
+   "ncaab|iowa state cyclones|northern arizona lumberjacks|2026-12-21": -1
   }
  },
  "cardContext": {
@@ -862,12 +869,12 @@
    "zModel": -1.53
   },
   "against": {
-   "legs": 13,
-   "landed": 11,
-   "rate": 0.8462,
-   "model": 0.6903,
-   "fair": 0.6635,
-   "zModel": 1.23
+   "legs": 14,
+   "landed": 12,
+   "rate": 0.8571,
+   "model": 0.6858,
+   "fair": 0.6604,
+   "zModel": 1.4
   },
   "rule2": {
    "clear": {
@@ -887,12 +894,12 @@
     "zModel": -0.24
    },
    "against": {
-    "legs": 13,
-    "landed": 11,
-    "rate": 0.8462,
-    "model": 0.6903,
-    "fair": 0.6635,
-    "zModel": 1.23
+    "legs": 14,
+    "landed": 12,
+    "rate": 0.8571,
+    "model": 0.6858,
+    "fair": 0.6604,
+    "zModel": 1.4
    }
   }
  },
@@ -1342,7 +1349,7 @@
   }
  },
  "cardWithdrawn": {
-  "groups": 21,
+  "groups": 22,
   "settled": 21,
   "won": 8,
   "expected": 8.5536,
