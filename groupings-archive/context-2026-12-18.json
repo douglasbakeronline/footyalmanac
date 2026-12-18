@@ -1,29 +1,24 @@
 {
  "Al Kuwait v Kazma|Al Kuwait": {
-  "at": "2026-12-18T06:50:52Z",
-  "by": "desk",
+  "at": "2026-12-18T11:09:30Z",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "No team news or injury list found for either side; Al Kuwait have no other fixture within four days.",
-  "numbers": "Al Kuwait 1st, 28 points from 10 (9-1-0), goals 36-7, last five W D W W L, last home league games won 4-1 and 2-0. Kazma 3rd or 4th, 20 points (6-2-2), goals 19-11, last five W L L W D.",
-  "reads": 1,
+  "numbers": "Al Kuwait are 1st with 22 points from eight league games, with 30 goals for and 6 against, and seven wins, one draw and no defeats. Kazma are 3rd with 17 points from eight, with 16 goals for and 9 against, and five wins, two draws and one defeat. One source lists Kazma 4th, which would make the gap three places.",
+  "reads": 2,
   "reason": "Al Kuwait lead unbeaten with nine wins from ten, but Kazma are a top-four side only two or three places below them.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Kuwait vs Kazma, 18 Dec 2026, Football Predictions",
-    "url": "https://footballpredictions.ai/football-predictions/al-kuwait-vs-kazma-predictions-tips-18-dec-2026/"
+    "title": "Scorebat: Al Kuwait vs Kazma live score and preview",
+    "url": "https://www.scorebat.com/al-kuwait-vs-kazma-live-stream/"
    },
    {
-    "title": "Kuwait SC v Kazma SC, Oddspedia",
-    "url": "https://oddspedia.com/football/al-kuwait-kazma-139763"
-   },
-   {
-    "title": "Kuwait SC vs Kazma, FotMob",
-    "url": "https://www.fotmob.com/matches/kuwait-sc-vs-kazma/9i7nkma"
+    "title": "Sofascore: Al Kuwait SC vs Kazma SC live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/kazma-sc-al-kuwait-sc/Aansenq"
    }
   ],
   "verdict": "caution"
@@ -147,6 +142,36 @@
   ],
   "verdict": "against"
  },
+ "Charleston Cougars v Northern Colorado Bears|Charleston Cougars": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no current 2026-27 injury report or confirmed line-ups were found, and the Charleston injury pages found cover the 2025-26 season.",
+  "numbers": "Charleston are 7-5 and score 88.7 points per game but allow 75.7; their last game was an 81-74 loss at Belmont. Northern Colorado are 6-6 (one source says 6-5) and score 77.3 per game, allow 75.9, and are 0-4 on the road. Last-six results and league table positions for 2026-27 were not found for either side.",
+  "reads": 1,
+  "reason": "No flag found: Charleston is 7-5 at home, has no current absences reported, and no fixture rotation or travel issue was found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Charleston (SC) vs. Northern Colorado: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/18/charleston-sc-vs-northern-colorado-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "College of Charleston Hosts Northern Colorado in Cancun Challenge Cross-Play Game - News Usa Today",
+    "url": "https://news-usa.today/college-of-charleston-hosts-northern-colorado-in-cancun-challenge-cross-play-game/"
+   },
+   {
+    "title": "Northern Colorado Bears vs Charleston Cougars Prediction, 12/18/2026 College Basketball Picks - Docsports",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/northern-colorado-bears-vs-charleston-cougars-prediction-12-18-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Northern Colorado Bears Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2458/northern-colorado-bears"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Detroit Pistons v Cleveland Cavaliers|Detroit Pistons": {
   "at": "2026-12-18T00:30:52Z",
   "call": "avoid",
@@ -213,6 +238,36 @@
    }
   ],
   "verdict": "against"
+ },
+ "Florida Gators v Grand Canyon Lopes|Florida Gators": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Starting point guard Boogie Fland is out with a lingering shoulder injury, missing a fifth straight game, but Florida beat Georgia Tech and Vermont without him.",
+  "numbers": "Florida is 9-2 and No. 7 in the AP poll, with Thomas Haugh averaging 15.4 points. Grand Canyon is 10-1 and 53rd in KenPom. I found no goals-or-points for and against totals or last-six results for either side.",
+  "reads": 1,
+  "reason": "No flags: Boogie Fland's shoulder absence is covered because Florida has won most recent games without him, and Florida is ranked No. 7 against an unranked Grand Canyon.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 7 Florida Gators and the Grand Canyon Antelopes play in Jacksonville, Florida - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-7-florida-gators-grand-092328101.html"
+   },
+   {
+    "title": "3 takeaways from No. 9 Florida's win over Georgia Tech - The Independent Florida Alligator",
+    "url": "https://www.alligator.org/article/2026/12/florida-mens-basketball-takeaways"
+   },
+   {
+    "title": "Florida Versus Grand Canyon Basketball Preview - Gator Country",
+    "url": "https://www.gatorcountry.com/florida-gators-basketball/florida-versus-grand-canyon-basketball-preview/"
+   },
+   {
+    "title": "No. 7 Florida vs Grand Canyon (Friday, 6 pm) - Florida Gators",
+    "url": "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026"
+   }
+  ],
+  "verdict": "clear"
  },
  "Indiana Hoosiers v Missouri Tigers|Indiana Hoosiers": {
   "at": "2026-12-18T06:53:03Z",
@@ -297,6 +352,36 @@
    }
   ],
   "verdict": "against"
+ },
+ "LSU Tigers v High Point Panthers|LSU Tigers": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Head coach Will Wade serves a three-game suspension starting with the December 22 game, and High Point's guard Skyy Clark was ruled ineligible; no LSU injuries were reported for this game.",
+  "numbers": "LSU are 11-0 and unbeaten, scoring 89.4 points per game with 36% three-point shooting, and are ranked No. 5. High Point are also unbeaten (13-0 in one source), scoring 83.5 and allowing 62.3 per game. I found no reliable goals-against or last-six breakdown for LSU.",
+  "reads": 1,
+  "reason": "LSU are unbeaten favourites with no reported injuries; coach Wade's suspension only begins December 22, after this game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "High Point vs. LSU Basketball Prediction: Friday, December 18, 2026",
+    "url": "https://vsin.com/college-basketball/high-point-vs-lsu-basketball-prediction-friday-december-18-2026/"
+   },
+   {
+    "title": "High Point vs LSU Odds, Picks & Preview",
+    "url": "https://www.predictem.com/college-basketball/high-point-vs-lsu-odds-picks-preview-dec-18-2026/"
+   },
+   {
+    "title": "LSU Men's Basketball Team Just Lost A Win, But Not A Game, In Eyes Of NCAA, SEC And LSU",
+    "url": "https://www.tigerrag.com/lsu-mens-basketball-team-just-lost-a-win-but-not-a-game-in-eyes-of-ncaa-sec-and-lsu/"
+   },
+   {
+    "title": "High Point vs LSU Prediction & Picks: College Basketball 12/18 & 12/19",
+    "url": "https://www.sportsgamblingpodcast.com/2026/12/18/high-point-vs-lsu-prediction-12-18-12-19-2026/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Miami Heat v LA Clippers|Miami Heat": {
   "at": "2026-12-18T04:45:46Z",
@@ -394,6 +479,94 @@
   ],
   "verdict": "caution"
  },
+ "Richmond Spiders v William & Mary Tribe|Richmond Spiders": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no current injury, suspension or coaching change was reported for either side, though I found no 2026-27 injury report.",
+  "numbers": "Richmond is 8-4 with five wins in its last six and is 5-0 at home, averaging about 82.7 points per game. William & Mary is 7-5, averaging about 82.9 points, and lost 84-69 at Delaware on Dec. 10. I found no current league table for either side.",
+  "reads": 1,
+  "reason": "Richmond is 8-4, has won five of six and is 5-0 at home, with no reported injuries or rotation concerns found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "William & Mary Tribe vs Richmond Spiders Prediction, 12/18/2026 College Basketball Picks",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/william-mary-tribe-vs-richmond-spiders-prediction-12-18-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "William & Mary Tries to End 26-Year Richmond Road Drought",
+    "url": "https://bytewire.news/william-mary-tries-to-end-26-year-richmond-road-drought/"
+   },
+   {
+    "title": "Richmond Spiders vs William & Mary Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-19-12-2026-richmond-spiders-william-mary-tribe-prediction"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "San Antonio Spurs v Chicago Bulls|San Antonio Spurs": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "De'Aaron Fox and Keldon Johnson are out for San Antonio with hamstring strains, and Caleb Wilson is out for Chicago with a hand fracture.",
+  "numbers": "San Antonio are 23-5, first in the West, 11-3 at home, averaging 115.3 points and allowing 108.3 over their last 10. Chicago are 11-15, eighth in the East, and have split their last five games, winning twice.",
+  "reads": 1,
+  "reason": "Spurs have only one day between games after Toronto, and Fox and Keldon Johnson are out, though San Antonio has won without both recently.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Chicago Bulls @ San Antonio Spurs preview (ESPN)",
+    "url": "https://www.espn.com/nba/preview/_/gameId/401910144"
+   },
+   {
+    "title": "Bulls vs. Spurs: free picks & statistics 12/19/2026 (RealGM)",
+    "url": "https://basketball.realgm.com/betting/picks/chicago-bulls-vs-san-antonio-spurs-prediction-12-18-2026/"
+   },
+   {
+    "title": "Bulls vs. Spurs Injury Report: 4 Players Ruled Out (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/nba/articles/bulls-vs-spurs-injury-report-231100711.html"
+   },
+   {
+    "title": "Spurs schedule and standings (ESPN)",
+    "url": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Southern Illinois Salukis v Northern Iowa Panthers|Southern Illinois Salukis": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, suspension or rotation report for either Southern Illinois or Northern Iowa was found.",
+  "numbers": "Southern Illinois is 6-5 overall, averaging 82.45 points scored and 74.64 conceded per game. Northern Iowa is 5-7, 0-5 on the road, averaging 76.33 scored and 79.92 conceded; neither side's last six results were found, and both are 0-0 in the MVC.",
+  "reads": 1,
+  "reason": "Southern Illinois is 6-5 and 4-1 at home, facing a Northern Iowa side winless in five road games, with no reported absences or rotation issues.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Panther men's basketball opens MVC play Friday at Southern Illinois - UNI Athletics",
+    "url": "https://unipanthers.com/news/2026/12/16/mens-basketball-panther-mens-basketball-opens-mvc-play-friday-at-southern-illinois"
+   },
+   {
+    "title": "Northern Iowa vs Southern Illinois Basketball Prediction",
+    "url": "https://bangthebook.com/northern-iowa-panthers-vs-southern-illinois-salukis-prediction-2026-12-18/"
+   },
+   {
+    "title": "Southern Illinois Salukis vs Northern Iowa Panthers Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-19-12-2026-southern-illinois-salukis-northern-iowa-panthers-prediction"
+   },
+   {
+    "title": "Northern Iowa visits Southern Illinois after Haynes' 34-point showing - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/northern-iowa-visits-southern-illinois-092455526.html"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Ulster v Ospreys|Ulster": {
   "at": "2026-12-18T06:58:03Z",
   "by": "desk",
@@ -426,6 +599,36 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Valparaiso Beacons v SIU Edwardsville Cougars|Valparaiso Beacons": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Valparaiso: 7-4 overall, 5-0 at home, averaging about 82.5 points; recent results include losses at UNC Wilmington and UIC, and I found no points-allowed figure. SIU Edwardsville: 7-6, 2nd in the OVC, averaging about 72.3 scored and 65.4 allowed, and winless on the road.",
+  "reads": 1,
+  "reason": "No flags: Valparaiso is unbeaten at home, 7-4 overall, and favoured by KenPom; no injury or rotation reports found for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SIU Edwardsville vs Valparaiso Basketball Prediction",
+    "url": "https://bangthebook.com/siu-edwardsville-cougars-vs-valparaiso-beacons-prediction-2026-12-18/"
+   },
+   {
+    "title": "The Final Cat-Down: Valpo Looks to Complete Cougar Sweep Against SIUE",
+    "url": "https://bryanfoley2.substack.com/p/the-final-cat-down-valpo-looks-to"
+   },
+   {
+    "title": "SIU Edwardsville Cougars vs Valparaiso Beacons Prediction, 12/18/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/siu-edwardsville-cougars-vs-valparaiso-beacons-prediction-12-18-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "SIU Edwardsville Cougars fixtures, results & news",
+    "url": "https://pulsescore.co/team/basketball/mens-college-basketball/2565"
+   }
+  ],
+  "verdict": "clear"
  },
  "Vanderbilt Commodores v Southern Indiana Screaming Eagles|Vanderbilt Commodores": {
   "at": "2026-12-18T06:50:52Z",

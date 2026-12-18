@@ -1,0 +1,67 @@
+{
+ "Buxton v Southport|Buxton": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant on injuries; Southport appointed Calum McIntyre as manager on 29 October and beat Fulwood Amateur 5-1 in the Trophy on 15 December.",
+  "numbers": "Buxton were 13th on 30 points from 21 games, with 37 scored and 37 conceded. Their last five found were W1-0 at Hereford, W3-1 v Spalding, W1-0 v Telford, L1-3 v Hednesford and D2-2 at Scarborough. Southport were 23rd on 11 points from 17 games, with 17 scored and 33 conceded, in a table from mid-November. I found no recent league form for them.",
+  "reads": 1,
+  "reason": "Buxton sit 13th of 24, in the bottom half, despite wins at Hereford and Spalding. Southport are near the bottom under new boss McIntyre, but the table doesn't back Buxton.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National League North Table: Buxton vs Southport",
+    "url": "https://www.skysports.com/football/buxton-vs-southport/table/567708"
+   },
+   {
+    "title": "Enterprise National League North - Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/national-league-north"
+   },
+   {
+    "title": "National League North Table: Merthyr Town vs Spennymoor Town",
+    "url": "https://www.skysports.com/football/merthyr-town-vs-spennymoor-town/table/567714"
+   },
+   {
+    "title": "Southport vs Buxton FC, 2026-02-17 - National League North",
+    "url": "https://www.telefootball.net/US/Southport-Buxton-FC-2026-02-17-622028.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Merthyr Town v Spennymoor Town|Merthyr Town": {
+  "at": "2026-12-18T11:09:30Z",
+  "call": "avoid",
+  "flags": [
+   "standing",
+   "manager"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Steve Watson takes charge of Spennymoor for the first time after a 292-mile trip, their longest away journey of the season, and I found no injury or suspension news for either side.",
+  "numbers": "Merthyr Town: 20th, 23 points from 21, scored 26 and conceded 33, league last six W L W L D L (order unclear), with a 4-3 FA Trophy win over Woking on 12 Dec. Spennymoor Town: 24th, 14 points from 21, scored 19 and conceded 46, last six L D L W L L.",
+  "reads": 1,
+  "reason": "Merthyr sit 20th, in the bottom half and only four places above 24th-placed Spennymoor. The visitors also play their first game under new manager Steve Watson.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-2027 National League North Table",
+    "url": "https://thefishy.co.uk/leaguetable.php?table=22"
+   },
+   {
+    "title": "Merthyr Town vs Spennymoor Town - National League North",
+    "url": "https://onefootball.com/en/match/2709347"
+   },
+   {
+    "title": "Ticket Info: Merthyr Town (A) - Spennymoor Town FC",
+    "url": "https://spennymoortownfc.co.uk/2026/12/15/ticket-info-merthyr-town/"
+   },
+   {
+    "title": "Tribe, Evans bring Festive Cheer (Wales Sports Round-up)",
+    "url": "https://ewegottalove.com/tribe-evans-bring-festive-cheer/"
+   }
+  ],
+  "verdict": "against"
+ }
+}
