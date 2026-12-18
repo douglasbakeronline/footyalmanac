@@ -1,4 +1,34 @@
 {
+ "Al Kuwait v Kazma|Al Kuwait": {
+  "at": "2026-12-18T04:45:46Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No confirmed injury, suspension or line-up information for this fixture was found.",
+  "numbers": "A recent AFC roundup has Al Kuwait top with 25 points and Kazma on 20, but other pages list Kazma differently. ScoreBat has Al Kuwait with 30 goals scored and 6 conceded and Kazma with 16 scored and 9 conceded over eight games, and no page gave a verified last-six sequence for either side this season.",
+  "reads": 1,
+  "reason": "No reliable current team news found, and sources conflict on league standings and goals, so this pick should stay off the accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "West Asia Wrap: Al Nassr go level; Al Jazira go top",
+    "url": "https://the-afc.com/en/more/domestic_leagues.html/news/west-asia-wrap-al-nassr-go-level-al-jazira-go-top"
+   },
+   {
+    "title": "Al Kuwait vs Kazma Live Score and Live Video - ScoreBat",
+    "url": "https://www.scorebat.com/al-kuwait-vs-kazma-live-stream/"
+   },
+   {
+    "title": "Al Kuwait SC Kazma SC live score, H2H and lineups - Sofascore",
+    "url": "https://www.sofascore.com/football/match/kazma-sc-al-kuwait-sc/Aansenq"
+   },
+   {
+    "title": "Al Kuwait SC vs Kazma Live Stream - footballstreams",
+    "url": "https://www.footballstreams.com/matches/al-kuwait-sc-vs-kazma-20261031"
+   }
+  ],
+  "verdict": "unread"
+ },
  "Alice Tubello v Ekaterina Alexandrova|Ekaterina Alexandrova": {
   "at": "2026-12-18T01:33:11Z",
   "call": "banker",
@@ -161,6 +191,36 @@
    }
   ],
   "verdict": "against"
+ },
+ "Miami Heat v LA Clippers|Miami Heat": {
+  "at": "2026-12-18T04:45:46Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Heat have no injuries, including Giannis Antetokounmpo, who missed one game with toe soreness on Dec 7. Clippers are without Bradley Beal and Jordan Miller, and Yanic Konan Niederhauser is listed out or day-to-day with a toe injury.",
+  "numbers": "Heat 17-9, third in the East, 1.5 games behind Boston, 8-2 over their last 10 (one source says 7-3), and lost 113-106 at Memphis on Wednesday after beating the Knicks 104-98 on Dec 12. Clippers 5-20, 14th in the West, scoring 109.3 and allowing 115.3 per game, 1-9 in their last 10 and 1-12 away.",
+  "reads": 1,
+  "reason": "Heat are 17-9 with nobody injured and play at home; the Clippers are 5-20 on a five-game skid, 1-12 on the road, without Bradley Beal.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Clippers vs. Heat Injury Report: 4 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/miami-heat/la-clippers-vs-miami-heat-injury-report-december-18-2026"
+   },
+   {
+    "title": "Clippers at Heat Friday, December 18: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-18-lac-at-mia"
+   },
+   {
+    "title": "Clippers vs Heat Prediction, Picks and Odds for December 18",
+    "url": "https://statz.ai/nba/news/la-clippers-vs-miami-heat-prediction-picks-odds-december-18-2026"
+   },
+   {
+    "title": "Los Angeles Clippers Playoffs 2027: Seed, Series, Standings & Results",
+    "url": "https://nbaplayoffpass.com/team/los-angeles-clippers/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Newcastle Falcons v Bath Rugby|Bath Rugby": {
   "at": "2026-12-18T01:33:11Z",

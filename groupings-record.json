@@ -1,23 +1,23 @@
 {
- "graded": "2026-12-18T01:35:01Z",
+ "graded": "2026-12-18T04:50:06Z",
  "overall": {
   "groups": 168,
-  "settled": 167,
-  "won": 49,
-  "z": -2.15,
+  "settled": 168,
+  "won": 50,
+  "z": -2.05,
   "lost": 118,
-  "pending": 1,
-  "legs": 580,
-  "legsWon": 416,
-  "returned": 123.5,
-  "staked": 167,
-  "returnedBest": 127.19,
+  "pending": 0,
+  "legs": 581,
+  "legsWon": 417,
+  "returned": 124.95,
+  "staked": 168,
+  "returnedBest": 128.64,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 62.24,
-  "unitsStaked": 214,
-  "unitsReturned": 150.4,
-  "unitsReturnedBest": 154.48,
+  "expected": 62.66,
+  "unitsStaked": 215,
+  "unitsReturned": 151.85,
+  "unitsReturnedBest": 155.93,
   "clv": {
    "n": 269,
    "shortened": 98,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 227,
-   "won": 195,
-   "rate": 0.859,
-   "quoted": 0.8778,
-   "returned": 216.0,
-   "ret": -0.0485
+   "n": 231,
+   "won": 199,
+   "rate": 0.8615,
+   "quoted": 0.8785,
+   "returned": 220.18,
+   "ret": -0.0468
   },
   "notAtBook": {
-   "n": 451,
-   "won": 421,
-   "rate": 0.9335,
-   "quoted": 0.9202
+   "n": 457,
+   "won": 427,
+   "rate": 0.9344,
+   "quoted": 0.9208
   },
   "unchecked": {
    "n": 58,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 120,
-     "won": 108,
-     "rate": 0.9,
-     "quoted": 0.9189,
-     "returned": 113.71,
-     "ret": -0.0524
+     "n": 123,
+     "won": 111,
+     "rate": 0.9024,
+     "quoted": 0.9197,
+     "returned": 116.74,
+     "ret": -0.0509
     },
     "notAtBook": {
-     "n": 429,
-     "won": 400,
-     "rate": 0.9324,
-     "quoted": 0.9226
+     "n": 435,
+     "won": 406,
+     "rate": 0.9333,
+     "quoted": 0.9233
     },
     "unchecked": {
      "n": 13,
@@ -307,12 +307,12 @@
    },
    "nfl": {
     "atBook": {
-     "n": 5,
-     "won": 5,
+     "n": 6,
+     "won": 6,
      "rate": 1.0,
-     "quoted": 0.8292,
-     "returned": 5.68,
-     "ret": 0.136
+     "quoted": 0.8301,
+     "returned": 6.83,
+     "ret": 0.1383
     },
     "notAtBook": {
      "n": 0,
@@ -833,6 +833,7 @@
    "ncaab|nebraska cornhuskers|fairleigh dickinson knights|2026-12-20": -1,
    "ncaab|tennessee volunteers|marist red foxes|2026-12-20": -1,
    "ncaab|north texas mean green|bethune-cookman wildcats|2026-12-20": -1,
+   "football|al riyadh|al hilal|2026-12-21": 1.11,
    "nba|new orleans pelicans|san antonio spurs|2026-12-21": -1,
    "ncaab|missouri tigers|illinois fighting illini|2026-12-21": -1,
    "ncaab|unc greensboro spartans|carolina university bruins|2026-12-21": -1,
@@ -853,20 +854,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 135,
-   "landed": 111,
-   "rate": 0.8222,
-   "model": 0.8266,
-   "fair": 0.7933,
-   "zModel": -0.14
+   "legs": 143,
+   "landed": 119,
+   "rate": 0.8322,
+   "model": 0.8332,
+   "fair": 0.7997,
+   "zModel": -0.03
   },
   "caution": {
-   "legs": 101,
-   "landed": 72,
-   "rate": 0.7129,
-   "model": 0.7743,
-   "fair": 0.7234,
-   "zModel": -1.53
+   "legs": 104,
+   "landed": 75,
+   "rate": 0.7212,
+   "model": 0.7774,
+   "fair": 0.7278,
+   "zModel": -1.43
   },
   "against": {
    "legs": 14,
@@ -878,20 +879,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 121,
-    "landed": 102,
-    "rate": 0.843,
-    "model": 0.8384,
-    "fair": 0.8063,
-    "zModel": 0.14
+    "legs": 129,
+    "landed": 110,
+    "rate": 0.8527,
+    "model": 0.845,
+    "fair": 0.8127,
+    "zModel": 0.25
    },
    "caution": {
-    "legs": 60,
-    "landed": 47,
-    "rate": 0.7833,
-    "model": 0.7952,
-    "fair": 0.7585,
-    "zModel": -0.24
+    "legs": 63,
+    "landed": 50,
+    "rate": 0.7937,
+    "model": 0.7994,
+    "fair": 0.764,
+    "zModel": -0.12
    },
    "against": {
     "legs": 14,
@@ -1409,22 +1410,22 @@
  },
  "cardDaily": {
   "groups": 31,
-  "settled": 30,
-  "won": 8,
-  "z": -1.62,
+  "settled": 31,
+  "won": 9,
+  "z": -1.37,
   "lost": 22,
-  "pending": 1,
-  "legs": 108,
-  "legsWon": 80,
-  "returned": 19.67,
-  "staked": 30,
-  "returnedBest": 20.3,
+  "pending": 0,
+  "legs": 109,
+  "legsWon": 81,
+  "returned": 21.12,
+  "staked": 31,
+  "returnedBest": 21.75,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 12.29,
-  "unitsStaked": 30,
-  "unitsReturned": 19.67,
-  "unitsReturnedBest": 20.3,
+  "expected": 12.7,
+  "unitsStaked": 31,
+  "unitsReturned": 21.12,
+  "unitsReturnedBest": 21.75,
   "clv": {
    "n": 73,
    "shortened": 27,
@@ -1775,7 +1776,7 @@
      "wideRule": null,
      "odds": 2.02,
      "p": 0.4118,
-     "status": "pending",
+     "status": "won",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1783,12 +1784,12 @@
      "lockAt": "2026-12-17T12:15:00Z",
      "span": null,
      "basis": "model",
-     "paid": 0,
-     "paidBest": 0,
+     "paid": 1.45,
+     "paidBest": 1.45,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Công An Nhân Dân",
@@ -1844,8 +1845,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8347,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "21-31",
        "opp": 5.7,
        "rule12Fault": null,
        "r12": false
