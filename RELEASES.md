@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-18-holdpub: the review reads the Card held as first published (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. The nightly review's decisions table has a row 10c, "The Card held as first published (`holdpub`)": the groups the page would have staked had it never withdrawn one (the publication log, first snapshot, no shared pick, three a day) against the record's groups on the same days, paired by day at the page's stakes.
+**Evidence:** 26 Nov to 17 Dec, held 6 of 25 won v 10.27 expected (-40.0%), the record 2 of 18 v 7.38 (-69.2%); held +0.35 units a day over 14 settled days, p(worse) 0.27. Due at 30 settled held groups ahead with p(worse) 0.30 or under, then Douglas's call. `claude/card-held-as-published-2026-12-18.md`.
+**Files:** `tools/card_review_post.py`, `tests/test_review_holdpub.py`, `claude/card-held-as-published-2026-12-18.md`, `CLAUDE.md`.
+**Not changed:** `CARD_RULE` 14, any constant, the record.
+**Roll back:** `git revert` the merge; the row goes.
+
 ## 2026-12-18-pinnwire-spelt: Pinnacle's rugby sport read through other spellings (tag pending)
 
 **What changed:** nothing a reader sees. The build log's "pinnwire noGame:" reads for rugby legs no longer name basketball and hockey events beside them: the feed's sport id is now also read from a board game Pinnacle spells another way at the same start (`groupings._pw_sport_ids`, `_pw_spelt`, `PW_SID_H` 3h), as Newcastle Red Bulls v Bath for the board's Newcastle Falcons v Bath Rugby.
