@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-18T14:25:59Z",
+ "graded": "2026-12-18T16:13:26Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -788,7 +788,7 @@
    "ncaab|norfolk state spartans|virginia lynchburg dragons|2026-12-19": -1,
    "ncaab|pittsburgh panthers|georgia state panthers|2026-12-19": 1.02,
    "ncaab|wichita state shockers|south carolina state bulldogs|2026-12-19": 0,
-   "ncaab|tulane green wave|mississippi valley state delta devils|2026-12-19": 1.06,
+   "ncaab|tulane green wave|mississippi valley state delta devils|2026-12-19": 1.07,
    "ncaab|kansas state wildcats|little rock trojans|2026-12-19": 0,
    "ncaab|uc santa barbara gauchos|weber state wildcats|2026-12-19": 0,
    "ncaab|idaho vandals|northwest indian redhawks|2026-12-19": -1,
@@ -854,12 +854,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 143,
-   "landed": 119,
-   "rate": 0.8322,
-   "model": 0.8332,
-   "fair": 0.7997,
-   "zModel": -0.03
+   "legs": 144,
+   "landed": 120,
+   "rate": 0.8333,
+   "model": 0.833,
+   "fair": 0.8002,
+   "zModel": 0.01
   },
   "caution": {
    "legs": 104,
@@ -879,12 +879,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 129,
-    "landed": 110,
-    "rate": 0.8527,
-    "model": 0.845,
-    "fair": 0.8127,
-    "zModel": 0.25
+    "legs": 130,
+    "landed": 111,
+    "rate": 0.8538,
+    "model": 0.8446,
+    "fair": 0.8131,
+    "zModel": 0.3
    },
    "caution": {
     "legs": 63,
