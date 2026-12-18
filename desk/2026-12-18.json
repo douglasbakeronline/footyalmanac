@@ -255,6 +255,29 @@
   "sport": "ncaab",
   "start": "2026-12-18T01:00:00Z"
  },
+ "ncaab|florida gators|grand canyon lopes": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "Grand Canyon Lopes",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Florida Gators",
+  "news": "No team news found for either side; the game is at Jacksonville Veterans Memorial Arena.",
+  "numbers": "Florida 9-2, home 4-1. Grand Canyon 10-1, home 7-0, away 1-1.",
+  "pick": "Florida Gators",
+  "reads": 1,
+  "reason": "Grand Canyon have the better record at 10-1 against Florida's 9-2, and the game is in Jacksonville, not on Florida's own court.",
+  "sources": [
+   {
+    "title": "Grand Canyon v Florida, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14605192-grand-canyon-antelopes-at-florida-gators-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T23:00:00Z"
+ },
  "ncaab|houston christian huskies|nicholls colonels": {
   "at": "2026-12-17T20:49:38Z",
   "away": "Nicholls Colonels",

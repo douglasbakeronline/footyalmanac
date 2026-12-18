@@ -20,6 +20,73 @@
   "sport": "nba",
   "start": "2026-12-19T00:30:00Z"
  },
+ "nba|miami heat|la clippers": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "LA Clippers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Miami Heat",
+  "news": "No injury report found for either side.",
+  "numbers": "Heat 17-9, home 10-3, 7-3 in their last ten, lost last time out. Clippers 5-20, away 1-13, 1-9 in their last ten, five straight defeats.",
+  "pick": "Miami Heat",
+  "reads": 1,
+  "reason": "Miami are 17-9 and 10-3 at home; the Clippers are 5-20, have lost five straight and won once in fourteen away.",
+  "sources": [
+   {
+    "title": "LA Clippers at Miami Heat, SportBusy",
+    "url": "https://www.sportbusy.com/games/nba/14330404-los-angeles-clippers-at-miami-heat-2026-12-18/"
+   },
+   {
+    "title": "Clippers v Heat, Legz",
+    "url": "https://www.legz.com.au/nba/matches/5664/la-clippers-v-miami-heat"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba|washington wizards|new york knicks": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "New York Knicks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Washington Wizards",
+  "news": "Knicks list Clarkson and McBride out and Diawara day-to-day, with Brunson, Towns and Anunoby not on the list; Wizards list Watkins, Vukcevic and Champagnie out.",
+  "numbers": "Knicks 15-12, away 8-6, 4-6 in their last ten, won their last two. Wizards 9-18, home 4-8, 3-7 in their last ten, three straight defeats.",
+  "pick": "New York Knicks",
+  "reads": 1,
+  "reason": "New York are 15-12 with two straight wins and 8-6 away; Washington are 9-18 and have lost three in a row.",
+  "sources": [
+   {
+    "title": "New York Knicks at Washington Wizards, SportBusy",
+    "url": "https://www.sportbusy.com/games/nba/14330405-new-york-knicks-at-washington-wizards-2026-12-18/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "ncaab|air force falcons|alabama state hornets": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "Alabama State Hornets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Air Force Falcons",
+  "news": "No team news found for either side.",
+  "numbers": "Air Force 6-5, home 5-1, away 0-4. Alabama State 4-8, away 2-7.",
+  "pick": "Air Force Falcons",
+  "reads": 1,
+  "reason": "Air Force are 6-5 and 5-1 at home; Alabama State are 4-8 and have lost seven of nine away.",
+  "sources": [
+   {
+    "title": "Alabama State at Air Force, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478776-alabama-state-hornets-at-air-force-falcons-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T01:30:00Z"
+ },
  "ncaab|charleston cougars|northern colorado bears": {
   "at": "2026-12-18T12:53:04Z",
   "away": "Northern Colorado Bears",
@@ -72,6 +139,75 @@
   "sport": "ncaab",
   "start": "2026-12-19T01:00:00Z"
  },
+ "ncaab|lsu tigers|high point panthers": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "High Point Panthers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "LSU Tigers",
+  "news": "No team news found for either side.",
+  "numbers": "LSU listed at 10-0, home 6-0. High Point listed at 13-0, home 9-0, away 1-0.",
+  "pick": "LSU Tigers",
+  "reads": 1,
+  "reason": "High Point arrive unbeaten at 13-0, a better record than LSU's ten wins without defeat, so the table does not separate them.",
+  "sources": [
+   {
+    "title": "High Point at LSU, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478757-high-point-panthers-at-lsu-tigers-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "ncaab|missouri state bears|iowa state cyclones": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "Iowa State Cyclones",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Missouri State Bears",
+  "news": "No injuries reported for either side; the game is on a neutral court in Kansas City.",
+  "numbers": "Iowa State 8-3: beat Alcorn State 96-50, Purdue 69-43, Iowa 73-61 away and NC Central 93-42 since losing to St. John's. Missouri State 5-5, lost 66-58 at Tarleton State last time out.",
+  "pick": "Iowa State Cyclones",
+  "reads": 1,
+  "reason": "Iowa State are 8-3 with four straight wins, including Purdue by 26 and at Iowa; Missouri State are 5-5 and lost at Tarleton State.",
+  "sources": [
+   {
+    "title": "Iowa State v Missouri State, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478770-iowa-state-cyclones-at-missouri-state-bears-2026-12-18/"
+   },
+   {
+    "title": "Iowa State v Missouri State, ESPN Deportes",
+    "url": "https://espndeportes.espn.com/basquetbol/colegial-hombres/juego/_/juegoId/401909780/iowa-state-missouri-st"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T02:30:00Z"
+ },
+ "ncaab|pacific tigers|southern jaguars": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "Southern Jaguars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pacific Tigers",
+  "news": "No team news found for either side.",
+  "numbers": "Pacific 8-5, home 5-0. Southern 2-9, away 0-9.",
+  "pick": "Pacific Tigers",
+  "reads": 1,
+  "reason": "Pacific are 8-5 and unbeaten in five at home; Southern are 2-9 and have lost all nine away.",
+  "sources": [
+   {
+    "title": "Southern at Pacific, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478761-southern-jaguars-at-pacific-tigers-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T04:00:00Z"
+ },
  "ncaab|pittsburgh panthers|georgia state panthers": {
   "at": "2026-12-18T12:53:04Z",
   "away": "Georgia State Panthers",
@@ -93,6 +229,27 @@
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
  },
+ "ncaab|richmond spiders|william & mary tribe": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "William & Mary Tribe",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Richmond Spiders",
+  "news": "No team news found for either side.",
+  "numbers": "Richmond 8-4, home 5-0. William & Mary 7-5, home 5-0, away 1-5.",
+  "pick": "Richmond Spiders",
+  "reads": 1,
+  "reason": "Richmond are 8-4 and unbeaten in five at home; William & Mary are 7-5 but have one win in six away.",
+  "sources": [
+   {
+    "title": "William & Mary at Richmond, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478768-william-mary-tribe-at-richmond-spiders-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:00:00Z"
+ },
  "ncaab|saint mary's gaels|iona gaels": {
   "at": "2026-12-18T12:53:04Z",
   "away": "Iona Gaels",
@@ -109,6 +266,52 @@
    {
     "title": "Iona at Saint Mary's, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14478762-iona-gaels-at-saint-mary-s-gaels-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T03:00:00Z"
+ },
+ "ncaab|southern illinois salukis|northern iowa panthers": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "Northern Iowa Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Southern Illinois Salukis",
+  "news": "No team news found for either side.",
+  "numbers": "Southern Illinois 6-5, home 4-1. Northern Iowa 5-7, home 5-0, away 0-5.",
+  "pick": "Southern Illinois Salukis",
+  "reads": 1,
+  "reason": "Southern Illinois are 6-5 and 4-1 at home; Northern Iowa are 5-7 and have lost all five away.",
+  "sources": [
+   {
+    "title": "Northern Iowa at Southern Illinois, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14489786-northern-iowa-panthers-at-southern-illinois-salukis-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "ncaab|stanford cardinal|san josé state spartans": {
+  "at": "2026-12-18T12:53:07Z",
+  "away": "San José State Spartans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Stanford Cardinal",
+  "news": "No team news found for either side.",
+  "numbers": "Stanford 8-4, home 8-0, beat Northern Colorado 92-80 this week. San Jose State 7-4, home 5-2, away 1-1.",
+  "pick": "Stanford Cardinal",
+  "reads": 1,
+  "reason": "Stanford are 8-4 and unbeaten in eight at home, beating Northern Colorado 92-80 this week; San Jose State are 7-4.",
+  "sources": [
+   {
+    "title": "San Jose State at Stanford, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478764-san-jose-state-spartans-at-stanford-cardinal-2026-12-18/"
+   },
+   {
+    "title": "Northern Colorado results, Oddspedia",
+    "url": "https://oddspedia.com/basketball/northern-colorado-charleston-cougars-2155596.md"
    }
   ],
   "sport": "ncaab",
