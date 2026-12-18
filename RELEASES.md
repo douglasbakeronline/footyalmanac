@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-championship-schedule: Championship opponent-adjusted ratings rejected; note only (tag pending)
+
+**What changed:** nothing in the model. A dated note, `claude/championship-schedule-2026-12-18.md`, and the tool that reproduces it.
+**Evidence:** en.2 walk-forward, paired bootstrap, live curve: opponent-adjusted season ratings are worse in every season at both mixes (2025-26 fit +0.0003 / +0.0010, p(worse) 0.69 / 0.76; 2024-25 +0.0002 / +0.0009; 2023-24 +0.0007 / +0.0016; 2026-27 confirm, 95 games, +0.0028 / +0.0061). Fails the gain gate on every season.
+**Files:** `RELEASES.md`, `claude/championship-schedule-2026-12-18.md`, `tools/championship_schedule.py`.
+**Not changed:** `engine.py`, any constant, calibration, the page.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-tennis-card-legs-ninth: Card tennis legs 9/18 v 13.9, read again; note only (tag pending)
 
 **What changed:** nothing in code. A dated note, `claude/tennis-card-legs-ninth-read-2026-12-18.md`.
