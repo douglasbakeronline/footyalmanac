@@ -1,4 +1,66 @@
 {
+ "football|lijabatho|limkokwing university": {
+  "at": "2026-12-18T20:48:11Z",
+  "away": "Limkokwing University",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Lijabatho",
+  "news": "No team news found for either side.",
+  "numbers": "Lijabatho 1st, 30 points from 12, nine wins and three draws, 28 scored and 6 conceded, three wins and two draws in their last five. Limkokwing University 11th of 16, 10 points from 12, 12 scored and 19 conceded, one win in their last four.",
+  "pick": "Lijabatho",
+  "reads": 1,
+  "reason": "Lijabatho lead the league unbeaten after twelve games with nine wins; Limkokwing University are eleventh of sixteen with two wins all season.",
+  "sources": [
+   {
+    "title": "Lijabatho v Limkokwing University, Lesotho Premier League",
+    "url": "https://afreeque.com/en/football/match/lijabatho-limkokwing-university-2026-12-19"
+   },
+   {
+    "title": "Lesotho Premier League 2026-27: Matchday 13 fixtures and standings",
+    "url": "https://afreeque.com/en/football/competition/lesotho-premier-league/matchday-13"
+   },
+   {
+    "title": "Limkokwing University v Lioli",
+    "url": "https://afreeque.com/en/football/match/limkokwing-university-lioli-2026-12-13"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T10:15:00Z"
+ },
+ "football|pogradeci|korabi peshkopi": {
+  "at": "2026-12-18T20:48:11Z",
+  "away": "Korabi Peshkopi",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pogradeci",
+  "news": "No injuries or suspensions found; Dritan Mehmeti took over Pogradeci on 11 November and has had six games, and Korabi's game on 12 December was postponed.",
+  "numbers": "Pogradeci 2nd, 29 points from 15, 25 scored and 12 conceded, won their last three at home but lost 1-0 at Flamurtari on 11 December. Korabi Peshkopi 9th of 12, 15 points from 14, 7 scored and 17 conceded.",
+  "pick": "Pogradeci",
+  "reads": 1,
+  "reason": "Pogradeci are second and have won five of their last six under Dritan Mehmeti; Korabi are ninth of twelve and lost four of their last five.",
+  "sources": [
+   {
+    "title": "KS Pogradeci standings, matches and scores",
+    "url": "https://www.futbol24.com/team/albania/ks-pogradeci"
+   },
+   {
+    "title": "Korabi Peshkopi standings, matches and scores",
+    "url": "https://www.futbol24.com/team/albania/korabi-peshkopi"
+   },
+   {
+    "title": "Pogradeci vs Korabi Peshkopi H2H stats",
+    "url": "https://www.soccerpunter.com/h2h/Pogradeci-vs-Korabi-Peshkopi/5376/5236/"
+   },
+   {
+    "title": "ZYRTARE/ Nis cikli post-Çela te Pogradeci, prezantohet Dritan Mehmeti",
+    "url": "https://newsport.al/zyrtare-nis-cikli-post-cela-te-pogradeci-prezantohet-dritan-mehmeti-i540175"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T12:30:00Z"
+ },
  "nba|boston celtics|utah jazz": {
   "at": "2026-12-18T20:44:31Z",
   "away": "Utah Jazz",
@@ -27,50 +89,58 @@
   "start": "2026-12-19T00:30:00Z"
  },
  "nba|miami heat|la clippers": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:48:11Z",
   "away": "LA Clippers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Miami Heat",
-  "news": "No injury report found for either side.",
-  "numbers": "Heat 17-9, home 10-3, 7-3 in their last ten, lost last time out. Clippers 5-20, away 1-13, 1-9 in their last ten, five straight defeats.",
+  "news": "Miami list no injured players, with Antetokounmpo and Adebayo projected to start; the Clippers list Bradley Beal and Jordan Miller out and Niederhauser day-to-day.",
+  "numbers": "Miami 17-9, home 10-3 with ten straight home wins, lost 113-106 to Memphis last time out. Clippers 5-20, away 1-13, five straight defeats.",
   "pick": "Miami Heat",
-  "reads": 1,
+  "reads": 2,
   "reason": "Miami are 17-9 and 10-3 at home; the Clippers are 5-20, have lost five straight and won once in fourteen away.",
   "sources": [
    {
-    "title": "LA Clippers at Miami Heat, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330404-los-angeles-clippers-at-miami-heat-2026-12-18/"
+    "title": "Miami Heat-Los Angeles Clippers Injury Report",
+    "url": "https://sports.yahoo.com/nba/articles/miami-heat-los-angeles-clippers-013021898.html"
    },
    {
-    "title": "Clippers v Heat, Legz",
-    "url": "https://www.legz.com.au/nba/matches/5664/la-clippers-v-miami-heat"
+    "title": "Clippers vs. Heat Injury Report - Dec. 18",
+    "url": "https://sportssd.iheart.com/content/2026-12-18-clippers-vs-heat-injury-report-dec-18/"
+   },
+   {
+    "title": "LA Clippers at Miami Heat, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330404-los-angeles-clippers-at-miami-heat-2026-12-18/"
    }
   ],
   "sport": "nba",
   "start": "2026-12-19T01:00:00Z"
  },
  "nba|san antonio spurs|chicago bulls": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:48:11Z",
   "away": "Chicago Bulls",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "San Antonio Spurs",
-  "news": "Fox has been out with a hamstring injury since 11 December and is expected to miss multiple weeks; Keldon Johnson and Quaintance are also out, Kornet and Tobias Harris day-to-day, Wembanyama not listed. Chicago list Caleb Wilson out and Essengue day-to-day.",
-  "numbers": "Spurs 23-5, home 11-3, 8-2 in their last ten, six straight wins. Bulls 11-15, away 5-6, 7-3 in their last ten, won last time out.",
+  "news": "Fox and Keldon Johnson remain out with hamstring strains and Quaintance is out; Wembanyama, Harper, Kornet and Tobias Harris are all available. Chicago list Caleb Wilson out and Essengue probable.",
+  "numbers": "San Antonio 23-5, six straight wins and eight of the last ten, beat Chicago 124-119 on 11 November. Chicago 11-15, seven wins in ten, beat Utah 131-96 on Wednesday.",
   "pick": "San Antonio Spurs",
-  "reads": 1,
+  "reads": 2,
   "reason": "San Antonio are 23-5 with six straight wins, three of them since losing Fox, and 11-3 at home; Chicago are 11-15.",
   "sources": [
    {
-    "title": "Chicago Bulls at San Antonio Spurs, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330414-chicago-bulls-at-san-antonio-spurs-2026-12-18/"
+    "title": "San Antonio Spurs Release Injury Report vs. Chicago Bulls (Dec. 18)",
+    "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-vs-bulls-december-18/"
    },
    {
-    "title": "Spurs' De'Aaron Fox to miss multiple weeks, Field Level Media",
-    "url": "https://fieldlevelmedia.com/nba/report-spurs-deaaron-fox-hamstring-to-miss-multiple-weeks/"
+    "title": "Spurs-Bulls injury report: Wemby and Harper are clear, Harris and Kornet return, and Wilson stays out",
+    "url": "https://airalamo.com/spurs-bulls-injury-report-wemby-and-harper-are-clear-harris-and-kornet-return-and-wilson-stays-out"
+   },
+   {
+    "title": "Bulls vs Spurs Prediction, Pick, NBA Odds for Friday, December 18",
+    "url": "https://sports.yahoo.com/betting/articles/bulls-vs-spurs-prediction-pick-151518035.html"
    }
   ],
   "sport": "nba",
