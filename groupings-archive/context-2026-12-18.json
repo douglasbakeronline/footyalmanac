@@ -1,63 +1,119 @@
 {
  "Al Kuwait v Kazma|Al Kuwait": {
-  "at": "2026-12-18T04:45:46Z",
-  "call": null,
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No confirmed injury, suspension or line-up information for this fixture was found.",
-  "numbers": "A recent AFC roundup has Al Kuwait top with 25 points and Kazma on 20, but other pages list Kazma differently. ScoreBat has Al Kuwait with 30 goals scored and 6 conceded and Kazma with 16 scored and 9 conceded over eight games, and no page gave a verified last-six sequence for either side this season.",
+  "at": "2026-12-18T06:50:52Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "No team news or injury list found for either side; Al Kuwait have no other fixture within four days.",
+  "numbers": "Al Kuwait 1st, 28 points from 10 (9-1-0), goals 36-7, last five W D W W L, last home league games won 4-1 and 2-0. Kazma 3rd or 4th, 20 points (6-2-2), goals 19-11, last five W L L W D.",
   "reads": 1,
-  "reason": "No reliable current team news found, and sources conflict on league standings and goals, so this pick should stay off the accumulator.",
+  "reason": "Al Kuwait lead unbeaten with nine wins from ten, but Kazma are a top-four side only two or three places below them.",
   "rule": 2,
   "sources": [
    {
-    "title": "West Asia Wrap: Al Nassr go level; Al Jazira go top",
-    "url": "https://the-afc.com/en/more/domestic_leagues.html/news/west-asia-wrap-al-nassr-go-level-al-jazira-go-top"
+    "title": "Al Kuwait vs Kazma, 18 Dec 2026, Football Predictions",
+    "url": "https://footballpredictions.ai/football-predictions/al-kuwait-vs-kazma-predictions-tips-18-dec-2026/"
    },
    {
-    "title": "Al Kuwait vs Kazma Live Score and Live Video - ScoreBat",
-    "url": "https://www.scorebat.com/al-kuwait-vs-kazma-live-stream/"
+    "title": "Kuwait SC v Kazma SC, Oddspedia",
+    "url": "https://oddspedia.com/football/al-kuwait-kazma-139763"
    },
    {
-    "title": "Al Kuwait SC Kazma SC live score, H2H and lineups - Sofascore",
-    "url": "https://www.sofascore.com/football/match/kazma-sc-al-kuwait-sc/Aansenq"
-   },
-   {
-    "title": "Al Kuwait SC vs Kazma Live Stream - footballstreams",
-    "url": "https://www.footballstreams.com/matches/al-kuwait-sc-vs-kazma-20261031"
+    "title": "Kuwait SC vs Kazma, FotMob",
+    "url": "https://www.fotmob.com/matches/kuwait-sc-vs-kazma/9i7nkma"
    }
   ],
-  "verdict": "unread"
+  "verdict": "caution"
  },
- "Alice Tubello v Ekaterina Alexandrova|Ekaterina Alexandrova": {
-  "at": "2026-12-18T01:33:11Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: Alexandrova's back injury that forced withdrawals from Charleston and Madrid was in April, and no current injury report for this match was found.",
-  "numbers": "Alexandrova is ranked 32 and Tubello 143 per Flashscore; Alexandrova's 2026 singles record is 23-26 on ESPN. Her 2026 back-injury withdrawals were in April and she has played events since, so they do not count as current absences.",
+ "Alabama Crimson Tide v Cincinnati Bearcats|Alabama Crimson Tide": {
+  "at": "2026-12-18T06:57:15Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "manager"
+  ],
+  "model": "desk",
+  "news": "Alabama are without receiver Coleman-Williams and corner Zabien Brown (opt-outs), tight end Josh Ford and tackle Jayvin James among ten to twelve starter-type players, though quarterback Keelon Russell plays; Cincinnati miss receiver Malachi Henry.",
+  "numbers": "Alabama 9-3: opened 5-0, then lost to Georgia, Tennessee and Auburn in the finale. Cincinnati 6-6 (3-6 Big 12), lost four of their last five, three by 24 or more, scoring 29.6 and conceding 31.3 a game.",
   "reads": 1,
-  "reason": "Alexandrova, ranked about 32 against Tubello's 143, has no current injury or fatigue flag, so she has no flagged reason to lose.",
+  "reason": "DeBoer says ten to twelve starter-type players are missing, coordinator Grubb has gone, and Cincinnati play under interim coach Cardwell after sacking Satterfield.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ekaterina Alexandrova vs Alice Tubello live 18/12/2026 (Flashscore)",
-    "url": "https://www.flashscore.co/partido/tenis/alexandrova-ekaterina-dzbgeEFF/tubello-alice-Y5L9UXnn/"
+    "title": "Alabama without multiple starters for Gasparilla Bowl, SI",
+    "url": "https://www.si.com/college/alabama/alabama-without-multiple-starters-gasparilla-bowl"
    },
    {
-    "title": "Ekaterina Alexandrova Tournament Results (ESPN)",
-    "url": "https://www.espn.com/tennis/player/results/_/id/3182/ekaterina-alexandrova"
+    "title": "Alabama down 10 to 12 players for Gasparilla Bowl, Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html"
    },
    {
-    "title": "Anisimova, Alexandrova withdraw from Madrid due to injury (WTA)",
-    "url": "https://www.wtatennis.com/news/4490725/anisimova-alexandrova-withdraw-from-madrid-due-to-injury"
+    "title": "Cincinnati vs Alabama predictions, picks and odds, WagerTalk",
+    "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/"
    },
    {
-    "title": "Alice Tubello vs Ekaterina Alexandrova H2H & Prediction",
-    "url": "https://www.stevegtennis.com/head-to-head/women/Alice_Tubello/Ekaterina_Alexandrova/"
+    "title": "College bowl opt-out tracker 2026-27, Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Alice Tubello v Ekaterina Alexandrova|Ekaterina Alexandrova": {
+  "at": "2026-12-18T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: neither player appears in the draw sheet's withdrawals and retirements notes.",
+  "numbers": "Alexandrova is seeded one and ranked 32, winning 6-3 6-3 and 7-5 6-2. Tubello is unseeded and beat Teichmann 6-7 6-4 6-1 and Sorribes Tormo 6-3 6-1.",
+  "reads": 1,
+  "reason": "Top seed Alexandrova beat Falkowska and Ristic in straight sets; Tubello is unseeded, though she beat Teichmann and Sorribes Tormo this week.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Limoges 125 main draw, WTA",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Open BLS de Limoges tournament rounds, CoreTennis",
+    "url": "https://www.coretennis.net/majic/pageServer/0r0100000c/en/tid/137284/Tournament-Rounds.html"
    }
   ],
   "verdict": "clear"
+ },
+ "Arkansas-Pine Bluff Golden Lions v Champion Christian Tigers|Arkansas-Pine Bluff Golden Lions": {
+  "at": "2026-12-18T06:57:15Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "travel"
+  ],
+  "model": "desk",
+  "news": "No injuries listed for Arkansas-Pine Bluff; nothing found on Champion Christian.",
+  "numbers": "Arkansas-Pine Bluff 1-12 (1-0 home), last six W L L L L L: 128-70 v Ecclesia, then 47-68 at Eastern Illinois, 67-103 at Murray State, 42-120 at Texas A&M. No record found for Champion Christian.",
+  "reads": 1,
+  "reason": "Arkansas-Pine Bluff are 1-12, their only win over Ecclesia on Wednesday, and they play again on one day's rest.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Arkansas-Pine Bluff schedule, theScore",
+    "url": "https://www.thescore.com/ncaab/teams/78-arkansas-pine-bluff-golden-lions/schedule"
+   },
+   {
+    "title": "Arkansas-Pine Bluff Golden Lions, TeamRankings",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/arkansas-pine-bluff-golden-lions/"
+   },
+   {
+    "title": "Arkansas-Pine Bluff schedule, ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2029"
+   }
+  ],
+  "verdict": "against"
  },
  "Brooklyn Nets v Orlando Magic|Orlando Magic": {
   "at": "2026-12-17T23:00:05Z",
@@ -125,38 +181,88 @@
   "verdict": "against"
  },
  "FC Bayern M\u00fcnchen v SV Werder Bremen|FC Bayern M\u00fcnchen": {
-  "at": "2026-12-17T14:38:58Z",
+  "at": "2026-12-18T06:50:52Z",
+  "by": "desk",
   "call": "avoid",
   "flags": [
    "absence",
-   "form",
    "standing"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Bayern are without Kane, Neuer, Musiala and Saibari, with Laimer also out, and Kimmich is suspended. Olise, Karl and D\u00edaz are doubts, while Bremen lack suspended captain Friedl and the injured Deman.",
-  "numbers": "Bayern are 4th with 26 points from 13 games and a goal record of 32 for, 13 against. They lost their last two games, at Hoffenheim and at Slavia Prague in the Champions League. Bremen are 7th with 19 points and a record of 25 for, 23 against. They are winless in three, have taken 4 points from their last 15, and lost 3-0 at Leverkusen last time out.",
+  "model": "desk",
+  "news": "Bayern are without Kane, Neuer, Musiala, Laimer and Saibari injured and Kimmich suspended, with Olise and Urbig doubtful; Werder miss six or more injured and Friedl suspended.",
+  "numbers": "Bayern 4th, 26 points from 13 games (7-5-1), goal difference +19, last five D W W L L ending Slavia Prague 3-5 and Hoffenheim 1-3. Werder 7th, 19 points (5-4-4), goal difference +2, last five L W D L L.",
   "reads": 1,
-  "reason": "Bayern have lost two straight, won two of their last seven, and lack Kane, Neuer, Musiala and the suspended Kimmich. Fourth is only three places above seventh-placed Bremen.",
+  "reason": "Kane, Neuer and Musiala are injured, Kimmich is suspended, Bayern lost their last two and sit only three places above Bremen.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bayern Munich vs Werder Bremen Bundesliga preview: Wounded Die Roten look to snap slump against Die Werderaner (Goal)",
-    "url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4"
-   },
-   {
-    "title": "Bayern Munich v Werder Bremen LIVE 18/12/2026 (Flashscore)",
-    "url": "https://www.flashscore.com/match/football/bayern-munich-nVp0wiqd/werder-bremen-Ig1f1fy3/"
-   },
-   {
-    "title": "Bayern Munich vs Werder Bremen Preview, prediction, injury news & lineups (Khel Now)",
+    "title": "Bayern Munich vs Werder Bremen preview, Khel Now",
     "url": "https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612"
    },
    {
-    "title": "Bayern Munich Host Werder Bremen on Friday Amid Two Defeats (Archyde)",
-    "url": "https://www.archyde.com/bayern-munich-host-werder-bremen-on-friday-amid-two-defeats/"
+    "title": "Bayern M\u00fcnchen v Werder Bremen line-ups, Voetbalwedden",
+    "url": "https://www.voetbalwedden.net/wedstrijden/bayern-munchen-werder-bremen/opstellingen"
+   },
+   {
+    "title": "Bayern v Werder Bremen, theScore",
+    "url": "https://www.thescore.com/bund/event/99594"
+   },
+   {
+    "title": "An\u00e1lisis del rival: Werder Bremen, FC Bayern",
+    "url": "https://fcbayern.com/es/noticias/2026/12/analisis-rival-bundesliga-werder-bremen"
    }
   ],
   "verdict": "against"
+ },
+ "Indiana Hoosiers v Missouri Tigers|Indiana Hoosiers": {
+  "at": "2026-12-18T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Indiana list only reserves Karvala and Moody out; Missouri are without Mark Mitchell, ruled ineligible on Tuesday, plus Carey and Boateng.",
+  "numbers": "Indiana 12-0 (8-0 home), ranked 13th, last six all won including 91-71 at Iowa and 82-80 v UCF. Missouri 7-4, last six L L L W W W, losing 64-97 to Kansas and 75-83 to Nebraska.",
+  "reads": 1,
+  "reason": "Indiana are unbeaten in twelve and eight from eight at home; Missouri have lost three straight and forward Mark Mitchell was ruled ineligible.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mizzou prepares for pair of ranked tests without Mark Mitchell, ABC17",
+    "url": "https://abc17news.com/sports/2026/12/16/mizzou-prepares-for-pair-ranked-tests-without-all-sec-forward-mark-mitchell/"
+   },
+   {
+    "title": "Missouri at Indiana matchup, Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
+   },
+   {
+    "title": "Missouri at Indiana, Sportbusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Jenny Lim v Shuai Zhang|Shuai Zhang": {
+  "at": "2026-12-18T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant: neither player appears in the draw sheet's withdrawals and retirements notes.",
+  "numbers": "Zhang is seeded four and ranked 95, winning 6-1 6-3 and 6-2 6-4 this week. Lim is an unseeded wildcard who beat Stefanini 6-4 6-4 and qualifier Kucmova 6-1 6-1.",
+  "reads": 1,
+  "reason": "Fourth seed Zhang beat Avdeeva and Valdmannova in straight sets and meets wildcard Lim; no injury, retirement or withdrawal noted for either player.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Limoges 125 main draw, WTA",
+    "url": "https://wtafiles.wtatennis.com/pdf/draws/2026/1072/MDS.pdf"
+   },
+   {
+    "title": "Open BLS de Limoges tournament rounds, CoreTennis",
+    "url": "https://www.coretennis.net/majic/pageServer/0r0100000c/en/tid/137284/Tournament-Rounds.html"
+   }
+  ],
+  "verdict": "clear"
  },
  "Johor Darul Takzim v Sabah FA|Johor Darul Takzim": {
   "at": "2026-12-17T20:49:38Z",
@@ -222,37 +328,131 @@
   ],
   "verdict": "clear"
  },
- "Newcastle Falcons v Bath Rugby|Bath Rugby": {
-  "at": "2026-12-18T01:33:11Z",
+ "Munster v Scarlets|Munster": {
+  "at": "2026-12-18T06:58:03Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Bath get Guy Pepper (captain) and Kepu Tuipulotu back, and Finn Russell and Will Stuart start after being rested in Europe. Winters and Offiah are out, and Newcastle make six changes with Christian Wade returning.",
-  "numbers": "Bath are 6th with 17 points from 6 games (3 won, 3 lost, points difference minus 23, 188 for and 211 against). Newcastle are 10th with 9 points (1 won, 5 lost, 142 for and 212 against). Bath's last league games read lost, won, lost, and they beat Cardiff 40-35 in Europe last weekend. Newcastle lost 53-21 at Gloucester, then beat Castres 52-38 in Europe.",
+  "model": "desk",
+  "news": "Munster make nine changes from Bristol with Beirne captain, Casey and Hanrahan at half-back and Coombes on the bench, no injuries named; Scarlets recall Costelow, Eddie James and Plumtree but miss Joe Roberts and Mathias.",
+  "numbers": "Munster 9th, 15 points from six (2-1-3); last six in all competitions W W L L W D, beating Bristol 15-14 and Zebre 26-5. Scarlets 15th, 10 points (1-0-5), lost their last four including 24-34 to Connacht and 14-48 at the Sharks.",
   "reads": 1,
-  "reason": "Bath are only sixth of ten with three league defeats, so the table doesn't back them, even though bottom side Newcastle have won once and Bath named Russell and Arundell.",
+  "reason": "Munster sit ninth of sixteen with two wins from six and make nine changes, though Beirne and Casey start; Scarlets have lost five of six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Team news: 50 up for Elliott against Bath - Newcastle Red Bulls",
-    "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+    "title": "Team news: Munster side to face Scarlets in Cork, Munster Rugby",
+    "url": "https://www.munsterrugby.ie/news/team-news-munster-side-face-scarlets-cork"
    },
    {
-    "title": "Bath Rugby injury and availability latest for Newcastle Red Bulls - Yahoo Sports",
-    "url": "https://uk.sports.yahoo.com/news/bath-rugby-injury-availablity-latest-211828425.html"
+    "title": "Changes aplenty for Munster ahead of Scarlets clash, Limerick Post",
+    "url": "https://www.limerickpost.ie/2026/12/17/changes-aplenty-for-munster-ahead-of-scarletts-clash/"
    },
    {
-    "title": "Gallagher Prem Standings 2026-27 - ESPN",
-    "url": "https://www.espn.com/rugby/standings/_/league/267979"
+    "title": "Munster v Scarlets team news: Costelow and Wales stars back, Swansea Bay News",
+    "url": "https://swanseabaynews.com/scarlets-costelow-and-wales-stars-back-for-munster-trip-to-cork/"
    },
    {
-    "title": "The Prem team news: Christian Wade on try quest as Newcastle host Bath",
-    "url": "https://uk.headtopics.com/news/the-prem-team-news-christian-wade-on-try-quest-as-90825786"
+    "title": "Munster vs Scarlets table, RugbyPass",
+    "url": "https://www.rugbypass.com/live/munster-vs-scarlets/table/?g=951230"
    }
   ],
   "verdict": "caution"
+ },
+ "Newcastle Falcons v Bath Rugby|Bath Rugby": {
+  "at": "2026-12-18T06:57:15Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Bath start Russell, Hill, Obano, du Preez and captain Pepper with Stuart, Ewels and Underhill on the bench, but Ben Spencer is not in the 23 and no reason is given; Newcastle list eighteen players unavailable.",
+  "numbers": "Bath 6th of 10, 17 points from six (3-3), points 188-211; beat Cardiff 40-35 in Europe on 12 Dec after losing 26-38 to Bristol and 5-23 at Gloucester. Newcastle 10th, 9 points (1-5), lost 21-53 at Gloucester, beat Castres 52-38.",
+  "reads": 1,
+  "reason": "Bath sit sixth of ten with three wins from six and lost at home to Bristol; Russell starts but Spencer is not in the squad.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Team news: 50 up for Elliott against Bath, Newcastle Red Bulls",
+    "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+   },
+   {
+    "title": "Gallagher Prem table, Sky Sports",
+    "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
+   },
+   {
+    "title": "Newcastle Red Bulls vs Bath preview, Read Rugby Union",
+    "url": "https://readrugbyunion.com/2026/12/17/newcastle-red-bulls-bath-2026/"
+   },
+   {
+    "title": "Newcastle Red Bulls vs Bath, Octafield",
+    "url": "https://octafield.com/match/newcastle-red-bulls-vs-bath-premiership-2026-12-18"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Ulster v Ospreys|Ulster": {
+  "at": "2026-12-18T06:58:03Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Ulster start O'Toole, Stewart, Timoney, McNabney, Doak, Stockdale, McCloskey and the returning Baloucoune, with no absences reported; Ospreys are captained by James Ratti with Koroibete on the wing.",
+  "numbers": "Ulster 12th, 14 points from six (1-2-3); last six in all competitions W W L L W D, beating Bayonne 29-14 and Cardiff 31-21. Ospreys 14th, 11 points (2-0-4), beat Harlequins 18-17 after losing 7-45 to Leinster and 0-26 to Cardiff.",
+  "reads": 1,
+  "reason": "Ulster are twelfth of sixteen with one win from six league games, only two places above Ospreys, though eight Ireland internationals start.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "URC preview: Ospreys (H), Ulster Rugby",
+    "url": "https://ulster.rugby/news/urc-preview-ospreys-h"
+   },
+   {
+    "title": "Match day guide: Ulster v Ospreys, Ulster Rugby",
+    "url": "https://ulster.rugby/news/match-day-guide-ulster-v-ospreys-0"
+   },
+   {
+    "title": "Ospreys announce team to face Ulster, Ospreys Rugby",
+    "url": "https://www.ospreysrugby.com/news/ospreys-announce-team-face-ulster-1"
+   },
+   {
+    "title": "Ospreys vs Ulster table, RugbyPass",
+    "url": "https://www.rugbypass.com/live/ospreys-vs-ulster/table/?g=292632"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Vanderbilt Commodores v Southern Indiana Screaming Eagles|Vanderbilt Commodores": {
+  "at": "2026-12-18T06:50:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Vanderbilt guard Gabe Nesmith has been out with an ankle injury since 1 November, before the unbeaten run; no injuries reported for Southern Indiana.",
+  "numbers": "Vanderbilt 11-0 (8-0 home), last six all won including 82-67 at Notre Dame and 109-59 v West Georgia. Southern Indiana 4-8 (1-6 away), last six W W L L L L, lost 61-97 at Texas.",
+  "reads": 1,
+  "reason": "Unbeaten Vanderbilt have won all eleven, eight at home, and host a Southern Indiana side with four wins from twelve; no starter newly out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Indiana at Vanderbilt matchup, Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390034"
+   },
+   {
+    "title": "S Indiana at Vanderbilt: point spread analysis, TeamRankings",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/screaming-eagles-commodores-2026-12-18/ats-analysis"
+   },
+   {
+    "title": "Southern Indiana at Vanderbilt, Sportbusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478755-southern-indiana-screaming-eagles-at-vanderbilt-commodores-2026-12-18/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Washington Wizards v New York Knicks|New York Knicks": {
   "at": "2026-12-17T20:34:51Z",
