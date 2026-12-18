@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-18T12:55:40Z",
+ "graded": "2026-12-18T13:41:47Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 231,
-   "won": 199,
-   "rate": 0.8615,
-   "quoted": 0.8785,
-   "returned": 220.18,
-   "ret": -0.0468
+   "n": 232,
+   "won": 200,
+   "rate": 0.8621,
+   "quoted": 0.8786,
+   "returned": 221.21,
+   "ret": -0.0465
   },
   "notAtBook": {
    "n": 457,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 67,
-     "won": 56,
-     "rate": 0.8358,
-     "quoted": 0.827,
-     "returned": 66.12,
-     "ret": -0.0131
+     "n": 68,
+     "won": 57,
+     "rate": 0.8382,
+     "quoted": 0.8281,
+     "returned": 67.15,
+     "ret": -0.0125
     },
     "notAtBook": {
      "n": 13,
@@ -870,12 +870,12 @@
    "zModel": -1.43
   },
   "against": {
-   "legs": 14,
-   "landed": 12,
-   "rate": 0.8571,
-   "model": 0.6858,
-   "fair": 0.6604,
-   "zModel": 1.4
+   "legs": 15,
+   "landed": 13,
+   "rate": 0.8667,
+   "model": 0.7002,
+   "fair": 0.6749,
+   "zModel": 1.43
   },
   "rule2": {
    "clear": {
@@ -895,12 +895,12 @@
     "zModel": -0.12
    },
    "against": {
-    "legs": 14,
-    "landed": 12,
-    "rate": 0.8571,
-    "model": 0.6858,
-    "fair": 0.6604,
-    "zModel": 1.4
+    "legs": 15,
+    "landed": 13,
+    "rate": 0.8667,
+    "model": 0.7002,
+    "fair": 0.6749,
+    "zModel": 1.43
    }
   }
  },
