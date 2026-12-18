@@ -627,6 +627,18 @@ HOLD_REVIEW_AT = 10             # settled withdrawn groups before a hold band is
 # groups alone, due at HOLD_REVIEW_AT settled landing at or above the model.
 HOLD1_POINTS = 1.0
 MARGIN_FROM = "2026-12-08"      # the first day the publication log keeps a withdrawal's margin
+# 18 Dec 2026: `holdpub`, the Card held as first published, named before it is
+# read as a decision (claude/card-held-as-published-2026-12-18.md). The hold
+# rows read the withdrawn groups alone; this reads the whole day both ways:
+# the groups the page would have staked had it never withdrawn one (the
+# publication log's groups in the order first shown, each at its first
+# snapshot, skipping one that shares a pick with a group already held, up to
+# HOLDPUB_MAX a day) against the record's groups on the same days, paired by
+# day at the page's stakes. Due at HOLDPUB_REVIEW_AT settled held groups,
+# ahead of the record with a day-resampled p(worse) of HOLDPUB_P or under.
+HOLDPUB_MAX = 3
+HOLDPUB_REVIEW_AT = 30
+HOLDPUB_P = 0.30
 
 
 def _settled(t): return (t or {}).get("settled", 0) or 0
@@ -748,7 +760,7 @@ def card_tennis_since(rec, rule=10):
     return n
 
 
-def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None, sides=None, builder=None):
+def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50, rep_close=None, withdrawn=None, bookies=None, leads=None, bands=None, sides=None, builder=None, heldpub=None):
     """The pre-registered decisions table: decision, trigger, where it stands,
     status (waiting / **due** / **fired**) and who acts."""
     today_ = today_ or today
@@ -892,6 +904,21 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
             f"{withdrawn.get('margined', 0)} withdrawal(s) with a margin, {h.get('groups', 0)} under {HOLD1_POINTS:g} point; "
             + (f"{hw} of {hn} won v {he:.2f} expected, {_ret(h)}" if hn else "none settled"),
             hst, "Douglas (a Card rule change the pool replay cannot test)")
+    # 10c. `holdpub`, named 18 Dec 2026 (claude/card-held-as-published-2026-12-18.md):
+    # the whole Card held as first published against the record, by day.
+    if heldpub is not None:
+        hp, rc = heldpub.get("held") or {}, heldpub.get("record") or {}
+        pd, pw = heldpub.get("perDay"), heldpub.get("pWorse")
+        hn = _settled(hp)
+        due = hn >= HOLDPUB_REVIEW_AT and (pd or 0) > 0 and pw is not None and pw <= HOLDPUB_P
+        now = (f"held {hp.get('groups', 0)} group(s), " + (f"{hp.get('won', 0)} of {hn} won v {hp.get('expected', 0):.2f} expected, {_ret(hp)}" if hn else "none settled")
+               + f"; the record on the same days {rc.get('groups', 0)}, "
+               + (f"{rc.get('won', 0)} of {_settled(rc)} won v {rc.get('expected', 0):.2f} expected, {_ret(rc)}" if _settled(rc) else "none settled")
+               + (f"; held v the record {pd:+.2f} units a day over {heldpub.get('days', 0)} settled day(s)" if pd is not None else "")
+               + (f", p(worse) {pw}" if pw is not None else ""))
+        row("The Card held as first published (`holdpub`)",
+            f"{HOLDPUB_REVIEW_AT}+ settled held groups (the publication log, from {WITHDRAWN_FROM}), ahead of the record at the page's stakes, day-resampled p(worse) {HOLDPUB_P:g} or under",
+            now, "**due**" if due else "waiting", "Douglas (a Card rule change the pool replay cannot test)")
     # 11. The Bookies mark (29 Nov 2026). claude/bookies-mark-2026-11-20.md
     # asked for `tools/market_gap.py` at the 30 Nov review: "if marked picks
     # stop landing under the model, the mark goes". Display only, so the next
@@ -1987,6 +2014,84 @@ def withdrawn_tally(archive="groupings-archive", today_=None, now=None, ledger=N
                      "unitsStaked": s1, "unitsReturned": b1}}
 
 
+def _card_groups(groups):
+    return [g for g in groups or [] if isinstance(g, dict) and str(g.get("name") or "").startswith("Card ") and not g.get("wide")]
+
+
+def held_published(doc, cap=HOLDPUB_MAX):
+    """18 Dec 2026: the Card groups a day's publication log shows, held as
+    first published: page-built Card groups in the order first seen, each at
+    its first snapshot, a group sharing a pick with one already held left out
+    (the page never builds two groups on one pick), up to `cap`."""
+    items = [e for e in ((doc or {}).get("items") or {}).values()
+             if isinstance(e, dict) and e.get("kind") == "card" and e.get("source") == "build"]
+    items.sort(key=lambda e: str(e.get("firstSeen") or ""))
+    out, used = [], set()
+    for e in items:
+        f = e.get("first") or {}
+        if not _card_groups([f]): continue
+        picks = {str(l.get("pick")) for l in f.get("legs") or [] if isinstance(l, dict)}
+        if not picks or picks & used or len(out) >= cap: continue
+        out.append(f); used |= picks
+    return out
+
+
+def _group_units(day, g, rows):
+    """(verdict, stake, returned, p) for one group, its picks settled on the ledger."""
+    picks = [(str(l.get("pick")), l.get("when")) if l.get("when") else str(l.get("pick"))
+             for l in g.get("legs") or [] if isinstance(l, dict)]
+    v = group_verdict(shown_results(day, picks, rows))
+    st, price = g.get("stake") or 1, g.get("bookOdds") or g.get("odds") or 0
+    return v, st, (st * price if v == "won" else 0.0), g.get("p") or 0
+
+
+def held_published_tally(archive="groupings-archive", today_=None, now=None, ledger=None, n=4000, seed=7):
+    """18 Dec 2026: `holdpub` against the record, day by day from
+    WITHDRAWN_FROM to the day before `today_`: each side's tally (groups,
+    settled, won, expected, unitsStaked, unitsReturned), the days, the units a
+    day held minus the record on days both settled, and p(worse), the share of
+    day-resampled means at or under 0. A tally of what the page showed; nothing
+    is fitted on the record (Rule 1)."""
+    import random as _random
+    a = date.fromisoformat(WITHDRAWN_FROM)
+    b = date.fromisoformat(today_ or today) - timedelta(days=1)
+    rows = ledger
+    sides = {k: {"groups": 0, "settled": 0, "won": 0, "expected": 0.0, "unitsStaked": 0.0, "unitsReturned": 0.0}
+             for k in ("held", "record")}
+    diffs = []
+    for i in range((b - a).days + 1):
+        d = (a + timedelta(days=i)).isoformat()
+        doc = load(os.path.join(archive, "published", f"{d}.json"))
+        if not isinstance(doc, dict) or not doc.get("items"): continue
+        arch = load(os.path.join(archive, f"{d}.json"))
+        day = {"held": held_published(doc), "record": _card_groups((arch if isinstance(arch, dict) else {}).get("groups"))}
+        if not day["held"] and not day["record"]: continue
+        if rows is None: rows = _ledger_rows()
+        net, open_ = {}, False
+        for k, gs in day.items():
+            t, net[k] = sides[k], 0.0
+            for g in gs:
+                v, st, back, p = _group_units(d, g, rows)
+                t["groups"] += 1
+                if v not in ("won", "lost"):
+                    open_ = True; continue
+                t["settled"] += 1; t["won"] += v == "won"; t["expected"] += p
+                t["unitsStaked"] += st; t["unitsReturned"] += back
+                net[k] += back - st
+        if not open_:
+            diffs.append(net["held"] - net["record"])
+    for t in sides.values():
+        t["expected"] = round(t["expected"], 4)
+    out = dict(sides, days=len(diffs), perDay=None, pWorse=None)
+    if diffs:
+        out["perDay"] = round(sum(diffs) / len(diffs), 3)
+        if any(diffs):
+            rnd = _random.Random(seed)
+            bs = [sum(rnd.choice(diffs) for _ in diffs) / len(diffs) for _ in range(n)]
+            out["pWorse"] = round(sum(x <= 0 for x in bs) / n, 3)
+    return out
+
+
 # 16 Dec 2026: the withdrawn-group line had grown to 4,768 characters (16
 # groups over 14 days, each with its shown and withdrawn times and why) and,
 # with it, the review past GitHub's issue limit (claude/review-body-limit-2026-12-16.md).
@@ -2159,7 +2264,8 @@ def review_body():
                                withdrawn=withdrawn_tally(now=datetime.now(timezone.utc).isoformat()),
                                bookies=bookies_tally(), leads=lead_time_tally(),
                                bands=price_band_tally(), sides=load("sports-record.json").get("bySide"),
-                               builder=builder_read())
+                               builder=builder_read(),
+                               heldpub=held_published_tally(now=datetime.now(timezone.utc).isoformat()))
     if rep.get("variants"):
         lines += [f"## The Card on the archive, {rep['from']} to {rep['to']} ({rep['days']} days)", "",
                   "| variant | groups | won | expected | legs | return | empty days | v live / day | p(worse) | differs: days / legs |", "|---|---|---|---|---|---|---|---|---|---|"]
