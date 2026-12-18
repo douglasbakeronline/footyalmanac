@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-empty-days-fillers-fourth: empty Card days, fillers asked a fourth time (tag pending)
+
+**What changed:** a note only. 19 of 46 Card days had no group; the page's log shows nearly all are `few` (0 to 2 picks clear), so no filler has picks to draw on.
+
+**Evidence:** `claude/card-empty-days-fillers-fourth-2026-12-18.md`; `opp7` and `short` only remove groups, `m7opp7` / `m7short` / `m7wide` / `m7legs2` already replayed and not better.
+
+**Files:** the note, `RELEASES.md`.
+
+**Not changed:** the Card's rule (`CARD_RULE` 14), `CARD_FILLER`, any model number.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-18-af-renewal: the API-Football renewal case for 2 Jan; note only (tag pending)
 
 **What changed:** nothing in code. `claude/af-renewal-case-2026-12-18.md`, the office review's task 2 (renew or not before the Pro plan ends on 2 Jan 2027).
