@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-office-review: office review and next week's priorities (tag pending)
+
+**What changed:** nothing a reader sees. `claude/office-review-2026-12-18.md` covers 10 to 18 Dec.
+**Evidence:** rule 14 21 groups, 3 won v 8.6 expected (z -2.51); legs 38 of 63; `m7opp5` the only five-season leader (p(worse) 0.041, 606 legs) but short of the gate elsewhere; builder row chosen legs z -3.28 v the model.
+**Files:** `claude/office-review-2026-12-18.md`, `RELEASES.md`.
+**Not changed:** any code, model, constant or Card rule (`CARD_RULE` 14).
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-grading-audit: Grading audit, 18 Dec (tag pending)
 
 **What changed:** nothing a reader sees. Results audit written up in `claude/results-review-board.md`.
