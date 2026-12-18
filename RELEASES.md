@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-18-af-renewal: the API-Football renewal case for 2 Jan; note only (tag pending)
+
+**What changed:** nothing in code. `claude/af-renewal-case-2026-12-18.md`, the office review's task 2 (renew or not before the Pro plan ends on 2 Jan 2027).
+**Evidence:** on the committed pool, 197 of 218 core-league Card-reachable legs (60%+) since 10 Nov were first priced by API-Football (ESPN 15, Betfair 1, estimates 5, The Odds API 0); 90 of 109 football Daily List picks from 17 Nov to 17 Dec came from its wider leagues (64 of 79 settled won v 64.7 quoted); 729 of 1,124 football board rows on 18 Dec. The 30 Nov lapse ran about 46 midweek hours (back about 18:00 UTC on 2 Dec) on cached files and the 40-call reserve; the builds spend about 800 calls a day v the free tier's 100. 2 Jan 2027 is a Saturday.
+**Files:** `claude/af-renewal-case-2026-12-18.md`, `CLAUDE.md`, `RELEASES.md`.
+**Not changed:** any code, model, constant or Card rule (`CARD_RULE` 14).
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-romania-spellings: Liga I's short names priced for the Card (tag pending)
 
 **What changed:** two football-data Liga I spellings in `groupings.AF_SPELLINGS`: "Univ. Craiova" (API-Football "Universitatea Craiova") and "U. Cluj" ("Universitatea Cluj"). Every build from 12:55 to 16:13 UTC on 18 Dec named both under "football noFixture:" beside their own fixture, so Univ. Craiova v Otelul (21 Dec, 78%, Card-reachable) sat in "football Card unpriced:" and the pool as an estimate while the board row beside it carried API-Football's price (the build's bulk match reads a fuzzy score; the Card's one-fixture match is exact). Romania reaches the board only since the 14 Dec next-round fix, so more of these clubs' legs are coming.
