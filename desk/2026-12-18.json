@@ -1,4 +1,40 @@
 {
+ "cfb|alabama crimson tide|cincinnati bearcats": {
+  "at": "2026-12-18T06:57:15Z",
+  "away": "Cincinnati Bearcats",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "manager"
+  ],
+  "home": "Alabama Crimson Tide",
+  "news": "Alabama are without receiver Coleman-Williams and corner Zabien Brown (opt-outs), tight end Josh Ford and tackle Jayvin James among ten to twelve starter-type players, though quarterback Keelon Russell plays; Cincinnati miss receiver Malachi Henry.",
+  "numbers": "Alabama 9-3: opened 5-0, then lost to Georgia, Tennessee and Auburn in the finale. Cincinnati 6-6 (3-6 Big 12), lost four of their last five, three by 24 or more, scoring 29.6 and conceding 31.3 a game.",
+  "pick": "Alabama Crimson Tide",
+  "reads": 1,
+  "reason": "DeBoer says ten to twelve starter-type players are missing, coordinator Grubb has gone, and Cincinnati play under interim coach Cardwell after sacking Satterfield.",
+  "sources": [
+   {
+    "title": "Alabama without multiple starters for Gasparilla Bowl, SI",
+    "url": "https://www.si.com/college/alabama/alabama-without-multiple-starters-gasparilla-bowl"
+   },
+   {
+    "title": "Alabama down 10 to 12 players for Gasparilla Bowl, Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html"
+   },
+   {
+    "title": "Cincinnati vs Alabama predictions, picks and odds, WagerTalk",
+    "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/"
+   },
+   {
+    "title": "College bowl opt-out tracker 2026-27, Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   }
+  ],
+  "sport": "cfb",
+  "start": "2026-12-18T19:30:00Z"
+ },
  "football|al kuwait|kazma": {
   "at": "2026-12-18T06:50:52Z",
   "away": "Kazma",
@@ -101,6 +137,63 @@
   ],
   "sport": "football",
   "start": "2026-12-18T09:30:00Z"
+ },
+ "football|police|la horquetta rangers": {
+  "at": "2026-12-18T06:57:15Z",
+  "away": "La Horquetta Rangers",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Police",
+  "news": "No team news found for either side, and listings disagree on which side is at home.",
+  "numbers": "Police 4th with one game played, a 2-1 win. La Horquetta Rangers 13th of 13 with one game played, a 0-3 loss to Eagles on 12 Dec; their 4 Dec game was postponed.",
+  "pick": "Police",
+  "reads": 1,
+  "reason": "Each side has played only one league game this season and no team news, line-ups or venue could be confirmed.",
+  "sources": [
+   {
+    "title": "La Horquetta Rangers standings, matches and scores, Futbol24",
+    "url": "https://www.futbol24.com/team/Trinidad--Tobago/La-Horquetta-Rangers"
+   },
+   {
+    "title": "La Horquetta Rangers vs Police FC, Sport Schedule",
+    "url": "https://sportschedule.tv/sport_event/la-horquetta-rangers-vs-police-fc"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-18T22:00:00Z"
+ },
+ "ncaab|arkansas-pine bluff golden lions|champion christian tigers": {
+  "at": "2026-12-18T06:57:15Z",
+  "away": "Champion Christian Tigers",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "travel"
+  ],
+  "home": "Arkansas-Pine Bluff Golden Lions",
+  "news": "No injuries listed for Arkansas-Pine Bluff; nothing found on Champion Christian.",
+  "numbers": "Arkansas-Pine Bluff 1-12 (1-0 home), last six W L L L L L: 128-70 v Ecclesia, then 47-68 at Eastern Illinois, 67-103 at Murray State, 42-120 at Texas A&M. No record found for Champion Christian.",
+  "pick": "Arkansas-Pine Bluff Golden Lions",
+  "reads": 1,
+  "reason": "Arkansas-Pine Bluff are 1-12, their only win over Ecclesia on Wednesday, and they play again on one day's rest.",
+  "sources": [
+   {
+    "title": "Arkansas-Pine Bluff schedule, theScore",
+    "url": "https://www.thescore.com/ncaab/teams/78-arkansas-pine-bluff-golden-lions/schedule"
+   },
+   {
+    "title": "Arkansas-Pine Bluff Golden Lions, TeamRankings",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/arkansas-pine-bluff-golden-lions/"
+   },
+   {
+    "title": "Arkansas-Pine Bluff schedule, ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2029"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T17:00:00Z"
  },
  "ncaab|central arkansas bears|champion christian tigers": {
   "at": "2026-12-17T20:49:02Z",
@@ -452,6 +545,41 @@
   ],
   "sport": "nfl",
   "start": "2026-12-18T01:15:00Z"
+ },
+ "rugby|newcastle falcons|bath rugby": {
+  "at": "2026-12-18T06:57:15Z",
+  "away": "Bath Rugby",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Newcastle Falcons",
+  "news": "Bath start Russell, Hill, Obano, du Preez and captain Pepper with Stuart, Ewels and Underhill on the bench, but Ben Spencer is not in the 23 and no reason is given; Newcastle list eighteen players unavailable.",
+  "numbers": "Bath 6th of 10, 17 points from six (3-3), points 188-211; beat Cardiff 40-35 in Europe on 12 Dec after losing 26-38 to Bristol and 5-23 at Gloucester. Newcastle 10th, 9 points (1-5), lost 21-53 at Gloucester, beat Castres 52-38.",
+  "pick": "Bath Rugby",
+  "reads": 1,
+  "reason": "Bath sit sixth of ten with three wins from six and lost at home to Bristol; Russell starts but Spencer is not in the squad.",
+  "sources": [
+   {
+    "title": "Team news: 50 up for Elliott against Bath, Newcastle Red Bulls",
+    "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+   },
+   {
+    "title": "Gallagher Prem table, Sky Sports",
+    "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
+   },
+   {
+    "title": "Newcastle Red Bulls vs Bath preview, Read Rugby Union",
+    "url": "https://readrugbyunion.com/2026/12/17/newcastle-red-bulls-bath-2026/"
+   },
+   {
+    "title": "Newcastle Red Bulls vs Bath, Octafield",
+    "url": "https://octafield.com/match/newcastle-red-bulls-vs-bath-premiership-2026-12-18"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-18T19:45:00Z"
  },
  "tennis|alice tubello|ekaterina alexandrova": {
   "at": "2026-12-18T06:53:03Z",
