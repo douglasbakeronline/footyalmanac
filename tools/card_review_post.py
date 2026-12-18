@@ -1957,9 +1957,16 @@ def _miss_text(m):
     """One failing leg in words, with the margin where the build kept it."""
     pk = m.get("pick")
     if m.get("cond") == "value" and m.get("gap") is not None:
-        out = f"{pk} missed the value demand by {abs(m['gap']):.1f} point(s)"
+        # 18 Dec 2026: a miss of a few hundredths had read "by 0.0 point(s)
+        # (model 65.5% v the bookmakers' 65.5%)"; two decimals when one
+        # shows nothing (claude/value-miss-wording-2026-12-18.md).
+        gap, d = abs(m["gap"]), (1 if round(abs(m["gap"]), 1) > 0 else 2)
+        if m.get("model") is not None and m.get("fair") is not None and f"{m['model'] * 100:.1f}" == f"{m['fair'] * 100:.1f}":
+            d = 2
+        by = "under 0.01" if round(gap, 2) == 0 else f"{gap:.{d}f}"
+        out = f"{pk} missed the value demand by {by} point(s)"
         if m.get("model") is not None and m.get("fair") is not None:
-            out += f" (model {m['model'] * 100:.1f}% v the bookmakers' {m['fair'] * 100:.1f}%)"
+            out += f" (model {m['model'] * 100:.{d}f}% v the bookmakers' {m['fair'] * 100:.{d}f}%)"
         return out
     if m.get("cond") == "board": return f"{pk} no longer on the board"
     if m.get("cond") in ("price", "chance", "rule"):
