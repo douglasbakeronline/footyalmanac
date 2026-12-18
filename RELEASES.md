@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-18-builder-price: the builder row reads the Card's chosen legs against the price too (tag pending)
+
+**What changed:** nothing a reader sees, and no Card rule. Row 20 of the nightly review's decisions table (the builder's choice) now sets each side against the first price's implied chance as well as the model (`builder_tally` `price`, `zPrice`), so it can tell a model fault from a choosing fault.
+**Evidence:** results ledger from 29 Oct: the Card's chosen legs 40 of 69 v the model's 51.7 (z -3.28) and the price's 49.6 (z -2.59); the rule's other admitted legs 147 of 212 v 148.2 (z -0.18) and 143.1 (z +0.58). The chosen legs fall short inside every cut of sport, price band, confidence and the model's lead over the price, so no leg-choice variant on those fields would remove it: it is chance (a same-day draw as bad 8% of the time) or the moment the page chooses and holds.
+**Files:** `tools/card_review_post.py`, `tests/test_review_builder.py`, `claude/card-builder-price-2026-12-18.md`, `CLAUDE.md`.
+**Not changed:** the row's trigger (100 chosen legs from 8 Dec, under the model, p 0.10), `CARD_RULE` 14, any constant.
+**Roll back:** `git revert` the merge; the row reads as before.
+
 ## 2026-12-17-band-5055-fifth: Football 50-55% band, fifth read, no change (tag pending)
 
 **What changed:** nothing for readers. A dated note records the planner's 17 Dec flag (652 of 1,151 v 605.0, z +2.8).
