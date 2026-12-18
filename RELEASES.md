@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-18-pinnwire-spelt: Pinnacle's rugby sport read through other spellings (tag pending)
+
+**What changed:** nothing a reader sees. The build log's "pinnwire noGame:" reads for rugby legs no longer name basketball and hockey events beside them: the feed's sport id is now also read from a board game Pinnacle spells another way at the same start (`groupings._pw_sport_ids`, `_pw_spelt`, `PW_SID_H` 3h), as Newcastle Red Bulls v Bath for the board's Newcastle Falcons v Bath Rugby.
+**Evidence:** the 18 Dec 01:35 UTC build read football, NFL and tennis only, and named London Lions, Rouen Dragons and Starbulls Rosenheim beside URC legs. `claude/pinnwire-sport-spelt-2026-12-18.md`.
+**Files:** `groupings.py`, `tests/test_pinnwire_sport_scope.py`, `claude/pinnwire-sport-spelt-2026-12-18.md`, `CLAUDE.md`.
+**Not changed:** any price, leg, group, Card rule (`CARD_RULE` 14) or constant.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-builder-price: the builder row reads the Card's chosen legs against the price too (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. Row 20 of the nightly review's decisions table (the builder's choice) now sets each side against the first price's implied chance as well as the model (`builder_tally` `price`, `zPrice`), so it can tell a model fault from a choosing fault.

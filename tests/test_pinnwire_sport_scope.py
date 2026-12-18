@@ -43,6 +43,30 @@ class SportIds(unittest.TestCase):
              leg("rugby", "Premiership", "Newcastle Falcons", "Bath Rugby")]
         self.assertEqual(G._pw_sport_ids(L, FEED), {"football": "1", "nba": "3"})
 
+    def test_ids_read_through_another_spelling_at_the_same_start(self):
+        # 18 Dec 2026: Pinnacle's "Newcastle Red Bulls v Bath" is the board's
+        # Newcastle Falcons v Bath Rugby (AS_SPELLINGS, same_any)
+        feed = FEED + [ev("Newcastle Red Bulls", "Bath", 5, "Gallagher Premiership")]
+        L = [leg("rugby", "Premiership", "Newcastle Falcons", "Bath Rugby")]
+        self.assertEqual(G._pw_sport_ids(L, feed), {"rugby": "5"})
+
+    def test_another_spelling_needs_the_start(self):
+        # the same names a day away are another game, not this one
+        feed = FEED + [ev("Newcastle Red Bulls", "Bath", 5, "Gallagher Premiership",
+                          starts="2026-12-19T19:45:00Z")]
+        L = [leg("rugby", "Premiership", "Newcastle Falcons", "Bath Rugby")]
+        self.assertEqual(G._pw_sport_ids(L, feed), {})
+
+    def test_urc_near_leaves_out_other_sports_once_rugby_is_read(self):
+        feed = FEED + [ev("Newcastle Red Bulls", "Bath", 5, "Gallagher Premiership"),
+                       ev("London Lions", "Manchester Basketball", 3, "British - SLB"),
+                       ev("Stormers", "Lions", 5, "URC", starts="2026-12-20T15:00:00Z")]
+        L = [leg("nba", "NBA", "Indiana Pacers", "Portland Trail Blazers", odds=1.4),
+             leg("rugby", "Premiership", "Newcastle Falcons", "Bath Rugby"),
+             leg("rugby", "URC", "Sharks", "Lions", when="2026-12-18T20:00:00Z")]
+        m = next(x for x in run(L, feed)["noGame"] if x["event"] == "Sharks v Lions")
+        self.assertEqual(m["near"], ["Stormers v Lions 20 15:00"])
+
     def test_rugby_competition_leaves_out_football(self):
         L = [leg("football", "Premiership", "Dundee United", "Kilmarnock", odds=2.0),
              leg("rugby", "Premiership", "Newcastle Falcons", "Bath Rugby")]
