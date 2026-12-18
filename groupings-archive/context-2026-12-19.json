@@ -31,6 +31,33 @@
   ],
   "verdict": "caution"
  },
+ "Lijabatho v Limkokwing University|Lijabatho": {
+  "at": "2026-12-18T20:48:11Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found for either side.",
+  "numbers": "Lijabatho 1st, 30 points from 12, nine wins and three draws, 28 scored and 6 conceded, three wins and two draws in their last five. Limkokwing University 11th of 16, 10 points from 12, 12 scored and 19 conceded, one win in their last four.",
+  "reads": 1,
+  "reason": "Lijabatho lead the league unbeaten after twelve games with nine wins; Limkokwing University are eleventh of sixteen with two wins all season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lijabatho v Limkokwing University, Lesotho Premier League",
+    "url": "https://afreeque.com/en/football/match/lijabatho-limkokwing-university-2026-12-19"
+   },
+   {
+    "title": "Lesotho Premier League 2026-27: Matchday 13 fixtures and standings",
+    "url": "https://afreeque.com/en/football/competition/lesotho-premier-league/matchday-13"
+   },
+   {
+    "title": "Limkokwing University v Lioli",
+    "url": "https://afreeque.com/en/football/match/limkokwing-university-lioli-2026-12-13"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Merthyr Town v Spennymoor Town|Merthyr Town": {
   "at": "2026-12-18T11:09:30Z",
   "call": "avoid",
@@ -63,5 +90,36 @@
    }
   ],
   "verdict": "against"
+ },
+ "Pogradeci v Korabi Peshkopi|Pogradeci": {
+  "at": "2026-12-18T20:48:11Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or suspensions found; Dritan Mehmeti took over Pogradeci on 11 November and has had six games, and Korabi's game on 12 December was postponed.",
+  "numbers": "Pogradeci 2nd, 29 points from 15, 25 scored and 12 conceded, won their last three at home but lost 1-0 at Flamurtari on 11 December. Korabi Peshkopi 9th of 12, 15 points from 14, 7 scored and 17 conceded.",
+  "reads": 1,
+  "reason": "Pogradeci are second and have won five of their last six under Dritan Mehmeti; Korabi are ninth of twelve and lost four of their last five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "KS Pogradeci standings, matches and scores",
+    "url": "https://www.futbol24.com/team/albania/ks-pogradeci"
+   },
+   {
+    "title": "Korabi Peshkopi standings, matches and scores",
+    "url": "https://www.futbol24.com/team/albania/korabi-peshkopi"
+   },
+   {
+    "title": "Pogradeci vs Korabi Peshkopi H2H stats",
+    "url": "https://www.soccerpunter.com/h2h/Pogradeci-vs-Korabi-Peshkopi/5376/5236/"
+   },
+   {
+    "title": "ZYRTARE/ Nis cikli post-\u00c7ela te Pogradeci, prezantohet Dritan Mehmeti",
+    "url": "https://newsport.al/zyrtare-nis-cikli-post-cela-te-pogradeci-prezantohet-dritan-mehmeti-i540175"
+   }
+  ],
+  "verdict": "clear"
  }
 }

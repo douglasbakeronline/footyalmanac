@@ -1,13 +1,13 @@
 {
  "Air Force Falcons v Alabama State Hornets|Air Force Falcons": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Air Force 6-5, home 5-1, away 0-4. Alabama State 4-8, away 2-7.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Air Force are 6-5 and 5-1 at home; Alabama State are 4-8 and have lost seven of nine away.",
   "rule": 2,
   "sources": [
@@ -135,23 +135,29 @@
   "verdict": "against"
  },
  "Boston Celtics v Utah Jazz|Boston Celtics": {
-  "at": "2026-12-18T12:51:00Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
-  "call": "banker",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "model": "desk",
-  "news": "Payton Pritchard is out and Derrick White and Paul George are day-to-day for Boston, with Jayson Tatum not listed; Utah list Darryn Peterson and Josh Green out.",
-  "numbers": "Celtics 19-8, home 9-2, 8-2 in their last ten, seven straight wins. Jazz 7-21, away 4-9, 4-6 in their last ten, three straight defeats.",
-  "reads": 1,
-  "reason": "Boston are 19-8 with seven straight wins and 9-2 at home; Utah are 7-21 and have lost three in a row.",
+  "news": "Boston list Payton Pritchard out and Baylor Scheierman day-to-day, with Tatum, White and Paul George carrying no status; Utah list Darryn Peterson and Josh Green out.",
+  "numbers": "Boston 19-8, seven straight wins, home 9-2, beat Washington 119-114 on 17 December. Utah 7-21, lost three in a row, away 4-9.",
+  "reads": 2,
+  "reason": "Boston beat Washington on Thursday night, so this is the second night of a back-to-back; Pritchard is out, though Utah are 7-21.",
   "rule": 2,
   "sources": [
    {
-    "title": "Utah Jazz at Boston Celtics, SportBusy",
+    "title": "Utah Jazz at Boston Celtics, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330406-utah-jazz-at-boston-celtics-2026-12-18/"
+   },
+   {
+    "title": "New York Knicks @ Washington Wizards",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910135/knicks-wizards"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Brooklyn Nets v Orlando Magic|Orlando Magic": {
   "at": "2026-12-17T23:00:05Z",
@@ -186,14 +192,14 @@
   "verdict": "against"
  },
  "Charleston Cougars v Northern Colorado Bears|Charleston Cougars": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Charleston 7-5: lost 75-65 at Charlotte, 98-79 to Davidson and 81-74 at Belmont this month. Northern Colorado 6-6: beat Idaho and Eastern Washington, then lost 92-80 at Stanford.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Charleston are 7-5 but have lost their last three Division I games; Northern Colorado are 6-6 and lost at Stanford this week.",
   "rule": 2,
   "sources": [
@@ -280,28 +286,36 @@
   "verdict": "against"
  },
  "Florida Gators v Grand Canyon Lopes|Florida Gators": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "No team news found for either side; the game is at Jacksonville Veterans Memorial Arena.",
-  "numbers": "Florida 9-2, home 4-1. Grand Canyon 10-1, home 7-0, away 1-1.",
-  "reads": 1,
+  "news": "Todd Golden said on 8 December he did not expect guard Boogie Fland that week and gave no return date; no other player is listed out for either side.",
+  "numbers": "Florida 9-2, won four of their last five, losing 63-74 to Duke on 1 December. Grand Canyon 10-1.",
+  "reads": 2,
   "reason": "Grand Canyon have the better record at 10-1 against Florida's 9-2, and the game is in Jacksonville, not on Florida's own court.",
   "rule": 2,
   "sources": [
    {
-    "title": "Grand Canyon v Florida, SportBusy",
+    "title": "Florida's Todd Golden Provides Injury Update on Boogie Fland",
+    "url": "https://roundtable.io/sports/ncaa/florida/mbb/floridas-todd-golden-provides-injury-update-on-boogie-fland"
+   },
+   {
+    "title": "Grand Canyon at Florida, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14605192-grand-canyon-antelopes-at-florida-gators-2026-12-18/"
+   },
+   {
+    "title": "Men's basketball returns to Jacksonville Hoops Showdown",
+    "url": "https://floridagators.com/news/2026/8/11/mens-basketball-returns-to-jacksonville-hoops-showdown"
    }
   ],
   "verdict": "caution"
  },
  "Gardner-Webb Runnin' Bulldogs v Toccoa Falls Eagles|Gardner-Webb Runnin' Bulldogs": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -310,7 +324,7 @@
   "model": "desk",
   "news": "No team news found; Gardner-Webb were due to play Wake Forest on Wednesday and go to Georgia on Sunday.",
   "numbers": "Gardner-Webb 3-7 to 5 December: lost to UNC Greensboro, VMI, Bowling Green and Queens, beat North Carolina Central and Bob Jones; results against Campbell and Wake Forest not found. No record found for Toccoa Falls.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Gardner-Webb were 3-7 at last count and play on one day's rest after facing Wake Forest on Wednesday, with Georgia away on Sunday.",
   "rule": 2,
   "sources": [
@@ -322,7 +336,7 @@
   "verdict": "caution"
  },
  "Idaho Vandals v Northwest Indian RedHawks|Idaho Vandals": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -331,7 +345,7 @@
   "model": "desk",
   "news": "No team news found; Idaho have not played since 12 December and go to Arizona State on Wednesday.",
   "numbers": "Idaho last six: beat Dickinson State 88-47, lost 69-61 at Washington State, 76-74 at Northern Colorado and 78-71 at Portland State, beat North Dakota State 93-68, lost 94-87 at South Dakota State. No record found for Northwest Indian.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Idaho have won only two of their last six, losing at Washington State, Northern Colorado, Portland State and South Dakota State.",
   "rule": 2,
   "sources": [
@@ -343,28 +357,28 @@
   "verdict": "caution"
  },
  "Indiana Hoosiers v Missouri Tigers|Indiana Hoosiers": {
-  "at": "2026-12-18T06:53:03Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Indiana list only reserves Karvala and Moody out; Missouri are without Mark Mitchell, ruled ineligible on Tuesday, plus Carey and Boateng.",
-  "numbers": "Indiana 12-0 (8-0 home), ranked 13th, last six all won including 91-71 at Iowa and 82-80 v UCF. Missouri 7-4, last six L L L W W W, losing 64-97 to Kansas and 75-83 to Nebraska.",
-  "reads": 1,
+  "news": "Indiana list only Karvala and Moody out, with nothing newer; Missouri are without Mark Mitchell, ruled ineligible on 15 December, plus Carey and Boateng.",
+  "numbers": "Indiana 12-0, home 8-0, last win 82-80 over UCF on 12 December. Missouri 7-4, lost to Pittsburgh, Kansas and Nebraska in their last three.",
+  "reads": 2,
   "reason": "Indiana are unbeaten in twelve and eight from eight at home; Missouri have lost three straight and forward Mark Mitchell was ruled ineligible.",
   "rule": 2,
   "sources": [
    {
-    "title": "Mizzou prepares for pair of ranked tests without Mark Mitchell, ABC17",
+    "title": "Mizzou prepares for pair of ranked tests without All-SEC forward Mark Mitchell",
     "url": "https://abc17news.com/sports/2026/12/16/mizzou-prepares-for-pair-ranked-tests-without-all-sec-forward-mark-mitchell/"
    },
    {
-    "title": "Missouri at Indiana matchup, Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
+    "title": "Missouri at Indiana, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
    },
    {
-    "title": "Missouri at Indiana, Sportbusy",
-    "url": "https://www.sportbusy.com/games/ncaam/14478763-missouri-tigers-at-indiana-hoosiers-2026-12-18/"
+    "title": "Missouri v Indiana matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390792"
    }
   ],
   "verdict": "clear"
@@ -427,89 +441,93 @@
   "verdict": "against"
  },
  "Kansas State Wildcats v Little Rock Trojans|Kansas State Wildcats": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "No team news found for either side.",
-  "numbers": "Kansas State 5-6, home 4-2. Little Rock 5-7, away 1-5.",
-  "reads": 1,
+  "news": "No injuries are listed for either side and nothing newer was found.",
+  "numbers": "Kansas State 5-6, home 4-2. Little Rock 5-7, away 1-5, lost 93-99 at home to Southern Illinois on 12 December.",
+  "reads": 2,
   "reason": "Kansas State have a losing record at 5-6, barely better than Little Rock at 5-7, though Little Rock have won once in six away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Little Rock at Kansas State, SportBusy",
+    "title": "Little Rock at Kansas State, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478769-arkansas-little-rock-trojans-at-kansas-state-wildcats-2026-12-18/"
    }
   ],
   "verdict": "caution"
  },
  "LSU Tigers v High Point Panthers|LSU Tigers": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "No team news found for either side.",
-  "numbers": "LSU listed at 10-0, home 6-0. High Point listed at 13-0, home 9-0, away 1-0.",
-  "reads": 1,
+  "news": "No injuries are listed for either side and nothing newer was found.",
+  "numbers": "LSU 10-0, home 6-0. High Point 13-0, home 9-0, away 1-0.",
+  "reads": 2,
   "reason": "High Point arrive unbeaten at 13-0, a better record than LSU's ten wins without defeat, so the table does not separate them.",
   "rule": 2,
   "sources": [
    {
-    "title": "High Point at LSU, SportBusy",
+    "title": "High Point at LSU, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478757-high-point-panthers-at-lsu-tigers-2026-12-18/"
    }
   ],
   "verdict": "caution"
  },
  "Miami Heat v LA Clippers|Miami Heat": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:48:11Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injury report found for either side.",
-  "numbers": "Heat 17-9, home 10-3, 7-3 in their last ten, lost last time out. Clippers 5-20, away 1-13, 1-9 in their last ten, five straight defeats.",
-  "reads": 1,
+  "news": "Miami list no injured players, with Antetokounmpo and Adebayo projected to start; the Clippers list Bradley Beal and Jordan Miller out and Niederhauser day-to-day.",
+  "numbers": "Miami 17-9, home 10-3 with ten straight home wins, lost 113-106 to Memphis last time out. Clippers 5-20, away 1-13, five straight defeats.",
+  "reads": 2,
   "reason": "Miami are 17-9 and 10-3 at home; the Clippers are 5-20, have lost five straight and won once in fourteen away.",
   "rule": 2,
   "sources": [
    {
-    "title": "LA Clippers at Miami Heat, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330404-los-angeles-clippers-at-miami-heat-2026-12-18/"
+    "title": "Miami Heat-Los Angeles Clippers Injury Report",
+    "url": "https://sports.yahoo.com/nba/articles/miami-heat-los-angeles-clippers-013021898.html"
    },
    {
-    "title": "Clippers v Heat, Legz",
-    "url": "https://www.legz.com.au/nba/matches/5664/la-clippers-v-miami-heat"
+    "title": "Clippers vs. Heat Injury Report - Dec. 18",
+    "url": "https://sportssd.iheart.com/content/2026-12-18-clippers-vs-heat-injury-report-dec-18/"
+   },
+   {
+    "title": "LA Clippers at Miami Heat, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330404-los-angeles-clippers-at-miami-heat-2026-12-18/"
    }
   ],
   "verdict": "clear"
  },
  "Missouri State Bears v Iowa State Cyclones|Iowa State Cyclones": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries reported for either side; the game is on a neutral court in Kansas City.",
-  "numbers": "Iowa State 8-3: beat Alcorn State 96-50, Purdue 69-43, Iowa 73-61 away and NC Central 93-42 since losing to St. John's. Missouri State 5-5, lost 66-58 at Tarleton State last time out.",
-  "reads": 1,
+  "news": "Iowa State list Wiggins out for the season and Toure out, both long-standing; Missouri State's Trey Williams has missed three games with a viral infection and his status is unknown. Neutral court in Kansas City.",
+  "numbers": "Iowa State 8-3, four straight wins, beat Purdue 69-43, Iowa 73-61 and North Carolina Central 93-42. Missouri State 5-5, five straight defeats, lost 58-66 at Tarleton State on 12 December.",
+  "reads": 2,
   "reason": "Iowa State are 8-3 with four straight wins, including Purdue by 26 and at Iowa; Missouri State are 5-5 and lost at Tarleton State.",
   "rule": 2,
   "sources": [
    {
-    "title": "Iowa State v Missouri State, SportBusy",
-    "url": "https://www.sportbusy.com/games/ncaam/14478770-iowa-state-cyclones-at-missouri-state-bears-2026-12-18/"
+    "title": "Iowa State v Missouri State matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390817"
    },
    {
-    "title": "Iowa State v Missouri State, ESPN Deportes",
-    "url": "https://espndeportes.espn.com/basquetbol/colegial-hombres/juego/_/juegoId/401909780/iowa-state-missouri-st"
+    "title": "Iowa State at Missouri State, 18 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14478770-iowa-state-cyclones-at-missouri-state-bears-2026-12-18/"
    }
   ],
   "verdict": "clear"
@@ -581,7 +599,7 @@
   "verdict": "caution"
  },
  "Norfolk State Spartans v Virginia Lynchburg Dragons|Norfolk State Spartans": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -590,7 +608,7 @@
   "model": "desk",
   "news": "No team news found; Norfolk State played at Columbia on Wednesday and go to Drexel on Tuesday.",
   "numbers": "Norfolk State 4-10 to 12 December: lost at Washington, Seattle, Campbell and Hampton, beat Florida A&M and Newport News Apprentice; Wednesday's result at Columbia not found. No record found for Virginia Lynchburg.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Norfolk State were 4-10 at last count, with two wins in six, and play on one day's rest after Wednesday's game at Columbia.",
   "rule": 2,
   "sources": [
@@ -606,14 +624,14 @@
   "verdict": "caution"
  },
  "Pacific Tigers v Southern Jaguars|Pacific Tigers": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Pacific 8-5, home 5-0. Southern 2-9, away 0-9.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pacific are 8-5 and unbeaten in five at home; Southern are 2-9 and have lost all nine away.",
   "rule": 2,
   "sources": [
@@ -625,14 +643,14 @@
   "verdict": "clear"
  },
  "Pittsburgh Panthers v Georgia State Panthers|Pittsburgh Panthers": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Pittsburgh 11-1, home 6-0. Georgia State 5-8, away 1-4, lost last time out.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pittsburgh are 11-1 and unbeaten in six at home; Georgia State are 5-8 with one win in five away.",
   "rule": 2,
   "sources": [
@@ -644,14 +662,14 @@
   "verdict": "clear"
  },
  "Richmond Spiders v William & Mary Tribe|Richmond Spiders": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Richmond 8-4, home 5-0. William & Mary 7-5, home 5-0, away 1-5.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Richmond are 8-4 and unbeaten in five at home; William & Mary are 7-5 but have one win in six away.",
   "rule": 2,
   "sources": [
@@ -663,14 +681,14 @@
   "verdict": "clear"
  },
  "Saint Mary's Gaels v Iona Gaels|Saint Mary's Gaels": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Saint Mary's 9-4, home 8-0. Iona 6-7, away 0-6, lost last time out.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Saint Mary's are 9-4 and unbeaten in eight at home; Iona are 6-7 and have lost all six away.",
   "rule": 2,
   "sources": [
@@ -682,56 +700,64 @@
   "verdict": "clear"
  },
  "San Antonio Spurs v Chicago Bulls|San Antonio Spurs": {
-  "at": "2026-12-18T12:55:15Z",
+  "at": "2026-12-18T20:48:11Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Fox has been out with a hamstring injury since 11 December and is expected to miss multiple weeks; Keldon Johnson and Quaintance are also out, Kornet and Tobias Harris day-to-day, Wembanyama not listed. Chicago list Caleb Wilson out and Essengue day-to-day.",
-  "numbers": "Spurs 23-5, home 11-3, 8-2 in their last ten, six straight wins. Bulls 11-15, away 5-6, 7-3 in their last ten, won last time out.",
-  "reads": 1,
+  "news": "Fox and Keldon Johnson remain out with hamstring strains and Quaintance is out; Wembanyama, Harper, Kornet and Tobias Harris are all available. Chicago list Caleb Wilson out and Essengue probable.",
+  "numbers": "San Antonio 23-5, six straight wins and eight of the last ten, beat Chicago 124-119 on 11 November. Chicago 11-15, seven wins in ten, beat Utah 131-96 on Wednesday.",
+  "reads": 2,
   "reason": "San Antonio are 23-5 with six straight wins, three of them since losing Fox, and 11-3 at home; Chicago are 11-15.",
   "rule": 2,
   "sources": [
    {
-    "title": "Chicago Bulls at San Antonio Spurs, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330414-chicago-bulls-at-san-antonio-spurs-2026-12-18/"
+    "title": "San Antonio Spurs Release Injury Report vs. Chicago Bulls (Dec. 18)",
+    "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-vs-bulls-december-18/"
    },
    {
-    "title": "Spurs' De'Aaron Fox to miss multiple weeks, Field Level Media",
-    "url": "https://fieldlevelmedia.com/nba/report-spurs-deaaron-fox-hamstring-to-miss-multiple-weeks/"
+    "title": "Spurs-Bulls injury report: Wemby and Harper are clear, Harris and Kornet return, and Wilson stays out",
+    "url": "https://airalamo.com/spurs-bulls-injury-report-wemby-and-harper-are-clear-harris-and-kornet-return-and-wilson-stays-out"
+   },
+   {
+    "title": "Bulls vs Spurs Prediction, Pick, NBA Odds for Friday, December 18",
+    "url": "https://sports.yahoo.com/betting/articles/bulls-vs-spurs-prediction-pick-151518035.html"
    }
   ],
   "verdict": "clear"
  },
  "Southern Illinois Salukis v Northern Iowa Panthers|Southern Illinois Salukis": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No team news found for either side.",
-  "numbers": "Southern Illinois 6-5, home 4-1. Northern Iowa 5-7, home 5-0, away 0-5.",
-  "reads": 1,
+  "news": "No injuries are reported for either side, and neither has played since 12 December.",
+  "numbers": "Southern Illinois 6-5, home 4-1, won their last three including 99-93 at Little Rock. Northern Iowa 5-7, away 0-5, lost 79-89 at UC Irvine on 11 December.",
+  "reads": 2,
   "reason": "Southern Illinois are 6-5 and 4-1 at home; Northern Iowa are 5-7 and have lost all five away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Northern Iowa at Southern Illinois, SportBusy",
+    "title": "Northern Iowa at Southern Illinois matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/393984"
+   },
+   {
+    "title": "Northern Iowa at Southern Illinois, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14489786-northern-iowa-panthers-at-southern-illinois-salukis-2026-12-18/"
    }
   ],
   "verdict": "clear"
  },
  "Stanford Cardinal v San Jos\u00e9 State Spartans|Stanford Cardinal": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Stanford 8-4, home 8-0, beat Northern Colorado 92-80 this week. San Jose State 7-4, home 5-2, away 1-1.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Stanford are 8-4 and unbeaten in eight at home, beating Northern Colorado 92-80 this week; San Jose State are 7-4.",
   "rule": 2,
   "sources": [
@@ -747,33 +773,37 @@
   "verdict": "clear"
  },
  "Stony Brook Seawolves v New Haven Chargers|Stony Brook Seawolves": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No team news found for either side.",
-  "numbers": "Stony Brook 9-3, home 7-0. New Haven 6-6, away 0-4.",
-  "reads": 1,
+  "news": "No player is listed as injured, out or doubtful for either side on the game pages.",
+  "numbers": "Stony Brook 9-3, home 7-0, away 2-3. New Haven 6-6, home 5-2, away 0-4.",
+  "reads": 2,
   "reason": "Stony Brook are 9-3 and unbeaten in seven at home; New Haven are 6-6 and have lost all four away.",
   "rule": 2,
   "sources": [
    {
-    "title": "New Haven at Stony Brook, SportBusy",
+    "title": "New Haven at Stony Brook, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14522586-new-haven-chargers-at-stony-brook-seawolves-2026-12-18/"
+   },
+   {
+    "title": "New Haven at Stony Brook: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/chargers-seawolves-2026-12-18/simulation"
    }
   ],
   "verdict": "clear"
  },
  "Tulane Green Wave v Mississippi Valley State Delta Devils|Tulane Green Wave": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Tulane 6-6, home 5-2. Mississippi Valley State 0-10, all ten away.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Tulane are only 6-6 but 5-2 at home; Mississippi Valley State have lost all ten games this season, every one away.",
   "rule": 2,
   "sources": [
@@ -785,14 +815,14 @@
   "verdict": "clear"
  },
  "UC Santa Barbara Gauchos v Weber State Wildcats|UC Santa Barbara Gauchos": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "UC Santa Barbara 9-1, home 6-0, won their last two. Weber State 4-8, away 1-6, lost last time out.",
-  "reads": 1,
+  "reads": 2,
   "reason": "UC Santa Barbara are 9-1 and unbeaten in six at home; Weber State are 4-8 with one win in seven away.",
   "rule": 2,
   "sources": [
@@ -837,14 +867,14 @@
   "verdict": "caution"
  },
  "Valparaiso Beacons v SIU Edwardsville Cougars|Valparaiso Beacons": {
-  "at": "2026-12-18T12:51:00Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Valparaiso 7-4, led by JT Pettigrew and Rakim Chaney at about 16 points a game each. SIU Edwardsville 7-6, led by Jalen Haynes at 23.1 points a game.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Valparaiso are 7-4 and at home to a 7-6 SIU Edwardsville side; no absence is reported for either team.",
   "rule": 2,
   "sources": [
@@ -860,60 +890,62 @@
   "verdict": "clear"
  },
  "Vanderbilt Commodores v Southern Indiana Screaming Eagles|Vanderbilt Commodores": {
-  "at": "2026-12-18T06:50:52Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Vanderbilt guard Gabe Nesmith has been out with an ankle injury since 1 November, before the unbeaten run; no injuries reported for Southern Indiana.",
-  "numbers": "Vanderbilt 11-0 (8-0 home), last six all won including 82-67 at Notre Dame and 109-59 v West Georgia. Southern Indiana 4-8 (1-6 away), last six W W L L L L, lost 61-97 at Texas.",
-  "reads": 1,
+  "news": "No player is listed as injured, out or doubtful for either side on the game pages.",
+  "numbers": "Vanderbilt 11-0, home 8-0, away 3-0, last three wins by 50, 17 and 15. Southern Indiana 4-8, home 3-2, away 1-6, beat Bellarmine by 7 on 16 December.",
+  "reads": 2,
   "reason": "Unbeaten Vanderbilt have won all eleven, eight at home, and host a Southern Indiana side with four wins from twelve; no starter newly out.",
   "rule": 2,
   "sources": [
    {
-    "title": "Southern Indiana at Vanderbilt matchup, Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390034"
-   },
-   {
-    "title": "S Indiana at Vanderbilt: point spread analysis, TeamRankings",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/screaming-eagles-commodores-2026-12-18/ats-analysis"
-   },
-   {
-    "title": "Southern Indiana at Vanderbilt, Sportbusy",
+    "title": "Southern Indiana at Vanderbilt, 18 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14478755-southern-indiana-screaming-eagles-at-vanderbilt-commodores-2026-12-18/"
+   },
+   {
+    "title": "S Indiana at Vanderbilt: Point Spread Analysis",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/screaming-eagles-commodores-2026-12-18/ats-analysis"
    }
   ],
   "verdict": "clear"
  },
  "Washington Wizards v New York Knicks|New York Knicks": {
-  "at": "2026-12-18T12:53:07Z",
+  "at": "2026-12-18T20:44:31Z",
   "by": "desk",
-  "call": "banker",
-  "flags": [],
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
   "model": "desk",
-  "news": "Knicks list Clarkson and McBride out and Diawara day-to-day, with Brunson, Towns and Anunoby not on the list; Wizards list Watkins, Vukcevic and Champagnie out.",
-  "numbers": "Knicks 15-12, away 8-6, 4-6 in their last ten, won their last two. Wizards 9-18, home 4-8, 3-7 in their last ten, three straight defeats.",
-  "reads": 1,
-  "reason": "New York are 15-12 with two straight wins and 8-6 away; Washington are 9-18 and have lost three in a row.",
+  "news": "Knicks list Clarkson out and McBride and Diawara as game-time decisions, with Brunson, Towns and Anunoby not listed; Wizards list Vukcevic, Champagnie and Watkins out.",
+  "numbers": "New York 15-12, away 8-6, two straight wins, won 114-113 at New Orleans on 17 December. Washington 9-18, home 4-8, lost three in a row.",
+  "reads": 2,
+  "reason": "New York won at New Orleans on Thursday and play again a night later; Washington also played Thursday, losing at Boston, their third straight defeat.",
   "rule": 2,
   "sources": [
    {
-    "title": "New York Knicks at Washington Wizards, SportBusy",
-    "url": "https://www.sportbusy.com/games/nba/14330405-new-york-knicks-at-washington-wizards-2026-12-18/"
+    "title": "New York Knicks @ Washington Wizards",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910135/knicks-wizards"
+   },
+   {
+    "title": "Knicks vs Wizards Live Score (19 Dec, 2026)",
+    "url": "https://surprisesports.com/scores/nba/knicks-vs-wizards-401910135"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Wichita State Shockers v South Carolina State Bulldogs|Wichita State Shockers": {
-  "at": "2026-12-18T12:53:04Z",
+  "at": "2026-12-18T20:49:17Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No team news found for either side.",
   "numbers": "Wichita State 10-2, home 8-0. South Carolina State 4-8, away 2-6.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Wichita State are 10-2 and unbeaten in eight at home; South Carolina State are 4-8 and have lost six of eight away.",
   "rule": 2,
   "sources": [
