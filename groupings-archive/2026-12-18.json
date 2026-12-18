@@ -1,0 +1,1479 @@
+{
+ "date": "2026-12-18",
+ "published": "2026-12-18T20:32:20Z",
+ "groups": [
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-18T13:40:53Z",
+   "lockAt": "2026-12-18T19:45:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.05,
+   "p": 0.5241,
+   "implied": 0.4888,
+   "bestOdds": 2.05,
+   "legs": [
+    {
+     "sport": "rugby",
+     "event": "Newcastle Falcons v Bath Rugby",
+     "home": "Newcastle Falcons",
+     "away": "Bath Rugby",
+     "pick": "Bath Rugby",
+     "comp": "Premiership",
+     "when": "2026-12-18T19:45Z",
+     "date": "2026-12-18",
+     "id": "604644",
+     "pModel": 0.8087,
+     "p": 0.8087,
+     "hit": 0.8444,
+     "n": 225,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604644",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-18T19:45Z",
+      "home": "Newcastle Falcons",
+      "away": "Bath Rugby",
+      "neutral": false,
+      "pHome": 0.1913,
+      "pick": "Bath Rugby",
+      "confidence": 0.8087,
+      "tier": "Strong",
+      "eloH": 1221,
+      "eloA": 1622,
+      "gamesH": 74,
+      "gamesA": 86,
+      "hfa": 150,
+      "eloDiff": -250.4,
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.793,
+       "n": 87,
+       "cumHit": 0.8444,
+       "cumN": 225
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "52-38",
+        "opp": "Castres Olympique",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "21-53",
+        "opp": "Gloucester Rugby",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "31-39",
+        "opp": "Saracens",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "17-3",
+        "opp": "Sale Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "28-34",
+        "opp": "Exeter Chiefs",
+        "home": false,
+        "date": "2026-10-11"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "40-35",
+        "opp": "Cardiff Blues",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "26-38",
+        "opp": "Bristol Rugby",
+        "home": true,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "W",
+        "score": "36-28",
+        "opp": "Sale Sharks",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "5-23",
+        "opp": "Gloucester Rugby",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "48-71",
+        "opp": "Northampton Saints",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 2,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 4,
+       "l": 3,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-05-16",
+        "home": "Bath Rugby",
+        "away": "Newcastle Falcons",
+        "score": "69-12"
+       },
+       {
+        "date": "2025-12-21",
+        "home": "Newcastle Falcons",
+        "away": "Bath Rugby",
+        "score": "14-50"
+       },
+       {
+        "date": "2025-04-26",
+        "home": "Bath Rugby",
+        "away": "Newcastle Falcons",
+        "score": "55-19"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.26,
+     "best": 1.26,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 3.75,
+     "draw": null,
+     "margin": 1.0603,
+     "pricedAt": "2026-12-18T16:11:50Z",
+     "src": "Pinnacle (PinnWire)",
+     "ukChecked": true,
+     "implied": 0.7937,
+     "pTested": 0.793,
+     "fair": 0.7486,
+     "edge": -0.0568,
+     "context": {
+      "at": "2026-12-18T12:51:00Z",
+      "by": "desk",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "model": "desk",
+      "news": "Bath start Russell, Hill, Obano, du Preez and captain Pepper with Stuart, Ewels and Underhill on the bench, but Ben Spencer is not in the 23 and no reason is given; Newcastle list eighteen players unavailable.",
+      "numbers": "Bath 6th of 10, 17 points from six (3-3), points 188-211; beat Cardiff 40-35 in Europe on 12 Dec after losing 26-38 to Bristol and 5-23 at Gloucester. Newcastle 10th, 9 points (1-5), lost 21-53 at Gloucester, beat Castres 52-38.",
+      "reads": 2,
+      "reason": "Bath sit sixth of ten with three wins from six and lost at home to Bristol; Russell starts but Spencer is not in the squad.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Team news: 50 up for Elliott against Bath, Newcastle Red Bulls",
+        "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+       },
+       {
+        "title": "Gallagher Prem table, Sky Sports",
+        "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
+       },
+       {
+        "title": "Newcastle Red Bulls vs Bath preview, Read Rugby Union",
+        "url": "https://readrugbyunion.com/2026/12/17/newcastle-red-bulls-bath-2026/"
+       },
+       {
+        "title": "Newcastle Red Bulls vs Bath, Octafield",
+        "url": "https://octafield.com/match/newcastle-red-bulls-vs-bath-premiership-2026-12-18"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.26
+    },
+    {
+     "sport": "nba",
+     "event": "Washington Wizards v New York Knicks",
+     "home": "Washington Wizards",
+     "away": "New York Knicks",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-19T00:00Z",
+     "date": "2026-12-19",
+     "id": "401910135",
+     "pModel": 0.7374,
+     "p": 0.7374,
+     "hit": 0.8042,
+     "n": 475,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910135",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-19T00:00Z",
+      "home": "Washington Wizards",
+      "away": "New York Knicks",
+      "neutral": false,
+      "pHome": 0.2626,
+      "pick": "New York Knicks",
+      "confidence": 0.7374,
+      "tier": "Strong",
+      "eloH": 1353,
+      "eloA": 1570,
+      "gamesH": 273,
+      "gamesA": 324,
+      "hfa": 25,
+      "eloDiff": -191.7,
+      "line": {
+       "spread": 6.5,
+       "total": 218.5,
+       "mlH": 204.0,
+       "mlA": -248.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7741,
+       "n": 177,
+       "cumHit": 0.8042,
+       "cumN": 475
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "114-119",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "103-134",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "90-96",
+        "opp": "Charlotte Hornets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "106-105",
+        "opp": "Indiana Pacers",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "115-112",
+        "opp": "New York Knicks",
+        "home": false,
+        "date": "2026-12-06"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "114-113",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "113-107",
+        "opp": "Houston Rockets",
+        "home": false,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "98-104",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "114-103",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "112-115",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ],
+      "recordH": {
+       "w": 9,
+       "l": 18,
+       "d": 0
+      },
+      "recordA": {
+       "w": 15,
+       "l": 12,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-12-06",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "112-115"
+       },
+       {
+        "date": "2026-03-22",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "score": "145-113"
+       },
+       {
+        "date": "2026-02-04",
+        "home": "Washington Wizards",
+        "away": "New York Knicks",
+        "score": "101-132"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.4,
+     "margin": 1.0432,
+     "opp": 3.04,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.36,
+      "Bet365": 1.38,
+      "BetVictor": 1.36
+     },
+     "pricedAt": "2026-12-18T17:03:08Z",
+     "implied": 0.7143,
+     "pTested": 0.7374,
+     "fair": 0.6847,
+     "edge": -0.0414,
+     "context": {
+      "at": "2026-12-18T12:53:07Z",
+      "by": "desk",
+      "call": "banker",
+      "flags": [],
+      "model": "desk",
+      "news": "Knicks list Clarkson and McBride out and Diawara day-to-day, with Brunson, Towns and Anunoby not on the list; Wizards list Watkins, Vukcevic and Champagnie out.",
+      "numbers": "Knicks 15-12, away 8-6, 4-6 in their last ten, won their last two. Wizards 9-18, home 4-8, 3-7 in their last ten, three straight defeats.",
+      "reads": 1,
+      "reason": "New York are 15-12 with two straight wins and 8-6 away; Washington are 9-18 and have lost three in a row.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "New York Knicks at Washington Wizards, SportBusy",
+        "url": "https://www.sportbusy.com/games/nba/14330405-new-york-knicks-at-washington-wizards-2026-12-18/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.38,
+     "lastOdds": 1.39,
+     "lastBest": 1.39,
+     "lastAt": "2026-12-18T20:32:20Z",
+     "lastPricedAt": "2026-12-18T20:34:54Z",
+     "lockPrice": {
+      "odds": 1.39,
+      "best": 1.39,
+      "book": null,
+      "at": "2026-12-18T20:32:20Z"
+     }
+    },
+    {
+     "sport": "nba",
+     "event": "Boston Celtics v Utah Jazz",
+     "home": "Boston Celtics",
+     "away": "Utah Jazz",
+     "pick": "Boston Celtics",
+     "comp": "NBA",
+     "when": "2026-12-19T00:30Z",
+     "date": "2026-12-19",
+     "id": "401910136",
+     "pModel": 0.8789,
+     "p": 0.8789,
+     "hit": 0.8816,
+     "n": 76,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910136",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-19T00:30Z",
+      "home": "Boston Celtics",
+      "away": "Utah Jazz",
+      "neutral": false,
+      "pHome": 0.8789,
+      "pick": "Boston Celtics",
+      "confidence": 0.8789,
+      "tier": "Strong",
+      "eloH": 1671,
+      "eloA": 1360,
+      "gamesH": 311,
+      "gamesA": 274,
+      "hfa": 25,
+      "eloDiff": 335.3,
+      "line": {
+       "spread": -12.5,
+       "total": 222.5,
+       "mlH": -610.0,
+       "mlA": 449.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8816,
+       "n": 76,
+       "cumHit": 0.8816,
+       "cumN": 76
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "119-114",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "134-103",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "115-105",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "94-84",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "111-97",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "96-131",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "115-119",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "123-137",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "120-119",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "136-109",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ],
+      "recordH": {
+       "w": 20,
+       "l": 8,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 21,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2025-12-31",
+        "home": "Utah Jazz",
+        "away": "Boston Celtics",
+        "score": "119-129"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "Boston Celtics",
+        "away": "Utah Jazz",
+        "score": "103-105"
+       },
+       {
+        "date": "2025-03-22",
+        "home": "Utah Jazz",
+        "away": "Boston Celtics",
+        "score": "99-121"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.16,
+     "margin": 1.0442,
+     "opp": 5.49,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.12,
+      "Bet365": 1.14,
+      "BetVictor": 1.13
+     },
+     "pricedAt": "2026-12-18T17:03:08Z",
+     "implied": 0.8621,
+     "pTested": 0.8789,
+     "fair": 0.8256,
+     "edge": -0.0423,
+     "context": {
+      "at": "2026-12-18T12:51:00Z",
+      "by": "desk",
+      "call": "banker",
+      "flags": [],
+      "model": "desk",
+      "news": "Payton Pritchard is out and Derrick White and Paul George are day-to-day for Boston, with Jayson Tatum not listed; Utah list Darryn Peterson and Josh Green out.",
+      "numbers": "Celtics 19-8, home 9-2, 8-2 in their last ten, seven straight wins. Jazz 7-21, away 4-9, 4-6 in their last ten, three straight defeats.",
+      "reads": 1,
+      "reason": "Boston are 19-8 with seven straight wins and 9-2 at home; Utah are 7-21 and have lost three in a row.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Utah Jazz at Boston Celtics, SportBusy",
+        "url": "https://www.sportbusy.com/games/nba/14330406-utah-jazz-at-boston-celtics-2026-12-18/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.16,
+     "lastOdds": 1.16,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-18T20:32:20Z",
+     "lastPricedAt": "2026-12-18T20:34:54Z",
+     "lockPrice": {
+      "odds": 1.16,
+      "best": 1.16,
+      "book": null,
+      "at": "2026-12-18T20:32:20Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-18T17:02:33Z",
+   "archivedAt": "2026-12-18T20:32:20Z"
+  },
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.05,
+   "p": 0.4616,
+   "pFair": 0.4128,
+   "implied": 0.4881,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "rugby",
+     "event": "Newcastle Falcons v Bath Rugby",
+     "home": "Newcastle Falcons",
+     "away": "Bath Rugby",
+     "pick": "Bath Rugby",
+     "comp": "Premiership",
+     "when": "2026-12-18T19:45Z",
+     "date": "2026-12-18",
+     "id": "604644",
+     "pModel": 0.8087,
+     "p": 0.8087,
+     "hit": 0.8444,
+     "n": 225,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604644",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-18T19:45Z",
+      "home": "Newcastle Falcons",
+      "away": "Bath Rugby",
+      "neutral": false,
+      "pHome": 0.1913,
+      "pick": "Bath Rugby",
+      "confidence": 0.8087,
+      "tier": "Strong",
+      "eloH": 1221,
+      "eloA": 1622,
+      "gamesH": 74,
+      "gamesA": 86,
+      "hfa": 150,
+      "eloDiff": -250.4,
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.793,
+       "n": 87,
+       "cumHit": 0.8444,
+       "cumN": 225
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "52-38",
+        "opp": "Castres Olympique",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "21-53",
+        "opp": "Gloucester Rugby",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "31-39",
+        "opp": "Saracens",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "17-3",
+        "opp": "Sale Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "28-34",
+        "opp": "Exeter Chiefs",
+        "home": false,
+        "date": "2026-10-11"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "40-35",
+        "opp": "Cardiff Blues",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "26-38",
+        "opp": "Bristol Rugby",
+        "home": true,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "W",
+        "score": "36-28",
+        "opp": "Sale Sharks",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "5-23",
+        "opp": "Gloucester Rugby",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "48-71",
+        "opp": "Northampton Saints",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 2,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 4,
+       "l": 3,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-05-16",
+        "home": "Bath Rugby",
+        "away": "Newcastle Falcons",
+        "score": "69-12"
+       },
+       {
+        "date": "2025-12-21",
+        "home": "Newcastle Falcons",
+        "away": "Bath Rugby",
+        "score": "14-50"
+       },
+       {
+        "date": "2025-04-26",
+        "home": "Bath Rugby",
+        "away": "Newcastle Falcons",
+        "score": "55-19"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.26,
+     "best": 1.26,
+     "bestBook": "Pinnacle",
+     "books": 1,
+     "opp": 3.94,
+     "draw": null,
+     "margin": 1.0475,
+     "pricedAt": "2026-12-18T04:48:14Z",
+     "src": "Pinnacle (PinnWire)",
+     "ukChecked": true,
+     "implied": 0.7937,
+     "pTested": 0.793,
+     "fair": 0.7577,
+     "edge": -0.0453,
+     "context": {
+      "at": "2026-12-18T01:33:11Z",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "model": "claude-sonnet-5-5",
+      "news": "Bath get Guy Pepper (captain) and Kepu Tuipulotu back, and Finn Russell and Will Stuart start after being rested in Europe. Winters and Offiah are out, and Newcastle make six changes with Christian Wade returning.",
+      "numbers": "Bath are 6th with 17 points from 6 games (3 won, 3 lost, points difference minus 23, 188 for and 211 against). Newcastle are 10th with 9 points (1 won, 5 lost, 142 for and 212 against). Bath's last league games read lost, won, lost, and they beat Cardiff 40-35 in Europe last weekend. Newcastle lost 53-21 at Gloucester, then beat Castres 52-38 in Europe.",
+      "reads": 1,
+      "reason": "Bath are only sixth of ten with three league defeats, so the table doesn't back them, even though bottom side Newcastle have won once and Bath named Russell and Arundell.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Team news: 50 up for Elliott against Bath - Newcastle Red Bulls",
+        "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026"
+       },
+       {
+        "title": "Bath Rugby injury and availability latest for Newcastle Red Bulls - Yahoo Sports",
+        "url": "https://uk.sports.yahoo.com/news/bath-rugby-injury-availablity-latest-211828425.html"
+       },
+       {
+        "title": "Gallagher Prem Standings 2026-27 - ESPN",
+        "url": "https://www.espn.com/rugby/standings/_/league/267979"
+       },
+       {
+        "title": "The Prem team news: Christian Wade on try quest as Newcastle host Bath",
+        "url": "https://uk.headtopics.com/news/the-prem-team-news-christian-wade-on-try-quest-as-90825786"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.26
+    },
+    {
+     "sport": "nba",
+     "event": "Boston Celtics v Utah Jazz",
+     "home": "Boston Celtics",
+     "away": "Utah Jazz",
+     "pick": "Boston Celtics",
+     "comp": "NBA",
+     "when": "2026-12-19T00:30Z",
+     "date": "2026-12-19",
+     "id": "401910136",
+     "pModel": 0.8789,
+     "p": 0.8789,
+     "hit": 0.8816,
+     "n": 76,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910136",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-19T00:30Z",
+      "home": "Boston Celtics",
+      "away": "Utah Jazz",
+      "neutral": false,
+      "pHome": 0.8789,
+      "pick": "Boston Celtics",
+      "confidence": 0.8789,
+      "tier": "Strong",
+      "eloH": 1671,
+      "eloA": 1360,
+      "gamesH": 311,
+      "gamesA": 274,
+      "hfa": 25,
+      "eloDiff": 335.3,
+      "line": {
+       "spread": -13.5,
+       "total": 222.5,
+       "mlH": -750.0,
+       "mlA": 528.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8816,
+       "n": 76,
+       "cumHit": 0.8816,
+       "cumN": 76
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "119-114",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "134-103",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "115-105",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "94-84",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "111-97",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "96-131",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "115-119",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "123-137",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "120-119",
+        "opp": "Los Angeles Lakers",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "W",
+        "score": "136-109",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ],
+      "recordH": {
+       "w": 20,
+       "l": 8,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 21,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2025-12-31",
+        "home": "Utah Jazz",
+        "away": "Boston Celtics",
+        "score": "119-129"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "Boston Celtics",
+        "away": "Utah Jazz",
+        "score": "103-105"
+       },
+       {
+        "date": "2025-03-22",
+        "home": "Utah Jazz",
+        "away": "Boston Celtics",
+        "score": "99-121"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.13,
+     "margin": 1.0442,
+     "opp": 6.28,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.12,
+      "Bet365": 1.14,
+      "BetVictor": 1.13
+     },
+     "pricedAt": "2026-12-18T05:11:25Z",
+     "implied": 0.885,
+     "pTested": 0.8789,
+     "fair": 0.8475,
+     "edge": -0.0423,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.13,
+     "lastOdds": 1.16,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-18T20:32:20Z",
+     "lastPricedAt": "2026-12-18T20:34:54Z"
+    },
+    {
+     "sport": "nba",
+     "event": "San Antonio Spurs v Chicago Bulls",
+     "home": "San Antonio Spurs",
+     "away": "Chicago Bulls",
+     "pick": "San Antonio Spurs",
+     "comp": "NBA",
+     "when": "2026-12-19T01:00Z",
+     "date": "2026-12-19",
+     "id": "401910144",
+     "pModel": 0.8223,
+     "p": 0.8223,
+     "hit": 0.8667,
+     "n": 165,
+     "list": true,
+     "reserve": false,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910144",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-19T01:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls",
+      "neutral": false,
+      "pHome": 0.8223,
+      "pick": "San Antonio Spurs",
+      "confidence": 0.8223,
+      "tier": "Strong",
+      "eloH": 1687,
+      "eloA": 1455,
+      "gamesH": 299,
+      "gamesA": 275,
+      "hfa": 25,
+      "eloDiff": 256.7,
+      "line": {
+       "spread": -12.5,
+       "total": 225.5,
+       "mlH": -599.0,
+       "mlA": 444.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.854,
+       "n": 89,
+       "cumHit": 0.8667,
+       "cumN": 165
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "106-93",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "117-113",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-12-16"
+       },
+       {
+        "r": "W",
+        "score": "111-106",
+        "opp": "LA Clippers",
+        "home": true,
+        "date": "2026-12-14"
+       },
+       {
+        "r": "L",
+        "score": "84-94",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "109-91",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-12-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "131-96",
+        "opp": "Utah Jazz",
+        "home": true,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "120-125",
+        "opp": "Miami Heat",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "115-107",
+        "opp": "Houston Rockets",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "106-101",
+        "opp": "Orlando Magic",
+        "home": false,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "91-118",
+        "opp": "Brooklyn Nets",
+        "home": true,
+        "date": "2026-12-08"
+       }
+      ],
+      "recordH": {
+       "w": 23,
+       "l": 6,
+       "d": 0
+      },
+      "recordA": {
+       "w": 11,
+       "l": 15,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-12",
+        "home": "Chicago Bulls",
+        "away": "San Antonio Spurs",
+        "score": "119-124"
+       },
+       {
+        "date": "2026-03-31",
+        "home": "San Antonio Spurs",
+        "away": "Chicago Bulls",
+        "score": "129-114"
+       },
+       {
+        "date": "2025-11-11",
+        "home": "Chicago Bulls",
+        "away": "San Antonio Spurs",
+        "score": "117-121"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.17,
+     "margin": 1.0385,
+     "opp": 5.44,
+     "src": "ESPN, DraftKings moneyline",
+     "ukChecked": true,
+     "bookOdds": {
+      "Paddy Power": 1.14,
+      "William Hill": 1.12,
+      "888sport": 1.12,
+      "Sky Bet": 1.17,
+      "BetVictor": 1.12,
+      "Ladbrokes": 1.13,
+      "Coral": 1.13
+     },
+     "pricedAt": "2026-12-18T05:11:25Z",
+     "implied": 0.8547,
+     "pTested": 0.8223,
+     "fair": 0.823,
+     "edge": -0.0379,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.17,
+     "lastOdds": 1.17,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-18T20:32:20Z",
+     "lastPricedAt": "2026-12-18T20:34:54Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Miami Heat v LA Clippers",
+     "home": "Miami Heat",
+     "away": "LA Clippers",
+     "pick": "Miami Heat",
+     "comp": "NBA",
+     "when": "2026-12-19T01:00Z",
+     "date": "2026-12-19",
+     "id": "401910134",
+     "pModel": 0.7898,
+     "p": 0.7898,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910134",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-19T01:00Z",
+      "home": "Miami Heat",
+      "away": "LA Clippers",
+      "neutral": false,
+      "pHome": 0.7898,
+      "pick": "Miami Heat",
+      "confidence": 0.7898,
+      "tier": "Strong",
+      "eloH": 1578,
+      "eloA": 1383,
+      "gamesH": 286,
+      "gamesA": 285,
+      "hfa": 25,
+      "eloDiff": 220.2,
+      "line": {
+       "spread": -10.5,
+       "total": 227.5,
+       "mlH": -435.0,
+       "mlA": 339.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "106-113",
+        "opp": "Memphis Grizzlies",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "125-120",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "104-98",
+        "opp": "New York Knicks",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "139-89",
+        "opp": "Cleveland Cavaliers",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "110-138",
+        "opp": "Indiana Pacers",
+        "home": false,
+        "date": "2026-12-08"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "86-109",
+        "opp": "Charlotte Hornets",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "106-111",
+        "opp": "San Antonio Spurs",
+        "home": false,
+        "date": "2026-12-14"
+       },
+       {
+        "r": "L",
+        "score": "113-127",
+        "opp": "Houston Rockets",
+        "home": true,
+        "date": "2026-12-11"
+       },
+       {
+        "r": "L",
+        "score": "104-105",
+        "opp": "Minnesota Timberwolves",
+        "home": false,
+        "date": "2026-12-07"
+       },
+       {
+        "r": "L",
+        "score": "122-124",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-03"
+       }
+      ],
+      "recordH": {
+       "w": 17,
+       "l": 9,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 20,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-05",
+        "home": "LA Clippers",
+        "away": "Miami Heat",
+        "score": "116-117"
+       },
+       {
+        "date": "2025-12-02",
+        "home": "Miami Heat",
+        "away": "LA Clippers",
+        "score": "140-123"
+       },
+       {
+        "date": "2025-11-04",
+        "home": "LA Clippers",
+        "away": "Miami Heat",
+        "score": "119-120"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.23,
+     "margin": 1.0408,
+     "opp": 4.39,
+     "src": "ESPN, DraftKings moneyline",
+     "bookOdds": {
+      "William Hill": 1.2,
+      "Bet365": 1.21,
+      "BetVictor": 1.2
+     },
+     "pricedAt": "2026-12-18T05:11:25Z",
+     "implied": 0.813,
+     "pTested": 0.7668,
+     "fair": 0.7811,
+     "edge": -0.0568,
+     "context": {
+      "at": "2026-12-18T04:45:46Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Heat have no injuries, including Giannis Antetokounmpo, who missed one game with toe soreness on Dec 7. Clippers are without Bradley Beal and Jordan Miller, and Yanic Konan Niederhauser is listed out or day-to-day with a toe injury.",
+      "numbers": "Heat 17-9, third in the East, 1.5 games behind Boston, 8-2 over their last 10 (one source says 7-3), and lost 113-106 at Memphis on Wednesday after beating the Knicks 104-98 on Dec 12. Clippers 5-20, 14th in the West, scoring 109.3 and allowing 115.3 per game, 1-9 in their last 10 and 1-12 away.",
+      "reads": 1,
+      "reason": "Heat are 17-9 with nobody injured and play at home; the Clippers are 5-20 on a five-game skid, 1-12 on the road, without Bradley Beal.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Clippers vs. Heat Injury Report: 4 Players Ruled Out - Athlon",
+        "url": "https://athlonsports.com/nba/miami-heat/la-clippers-vs-miami-heat-injury-report-december-18-2026"
+       },
+       {
+        "title": "Clippers at Heat Friday, December 18: TV, time, how to watch",
+        "url": "https://hoopsnightly.com/games/2026-12-18-lac-at-mia"
+       },
+       {
+        "title": "Clippers vs Heat Prediction, Picks and Odds for December 18",
+        "url": "https://statz.ai/nba/news/la-clippers-vs-miami-heat-prediction-picks-odds-december-18-2026"
+       },
+       {
+        "title": "Los Angeles Clippers Playoffs 2027: Seed, Series, Standings & Results",
+        "url": "https://nbaplayoffpass.com/team/los-angeles-clippers/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.23,
+     "lastOdds": 1.24,
+     "lastBest": 1.24,
+     "lastAt": "2026-12-18T20:32:20Z",
+     "lastPricedAt": "2026-12-18T20:34:54Z"
+    }
+   ],
+   "tested": 0.4359,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.05,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-18T05:10:50Z",
+   "checked": "2026-12-18T05:10:50Z",
+   "lockAt": "2026-12-18T19:45:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-18T20:32:20Z"
+  }
+ ]
+}
