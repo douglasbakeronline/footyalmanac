@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-18-value-miss-wording: a value-demand miss said in numbers that differ (tag pending)
+
+**What changed:** a Card group withdrawn because a pick missed the value demand by a few hundredths of a point now says so in numbers that differ. The Bets tab's withdrawn note and the push had read "the model (66%) sees no value at the bookmakers' 66%", and the nightly review "missed the value demand by 0.0 point(s) (model 65.5% v the bookmakers' 65.5%)". Chances now print to one or two decimals when whole points tie (`groupings.pct_pair`), and the review's margin to two decimals when one shows nothing.
+**Evidence:** the 16 Dec withdrawals of AEK (0.01 point, 65.50% v 65.51%) and Orlando Pirates (0.05 point, 67.80% v 67.85%), read from the committed publication log. `claude/value-miss-wording-2026-12-18.md`.
+**Files:** `groupings.py`, `tools/card_review_post.py`, `tests/test_value_miss_wording.py`, `claude/value-miss-wording-2026-12-18.md`, `CLAUDE.md`.
+**Not changed:** any rule, constant, leg or group; `CARD_RULE` 14; log entries already written.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-18-holdpub: the review reads the Card held as first published (tag pending)
 
 **What changed:** nothing a reader sees, and no Card rule. The nightly review's decisions table has a row 10c, "The Card held as first published (`holdpub`)": the groups the page would have staked had it never withdrawn one (the publication log, first snapshot, no shared pick, three a day) against the record's groups on the same days, paired by day at the page's stakes.

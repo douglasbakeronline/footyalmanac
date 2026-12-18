@@ -3360,9 +3360,9 @@ def model_fault(l):
     if smin and (l["pModel"] < smin or (l.get("hit") or 0) < smin): return f"{l['pick']}: a {l['sport']} pick needs {pct(smin)}+"
     if l["pModel"] < CARD_FAIR_MIN: return f"{l['pick']}: the model ({pct(l['pModel'])}) is under {pct(CARD_FAIR_MIN)}"
     if CARD_MODEL_EDGE is not None and l.get("fair") is not None and l["pModel"] < l["fair"] + CARD_MODEL_EDGE:
-        return f"{l['pick']}: the model ({pct(l['pModel'])}) sees no value at the bookmakers' {pct(l['fair'])}"
+        return "{}: the model ({}) sees no value at the bookmakers' {}".format(l['pick'], *pct_pair(l['pModel'], l['fair']))
     if CARD_MODEL_ABOVE_MAX is not None and l.get("fair") is not None and l["pModel"] > l["fair"] + CARD_MODEL_ABOVE_MAX:
-        return f"{l['pick']}: the model ({pct(l['pModel'])}) is more than {round(CARD_MODEL_ABOVE_MAX * 100)} points above the bookmakers' {pct(l['fair'])}"
+        return "{0}: the model ({1}) is more than {3} points above the bookmakers' {2}".format(l['pick'], *pct_pair(l['pModel'], l['fair']), round(CARD_MODEL_ABOVE_MAX * 100))
     omin = CARD_MODEL_OPP_MIN.get(l.get("sport"))
     if omin:
         if not l.get("opp"): return f"{l['pick']}: no bookmaker price for the opposition"
@@ -3423,7 +3423,7 @@ def rule12_fault(l):
     passed them. claude/card-rule12-fault-recheck-2026-11-18.md."""
     edge = RULE12_PATCH["CARD_MODEL_EDGE"]
     if edge is not None and l.get("fair") is not None and l["pModel"] < l["fair"] + edge:
-        return f"{l['pick']}: the model ({pct(l['pModel'])}) sees no value at the bookmakers' {pct(l['fair'])}"
+        return "{}: the model ({}) sees no value at the bookmakers' {}".format(l['pick'], *pct_pair(l['pModel'], l['fair']))
     omin = RULE12_PATCH["CARD_MODEL_OPP_MIN"].get(l.get("sport"))
     if omin:
         if not l.get("opp"): return f"{l['pick']}: no bookmaker price for the opposition"
@@ -3946,6 +3946,18 @@ def leg_fault(l, wide=False):
     return None
 
 def pct(x): return f"{round(x * 100)}%"
+
+def pct_pair(a, b):
+    """Two chances printed with enough decimals to tell them apart, whole
+    points first, then one and two decimals (18 Dec 2026): a value-demand
+    miss of a few hundredths had read "the model (66%) sees no value at the
+    bookmakers' 66%" on the Bets tab. Equal at two decimals prints whole.
+    claude/value-miss-wording-2026-12-18.md"""
+    for d in (1, 2):
+        if pct(a) != pct(b): break
+        x, y = f"{a * 100:.{d}f}%", f"{b * 100:.{d}f}%"
+        if x != y: return x, y
+    return pct(a), pct(b)
 
 def stale_price(cur, old):
     """This build's leg (unpriced) carrying the last confirmed price from the
