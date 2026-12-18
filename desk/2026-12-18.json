@@ -463,6 +463,27 @@
   "sport": "ncaab",
   "start": "2026-12-18T02:30:00Z"
  },
+ "ncaab|stony brook seawolves|new haven chargers": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "New Haven Chargers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Stony Brook Seawolves",
+  "news": "No team news found for either side.",
+  "numbers": "Stony Brook 9-3, home 7-0. New Haven 6-6, away 0-4.",
+  "pick": "Stony Brook Seawolves",
+  "reads": 1,
+  "reason": "Stony Brook are 9-3 and unbeaten in seven at home; New Haven are 6-6 and have lost all four away.",
+  "sources": [
+   {
+    "title": "New Haven at Stony Brook, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14522586-new-haven-chargers-at-stony-brook-seawolves-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-18T23:30:00Z"
+ },
  "ncaab|texas a&m aggies|holy cross crusaders": {
   "at": "2026-12-17T20:49:02Z",
   "away": "Holy Cross Crusaders",

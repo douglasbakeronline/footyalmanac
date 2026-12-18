@@ -20,6 +20,142 @@
   "sport": "nba",
   "start": "2026-12-19T00:30:00Z"
  },
+ "ncaab|charleston cougars|northern colorado bears": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Northern Colorado Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Charleston Cougars",
+  "news": "No team news found for either side.",
+  "numbers": "Charleston 7-5: lost 75-65 at Charlotte, 98-79 to Davidson and 81-74 at Belmont this month. Northern Colorado 6-6: beat Idaho and Eastern Washington, then lost 92-80 at Stanford.",
+  "pick": "Charleston Cougars",
+  "reads": 1,
+  "reason": "Charleston are 7-5 but have lost their last three Division I games; Northern Colorado are 6-6 and lost at Stanford this week.",
+  "sources": [
+   {
+    "title": "Northern Colorado at Charleston, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478756-northern-colorado-bears-at-charleston-cougars-2026-12-18/"
+   },
+   {
+    "title": "Northern Colorado v Charleston, Oddspedia",
+    "url": "https://oddspedia.com/basketball/northern-colorado-charleston-cougars-2155596.md"
+   },
+   {
+    "title": "Charleston schedule, ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/232"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "ncaab|kansas state wildcats|little rock trojans": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Little Rock Trojans",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Kansas State Wildcats",
+  "news": "No team news found for either side.",
+  "numbers": "Kansas State 5-6, home 4-2. Little Rock 5-7, away 1-5.",
+  "pick": "Kansas State Wildcats",
+  "reads": 1,
+  "reason": "Kansas State have a losing record at 5-6, barely better than Little Rock at 5-7, though Little Rock have won once in six away.",
+  "sources": [
+   {
+    "title": "Little Rock at Kansas State, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478769-arkansas-little-rock-trojans-at-kansas-state-wildcats-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "ncaab|pittsburgh panthers|georgia state panthers": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Georgia State Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pittsburgh Panthers",
+  "news": "No team news found for either side.",
+  "numbers": "Pittsburgh 11-1, home 6-0. Georgia State 5-8, away 1-4, lost last time out.",
+  "pick": "Pittsburgh Panthers",
+  "reads": 1,
+  "reason": "Pittsburgh are 11-1 and unbeaten in six at home; Georgia State are 5-8 with one win in five away.",
+  "sources": [
+   {
+    "title": "Georgia State at Pittsburgh, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478771-georgia-state-panthers-at-pittsburgh-panthers-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "ncaab|saint mary's gaels|iona gaels": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Iona Gaels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Mary's Gaels",
+  "news": "No team news found for either side.",
+  "numbers": "Saint Mary's 9-4, home 8-0. Iona 6-7, away 0-6, lost last time out.",
+  "pick": "Saint Mary's Gaels",
+  "reads": 1,
+  "reason": "Saint Mary's are 9-4 and unbeaten in eight at home; Iona are 6-7 and have lost all six away.",
+  "sources": [
+   {
+    "title": "Iona at Saint Mary's, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478762-iona-gaels-at-saint-mary-s-gaels-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T03:00:00Z"
+ },
+ "ncaab|tulane green wave|mississippi valley state delta devils": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Mississippi Valley State Delta Devils",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Tulane Green Wave",
+  "news": "No team news found for either side.",
+  "numbers": "Tulane 6-6, home 5-2. Mississippi Valley State 0-10, all ten away.",
+  "pick": "Tulane Green Wave",
+  "reads": 1,
+  "reason": "Tulane are only 6-6 but 5-2 at home; Mississippi Valley State have lost all ten games this season, every one away.",
+  "sources": [
+   {
+    "title": "Mississippi Valley State at Tulane, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478775-mississippi-valley-state-delta-devils-at-tulane-green-wave-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:30:00Z"
+ },
+ "ncaab|uc santa barbara gauchos|weber state wildcats": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "Weber State Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UC Santa Barbara Gauchos",
+  "news": "No team news found for either side.",
+  "numbers": "UC Santa Barbara 9-1, home 6-0, won their last two. Weber State 4-8, away 1-6, lost last time out.",
+  "pick": "UC Santa Barbara Gauchos",
+  "reads": 1,
+  "reason": "UC Santa Barbara are 9-1 and unbeaten in six at home; Weber State are 4-8 with one win in seven away.",
+  "sources": [
+   {
+    "title": "Weber State at UC Santa Barbara, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14522587-weber-state-wildcats-at-cal-santa-barbara-gauchos-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T02:00:00Z"
+ },
  "ncaab|valparaiso beacons|siu edwardsville cougars": {
   "at": "2026-12-18T12:51:00Z",
   "away": "SIU Edwardsville Cougars",
@@ -44,5 +180,26 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
+ },
+ "ncaab|wichita state shockers|south carolina state bulldogs": {
+  "at": "2026-12-18T12:53:04Z",
+  "away": "South Carolina State Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wichita State Shockers",
+  "news": "No team news found for either side.",
+  "numbers": "Wichita State 10-2, home 8-0. South Carolina State 4-8, away 2-6.",
+  "pick": "Wichita State Shockers",
+  "reads": 1,
+  "reason": "Wichita State are 10-2 and unbeaten in eight at home; South Carolina State are 4-8 and have lost six of eight away.",
+  "sources": [
+   {
+    "title": "South Carolina State at Wichita State, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14478760-south-carolina-state-bulldogs-at-wichita-state-shockers-2026-12-18/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T00:30:00Z"
  }
 }
