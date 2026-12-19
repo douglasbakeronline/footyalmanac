@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-19T21:10:08Z",
+ "graded": "2026-12-19T22:06:25Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -7,13 +7,13 @@
   "z": -2.25,
   "lost": 118,
   "pending": 0,
-  "legs": 566,
-  "legsWon": 405,
+  "legs": 565,
+  "legsWon": 404,
   "returned": 124.95,
   "staked": 168,
   "returnedBest": 128.64,
   "returnedLock": 16.44,
-  "stakedLock": 19,
+  "stakedLock": 20,
   "expected": 63.91,
   "unitsStaked": 219,
   "unitsReturned": 151.85,
@@ -67,10 +67,10 @@
   "rugby": {
    "legs": 17,
    "landed": 11,
-   "expected": 13.18,
+   "expected": 13.05,
    "rate": 0.6471,
-   "quoted": 0.775,
-   "z": -1.29,
+   "quoted": 0.7678,
+   "z": -1.2,
    "tripwire": false
   }
  },
@@ -87,7 +87,7 @@
   "staked": 25,
   "returnedBest": 8.35,
   "returnedLock": 0,
-  "stakedLock": 0,
+  "stakedLock": 1,
   "expected": 10.46,
   "unitsStaked": 50,
   "unitsReturned": 16.18,
@@ -122,10 +122,10 @@
   "rugby": {
    "legs": 12,
    "landed": 8,
-   "expected": 9.58,
+   "expected": 9.46,
    "rate": 0.6667,
-   "quoted": 0.7986,
-   "z": -1.16,
+   "quoted": 0.7884,
+   "z": -1.06,
    "tripwire": false
   },
   "tennis": {
@@ -227,10 +227,10 @@
    "ret": -0.051
   },
   "notAtBook": {
-   "n": 475,
-   "won": 443,
-   "rate": 0.9326,
-   "quoted": 0.92
+   "n": 481,
+   "won": 449,
+   "rate": 0.9335,
+   "quoted": 0.9201
   },
   "unchecked": {
    "n": 59,
@@ -293,9 +293,9 @@
      "ret": -0.0532
     },
     "notAtBook": {
-     "n": 447,
-     "won": 418,
-     "rate": 0.9351,
+     "n": 453,
+     "won": 424,
+     "rate": 0.936,
      "quoted": 0.9231
     },
     "unchecked": {
@@ -890,12 +890,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 178,
-   "landed": 149,
-   "rate": 0.8371,
-   "model": 0.8369,
-   "fair": 0.8055,
-   "zModel": 0.01
+   "legs": 184,
+   "landed": 154,
+   "rate": 0.837,
+   "model": 0.8398,
+   "fair": 0.8076,
+   "zModel": -0.11
   },
   "caution": {
    "legs": 123,
@@ -915,12 +915,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 164,
-    "landed": 140,
-    "rate": 0.8537,
-    "model": 0.8465,
-    "fair": 0.8161,
-    "zModel": 0.27
+    "legs": 170,
+    "landed": 145,
+    "rate": 0.8529,
+    "model": 0.8493,
+    "fair": 0.8181,
+    "zModel": 0.14
    },
    "caution": {
     "legs": 82,
@@ -954,7 +954,7 @@
    "staked": 63,
    "returnedBest": 36.49,
    "returnedLock": 6.81,
-   "stakedLock": 12,
+   "stakedLock": 13,
    "expected": 24.88,
    "unitsStaked": 114,
    "unitsReturned": 62.74,
@@ -1271,7 +1271,7 @@
   "staked": 69,
   "returnedBest": 47.5,
   "returnedLock": 12.04,
-  "stakedLock": 16,
+  "stakedLock": 17,
   "expected": 25.51,
   "unitsStaked": 117,
   "unitsReturned": 71.51,
@@ -1451,8 +1451,8 @@
   "z": -1.64,
   "lost": 24,
   "pending": 0,
-  "legs": 116,
-  "legsWon": 86,
+  "legs": 115,
+  "legsWon": 85,
   "returned": 21.12,
   "staked": 33,
   "returnedBest": 21.75,
@@ -1658,7 +1658,7 @@
    "staked": 25,
    "returnedBest": 8.35,
    "returnedLock": 0,
-   "stakedLock": 0,
+   "stakedLock": 1,
    "expected": 10.46,
    "unitsStaked": 50,
    "unitsReturned": 16.18,
@@ -1685,7 +1685,7 @@
    "staked": 53,
    "returnedBest": 35.06,
    "returnedLock": 0,
-   "stakedLock": 1,
+   "stakedLock": 2,
    "expected": 20.49,
    "unitsStaked": 101,
    "unitsReturned": 59.29,
@@ -1823,7 +1823,7 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 1,
      "legsLost": 1,
      "legsPending": 2,
      "legs": [
@@ -1861,8 +1861,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8344,
-       "status": "won",
-       "result": "57-15",
+       "status": "void",
+       "result": "tie",
        "opp": 4.7,
        "rule12Fault": null,
        "r12": false
@@ -2140,10 +2140,10 @@
      "basis": "model",
      "paid": 0,
      "paidBest": 0,
-     "paidLock": null,
+     "paidLock": 0,
      "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Stormers",
@@ -2159,8 +2159,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8344,
-       "status": "won",
-       "result": "57-15",
+       "status": "void",
+       "result": "tie",
        "opp": 4.62,
        "rule12Fault": null,
        "r12": false
@@ -2199,8 +2199,8 @@
        "lockBook": "Bet365",
        "est": false,
        "p": 0.7119,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "31-28",
        "opp": 3.39,
        "rule12Fault": null,
        "r12": false
