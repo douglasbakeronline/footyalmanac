@@ -96,6 +96,38 @@
   ],
   "verdict": "caution"
  },
+ "Galatasaray v Aytemiz Alanyaspor|Galatasaray": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Victor Osimhen and Rafael Le\u00e3o are both out injured for Galatasaray, while Davinson S\u00e1nchez returns from suspension.",
+  "numbers": "Galatasaray are 1st with 38 points from 15 games (12 wins, 2 draws, 1 defeat), 37 scored and 19 conceded, with a W W D W W run. Alanyaspor are 15th with 13 points from 15, 13 scored and 25 conceded, and have won none of their last nine league games.",
+  "reads": 1,
+  "reason": "Galatasaray are top and unbeaten, but Osimhen and Le\u00e3o are injured and miss this one, so it's doubt.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Galatasaray v Corendon Alanyaspor - Anadolu Ajans\u0131",
+    "url": "https://aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345"
+   },
+   {
+    "title": "Preview: Galatasaray vs Alanyaspor - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html"
+   },
+   {
+    "title": "Galatasaray - league table, form guide and next opponent - FotMob",
+    "url": "https://www.fotmob.com/teams/8637/table/galatasaray"
+   },
+   {
+    "title": "Galatasaray Standings - 365Scores",
+    "url": "https://www.365scores.com/football/team/galatasaray-945/standings"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Leicester Tigers v Sale Sharks|Leicester Tigers": {
   "at": "2026-12-19T00:26:29Z",
   "call": "banker",
@@ -122,6 +154,36 @@
    {
     "title": "Leicester Tigers vs Sale Sharks \u00b7 Premiership",
     "url": "https://octafield.com/match/leicester-tigers-vs-sale-sharks-premiership-2026-12-19"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Leinster v Glasgow Warriors|Leinster": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Leinster named a strong side, Jack Boyle and Hugh Cooney are back in full training, and Glasgow's Josh McKay returns at full-back; nothing significant is ruled out.",
+  "numbers": "Leinster are fourth with 23 points from six (4-0-2), scoring 194 and conceding 88. Glasgow are first with 25 points (4-2-0), scoring 158 and conceding 122; Glasgow have won four away matches in a row, and Leinster won five straight before losing to Sale.",
+  "reads": 1,
+  "reason": "No flags: Leinster named a strong side with no confirmed absences, sit fourth, and won five straight before a Sale loss.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Smarting Leinster name strong side for visit of Glasgow Warriors",
+    "url": "https://www.rugbypass.com/news/leinster-name-strong-side-for-visit-of-glasgow-warriors/"
+   },
+   {
+    "title": "McKay returns for Leinster clash - Glasgow Warriors",
+    "url": "https://glasgowwarriors.org/news-and-features/mckay-returns-for-leinster-clash/"
+   },
+   {
+    "title": "Leinster vs Glasgow: TV Channel & Kick-Off Time (19 Dec)",
+    "url": "https://dave.sport/news/leinster-vs-glasgow-tv-channel/"
+   },
+   {
+    "title": "Gloucester v Saracens and Leinster v Glasgow: The Pre Christmas Showdowns",
+    "url": "https://rugby4cast.substack.com/p/gloucester-v-saracens-and-leinster"
    }
   ],
   "verdict": "clear"
@@ -186,15 +248,99 @@
   ],
   "verdict": "against"
  },
+ "Miami (OH) RedHawks v Ball State Cardinals|Miami (OH) RedHawks": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no reported injuries, suspensions or rotation changes for either side.",
+  "numbers": "Miami (OH) are 8-2 overall, 4-0 at home, averaging 81.9 points and 17.0 assists per game; I found no current goals-against figure or last-six sequence for them. Ball State's 2026-27 record, last six results and goals figures were not found; last season they went 12-19 and 7-11 in the MAC.",
+  "reads": 1,
+  "reason": "Miami (OH) are 8-2 with a 4-0 home record and unbeaten at Millett Hall, against a Ball State side coached by a first-season head coach.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Miami Welcomes Ball State to Millett Hall Saturday Afternoon",
+    "url": "https://miamiredhawks.com/news/2026/12/18/mens-basketball-miami-welcomes-ball-state-to-millett-hall-saturday-afternoon"
+   },
+   {
+    "title": "Ball State vs Miami (OH) Basketball Prediction",
+    "url": "https://bangthebook.com/ball-state-cardinals-vs-miami-oh-redhawks-prediction-2026-12-19/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ohio State Buckeyes v Kansas Jayhawks|Kansas Jayhawks": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Stokes is playing but not fully recovered from a knee injury; Kansas also has Melvin Council Jr. out with a foot fracture and Dennis Parker Jr. out for the season with an ACL tear.",
+  "numbers": "Kansas is 9-2 and second in the Big 12, ranked No. 12, averaging about 91 points for and 60 against per ESPN's season stats. Ohio State is 7-5 and ninth in the Big Ten, averaging about 85 for and 79 against. I could not confirm either side's last six results.",
+  "reads": 1,
+  "reason": "Tyran Stokes, Kansas's star freshman, is still managing a knee injury and Bill Self questioned its effect at UConn, so the pick is not a banker.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kansas vs. Ohio State (Dec 19, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909793/kansas-ohio-state"
+   },
+   {
+    "title": "No. 12 Kansas to Face Ohio State in CBS Sports Classic in NYC Saturday - University of Kansas",
+    "url": "https://kuathletics.com/news/2026/12/17/mens-basketball-no-12-kansas-to-face-ohio-state-in-cbs-sports-classic-in-nyc-saturday"
+   },
+   {
+    "title": "Kansas' Bill Self Raises Fresh Concern About Tyran Stokes After UConn Loss - HEAVY",
+    "url": "https://heavy.com/sports/mens-college-basketball/kansas-jayhawks/kansas-tyran-stokes-knee-injury-concern/"
+   },
+   {
+    "title": "Kansas Jayhawks vs Ohio State Buckeyes Game Overview, Stats, Injuries - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390179"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Pennsylvania Quakers v Monmouth Hawks|Pennsylvania Quakers": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was reported for either side beyond Monmouth's nine-game losing streak and Penn's four-game winning run.",
+  "numbers": "Penn is 8-4 with 81.3 points scored and 75.9 conceded per game, and has won four straight and seven of its last eight. Monmouth is 1-11, averaging 65.2 scored and 77.3 conceded per game, and has lost nine straight. Neither league position was found.",
+  "reads": 1,
+  "reason": "Penn is 8-4 at home against a Monmouth side on nine straight losses and six straight road defeats, with no absences or schedule conflicts reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Quakers Back in Action Against Monmouth on Community Day",
+    "url": "https://bvmsports.com/2026/12/16/quakers-back-in-action-against-monmouth-on-community-day/"
+   },
+   {
+    "title": "Monmouth visits Pennsylvania after Zanoni's 27-point performance",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/monmouth-visits-pennsylvania-zanonis-27-092251173.html"
+   },
+   {
+    "title": "Monmouth vs. Pennsylvania Time, TV & Stream",
+    "url": "https://foxphlgambler.iheart.com/content/2026-12-19-monmouth-vs-pennsylvania-time-tv-stream-dec-19/"
+   },
+   {
+    "title": "Quakers Back in Action at Lafayette",
+    "url": "https://pennathletics.com/news/2026/12/6/mens-basketball-quakers-back-in-action-at-lafayette.aspx"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Pogradeci v Korabi Peshkopi|Pogradeci": {
-  "at": "2026-12-18T20:48:11Z",
+  "at": "2026-12-19T04:49:05Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No injuries or suspensions found; Dritan Mehmeti took over Pogradeci on 11 November and has had six games, and Korabi's game on 12 December was postponed.",
   "numbers": "Pogradeci 2nd, 29 points from 15, 25 scored and 12 conceded, won their last three at home but lost 1-0 at Flamurtari on 11 December. Korabi Peshkopi 9th of 12, 15 points from 14, 7 scored and 17 conceded.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pogradeci are second and have won five of their last six under Dritan Mehmeti; Korabi are ninth of twelve and lost four of their last five.",
   "rule": 2,
   "sources": [
@@ -216,6 +362,38 @@
    }
   ],
   "verdict": "clear"
+ },
+ "South Dakota Coyotes v Chicago State Cougars|South Dakota Coyotes": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found; the game time was moved to 11 a.m. so fans can attend a football playoff game.",
+  "numbers": "South Dakota men are 7-8 overall and sixth in the Summit League (.467); I found no goals, last-six or home-record data for them. Chicago State are 2-4 this season, and last season finished 7-25 (5-13 NEC) while allowing 76.1 points per game.",
+  "reads": 1,
+  "reason": "South Dakota sit sixth in the Summit at 7-8, so the table does not back them; Chicago State are 2-4 and weak, but the price is short.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Dakota Coyotes Mens Basketball Schedule 2026-2027",
+    "url": "https://seatgeek.com/south-dakota-coyotes-mens-basketball-tickets/schedule"
+   },
+   {
+    "title": "Men's basketball vs Chicago State game time moved to 11 a.m. - University of South Dakota Athletics",
+    "url": "https://goyotes.com/news/2026/12/16/mens-basketball-mens-basketball-vs-chicago-state-game-time-moved-to-11-am.aspx"
+   },
+   {
+    "title": "Landon Bussie",
+    "url": "https://en.wikipedia.org/wiki/Landon_Bussie"
+   },
+   {
+    "title": "Chicago State Cougars men's basketball",
+    "url": "https://en.wikipedia.org/wiki/Chicago_State_Cougars_men%27s_basketball"
+   }
+  ],
+  "verdict": "caution"
  },
  "Stormers v Lions|Stormers": {
   "at": "2026-12-19T00:26:29Z",
@@ -243,6 +421,36 @@
    {
     "title": "United Rugby Championship Standings 2026",
     "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "The Citadel Bulldogs v Tennessee Tech Golden Eagles|Tennessee Tech Golden Eagles": {
+  "at": "2026-12-19T04:49:05Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "The Citadel's senior guard Keynan Davis has missed eight straight games with a knee injury and is not expected back until January; no Tennessee Tech injuries were found.",
+  "numbers": "Tennessee Tech is 10-3 overall and 1-0 in the SoCon, averaging 99.5 points, the conference's best scoring offense; its last reported games were five straight wins from Nov 24 to Dec 7. The Citadel is 6-6 overall and 0-1 in the SoCon, with a 96-57 home win over Toccoa Falls in its most recent reported game; points conceded and a full last-six run were not confirmed.",
+  "reads": 1,
+  "reason": "Tennessee Tech is 10-3 and unbeaten in SoCon, with no reported absences, against a Citadel side at 6-6 and 0-1 in conference.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview | Bulldogs Host Tennessee Tech in SoCon Home Opener",
+    "url": "https://citadelsports.com/news/2026/12/18/basketball-preview-bulldogs-host-tennessee-tech-in-socon-home-opener"
+   },
+   {
+    "title": "The Citadel basketball team honors former coach, AD in win over Toccoa Falls",
+    "url": "https://www.postandcourier.com/sports/citadel/the-citadel-basketball-toccoa-falls-les-robinson-tribute/article_6fb98510-448f-4ca1-84f4-7f5659bcba8b.html"
+   },
+   {
+    "title": "Men's Basketball - Tennessee Tech University",
+    "url": "https://ttusports.com/sports/mens-basketball"
+   },
+   {
+    "title": "The Citadel Bulldogs Injuries 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/the-citadel-bulldogs/injuries"
    }
   ],
   "verdict": "clear"
