@@ -1,4 +1,62 @@
 {
+ "football|altyn asyr|merw": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Merw",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Altyn Asyr",
+  "news": "No team news found. The league table found is final after round 28 on 29 November and Arkadag are champions; the tables do not list today's game.",
+  "numbers": "Final 2026 table of eight: Altyn Asyr 2nd, played 28, 20 wins 2 draws 6 defeats, goals 60-34, 62 points; Merw 8th, 5 wins 5 draws 18 defeats, goals 22-72, 20 points. Altyn Asyr's last six W W L W L W; Merw's D L D L L L.",
+  "pick": "Altyn Asyr",
+  "reads": 1,
+  "reason": "Altyn Asyr finished second and beat bottom side Merw in all four league meetings this year, scoring thirteen without reply.",
+  "sources": [
+   {
+    "title": "RSSSF: Turkmenistan 2026",
+    "url": "https://rsssf.org/tablest/turkm2026.html"
+   },
+   {
+    "title": "BetExplorer: Ýokary Liga results",
+    "url": "https://www.betexplorer.com/football/turkmenistan/yokary-liga/results/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T16:00:00Z"
+ },
+ "football|fc barcelona|real sociedad de fútbol": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Real Sociedad de Fútbol",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "FC Barcelona",
+  "news": "Lamine Yamal, Frenkie de Jong, Andreas Christensen and Roony Bardghji remain out; Pedri and Xavi Espart are pushing to return. Barcelona won 3-0 at Zaragoza in the cup on Tuesday and do not play again until 2 January.",
+  "numbers": "Barcelona 1st, played 17, 16 wins 1 defeat, goals 68-18, 48 points, eight clear of Real Madrid; last six all won, including 2-1 v Manchester City and 6-0 at Málaga. Real Sociedad 6th, 8 wins 1 draw 8 defeats, goals 28-34, 25 points, four defeats then a win in their last five.",
+  "pick": "FC Barcelona",
+  "reads": 1,
+  "reason": "Barcelona are top with sixteen wins from seventeen and ten straight wins in all competitions; Real Sociedad are sixth with eight defeats.",
+  "sources": [
+   {
+    "title": "Sports Mole: Barcelona in line for double injury boost v Real Sociedad",
+    "url": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html"
+   },
+   {
+    "title": "VAVEL: La Liga standings",
+    "url": "https://www.vavel.com/en-us/data/laliga/standings/"
+   },
+   {
+    "title": "VAVEL: Barcelona results",
+    "url": "https://www.vavel.com/en-us/data/fc-barcelona/results/"
+   },
+   {
+    "title": "ESPN: Barcelona results",
+    "url": "https://global.espn.com/football/team/results/_/id/83/barcelona"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T20:00:00Z"
+ },
  "football|lijabatho|limkokwing university": {
   "at": "2026-12-19T06:44:51Z",
   "away": "Limkokwing University",
@@ -44,6 +102,31 @@
   ],
   "sport": "football",
   "start": "2026-12-19T12:30:00Z"
+ },
+ "football|xanthi|aetos orfani": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Aetos Orfani",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Xanthi",
+  "news": "No team news found for either side; Xanthi's one defeat was 2-0 at home to leaders Doxa Dramas on 21 November.",
+  "numbers": "Xanthi 2nd of 10, played 9, 6 wins 2 draws 1 defeat, goals 18-6, 20 points; last six W D L W W W. Aetos Orfani 6th, 3 wins 2 draws 4 defeats, goals 20-19, 11 points; last six D W L L W L.",
+  "pick": "Xanthi",
+  "reads": 1,
+  "reason": "Xanthi are second with six wins from nine and one defeat; Aetos Orfani are sixth of ten and have lost four.",
+  "sources": [
+   {
+    "title": "FootballTransfers: Gamma Ethniki Group 1 table",
+    "url": "https://www.footballtransfers.com/en/leagues-cups/national/gr/gamma-ethniki-group-1"
+   },
+   {
+    "title": "BetExplorer: Gamma Ethniki Group 1 results",
+    "url": "https://www.betexplorer.com/football/greece/gamma-ethniki-group-1/results/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T13:00:00Z"
  },
  "nba|boston celtics|utah jazz": {
   "at": "2026-12-18T20:44:31Z",
@@ -483,6 +566,31 @@
   "sport": "ncaab",
   "start": "2026-12-19T03:00:00Z"
  },
+ "ncaab|tcu horned frogs|holy cross crusaders": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Holy Cross Crusaders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "TCU Horned Frogs",
+  "news": "TCU forward Luke Bamgboye has been out since 10 November and is not a starter; Holy Cross report no injuries.",
+  "numbers": "TCU 9-2, 6-1 at home, last six W W W W L W, the latest 69-53 v Clemson on 12 December. Holy Cross 3-10, 1-5 away, last six L W W L L L; Joe Nugent 17.0 a game.",
+  "pick": "TCU Horned Frogs",
+  "reads": 1,
+  "reason": "TCU are nine and two with four straight wins and a week's rest; Holy Cross are three and ten and played at Texas A&M on Thursday.",
+  "sources": [
+   {
+    "title": "Covers: Holy Cross at TCU matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391029"
+   },
+   {
+    "title": "SportBusy: Holy Cross at TCU, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489811-holy-cross-crusaders-at-texas-christian-horned-frogs-2026-12-19/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T22:00:00Z"
+ },
  "ncaab|the citadel bulldogs|tennessee tech golden eagles": {
   "at": "2026-12-19T06:44:51Z",
   "away": "Tennessee Tech Golden Eagles",
@@ -550,6 +658,31 @@
   "sport": "ncaab",
   "start": "2026-12-19T02:00:00Z"
  },
+ "ncaab|ucla bruins|quinnipiac bobcats": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Quinnipiac Bobcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UCLA Bruins",
+  "news": "No injuries listed for either side; UCLA last played on 14 December.",
+  "numbers": "UCLA 10-1, 6-0 at home, won four in a row including 89-81 v Gonzaga and 91-78 at Washington; Trent Perry 15.6 a game. Quinnipiac 4-7, 1-4 away, three defeats in their last five; Keith McKnight 14.4 a game.",
+  "pick": "UCLA Bruins",
+  "reads": 1,
+  "reason": "UCLA are ten and one, unbeaten in six at home with four straight wins; Quinnipiac are four and seven and one and four away.",
+  "sources": [
+   {
+    "title": "SportBusy: Quinnipiac at UCLA, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522597-quinnipiac-bobcats-at-ucla-bruins-2026-12-19/"
+   },
+   {
+    "title": "Oddspedia: Quinnipiac v UCLA",
+    "url": "https://oddspedia.com/basketball/quinnipiac-ucla-bruins-2155603.md"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:30:00Z"
+ },
  "ncaab|unc wilmington seahawks|radford highlanders": {
   "at": "2026-12-19T06:44:51Z",
   "away": "Radford Highlanders",
@@ -574,6 +707,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T19:00:00Z"
+ },
+ "ncaab|usc trojans|jacksonville dolphins": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Jacksonville Dolphins",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "USC Trojans",
+  "news": "USC centre Eric Reibe has been out with a foot injury since October and guard Jalen Cox is questionable; Jacksonville report no injuries.",
+  "numbers": "USC 11-1, 5-0 at home, last six W W W W L W, the latest 69-63 at Texas Tech; Alijah Arenas 20.8 a game. Jacksonville 4-9, 0-6 away, last six L W L L L W, the latest an 84-71 defeat at Florida State on Wednesday.",
+  "pick": "USC Trojans",
+  "reads": 1,
+  "reason": "USC are eleven and one with four straight wins, three of them away; Jacksonville are four and nine and winless in six away.",
+  "sources": [
+   {
+    "title": "Covers: Jacksonville at USC matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391309"
+   },
+   {
+    "title": "SportBusy: Jacksonville at USC, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489798-jacksonville-dolphins-at-usc-trojans-2026-12-19/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:30:00Z"
  },
  "ncaab|valparaiso beacons|siu edwardsville cougars": {
   "at": "2026-12-18T20:49:17Z",
@@ -620,5 +778,59 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T00:30:00Z"
+ },
+ "rugby|cardiff blues|dragons": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Dragons",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Cardiff Blues",
+  "news": "Both sides are named: Cardiff start Taulupe Faletau, Callum Sheedy and Ben Thomas; Dragons start Tinus De Beer, Dillon Lewis and Aneurin Owen. No absences stated.",
+  "numbers": "Cardiff 11th, played 6, 3 wins 3 defeats, 14 points, points 134-138. Dragons 10th, 2 wins 1 draw 3 defeats, 15 points, points 158-154. Cardiff have won the last five meetings.",
+  "pick": "Cardiff Blues",
+  "reads": 1,
+  "reason": "Cardiff are eleventh, a place below Dragons, with three wins from six league games; they have won the last five meetings.",
+  "sources": [
+   {
+    "title": "RugbyPass: Cardiff v Dragons, 19 December 2026",
+    "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/?g=951233"
+   },
+   {
+    "title": "RugbyPass: URC table",
+    "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/table/?g=292636"
+   },
+   {
+    "title": "Rugby365: Cardiff v Dragons team sheets",
+    "url": "https://rugby365.com/live/cardiff-blues-vs-gwent-dragons/teams/"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-19T15:00:00Z"
+ },
+ "rugby|leicester tigers|sale sharks": {
+  "at": "2026-12-19T06:53:03Z",
+  "away": "Sale Sharks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Leicester Tigers",
+  "news": "No team sheets, injuries or coaching news found for either side.",
+  "numbers": "Round 7: Sale Sharks 1st, Leicester Tigers 8th. Leicester have won four of the last five meetings, the latest included.",
+  "pick": "Leicester Tigers",
+  "reads": 1,
+  "reason": "Leicester sit eighth in the table while Sale arrive top, seven places above them; no team sheets were found.",
+  "sources": [
+   {
+    "title": "RugbyPass: Leicester v Sale, 19 December 2026",
+    "url": "https://www.rugbypass.com/live/leicester-vs-sale/?g=952979"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-19T15:05:00Z"
  }
 }
