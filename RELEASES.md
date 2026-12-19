@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-racing-helper-tests: tests for racing.py's untested helpers (tag pending)
+
+**What changed:** tests only, `tests/test_racing_helpers.py` (17 tests). racing.py, the least-tested module with real logic (818 lines), had 17 functions no test touched: `_num`, `_first`, `in_regions`, `runner_of`, `_z`, `fresh_score`, `softmax`, `market_fair`, `best_price`, `tip_for`, `skip_reason`, `day_tips`, `finish_of`, `settle`, `result_of`, `cards_of`, `results_of`.
+**Evidence:** all 17 pass against the code as it stands; no bug found, so no code change.
+**Files:** tests/test_racing_helpers.py, RELEASES.md.
+**Not changed:** racing.py, any model number, any tip rule.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-19-mlb-recheck: MLB above quote, sixth look (tag pending)
 
 **What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-19.md`. No code or model change.
