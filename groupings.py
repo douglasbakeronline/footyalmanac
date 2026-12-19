@@ -2015,7 +2015,26 @@ def _pw_sport_ids(L, events):
         c = idx.get(frozenset((norm(names[0]), norm(names[1]))))
         if not c: c = _pw_spelt(names, parse(l.get("when")), by_hour)
         if c: by[l["sport"]].update(c)
-    return {sp: c.most_common(1)[0][0] for sp, c in sorted(by.items())}
+    out = {sp: c.most_common(1)[0][0] for sp, c in sorted(by.items())}
+    # 19 Dec 2026: a sport none of whose games the feed lists yet (the NBA
+    # through the small hours, every game a day or more out) is read from
+    # events in a league named exactly as that sport's own competition, a
+    # name no other board sport carries ("NBA", never "Premiership"): the
+    # 01:14 UTC build read no basketball id and named Pau Lacq Orthez v Elan
+    # Chalon beside Bordeaux Begles v Pau, a Top 14 rugby leg
+    comps = defaultdict(set)
+    for l in L:
+        c = norm(l.get("comp") or "")
+        if c and l.get("sport"): comps[c].add(l["sport"])
+    by_lg = defaultdict(Counter)
+    for ev in events:
+        sid = _pw_sid(ev)
+        lg = norm(ev.get("league_name") or "")
+        if sid is None or len(comps.get(lg, ())) != 1: continue
+        by_lg[next(iter(comps[lg]))][sid] += 1
+    for sp, c in sorted(by_lg.items()):
+        if sp not in out: out[sp] = c.most_common(1)[0][0]
+    return out
 
 
 PW_SID_H = 3   # a spelt-another-way event this close to a board game's start is that game
@@ -2080,6 +2099,9 @@ PW_COMP_STOP = {"group", "stage", "round", "r1", "r2", "r3", "qualifying", "qual
                 "ncaa", "division", "regular", "season", "s", "1", "2", "3"}
 
 
+PW_COMP_NEED = 2   # distinctive words an event's league must share with a leg's competition
+
+
 def _pw_in_comp(comp, events, t):
     """The events within PW_NEAR_H of a leg's start whose league name shares a
     distinctive word with the leg's competition (8 Dec 2026): a Card-reachable
@@ -2090,10 +2112,14 @@ def _pw_in_comp(comp, events, t):
     and how many there are in all."""
     words = set(norm(comp).split()) - PW_COMP_STOP
     if not words: return [], 0
+    # 19 Dec 2026: two distinctive words shared where the competition has two
+    # or more, one where it has one: "Top 14" had read its competition as
+    # Japan Top League on "top" alone, every Top 14 leg of the 01:14 UTC build
+    need = min(len(words), PW_COMP_NEED)
     hits = []
     for ev in events:
         lg = str(ev.get("league_name") or "")
-        if not lg or not (words & set(norm(lg).split())): continue
+        if not lg or len(words & set(norm(lg).split())) < need: continue
         st = parse(ev.get("starts") or ev.get("start_ts"))
         if t and st and abs((t - st).total_seconds()) > PW_NEAR_H * 3600: continue
         hits.append((st.isoformat() if st else "9", f"{ev.get('home', '')} v {ev.get('away', '')} [{lg}]"))

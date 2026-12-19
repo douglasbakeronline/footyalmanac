@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-pinnwire-comp-words: Pinnacle's miss line no longer reads the Top 14 as Japan Top League (tag pending)
+
+**What changed:** the build log only. The "pinnwire noGame:" competition read needs two distinctive words shared where the competition has two or more (`PW_COMP_NEED`): every Top 14 leg of the 01:14 UTC build had read "its competition: ... [Japan Top League]" on "top" alone. A board sport no matched game tells (the NBA overnight) takes Pinnacle's sport id from a league named exactly as its own competition, so basketball's Pau Lacq Orthez is no longer named beside a Top 14 leg.
+
+**Evidence:** run 50423851903's "pinnwire noGame:" line; `claude/pinnwire-comp-words-2026-12-19.md`.
+
+**Tests:** `tests/test_pinnwire_comp_words.py` (six, three fail on the old code); nametest and the full suite pass.
+
+**Files:** `groupings.py`, `tests/test_pinnwire_comp_words.py`, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** any price, the Card's rule (`CARD_RULE` 14), any model number.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-apisports-copy-age: API-Sports misses say how old their copy is (tag pending)
 
 **What changed:** the build log only. An "apiSports noGame:" miss read from an odds copy this build did not fetch says when that copy was read and whether the day's allowance kept it unread ("no bookmaker lists it yet), copy read 18 16:05 UTC, allowance spent"), and the "prices:" line names API-Sports' calls today per product against `AS_DAY`.
