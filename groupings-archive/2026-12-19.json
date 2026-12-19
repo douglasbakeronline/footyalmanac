@@ -444,7 +444,7 @@
      "firstOdds": 1.19,
      "lastOdds": 1.19,
      "lastBest": 1.18,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:17:22Z"
     },
     {
@@ -650,7 +650,7 @@
      "firstOdds": 1.18,
      "lastOdds": 1.17,
      "lastBest": 1.16,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:17:42Z"
     },
     {
@@ -850,7 +850,7 @@
      "firstOdds": 1.13,
      "lastOdds": 1.16,
      "lastBest": 1.17,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:15:39Z"
     },
     {
@@ -1015,8 +1015,8 @@
      "firstOdds": 1.14,
      "lastOdds": 1.14,
      "lastBest": 1.14,
-     "lastAt": "2026-12-19T13:16:37Z",
-     "lastPricedAt": "2026-12-19T13:19:04Z"
+     "lastAt": "2026-12-19T13:36:53Z",
+     "lastPricedAt": "2026-12-19T13:37:28Z"
     }
    ],
    "tested": 0.4299,
@@ -1478,7 +1478,7 @@
      "firstOdds": 1.36,
      "lastOdds": 1.36,
      "lastBest": 1.36,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:17:35Z"
     },
     {
@@ -1674,7 +1674,7 @@
      "firstOdds": 1.18,
      "lastOdds": 1.17,
      "lastBest": 1.16,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:17:42Z"
     },
     {
@@ -1904,7 +1904,7 @@
      "firstOdds": 1.16,
      "lastOdds": 1.16,
      "lastBest": 1.17,
-     "lastAt": "2026-12-19T13:16:37Z",
+     "lastAt": "2026-12-19T13:36:53Z",
      "lastPricedAt": "2026-12-19T13:15:39Z"
     }
    ],
@@ -1925,6 +1925,651 @@
    "stake": 0,
    "bookOdds": null,
    "archivedAt": "2026-12-19T13:16:37Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-19T00:26:29Z",
+   "lockAt": "2026-12-19T13:30:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.58,
+   "p": 0.3592,
+   "implied": 0.3878,
+   "bestOdds": 2.72,
+   "legs": [
+    {
+     "sport": "rugby",
+     "event": "Lyon v Toulon",
+     "home": "Lyon",
+     "away": "Toulon",
+     "pick": "Lyon",
+     "comp": "Top 14",
+     "when": "2026-12-19T13:30Z",
+     "date": "2026-12-19",
+     "id": "604442",
+     "pModel": 0.6501,
+     "p": 0.6501,
+     "hit": 0.7703,
+     "n": 505,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "604442",
+      "sport": "rugby",
+      "label": "Top 14",
+      "feed": "rugby/270559",
+      "when": "2026-12-19T13:30Z",
+      "home": "Lyon",
+      "away": "Toulon",
+      "neutral": false,
+      "pHome": 0.6501,
+      "pick": "Lyon",
+      "confidence": 0.6501,
+      "tier": "Firm",
+      "eloH": 1514,
+      "eloA": 1556,
+      "gamesH": 107,
+      "gamesA": 110,
+      "hfa": 150,
+      "eloDiff": 107.6,
+      "wary": null,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.6117,
+       "n": 85,
+       "cumHit": 0.7703,
+       "cumN": 505
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "19-43",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "20-18",
+        "opp": "Castres Olympique",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "35-22",
+        "opp": "Stade Toulousain",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "r": "L",
+        "score": "19-21",
+        "opp": "Montpellier Herault",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "r": "W",
+        "score": "48-25",
+        "opp": "Vannes",
+        "home": true,
+        "date": "2026-10-31"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "33-15",
+        "opp": "Black Lion",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "20-6",
+        "opp": "Bordeaux Begles",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "14-40",
+        "opp": "Clermont Auvergne",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "43-23",
+        "opp": "Stade Francais Paris",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "r": "W",
+        "score": "25-24",
+        "opp": "Perpignan",
+        "home": false,
+        "date": "2026-10-31"
+       }
+      ],
+      "recordH": {
+       "w": 7,
+       "l": 5,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 5,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-02-28",
+        "home": "Lyon",
+        "away": "Toulon",
+        "score": "13-13"
+       },
+       {
+        "date": "2025-11-01",
+        "home": "Toulon",
+        "away": "Lyon",
+        "score": "54-21"
+       },
+       {
+        "date": "2025-03-01",
+        "home": "Lyon",
+        "away": "Toulon",
+        "score": "27-20"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.45,
+     "best": 1.5,
+     "bestBook": "Bet365",
+     "books": 3,
+     "margin": 1.0804,
+     "opp": 2.84,
+     "bookOdds": {
+      "Bet365": 1.5
+     },
+     "pricedAt": "2026-12-19T13:17:15Z",
+     "src": "API-Sports, average of 3 bookmakers",
+     "implied": 0.6897,
+     "pTested": 0.6117,
+     "fair": 0.6384,
+     "edge": -0.113,
+     "basis": "model",
+     "firstOdds": 1.51
+    },
+    {
+     "sport": "football",
+     "event": "Buxton v Southport",
+     "home": "Buxton",
+     "away": "Southport",
+     "side": "h",
+     "pick": "Buxton",
+     "code": "en.6n",
+     "comp": "National League North",
+     "country": "England",
+     "when": "2026-12-19T15:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.6112,
+     "p": 0.6112,
+     "fx": {
+      "u21Side": false,
+      "league": "en.6n",
+      "leagueName": "National League North",
+      "short": "NLN",
+      "country": "England",
+      "iso": "eng",
+      "tier": 6,
+      "order": 174,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "15:00",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home": {
+       "name": "Buxton",
+       "att": 1.184,
+       "def": 1.12,
+       "played": 21,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League North",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 48,
+        "W": 23,
+        "D": 7,
+        "L": 18,
+        "GF": 87,
+        "GA": 64,
+        "GD": 23,
+        "Pts": 76,
+        "PPG": 1.583
+       },
+       "now": {
+        "P": 21,
+        "W": 9,
+        "D": 3,
+        "L": 9,
+        "GF": 37,
+        "GA": 37,
+        "GD": 0,
+        "Pts": 30,
+        "PPG": 1.429
+       }
+      },
+      "away": {
+       "name": "Southport",
+       "att": 0.788,
+       "def": 1.155,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League North",
+       "form": {
+        "pts": 5,
+        "max": 15,
+        "seq": "LDLWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 16,
+        "D": 12,
+        "L": 18,
+        "GF": 64,
+        "GA": 71,
+        "GD": -7,
+        "Pts": 60,
+        "PPG": 1.304
+       },
+       "now": {
+        "P": 19,
+        "W": 3,
+        "D": 6,
+        "L": 10,
+        "GF": 19,
+        "GA": 34,
+        "GD": -15,
+        "Pts": 15,
+        "PPG": 0.789
+       }
+      },
+      "p": {
+       "h": 0.6112,
+       "d": 0.2061,
+       "a": 0.1827
+      },
+      "xg": [
+       2.32,
+       1.18
+      ],
+      "btts": 0.575,
+      "over25": 0.5837,
+      "score": [
+       2,
+       1
+      ],
+      "confidence": 0.6112,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.5948,
+        0.2228,
+        0.1824
+       ],
+       "best": [
+        1.55,
+        4.0,
+        5.0
+       ],
+       "avg": [
+        1.52,
+        4.06,
+        4.96
+       ],
+       "ev": [
+        -0.0526,
+        -0.1756,
+        -0.0865
+       ],
+       "src": "API-Football",
+       "books": 6
+      },
+      "rank": 59,
+      "list": false,
+      "why": "below",
+      "reserve": false,
+      "accuracy": {
+       "from": 0.6,
+       "to": 0.65,
+       "hit": 0.7052,
+       "n": 78,
+       "cumHit": 0.7459,
+       "cumN": 181,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7459,
+     "n": 181,
+     "list": false,
+     "reserve": false,
+     "pDraw": 0.2061,
+     "multOnly": true,
+     "odds": 1.52,
+     "best": 1.55,
+     "books": 6,
+     "opp": 4.96,
+     "draw": 4.06,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.55,
+      "Bet365": 1.55,
+      "BetVictor": 1.5
+     },
+     "margin": 1.1061,
+     "pricedAt": "2026-12-19T13:15:39Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.6579,
+     "pTested": 0.6112,
+     "fair": 0.5948,
+     "edge": -0.0959,
+     "context": {
+      "at": "2026-12-18T11:09:30Z",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant on injuries; Southport appointed Calum McIntyre as manager on 29 October and beat Fulwood Amateur 5-1 in the Trophy on 15 December.",
+      "numbers": "Buxton were 13th on 30 points from 21 games, with 37 scored and 37 conceded. Their last five found were W1-0 at Hereford, W3-1 v Spalding, W1-0 v Telford, L1-3 v Hednesford and D2-2 at Scarborough. Southport were 23rd on 11 points from 17 games, with 17 scored and 33 conceded, in a table from mid-November. I found no recent league form for them.",
+      "reads": 1,
+      "reason": "Buxton sit 13th of 24, in the bottom half, despite wins at Hereford and Spalding. Southport are near the bottom under new boss McIntyre, but the table doesn't back Buxton.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "National League North Table: Buxton vs Southport",
+        "url": "https://www.skysports.com/football/buxton-vs-southport/table/567708"
+       },
+       {
+        "title": "Enterprise National League North - Football Web Pages",
+        "url": "https://www.footballwebpages.co.uk/national-league-north"
+       },
+       {
+        "title": "National League North Table: Merthyr Town vs Spennymoor Town",
+        "url": "https://www.skysports.com/football/merthyr-town-vs-spennymoor-town/table/567714"
+       },
+       {
+        "title": "Southport vs Buxton FC, 2026-02-17 - National League North",
+        "url": "https://www.telefootball.net/US/Southport-Buxton-FC-2026-02-17-622028.html"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.51,
+     "lastOdds": 1.52,
+     "lastBest": 1.55,
+     "lastAt": "2026-12-19T13:36:53Z",
+     "lastPricedAt": "2026-12-19T13:15:39Z",
+     "lockPrice": {
+      "odds": 1.52,
+      "best": 1.55,
+      "book": "William Hill",
+      "at": "2026-12-19T13:36:53Z"
+     }
+    },
+    {
+     "sport": "rugby",
+     "event": "Leicester Tigers v Sale Sharks",
+     "home": "Leicester Tigers",
+     "away": "Sale Sharks",
+     "pick": "Leicester Tigers",
+     "comp": "Premiership",
+     "when": "2026-12-19T15:05Z",
+     "date": "2026-12-19",
+     "id": "604646",
+     "pModel": 0.9039,
+     "p": 0.9039,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604646",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-19T15:05Z",
+      "home": "Leicester Tigers",
+      "away": "Sale Sharks",
+      "neutral": false,
+      "pHome": 0.9039,
+      "pick": "Leicester Tigers",
+      "confidence": 0.9039,
+      "tier": "Strong",
+      "eloH": 1682,
+      "eloA": 1443,
+      "gamesH": 79,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 389.3,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "28-14",
+        "opp": "Clermont Auvergne",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "32-28",
+        "opp": "Harlequins",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "22-16",
+        "opp": "Bristol Rugby",
+        "home": false,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "28-7",
+        "opp": "Northampton Saints",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "38-31",
+        "opp": "Gloucester Rugby",
+        "home": true,
+        "date": "2026-10-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "34-31",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "D",
+        "score": "31-31",
+        "opp": "Exeter Chiefs",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "28-36",
+        "opp": "Bath Rugby",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "3-17",
+        "opp": "Newcastle Falcons",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "28-24",
+        "opp": "Harlequins",
+        "home": true,
+        "date": "2026-10-11"
+       }
+      ],
+      "recordH": {
+       "w": 6,
+       "l": 1,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-05-17",
+        "home": "Sale Sharks",
+        "away": "Leicester Tigers",
+        "score": "33-47"
+       },
+       {
+        "date": "2025-10-25",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "36-35"
+       },
+       {
+        "date": "2025-06-07",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "21-16"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.17,
+     "best": 1.16,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0724,
+     "opp": 5.02,
+     "bookOdds": {
+      "Bet365": 1.16
+     },
+     "pricedAt": "2026-12-19T13:17:42Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8547,
+     "pTested": 0.8768,
+     "fair": 0.797,
+     "edge": -0.0675,
+     "context": {
+      "at": "2026-12-19T06:53:03Z",
+      "by": "desk",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "model": "desk",
+      "news": "No team sheets, injuries or coaching news found for either side.",
+      "numbers": "Round 7: Sale Sharks 1st, Leicester Tigers 8th. Leicester have won four of the last five meetings, the latest included.",
+      "reads": 1,
+      "reason": "Leicester sit eighth in the table while Sale arrive top, seven places above them; no team sheets were found.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "RugbyPass: Leicester v Sale, 19 December 2026",
+        "url": "https://www.rugbypass.com/live/leicester-vs-sale/?g=952979"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.22,
+     "lastOdds": 1.17,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-19T13:36:53Z",
+     "lastPricedAt": "2026-12-19T13:17:42Z",
+     "lockPrice": {
+      "odds": 1.17,
+      "best": 1.16,
+      "book": "Bet365",
+      "at": "2026-12-19T13:36:53Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-19T13:16:37Z",
+   "archivedAt": "2026-12-19T13:36:53Z"
   }
  ]
 }
