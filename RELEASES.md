@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-review-stake-only: the review stops naming `flatstake` a candidate (tag pending)
+
+**What changed for a reader.** The nightly Card review only. `flatstake` (live's own groups at one unit each) is no longer listed among the "Candidates beating live" or "Ahead of live at both prices": it led live (+0.24 a day, p(worse) 0.172, 105 legs) only because live loses and half the stake loses half as much; its return a unit staked is live's, -17.7%. It is named on a line of its own saying so.
+
+**Evidence.** Review #834; `claude/card-review-stake-only-2026-12-19.md`.
+
+**Tests.** `tests/test_review_stake_only.py` (five); nametest and the full suite (2,349) pass.
+
+**Files.** `tools/card_review_post.py` (`stake_only`, `stake_only_line`, `candidates`, `clean_window_section`), the test, the note, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed.** Any Card rule (`CARD_RULE` 14), `CARD_STAKE`, any model number, the page.
+
+**Roll back.** `git revert` the merge.
+
 ## 2026-12-19-comp3-due: `comp3` due, put to Douglas; note only (tag pending)
 
 **What changed for a reader.** Nothing on the page. The nightly Card review of 19 Dec marks `comp3` (three picks from one competition in a Card 2x, `COMP_MAX` 3) **due** for the first time; a football-data season is identical to live, so by its pre-registered row the switch is Douglas's. The note sets out the gate and where the lead comes from.

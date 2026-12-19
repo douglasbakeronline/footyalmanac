@@ -107,12 +107,44 @@ def pct(x): return f"{x * 100:+.1f}%" if x is not None else "n/a"
 GATE_LEGS, GATE_P = 100, 0.30   # CLAUDE.md, the delegated decisions (9 Nov 2026)
 
 
+STAKE_KEYS = {"CARD_STAKE"}
+STAKE_ONLY_FALLBACK = ("flatstake",)
+
+
+def stake_only(v):
+    """19 Dec 2026: a variant whose patch touches nothing but the stake
+    (`flatstake`: live's groups at one unit each) builds live's groups, so
+    while live loses it reads "ahead" by losing less, never by picking
+    better; the review had listed it among the candidates beating live.
+    Read from card_replay.VARIANTS, so a later stake variant is caught too
+    (claude/card-review-stake-only-2026-12-19.md)."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import card_replay as CR
+        patch = CR.VARIANTS.get(v)
+    except Exception:
+        return v in STAKE_ONLY_FALLBACK
+    return bool(patch) and set(patch) <= STAKE_KEYS
+
+
+def stake_only_line(variants):
+    """One line naming the stake-only variants ahead of live, with why their
+    lead is no read; [] when none is."""
+    names = [v for v, r in (variants or {}).items() if v != "live" and stake_only(v) and (r.get("vsLivePerDay") or 0) > 0]
+    if not names: return []
+    live = (variants.get("live") or {}).get("return")
+    ret = f" (live returns {pct(live - 1)} a unit staked; the same groups return the same a unit)" if live else ""
+    return ["Ahead of live only by staking less on live's own groups, so not a candidate however its p(worse) reads: "
+            + ", ".join(names) + ret + ". While live loses, any smaller stake looks ahead; a stake change is Douglas's (`CARD_STAKE`).", ""]
+
+
 def candidates(rep):
     """Variants that beat live on the archive at the decision gate: p(worse)
     at most 0.30 on 100+ legs, ahead per day. 10 Nov 2026: the gate is legs,
-    as CLAUDE.md states it; before this the line read 30+ groups."""
+    as CLAUDE.md states it; before this the line read 30+ groups. 19 Dec
+    2026: a stake-only variant is never a candidate (`stake_only`)."""
     return [(v, r) for v, r in (rep.get("variants") or {}).items()
-            if v != "live" and r.get("pWorse") is not None and r["pWorse"] <= GATE_P
+            if v != "live" and not stake_only(v) and r.get("pWorse") is not None and r["pWorse"] <= GATE_P
             and gate_legs(r) >= GATE_LEGS and (r.get("vsLivePerDay") or 0) > 0]
 
 
@@ -198,7 +230,7 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
     for v in rows:
         d1, d2 = differs(fv.get(v) or {}), differs(lv.get(v) or {})
         out.append("| " + " | ".join([v] + _cw_cells(fv.get(v)) + _cw_cells(lv.get(v)) + [f"{d1 or '-'} · {d2 or '-'}" if d1 or d2 else ""]) + " |")
-    both = [v for v in sorted(set(fv) & set(lv)) if v != "live" and _cw_ahead(fv[v]) and _cw_ahead(lv[v])]
+    both = [v for v in sorted(set(fv) & set(lv)) if v != "live" and not stake_only(v) and _cw_ahead(fv[v]) and _cw_ahead(lv[v])]
     if both:
         out.append("Ahead of live at both prices: " + ", ".join(
             f"{v} (differs on {fv[v]['daysDiffer']} day(s) and {fv[v]['legsDiffer']} legs at the first price, {lv[v].get('daysDiffer')} and {lv[v].get('legsDiffer')} at the last; "
@@ -206,6 +238,7 @@ def clean_window_section(first, last, since=CLEAN_FROM, rules=CLEAN_RULES, today
         out += lead_split_line(fv, both, " (first price)")
     else:
         out.append("No variant is ahead of live at both prices in this window.")
+    out += [l for l in stake_only_line(fv) if l]
     beh =[v for v in rules if (fv.get(v) or {}).get("vsLivePerDay") is not None and (lv.get(v) or {}).get("vsLivePerDay") is not None
            and fv[v]["vsLivePerDay"] < 0 and lv[v]["vsLivePerDay"] < 0]
     if beh: out.append("Behind live at both prices: " + ", ".join(beh) + ".")
@@ -2308,12 +2341,13 @@ def review_body():
         # lost on those days (short, notennis, tennis80 read +0.44 a day on 0
         # legs); it is named apart, not listed as one to watch
         near = [v for v, r in rep["variants"].items() if v != "live" and r.get("pWorse") is not None and r["pWorse"] <= 0.30
-                and (r.get("vsLivePerDay") or 0) > 0 and (v, r) not in cands and gate_legs(r) > 0]
+                and (r.get("vsLivePerDay") or 0) > 0 and (v, r) not in cands and gate_legs(r) > 0 and not stake_only(v)]
         empty = [v for v, r in rep["variants"].items() if v != "live" and (r.get("vsLivePerDay") or 0) > 0 and not gate_legs(r)]
         if near:
             lines += ["Ahead of live but under the 100-leg gate (watch, do not act): " + ", ".join(f"{v} ({gate_legs(rep['variants'][v])} legs" + (f", differs on {rep['variants'][v]['daysDiffer']} day(s), {rep['variants'][v]['legsDiffer']} legs" if rep['variants'][v].get('daysDiffer') is not None else "") + ")" for v in near) + ".", ""]
         if empty:
             lines += ["Built nothing on these days, so ahead of live only by live's losses (not a read): " + ", ".join(empty) + ".", ""]
+        lines += stake_only_line(rep["variants"])
         split = lead_split_line(rep["variants"], [v for v, _ in cands] + near)
         if split: lines += split + [""]
         lines += fd_gate_lines(rep, load("card-legs-history.json"), rep_close=rep_close if (rep_close or {}).get("variants") else None)
