@@ -93,7 +93,7 @@ class Page(unittest.TestCase):
         self.assertEqual(int(m.group(4)), round(G.CARD_FAIR_MIN * 100))
 
     def test_both_pages_offer_it_and_label_it(self):
-        self.assertRegex(HTML, r'list: \{[^}]*show: \["all", "prime", "upset", "lopsided"\]')
+        self.assertRegex(HTML, r'list: \{[^}]*show: \["all", "prime", "upset", "lopsided"(, "edge")?\]')
         self.assertRegex(HTML, r'fixtures: \{show: \["all", "read", "list", "reserve", "edge", "lopsided"\]')
         self.assertIn('lopsided: "Lopsided"', HTML)
 

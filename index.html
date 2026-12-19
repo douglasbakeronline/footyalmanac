@@ -2675,7 +2675,7 @@ let BETS_SPORTS = fSportLoad("betsSport"), SCALE_SPORTS = fSportLoad("scaleSport
    page's own set; `unset` / `clear` reset the page's own filters (football's
    competitions). Functions are read late, so later declarations are fine. */
 const FVIEWS = {
-  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset", "lopsided"], order: ["strength", "time"],
+  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset", "lopsided", "edge"], order: ["strength", "time"],
          sport: {get: () => LIST_SPORTS, set: v => { LIST_SPORTS = v; listSportSave(); }}, redraw: () => renderList()},
   starred: {show: ["all", "list", "reserve", "other", "edge", "open"], order: ["strength", "time", "sport", "tag"],
             sport: {get: () => STAR.sports, set: v => { STAR.sports = v; saveStarView(); }}, redraw: () => renderStarred()},
@@ -4361,6 +4361,7 @@ function dayRows(sec, rows, date, o){
     for(let j = n0; j < sec.children.length; j++){
       const c = sec.children[j].querySelector && sec.children[j].querySelector(".conf"); if(!c) continue;
       if(r.reserve) c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Reserve: just under its sport's bar for the Daily List. Graded apart from the list.">Reserve</span>`);
+      if(r.board) c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Board: an Edge game the model rates under the Daily List's bar, shown here by the Edge filter. Edge is a price rule, graded on its own record.">Board</span>`);
       const px = itemPrice(r.it);
       if(px && px < SHORT_PRICE && !lbSettled(r.it)) c.insertAdjacentHTML("beforeend", `<span class="shortpx" title="Priced ${px.toFixed(2)}: it wins often, but it adds pennies to an accumulator and is still one more way to lose it. No slip the site builds takes a pick under ${SHORT_PRICE.toFixed(2)}."><span>Too short</span><span>for a slip</span></span>`);
     }
@@ -4408,12 +4409,15 @@ const itemHill = it => it.kind === "football"
    started picks taken from the pinned list. Shared by the list and the Bets
    tab's week ahead (10 Nov 2026), so both read the same picks. */
 function listCollect(){
-  const byDay = {}, resDay = {};
+  const byDay = {}, resDay = {}, edgeDay = {};
   const add = (bucket, date, item) => (bucket[date] = bucket[date] || []).push(item);
   const fDay = (g, day) => g.kickoff ? localDay(g.kickoff) : day.date;
+  // 19 Dec 2026: an Edge game on neither the list nor the reserve, for the
+  // Daily List's Edge filter alone (edgeOk); nothing else reads edgeDay.
   upcoming.forEach(day => day.games.forEach(g =>
     g.list ? add(byDay, fDay(g, day), {kind:"football", g, day})
-           : g.reserve && add(resDay, fDay(g, day), {kind:"football", g, day})));
+           : g.reserve ? add(resDay, fDay(g, day), {kind:"football", g, day})
+           : g.edge && add(edgeDay, fDay(g, day), {kind:"football", g, day, board: true})));
   if(SD && SD.sports) Object.values(SD.sports).forEach(sp => (sp.games || []).forEach(g =>
     g.list ? add(byDay, localDay(g.when), {kind:"sport", g})
            : g.reserve && add(resDay, localDay(g.when), {kind:"sport", g})));
@@ -4451,7 +4455,7 @@ function listCollect(){
       (f && !((itemPrice(it) || 0) >= f)) || itemTier(it) === "leave" ? (offDay[d] = offDay[d] || []).push(it) : keep.push(it); });
     byDay[d] = keep;
   });
-  return {byDay, resDay, offDay};
+  return {byDay, resDay, offDay, edgeDay};
 }
 // A list item's college tier: a started pick is drawn from its slim pinned
 // copy, so its archived full object (line, neutral) is read when there is one.
@@ -4575,6 +4579,24 @@ function lopsidedOk(it){   // hoisted functions and the build's file only: safe 
   const G = window.__GROUPINGS__, q = G && G.prices && G.prices[`football|${home.toLowerCase()}|${away.toLowerCase()}`];
   return !!(q && q.lop && (!q.p || q.p === pick));
 }
+/* 19 Dec 2026 (Douglas, after a slip lost on a strong favourite: "Is there an
+   edge filter?", then "Yes add edge filter"): Edge, a fourth on/off button in
+   the Daily List's Sport row beside Lopsided, reading the build's flag
+   (groupings.edge_flag, g.edge; the Football tab's Show has had "Edge only"
+   since 10 Nov). Edge is a price rule, not a confidence one: the bookmakers'
+   favourite at 1.15 to 1.90 with the opposition at 5.0+, the bookmakers 60%+
+   and the model no more than 5 points above them. So it is shown whatever the
+   Confidence filter says, and it reaches past the list and reserve: a flagged
+   game on neither comes from the board (listCollect edgeDay) and is marked
+   Board. Its record on this site (score.edge_record, quoted in the note): 200
+   of 261 to 18 Dec, +4.7% at the average price, +7.5% at the best. Display
+   only: no card, list, model or record reads it. Started board games leave the
+   list (the live board carries only games to come; the day list pins list and
+   reserve picks alone). */
+function edgeOk(it){   // hoisted, and reads only the item: safe while the page loads
+  const x = it && itemGame(it);
+  return !!(x && x.sport === "football" && x.g && x.g.edge);
+}
 const lopsidedWhat = () => `football picks in the main leagues priced ${LOPSIDED.lo.toFixed(2)} to ${LOPSIDED.hi.toFixed(2)}, the model at ${LOPSIDED.conf}%+ and at or above the bookmakers' chance, the other side priced ${LOPSIDED.opp.toFixed(1)} or longer`;
 function listShown(g){   // a sport game flagged for the list: shown there, or left on its tab
   // 23 Nov 2026 (Douglas: "remove leave out from daily list"): a college pick
@@ -4691,7 +4713,8 @@ function glanceDay(date, i, W, given){
   // 27 Nov 2026 (Douglas: "the at a glance infographic to match all of the fixtures at 70% upwards"):
   // list and reserve picks, the same rows the day shows
   const C = given ? null : listCollect();
-  const items = (given || [...(C.byDay[date] || []), ...(C.resDay[date] || []).filter(resShown)]).filter(it => GL_KEEP(it) && (!it.reserve || resAny(it)));
+  const items = (given || [...(C.byDay[date] || []), ...(C.resDay[date] || []).filter(resShown),
+    ...(fShow("list") === "edge" ? (C.edgeDay[date] || []) : [])]).filter(it => GL_KEEP(it) && (!it.reserve || resAny(it)));
   const day0 = new Date(date + "T00:00:00"), t0 = day0.getTime(), span = 864e5;
   // a past day's pick with no result yet reads "result due", never "in play"
   const pts = items.map(it => { const s = glanceState(it); if(it.past && !["won", "lost", "void"].includes(s.st)) s.st = "due";
@@ -4897,7 +4920,7 @@ function renderList(){
   // by each pipeline before kick-off and graded as their own group
   // (record.json "reserve"), never in the list's record. Since 27 Nov 2026
   // both sit in one run, the reserve marked (dayRows).
-  const {byDay, resDay, offDay} = listCollect();
+  const {byDay, resDay, offDay, edgeDay} = listCollect();
   computeNailed(byDay);
   // 22 Nov 2026: the sport and confidence-band filters, counted on every list
   // and reserve pick of the window so each chip says
@@ -4911,23 +4934,29 @@ function renderList(){
   const primeOn = fShow("list") === "prime";   // 28 Nov 2026: Prime, the Show option (primeOk)
   const upsetShow = fShow("list") === "upset";   // 30 Nov 2026: Upset watch (upsetOk)
   const lopOn = fShow("list") === "lopsided";    // 1 Dec 2026: Lopsided (lopsidedOk), whatever the Confidence band
-  const keepIt = it => sportOk(it) && (lopOn ? lopsidedOk(it) : inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it)));
+  const edgeOn = fShow("list") === "edge";       // 19 Dec 2026: Edge (edgeOk), whatever the Confidence band, board games too
+  const edgeX = d => edgeOn ? (edgeDay[d] || []).filter(it => sportOk(it) && edgeOk(it)) : [];
+  const keepIt = it => sportOk(it) && (lopOn ? lopsidedOk(it) : edgeOn ? edgeOk(it) : inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it)));
   GL_KEEP = keepIt;   // the glance plots the same picks the list shows
   // 70%+ keeps every list pick (the bar is 75%+), so it leaves Groups A and B labelled
-  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow || lopOn;
+  const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow || lopOn || edgeOn;
   // 23 Nov 2026: the filter bar (drawn below the day strip); counted on every list and reserve pick shown
   // in the window, the count after every filter.
-  const allPicks = [...Object.values(byDay), ...Object.values(resDay).map(xs => xs.filter(resShown))].flat();
+  const allPicks = [...Object.values(byDay), ...Object.values(resDay).map(xs => xs.filter(resShown)),
+    ...(edgeOn ? Object.keys(edgeDay).map(edgeX) : [])].flat();
   // 23 Nov 2026 (UX release 3): the day ribbon. Week (every day still to come, the default), the
   // week behind from daylist.py's past lists (drawn as rows with their results), and each day ahead.
-  const dates = [...new Set([...Object.keys(byDay), ...Object.keys(resDay), ...Object.keys(offDay)])].sort();
+  const dates = [...new Set([...Object.keys(byDay), ...Object.keys(resDay), ...Object.keys(offDay),
+    ...(edgeOn ? Object.keys(edgeDay) : [])])].sort();
   const today = ukToday(), past = glancePast().filter(p => p.date < today && !dates.includes(p.date));
   const pastOf = d => ((past.find(p => p.date === d) || {}).items || []);
   const sel = dayPick(["week", ...past.map(p => p.date), ...dates], "week"), one = sel !== "week";
   // 3 Dec 2026: a day further back than a week comes from its own file, fetched when first opened
   const selWait = one && (past.find(p => p.date === sel) || {}).wait;
   if(selWait) loadDay(sel);
-  const nDay = d => (byDay[d] || []).filter(keepIt).length;
+  // with Edge on, the day counts every row it shows: list, reserve and board
+  const nDay = d => (byDay[d] || []).filter(keepIt).length
+    + (edgeOn ? (resDay[d] || []).filter(resShown).filter(keepIt).length + edgeX(d).length : 0);
   // a past day's reserve as today's: Leave out college picks stay off (resAny), so the rows and the glance agree
   const pastKeep = it => keepIt(it) && (!it.reserve || resAny(it));
   const pastN = d => { const xs = pastOf(d).filter(pastKeep);
@@ -4936,7 +4965,7 @@ function renderList(){
     ...past.map(p => ({d: p.date, n: p.wait ? "" : pastN(p.date), past: true})), ...dates.map(d => ({d, n: nDay(d)}))], sel);
   // the bar's count follows the day in view
   const scope = !one ? allPicks : sel < today && !dates.includes(sel) ? pastOf(sel)
-    : [...(byDay[sel] || []), ...(resDay[sel] || []).filter(resShown)];
+    : [...(byDay[sel] || []), ...(resDay[sel] || []).filter(resShown), ...edgeX(sel)];
   const listBar = filterBar("list", {
     sports: {opts: spKeys.map(k => ({k, n: spCount[k]})), total: every.length},
     // counted on every reserve pick, so a band under 75% is offered while the fold hides it
@@ -4949,11 +4978,14 @@ function renderList(){
            {k: "upset", keep: true, n: every.filter(upsetOk).length,
             title: `Picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model: where an upset is likelier than the model's number says`},
            {k: "lopsided", keep: true, n: every.filter(lopsidedOk).length,
-            title: `The Card's best-tested football rule: ${lopsidedWhat()}`}],
+            title: `The Card's best-tested football rule: ${lopsidedWhat()}`},
+           {k: "edge", keep: true, n: every.filter(edgeOk).length + Object.values(edgeDay).flat().length,
+            title: `Football favourites at 1.15 to 1.90 with the other side priced 5.0 or longer, the bookmakers 60%+ and the model no more than 5 points above them, on the list or not`}],
     order: [{k: "strength"}, {k: "time"}],
     count: {shown: scope.filter(pastKeep).length, total: scope.length, noun: one ? "picks on this day" : "picks"},
     note: primeOn ? `<b>Prime</b>: Daily List picks at ${PRIME.conf}%+, priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, college sports left out. On the record to 27 Nov they landed 53 of 61. A read of past results, not a tested rule: expect about one in eight to miss.`
       : upsetShow ? `<b>Upset watch</b>: picks, list and reserve, that the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. Since 3 Oct such picks at 70%+ landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% (189) against 83%. The model's number is unchanged.`
+      : edgeOn ? `<b>Edge</b>: football favourites priced 1.15 to 1.90 with the other side at 5.0 or longer, the bookmakers rating them 60%+ and the model no more than 5 points above the bookmakers. A price rule, so it is shown whatever the Confidence filter says, and it reaches past the Daily List: rows marked Board are on the Football tab only.${edgeRecordText(" Every flagged game on this site since September, as singles")} Take the best price you can find.`
       : lopOn ? `<b>Lopsided</b>: ${lopsidedWhat()}. Shown whatever the Confidence filter says. As groups of three paying about 2x, this rule won 73 of 150 groups over five seasons, +17.5%, with one losing season in four; it is tested as groups, not as singles. A pick needs a bookmaker's price to qualify, so more appear as prices arrive.` : "",
   });
   // Confidence first, tested rate second (28 Oct 2026; was the reverse, which
@@ -4975,10 +5007,10 @@ function renderList(){
   if(one && pastOf(sel).length) listPastDay(host, sel, pastOf(sel).filter(pastKeep), LIST_ORDER === "time");
   (one ? dates.filter(d => d === sel) : dates).forEach(date => {
     const allItems = (byDay[date] || []).filter(keepIt), resAll = (resDay[date] || []).filter(keepIt);
-    const allExtra = resAll.filter(resShown);
-    if(filtered && !allItems.length && !allExtra.length) return;
+    const allExtra = resAll.filter(resShown), boardX = edgeX(date);
+    if(filtered && !allItems.length && !allExtra.length && !boardX.length) return;
     // Prime leaves the college sports out, so their left-off line would only be noise under it
-    const offHill = !primeOn && !upsetShow && !lopOn && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
+    const offHill = !primeOn && !upsetShow && !lopOn && !edgeOn && (!LIST_SPORTS.length || LIST_SPORTS.includes("ncaab")) ? (offDay[date] || []).length : 0;
     const sec = document.createElement("section");
     sec.className = "day";
     sec.id = "lday-" + date;
@@ -4987,9 +5019,10 @@ function renderList(){
       return w + l ? `${w} won, ${l} lost` : ""; };
     const tl = tally(allItems), tr = tally(allExtra);
     const sofar = tl || tr ? `<span class="sofar">So far: list ${tl || "none settled"}${tr ? ` · reserve ${tr}` : ""}</span>` : "";
-    const rows = [...allItems.map(it => ({it, reserve: false})), ...allExtra.map(it => ({it, reserve: true}))];
+    const rows = [...allItems.map(it => ({it, reserve: false})), ...allExtra.map(it => ({it, reserve: true})),
+      ...boardX.map(it => ({it, board: true}))];
     sec.innerHTML = `<div class="day-head"><h2>${fmtDay(date)}</h2>
-      <div class="count">${allItems.length} clear the bar${allExtra.length ? ` · ${allExtra.length} reserve` : ""}${sofar}<span data-livetally="${date}"></span></div></div>
+      <div class="count">${allItems.length} clear the bar${allExtra.length ? ` · ${allExtra.length} reserve` : ""}${boardX.length ? ` · ${boardX.length} from the board` : ""}${sofar}<span data-livetally="${date}"></span></div></div>
       ${offHill ? `
       <p class="list-off">${offHill} college basketball pick${offHill === 1 ? "" : "s"} left off: no price at ${listPriceMin("ncaab").toFixed(2)} or better on file${(offDay[date] || []).some(it => itemTier(it) === "leave") ? `, or tiered Leave out` : ""}. <button type="button" data-goview="sport:ncaab">On the college basketball tab</button></p>` : ""}`;
     dayRows(sec, rows, date, {byStrength, byTime, time: LIST_ORDER === "time"});

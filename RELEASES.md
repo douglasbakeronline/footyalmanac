@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-19-edge-filter: Edge on the Daily List's filter row (tag pending)
+
+**For a reader:** the Daily List's Sport row has an Edge button beside Lopsided. It shows every football game carrying the Edge flag (the bookmakers' favourite at 1.15 to 1.90 with the other side at 5.0+), whatever the Confidence filter says, including flagged games the model rates under the list's bar, marked Board. The note under the bar quotes the flag's record on this site. Douglas, 19 Dec 2026: "Yes add edge filter".
+
+**Evidence:** the flag's own record (`score.edge_record`): 200 of 261 since 11 Sep, +4.7% at the average price, +7.5% at the best. `claude/edge-filter-2026-12-19.md`.
+
+**Files:** `index.html` (`edgeOk`, `listCollect` `edgeDay`, `renderList`, `dayRows`' Board mark, `glanceDay`, `FVIEWS.list.show`), `tests/test_edge_filter.py`, `tests/test_lopsided.py`, the note, CLAUDE.md, RELEASES.md.
+
+**Not changed:** the Edge flag or its rule, any card, slip, model, list or record.
+
+**Roll back:** `git revert` the merge commit.
+
 ## 2026-12-19-repeat-pairs: repeat fixtures named in the build log (tag pending)
 
 **What changed:** the build log now names a pair listed twice in one league on different dates within 4 days ("repeat pair: ..."). Nothing is dropped or moved.
