@@ -360,3 +360,10 @@ Four rows have no kick-off: Porto v Estrela da Amadora, Moreirense v Famalicao, 
 Same league and teams on two dates (3): Dynamo Kyiv / Livyi Bereh (12 and 13 Dec, opposite home sides: two meetings), Independiente Santa Fe / Atletico Bucaramanga (13 and 17 Dec, opposite home sides: a two-legged tie), and **Chievo v Villa Valle** (af.427, 13 and 14 Dec, same home side, same 13:30 UTC): the known reschedule case. The 00:52 UTC copy carries 14 Dec and the 08:38 UTC copy 13 Dec, so the newer date is the live one. Left alone (the 28 Oct suggestion to collapse them stays Douglas's call).
 
 No matcher, `LIVE_NAMES` or `nametest.py` change: nothing real to fix. A note, not a change.
+
+
+## 19 Dec 2026 check of predictions/2026-12-19.json (Cory)
+
+1,064 rows, dates 19-25 Dec. Checked: duplicates (same league, same pair), same team twice a day, dates, name matches. nametest.py all clear.
+- No same-date duplicates. Teams twice in a day are different clubs or women's v men's sides (Arsenal, Le Havre, PSG, Villa, Palermo), all in different leagues.
+- Six pairs repeat in one API-Football league on two dates 1-3 days apart (Cameroon af.813 x4, af.411, Suriname af.568 Voorwaarts v Leo Victor, which was single-dated on 18 Dec). All below the list, none on a card. The feed does not say which date is real, so none is dropped; `build.repeat_pairs` now logs them ("repeat pair:") so a later session can read the API-Football day file when the cache is present. If one date is proved a phantom, drop it in `af_rows_from` only on that evidence.

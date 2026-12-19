@@ -1098,6 +1098,24 @@ def dedupe_cups(fixtures):
     return dropped
 
 
+def repeat_pairs(fixtures, max_gap=4):
+    """Same ordered pair listed twice in one league on different dates within
+    max_gap days (19 Dec 2026: six in API-Football leagues, Cameroon, Voorwaarts
+    v Leo Victor). Log only: which date is right cannot be told from the feed,
+    so nothing is dropped (rule 6). Returns [(code, home, away, [dates])]."""
+    out = []
+    for c, rows in fixtures.items():
+        seen = defaultdict(set)
+        for r in rows:
+            seen[(r["home"], r["away"])].add(r["date"])
+        for (h, a), ds in seen.items():
+            if len(ds) > 1:
+                ds = sorted(ds)
+                if (date.fromisoformat(ds[-1]) - date.fromisoformat(ds[0])).days <= max_gap:
+                    out.append((c, h, a, ds))
+    return out
+
+
 LAG_WINDOW = 21     # days an ESPN result may sit from its scheduled date and still fill it
 AHEAD_DAYS = 3      # days into the build window a played match's nominal round date may sit (22 Nov 2026)
 
@@ -2078,6 +2096,8 @@ def main():
         print(f"series-over file not written: {e}", file=sys.stderr)
 
     dedupe_cups(fixtures)
+    for c, h, a, ds in repeat_pairs(fixtures):
+        print(f"    repeat pair: {c} {h} v {a} listed on {', '.join(ds)} (kept, not dropped)", file=sys.stderr)
     last_league = team_pool(history, fixtures)
 
     # ---- ratings -----------------------------------------------------------

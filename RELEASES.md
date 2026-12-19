@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+
+## 2026-12-19-repeat-pairs: repeat fixtures named in the build log (tag pending)
+
+**What changed:** the build log now names a pair listed twice in one league on different dates within 4 days ("repeat pair: ..."). Nothing is dropped or moved.
+**Evidence:** predictions/2026-12-19.json, 1,064 rows: no duplicate within a league on one date, no doubtful name match (nametest all clear), dates all inside the window. Six same-league pairs sit on two dates, all API-Football leagues, all board-only ("below"): Bamboutos v Les Astres (19/20 Dec), Kumba v FAP (19/20), Fortuna Mfou v Elecsport (19/22), Tonnerre v Atlantic (19/22) in Cameroon af.813; Aigle Royal de Moungo v Dynamo de Douala (20/21) af.411; Voorwaarts v Leo Victor (19/20) af.568. The feed cannot say which date is right (day cache not on disk in this sandbox), so by Rule 6 none is forced.
+**Files:** build.py (`repeat_pairs`), tests/test_repeat_pairs.py, claude/data-integrity.md.
+**Not changed:** fixtures, ratings, any card or list.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-racing-helper-tests: tests for racing.py's untested helpers (tag pending)
 
 **What changed:** tests only, `tests/test_racing_helpers.py` (17 tests). racing.py, the least-tested module with real logic (818 lines), had 17 functions no test touched: `_num`, `_first`, `in_regions`, `runner_of`, `_z`, `fresh_score`, `softmax`, `market_fair`, `best_price`, `tip_for`, `skip_reason`, `day_tips`, `finish_of`, `settle`, `result_of`, `cards_of`, `results_of`.
