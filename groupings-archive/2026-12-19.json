@@ -848,10 +848,10 @@
      "basis": "model",
      "tier": "list",
      "firstOdds": 1.13,
-     "lastOdds": 1.16,
-     "lastBest": 1.17,
-     "lastAt": "2026-12-19T16:57:55Z",
-     "lastPricedAt": "2026-12-19T15:54:39Z"
+     "lastOdds": 1.15,
+     "lastBest": 1.15,
+     "lastAt": "2026-12-19T19:50:37Z",
+     "lastPricedAt": "2026-12-19T19:49:34Z"
     },
     {
      "sport": "nfl",
@@ -1015,8 +1015,8 @@
      "firstOdds": 1.14,
      "lastOdds": 1.13,
      "lastBest": 1.13,
-     "lastAt": "2026-12-19T16:57:55Z",
-     "lastPricedAt": "2026-12-19T16:58:21Z"
+     "lastAt": "2026-12-19T19:50:37Z",
+     "lastPricedAt": "2026-12-19T19:51:15Z"
     }
    ],
    "tested": 0.4299,
@@ -1902,10 +1902,10 @@
      },
      "basis": "model",
      "firstOdds": 1.16,
-     "lastOdds": 1.16,
-     "lastBest": 1.17,
-     "lastAt": "2026-12-19T16:57:55Z",
-     "lastPricedAt": "2026-12-19T15:54:39Z"
+     "lastOdds": 1.15,
+     "lastBest": 1.15,
+     "lastAt": "2026-12-19T19:50:37Z",
+     "lastPricedAt": "2026-12-19T19:49:34Z"
     }
    ],
    "tested": 0.3617,
@@ -3859,10 +3859,10 @@
      },
      "basis": "model",
      "firstOdds": 1.16,
-     "lastOdds": 1.16,
-     "lastBest": 1.17,
-     "lastAt": "2026-12-19T16:57:55Z",
-     "lastPricedAt": "2026-12-19T15:54:39Z",
+     "lastOdds": 1.15,
+     "lastBest": 1.15,
+     "lastAt": "2026-12-19T19:50:37Z",
+     "lastPricedAt": "2026-12-19T19:49:34Z",
      "lockPrice": {
       "odds": 1.16,
       "best": 1.17,
