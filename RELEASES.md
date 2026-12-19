@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-serie-d-c-fifth: Serie D Girone C, fifth look, no data to test on (tag pending)
+
+**What changed:** a dated note only. **Evidence:** `history/` has no `af.*` file, no per-game af.428 results in `current/` or `cache/`, no `API_FOOTBALL_KEY`, api-sports 403 from the runner; the scoreboard (100 games, 33%) is Rule 1's off limits, so no paired fit/check exists and Rule 3's gates cannot be met.
+**Files:** `claude/serie-d-girone-c-5th-look-2026-12-19.md`.
+**Not changed:** any model constant, home advantage, draw handling, page or card. `CARD_RULE` stays 14.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-why-af-cups: the unrated why line explains API-Football cups (tag pending)
 
 **What changed for a reader:** nothing on the page. The build log's "unrated why:" line now gives the reason for sides of API-Football's domestic cups ("afc." codes): it had skipped every code starting "af", meant for the wider leagues ("af.") alone, so the 19 Dec builds dropped 32 Israel State Cup and 12 Qatar QSL Cup sides with no reason given. A competition with four or more sides sharing one reason reads as one entry, so a cup round cannot crowd the rest off the line.
