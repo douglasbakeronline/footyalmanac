@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-19T20:06:11Z",
+ "graded": "2026-12-19T20:50:03Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -20,7 +20,7 @@
   "unitsReturnedBest": 155.93,
   "clv": {
    "n": 282,
-   "shortened": 100,
+   "shortened": 101,
    "drifted": 112,
    "mean": -0.0022
   }
@@ -898,12 +898,12 @@
    "zModel": -0.06
   },
   "caution": {
-   "legs": 121,
-   "landed": 88,
-   "rate": 0.7273,
-   "model": 0.7819,
-   "fair": 0.7302,
-   "zModel": -1.51
+   "legs": 122,
+   "landed": 89,
+   "rate": 0.7295,
+   "model": 0.7823,
+   "fair": 0.7319,
+   "zModel": -1.47
   },
   "against": {
    "legs": 21,
@@ -923,12 +923,12 @@
     "zModel": 0.2
    },
    "caution": {
-    "legs": 80,
-    "landed": 63,
-    "rate": 0.7875,
-    "model": 0.8015,
-    "fair": 0.7607,
-    "zModel": -0.33
+    "legs": 81,
+    "landed": 64,
+    "rate": 0.7901,
+    "model": 0.8019,
+    "fair": 0.7627,
+    "zModel": -0.28
    },
    "against": {
     "legs": 21,
@@ -1464,9 +1464,9 @@
   "unitsReturnedBest": 21.75,
   "clv": {
    "n": 80,
-   "shortened": 28,
+   "shortened": 29,
    "drifted": 36,
-   "mean": -0.0042
+   "mean": -0.0041
   }
  },
  "cardListLong": {
@@ -1915,7 +1915,7 @@
        "when": "2026-12-19T22:00Z",
        "odds": 1.14,
        "best": 1.14,
-       "lastOdds": 1.14,
+       "lastOdds": 1.13,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
