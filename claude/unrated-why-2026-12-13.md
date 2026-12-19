@@ -35,3 +35,20 @@ prior's spelling. Fix the spelling (rule 6) in a follow-up and add it to
 
 The model, any rating, the Card, the list, any record. Cups and European
 ties stay off the Card.
+
+## 19 Dec 2026: API-Football cups were left out
+
+Build session, 19 Dec 21:17 London. The 19 Dec 20:01 UTC build dropped 48
+fixtures as unrated and the "unrated sides:" line named afc.384 (Israel's State
+Cup) 32, afc.677 (Qatar's QSL Cup) 12, afc.821, afc.871, afc.199, afc.66 and
+afc.720, but the "unrated why:" line named none of them: `unrated_why_line`
+skipped every code starting "af", which takes API-Football's domestic cups
+("afc.") as well as the wider leagues ("af."). Those cups' sides are rated
+through `domestic_of` like any cup, so a spelling or a missing division there
+is exactly what the line is for. Now only "af." is skipped, and a competition
+with `WHY_GROUP_MIN` (4)+ sides sharing one reason reads as one entry ("32
+sides [afc.384] (no division): Ashdod, Beitar Jerusalem, Bnei Sakhnin (+29)"),
+so one cup round cannot push the rest past the line's 30. Log only. The next
+CI build's line says whether Israel's clubs miss for want of an isr.1 table
+(no isr.1 file is committed under `current/`) or for a spelling. Cups are
+never on the Card or the Daily List, so no pick changes.

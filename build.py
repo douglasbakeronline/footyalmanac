@@ -203,6 +203,7 @@ def unrated_line(named, keep=UNRATED_KEEP):
 
 
 UNRATED_WHY_KEEP = 30  # sides named on the "unrated why:" line
+WHY_GROUP_MIN = 4      # sides of one competition with one reason read as one entry
 
 
 def unrated_why(src, prior_name, cur_name, team):
@@ -256,17 +257,30 @@ def unrated_why_line(named, keep=UNRATED_WHY_KEEP):
     Beker), FC Lugano and Universitatea Craiova (Conference League) were
     named on the 13 Dec "unrated sides:" line with no way to tell a missing
     division from a spelling (rule 6). None when there is nothing to say."""
-    seen, out = set(), []
+    seen, groups = set(), {}
     for item in named:
-        if len(item) < 3 or not item[2] or str(item[0]).startswith("af"):
+        # 19 Dec 2026: only the wider leagues ("af.") are skipped. The test
+        # had been startswith("af"), which took API-Football's domestic cups
+        # ("afc.") out too, so the 19 Dec builds dropped 32 Israel State Cup
+        # sides (afc.384) and 12 QSL Cup sides (afc.677) with no reason given.
+        if len(item) < 3 or not item[2] or str(item[0]).startswith("af."):
             continue
         code, name, why = item[0], item[1], item[2]
         if (code, name) in seen:
             continue
         seen.add((code, name))
-        out.append(f"{name} [{code}] ({why})")
-    if not out:
+        groups.setdefault((code, why), []).append(name)
+    if not groups:
         return None
+    out = []
+    for (code, why), names in groups.items():
+        if len(names) >= WHY_GROUP_MIN:
+            # a whole cup round with one reason reads as one entry, so it
+            # cannot push every other competition past the line's keep
+            shown = ", ".join(names[:3]) + f" (+{len(names) - 3})"
+            out.append(f"{len(names)} sides [{code}] ({why}): {shown}")
+        else:
+            out.extend(f"{n} [{code}] ({why})" for n in names)
     more = f"; and {len(out) - keep} more" if len(out) > keep else ""
     return "  unrated why: " + "; ".join(out[:keep]) + more
 

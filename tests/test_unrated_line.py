@@ -33,6 +33,19 @@ class UnratedWhy(unittest.TestCase):
                          "  unrated why: NEC Nijmegen [nl.cup] (no division); FC Lugano [eu.ec] (ch.1: no prior as its own name, 0 played)")
         self.assertIsNone(B.unrated_why_line([("af.1", "X", "no division"), ("it.cup", "Y")]))
 
+    def test_api_football_cups_are_explained(self):
+        """19 Dec 2026: "afc." cups are not wider leagues; their sides were
+        skipped by a startswith("af") test (afc.384, afc.677 on 19 Dec)."""
+        named = [("afc.384", "Ashdod", "no division"), ("af.845", "Colley Stars", "no division")]
+        self.assertEqual(B.unrated_why_line(named), "  unrated why: Ashdod [afc.384] (no division)")
+
+    def test_one_reason_for_a_whole_round_reads_once(self):
+        named = [("afc.384", f"C{i}", "no division") for i in range(5)] + [("nl.cup", "NEC Nijmegen", "no division")]
+        self.assertEqual(B.unrated_why_line(named),
+                         "  unrated why: 5 sides [afc.384] (no division): C0, C1, C2 (+2); NEC Nijmegen [nl.cup] (no division)")
+        three = [("afc.384", f"C{i}", "no division") for i in range(3)]
+        self.assertEqual(B.unrated_why_line(three).count("[afc.384]"), 3)
+
     def test_old_pairs_still_read(self):
         line = B.unrated_line([("it.cup", "Inter U23", "no division"), ("af.9", "Club X")])
         self.assertEqual(line, "  unrated sides: af.9 1: Club X; it.cup 1: Inter U23")
