@@ -394,9 +394,9 @@
    },
    "offset": {
     "all": {
-     "gain": -0.0087,
-     "n": 27,
-     "pWorse": 0.874,
+     "gain": -0.0082,
+     "n": 28,
+     "pWorse": 0.855,
      "pass": false
     },
     "applied": false,
@@ -405,11 +405,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 138,
+    "picks": 139,
     "top": {
-     "gain": -0.0086,
-     "n": 20,
-     "pWorse": 0.821,
+     "gain": -0.0079,
+     "n": 21,
+     "pWorse": 0.791,
      "pass": false
     },
     "value": 0.0387
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-19T16:09:36Z",
+ "generated": "2026-12-19T16:16:38Z",
  "rule": 1,
  "tags": [
   {
@@ -581,18 +581,18 @@
    "z": 0.83
   },
   {
-   "landed": 0.6905,
-   "n": 2995,
-   "quoted": 0.7114,
+   "landed": 0.6906,
+   "n": 2996,
+   "quoted": 0.7115,
    "recent": {
-    "landed": 0.6774,
-    "n": 1153,
-    "quoted": 0.7142,
-    "z": -2.8
+    "landed": 0.6776,
+    "n": 1154,
+    "quoted": 0.7143,
+    "z": -2.79
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.56
+   "z": -2.55
   },
   {
    "landed": 0.7056,
@@ -1417,18 +1417,18 @@
    "z": -1.52
   },
   {
-   "landed": 0.7679,
-   "n": 112,
-   "quoted": 0.7349,
+   "landed": 0.7699,
+   "n": 113,
+   "quoted": 0.7358,
    "recent": {
-    "landed": 0.6977,
-    "n": 43,
-    "quoted": 0.7339,
-    "z": -0.56
+    "landed": 0.7045,
+    "n": 44,
+    "quoted": 0.7362,
+    "z": -0.5
    },
    "state": "on quote",
    "tag": "rugby: every pick at 55%+",
-   "z": 0.82
+   "z": 0.85
   },
   {
    "landed": 0.6,
@@ -1459,18 +1459,18 @@
    "z": 1.28
   },
   {
-   "landed": 0.8,
-   "n": 35,
-   "quoted": 0.7993,
+   "landed": 0.8056,
+   "n": 36,
+   "quoted": 0.8003,
    "recent": {
-    "landed": 0.6,
-    "n": 10,
-    "quoted": 0.792,
-    "z": -1.5
+    "landed": 0.6364,
+    "n": 11,
+    "quoted": 0.7958,
+    "z": -1.31
    },
    "state": "thin",
    "tag": "rugby: 75-85%",
-   "z": 0.01
+   "z": 0.08
   },
   {
    "landed": 0.95,
@@ -1501,18 +1501,18 @@
    "z": 1.94
   },
   {
-   "landed": 0.6735,
-   "n": 49,
-   "quoted": 0.6979,
+   "landed": 0.68,
+   "n": 50,
+   "quoted": 0.7007,
    "recent": {
-    "landed": 0.6364,
-    "n": 22,
-    "quoted": 0.7227,
-    "z": -0.91
+    "landed": 0.6522,
+    "n": 23,
+    "quoted": 0.7275,
+    "z": -0.82
    },
-   "state": "thin",
+   "state": "on quote",
    "tag": "rugby: in the reserve",
-   "z": -0.38
+   "z": -0.32
   },
   {
    "landed": 0.6752,
@@ -1743,12 +1743,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.8477,
-   "n": 151,
-   "quoted": 0.8465,
+   "landed": 0.8487,
+   "n": 152,
+   "quoted": 0.8464,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": 0.04
+   "z": 0.08
   },
   {
    "landed": 0.8133,
