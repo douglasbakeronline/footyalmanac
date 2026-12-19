@@ -328,3 +328,20 @@ Check season 4,785 legs. Legs 2, 4 and 6 points above fair landed -0.8 / -1.2 / 
 ## Leg properties, eighth look (16 Dec 2026)
 
 No new rule. Pool holds 141 real-priced football 65%+ legs, under the 250 the Rule 3 gates need; no outcomes read. Rescan at 250 (about late Feb 2027). See `claude/leg-property-eighth-2026-12-16.md`.
+
+## Group bands against their stated chance, re-read (19 Dec 2026, Jade)
+
+Same read, `groupings-record.json` `byBand` (published chance summed as `expected`, flat stake at the average price). Nothing refitted, no code touched.
+
+| Band | Settled | Won | Expected | z | Return |
+|---|---|---|---|---|---|
+| Card 2x | 63 | 15 | 24.88 | -2.56 | -43% (35.84 on 63) |
+| Card 3x (not built since rule 8) | 16 | 7 | 4.25 | +1.56 | +41% |
+| Steady / Balanced / Stretch (retired) | 7 / 5 / 4 | 1 / 0 / 0 | 2.62 / 1.43 / 1.08 | -1.29 / -1.47 / -1.22 | -64% / -100% / -100% |
+| Banker, Wider Treble, Wider Fourfold, Multiplier | 2 / 4 / 3 / 3 | 1 / 2 / 1 / 1 | 0.76 / 1.55 / 1.08 / 0.85 | +0.35 / +0.46 / -0.09 / +0.19 | frozen, tiny |
+
+(The retired bands' counts differ from the 26 Nov table because `byBand` now keys on the live record's rule version; the frozen groups did not change.)
+
+Changes since 26 Nov: the Card 2x grew from 41 to 63 settled and its shortfall widened from z -0.86 to -2.56 (15 won v 24.9 stated, 24% v 39%). Retired bands cannot move and none of them nor any other has 100 settled groups, the gate for a rule change. The 65% / 30 tested-rate and spread rules are retired kinds: replaying them on past days needs prices from before 30 Oct 2026 or the scoreboard itself (rule 1), so a clean replay is still not possible.
+
+The Card 2x shortfall is not a new finding about a rule: it is the live record of rule 14 plus the earlier rules, and the nightly review's decisions table already reads every pre-registered variant against it (`claude/card-builder-price-2026-12-18.md`, `claude/card-held-as-published-2026-12-18.md`: the chosen legs land under both the model and the price, inside every cut, so not a leg-choice feature). No rule change clearly improves the hit rate at the same odds. Verdict: write-up only.

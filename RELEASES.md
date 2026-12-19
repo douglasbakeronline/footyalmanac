@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-odds-groupings-reread: group bands re-read against their stated chance, no rule change (tag pending)
+
+**What changed:** a dated note only (report, not a change). **Evidence:** `byBand` at 19 Dec: Card 2x 15 won of 63 v 24.88 stated (z -2.56, was 41 settled z -0.86 on 26 Nov); Card 3x 7 of 16 v 4.25 (z +1.56); retired bands frozen and under 100 groups each. A replay of the retired 65% / 30 rules is not possible without pre-30 Oct prices or the scoreboard (rule 1).
+**Files:** `claude/odds-groupings.md`.
+**Not changed:** any rule, constant or code. `CARD_RULE` stays 14.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-free-source-check: free-source check for uncovered leagues, nothing to add (tag pending)
 
 **What changed:** a dated note only (report, not a change). **Evidence:** openfootball 2026-27 `de.3.json` and `pt.2.json` 404; ESPN `ger.3` and `uae.1` scoreboards 400; football-data.co.uk `new/POL.csv` 302 with no file. No free, automatable source with fixtures for the 3. Liga, Liga Portugal 2, UAE or Poland 2.
