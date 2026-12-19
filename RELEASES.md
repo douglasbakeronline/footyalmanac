@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-why-af-cups: the unrated why line explains API-Football cups (tag pending)
+
+**What changed for a reader:** nothing on the page. The build log's "unrated why:" line now gives the reason for sides of API-Football's domestic cups ("afc." codes): it had skipped every code starting "af", meant for the wider leagues ("af.") alone, so the 19 Dec builds dropped 32 Israel State Cup and 12 Qatar QSL Cup sides with no reason given. A competition with four or more sides sharing one reason reads as one entry, so a cup round cannot crowd the rest off the line.
+**Evidence:** the 19 Dec 20:01 UTC build log (48 fixtures dropped; afc.384 32, afc.677 12 on "unrated sides:", none on "unrated why:").
+**Files:** `build.py` (`unrated_why_line`, `WHY_GROUP_MIN`), `tests/test_unrated_line.py`, `claude/unrated-why-2026-12-13.md`.
+**Not changed:** which fixtures are rated or dropped, the board, any Card or list rule. `CARD_RULE` stays 14.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-card-locate: The Card's 0.619 return located, no change (tag pending)
 
 **What changed:** a dated note only. **Evidence:** rule 14's 22 groups 3 won (z -2.68); legs football 22/34 v 24.25, NBA 12/22 v 16.97 (z -2.55), rugby 5/7, tennis 1/3. NBA is under the 50-leg tripwire; no other class has 50+ legs losing, so no variant was registered. **Files:** claude/card-return-locate-2026-12-19.md. **Not changed:** every Card constant. **Roll back:** delete the note.
