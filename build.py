@@ -2784,7 +2784,11 @@ def main():
                 start - timedelta(days=STALE_DEAD_BACK), start + timedelta(days=STALE_DEAD_NEAR)))
         except Exception:                # a log line: never stop the board
             dead = {}
-        print(stale_unplayed_line(stale_unplayed, start, dead), file=sys.stderr)
+        try:
+            rnd = stale_round_scored(stale_unplayed, fixtures)
+        except Exception:
+            rnd = {}
+        print(stale_unplayed_line(stale_unplayed, start, dead, rnd), file=sys.stderr)
 
     # Backstop against the same fixture arriving from two competitions or two
     # sources. Keyed on the teams and the date, so a genuine two-legged tie on
@@ -3061,7 +3065,41 @@ def stale_postponed(rows, fixtures):
     return out
 
 
-def stale_unplayed_line(rows, start, dead=None):
+# 19 Dec 2026: Celtic v Hibernian (13 Dec) and Saint Johnstone v Rangers
+# (12 Dec) were still named on every build with no API-Football status, and a
+# session chased them again; their league's other games on those days were
+# scored (Hearts 3-0 Motherwell, Falkirk 0-0 Aberdeen), so the source read the
+# round and this game was not played. A stale row with STALE_ROUND_MIN or more
+# scored games in its own league within STALE_ROUND_NEAR days says so; a row
+# whose round is unscored (Romania's 18 Dec games, read from football-data a
+# day or two late) stays unmarked, as it may be a missing result. Log only.
+STALE_ROUND_NEAR = 1
+STALE_ROUND_MIN = 2
+
+
+def stale_round_scored(rows, fixtures):
+    """{(league, date, home, away): scored games beside it} for the stale rows
+    whose league has STALE_ROUND_MIN+ scored games within STALE_ROUND_NEAR days."""
+    scored = defaultdict(lambda: defaultdict(int))
+    for code, frows in (fixtures or {}).items():
+        for r in frows:
+            if r.get("hg") is not None and r.get("date"):
+                scored[code][r["date"]] += 1
+    out = {}
+    for row in rows:
+        code, d = row[0], row[1]
+        try:
+            d0 = date.fromisoformat(d)
+        except (TypeError, ValueError):
+            continue
+        n = sum(scored[code].get((d0 + timedelta(days=k)).isoformat(), 0)
+                for k in range(-STALE_ROUND_NEAR, STALE_ROUND_NEAR + 1))
+        if n >= STALE_ROUND_MIN:
+            out[row] = n
+    return out
+
+
+def stale_unplayed_line(rows, start, dead=None, round_scored=None):
     """The warning for unplayed fixtures dated before the window, newest first
     (26 Nov 2026: it named the first 12 in league order, so two 2024 and 2025
     Australian and Belarusian leftovers took places while this month's
@@ -3078,8 +3116,15 @@ def stale_unplayed_line(rows, start, dead=None):
     recent = core + [r for r in recent if str(r[0]).startswith("af.")]
     old = len(rows) - len(recent)
     dead = dead or {}
-    named = "; ".join(f"{c} {d} {h} v {a}" + (f" ({dead[(c, d, h, a)]} at API-Football)"
-                                             if (c, d, h, a) in dead else "")
+    rnd = {r: n for r, n in (round_scored or {}).items() if r not in dead}
+
+    def mark(r):
+        if r in dead:
+            return f" ({dead[r]} at API-Football)"
+        if r in rnd:
+            return " (round scored without it: likely postponed)"
+        return ""
+    named = "; ".join(f"{c} {d} {h} v {a}" + mark((c, d, h, a))
                       for c, d, h, a in recent[:STALE_SHOW])
     more = len(recent) - min(len(recent), STALE_SHOW)
     tail = (f"; and {more} more" if more else "") + (
@@ -3087,6 +3132,7 @@ def stale_unplayed_line(rows, start, dead=None):
     return (f"::warning::{len(rows)} unplayed fixture(s) dated before {start} "
             f"are not on the board ({len(core)} outside the wider af.* leagues, named first); "
             + (f"{len(dead)} listed postponed or off by API-Football; " if dead else "")
+            + (f"{len(rnd)} with their round scored around them; " if rnd else "")
             + f"the source may hold a postponed date: "
             + (named or "none recent") + tail)
 

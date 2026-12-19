@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-19-stale-round-scored: a stale row whose round was scored is marked likely postponed (tag pending)
+
+**What changed:** the build log's "unplayed fixture(s) dated before ... are not on the board" warning marks a row "(round scored without it: likely postponed)" when its own league has 2+ scored games within a day of its date, and counts such rows. Log only.
+
+**Evidence:** the 19 Dec 16:05 UTC build named Celtic v Hibernian (13 Dec) and Saint Johnstone v Rangers (12 Dec) with no API-Football status, as every build since 13 Dec; ESPN's sco.1 cache, read through 18 Dec, scores Hearts 3-0 Motherwell (13 Dec), Falkirk 0-0 Aberdeen and two more (12 Dec), and no Celtic or Rangers league game after 5 and 7 Dec: the round was read and these games were not played. Romania's 18 Dec rows (football-data, a day or two behind) stay unmarked, as they may be missing results.
+
+**Files:** `build.py` (`stale_round_scored`, `STALE_ROUND_NEAR`, `STALE_ROUND_MIN`, `stale_unplayed_line(round_scored=)`), `tests/test_stale_unplayed_line.py`.
+
+**Not changed:** fixtures, results, ratings, any card or list. `CARD_RULE` stays 14.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-edge-filter: Edge on the Daily List's filter row (tag pending)
 
 **For a reader:** the Daily List's Sport row has an Edge button beside Lopsided. It shows every football game carrying the Edge flag (the bookmakers' favourite at 1.15 to 1.90 with the other side at 5.0+), whatever the Confidence filter says, including flagged games the model rates under the list's bar, marked Board. The note under the bar quotes the flag's record on this site. Douglas, 19 Dec 2026: "Yes add edge filter".
