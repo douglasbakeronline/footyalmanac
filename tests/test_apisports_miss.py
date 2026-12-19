@@ -286,3 +286,55 @@ class AllowanceSpent(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CopyAge(unittest.TestCase):
+    """19 Dec 2026: on 18 Dec every build from 20:28 UTC skipped its
+    API-Sports calls (the day's AS_DAY spent) and printed "no bookmaker lists
+    it yet" for Card-reachable Top 14 and Premiership games off copies read
+    hours before. A miss read from a copy this build did not fetch now says
+    when that copy was read and whether the allowance kept it unread, and the
+    "prices:" line names each product's calls against AS_DAY."""
+
+    def fetch(self, url):
+        if "/games?" in url:
+            return {"response": [{"id": 7, "date": "2026-12-05T20:05:00+00:00",
+                                  "teams": {"home": {"name": "Toulouse"}, "away": {"name": "Racing 92"}}}]}
+        return {"response": []}                       # listed, no bookmaker yet
+
+    def go(self, d, cap=None):
+        with mock.patch.dict(os.environ, {"API_FOOTBALL_KEY": "k"}), \
+             mock.patch.object(G, "AS_DAY", G.AS_DAY if cap is None else cap):
+            rep = {}; G.price_api_sports([leg("Toulouse", "Racing 92")], {"2026-12-05"}, rep,
+                                         cache_dir=d, now=NOW, fetch=self.fetch)
+        return rep["apiSports"]
+
+    def test_fresh_read_adds_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = self.go(d)
+        m = r["noGame"][0]
+        self.assertNotIn("readAt", m)
+        self.assertIn("(no bookmaker lists it yet); near:", G.apisports_miss_line(r))
+        self.assertIn("used rugby 2 of", G.price_source_line("apiSports", r))
+
+    def test_spent_allowance_names_the_copy_time(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d)
+            t = time.time() - 5 * 3600                 # past the far TTL
+            for f in os.listdir(d):
+                if f.startswith("apisports2-"): os.utime(os.path.join(d, f), (t, t))
+            r = self.go(d, cap=0)
+        m = r["noGame"][0]
+        self.assertTrue(m["spent"])
+        stamp = datetime.fromtimestamp(t, timezone.utc).strftime("%d %H:%M")
+        self.assertIn(f"(no bookmaker lists it yet), copy read {stamp} UTC, allowance spent; near:",
+                      G.apisports_miss_line(r))
+
+    def test_cached_copy_names_its_time_without_spent(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.go(d)
+            r = self.go(d)                             # inside the TTL: served from disk
+        m = r["noGame"][0]
+        self.assertIn("readAt", m)
+        self.assertFalse(m["spent"])
+        self.assertNotIn("allowance spent", G.apisports_miss_line(r))
