@@ -3,6 +3,13 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-free-source-check: free-source check for uncovered leagues, nothing to add (tag pending)
+
+**What changed:** a dated note only (report, not a change). **Evidence:** openfootball 2026-27 `de.3.json` and `pt.2.json` 404; ESPN `ger.3` and `uae.1` scoreboards 400; football-data.co.uk `new/POL.csv` 302 with no file. No free, automatable source with fixtures for the 3. Liga, Liga Portugal 2, UAE or Poland 2.
+**Files:** `claude/coverage-expansion.md`.
+**Not changed:** any source, model constant, board or list rule. `CARD_RULE` stays 14.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-19-serie-d-c-fifth: Serie D Girone C, fifth look, no data to test on (tag pending)
 
 **What changed:** a dated note only. **Evidence:** `history/` has no `af.*` file, no per-game af.428 results in `current/` or `cache/`, no `API_FOOTBALL_KEY`, api-sports 403 from the runner; the scoreboard (100 games, 33%) is Rule 1's off limits, so no paired fit/check exists and Rule 3's gates cannot be met.

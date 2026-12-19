@@ -82,3 +82,5 @@ Every ESPN slug added. They follow ESPN's published naming but none could be
 tested. Expect a meaningful fraction to be wrong on first probe, particularly
 the smaller European ones (`slv.1` for Slovenia and `bih.1`, `mkd.1`, `mne.1`
 are the least confident).
+
+- **19 Dec, free-source check (Ava).** Re-probed: openfootball `2026-27/de.3.json` and `pt.2.json` 404; ESPN `ger.3` and `uae.1` scoreboards 400; football-data.co.uk `new/POL.csv` 302 (redirect, no file; Poland's top flight is already on the board through `sources.FDX`, Poland 2 is not there). Identical to 12 Dec. No uncovered league (3. Liga, Liga Portugal 2, UAE, Poland 2) has a free, automatable source with fixtures. Nothing added (Rule 10). Report only. Remaining route is API-Football ids, replayed and off the Daily List until they pass the bar; the Pro plan's end (2 Jan 2027) decides it (`claude/af-renewal-case-2026-12-18.md`). Stop re-probing until a source is announced.
