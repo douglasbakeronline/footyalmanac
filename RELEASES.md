@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-comp3-due: `comp3` due, put to Douglas; note only (tag pending)
+
+**What changed for a reader.** Nothing on the page. The nightly Card review of 19 Dec marks `comp3` (three picks from one competition in a Card 2x, `COMP_MAX` 3) **due** for the first time; a football-data season is identical to live, so by its pre-registered row the switch is Douglas's. The note sets out the gate and where the lead comes from.
+
+**Evidence.** Pool +0.30 a day at the first price (p(worse) 0.174, 117 legs, 8 days and 36 legs differ), +0.51 at the last (0.059, 103 legs); held as the page builds +0.15 (0.302); football-data 2025-26 +0.07, 2026-27 identical, five seasons ahead 1 and identical 4. Every differing day is an NBA night: `comp3` takes a third NBA leg or builds an all-NBA 2x where live had none, +8.28 units at the first price, +13.24 at the last, from a handful of winning nights. NBA Card legs land 68% v 74% quoted (z -1.11). `claude/card-comp3-due-2026-12-19.md`.
+
+**Files.** `claude/card-comp3-due-2026-12-19.md`, `CLAUDE.md` (notes index), `RELEASES.md`.
+
+**Not changed.** `COMP_MAX` stays 2, `CARD_RULE` 14: a rule change on this pass is Douglas's.
+
+**Roll back.** `git revert` this commit.
+
 ## 2026-12-19-pinnwire-comp-words: Pinnacle's miss line no longer reads the Top 14 as Japan Top League (tag pending)
 
 **What changed:** the build log only. The "pinnwire noGame:" competition read needs two distinctive words shared where the competition has two or more (`PW_COMP_NEED`): every Top 14 leg of the 01:14 UTC build had read "its competition: ... [Japan Top League]" on "top" alone. A board sport no matched game tells (the NBA overnight) takes Pinnacle's sport id from a league named exactly as its own competition, so basketball's Pau Lacq Orthez is no longer named beside a Top 14 leg.
