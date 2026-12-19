@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-apisports-copy-age: API-Sports misses say how old their copy is (tag pending)
+
+**What changed:** the build log only. An "apiSports noGame:" miss read from an odds copy this build did not fetch says when that copy was read and whether the day's allowance kept it unread ("no bookmaker lists it yet), copy read 18 16:05 UTC, allowance spent"), and the "prices:" line names API-Sports' calls today per product against `AS_DAY`.
+
+**Evidence:** 18 Dec, every build from 20:28 UTC skipped its API-Sports calls (allowance spent) and named four Card-reachable rugby games (Northampton v Exeter 89%, La Rochelle v Castres 88%) as "no bookmaker lists it yet" off older copies, with nothing to say so. `claude/apisports-copy-age-2026-12-19.md`.
+
+**Files:** `groupings.py` (`_as_copy_age`, `_as_copy_text`, `price_source_line`), `tests/test_apisports_miss.py`, the note, `CLAUDE.md`.
+
+**Not changed:** how API-Sports spends its allowance, any price, the Card's rule (`CARD_RULE` 14), any model number.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-18-empty-days-fillers-fourth: empty Card days, fillers asked a fourth time (tag pending)
 
 **What changed:** a note only. 19 of 46 Card days had no group; the page's log shows nearly all are `few` (0 to 2 picks clear), so no filler has picks to draw on.

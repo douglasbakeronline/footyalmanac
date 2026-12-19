@@ -1621,6 +1621,10 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
         return None
 
     last = {}
+    # 19 Dec 2026: names read fresh this build, and names a spent allowance
+    # (AS_DAY) kept unread, so a "no bookmaker lists it yet" miss can say how
+    # old its copy is (_as_copy_age)
+    fresh, spent = set(), set()
     def stale(name):
         # 4 Dec 2026 (evening): with the allowance spent every games call
         # was skipped and read as "0 games", so all eleven 5 Dec rugby legs
@@ -1635,7 +1639,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
     def call(host, path, name, ttl, carry=False):
         c = cached(name, ttl)
         if c is not None: rep["cached"] += 1; return c
-        if led["used"].get(host, 0) >= AS_DAY: rep["skipped"] += 1; return stale(name)
+        if led["used"].get(host, 0) >= AS_DAY: rep["skipped"] += 1; spent.add(name); return stale(name)
         # The free plan allows 10 calls a minute per product: pace them.
         wait = AS_GAP - (time.time() - last.get(host, 0))
         if wait > 0 and not stub: time.sleep(wait)
@@ -1652,6 +1656,7 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             rep.setdefault("errors", []).append(f"{host.split('.')[1]} {path.split('?')[0]}: {list(errs)[:2] if isinstance(errs, dict) else errs}")
             return items or stale(name)
         path_ = os.path.join(cache_dir, f"apisports2-{name}.json")
+        fresh.add(name)
         if carry and not items:
             # 4 Dec 2026: API-Sports answered an empty odds list for games it
             # had priced that morning (Glasgow v Benetton, Zebre v Munster,
@@ -1709,8 +1714,10 @@ def price_api_sports(L, dates, report, cache_dir=None, now=None, fetch=None, boo
             # 2026: with why (_as_no_price), as the 03:37 UTC build left
             # Toulouse v Racing 92 (89%) unpriced 10h out with nothing to say
             # whether no book listed it or AS_BETS missed the bet's name
+            oname = f"{host.split('.')[1]}-odds-{gid_}"
             misses.append(dict(_as_miss(l, [], t), why="noOdds", near=[" v ".join(_as_game_names(game))],
-                               **_as_no_price(items)))
+                               **_as_no_price(items),
+                               **_as_copy_age(oname, fresh, spent, os.path.join(cache_dir, f"apisports2-{oname}.json"))))
             continue
         avg, best, book, n, mg = r
         r2 = _as_side(items[0], not same(l["pick"], l["home"]))
@@ -1740,11 +1747,28 @@ def _as_no_price(items):
     return {"odds": "noBet", "books": len(books), "bets": bets[:8]}
 
 
+def _as_copy_age(name, fresh, spent, path):
+    """19 Dec 2026: an odds copy this build did not read itself (served from
+    the cache, or kept because the allowance was spent) carries its read time
+    (`readAt`) and `spent`: on 18 Dec every build from 20:28 UTC skipped its
+    API-Sports calls and printed "no bookmaker lists it yet" for Card-reachable
+    Top 14 and Premiership games off a copy read hours before, with nothing to
+    say the answer was old. A copy read this build adds nothing."""
+    if name in fresh or not os.path.exists(path): return {}
+    return {"readAt": read_at(path), "spent": name in spent}
+
+
+def _as_copy_text(m):
+    if not m.get("readAt"): return ""
+    t = parse(m["readAt"])
+    return (f", copy read {t.strftime('%d %H:%M')} UTC" if t else "") + (", allowance spent" if m.get("spent") else "")
+
+
 def _as_noodds_text(m):
-    if m.get("odds") == "noBooks": return " (no bookmaker lists it yet)"
+    if m.get("odds") == "noBooks": return " (no bookmaker lists it yet)" + _as_copy_text(m)
     if m.get("odds") == "noBet":
         return (f" ({m.get('books', 0)} bookmaker(s), no match-winner bet"
-                + (f"; bets: {', '.join(m['bets'])}" if m.get("bets") else "") + ")")
+                + (f"; bets: {', '.join(m['bets'])}" if m.get("bets") else "") + ")" + _as_copy_text(m))
     return ""
 
 
@@ -2223,6 +2247,11 @@ def price_source_line(name, r):
         bits = [f"{k} {r[k]}" for k in ("matched", "legs", "calls", "skipped", "carried", "events", "objects", "monthObjects", "usedToday", "dayCap", "left") if r.get(k) is not None]
         # 10 Dec 2026: guessed Odds API keys left unbought on their free event list
         if r.get("eventCalls"): bits.append(f"eventCalls {r['eventCalls']}")
+        # 19 Dec 2026: API-Sports' calls today per product against AS_DAY, so a
+        # "skipped" count says which allowance was spent
+        if isinstance(r.get("used"), dict) and r["used"]:
+            bits.append("used " + "/".join(f"{h.split('.')[1] if '.' in h else h} {n}" for h, n in sorted(r["used"].items()))
+                        + f" of {AS_DAY}")
         if r.get("guessNotListed"): bits.append(f"notBought {'/'.join(r['guessNotListed'])}")
         return (f"{name}: " + ", ".join(bits) + (f", error {str(r['error'])[:120]}" if r.get("error") else "")
                 + (f", paused until {r['paused']}" if r.get("paused") else ""))
