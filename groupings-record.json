@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-19T05:03:58Z",
+ "graded": "2026-12-19T07:10:45Z",
  "overall": {
   "groups": 166,
   "settled": 166,
@@ -227,9 +227,9 @@
    "ret": -0.0481
   },
   "notAtBook": {
-   "n": 466,
-   "won": 436,
-   "rate": 0.9356,
+   "n": 467,
+   "won": 437,
+   "rate": 0.9358,
    "quoted": 0.9208
   },
   "unchecked": {
@@ -293,9 +293,9 @@
      "ret": -0.0478
     },
     "notAtBook": {
-     "n": 442,
-     "won": 413,
-     "rate": 0.9344,
+     "n": 443,
+     "won": 414,
+     "rate": 0.9345,
      "quoted": 0.9233
     },
     "unchecked": {
@@ -769,7 +769,7 @@
    "ncaab|vanderbilt commodores|southern indiana screaming eagles|2026-12-18": 1.0,
    "ncaab|indiana hoosiers|missouri tigers|2026-12-18": 0,
    "ncaab|stony brook seawolves|new haven chargers|2026-12-18": 1.04,
-   "football|fc barcelona|real sociedad de fútbol|2026-12-19": 1.12,
+   "football|fc barcelona|real sociedad de fútbol|2026-12-19": 1.17,
    "football|xanthi|aetos orfani|2026-12-19": 0,
    "nba|boston celtics|utah jazz|2026-12-19": 1.15,
    "nba|san antonio spurs|chicago bulls|2026-12-19": 1.15,
@@ -887,12 +887,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 161,
-   "landed": 135,
-   "rate": 0.8385,
-   "model": 0.8364,
-   "fair": 0.8032,
-   "zModel": 0.08
+   "legs": 163,
+   "landed": 137,
+   "rate": 0.8405,
+   "model": 0.8366,
+   "fair": 0.804,
+   "zModel": 0.14
   },
   "caution": {
    "legs": 116,
@@ -912,12 +912,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 147,
-    "landed": 126,
-    "rate": 0.8571,
-    "model": 0.847,
-    "fair": 0.8149,
-    "zModel": 0.36
+    "legs": 149,
+    "landed": 128,
+    "rate": 0.8591,
+    "model": 0.8471,
+    "fair": 0.8156,
+    "zModel": 0.42
    },
    "caution": {
     "legs": 75,

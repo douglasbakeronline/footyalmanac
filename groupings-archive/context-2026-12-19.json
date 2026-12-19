@@ -1,4 +1,65 @@
 {
+ "Akron Zips v Bowling Green Falcons|Akron Zips": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Neither side has an injury to report.",
+  "numbers": "Akron 8-3, last six W W W L W L, the latest 85-73 at Buffalo on Wednesday. Bowling Green 5-5, 1-3 away, last six L W L L W L, the latest an 86-83 home defeat to Miami (OH) on Wednesday.",
+  "reads": 1,
+  "reason": "Akron are eight and three with three straight wins and no injuries; Bowling Green are five and five and one and three away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Bowling Green at Akron matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/388410"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Altyn Asyr v Merw|Altyn Asyr": {
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No team news found. The league table found is final after round 28 on 29 November and Arkadag are champions; the tables do not list today's game.",
+  "numbers": "Final 2026 table of eight: Altyn Asyr 2nd, played 28, 20 wins 2 draws 6 defeats, goals 60-34, 62 points; Merw 8th, 5 wins 5 draws 18 defeats, goals 22-72, 20 points. Altyn Asyr's last six W W L W L W; Merw's D L D L L L.",
+  "reads": 1,
+  "reason": "Altyn Asyr finished second and beat bottom side Merw in all four league meetings this year, scoring thirteen without reply.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "RSSSF: Turkmenistan 2026",
+    "url": "https://rsssf.org/tablest/turkm2026.html"
+   },
+   {
+    "title": "BetExplorer: \u00ddokary Liga results",
+    "url": "https://www.betexplorer.com/football/turkmenistan/yokary-liga/results/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Arkansas State Red Wolves v Georgia Southern Eagles|Arkansas State Red Wolves": {
+  "at": "2026-12-19T06:44:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injury list found for either side.",
+  "numbers": "Arkansas State 10-3, 7-1 at home, won their last game; leading scorer Layne Taylor 17.3 a game. Georgia Southern 5-9, 3-4 away, lost their last two; Kanon Catchings 16.6 a game.",
+  "reads": 1,
+  "reason": "Arkansas State are ten and three and have won seven of eight at home; Georgia Southern are five and nine after two straight defeats.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SportBusy: Georgia Southern at Arkansas State, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489825-georgia-southern-eagles-at-arkansas-state-red-wolves-2026-12-19/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Buxton v Southport|Buxton": {
   "at": "2026-12-18T11:09:30Z",
   "call": "doubt",
@@ -32,37 +93,33 @@
   "verdict": "caution"
  },
  "Cardiff Blues v Dragons|Cardiff Blues": {
-  "at": "2026-12-19T00:26:29Z",
-  "call": "avoid",
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "standing",
-   "form"
+   "standing"
   ],
-  "model": "claude-sonnet-5-5",
-  "news": "Cardiff make six starting changes, with Alun Lawrence replacing the absent James Botham and Dan Thomas, while Iwan Stephens returns after missing since March.",
-  "numbers": "URC: Dragons 8th on 15 points (2W 1D 3L, 158 for, 154 against); Cardiff 10th on 14 points (3W 3L, 134 for, 138 against). Cardiff's recent results: lost 35-40 to Bath, lost 21-31 to Ulster, won 26-0 at Ospreys, lost 21-36 to Sharks; I couldn't confirm a full last six for either side.",
+  "model": "desk",
+  "news": "Both sides are named: Cardiff start Taulupe Faletau, Callum Sheedy and Ben Thomas; Dragons start Tinus De Beer, Dillon Lewis and Aneurin Owen. No absences stated.",
+  "numbers": "Cardiff 11th, played 6, 3 wins 3 defeats, 14 points, points 134-138. Dragons 10th, 2 wins 1 draw 3 defeats, 15 points, points 158-154. Cardiff have won the last five meetings.",
   "reads": 1,
-  "reason": "Cardiff are tenth, a point behind eighth-placed Dragons, have lost their last three home games including Bath and Ulster, and make six changes without Botham and Dan Thomas.",
+  "reason": "Cardiff are eleventh, a place below Dragons, with three wins from six league games; they have won the last five meetings.",
   "rule": 2,
   "sources": [
    {
-    "title": "Dragons Target First Cardiff Win Since 2015",
-    "url": "https://ozarab.media/dragons-target-first-cardiff-win-since-2015/"
+    "title": "RugbyPass: Cardiff v Dragons, 19 December 2026",
+    "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/?g=951233"
    },
    {
-    "title": "Dragons seek to end Cardiff's long unbeaten streak in derby",
-    "url": "https://sportsnewsreport.com/stories/dragons-seek-to-end-cardiffs-long-unbeaten-streak-in-derby-mxsy8vvd-19gy"
+    "title": "RugbyPass: URC table",
+    "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/table/?g=292636"
    },
    {
-    "title": "URC League Table 2026/27",
-    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
-   },
-   {
-    "title": "Welsh Rugby Hub - Fixtures, Tables & Team News - DragonSports",
-    "url": "https://www.dragonsports.co.uk/rugby-hub/"
+    "title": "Rugby365: Cardiff v Dragons team sheets",
+    "url": "https://rugby365.com/live/cardiff-blues-vs-gwent-dragons/teams/"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Dorking Wanderers v Maidenhead|Dorking Wanderers": {
   "at": "2026-12-19T00:26:29Z",
@@ -96,67 +153,255 @@
   ],
   "verdict": "caution"
  },
+ "Drexel Dragons v UAlbany Great Danes|Drexel Dragons": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Drexel 5-5 as of 15 December, last six W L L W L W, the latest 62-50 at NJIT; their game at Pittsburgh on 15 December is not in the record found. UAlbany 4-5 as of 1 December, three straight defeats; later results not found.",
+  "reads": 1,
+  "reason": "No flag found: Drexel were five and five with three wins in six; UAlbany were four and five on a record three weeks old.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Drexel Dragons schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/drexel-dragons"
+   },
+   {
+    "title": "Covers: UAlbany Great Danes schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/university-at-albany-great-danes"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "East Tennessee State Buccaneers v UNC Greensboro Spartans|East Tennessee State Buccaneers": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "East Tennessee State 8-5, last six W L W W W W, the latest 84-66 v Northern Kentucky on 15 December. UNC Greensboro 4-8, last six all lost, the latest 76-61 at Seton Hall on 15 December.",
+  "reads": 1,
+  "reason": "East Tennessee State are eight and five with five wins in six; UNC Greensboro are four and eight after six straight defeats.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: East Tennessee State Buccaneers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/east-tennessee-state-buccaneers"
+   },
+   {
+    "title": "Covers: UNC Greensboro Spartans schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/unc-greensboro-spartans"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "FC Barcelona v Real Sociedad de F\u00fatbol|FC Barcelona": {
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Lamine Yamal, Frenkie de Jong, Andreas Christensen and Roony Bardghji remain out; Pedri and Xavi Espart are pushing to return. Barcelona won 3-0 at Zaragoza in the cup on Tuesday and do not play again until 2 January.",
+  "numbers": "Barcelona 1st, played 17, 16 wins 1 defeat, goals 68-18, 48 points, eight clear of Real Madrid; last six all won, including 2-1 v Manchester City and 6-0 at M\u00e1laga. Real Sociedad 6th, 8 wins 1 draw 8 defeats, goals 28-34, 25 points, four defeats then a win in their last five.",
+  "reads": 1,
+  "reason": "Barcelona are top with sixteen wins from seventeen and ten straight wins in all competitions; Real Sociedad are sixth with eight defeats.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sports Mole: Barcelona in line for double injury boost v Real Sociedad",
+    "url": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html"
+   },
+   {
+    "title": "VAVEL: La Liga standings",
+    "url": "https://www.vavel.com/en-us/data/laliga/standings/"
+   },
+   {
+    "title": "VAVEL: Barcelona results",
+    "url": "https://www.vavel.com/en-us/data/fc-barcelona/results/"
+   },
+   {
+    "title": "ESPN: Barcelona results",
+    "url": "https://global.espn.com/football/team/results/_/id/83/barcelona"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Galatasaray v Aytemiz Alanyaspor|Galatasaray": {
-  "at": "2026-12-19T04:49:05Z",
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "absence"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Victor Osimhen and Rafael Le\u00e3o are both out injured for Galatasaray, while Davinson S\u00e1nchez returns from suspension.",
-  "numbers": "Galatasaray are 1st with 38 points from 15 games (12 wins, 2 draws, 1 defeat), 37 scored and 19 conceded, with a W W D W W run. Alanyaspor are 15th with 13 points from 15, 13 scored and 25 conceded, and have won none of their last nine league games.",
+  "model": "desk",
+  "news": "Victor Osimhen and Rafael Le\u00e3o are listed out for Galatasaray and \u00d6zdemir for Alanyaspor, from reports and not a confirmed line-up; Okan Buruk remains in charge.",
+  "numbers": "Galatasaray 1st with 38 points from 15 games; won 4-0 at Ey\u00fcpspor on 12 December. Galatasaray have won 18 of 26 meetings with Alanyaspor, who have won 5.",
   "reads": 1,
-  "reason": "Galatasaray are top and unbeaten, but Osimhen and Le\u00e3o are injured and miss this one, so it's doubt.",
+  "reason": "Galatasaray are top but striker Victor Osimhen is reported out with a knee injury, as is Rafael Le\u00e3o with a muscle problem.",
   "rule": 2,
   "sources": [
    {
-    "title": "Galatasaray v Corendon Alanyaspor - Anadolu Ajans\u0131",
-    "url": "https://aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345"
+    "title": "Starting11: Galatasaray v Alanyaspor squads and predicted line-ups",
+    "url": "https://starting11.com/es/fixtures/galatasaray-vs-alanyaspor"
    },
    {
-    "title": "Preview: Galatasaray vs Alanyaspor - prediction, team news, lineups - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html"
+    "title": "Milli Gazete: Galatasaray v Alanyaspor, when and what time",
+    "url": "https://www.milligazete.com.tr/galatasaray-alanyaspor-maci-ne-zaman-saat-kacta"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Georgia Tech Yellow Jackets v Butler Bulldogs|Butler Bulldogs": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Butler guard J. Jackson is questionable with a head injury; no injuries listed for Georgia Tech.",
+  "numbers": "Butler 6-5 as of 16 December, last six L L W W L W, the latest a 97-67 defeat at Providence. Georgia Tech 7-4 as of 12 December, last six W L L W L L. Each side has a later game not in the records found.",
+  "reads": 1,
+  "reason": "No flag found: Butler were six and five with three wins in six, Georgia Tech seven and four, and the game is at a neutral site.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Butler Bulldogs schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/butler-bulldogs"
    },
    {
-    "title": "Galatasaray - league table, form guide and next opponent - FotMob",
-    "url": "https://www.fotmob.com/teams/8637/table/galatasaray"
+    "title": "Covers: Butler Bulldogs injuries",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/butler-bulldogs/injuries"
    },
    {
-    "title": "Galatasaray Standings - 365Scores",
-    "url": "https://www.365scores.com/football/team/galatasaray-945/standings"
+    "title": "Covers: Georgia Tech Yellow Jackets schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/georgia-tech-yellow-jackets"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Hampton Pirates v Maryland Eastern Shore Hawks|Hampton Pirates": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Hampton 3-9, last six W W L L L L, the wins over Norfolk State and a 122-59 game on Wednesday. Maryland Eastern Shore 2-13, last six all lost, the latest 77-41 at Saint Joseph's on Wednesday.",
+  "reads": 1,
+  "reason": "Hampton are three and nine with two wins in their last six; Maryland Eastern Shore are two and thirteen and have lost six straight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Hampton Pirates schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/hampton-pirates"
+   },
+   {
+    "title": "Covers: Maryland-Eastern Shore Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/maryland-eastern-shore-hawks"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Houston Christian Huskies v LSU New Orleans Privateers|Houston Christian Huskies": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "No injuries listed for either side; New Orleans last played on 13 December.",
+  "numbers": "Houston Christian 7-3 before Thursday's game with Nicholls, last six L L W W W L, the defeats at Southeastern Louisiana and McNeese. New Orleans 3-8 as of 14 December, last six all lost, two of them by a point in overtime to Grambling State.",
+  "reads": 1,
+  "reason": "Houston Christian hosted Nicholls on Thursday night and play again on one day's rest; New Orleans have lost six straight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Houston Christian Huskies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/houston-christian-huskies"
+   },
+   {
+    "title": "Covers: New Orleans Privateers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/new-orleans-privateers"
+   },
+   {
+    "title": "Covers: Nicholls State at Houston Christian, 17 December 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Indiana State Sycamores v Murray State Racers|Murray State Racers": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "desk",
+  "news": "Neither side has an injury to report.",
+  "numbers": "Murray State 12-1, last six all won, the latest 95-69 v Illinois State on 17 December. Indiana State 5-7, 3-3 at home, last six L L L W W W, last played on 15 December.",
+  "reads": 1,
+  "reason": "Murray State are twelve and one but played at home on Thursday and travel on one day's rest; Indiana State have lost three straight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Murray State at Indiana State matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/393986"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "La Rochelle v Castres Olympique|La Rochelle": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "La Rochelle are listed to start Gr\u00e9gory Alldritt, Nolann Le Garrec and Pierre Bourgarit; no absences stated for either side.",
+  "numbers": "Round 12: Castres 7th, La Rochelle 14th. Last five meetings: Castres three wins, La Rochelle one, one draw.",
+  "reads": 1,
+  "reason": "La Rochelle sit bottom of the Top 14 in fourteenth while Castres are seventh and have won three of the last five meetings.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "RugbyPass: La Rochelle v Castres, 19 December 2026",
+    "url": "https://www.rugbypass.com/fr/live/castres-vs-la-rochelle/"
+   },
+   {
+    "title": "Rugby365: La Rochelle v Castres team sheets",
+    "url": "https://rugby365.com/live/castres-vs-la-rochelle/teams/"
    }
   ],
   "verdict": "caution"
  },
  "Leicester Tigers v Sale Sharks|Leicester Tigers": {
-  "at": "2026-12-19T00:26:29Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-sonnet-5-5",
-  "news": "Leicester name an unchanged league XV captained by Ollie Chessum, while Sale bring back Luke Cowan-Dickie, Ben Curry and Tom Roebuck.",
-  "numbers": "Leicester are 1st with 26 points from 6 games (5 wins, 182 for, 141 against). Sale are 8th with 13 points (2 wins, 1 draw, 3 losses, 135 for, 159 against). Leicester have won 4 of their last 5 and Sale 2 of their last 5.",
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "No team sheets, injuries or coaching news found for either side.",
+  "numbers": "Round 7: Sale Sharks 1st, Leicester Tigers 8th. Leicester have won four of the last five meetings, the latest included.",
   "reads": 1,
-  "reason": "League leaders Leicester are unchanged and chasing a sixth straight league win at home, while eighth-placed Sale have won two of five and visit after a Leinster trip.",
+  "reason": "Leicester sit eighth in the table while Sale arrive top, seven places above them; no team sheets were found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Leicester Tigers team news: 3 England stars boost Sale",
-    "url": "https://dave.sport/news/leicester-tigers-team-news-sale-england-trio/"
-   },
-   {
-    "title": "Gallagher Prem Table - Sky Sports",
-    "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
-   },
-   {
-    "title": "Leicester Tigers fixtures: complete 7-game winter guide",
-    "url": "https://dave.sport/news/leicester-tigers-fixtures-december-january/"
-   },
-   {
-    "title": "Leicester Tigers vs Sale Sharks \u00b7 Premiership",
-    "url": "https://octafield.com/match/leicester-tigers-vs-sale-sharks-premiership-2026-12-19"
+    "title": "RugbyPass: Leicester v Sale, 19 December 2026",
+    "url": "https://www.rugbypass.com/live/leicester-vs-sale/?g=952979"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Leinster v Glasgow Warriors|Leinster": {
   "at": "2026-12-19T04:49:05Z",
@@ -189,28 +434,66 @@
   "verdict": "clear"
  },
  "Lijabatho v Limkokwing University|Lijabatho": {
-  "at": "2026-12-18T20:48:11Z",
+  "at": "2026-12-19T06:44:51Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No team news found for either side.",
-  "numbers": "Lijabatho 1st, 30 points from 12, nine wins and three draws, 28 scored and 6 conceded, three wins and two draws in their last five. Limkokwing University 11th of 16, 10 points from 12, 12 scored and 19 conceded, one win in their last four.",
-  "reads": 1,
+  "news": "No line-ups or team news found for either side.",
+  "numbers": "Latest table found, after nine rounds: Lijabatho 1st with 7 wins and 2 draws, goals 22-3, 23 points; Limkokwing University 11th with 2 wins, 3 draws, 4 defeats, goals 10-14, 9 points. Lijabatho won five of their six most recent listed games, Limkokwing one.",
+  "reads": 2,
   "reason": "Lijabatho lead the league unbeaten after twelve games with nine wins; Limkokwing University are eleventh of sixteen with two wins all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Lijabatho v Limkokwing University, Lesotho Premier League",
-    "url": "https://afreeque.com/en/football/match/lijabatho-limkokwing-university-2026-12-19"
+    "title": "RSSSF: Lesotho 2026/27",
+    "url": "https://rsssf.org/tablesl/leso2027.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Longwood Lancers v Morgan State Bears|Longwood Lancers": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Longwood 7-6, last six L L W W W L, the latest a 90-85 defeat at Elon on Wednesday. Morgan State 4-7 as of 15 December, last six all lost.",
+  "reads": 1,
+  "reason": "Longwood are seven and six with three wins in their last six; Morgan State had lost six straight on the latest record found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Longwood Lancers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/longwood-lancers"
    },
    {
-    "title": "Lesotho Premier League 2026-27: Matchday 13 fixtures and standings",
-    "url": "https://afreeque.com/en/football/competition/lesotho-premier-league/matchday-13"
+    "title": "Covers: Morgan State Bears schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/morgan-state-bears"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Louisville Cardinals v Eastern Michigan Eagles|Louisville Cardinals": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Louisville 7-3 as of 12 December, last six L L W W W W, the defeats to Texas and Michigan. Eastern Michigan 6-4 as of 12 December, last six L L W L W W. Results from the past week not found.",
+  "reads": 1,
+  "reason": "Louisville were seven and three with four wins in six on the latest record found; Eastern Michigan had lost two straight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Louisville Cardinals schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/louisville-cardinals"
    },
    {
-    "title": "Limkokwing University v Lioli",
-    "url": "https://afreeque.com/en/football/match/limkokwing-university-lioli-2026-12-13"
+    "title": "Covers: Eastern Michigan Eagles schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-michigan-eagles"
    }
   ],
   "verdict": "clear"
@@ -249,151 +532,274 @@
   "verdict": "against"
  },
  "Miami (OH) RedHawks v Ball State Cardinals|Miami (OH) RedHawks": {
-  "at": "2026-12-19T04:49:05Z",
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: I found no reported injuries, suspensions or rotation changes for either side.",
-  "numbers": "Miami (OH) are 8-2 overall, 4-0 at home, averaging 81.9 points and 17.0 assists per game; I found no current goals-against figure or last-six sequence for them. Ball State's 2026-27 record, last six results and goals figures were not found; last season they went 12-19 and 7-11 in the MAC.",
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Miami (OH) 7-2 as of 15 December, last six W W W W L L, the defeats 75-72 at Buffalo and 92-69 to High Point. Ball State 4-6 as of 16 December, last six L W L W W L. Each side's game on 16 December is not in the records found.",
   "reads": 1,
-  "reason": "Miami (OH) are 8-2 with a 4-0 home record and unbeaten at Millett Hall, against a Ball State side coached by a first-season head coach.",
+  "reason": "Miami had seven wins from nine on the latest record found, with four wins in six; Ball State were four and six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Miami Welcomes Ball State to Millett Hall Saturday Afternoon",
-    "url": "https://miamiredhawks.com/news/2026/12/18/mens-basketball-miami-welcomes-ball-state-to-millett-hall-saturday-afternoon"
+    "title": "Covers: Miami (OH) RedHawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/miami-oh-redhawks"
    },
    {
-    "title": "Ball State vs Miami (OH) Basketball Prediction",
-    "url": "https://bangthebook.com/ball-state-cardinals-vs-miami-oh-redhawks-prediction-2026-12-19/"
+    "title": "Covers: Ball State Cardinals schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/ball-state-cardinals"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Northampton Saints v Exeter Chiefs|Northampton Saints": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "No team sheets, injuries or coaching news found for either side.",
+  "numbers": "Round 7: Exeter Chiefs 6th, Northampton Saints 9th. The last five meetings are two wins each and a draw; Northampton won the last league meeting 26-17.",
+  "reads": 1,
+  "reason": "Northampton sit ninth in the table, three places below Exeter in sixth; no team sheets were found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "RugbyPass: Northampton v Exeter, 19 December 2026",
+    "url": "https://www.rugbypass.com/live/exeter-chiefs-vs-northampton/?g=952980"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Northern Illinois Huskies v Eastern Illinois Panthers|Northern Illinois Huskies": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Northern Illinois 8-3 as of 12 December, last six W W W W W L, including 72-68 at Eastern Illinois on 28 November. Eastern Illinois 2-10 as of 11 December, last six L L L L W L. Results from the past week not found.",
+  "reads": 1,
+  "reason": "Northern Illinois had five straight wins on the latest record found, one of them at Eastern Illinois, who had two wins from twelve.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Northern Illinois Huskies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/northern-illinois-huskies"
+   },
+   {
+    "title": "Covers: Eastern Illinois Panthers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-illinois-panthers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Northwestern State Demons v McNeese Cowboys|McNeese Cowboys": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "McNeese 9-2, last six all won, the latest 86-84 over Santa Clara on 14 December. Northwestern State 5-6, last six W L W W W L, the latest 72-65 at UT Martin on 14 December.",
+  "reads": 1,
+  "reason": "McNeese are nine and two with six straight wins and five days' rest; Northwestern State are five and six.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: McNeese Cowboys schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/mcneese-cowboys"
+   },
+   {
+    "title": "Covers: Northwestern State Demons schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/northwestern-state-demons"
    }
   ],
   "verdict": "clear"
  },
  "Ohio State Buckeyes v Kansas Jayhawks|Kansas Jayhawks": {
-  "at": "2026-12-19T04:49:05Z",
-  "call": "doubt",
-  "flags": [
-   "other"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Stokes is playing but not fully recovered from a knee injury; Kansas also has Melvin Council Jr. out with a foot fracture and Dennis Parker Jr. out for the season with an ACL tear.",
-  "numbers": "Kansas is 9-2 and second in the Big 12, ranked No. 12, averaging about 91 points for and 60 against per ESPN's season stats. Ohio State is 7-5 and ninth in the Big Ten, averaging about 85 for and 79 against. I could not confirm either side's last six results.",
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Kansas guards D. Parker Jr. and M. Council Jr. and forward G. Mordini are out, two of them for the season; Ohio State guard J. Pippen is questionable with illness.",
+  "numbers": "Kansas 9-2, last six L W W W W L, the defeats at UConn and Houston; Tre White 16.7 a game. Ohio State 7-5, 6-2 at home, last six W L L W W L; John Mobley Jr. 19.8 a game.",
   "reads": 1,
-  "reason": "Tyran Stokes, Kansas's star freshman, is still managing a knee injury and Bill Self questioned its effect at UConn, so the pick is not a banker.",
+  "reason": "Kansas are nine and two with four wins in six and a week's rest; Ohio State are seven and five.",
   "rule": 2,
   "sources": [
    {
-    "title": "Kansas vs. Ohio State (Dec 19, 2026) Live Score - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909793/kansas-ohio-state"
-   },
-   {
-    "title": "No. 12 Kansas to Face Ohio State in CBS Sports Classic in NYC Saturday - University of Kansas",
-    "url": "https://kuathletics.com/news/2026/12/17/mens-basketball-no-12-kansas-to-face-ohio-state-in-cbs-sports-classic-in-nyc-saturday"
-   },
-   {
-    "title": "Kansas' Bill Self Raises Fresh Concern About Tyran Stokes After UConn Loss - HEAVY",
-    "url": "https://heavy.com/sports/mens-college-basketball/kansas-jayhawks/kansas-tyran-stokes-knee-injury-concern/"
-   },
-   {
-    "title": "Kansas Jayhawks vs Ohio State Buckeyes Game Overview, Stats, Injuries - Covers",
+    "title": "Covers: Kansas at Ohio State matchup",
     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390179"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  },
- "Pennsylvania Quakers v Monmouth Hawks|Pennsylvania Quakers": {
-  "at": "2026-12-19T04:49:05Z",
+ "Penn State Nittany Lions v Lafayette Leopards|Penn State Nittany Lions": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was reported for either side beyond Monmouth's nine-game losing streak and Penn's four-game winning run.",
-  "numbers": "Penn is 8-4 with 81.3 points scored and 75.9 conceded per game, and has won four straight and seven of its last eight. Monmouth is 1-11, averaging 65.2 scored and 77.3 conceded per game, and has lost nine straight. Neither league position was found.",
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Penn State 8-4, last six W L L W W L, the defeats 115-63 at Illinois and 98-69 to Nebraska. Lafayette 5-6 as of 7 December, last six L W L W L W; later results not found.",
   "reads": 1,
-  "reason": "Penn is 8-4 at home against a Monmouth side on nine straight losses and six straight road defeats, with no absences or schedule conflicts reported.",
+  "reason": "Penn State are eight and four and beat UT Martin by 18 on Wednesday; Lafayette were five and six on the latest record found.",
   "rule": 2,
   "sources": [
    {
-    "title": "Quakers Back in Action Against Monmouth on Community Day",
-    "url": "https://bvmsports.com/2026/12/16/quakers-back-in-action-against-monmouth-on-community-day/"
+    "title": "Covers: Penn State Nittany Lions schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-state-nittany-lions"
    },
    {
-    "title": "Monmouth visits Pennsylvania after Zanoni's 27-point performance",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/monmouth-visits-pennsylvania-zanonis-27-092251173.html"
+    "title": "Covers: Lafayette Leopards schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/lafayette-leopards"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Pennsylvania Quakers v Monmouth Hawks|Pennsylvania Quakers": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Penn 7-4 as of 7 December, last six W W W L W W; later results not found. Monmouth 1-10 as of 15 December, last six all lost, the latest 76-57 at Robert Morris.",
+  "reads": 1,
+  "reason": "Penn had seven wins from eleven and five in six on the latest record found; Monmouth had one win from eleven.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Penn Quakers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-quakers"
    },
    {
-    "title": "Monmouth vs. Pennsylvania Time, TV & Stream",
-    "url": "https://foxphlgambler.iheart.com/content/2026-12-19-monmouth-vs-pennsylvania-time-tv-stream-dec-19/"
-   },
-   {
-    "title": "Quakers Back in Action at Lafayette",
-    "url": "https://pennathletics.com/news/2026/12/6/mens-basketball-quakers-back-in-action-at-lafayette.aspx"
+    "title": "Covers: Monmouth Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/monmouth-hawks"
    }
   ],
   "verdict": "clear"
  },
  "Pogradeci v Korabi Peshkopi|Pogradeci": {
-  "at": "2026-12-19T04:49:05Z",
+  "at": "2026-12-19T06:44:51Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries or suspensions found; Dritan Mehmeti took over Pogradeci on 11 November and has had six games, and Korabi's game on 12 December was postponed.",
-  "numbers": "Pogradeci 2nd, 29 points from 15, 25 scored and 12 conceded, won their last three at home but lost 1-0 at Flamurtari on 11 December. Korabi Peshkopi 9th of 12, 15 points from 14, 7 scored and 17 conceded.",
+  "news": "No line-ups, injuries or suspensions published; the match is listed as going ahead today.",
+  "numbers": "Pogradeci 2nd, played 15, 8 wins 5 draws 2 defeats, 29 points; last six W W W W W L, the defeat 1-0 at Flamurtari on 11 December. Korabi 9th, played 14, 4 wins 3 draws 7 defeats, 15 points; last six D L W L L L.",
   "reads": 2,
   "reason": "Pogradeci are second and have won five of their last six under Dritan Mehmeti; Korabi are ninth of twelve and lost four of their last five.",
   "rule": 2,
   "sources": [
    {
-    "title": "KS Pogradeci standings, matches and scores",
-    "url": "https://www.futbol24.com/team/albania/ks-pogradeci"
+    "title": "SportyTrader: KS Pogradeci v Korabi Peshkopi, 19 December 2026",
+    "url": "https://www.sportytrader.com/en/results-live/ks-pogradeci-korabi-peshkopi-8748917/"
    },
    {
-    "title": "Korabi Peshkopi standings, matches and scores",
-    "url": "https://www.futbol24.com/team/albania/korabi-peshkopi"
+    "title": "Sporticos: KS Pogradeci v Korabi Peshkopi",
+    "url": "https://sporticos.com/en-gb/match/ks-pogradeci-vs-korabi-peshkopi"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Saint Joseph's Hawks v Coppin State Eagles|Saint Joseph's Hawks": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "Saint Joseph's 8-2 before a 77-41 win over Maryland Eastern Shore on 16 December; five wins in their last six. Coppin State 3-10, last six L W L L W L, the latest an 89-47 defeat at West Virginia.",
+  "reads": 1,
+  "reason": "Saint Joseph's have nine wins from eleven and beat Maryland Eastern Shore by 36 on Wednesday; Coppin State are three and ten.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Saint Joseph's Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/saint-joseph-s-hawks"
    },
    {
-    "title": "Pogradeci vs Korabi Peshkopi H2H stats",
-    "url": "https://www.soccerpunter.com/h2h/Pogradeci-vs-Korabi-Peshkopi/5376/5236/"
-   },
-   {
-    "title": "ZYRTARE/ Nis cikli post-\u00c7ela te Pogradeci, prezantohet Dritan Mehmeti",
-    "url": "https://newsport.al/zyrtare-nis-cikli-post-cela-te-pogradeci-prezantohet-dritan-mehmeti-i540175"
+    "title": "Covers: Coppin State Eagles schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/coppin-state-eagles"
    }
   ],
   "verdict": "clear"
  },
  "South Dakota Coyotes v Chicago State Cougars|South Dakota Coyotes": {
-  "at": "2026-12-19T04:49:05Z",
-  "call": "doubt",
-  "flags": [
-   "standing"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant found; the game time was moved to 11 a.m. so fans can attend a football playoff game.",
-  "numbers": "South Dakota men are 7-8 overall and sixth in the Summit League (.467); I found no goals, last-six or home-record data for them. Chicago State are 2-4 this season, and last season finished 7-25 (5-13 NEC) while allowing 76.1 points per game.",
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "South Dakota 7-7 as of 11 December, last six W L W L W W, the latest 65-58 at Montana. Chicago State 3-8 as of 5 December, last six L L W L L L, the latest an 89-53 defeat at Murray State. Later results not found.",
   "reads": 1,
-  "reason": "South Dakota sit sixth in the Summit at 7-8, so the table does not back them; Chicago State are 2-4 and weak, but the price is short.",
+  "reason": "South Dakota had four wins in six on the latest record found; Chicago State had three wins from eleven, all their games away.",
   "rule": 2,
   "sources": [
    {
-    "title": "South Dakota Coyotes Mens Basketball Schedule 2026-2027",
-    "url": "https://seatgeek.com/south-dakota-coyotes-mens-basketball-tickets/schedule"
+    "title": "Covers: South Dakota Coyotes schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/south-dakota-coyotes"
    },
    {
-    "title": "Men's basketball vs Chicago State game time moved to 11 a.m. - University of South Dakota Athletics",
-    "url": "https://goyotes.com/news/2026/12/16/mens-basketball-mens-basketball-vs-chicago-state-game-time-moved-to-11-am.aspx"
-   },
-   {
-    "title": "Landon Bussie",
-    "url": "https://en.wikipedia.org/wiki/Landon_Bussie"
-   },
-   {
-    "title": "Chicago State Cougars men's basketball",
-    "url": "https://en.wikipedia.org/wiki/Chicago_State_Cougars_men%27s_basketball"
+    "title": "Covers: Chicago State Cougars schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/chicago-state-cougars"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
+ },
+ "South Florida Bulls v Kennesaw State Owls|South Florida Bulls": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "South Florida 8-3 as of 16 December, last six W W W W W L, the latest 81-77 at Dayton; their game with Alabama on Wednesday is not in the record found. Kennesaw State 7-3 as of 9 December, last six W W L L W L.",
+  "reads": 1,
+  "reason": "South Florida had eight wins from eleven and five straight wins on the latest record found, including one at Dayton.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: South Florida Bulls schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/south-florida-bulls"
+   },
+   {
+    "title": "Covers: Kennesaw State Owls schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/kennesaw-state-owls"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "St. Bonaventure Bonnies v Mercyhurst Lakers|St. Bonaventure Bonnies": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "St. Bonaventure 8-2 as of 11 December, last six L W W W W W, the defeat 92-90 at Siena; their game at Temple on 12 December is not in the record found. Mercyhurst 7-8, last six L W L W W L, the latest an overtime defeat to Northwestern on Wednesday.",
+  "reads": 1,
+  "reason": "St. Bonaventure were eight and two with five wins in six on the latest record found; Mercyhurst are seven and eight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: St. Bonaventure Bonnies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/st.-bonaventure-bonnies"
+   },
+   {
+    "title": "Covers: Mercyhurst Lakers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/mercyhurst-lakers"
+   }
+  ],
+  "verdict": "clear"
  },
  "Stormers v Lions|Stormers": {
   "at": "2026-12-19T00:26:29Z",
@@ -425,32 +831,186 @@
   ],
   "verdict": "clear"
  },
- "The Citadel Bulldogs v Tennessee Tech Golden Eagles|Tennessee Tech Golden Eagles": {
-  "at": "2026-12-19T04:49:05Z",
+ "TCU Horned Frogs v Holy Cross Crusaders|TCU Horned Frogs": {
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "The Citadel's senior guard Keynan Davis has missed eight straight games with a knee injury and is not expected back until January; no Tennessee Tech injuries were found.",
-  "numbers": "Tennessee Tech is 10-3 overall and 1-0 in the SoCon, averaging 99.5 points, the conference's best scoring offense; its last reported games were five straight wins from Nov 24 to Dec 7. The Citadel is 6-6 overall and 0-1 in the SoCon, with a 96-57 home win over Toccoa Falls in its most recent reported game; points conceded and a full last-six run were not confirmed.",
+  "model": "desk",
+  "news": "TCU forward Luke Bamgboye has been out since 10 November and is not a starter; Holy Cross report no injuries.",
+  "numbers": "TCU 9-2, 6-1 at home, last six W W W W L W, the latest 69-53 v Clemson on 12 December. Holy Cross 3-10, 1-5 away, last six L W W L L L; Joe Nugent 17.0 a game.",
   "reads": 1,
-  "reason": "Tennessee Tech is 10-3 and unbeaten in SoCon, with no reported absences, against a Citadel side at 6-6 and 0-1 in conference.",
+  "reason": "TCU are nine and two with four straight wins and a week's rest; Holy Cross are three and ten and played at Texas A&M on Thursday.",
   "rule": 2,
   "sources": [
    {
-    "title": "Preview | Bulldogs Host Tennessee Tech in SoCon Home Opener",
-    "url": "https://citadelsports.com/news/2026/12/18/basketball-preview-bulldogs-host-tennessee-tech-in-socon-home-opener"
+    "title": "Covers: Holy Cross at TCU matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391029"
    },
    {
-    "title": "The Citadel basketball team honors former coach, AD in win over Toccoa Falls",
-    "url": "https://www.postandcourier.com/sports/citadel/the-citadel-basketball-toccoa-falls-les-robinson-tribute/article_6fb98510-448f-4ca1-84f4-7f5659bcba8b.html"
+    "title": "SportBusy: Holy Cross at TCU, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489811-holy-cross-crusaders-at-texas-christian-horned-frogs-2026-12-19/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas State Bobcats v Texas Southern Tigers|Texas State Bobcats": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side; Texas State hosted San Francisco on Wednesday, result not found.",
+  "numbers": "Texas State 13-1 as of 16 December, last six W W L W W W, the defeat 73-51 at Houston. Texas Southern 1-7 as of 2 December with six straight defeats; later results not found.",
+  "reads": 1,
+  "reason": "Texas State had thirteen wins from fourteen on the latest record found; Texas Southern had one win from eight.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Texas State Bobcats schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/texas-state-bobcats"
    },
    {
-    "title": "Men's Basketball - Tennessee Tech University",
-    "url": "https://ttusports.com/sports/mens-basketball"
+    "title": "Covers: Texas Southern Tigers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/texas-southern-tigers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "The Citadel Bulldogs v Tennessee Tech Golden Eagles|Tennessee Tech Golden Eagles": {
+  "at": "2026-12-19T06:44:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Neither side has an injury to report; Tennessee Tech have had seven days' rest.",
+  "numbers": "Tennessee Tech 10-3, 3-3 away, last six L W W W W W, the defeat 132-101 at Arizona on 12 December; Caleb Sanders 19.4 a game. The Citadel 6-6, 5-0 at home, last six W L L L L W.",
+  "reads": 1,
+  "reason": "Tennessee Tech are ten and three with five wins in their last six and no injuries; The Citadel are six and six.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Tennessee Tech at The Citadel matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385553"
    },
    {
-    "title": "The Citadel Bulldogs Injuries 2026-2027",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/the-citadel-bulldogs/injuries"
+    "title": "SportBusy: Tennessee Tech at The Citadel, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489831-tennessee-tech-golden-eagles-at-the-citadel-bulldogs-2026-12-19/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UCLA Bruins v Quinnipiac Bobcats|UCLA Bruins": {
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side; UCLA last played on 14 December.",
+  "numbers": "UCLA 10-1, 6-0 at home, won four in a row including 89-81 v Gonzaga and 91-78 at Washington; Trent Perry 15.6 a game. Quinnipiac 4-7, 1-4 away, three defeats in their last five; Keith McKnight 14.4 a game.",
+  "reads": 1,
+  "reason": "UCLA are ten and one, unbeaten in six at home with four straight wins; Quinnipiac are four and seven and one and four away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SportBusy: Quinnipiac at UCLA, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522597-quinnipiac-bobcats-at-ucla-bruins-2026-12-19/"
+   },
+   {
+    "title": "Oddspedia: Quinnipiac v UCLA",
+    "url": "https://oddspedia.com/basketball/quinnipiac-ucla-bruins-2155603.md"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UNC Wilmington Seahawks v Radford Highlanders|UNC Wilmington Seahawks": {
+  "at": "2026-12-19T06:44:51Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "UNC Wilmington report no injuries and have had six days' rest; Radford's F. Erichsen is questionable.",
+  "numbers": "UNC Wilmington 11-1, 7-0 at home, last six all won, most recently 78-68 at Georgia Southern on 12 December. Radford 6-7, 1-6 away, last six W L L W W W, including an 86-48 defeat at Virginia Tech.",
+  "reads": 1,
+  "reason": "UNC Wilmington are eleven and one, unbeaten in seven at home with six straight wins; Radford have lost six of seven away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Radford at UNC Wilmington matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/383765"
+   },
+   {
+    "title": "Oddspedia: Radford v UNC Wilmington",
+    "url": "https://oddspedia.com/us/basketball/radford-unc-wilmington-seahawks-1541180.md"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UNLV Rebels v SMU Mustangs|SMU Mustangs": {
+  "at": "2026-12-19T06:57:10Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for either side.",
+  "numbers": "SMU 10-2, last six W W W W L L, the latest 85-84 over Minnesota in overtime on 12 December. UNLV 6-3 as of 5 December, last six W W W L L L; later results not found. The game is listed at a neutral site.",
+  "reads": 1,
+  "reason": "SMU are ten and two with four straight wins and a week's rest; UNLV were six and three on a record two weeks old.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: SMU Mustangs schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/smu-mustangs"
+   },
+   {
+    "title": "Covers: UNLV Runnin' Rebels schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/unlv-runnin-rebels"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "USC Trojans v Jacksonville Dolphins|USC Trojans": {
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "USC centre Eric Reibe has been out with a foot injury since October and guard Jalen Cox is questionable; Jacksonville report no injuries.",
+  "numbers": "USC 11-1, 5-0 at home, last six W W W W L W, the latest 69-63 at Texas Tech; Alijah Arenas 20.8 a game. Jacksonville 4-9, 0-6 away, last six L W L L L W, the latest an 84-71 defeat at Florida State on Wednesday.",
+  "reads": 1,
+  "reason": "USC are eleven and one with four straight wins, three of them away; Jacksonville are four and nine and winless in six away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Jacksonville at USC matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391309"
+   },
+   {
+    "title": "SportBusy: Jacksonville at USC, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489798-jacksonville-dolphins-at-usc-trojans-2026-12-19/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UT Martin Skyhawks v Champion Christian Tigers|UT Martin Skyhawks": {
+  "at": "2026-12-19T06:55:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries listed for UT Martin, who have had two full days off since Penn State.",
+  "numbers": "UT Martin 8-5 before an 85-67 defeat at Penn State on Wednesday; last six L L W L W W, including a 72-65 home defeat to Northwestern State. No results found for Champion Christian.",
+  "reads": 1,
+  "reason": "UT Martin have eight wins this season and three in their last six; no record was found for Champion Christian.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Covers: Tennessee-Martin Skyhawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/tennessee-martin-skyhawks"
+   },
+   {
+    "title": "Covers: Penn State Nittany Lions schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-state-nittany-lions"
    }
   ],
   "verdict": "clear"
@@ -488,29 +1048,26 @@
   "verdict": "caution"
  },
  "Xanthi v Aetos Orfani|Xanthi": {
-  "at": "2026-12-19T05:03:15Z",
-  "call": null,
+  "at": "2026-12-19T06:53:03Z",
+  "by": "desk",
+  "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was confirmed: no injury, suspension or line-up news was found, only a squad list and a 3-0 away win over PAOP Nea Amisou.",
-  "numbers": "Xanthi had 20 points after 9 matches and sit 2nd behind Doxa Drama in the group table, per the squad-list page, but goals for and against and the last six results were not found. Aetos Orfano's season record and last six results were not found in current sources.",
-  "reads": 2,
-  "reason": "I could not confirm Xanthi's last six results, season goals, or a confirmed line-up, so the pick cannot be checked properly.",
+  "model": "desk",
+  "news": "No team news found for either side; Xanthi's one defeat was 2-0 at home to leaders Doxa Dramas on 21 November.",
+  "numbers": "Xanthi 2nd of 10, played 9, 6 wins 2 draws 1 defeat, goals 18-6, 20 points; last six W D L W W W. Aetos Orfani 6th, 3 wins 2 draws 4 defeats, goals 20-19, 11 points; last six D W L L W L.",
+  "reads": 1,
+  "reason": "Xanthi are second with six wins from nine and one defeat; Aetos Orfani are sixth of ten and have lost four.",
   "rule": 2,
   "sources": [
    {
-    "title": "\u0397 \u03b1\u03c0\u03bf\u03c3\u03c4\u03bf\u03bb\u03ae \u03c4\u03bf\u03c5 \u0391\u039f\u039e \u03b3\u03b9\u03b1 \u03c4\u03bf\u03bd \u03b1\u03b3\u03ce\u03bd\u03b1 \u03bc\u03b5 \u03c4\u03bf\u03bd \u039c.\u0391 \u039f\u03c1\u03c6\u03b1\u03bd\u03bf\u03cd",
-    "url": "https://agonas.gr/2026/12/18/%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%BF%CE%BE-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CE%BD-%CE%B1%CE%B3%CF%8E%CE%BD%CE%B1-%CE%BC%CE%B5-%CF%84%CE%BF%CE%BD/"
+    "title": "FootballTransfers: Gamma Ethniki Group 1 table",
+    "url": "https://www.footballtransfers.com/en/leagues-cups/national/gr/gamma-ethniki-group-1"
    },
    {
-    "title": "\u0391.\u039f. \u039e\u03ac\u03bd\u03b8\u03b7\u03c2 - \u0391\u03b5\u03c4\u03cc\u03c2 \u039f\u03c1\u03c6\u03b1\u03bd\u03bf\u03cd (19/12/2026)",
-    "url": "https://www.foxbet.gr/prognostika/457511-ao-xanthis-aetos-orfanou"
-   },
-   {
-    "title": "\u039e\u03ac\u03bd\u03b8\u03b7 - \u0391\u03b5\u03c4\u03cc\u03c2 \u039f\u03c6\u03c1\u03c5\u03bd\u03af\u03bf\u03c5 \u03a0\u03c1\u03bf\u03b3\u03bd\u03c9\u03c3\u03c4\u03b9\u03ba\u03ac (19/12/26)",
-    "url": "https://www.betpicks.gr/prognostika/xanthi-aetos-ofruniou-19-12-2026/"
+    "title": "BetExplorer: Gamma Ethniki Group 1 results",
+    "url": "https://www.betexplorer.com/football/greece/gamma-ethniki-group-1/results/"
    }
   ],
-  "verdict": "unread"
+  "verdict": "clear"
  }
 }
