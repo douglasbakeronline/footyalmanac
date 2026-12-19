@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-19T04:54:03Z",
+ "graded": "2026-12-19T05:03:58Z",
  "overall": {
   "groups": 166,
   "settled": 166,
@@ -227,10 +227,10 @@
    "ret": -0.0481
   },
   "notAtBook": {
-   "n": 465,
-   "won": 435,
-   "rate": 0.9355,
-   "quoted": 0.9207
+   "n": 466,
+   "won": 436,
+   "rate": 0.9356,
+   "quoted": 0.9208
   },
   "unchecked": {
    "n": 58,
@@ -293,9 +293,9 @@
      "ret": -0.0478
     },
     "notAtBook": {
-     "n": 441,
-     "won": 412,
-     "rate": 0.9342,
+     "n": 442,
+     "won": 413,
+     "rate": 0.9344,
      "quoted": 0.9233
     },
     "unchecked": {
@@ -787,9 +787,9 @@
    "ncaab|missouri state bears|iowa state cyclones|2026-12-19": 0,
    "ncaab|saint mary's gaels|iona gaels|2026-12-19": 0,
    "ncaab|pacific tigers|southern jaguars|2026-12-19": 0,
-   "ncaab|st. bonaventure bonnies|mercyhurst lakers|2026-12-19": 0,
+   "ncaab|st. bonaventure bonnies|mercyhurst lakers|2026-12-19": 1.03,
    "ncaab|pennsylvania quakers|monmouth hawks|2026-12-19": 0,
-   "ncaab|miami (oh) redhawks|ball state cardinals|2026-12-19": 0,
+   "ncaab|miami (oh) redhawks|ball state cardinals|2026-12-19": 1.1,
    "ncaab|louisville cardinals|eastern michigan eagles|2026-12-19": 0,
    "ncaab|hampton pirates|maryland eastern shore hawks|2026-12-19": 0,
    "ncaab|unc wilmington seahawks|radford highlanders|2026-12-19": 0,
@@ -803,11 +803,12 @@
    "ncaab|drexel dragons|ualbany great danes|2026-12-19": 0,
    "ncaab|furman paladins|western carolina catamounts|2026-12-19": -1,
    "ncaab|ucla bruins|quinnipiac bobcats|2026-12-19": 0,
-   "ncaab|usc trojans|jacksonville dolphins|2026-12-19": -1,
+   "ncaab|usc trojans|jacksonville dolphins|2026-12-19": 0,
    "ncaab|fresno state bulldogs|sacramento state hornets|2026-12-19": -1,
    "ncaab|tcu horned frogs|holy cross crusaders|2026-12-19": -1,
    "ncaab|arkansas state red wolves|georgia southern eagles|2026-12-19": 0,
    "football|psv|pec zwolle|2026-12-20": 1.11,
+   "football|teramo|recanatese|2026-12-20": 0,
    "football|faetano|virtus|2026-12-20": 0,
    "nfl|green bay packers|miami dolphins|2026-12-20": 1.08,
    "nba|miami heat|sacramento kings|2026-12-20": -1,
@@ -826,7 +827,7 @@
    "ncaab|nebraska cornhuskers|fairleigh dickinson knights|2026-12-20": -1,
    "ncaab|tennessee volunteers|marist red foxes|2026-12-20": -1,
    "ncaab|north texas mean green|bethune-cookman wildcats|2026-12-20": -1,
-   "football|al riyadh|al hilal|2026-12-21": 1.11,
+   "football|al riyadh|al hilal|2026-12-21": 1.08,
    "nba|new orleans pelicans|san antonio spurs|2026-12-21": -1,
    "ncaab|missouri tigers|illinois fighting illini|2026-12-21": -1,
    "ncaab|unc greensboro spartans|carolina university bruins|2026-12-21": -1,
@@ -886,12 +887,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 160,
-   "landed": 134,
-   "rate": 0.8375,
-   "model": 0.8356,
-   "fair": 0.8023,
-   "zModel": 0.07
+   "legs": 161,
+   "landed": 135,
+   "rate": 0.8385,
+   "model": 0.8364,
+   "fair": 0.8032,
+   "zModel": 0.08
   },
   "caution": {
    "legs": 116,
@@ -911,12 +912,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 146,
-    "landed": 125,
-    "rate": 0.8562,
-    "model": 0.8463,
-    "fair": 0.8139,
-    "zModel": 0.35
+    "legs": 147,
+    "landed": 126,
+    "rate": 0.8571,
+    "model": 0.847,
+    "fair": 0.8149,
+    "zModel": 0.36
    },
    "caution": {
     "legs": 75,
@@ -1383,10 +1384,10 @@
  },
  "cardWithdrawn": {
   "groups": 24,
-  "settled": 21,
+  "settled": 23,
   "won": 8,
-  "expected": 8.5536,
-  "unitsStaked": 42.0,
+  "expected": 9.579,
+  "unitsStaked": 46.0,
   "unitsReturned": 38.900000000000006,
   "from": "2026-11-26"
  },

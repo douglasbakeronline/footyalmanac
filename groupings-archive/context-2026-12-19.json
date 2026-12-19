@@ -488,27 +488,27 @@
   "verdict": "caution"
  },
  "Xanthi v Aetos Orfani|Xanthi": {
-  "at": "2026-12-19T00:26:29Z",
+  "at": "2026-12-19T05:03:15Z",
   "call": null,
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found: no injury, suspension, rotation or line-up reports for either side were found for this fixture.",
-  "numbers": "2026-27 Group 1: Megas Aetos Orfano is 4th after 3 games (1 win, 1 draw, 1 loss; 7 scored, 5 conceded, 4 points); Xanthi's 2026-27 table, goals and last six were not found. The last full 2025-26 table has Xanthi 2nd with 44 points (48 scored, 17 conceded) and Aetos Ofrynio 6th with 33 points.",
-  "reads": 1,
-  "reason": "No current team news or 2026-27 form for Xanthi was found, so the pick cannot be checked reliably for this fixture.",
+  "news": "Nothing significant was confirmed: no injury, suspension or line-up news was found, only a squad list and a 3-0 away win over PAOP Nea Amisou.",
+  "numbers": "Xanthi had 20 points after 9 matches and sit 2nd behind Doxa Drama in the group table, per the squad-list page, but goals for and against and the last six results were not found. Aetos Orfano's season record and last six results were not found in current sources.",
+  "reads": 2,
+  "reason": "I could not confirm Xanthi's last six results, season goals, or a confirmed line-up, so the pick cannot be checked properly.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026\u201327 Gamma Ethniki",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamma_Ethniki"
+    "title": "\u0397 \u03b1\u03c0\u03bf\u03c3\u03c4\u03bf\u03bb\u03ae \u03c4\u03bf\u03c5 \u0391\u039f\u039e \u03b3\u03b9\u03b1 \u03c4\u03bf\u03bd \u03b1\u03b3\u03ce\u03bd\u03b1 \u03bc\u03b5 \u03c4\u03bf\u03bd \u039c.\u0391 \u039f\u03c1\u03c6\u03b1\u03bd\u03bf\u03cd",
+    "url": "https://agonas.gr/2026/12/18/%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%BF%CE%BE-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CE%BD-%CE%B1%CE%B3%CF%8E%CE%BD%CE%B1-%CE%BC%CE%B5-%CF%84%CE%BF%CE%BD/"
    },
    {
-    "title": "2025\u201326 Gamma Ethniki",
-    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Gamma_Ethniki"
+    "title": "\u0391.\u039f. \u039e\u03ac\u03bd\u03b8\u03b7\u03c2 - \u0391\u03b5\u03c4\u03cc\u03c2 \u039f\u03c1\u03c6\u03b1\u03bd\u03bf\u03cd (19/12/2026)",
+    "url": "https://www.foxbet.gr/prognostika/457511-ao-xanthis-aetos-orfanou"
    },
    {
-    "title": "Xanthi F.C.",
-    "url": "https://en.wikipedia.org/wiki/Xanthi_F.C."
+    "title": "\u039e\u03ac\u03bd\u03b8\u03b7 - \u0391\u03b5\u03c4\u03cc\u03c2 \u039f\u03c6\u03c1\u03c5\u03bd\u03af\u03bf\u03c5 \u03a0\u03c1\u03bf\u03b3\u03bd\u03c9\u03c3\u03c4\u03b9\u03ba\u03ac (19/12/26)",
+    "url": "https://www.betpicks.gr/prognostika/xanthi-aetos-ofruniou-19-12-2026/"
    }
   ],
   "verdict": "unread"
