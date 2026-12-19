@@ -1,61 +1,45 @@
 {
  "football|lijabatho|limkokwing university": {
-  "at": "2026-12-18T20:48:11Z",
+  "at": "2026-12-19T06:44:51Z",
   "away": "Limkokwing University",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Lijabatho",
-  "news": "No team news found for either side.",
-  "numbers": "Lijabatho 1st, 30 points from 12, nine wins and three draws, 28 scored and 6 conceded, three wins and two draws in their last five. Limkokwing University 11th of 16, 10 points from 12, 12 scored and 19 conceded, one win in their last four.",
+  "news": "No line-ups or team news found for either side.",
+  "numbers": "Latest table found, after nine rounds: Lijabatho 1st with 7 wins and 2 draws, goals 22-3, 23 points; Limkokwing University 11th with 2 wins, 3 draws, 4 defeats, goals 10-14, 9 points. Lijabatho won five of their six most recent listed games, Limkokwing one.",
   "pick": "Lijabatho",
-  "reads": 1,
+  "reads": 2,
   "reason": "Lijabatho lead the league unbeaten after twelve games with nine wins; Limkokwing University are eleventh of sixteen with two wins all season.",
   "sources": [
    {
-    "title": "Lijabatho v Limkokwing University, Lesotho Premier League",
-    "url": "https://afreeque.com/en/football/match/lijabatho-limkokwing-university-2026-12-19"
-   },
-   {
-    "title": "Lesotho Premier League 2026-27: Matchday 13 fixtures and standings",
-    "url": "https://afreeque.com/en/football/competition/lesotho-premier-league/matchday-13"
-   },
-   {
-    "title": "Limkokwing University v Lioli",
-    "url": "https://afreeque.com/en/football/match/limkokwing-university-lioli-2026-12-13"
+    "title": "RSSSF: Lesotho 2026/27",
+    "url": "https://rsssf.org/tablesl/leso2027.html"
    }
   ],
   "sport": "football",
   "start": "2026-12-19T10:15:00Z"
  },
  "football|pogradeci|korabi peshkopi": {
-  "at": "2026-12-18T20:48:11Z",
+  "at": "2026-12-19T06:44:51Z",
   "away": "Korabi Peshkopi",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Pogradeci",
-  "news": "No injuries or suspensions found; Dritan Mehmeti took over Pogradeci on 11 November and has had six games, and Korabi's game on 12 December was postponed.",
-  "numbers": "Pogradeci 2nd, 29 points from 15, 25 scored and 12 conceded, won their last three at home but lost 1-0 at Flamurtari on 11 December. Korabi Peshkopi 9th of 12, 15 points from 14, 7 scored and 17 conceded.",
+  "news": "No line-ups, injuries or suspensions published; the match is listed as going ahead today.",
+  "numbers": "Pogradeci 2nd, played 15, 8 wins 5 draws 2 defeats, 29 points; last six W W W W W L, the defeat 1-0 at Flamurtari on 11 December. Korabi 9th, played 14, 4 wins 3 draws 7 defeats, 15 points; last six D L W L L L.",
   "pick": "Pogradeci",
-  "reads": 1,
+  "reads": 2,
   "reason": "Pogradeci are second and have won five of their last six under Dritan Mehmeti; Korabi are ninth of twelve and lost four of their last five.",
   "sources": [
    {
-    "title": "KS Pogradeci standings, matches and scores",
-    "url": "https://www.futbol24.com/team/albania/ks-pogradeci"
+    "title": "SportyTrader: KS Pogradeci v Korabi Peshkopi, 19 December 2026",
+    "url": "https://www.sportytrader.com/en/results-live/ks-pogradeci-korabi-peshkopi-8748917/"
    },
    {
-    "title": "Korabi Peshkopi standings, matches and scores",
-    "url": "https://www.futbol24.com/team/albania/korabi-peshkopi"
-   },
-   {
-    "title": "Pogradeci vs Korabi Peshkopi H2H stats",
-    "url": "https://www.soccerpunter.com/h2h/Pogradeci-vs-Korabi-Peshkopi/5376/5236/"
-   },
-   {
-    "title": "ZYRTARE/ Nis cikli post-Çela te Pogradeci, prezantohet Dritan Mehmeti",
-    "url": "https://newsport.al/zyrtare-nis-cikli-post-cela-te-pogradeci-prezantohet-dritan-mehmeti-i540175"
+    "title": "Sporticos: KS Pogradeci v Korabi Peshkopi",
+    "url": "https://sporticos.com/en-gb/match/ks-pogradeci-vs-korabi-peshkopi"
    }
   ],
   "sport": "football",
@@ -193,6 +177,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T01:30:00Z"
+ },
+ "ncaab|arkansas state red wolves|georgia southern eagles": {
+  "at": "2026-12-19T06:44:51Z",
+  "away": "Georgia Southern Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Arkansas State Red Wolves",
+  "news": "No injury list found for either side.",
+  "numbers": "Arkansas State 10-3, 7-1 at home, won their last game; leading scorer Layne Taylor 17.3 a game. Georgia Southern 5-9, 3-4 away, lost their last two; Kanon Catchings 16.6 a game.",
+  "pick": "Arkansas State Red Wolves",
+  "reads": 1,
+  "reason": "Arkansas State are ten and three and have won seven of eight at home; Georgia Southern are five and nine after two straight defeats.",
+  "sources": [
+   {
+    "title": "SportBusy: Georgia Southern at Arkansas State, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489825-georgia-southern-eagles-at-arkansas-state-red-wolves-2026-12-19/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:00:00Z"
  },
  "ncaab|charleston cougars|northern colorado bears": {
   "at": "2026-12-18T20:49:17Z",
@@ -478,6 +483,31 @@
   "sport": "ncaab",
   "start": "2026-12-19T03:00:00Z"
  },
+ "ncaab|the citadel bulldogs|tennessee tech golden eagles": {
+  "at": "2026-12-19T06:44:51Z",
+  "away": "Tennessee Tech Golden Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "The Citadel Bulldogs",
+  "news": "Neither side has an injury to report; Tennessee Tech have had seven days' rest.",
+  "numbers": "Tennessee Tech 10-3, 3-3 away, last six L W W W W W, the defeat 132-101 at Arizona on 12 December; Caleb Sanders 19.4 a game. The Citadel 6-6, 5-0 at home, last six W L L L L W.",
+  "pick": "Tennessee Tech Golden Eagles",
+  "reads": 1,
+  "reason": "Tennessee Tech are ten and three with five wins in their last six and no injuries; The Citadel are six and six.",
+  "sources": [
+   {
+    "title": "Covers: Tennessee Tech at The Citadel matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385553"
+   },
+   {
+    "title": "SportBusy: Tennessee Tech at The Citadel, 19 December 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489831-tennessee-tech-golden-eagles-at-the-citadel-bulldogs-2026-12-19/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T18:00:00Z"
+ },
  "ncaab|tulane green wave|mississippi valley state delta devils": {
   "at": "2026-12-18T20:49:17Z",
   "away": "Mississippi Valley State Delta Devils",
@@ -519,6 +549,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T02:00:00Z"
+ },
+ "ncaab|unc wilmington seahawks|radford highlanders": {
+  "at": "2026-12-19T06:44:51Z",
+  "away": "Radford Highlanders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UNC Wilmington Seahawks",
+  "news": "UNC Wilmington report no injuries and have had six days' rest; Radford's F. Erichsen is questionable.",
+  "numbers": "UNC Wilmington 11-1, 7-0 at home, last six all won, most recently 78-68 at Georgia Southern on 12 December. Radford 6-7, 1-6 away, last six W L L W W W, including an 86-48 defeat at Virginia Tech.",
+  "pick": "UNC Wilmington Seahawks",
+  "reads": 1,
+  "reason": "UNC Wilmington are eleven and one, unbeaten in seven at home with six straight wins; Radford have lost six of seven away.",
+  "sources": [
+   {
+    "title": "Covers: Radford at UNC Wilmington matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/383765"
+   },
+   {
+    "title": "Oddspedia: Radford v UNC Wilmington",
+    "url": "https://oddspedia.com/us/basketball/radford-unc-wilmington-seahawks-1541180.md"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:00:00Z"
  },
  "ncaab|valparaiso beacons|siu edwardsville cougars": {
   "at": "2026-12-18T20:49:17Z",
