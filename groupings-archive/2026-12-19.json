@@ -1,0 +1,1930 @@
+{
+ "date": "2026-12-19",
+ "published": "2026-12-19T13:16:37Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.22,
+   "p": 0.4102,
+   "pFair": 0.3239,
+   "implied": 0.4495,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Xanthi v Aetos Orfani",
+     "home": "Xanthi",
+     "away": "Aetos Orfani",
+     "side": "h",
+     "pick": "Xanthi",
+     "code": "af.576",
+     "comp": "Gamma Ethniki - Group 1",
+     "country": "Greece",
+     "when": "2026-12-19T13:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.7713,
+     "p": 0.7713,
+     "fx": {
+      "u21Side": false,
+      "league": "af.576",
+      "leagueName": "Gamma Ethniki - Group 1",
+      "short": "GAM",
+      "country": "Greece",
+      "iso": "grc",
+      "tier": 2,
+      "order": 484,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "13:00",
+      "kickoff": "2026-12-19T13:00:00Z",
+      "home": {
+       "name": "Xanthi",
+       "att": 1.322,
+       "def": 0.58,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Gamma Ethniki - Group 1",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "WWLDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 27,
+        "W": 15,
+        "D": 9,
+        "L": 3,
+        "GF": 60,
+        "GA": 18,
+        "GD": 42,
+        "Pts": 54,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 9,
+        "W": 6,
+        "D": 2,
+        "L": 1,
+        "GF": 18,
+        "GA": 6,
+        "GD": 12,
+        "Pts": 20,
+        "PPG": 2.222
+       }
+      },
+      "away": {
+       "name": "Aetos Orfani",
+       "att": 1.213,
+       "def": 1.317,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Gamma Ethniki - Group 1",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "WLLWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 27,
+        "W": 10,
+        "D": 3,
+        "L": 14,
+        "GF": 41,
+        "GA": 56,
+        "GD": -15,
+        "Pts": 33,
+        "PPG": 1.222
+       },
+       "now": {
+        "P": 9,
+        "W": 3,
+        "D": 2,
+        "L": 4,
+        "GF": 20,
+        "GA": 19,
+        "GD": 1,
+        "Pts": 11,
+        "PPG": 1.222
+       }
+      },
+      "p": {
+       "h": 0.7713,
+       "d": 0.1468,
+       "a": 0.0819
+      },
+      "xg": [
+       2.77,
+       0.81
+      ],
+      "btts": 0.533,
+      "over25": 0.5894,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7713,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7385,
+        0.169,
+        0.0925
+       ],
+       "best": [
+        1.2,
+        5.25,
+        11.0
+       ],
+       "avg": [
+        1.23,
+        5.38,
+        9.82
+       ],
+       "ev": [
+        -0.0744,
+        -0.2293,
+        -0.0991
+       ],
+       "src": "API-Football",
+       "books": 2
+      },
+      "rank": 10,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1468,
+     "multOnly": false,
+     "odds": 1.23,
+     "best": 1.2,
+     "books": 2,
+     "opp": 9.82,
+     "draw": 5.38,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.2
+     },
+     "margin": 1.1008,
+     "pricedAt": "2026-12-19T05:02:02Z",
+     "src": "API-Football, average of 2 bookmakers",
+     "implied": 0.813,
+     "pTested": 0.7713,
+     "fair": 0.7386,
+     "edge": -0.0915,
+     "context": {
+      "reason": "I could not confirm Xanthi's last six results, season goals, or a confirmed line-up, so the pick cannot be checked properly.",
+      "numbers": "Xanthi had 20 points after 9 matches and sit 2nd behind Doxa Drama in the group table, per the squad-list page, but goals for and against and the last six results were not found. Aetos Orfano's season record and last six results were not found in current sources.",
+      "news": "Nothing significant was confirmed: no injury, suspension or line-up news was found, only a squad list and a 3-0 away win over PAOP Nea Amisou.",
+      "sources": [
+       {
+        "title": "Η αποστολή του ΑΟΞ για τον αγώνα με τον Μ.Α Ορφανού",
+        "url": "https://agonas.gr/2026/12/18/%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%BF%CE%BE-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CE%BD-%CE%B1%CE%B3%CF%8E%CE%BD%CE%B1-%CE%BC%CE%B5-%CF%84%CE%BF%CE%BD/"
+       },
+       {
+        "title": "Α.Ο. Ξάνθης - Αετός Ορφανού (19/12/2026)",
+        "url": "https://www.foxbet.gr/prognostika/457511-ao-xanthis-aetos-orfanou"
+       },
+       {
+        "title": "Ξάνθη - Αετός Οφρυνίου Προγνωστικά (19/12/26)",
+        "url": "https://www.betpicks.gr/prognostika/xanthi-aetos-ofruniou-19-12-2026/"
+       }
+      ],
+      "verdict": "unread",
+      "call": null,
+      "flags": [],
+      "rule": 2,
+      "at": "2026-12-19T05:03:15Z",
+      "model": "claude-haiku-5-5",
+      "reads": 2
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.23
+    },
+    {
+     "sport": "rugby",
+     "event": "Stormers v Lions",
+     "home": "Stormers",
+     "away": "Lions",
+     "pick": "Stormers",
+     "comp": "URC",
+     "when": "2026-12-19T14:00Z",
+     "date": "2026-12-19",
+     "id": "604083",
+     "pModel": 0.8344,
+     "p": 0.8344,
+     "hit": 0.8444,
+     "n": 225,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604083",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-19T14:00Z",
+      "home": "Stormers",
+      "away": "Lions",
+      "neutral": false,
+      "pHome": 0.8344,
+      "pick": "Stormers",
+      "confidence": 0.8344,
+      "tier": "Strong",
+      "eloH": 1644,
+      "eloA": 1513,
+      "gamesH": 79,
+      "gamesA": 76,
+      "hfa": 150,
+      "eloDiff": 281.0,
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.793,
+       "n": 87,
+       "cumHit": 0.8444,
+       "cumN": 225
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "17-31",
+        "opp": "Bordeaux Begles",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "24-38",
+        "opp": "Sharks",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "33-7",
+        "opp": "Ulster",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "52-40",
+        "opp": "Scarlets",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "39-22",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-10"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "7-28",
+        "opp": "Stade Toulousain",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "39-30",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "20-29",
+        "opp": "Glasgow Warriors",
+        "home": false,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "L",
+        "score": "10-31",
+        "opp": "Edinburgh",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "15-57",
+        "opp": "Bulls",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 3,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 4,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-02-28",
+        "home": "Lions",
+        "away": "Stormers",
+        "score": "24-10"
+       },
+       {
+        "date": "2025-12-20",
+        "home": "Stormers",
+        "away": "Lions",
+        "score": "34-27"
+       },
+       {
+        "date": "2025-02-15",
+        "home": "Lions",
+        "away": "Stormers",
+        "score": "30-23"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.19,
+     "best": 1.16,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0735,
+     "opp": 4.7,
+     "bookOdds": {
+      "Bet365": 1.16
+     },
+     "pricedAt": "2026-12-19T04:49:56Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8403,
+     "pTested": 0.793,
+     "fair": 0.7828,
+     "edge": -0.0685,
+     "context": {
+      "at": "2026-12-19T00:26:29Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Stormers bring back several Springboks, though Kolbe is out. Lions captain Horn and Chamberlain are fit to start, but locks Delport and Oosthuizen and Ethan Adams are out.",
+      "numbers": "Stormers are 6th on 22 points (4 wins, 2 losses, 190 points for, 139 against). Lions are 11th on 14 points (3 wins, 3 losses, 146 for, 192 against). Stormers have lost to the Sharks 38-24 and Bordeaux 31-17 but beat Scarlets 52-40 and Bristol. Lions beat the Bulls 39-30 but lost to Toulouse. I could not confirm a full six-game run for either side.",
+      "reads": 1,
+      "reason": "Stormers are sixth against eleventh-placed Lions, have won the last three Cape Town meetings, and get Feinberg-Mngomezulu, De Villiers, Fouché and Kolisi back. Lions are missing locks.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Sacha Feinberg-Mngomezulu back in action as Stormers stack team for Lions derby",
+        "url": "https://iol.co.za/sport/rugby/urc/2026-12-17-sacha-feinberg-mngomezulu-back-in-action-as-stormers-stack-team-for-lions-derby"
+       },
+       {
+        "title": "Lions duo fit to face Stormers in derby clash",
+        "url": "https://www.kickoff.com/rugby/urc/lions-team-van-rooyen-names-side-for-stormers-derby"
+       },
+       {
+        "title": "2026/27 URC: Stormers Vs Lions",
+        "url": "https://blog.hollywoodbets.net/rugby/united-rugby-championship/2026-27-urc-stormers-vs-lions-predictions-tactical-overview-preview-more/"
+       },
+       {
+        "title": "United Rugby Championship Standings 2026",
+        "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.19,
+     "lastOdds": 1.19,
+     "lastBest": 1.18,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:17:22Z"
+    },
+    {
+     "sport": "rugby",
+     "event": "Leicester Tigers v Sale Sharks",
+     "home": "Leicester Tigers",
+     "away": "Sale Sharks",
+     "pick": "Leicester Tigers",
+     "comp": "Premiership",
+     "when": "2026-12-19T15:05Z",
+     "date": "2026-12-19",
+     "id": "604646",
+     "pModel": 0.9039,
+     "p": 0.9039,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604646",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-19T15:05Z",
+      "home": "Leicester Tigers",
+      "away": "Sale Sharks",
+      "neutral": false,
+      "pHome": 0.9039,
+      "pick": "Leicester Tigers",
+      "confidence": 0.9039,
+      "tier": "Strong",
+      "eloH": 1682,
+      "eloA": 1443,
+      "gamesH": 79,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 389.3,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "28-14",
+        "opp": "Clermont Auvergne",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "32-28",
+        "opp": "Harlequins",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "22-16",
+        "opp": "Bristol Rugby",
+        "home": false,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "28-7",
+        "opp": "Northampton Saints",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "38-31",
+        "opp": "Gloucester Rugby",
+        "home": true,
+        "date": "2026-10-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "34-31",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "D",
+        "score": "31-31",
+        "opp": "Exeter Chiefs",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "28-36",
+        "opp": "Bath Rugby",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "3-17",
+        "opp": "Newcastle Falcons",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "28-24",
+        "opp": "Harlequins",
+        "home": true,
+        "date": "2026-10-11"
+       }
+      ],
+      "recordH": {
+       "w": 6,
+       "l": 1,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-05-17",
+        "home": "Sale Sharks",
+        "away": "Leicester Tigers",
+        "score": "33-47"
+       },
+       {
+        "date": "2025-10-25",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "36-35"
+       },
+       {
+        "date": "2025-06-07",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "21-16"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.18,
+     "best": 1.16,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0763,
+     "opp": 4.81,
+     "bookOdds": {
+      "Bet365": 1.16
+     },
+     "pricedAt": "2026-12-19T04:50:17Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8475,
+     "pTested": 0.8768,
+     "fair": 0.7874,
+     "edge": -0.0709,
+     "context": {
+      "at": "2026-12-19T00:26:29Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Leicester name an unchanged league XV captained by Ollie Chessum, while Sale bring back Luke Cowan-Dickie, Ben Curry and Tom Roebuck.",
+      "numbers": "Leicester are 1st with 26 points from 6 games (5 wins, 182 for, 141 against). Sale are 8th with 13 points (2 wins, 1 draw, 3 losses, 135 for, 159 against). Leicester have won 4 of their last 5 and Sale 2 of their last 5.",
+      "reads": 1,
+      "reason": "League leaders Leicester are unchanged and chasing a sixth straight league win at home, while eighth-placed Sale have won two of five and visit after a Leinster trip.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Leicester Tigers team news: 3 England stars boost Sale",
+        "url": "https://dave.sport/news/leicester-tigers-team-news-sale-england-trio/"
+       },
+       {
+        "title": "Gallagher Prem Table - Sky Sports",
+        "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
+       },
+       {
+        "title": "Leicester Tigers fixtures: complete 7-game winter guide",
+        "url": "https://dave.sport/news/leicester-tigers-fixtures-december-january/"
+       },
+       {
+        "title": "Leicester Tigers vs Sale Sharks · Premiership",
+        "url": "https://octafield.com/match/leicester-tigers-vs-sale-sharks-premiership-2026-12-19"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.18,
+     "lastOdds": 1.17,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:17:42Z"
+    },
+    {
+     "sport": "football",
+     "event": "FC Barcelona v Real Sociedad de Fútbol",
+     "home": "FC Barcelona",
+     "away": "Real Sociedad de Fútbol",
+     "side": "h",
+     "pick": "FC Barcelona",
+     "code": "es.1",
+     "comp": "La Liga",
+     "country": "Spain",
+     "when": "2026-12-19T20:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.8822,
+     "p": 0.8822,
+     "fx": {
+      "u21Side": false,
+      "league": "es.1",
+      "leagueName": "La Liga",
+      "short": "LAL",
+      "country": "Spain",
+      "iso": "esp",
+      "tier": 1,
+      "order": 6,
+      "round": "Matchday 17",
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "20:00",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "home": {
+       "name": "FC Barcelona",
+       "att": 1.941,
+       "def": 0.746,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "La Liga",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 31,
+        "D": 1,
+        "L": 6,
+        "GF": 95,
+        "GA": 36,
+        "GD": 59,
+        "Pts": 94,
+        "PPG": 2.474
+       },
+       "now": {
+        "P": 17,
+        "W": 16,
+        "D": 0,
+        "L": 1,
+        "GF": 68,
+        "GA": 18,
+        "GD": 50,
+        "Pts": 48,
+        "PPG": 2.824
+       }
+      },
+      "away": {
+       "name": "Real Sociedad de Fútbol",
+       "att": 1.083,
+       "def": 1.23,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "La Liga",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 11,
+        "D": 13,
+        "L": 14,
+        "GF": 59,
+        "GA": 61,
+        "GD": -2,
+        "Pts": 46,
+        "PPG": 1.211
+       },
+       "now": {
+        "P": 17,
+        "W": 8,
+        "D": 1,
+        "L": 8,
+        "GF": 28,
+        "GA": 34,
+        "GD": -6,
+        "Pts": 25,
+        "PPG": 1.471
+       }
+      },
+      "p": {
+       "h": 0.8822,
+       "d": 0.077,
+       "a": 0.0409
+      },
+      "xg": [
+       3.94,
+       0.92
+      ],
+      "btts": 0.5593,
+      "over25": 0.6572,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.8822,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.8401,
+        0.0947,
+        0.0653
+       ],
+       "best": [
+        1.14,
+        11.0,
+        16.5
+       ],
+       "avg": [
+        1.12,
+        9.94,
+        14.41
+       ],
+       "ev": [
+        0.0057,
+        -0.153,
+        -0.3252
+       ]
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8397,
+       "n": 131,
+       "cumHit": 0.8397,
+       "cumN": 131,
+       "season": "2025-26"
+      },
+      "edge": null
+     },
+     "hit": 0.8397,
+     "n": 131,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.077,
+     "multOnly": false,
+     "odds": 1.13,
+     "best": 1.14,
+     "books": 6,
+     "opp": 16.11,
+     "draw": 9.79,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.12,
+      "Bet365": 1.14,
+      "BetVictor": 1.09
+     },
+     "margin": 1.0492,
+     "pricedAt": "2026-12-19T05:02:02Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.885,
+     "pTested": 0.8397,
+     "fair": 0.8435,
+     "edge": -0.0511,
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.13,
+     "lastOdds": 1.16,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:15:39Z"
+    },
+    {
+     "sport": "nfl",
+     "event": "Philadelphia Eagles v Seattle Seahawks",
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "pick": "Seattle Seahawks",
+     "comp": "NFL",
+     "when": "2026-12-19T22:00Z",
+     "date": "2026-12-19",
+     "id": "401873125",
+     "pModel": 0.7993,
+     "p": 0.7993,
+     "hit": 0.7727,
+     "n": 66,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401873125",
+      "sport": "nfl",
+      "label": "NFL",
+      "feed": "football/nfl",
+      "when": "2026-12-19T22:00Z",
+      "home": "Philadelphia Eagles",
+      "away": "Seattle Seahawks",
+      "neutral": false,
+      "pHome": 0.2007,
+      "pick": "Seattle Seahawks",
+      "confidence": 0.7993,
+      "tier": "Strong",
+      "eloH": 1370,
+      "eloA": 1660,
+      "gamesH": 70,
+      "gamesA": 67,
+      "hfa": 50,
+      "eloDiff": -240.1,
+      "line": {
+       "spread": 11.5,
+       "total": 38.5,
+       "mlH": 515.0,
+       "mlA": -720.0,
+       "by": "DraftKings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7428,
+       "n": 35,
+       "cumHit": 0.7727,
+       "cumN": 66
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "0-27",
+        "opp": "Indianapolis Colts",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "38-39",
+        "opp": "Arizona Cardinals",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "39-38",
+        "opp": "Dallas Cowboys",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "19-16",
+        "opp": "Pittsburgh Steelers",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "r": "L",
+        "score": "11-19",
+        "opp": "New York Giants",
+        "home": true,
+        "date": "2026-11-08"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "38-10",
+        "opp": "New York Giants",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "36-10",
+        "opp": "Dallas Cowboys",
+        "home": true,
+        "date": "2026-12-08"
+       },
+       {
+        "r": "L",
+        "score": "17-20",
+        "opp": "San Francisco 49ers",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "21-13",
+        "opp": "Las Vegas Raiders",
+        "home": false,
+        "date": "2026-11-15"
+       },
+       {
+        "r": "W",
+        "score": "17-3",
+        "opp": "Arizona Cardinals",
+        "home": true,
+        "date": "2026-11-08"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 9,
+       "d": 0
+      },
+      "recordA": {
+       "w": 8,
+       "l": 5,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2023-12-19",
+        "home": "Seattle Seahawks",
+        "away": "Philadelphia Eagles",
+        "score": "20-17"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.14,
+     "margin": 1.0398,
+     "opp": 6.15,
+     "src": "ESPN, DraftKings moneyline",
+     "pricedAt": "2026-12-19T05:03:45Z",
+     "implied": 0.8772,
+     "pTested": 0.7428,
+     "fair": 0.8436,
+     "edge": -0.1532,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.14,
+     "lastOdds": 1.14,
+     "lastBest": 1.14,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:19:04Z"
+    }
+   ],
+   "tested": 0.4299,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.24,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-19T05:03:15Z",
+   "checked": "2026-12-19T05:03:15Z",
+   "lockAt": "2026-12-19T13:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-19T13:16:37Z"
+  },
+  {
+   "name": "List 2x",
+   "risk": "On trial: the list's picks, 1.15+",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.29,
+   "p": 0.5333,
+   "pFair": 0.3286,
+   "implied": 0.4368,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 2,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Xanthi v Aetos Orfani",
+     "home": "Xanthi",
+     "away": "Aetos Orfani",
+     "side": "h",
+     "pick": "Xanthi",
+     "code": "af.576",
+     "comp": "Gamma Ethniki - Group 1",
+     "country": "Greece",
+     "when": "2026-12-19T13:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.7713,
+     "p": 0.7713,
+     "fx": {
+      "u21Side": false,
+      "league": "af.576",
+      "leagueName": "Gamma Ethniki - Group 1",
+      "short": "GAM",
+      "country": "Greece",
+      "iso": "grc",
+      "tier": 2,
+      "order": 484,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "13:00",
+      "kickoff": "2026-12-19T13:00:00Z",
+      "home": {
+       "name": "Xanthi",
+       "att": 1.322,
+       "def": 0.58,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Gamma Ethniki - Group 1",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "WWLDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 27,
+        "W": 15,
+        "D": 9,
+        "L": 3,
+        "GF": 60,
+        "GA": 18,
+        "GD": 42,
+        "Pts": 54,
+        "PPG": 2.0
+       },
+       "now": {
+        "P": 9,
+        "W": 6,
+        "D": 2,
+        "L": 1,
+        "GF": 18,
+        "GA": 6,
+        "GD": 12,
+        "Pts": 20,
+        "PPG": 2.222
+       }
+      },
+      "away": {
+       "name": "Aetos Orfani",
+       "att": 1.213,
+       "def": 1.317,
+       "played": 9,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Gamma Ethniki - Group 1",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "WLLWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2024/25 + 2025/26 so far",
+       "last": {
+        "P": 27,
+        "W": 10,
+        "D": 3,
+        "L": 14,
+        "GF": 41,
+        "GA": 56,
+        "GD": -15,
+        "Pts": 33,
+        "PPG": 1.222
+       },
+       "now": {
+        "P": 9,
+        "W": 3,
+        "D": 2,
+        "L": 4,
+        "GF": 20,
+        "GA": 19,
+        "GD": 1,
+        "Pts": 11,
+        "PPG": 1.222
+       }
+      },
+      "p": {
+       "h": 0.7713,
+       "d": 0.1468,
+       "a": 0.0819
+      },
+      "xg": [
+       2.77,
+       0.81
+      ],
+      "btts": 0.533,
+      "over25": 0.5894,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7713,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7385,
+        0.169,
+        0.0925
+       ],
+       "best": [
+        1.2,
+        5.25,
+        11.0
+       ],
+       "avg": [
+        1.23,
+        5.38,
+        9.82
+       ],
+       "ev": [
+        -0.0744,
+        -0.2293,
+        -0.0991
+       ],
+       "src": "API-Football",
+       "books": 2
+      },
+      "rank": 10,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1468,
+     "multOnly": false,
+     "odds": 1.23,
+     "best": 1.2,
+     "books": 2,
+     "opp": 9.82,
+     "draw": 5.38,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.2
+     },
+     "margin": 1.1008,
+     "pricedAt": "2026-12-19T07:07:25Z",
+     "src": "API-Football, average of 2 bookmakers",
+     "implied": 0.813,
+     "pTested": 0.7713,
+     "fair": 0.7386,
+     "edge": -0.0915,
+     "context": {
+      "reason": "Xanthi are second with six wins from nine and one defeat; Aetos Orfani are sixth of ten and have lost four.",
+      "numbers": "Xanthi 2nd of 10, played 9, 6 wins 2 draws 1 defeat, goals 18-6, 20 points; last six W D L W W W. Aetos Orfani 6th, 3 wins 2 draws 4 defeats, goals 20-19, 11 points; last six D W L L W L.",
+      "news": "No team news found for either side; Xanthi's one defeat was 2-0 at home to leaders Doxa Dramas on 21 November.",
+      "sources": [
+       {
+        "title": "FootballTransfers: Gamma Ethniki Group 1 table",
+        "url": "https://www.footballtransfers.com/en/leagues-cups/national/gr/gamma-ethniki-group-1"
+       },
+       {
+        "title": "BetExplorer: Gamma Ethniki Group 1 results",
+        "url": "https://www.betexplorer.com/football/greece/gamma-ethniki-group-1/results/"
+       }
+      ],
+      "verdict": "clear",
+      "call": "banker",
+      "flags": [],
+      "rule": 2,
+      "at": "2026-12-19T06:53:03Z",
+      "model": "desk",
+      "by": "desk",
+      "reads": 1
+     },
+     "basis": "model",
+     "firstOdds": 1.23
+    },
+    {
+     "sport": "rugby",
+     "event": "Cardiff Blues v Dragons",
+     "home": "Cardiff Blues",
+     "away": "Dragons",
+     "pick": "Cardiff Blues",
+     "comp": "URC",
+     "when": "2026-12-19T15:00Z",
+     "date": "2026-12-19",
+     "id": "604084",
+     "pModel": 0.8671,
+     "p": 0.8671,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604084",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-19T15:00Z",
+      "home": "Cardiff Blues",
+      "away": "Dragons",
+      "neutral": false,
+      "pHome": 0.8671,
+      "pick": "Cardiff Blues",
+      "confidence": 0.8671,
+      "tier": "Strong",
+      "eloH": 1462,
+      "eloA": 1286,
+      "gamesH": 71,
+      "gamesA": 71,
+      "hfa": 150,
+      "eloDiff": 325.8,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "35-40",
+        "opp": "Bath Rugby",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "L",
+        "score": "21-31",
+        "opp": "Ulster",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "26-0",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "21-36",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "5-29",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "29-26",
+        "opp": "Cheetahs",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "21-26",
+        "opp": "Edinburgh",
+        "home": false,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "W",
+        "score": "35-14",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "14-31",
+        "opp": "Ospreys",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "L",
+        "score": "31-38",
+        "opp": "Ospreys",
+        "home": true,
+        "date": "2026-10-09"
+       }
+      ],
+      "recordH": {
+       "w": 3,
+       "l": 4,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2025-12-26",
+        "home": "Cardiff Blues",
+        "away": "Dragons",
+        "score": "22-19"
+       },
+       {
+        "date": "2025-10-17",
+        "home": "Dragons",
+        "away": "Cardiff Blues",
+        "score": "17-24"
+       },
+       {
+        "date": "2024-11-30",
+        "home": "Cardiff Blues",
+        "away": "Dragons",
+        "score": "31-23"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.36,
+     "best": 1.36,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0737,
+     "opp": 3.18,
+     "bookOdds": {
+      "Bet365": 1.36
+     },
+     "pricedAt": "2026-12-19T07:09:20Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.7353,
+     "pTested": 0.8671,
+     "fair": 0.6848,
+     "edge": -0.0687,
+     "context": {
+      "reason": "Cardiff are eleventh, a place below Dragons, with three wins from six league games; they have won the last five meetings.",
+      "numbers": "Cardiff 11th, played 6, 3 wins 3 defeats, 14 points, points 134-138. Dragons 10th, 2 wins 1 draw 3 defeats, 15 points, points 158-154. Cardiff have won the last five meetings.",
+      "news": "Both sides are named: Cardiff start Taulupe Faletau, Callum Sheedy and Ben Thomas; Dragons start Tinus De Beer, Dillon Lewis and Aneurin Owen. No absences stated.",
+      "sources": [
+       {
+        "title": "RugbyPass: Cardiff v Dragons, 19 December 2026",
+        "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/?g=951233"
+       },
+       {
+        "title": "RugbyPass: URC table",
+        "url": "https://www.rugbypass.com/fr/live/cardiff-blues-vs-gwent-dragons/table/?g=292636"
+       },
+       {
+        "title": "Rugby365: Cardiff v Dragons team sheets",
+        "url": "https://rugby365.com/live/cardiff-blues-vs-gwent-dragons/teams/"
+       }
+      ],
+      "verdict": "caution",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "rule": 2,
+      "at": "2026-12-19T06:53:03Z",
+      "model": "desk",
+      "by": "desk",
+      "reads": 1
+     },
+     "basis": "model",
+     "firstOdds": 1.36,
+     "lastOdds": 1.36,
+     "lastBest": 1.36,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:17:35Z"
+    },
+    {
+     "sport": "rugby",
+     "event": "Leicester Tigers v Sale Sharks",
+     "home": "Leicester Tigers",
+     "away": "Sale Sharks",
+     "pick": "Leicester Tigers",
+     "comp": "Premiership",
+     "when": "2026-12-19T15:05Z",
+     "date": "2026-12-19",
+     "id": "604646",
+     "pModel": 0.9039,
+     "p": 0.9039,
+     "hit": 0.8768,
+     "n": 138,
+     "list": true,
+     "reserve": false,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604646",
+      "sport": "rugby",
+      "label": "Premiership",
+      "feed": "rugby/267979",
+      "when": "2026-12-19T15:05Z",
+      "home": "Leicester Tigers",
+      "away": "Sale Sharks",
+      "neutral": false,
+      "pHome": 0.9039,
+      "pick": "Leicester Tigers",
+      "confidence": 0.9039,
+      "tier": "Strong",
+      "eloH": 1682,
+      "eloA": 1443,
+      "gamesH": 79,
+      "gamesA": 78,
+      "hfa": 150,
+      "eloDiff": 389.3,
+      "wary": null,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8768,
+       "n": 138,
+       "cumHit": 0.8768,
+       "cumN": 138
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "28-14",
+        "opp": "Clermont Auvergne",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "32-28",
+        "opp": "Harlequins",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "22-16",
+        "opp": "Bristol Rugby",
+        "home": false,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "28-7",
+        "opp": "Northampton Saints",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "38-31",
+        "opp": "Gloucester Rugby",
+        "home": true,
+        "date": "2026-10-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "34-31",
+        "opp": "Leinster",
+        "home": false,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "D",
+        "score": "31-31",
+        "opp": "Exeter Chiefs",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "L",
+        "score": "28-36",
+        "opp": "Bath Rugby",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "L",
+        "score": "3-17",
+        "opp": "Newcastle Falcons",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "28-24",
+        "opp": "Harlequins",
+        "home": true,
+        "date": "2026-10-11"
+       }
+      ],
+      "recordH": {
+       "w": 6,
+       "l": 1,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 3,
+       "d": 1
+      },
+      "h2h": [
+       {
+        "date": "2026-05-17",
+        "home": "Sale Sharks",
+        "away": "Leicester Tigers",
+        "score": "33-47"
+       },
+       {
+        "date": "2025-10-25",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "36-35"
+       },
+       {
+        "date": "2025-06-07",
+        "home": "Leicester Tigers",
+        "away": "Sale Sharks",
+        "score": "21-16"
+       }
+      ],
+      "list": true,
+      "reserve": false
+     },
+     "odds": 1.18,
+     "best": 1.16,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0763,
+     "opp": 4.81,
+     "bookOdds": {
+      "Bet365": 1.16
+     },
+     "pricedAt": "2026-12-19T07:09:27Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8475,
+     "pTested": 0.8768,
+     "fair": 0.7874,
+     "edge": -0.0709,
+     "context": {
+      "reason": "Leicester sit eighth in the table while Sale arrive top, seven places above them; no team sheets were found.",
+      "numbers": "Round 7: Sale Sharks 1st, Leicester Tigers 8th. Leicester have won four of the last five meetings, the latest included.",
+      "news": "No team sheets, injuries or coaching news found for either side.",
+      "sources": [
+       {
+        "title": "RugbyPass: Leicester v Sale, 19 December 2026",
+        "url": "https://www.rugbypass.com/live/leicester-vs-sale/?g=952979"
+       }
+      ],
+      "verdict": "caution",
+      "call": "doubt",
+      "flags": [
+       "standing"
+      ],
+      "rule": 2,
+      "at": "2026-12-19T06:53:03Z",
+      "model": "desk",
+      "by": "desk",
+      "reads": 1
+     },
+     "basis": "model",
+     "firstOdds": 1.18,
+     "lastOdds": 1.17,
+     "lastBest": 1.16,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:17:42Z"
+    },
+    {
+     "sport": "football",
+     "event": "FC Barcelona v Real Sociedad de Fútbol",
+     "home": "FC Barcelona",
+     "away": "Real Sociedad de Fútbol",
+     "side": "h",
+     "pick": "FC Barcelona",
+     "code": "es.1",
+     "comp": "La Liga",
+     "country": "Spain",
+     "when": "2026-12-19T20:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.8822,
+     "p": 0.8822,
+     "fx": {
+      "u21Side": false,
+      "league": "es.1",
+      "leagueName": "La Liga",
+      "short": "LAL",
+      "country": "Spain",
+      "iso": "esp",
+      "tier": 1,
+      "order": 6,
+      "round": "Matchday 17",
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "20:00",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "home": {
+       "name": "FC Barcelona",
+       "att": 1.941,
+       "def": 0.746,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "La Liga",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 31,
+        "D": 1,
+        "L": 6,
+        "GF": 95,
+        "GA": 36,
+        "GD": 59,
+        "Pts": 94,
+        "PPG": 2.474
+       },
+       "now": {
+        "P": 17,
+        "W": 16,
+        "D": 0,
+        "L": 1,
+        "GF": 68,
+        "GA": 18,
+        "GD": 50,
+        "Pts": 48,
+        "PPG": 2.824
+       }
+      },
+      "away": {
+       "name": "Real Sociedad de Fútbol",
+       "att": 1.083,
+       "def": 1.23,
+       "played": 17,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "La Liga",
+       "form": {
+        "pts": 3,
+        "max": 15,
+        "seq": "LLLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 11,
+        "D": 13,
+        "L": 14,
+        "GF": 59,
+        "GA": 61,
+        "GD": -2,
+        "Pts": 46,
+        "PPG": 1.211
+       },
+       "now": {
+        "P": 17,
+        "W": 8,
+        "D": 1,
+        "L": 8,
+        "GF": 28,
+        "GA": 34,
+        "GD": -6,
+        "Pts": 25,
+        "PPG": 1.471
+       }
+      },
+      "p": {
+       "h": 0.8822,
+       "d": 0.077,
+       "a": 0.0409
+      },
+      "xg": [
+       3.94,
+       0.92
+      ],
+      "btts": 0.5593,
+      "over25": 0.6572,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.8822,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.8401,
+        0.0947,
+        0.0653
+       ],
+       "best": [
+        1.14,
+        11.0,
+        16.5
+       ],
+       "avg": [
+        1.12,
+        9.94,
+        14.41
+       ],
+       "ev": [
+        0.0057,
+        -0.153,
+        -0.3252
+       ]
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8397,
+       "n": 131,
+       "cumHit": 0.8397,
+       "cumN": 131,
+       "season": "2025-26"
+      },
+      "edge": null
+     },
+     "hit": 0.8397,
+     "n": 131,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.077,
+     "multOnly": false,
+     "odds": 1.16,
+     "best": 1.17,
+     "books": 6,
+     "opp": 14.59,
+     "draw": 8.93,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.17,
+      "Bet365": 1.14,
+      "BetVictor": 1.12
+     },
+     "margin": 1.0448,
+     "pricedAt": "2026-12-19T07:07:25Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.8621,
+     "pTested": 0.8397,
+     "fair": 0.8251,
+     "edge": -0.0429,
+     "context": {
+      "reason": "Barcelona are top with sixteen wins from seventeen and ten straight wins in all competitions; Real Sociedad are sixth with eight defeats.",
+      "numbers": "Barcelona 1st, played 17, 16 wins 1 defeat, goals 68-18, 48 points, eight clear of Real Madrid; last six all won, including 2-1 v Manchester City and 6-0 at Málaga. Real Sociedad 6th, 8 wins 1 draw 8 defeats, goals 28-34, 25 points, four defeats then a win in their last five.",
+      "news": "Lamine Yamal, Frenkie de Jong, Andreas Christensen and Roony Bardghji remain out; Pedri and Xavi Espart are pushing to return. Barcelona won 3-0 at Zaragoza in the cup on Tuesday and do not play again until 2 January.",
+      "sources": [
+       {
+        "title": "Sports Mole: Barcelona in line for double injury boost v Real Sociedad",
+        "url": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html"
+       },
+       {
+        "title": "VAVEL: La Liga standings",
+        "url": "https://www.vavel.com/en-us/data/laliga/standings/"
+       },
+       {
+        "title": "VAVEL: Barcelona results",
+        "url": "https://www.vavel.com/en-us/data/fc-barcelona/results/"
+       },
+       {
+        "title": "ESPN: Barcelona results",
+        "url": "https://global.espn.com/football/team/results/_/id/83/barcelona"
+       }
+      ],
+      "verdict": "clear",
+      "call": "banker",
+      "flags": [],
+      "rule": 2,
+      "at": "2026-12-19T06:53:03Z",
+      "model": "desk",
+      "by": "desk",
+      "reads": 1
+     },
+     "basis": "model",
+     "firstOdds": 1.16,
+     "lastOdds": 1.16,
+     "lastBest": 1.17,
+     "lastAt": "2026-12-19T13:16:37Z",
+     "lastPricedAt": "2026-12-19T13:15:39Z"
+    }
+   ],
+   "tested": 0.3617,
+   "bestOdds": 2.31,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-19T07:08:20Z",
+   "checked": "2026-12-19T07:08:20Z",
+   "lockAt": "2026-12-19T13:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-19T13:16:37Z"
+  }
+ ]
+}
