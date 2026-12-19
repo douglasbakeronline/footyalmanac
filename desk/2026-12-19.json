@@ -334,6 +334,27 @@
   "sport": "ncaab",
   "start": "2026-12-19T01:30:00Z"
  },
+ "ncaab|akron zips|bowling green falcons": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Bowling Green Falcons",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Akron Zips",
+  "news": "Neither side has an injury to report.",
+  "numbers": "Akron 8-3, last six W W W L W L, the latest 85-73 at Buffalo on Wednesday. Bowling Green 5-5, 1-3 away, last six L W L L W L, the latest an 86-83 home defeat to Miami (OH) on Wednesday.",
+  "pick": "Akron Zips",
+  "reads": 1,
+  "reason": "Akron are eight and three with three straight wins and no injuries; Bowling Green are five and five and one and three away.",
+  "sources": [
+   {
+    "title": "Covers: Bowling Green at Akron matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/388410"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:00:00Z"
+ },
  "ncaab|arkansas state red wolves|georgia southern eagles": {
   "at": "2026-12-19T06:44:51Z",
   "away": "Georgia Southern Eagles",
@@ -384,6 +405,85 @@
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
  },
+ "ncaab|drexel dragons|ualbany great danes": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "UAlbany Great Danes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Drexel Dragons",
+  "news": "No injuries listed for either side.",
+  "numbers": "Drexel 5-5 as of 15 December, last six W L L W L W, the latest 62-50 at NJIT; their game at Pittsburgh on 15 December is not in the record found. UAlbany 4-5 as of 1 December, three straight defeats; later results not found.",
+  "pick": "Drexel Dragons",
+  "reads": 1,
+  "reason": "No flag found: Drexel were five and five with three wins in six; UAlbany were four and five on a record three weeks old.",
+  "sources": [
+   {
+    "title": "Covers: Drexel Dragons schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/drexel-dragons"
+   },
+   {
+    "title": "Covers: UAlbany Great Danes schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/university-at-albany-great-danes"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:00:00Z"
+ },
+ "ncaab|east tennessee state buccaneers|unc greensboro spartans": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "UNC Greensboro Spartans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "East Tennessee State Buccaneers",
+  "news": "No injuries listed for either side.",
+  "numbers": "East Tennessee State 8-5, last six W L W W W W, the latest 84-66 v Northern Kentucky on 15 December. UNC Greensboro 4-8, last six all lost, the latest 76-61 at Seton Hall on 15 December.",
+  "pick": "East Tennessee State Buccaneers",
+  "reads": 1,
+  "reason": "East Tennessee State are eight and five with five wins in six; UNC Greensboro are four and eight after six straight defeats.",
+  "sources": [
+   {
+    "title": "Covers: East Tennessee State Buccaneers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/east-tennessee-state-buccaneers"
+   },
+   {
+    "title": "Covers: UNC Greensboro Spartans schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/unc-greensboro-spartans"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:00:00Z"
+ },
+ "ncaab|georgia tech yellow jackets|butler bulldogs": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Butler Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgia Tech Yellow Jackets",
+  "news": "Butler guard J. Jackson is questionable with a head injury; no injuries listed for Georgia Tech.",
+  "numbers": "Butler 6-5 as of 16 December, last six L L W W L W, the latest a 97-67 defeat at Providence. Georgia Tech 7-4 as of 12 December, last six W L L W L L. Each side has a later game not in the records found.",
+  "pick": "Butler Bulldogs",
+  "reads": 1,
+  "reason": "No flag found: Butler were six and five with three wins in six, Georgia Tech seven and four, and the game is at a neutral site.",
+  "sources": [
+   {
+    "title": "Covers: Butler Bulldogs schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/butler-bulldogs"
+   },
+   {
+    "title": "Covers: Butler Bulldogs injuries",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/butler-bulldogs/injuries"
+   },
+   {
+    "title": "Covers: Georgia Tech Yellow Jackets schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/georgia-tech-yellow-jackets"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:00:00Z"
+ },
  "ncaab|hampton pirates|maryland eastern shore hawks": {
   "at": "2026-12-19T06:55:32Z",
   "away": "Maryland Eastern Shore Hawks",
@@ -410,6 +510,37 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T19:00:00Z"
+ },
+ "ncaab|houston christian huskies|lsu new orleans privateers": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "LSU New Orleans Privateers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Houston Christian Huskies",
+  "news": "No injuries listed for either side; New Orleans last played on 13 December.",
+  "numbers": "Houston Christian 7-3 before Thursday's game with Nicholls, last six L L W W W L, the defeats at Southeastern Louisiana and McNeese. New Orleans 3-8 as of 14 December, last six all lost, two of them by a point in overtime to Grambling State.",
+  "pick": "Houston Christian Huskies",
+  "reads": 1,
+  "reason": "Houston Christian hosted Nicholls on Thursday night and play again on one day's rest; New Orleans have lost six straight.",
+  "sources": [
+   {
+    "title": "Covers: Houston Christian Huskies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/houston-christian-huskies"
+   },
+   {
+    "title": "Covers: New Orleans Privateers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/new-orleans-privateers"
+   },
+   {
+    "title": "Covers: Nicholls State at Houston Christian, 17 December 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389707"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:30:00Z"
  },
  "ncaab|idaho vandals|northwest indian redhawks": {
   "at": "2026-12-18T20:49:17Z",
@@ -655,6 +786,52 @@
   "sport": "ncaab",
   "start": "2026-12-19T20:00:00Z"
  },
+ "ncaab|northwestern state demons|mcneese cowboys": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "McNeese Cowboys",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Northwestern State Demons",
+  "news": "No injuries listed for either side.",
+  "numbers": "McNeese 9-2, last six all won, the latest 86-84 over Santa Clara on 14 December. Northwestern State 5-6, last six W L W W W L, the latest 72-65 at UT Martin on 14 December.",
+  "pick": "McNeese Cowboys",
+  "reads": 1,
+  "reason": "McNeese are nine and two with six straight wins and five days' rest; Northwestern State are five and six.",
+  "sources": [
+   {
+    "title": "Covers: McNeese Cowboys schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/mcneese-cowboys"
+   },
+   {
+    "title": "Covers: Northwestern State Demons schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/northwestern-state-demons"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T21:30:00Z"
+ },
+ "ncaab|ohio state buckeyes|kansas jayhawks": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Kansas Jayhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Ohio State Buckeyes",
+  "news": "Kansas guards D. Parker Jr. and M. Council Jr. and forward G. Mordini are out, two of them for the season; Ohio State guard J. Pippen is questionable with illness.",
+  "numbers": "Kansas 9-2, last six L W W W W L, the defeats at UConn and Houston; Tre White 16.7 a game. Ohio State 7-5, 6-2 at home, last six W L L W W L; John Mobley Jr. 19.8 a game.",
+  "pick": "Kansas Jayhawks",
+  "reads": 1,
+  "reason": "Kansas are nine and two with four wins in six and a week's rest; Ohio State are seven and five.",
+  "sources": [
+   {
+    "title": "Covers: Kansas at Ohio State matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390179"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T17:00:00Z"
+ },
  "ncaab|pacific tigers|southern jaguars": {
   "at": "2026-12-18T20:49:17Z",
   "away": "Southern Jaguars",
@@ -700,6 +877,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T19:30:00Z"
+ },
+ "ncaab|pennsylvania quakers|monmouth hawks": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Monmouth Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pennsylvania Quakers",
+  "news": "No injuries listed for either side.",
+  "numbers": "Penn 7-4 as of 7 December, last six W W W L W W; later results not found. Monmouth 1-10 as of 15 December, last six all lost, the latest 76-57 at Robert Morris.",
+  "pick": "Pennsylvania Quakers",
+  "reads": 1,
+  "reason": "Penn had seven wins from eleven and five in six on the latest record found; Monmouth had one win from eleven.",
+  "sources": [
+   {
+    "title": "Covers: Penn Quakers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-quakers"
+   },
+   {
+    "title": "Covers: Monmouth Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/monmouth-hawks"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T18:00:00Z"
  },
  "ncaab|pittsburgh panthers|georgia state panthers": {
   "at": "2026-12-18T20:49:17Z",
@@ -788,6 +990,56 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T03:00:00Z"
+ },
+ "ncaab|south dakota coyotes|chicago state cougars": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Chicago State Cougars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "South Dakota Coyotes",
+  "news": "No injuries listed for either side.",
+  "numbers": "South Dakota 7-7 as of 11 December, last six W L W L W W, the latest 65-58 at Montana. Chicago State 3-8 as of 5 December, last six L L W L L L, the latest an 89-53 defeat at Murray State. Later results not found.",
+  "pick": "South Dakota Coyotes",
+  "reads": 1,
+  "reason": "South Dakota had four wins in six on the latest record found; Chicago State had three wins from eleven, all their games away.",
+  "sources": [
+   {
+    "title": "Covers: South Dakota Coyotes schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/south-dakota-coyotes"
+   },
+   {
+    "title": "Covers: Chicago State Cougars schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/chicago-state-cougars"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T17:00:00Z"
+ },
+ "ncaab|south florida bulls|kennesaw state owls": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "Kennesaw State Owls",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "South Florida Bulls",
+  "news": "No injuries listed for either side.",
+  "numbers": "South Florida 8-3 as of 16 December, last six W W W W W L, the latest 81-77 at Dayton; their game with Alabama on Wednesday is not in the record found. Kennesaw State 7-3 as of 9 December, last six W W L L W L.",
+  "pick": "South Florida Bulls",
+  "reads": 1,
+  "reason": "South Florida had eight wins from eleven and five straight wins on the latest record found, including one at Dayton.",
+  "sources": [
+   {
+    "title": "Covers: South Florida Bulls schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/south-florida-bulls"
+   },
+   {
+    "title": "Covers: Kennesaw State Owls schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/kennesaw-state-owls"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:00:00Z"
  },
  "ncaab|southern illinois salukis|northern iowa panthers": {
   "at": "2026-12-18T20:49:17Z",
@@ -1030,6 +1282,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T19:00:00Z"
+ },
+ "ncaab|unlv rebels|smu mustangs": {
+  "at": "2026-12-19T06:57:10Z",
+  "away": "SMU Mustangs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UNLV Rebels",
+  "news": "No injuries listed for either side.",
+  "numbers": "SMU 10-2, last six W W W W L L, the latest 85-84 over Minnesota in overtime on 12 December. UNLV 6-3 as of 5 December, last six W W W L L L; later results not found. The game is listed at a neutral site.",
+  "pick": "SMU Mustangs",
+  "reads": 1,
+  "reason": "SMU are ten and two with four straight wins and a week's rest; UNLV were six and three on a record two weeks old.",
+  "sources": [
+   {
+    "title": "Covers: SMU Mustangs schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/smu-mustangs"
+   },
+   {
+    "title": "Covers: UNLV Runnin' Rebels schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/unlv-runnin-rebels"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:30:00Z"
  },
  "ncaab|usc trojans|jacksonville dolphins": {
   "at": "2026-12-19T06:53:03Z",
