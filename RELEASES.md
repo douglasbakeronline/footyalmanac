@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-mlb-recheck: MLB above quote, sixth look (tag pending)
+
+**What changed:** a note only, `claude/mlb-above-quote-recheck-2026-12-19.md`. No code or model change.
+**Evidence:** same 40 graded MLB rows (27 landed v 22.1, z +1.5); history's check window (3,626 games) runs over-quoted (60%+ 61.4% v 64.0%); settings already fitted 12 Nov.
+**Files:** claude/mlb-above-quote-recheck-2026-12-19.md, RELEASES.md.
+**Not changed:** sports.json, sports.py.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-19-opp-under6-fourth: Card legs with the opposition under 6, fourth read (tag pending)
 
 **What changed:** a note only. No code, no rule.
