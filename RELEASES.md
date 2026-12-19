@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-opp-under6-fourth: Card legs with the opposition under 6, fourth read (tag pending)
+
+**What changed:** a note only. No code, no rule.
+
+**Evidence:** live legs 49 of 76 v 56.0 expected (z -1.9). On football-data (14 Dec file) football legs under 6 land on the model in both seasons (66.1% v 65.3%, 74.2% v 64.5%); the surplus starts at 7 (7-12: 77.6% / 79.6% v 70.1% / 69.1%; 12+: 86.7% / 89.7%). `m7opp5` / `m7opp7` / `m7opp9` already read and under the gate (`m7opp7` pooled -0.34 a day, p(worse) 0.83). Gates: failed, nothing to ship.
+
+**Files:** `claude/card-opp-under6-fourth-read-2026-12-19.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_MODEL_OPP_MIN`, any Card rule, any model number.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-19-review-stake-only: the review stops naming `flatstake` a candidate (tag pending)
 
 **What changed for a reader.** The nightly Card review only. `flatstake` (live's own groups at one unit each) is no longer listed among the "Candidates beating live" or "Ahead of live at both prices": it led live (+0.24 a day, p(worse) 0.172, 105 legs) only because live loses and half the stake loses half as much; its return a unit staked is live's, -17.7%. It is named on a line of its own saying so.
