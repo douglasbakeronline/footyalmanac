@@ -78,5 +78,50 @@ class StalePostponed(unittest.TestCase):
         self.assertIn("the source may hold a postponed date: cze.1", s)
 
 
+def _row(d, h, a, hg=None, ag=None):
+    return {"date": d, "home": h, "away": a, "hg": hg, "ag": ag}
+
+
+class StaleRoundScored(unittest.TestCase):
+    """19 Dec 2026: Celtic v Hibernian (13 Dec) and Saint Johnstone v Rangers
+    (12 Dec) were named on every build with no API-Football status, while the
+    rest of their round was scored: postponed, not a missing result."""
+    fixtures = {"sco.1": [_row("2026-12-12", "Dundee United", "St Mirren", 0, 2),
+                          _row("2026-12-12", "Falkirk", "Aberdeen", 0, 0),
+                          _row("2026-12-12", "Saint Johnstone", "Rangers"),
+                          _row("2026-12-13", "Heart of Midlothian", "Motherwell", 3, 0),
+                          _row("2026-12-13", "Celtic", "Hibernian")],
+                "rou.1": [_row("2026-12-18", "Farul Constanta", "FC Arges"),
+                          _row("2026-12-18", "CFR Cluj", "Corvinul"),
+                          _row("2026-12-14", "Rapid", "Dinamo", 1, 1)]}
+    rows = [("sco.1", "2026-12-13", "Celtic", "Hibernian"),
+            ("sco.1", "2026-12-12", "Saint Johnstone", "Rangers"),
+            ("rou.1", "2026-12-18", "Farul Constanta", "FC Arges")]
+
+    def test_round_scored_marks_only_scored_rounds(self):
+        got = build.stale_round_scored(self.rows, self.fixtures)
+        self.assertEqual(set(got), set(self.rows[:2]))
+        self.assertEqual(got[self.rows[0]], 3)   # 12 and 13 Dec scored around it
+
+    def test_one_scored_game_is_not_enough(self):
+        fx = {"sco.1": [_row("2026-12-13", "Hearts", "Motherwell", 3, 0),
+                        _row("2026-12-13", "Celtic", "Hibernian")]}
+        self.assertEqual(build.stale_round_scored(self.rows[:1], fx), {})
+
+    def test_line_names_the_mark_and_counts(self):
+        got = build.stale_round_scored(self.rows, self.fixtures)
+        s = build.stale_unplayed_line(self.rows, date(2026, 12, 19), {}, got)
+        self.assertIn("Celtic v Hibernian (round scored without it: likely postponed)", s)
+        self.assertIn("2 with their round scored around them", s)
+        self.assertIn("Farul Constanta v FC Arges;", s + ";")
+        self.assertNotIn("FC Arges (round", s)
+
+    def test_dead_mark_wins_over_round_mark(self):
+        dead = {self.rows[0]: "PST"}
+        s = build.stale_unplayed_line(self.rows[:1], date(2026, 12, 19), dead, {self.rows[0]: 3})
+        self.assertIn("Celtic v Hibernian (PST at API-Football)", s)
+        self.assertNotIn("round scored", s)
+
+
 if __name__ == "__main__":
     unittest.main()
