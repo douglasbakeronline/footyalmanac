@@ -1,12 +1,12 @@
 {
- "graded": "2026-12-19T13:37:31Z",
+ "graded": "2026-12-19T14:19:46Z",
  "overall": {
-  "groups": 166,
+  "groups": 167,
   "settled": 163,
   "won": 50,
   "z": -1.91,
   "lost": 113,
-  "pending": 3,
+  "pending": 4,
   "legs": 553,
   "legsWon": 397,
   "returned": 124.95,
@@ -19,7 +19,7 @@
   "unitsReturned": 151.85,
   "unitsReturnedBest": 155.93,
   "clv": {
-   "n": 279,
+   "n": 281,
    "shortened": 100,
    "drifted": 112,
    "mean": -0.0022
@@ -75,12 +75,12 @@
   }
  },
  "cardLive": {
-  "groups": 23,
+  "groups": 24,
   "settled": 22,
   "won": 3,
   "z": -2.68,
   "lost": 19,
-  "pending": 1,
+  "pending": 2,
   "legs": 66,
   "legsWon": 40,
   "returned": 8.09,
@@ -93,10 +93,10 @@
   "unitsReturned": 16.18,
   "unitsReturnedBest": 16.7,
   "clv": {
-   "n": 40,
+   "n": 42,
    "shortened": 11,
    "drifted": 17,
-   "mean": -0.0069
+   "mean": -0.0065
   }
  },
  "cardLiveRule": 14,
@@ -941,12 +941,12 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 61,
+   "groups": 62,
    "settled": 60,
    "won": 15,
    "z": -2.28,
    "lost": 45,
-   "pending": 1,
+   "pending": 2,
    "legs": 179,
    "legsWon": 119,
    "returned": 35.84,
@@ -959,10 +959,10 @@
    "unitsReturned": 62.74,
    "unitsReturnedBest": 63.78,
    "clv": {
-    "n": 123,
+    "n": 125,
     "shortened": 38,
     "drifted": 48,
-    "mean": -0.0064
+    "mean": -0.0063
    }
   },
   "Card 3x": {
@@ -1258,12 +1258,12 @@
   }
  },
  "card": {
-  "groups": 67,
+  "groups": 68,
   "settled": 66,
   "won": 17,
   "z": -1.86,
   "lost": 49,
-  "pending": 1,
+  "pending": 2,
   "legs": 198,
   "legsWon": 128,
   "returned": 46.7,
@@ -1276,10 +1276,10 @@
   "unitsReturned": 71.51,
   "unitsReturnedBest": 72.7,
   "clv": {
-   "n": 138,
+   "n": 140,
    "shortened": 46,
    "drifted": 55,
-   "mean": -0.0048
+   "mean": -0.0047
   }
  },
  "cardWide": {
@@ -1645,12 +1645,12 @@
    }
   },
   "14": {
-   "groups": 23,
+   "groups": 24,
    "settled": 22,
    "won": 3,
    "z": -2.68,
    "lost": 19,
-   "pending": 1,
+   "pending": 2,
    "legs": 66,
    "legsWon": 40,
    "returned": 8.09,
@@ -1663,21 +1663,21 @@
    "unitsReturned": 16.18,
    "unitsReturnedBest": 16.7,
    "clv": {
-    "n": 40,
+    "n": 42,
     "shortened": 11,
     "drifted": 17,
-    "mean": -0.0069
+    "mean": -0.0065
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 51,
+   "groups": 52,
    "settled": 50,
    "won": 13,
    "z": -1.81,
    "lost": 37,
-   "pending": 1,
+   "pending": 2,
    "legs": 149,
    "legsWon": 99,
    "returned": 34.48,
@@ -1690,10 +1690,10 @@
    "unitsReturned": 59.29,
    "unitsReturnedBest": 60.26,
    "clv": {
-    "n": 92,
+    "n": 94,
     "shortened": 28,
     "drifted": 37,
-    "mean": -0.0039
+    "mean": -0.0038
    }
   },
   "Daytime": {
@@ -2115,6 +2115,92 @@
        "status": "pending",
        "result": null,
        "opp": 5.02,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 2,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.63,
+     "p": 0.3938,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-19T14:00:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "Stormers",
+       "event": "Stormers v Lions",
+       "sport": "rugby",
+       "comp": "URC",
+       "when": "2026-12-19T14:00Z",
+       "odds": 1.19,
+       "best": 1.19,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8344,
+       "status": "pending",
+       "result": null,
+       "opp": 4.62,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Dorking Wanderers",
+       "event": "Dorking Wanderers v Maidenhead",
+       "sport": "football",
+       "comp": "National League South",
+       "when": "2026-12-19T15:00:00Z",
+       "odds": 1.66,
+       "best": 1.67,
+       "lastOdds": 1.66,
+       "lockOdds": 1.66,
+       "lockBest": 1.67,
+       "lockBook": "William Hill",
+       "est": false,
+       "p": 0.663,
+       "status": "pending",
+       "result": null,
+       "opp": 3.97,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Connacht",
+       "event": "Connacht v Edinburgh",
+       "sport": "rugby",
+       "comp": "URC",
+       "when": "2026-12-19T19:45Z",
+       "odds": 1.33,
+       "best": 1.33,
+       "lastOdds": 1.33,
+       "lockOdds": 1.33,
+       "lockBest": 1.33,
+       "lockBook": "Bet365",
+       "est": false,
+       "p": 0.7119,
+       "status": "pending",
+       "result": null,
+       "opp": 3.39,
        "rule12Fault": null,
        "r12": false
       }

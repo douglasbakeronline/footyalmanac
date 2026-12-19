@@ -650,7 +650,7 @@
      "firstOdds": 1.18,
      "lastOdds": 1.17,
      "lastBest": 1.16,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:17:42Z"
     },
     {
@@ -850,7 +850,7 @@
      "firstOdds": 1.13,
      "lastOdds": 1.16,
      "lastBest": 1.17,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:15:39Z"
     },
     {
@@ -1015,8 +1015,8 @@
      "firstOdds": 1.14,
      "lastOdds": 1.14,
      "lastBest": 1.14,
-     "lastAt": "2026-12-19T13:36:53Z",
-     "lastPricedAt": "2026-12-19T13:37:28Z"
+     "lastAt": "2026-12-19T14:19:16Z",
+     "lastPricedAt": "2026-12-19T14:19:43Z"
     }
    ],
    "tested": 0.4299,
@@ -1478,7 +1478,7 @@
      "firstOdds": 1.36,
      "lastOdds": 1.36,
      "lastBest": 1.36,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:17:35Z"
     },
     {
@@ -1674,7 +1674,7 @@
      "firstOdds": 1.18,
      "lastOdds": 1.17,
      "lastBest": 1.16,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:17:42Z"
     },
     {
@@ -1904,7 +1904,7 @@
      "firstOdds": 1.16,
      "lastOdds": 1.16,
      "lastBest": 1.17,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:15:39Z"
     }
    ],
@@ -2355,7 +2355,7 @@
      "firstOdds": 1.51,
      "lastOdds": 1.52,
      "lastBest": 1.55,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:15:39Z",
      "lockPrice": {
       "odds": 1.52,
@@ -2557,7 +2557,7 @@
      "firstOdds": 1.22,
      "lastOdds": 1.17,
      "lastBest": 1.16,
-     "lastAt": "2026-12-19T13:36:53Z",
+     "lastAt": "2026-12-19T14:19:16Z",
      "lastPricedAt": "2026-12-19T13:17:42Z",
      "lockPrice": {
       "odds": 1.17,
@@ -2570,6 +2570,660 @@
    "status": "underway",
    "checked": "2026-12-19T13:16:37Z",
    "archivedAt": "2026-12-19T13:36:53Z"
+  },
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 2,
+   "first": "2026-12-18T11:09:30Z",
+   "lockAt": "2026-12-19T14:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [],
+   "bookOdds": null,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.63,
+   "p": 0.3938,
+   "implied": 0.3806,
+   "bestOdds": 2.64,
+   "legs": [
+    {
+     "sport": "rugby",
+     "event": "Stormers v Lions",
+     "home": "Stormers",
+     "away": "Lions",
+     "pick": "Stormers",
+     "comp": "URC",
+     "when": "2026-12-19T14:00Z",
+     "date": "2026-12-19",
+     "id": "604083",
+     "pModel": 0.8344,
+     "p": 0.8344,
+     "hit": 0.8444,
+     "n": 225,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604083",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-19T14:00Z",
+      "home": "Stormers",
+      "away": "Lions",
+      "neutral": false,
+      "pHome": 0.8344,
+      "pick": "Stormers",
+      "confidence": 0.8344,
+      "tier": "Strong",
+      "eloH": 1644,
+      "eloA": 1513,
+      "gamesH": 79,
+      "gamesA": 76,
+      "hfa": 150,
+      "eloDiff": 281.0,
+      "wary": null,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.793,
+       "n": 87,
+       "cumHit": 0.8444,
+       "cumN": 225
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "17-31",
+        "opp": "Bordeaux Begles",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "24-38",
+        "opp": "Sharks",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "W",
+        "score": "33-7",
+        "opp": "Ulster",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "52-40",
+        "opp": "Scarlets",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "r": "W",
+        "score": "39-22",
+        "opp": "Sharks",
+        "home": true,
+        "date": "2026-10-10"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "7-28",
+        "opp": "Stade Toulousain",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "r": "W",
+        "score": "39-30",
+        "opp": "Bulls",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "20-29",
+        "opp": "Glasgow Warriors",
+        "home": false,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "L",
+        "score": "10-31",
+        "opp": "Edinburgh",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "15-57",
+        "opp": "Bulls",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 3,
+       "d": 0
+      },
+      "recordA": {
+       "w": 3,
+       "l": 4,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-02-28",
+        "home": "Lions",
+        "away": "Stormers",
+        "score": "24-10"
+       },
+       {
+        "date": "2025-12-20",
+        "home": "Stormers",
+        "away": "Lions",
+        "score": "34-27"
+       },
+       {
+        "date": "2025-02-15",
+        "home": "Lions",
+        "away": "Stormers",
+        "score": "30-23"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.19,
+     "best": 1.18,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.0737,
+     "opp": 4.62,
+     "bookOdds": {
+      "Bet365": 1.18
+     },
+     "pricedAt": "2026-12-19T13:17:22Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.8403,
+     "pTested": 0.793,
+     "fair": 0.7826,
+     "edge": -0.0687,
+     "context": {
+      "at": "2026-12-19T00:26:29Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-sonnet-5-5",
+      "news": "Stormers bring back several Springboks, though Kolbe is out. Lions captain Horn and Chamberlain are fit to start, but locks Delport and Oosthuizen and Ethan Adams are out.",
+      "numbers": "Stormers are 6th on 22 points (4 wins, 2 losses, 190 points for, 139 against). Lions are 11th on 14 points (3 wins, 3 losses, 146 for, 192 against). Stormers have lost to the Sharks 38-24 and Bordeaux 31-17 but beat Scarlets 52-40 and Bristol. Lions beat the Bulls 39-30 but lost to Toulouse. I could not confirm a full six-game run for either side.",
+      "reads": 1,
+      "reason": "Stormers are sixth against eleventh-placed Lions, have won the last three Cape Town meetings, and get Feinberg-Mngomezulu, De Villiers, Fouché and Kolisi back. Lions are missing locks.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Sacha Feinberg-Mngomezulu back in action as Stormers stack team for Lions derby",
+        "url": "https://iol.co.za/sport/rugby/urc/2026-12-17-sacha-feinberg-mngomezulu-back-in-action-as-stormers-stack-team-for-lions-derby"
+       },
+       {
+        "title": "Lions duo fit to face Stormers in derby clash",
+        "url": "https://www.kickoff.com/rugby/urc/lions-team-van-rooyen-names-side-for-stormers-derby"
+       },
+       {
+        "title": "2026/27 URC: Stormers Vs Lions",
+        "url": "https://blog.hollywoodbets.net/rugby/united-rugby-championship/2026-27-urc-stormers-vs-lions-predictions-tactical-overview-preview-more/"
+       },
+       {
+        "title": "United Rugby Championship Standings 2026",
+        "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "firstOdds": 1.15
+    },
+    {
+     "sport": "football",
+     "event": "Dorking Wanderers v Maidenhead",
+     "home": "Dorking Wanderers",
+     "away": "Maidenhead",
+     "side": "h",
+     "pick": "Dorking Wanderers",
+     "code": "en.6s",
+     "comp": "National League South",
+     "country": "England",
+     "when": "2026-12-19T15:00:00Z",
+     "date": "2026-12-19",
+     "pModel": 0.663,
+     "p": 0.663,
+     "fx": {
+      "u21Side": false,
+      "league": "en.6s",
+      "leagueName": "National League South",
+      "short": "NLS",
+      "country": "England",
+      "iso": "eng",
+      "tier": 6,
+      "order": 175,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-19",
+      "time": "15:00",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home": {
+       "name": "Dorking Wanderers",
+       "att": 1.354,
+       "def": 1.026,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "DWLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 48,
+        "W": 24,
+        "D": 10,
+        "L": 14,
+        "GF": 82,
+        "GA": 65,
+        "GD": 17,
+        "Pts": 82,
+        "PPG": 1.708
+       },
+       "now": {
+        "P": 20,
+        "W": 10,
+        "D": 7,
+        "L": 3,
+        "GF": 45,
+        "GA": 32,
+        "GD": 13,
+        "Pts": 37,
+        "PPG": 1.85
+       }
+      },
+      "away": {
+       "name": "Maidenhead",
+       "att": 0.816,
+       "def": 1.034,
+       "played": 21,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League South",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "DLLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 47,
+        "W": 22,
+        "D": 11,
+        "L": 14,
+        "GF": 66,
+        "GA": 43,
+        "GD": 23,
+        "Pts": 77,
+        "PPG": 1.638
+       },
+       "now": {
+        "P": 21,
+        "W": 3,
+        "D": 8,
+        "L": 10,
+        "GF": 23,
+        "GA": 37,
+        "GD": -14,
+        "Pts": 17,
+        "PPG": 0.81
+       }
+      },
+      "p": {
+       "h": 0.663,
+       "d": 0.1939,
+       "a": 0.1431
+      },
+      "xg": [
+       2.38,
+       1.0
+      ],
+      "btts": 0.5543,
+      "over25": 0.5741,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.663,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.5481,
+        0.2228,
+        0.2291
+       ],
+       "best": [
+        1.67,
+        4.1,
+        4.1
+       ],
+       "avg": [
+        1.66,
+        4.08,
+        3.97
+       ],
+       "ev": [
+        0.1072,
+        -0.205,
+        -0.4133
+       ],
+       "src": "API-Football",
+       "books": 6
+      },
+      "rank": 33,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.65,
+       "to": 0.7,
+       "hit": 0.8148,
+       "n": 54,
+       "cumHit": 0.7767,
+       "cumN": 103,
+       "season": "2026-27"
+      },
+      "edge": null
+     },
+     "hit": 0.7767,
+     "n": 103,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1939,
+     "multOnly": false,
+     "odds": 1.66,
+     "best": 1.67,
+     "books": 6,
+     "opp": 3.97,
+     "draw": 4.08,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.67,
+      "Bet365": 1.67,
+      "BetVictor": 1.65
+     },
+     "margin": 1.1003,
+     "pricedAt": "2026-12-19T13:15:39Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.6024,
+     "pTested": 0.663,
+     "fair": 0.5475,
+     "edge": -0.0912,
+     "context": {
+      "at": "2026-12-19T00:26:29Z",
+      "call": "doubt",
+      "flags": [
+       "manager"
+      ],
+      "model": "claude-sonnet-5-5",
+      "news": "Nothing significant on injuries or suspensions, and no confirmed line-ups were found; the news is Maidenhead's new manager, Steve Pitt, arriving from Braintree Town.",
+      "numbers": "Dorking Wanderers are 6th with 37 points from 20 games and a goal record of 45 for, 32 against. Their latest results are W 2-1 at Folkestone, W 3-0 at Dagenham, L 2-5 at Tonbridge, W 2-1 at home on 28 November and D 2-2 at Farnborough. Maidenhead are 19th with 17 points from 21 games (3 wins, 8 draws, 10 losses), 23 for and 37 against, and they drew 1-1 and 2-2 in November.",
+      "reads": 1,
+      "reason": "Maidenhead have just appointed Steve Pitt as manager, so a new-boss reaction is possible, though Dorking are sixth and Maidenhead 19th with 17 points.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Enterprise National League South - Football Web Pages",
+        "url": "https://www.footballwebpages.co.uk/national-league-south"
+       },
+       {
+        "title": "Dorking Wanderers first team results",
+        "url": "https://dwfc.co.uk/results/first-team/"
+       },
+       {
+        "title": "Dorking Wanderers vs Maidenhead United, 2026-12-19 - Telefootball",
+        "url": "https://www.telefootball.net/US/Dorking-Wanderers-Maidenhead-United-2026-12-19-687634.html"
+       },
+       {
+        "title": "Report: Rogalski's late goal steals Dorking three points - Folkestone Invicta",
+        "url": "https://folkestoneinvictafc.co.uk/2026/12/report-rogalskis-late-goal-steals-dorking-three-points/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "firstOdds": 1.5,
+     "lastOdds": 1.66,
+     "lastBest": 1.67,
+     "lastAt": "2026-12-19T14:19:16Z",
+     "lastPricedAt": "2026-12-19T13:15:39Z",
+     "lockPrice": {
+      "odds": 1.66,
+      "best": 1.67,
+      "book": "William Hill",
+      "at": "2026-12-19T14:19:16Z"
+     }
+    },
+    {
+     "sport": "rugby",
+     "event": "Connacht v Edinburgh",
+     "home": "Connacht",
+     "away": "Edinburgh",
+     "pick": "Connacht",
+     "comp": "URC",
+     "when": "2026-12-19T19:45Z",
+     "date": "2026-12-19",
+     "id": "604087",
+     "pModel": 0.7119,
+     "p": 0.7119,
+     "hit": 0.8024,
+     "n": 420,
+     "list": false,
+     "reserve": true,
+     "multOnly": false,
+     "listOff": false,
+     "fx": {
+      "id": "604087",
+      "sport": "rugby",
+      "label": "URC",
+      "feed": "rugby/270557",
+      "when": "2026-12-19T19:45Z",
+      "home": "Connacht",
+      "away": "Edinburgh",
+      "neutral": false,
+      "pHome": 0.7119,
+      "pick": "Connacht",
+      "confidence": 0.7119,
+      "tier": "Strong",
+      "eloH": 1530,
+      "eloA": 1523,
+      "gamesH": 79,
+      "gamesA": 80,
+      "hfa": 150,
+      "eloDiff": 157.2,
+      "wary": null,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.75,
+       "hit": 0.7321,
+       "n": 97,
+       "cumHit": 0.8024,
+       "cumN": 420
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "28-19",
+        "opp": "Exeter Chiefs",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "34-24",
+        "opp": "Scarlets",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "r": "L",
+        "score": "5-50",
+        "opp": "Leinster",
+        "home": true,
+        "date": "2026-10-30"
+       },
+       {
+        "r": "W",
+        "score": "48-27",
+        "opp": "Zebre",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "L",
+        "score": "19-36",
+        "opp": "Glasgow Warriors",
+        "home": false,
+        "date": "2026-10-09"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "20-22",
+        "opp": "Vannes",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "W",
+        "score": "26-21",
+        "opp": "Dragons",
+        "home": true,
+        "date": "2026-12-04"
+       },
+       {
+        "r": "L",
+        "score": "12-31",
+        "opp": "Benetton Treviso",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "r": "W",
+        "score": "31-10",
+        "opp": "Lions",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "r": "W",
+        "score": "29-12",
+        "opp": "Zebre",
+        "home": false,
+        "date": "2026-10-10"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 3,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 2,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-05-15",
+        "home": "Edinburgh",
+        "away": "Connacht",
+        "score": "5-26"
+       },
+       {
+        "date": "2025-05-10",
+        "home": "Connacht",
+        "away": "Edinburgh",
+        "score": "21-31"
+       },
+       {
+        "date": "2023-11-11",
+        "home": "Edinburgh",
+        "away": "Connacht",
+        "score": "25-22"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.33,
+     "best": 1.33,
+     "bestBook": "Bet365",
+     "books": 4,
+     "margin": 1.072,
+     "opp": 3.39,
+     "bookOdds": {
+      "Bet365": 1.33
+     },
+     "pricedAt": "2026-12-19T13:18:30Z",
+     "src": "API-Sports, average of 4 bookmakers",
+     "implied": 0.7519,
+     "pTested": 0.7119,
+     "fair": 0.7014,
+     "edge": -0.0671,
+     "basis": "model",
+     "firstOdds": 1.37,
+     "lastOdds": 1.33,
+     "lastBest": 1.33,
+     "lastAt": "2026-12-19T14:19:16Z",
+     "lastPricedAt": "2026-12-19T13:18:30Z",
+     "lockPrice": {
+      "odds": 1.33,
+      "best": 1.33,
+      "book": "Bet365",
+      "at": "2026-12-19T14:19:16Z"
+     }
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-19T13:36:53Z",
+   "archivedAt": "2026-12-19T14:19:16Z"
   }
  ]
 }
