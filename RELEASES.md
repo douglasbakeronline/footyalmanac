@@ -3,6 +3,9 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-card-locate: The Card's 0.619 return located, no change (tag pending)
+
+**What changed:** a dated note only. **Evidence:** rule 14's 22 groups 3 won (z -2.68); legs football 22/34 v 24.25, NBA 12/22 v 16.97 (z -2.55), rugby 5/7, tennis 1/3. NBA is under the 50-leg tripwire; no other class has 50+ legs losing, so no variant was registered. **Files:** claude/card-return-locate-2026-12-19.md. **Not changed:** every Card constant. **Roll back:** delete the note.
 
 ## 2026-12-19-edge-filter: Edge on the Daily List's filter row (tag pending)
 
