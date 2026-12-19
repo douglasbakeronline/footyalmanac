@@ -1,0 +1,735 @@
+{
+ "day": "2026-12-19",
+ "sentAt": "2026-12-19T07:13:34Z",
+ "subject": "The Daily List, Sat 19 Dec: 18 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "UNC Wilmington Seahawks",
+   "away": "Radford Highlanders",
+   "pick": "UNC Wilmington Seahawks",
+   "comp": "NCAA",
+   "start": "2026-12-19T19:00:00Z",
+   "timed": true,
+   "conf": 0.9184,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.15,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Hampton Pirates",
+   "away": "Maryland Eastern Shore Hawks",
+   "pick": "Hampton Pirates",
+   "comp": "NCAA",
+   "start": "2026-12-19T19:00:00Z",
+   "timed": true,
+   "conf": 0.9049,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "rugby",
+   "home": "Leicester Tigers",
+   "away": "Sale Sharks",
+   "pick": "Leicester Tigers",
+   "comp": "Premiership",
+   "start": "2026-12-19T15:05:00Z",
+   "timed": true,
+   "conf": 0.9039,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.18,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Penn State Nittany Lions",
+   "away": "Lafayette Leopards",
+   "pick": "Penn State Nittany Lions",
+   "comp": "NCAA",
+   "start": "2026-12-19T19:30:00Z",
+   "timed": true,
+   "conf": 0.8987,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Northern Illinois Huskies",
+   "away": "Eastern Illinois Panthers",
+   "pick": "Northern Illinois Huskies",
+   "comp": "NCAA",
+   "start": "2026-12-19T20:00:00Z",
+   "timed": true,
+   "conf": 0.8887,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.09,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "rugby",
+   "home": "Northampton Saints",
+   "away": "Exeter Chiefs",
+   "pick": "Northampton Saints",
+   "comp": "Premiership",
+   "start": "2026-12-19T17:30:00Z",
+   "timed": true,
+   "conf": 0.8886,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.09,
+    "not_hill": false
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "rugby",
+   "home": "La Rochelle",
+   "away": "Castres Olympique",
+   "pick": "La Rochelle",
+   "comp": "Top 14",
+   "start": "2026-12-19T15:35:00Z",
+   "timed": true,
+   "conf": 0.8835,
+   "tested": 0.8768,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "FC Barcelona",
+   "away": "Real Sociedad de Fútbol",
+   "pick": "FC Barcelona",
+   "comp": "Spain La Liga",
+   "start": "2026-12-19T20:00:00Z",
+   "timed": true,
+   "conf": 0.8822,
+   "tested": 0.8397,
+   "px": {
+    "label": "Hill",
+    "price": 1.17
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Arkansas State Red Wolves",
+   "away": "Georgia Southern Eagles",
+   "pick": "Arkansas State Red Wolves",
+   "comp": "NCAA",
+   "start": "2026-12-19T20:00:00Z",
+   "timed": true,
+   "conf": 0.8711,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Altyn Asyr",
+   "away": "Merw",
+   "pick": "Altyn Asyr",
+   "comp": "Turkmenistan Ýokary Liga",
+   "start": "2026-12-19T16:00:00Z",
+   "timed": true,
+   "conf": 0.8701,
+   "tested": 0.8997,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Lijabatho",
+   "away": "Limkokwing University",
+   "pick": "Lijabatho",
+   "comp": "Lesotho Premier League",
+   "start": "2026-12-19T10:15:00Z",
+   "timed": true,
+   "conf": 0.8681,
+   "tested": 0.8997,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "rugby",
+   "home": "Cardiff Blues",
+   "away": "Dragons",
+   "pick": "Cardiff Blues",
+   "comp": "URC",
+   "start": "2026-12-19T15:00:00Z",
+   "timed": true,
+   "conf": 0.8671,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.36,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Tulsa Golden Hurricane",
+   "away": "Utah State Aggies",
+   "pick": "Utah State Aggies",
+   "comp": "NCAA",
+   "start": "2026-12-20T01:30:00Z",
+   "timed": true,
+   "conf": 0.8638,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Miami (OH) RedHawks",
+   "away": "Ball State Cardinals",
+   "pick": "Miami (OH) RedHawks",
+   "comp": "NCAA",
+   "start": "2026-12-19T18:00:00Z",
+   "timed": true,
+   "conf": 0.8582,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.1
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "St. John's Red Storm",
+   "away": "DePaul Blue Demons",
+   "pick": "St. John's Red Storm",
+   "comp": "NCAA",
+   "start": "2026-12-20T01:30:00Z",
+   "timed": true,
+   "conf": 0.8573,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Longwood Lancers",
+   "away": "Morgan State Bears",
+   "pick": "Longwood Lancers",
+   "comp": "NCAA",
+   "start": "2026-12-19T20:00:00Z",
+   "timed": true,
+   "conf": 0.8561,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Grenades",
+   "away": "All Saints United",
+   "pick": "Grenades",
+   "comp": "Antigua And Barbuda Premier Division",
+   "start": "2026-12-19T23:00:00Z",
+   "timed": true,
+   "conf": 0.7951,
+   "tested": 0.8229,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Xanthi",
+   "away": "Aetos Orfani",
+   "pick": "Xanthi",
+   "comp": "Greece Gamma Ethniki - Group 1",
+   "start": "2026-12-19T13:00:00Z",
+   "timed": true,
+   "conf": 0.7713,
+   "tested": 0.8229,
+   "px": {
+    "label": "Avg",
+    "price": 1.23,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.22,
+  "hill": null,
+  "stake": 1,
+  "p": 0.4102,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Xanthi",
+    "event": "Xanthi v Aetos Orfani",
+    "sport": "football",
+    "comp": "Gamma Ethniki - Group 1",
+    "when": "2026-12-19T13:00:00Z",
+    "p": 0.7713,
+    "odds": 1.23,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Stormers",
+    "event": "Stormers v Lions",
+    "sport": "rugby",
+    "comp": "URC",
+    "when": "2026-12-19T14:00Z",
+    "p": 0.8344,
+    "odds": 1.19,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Leicester Tigers",
+    "event": "Leicester Tigers v Sale Sharks",
+    "sport": "rugby",
+    "comp": "Premiership",
+    "when": "2026-12-19T15:05Z",
+    "p": 0.9039,
+    "odds": 1.18,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "FC Barcelona",
+    "event": "FC Barcelona v Real Sociedad de Fútbol",
+    "sport": "football",
+    "comp": "La Liga",
+    "when": "2026-12-19T20:00:00Z",
+    "p": 0.8822,
+    "odds": 1.13,
+    "hill": 1.12,
+    "est": false
+   },
+   {
+    "pick": "Seattle Seahawks",
+    "event": "Philadelphia Eagles v Seattle Seahawks",
+    "sport": "nfl",
+    "comp": "NFL",
+    "when": "2026-12-19T22:00Z",
+    "p": 0.7993,
+    "odds": 1.14,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [
+  {
+   "name": "Card 2x",
+   "seq": 1,
+   "odds": 2.55,
+   "hill": null,
+   "stake": 2,
+   "p": 0.3592,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Lyon",
+     "event": "Lyon v Toulon",
+     "sport": "rugby",
+     "comp": "Top 14",
+     "when": "2026-12-19T13:30Z",
+     "p": 0.6501,
+     "odds": 1.43,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "Buxton",
+     "event": "Buxton v Southport",
+     "sport": "football",
+     "comp": "National League North",
+     "when": "2026-12-19T15:00:00Z",
+     "p": 0.6112,
+     "odds": 1.51,
+     "hill": 1.53,
+     "est": false
+    },
+    {
+     "pick": "Leicester Tigers",
+     "event": "Leicester Tigers v Sale Sharks",
+     "sport": "rugby",
+     "comp": "Premiership",
+     "when": "2026-12-19T15:05Z",
+     "p": 0.9039,
+     "odds": 1.18,
+     "hill": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "name": "Card 2x",
+   "seq": 2,
+   "odds": 2.37,
+   "hill": null,
+   "stake": 2,
+   "p": 0.3938,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Stormers",
+     "event": "Stormers v Lions",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-19T14:00Z",
+     "p": 0.8344,
+     "odds": 1.19,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "Dorking Wanderers",
+     "event": "Dorking Wanderers v Maidenhead",
+     "sport": "football",
+     "comp": "National League South",
+     "when": "2026-12-19T15:00:00Z",
+     "p": 0.663,
+     "odds": 1.5,
+     "hill": 1.53,
+     "est": false
+    },
+    {
+     "pick": "Connacht",
+     "event": "Connacht v Edinburgh",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-19T19:45Z",
+     "p": 0.7119,
+     "odds": 1.33,
+     "hill": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "name": "Card 2x",
+   "seq": 3,
+   "odds": 2.76,
+   "hill": null,
+   "stake": 2,
+   "p": 0.5632,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Cardiff Blues",
+     "event": "Cardiff Blues v Dragons",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-19T15:00Z",
+     "p": 0.8671,
+     "odds": 1.36,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "Sharks",
+     "event": "Sharks v Bulls",
+     "sport": "rugby",
+     "comp": "URC",
+     "when": "2026-12-19T16:30Z",
+     "p": 0.7362,
+     "odds": 1.75,
+     "hill": null,
+     "est": false
+    },
+    {
+     "pick": "FC Barcelona",
+     "event": "FC Barcelona v Real Sociedad de Fútbol",
+     "sport": "football",
+     "comp": "La Liga",
+     "when": "2026-12-19T20:00:00Z",
+     "p": 0.8822,
+     "odds": 1.16,
+     "hill": 1.17,
+     "est": false
+    }
+   ]
+  }
+ ],
+ "cardShort": null,
+ "edge": [
+  {
+   "pick": "Bayer 04 Leverkusen",
+   "opp": "Eintracht Frankfurt",
+   "oppOdds": 5.3,
+   "comp": "Bundesliga",
+   "kickoff": null,
+   "odds": 1.45,
+   "best": 1.48
+  },
+  {
+   "pick": "Atiker Konyaspor",
+   "opp": "Eyüpspor",
+   "oppOdds": 8.94,
+   "comp": "Super Lig",
+   "kickoff": "2026-12-19T10:30:00Z",
+   "odds": 1.3,
+   "best": 1.33
+  },
+  {
+   "pick": "Swansea City",
+   "opp": "Preston North End",
+   "oppOdds": 5.54,
+   "comp": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z",
+   "odds": 1.53,
+   "best": 1.56
+  },
+  {
+   "pick": "Sevilla",
+   "opp": "Real Racing Club de Santander",
+   "oppOdds": 5.22,
+   "comp": "La Liga",
+   "kickoff": "2026-12-19T13:00:00Z",
+   "odds": 1.53,
+   "best": 1.57
+  },
+  {
+   "pick": "Partick Thistle",
+   "opp": "Ayr United",
+   "oppOdds": 5.63,
+   "comp": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "odds": 1.44,
+   "best": 1.46
+  },
+  {
+   "pick": "York City",
+   "opp": "Crawley Town",
+   "oppOdds": 6.14,
+   "comp": "League Two",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "odds": 1.4,
+   "best": 1.44
+  },
+  {
+   "pick": "Middlesbrough",
+   "opp": "Portsmouth",
+   "oppOdds": 6.93,
+   "comp": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "odds": 1.41,
+   "best": 1.44
+  },
+  {
+   "pick": "Galatasaray",
+   "opp": "Aytemiz Alanyaspor",
+   "oppOdds": 11.09,
+   "comp": "Super Lig",
+   "kickoff": "2026-12-19T16:00:00Z",
+   "odds": 1.18,
+   "best": 1.22
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "f|es.1|2026-12-19|FC Barcelona|Real Sociedad de Fútbol",
+    "sport": "football",
+    "pick": "FC Barcelona",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "start": "2026-12-19T20:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8822,
+    "chance": 0.793,
+    "price": null,
+    "est": 1.1
+   },
+   {
+    "key": "s|604084|Cardiff Blues|Dragons",
+    "sport": "rugby",
+    "pick": "Cardiff Blues",
+    "home": "Cardiff Blues",
+    "away": "Dragons",
+    "start": "2026-12-19T15:00:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.8671,
+    "chance": 0.7368,
+    "price": null,
+    "est": 1.26
+   },
+   {
+    "key": "s|604646|Leicester Tigers|Sale Sharks",
+    "sport": "rugby",
+    "pick": "Leicester Tigers",
+    "home": "Leicester Tigers",
+    "away": "Sale Sharks",
+    "start": "2026-12-19T15:05:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.9039,
+    "chance": 0.7368,
+    "price": null,
+    "est": 1.26
+   },
+   {
+    "key": "s|604441|La Rochelle|Castres Olympique",
+    "sport": "rugby",
+    "pick": "La Rochelle",
+    "home": "La Rochelle",
+    "away": "Castres Olympique",
+    "start": "2026-12-19T15:35:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.8835,
+    "chance": 0.7368,
+    "price": null,
+    "est": 1.26
+   },
+   {
+    "key": "s|604647|Northampton Saints|Exeter Chiefs",
+    "sport": "rugby",
+    "pick": "Northampton Saints",
+    "home": "Northampton Saints",
+    "away": "Exeter Chiefs",
+    "start": "2026-12-19T17:30:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.8886,
+    "chance": 0.7368,
+    "price": null,
+    "est": 1.26
+   },
+   {
+    "key": "s|401910136|Boston Celtics|Utah Jazz",
+    "sport": "nba",
+    "pick": "Boston Celtics",
+    "home": "Boston Celtics",
+    "away": "Utah Jazz",
+    "start": "2026-12-19T00:30:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8789,
+    "chance": 0.4651,
+    "price": null,
+    "est": 1.99
+   },
+   {
+    "key": "s|401910144|San Antonio Spurs|Chicago Bulls",
+    "sport": "nba",
+    "pick": "San Antonio Spurs",
+    "home": "San Antonio Spurs",
+    "away": "Chicago Bulls",
+    "start": "2026-12-19T01:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8223,
+    "chance": 0.4651,
+    "price": null,
+    "est": 1.99
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|es.1|2026-12-19|FC Barcelona|Real Sociedad de Fútbol",
+     "s|604084|Cardiff Blues|Dragons"
+    ],
+    "chance": 0.5843,
+    "price": null,
+    "est": 1.39
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|es.1|2026-12-19|FC Barcelona|Real Sociedad de Fútbol",
+     "s|604084|Cardiff Blues|Dragons",
+     "s|604646|Leicester Tigers|Sale Sharks"
+    ],
+    "chance": 0.4305,
+    "price": null,
+    "est": 1.75
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|es.1|2026-12-19|FC Barcelona|Real Sociedad de Fútbol",
+     "s|604084|Cardiff Blues|Dragons",
+     "s|604646|Leicester Tigers|Sale Sharks",
+     "s|604441|La Rochelle|Castres Olympique"
+    ],
+    "chance": 0.3172,
+    "price": null,
+    "est": 2.2
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|es.1|2026-12-19|FC Barcelona|Real Sociedad de Fútbol",
+     "s|604084|Cardiff Blues|Dragons",
+     "s|604646|Leicester Tigers|Sale Sharks",
+     "s|604441|La Rochelle|Castres Olympique",
+     "s|604647|Northampton Saints|Exeter Chiefs"
+    ],
+    "chance": 0.2337,
+    "price": null,
+    "est": 2.77
+   }
+  ]
+ }
+}
