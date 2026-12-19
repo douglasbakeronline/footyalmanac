@@ -31,6 +31,101 @@
   ],
   "verdict": "caution"
  },
+ "Cardiff Blues v Dragons|Cardiff Blues": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": "avoid",
+  "flags": [
+   "standing",
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Cardiff make six starting changes, with Alun Lawrence replacing the absent James Botham and Dan Thomas, while Iwan Stephens returns after missing since March.",
+  "numbers": "URC: Dragons 8th on 15 points (2W 1D 3L, 158 for, 154 against); Cardiff 10th on 14 points (3W 3L, 134 for, 138 against). Cardiff's recent results: lost 35-40 to Bath, lost 21-31 to Ulster, won 26-0 at Ospreys, lost 21-36 to Sharks; I couldn't confirm a full last six for either side.",
+  "reads": 1,
+  "reason": "Cardiff are tenth, a point behind eighth-placed Dragons, have lost their last three home games including Bath and Ulster, and make six changes without Botham and Dan Thomas.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Dragons Target First Cardiff Win Since 2015",
+    "url": "https://ozarab.media/dragons-target-first-cardiff-win-since-2015/"
+   },
+   {
+    "title": "Dragons seek to end Cardiff's long unbeaten streak in derby",
+    "url": "https://sportsnewsreport.com/stories/dragons-seek-to-end-cardiffs-long-unbeaten-streak-in-derby-mxsy8vvd-19gy"
+   },
+   {
+    "title": "URC League Table 2026/27",
+    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+   },
+   {
+    "title": "Welsh Rugby Hub - Fixtures, Tables & Team News - DragonSports",
+    "url": "https://www.dragonsports.co.uk/rugby-hub/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Dorking Wanderers v Maidenhead|Dorking Wanderers": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant on injuries or suspensions, and no confirmed line-ups were found; the news is Maidenhead's new manager, Steve Pitt, arriving from Braintree Town.",
+  "numbers": "Dorking Wanderers are 6th with 37 points from 20 games and a goal record of 45 for, 32 against. Their latest results are W 2-1 at Folkestone, W 3-0 at Dagenham, L 2-5 at Tonbridge, W 2-1 at home on 28 November and D 2-2 at Farnborough. Maidenhead are 19th with 17 points from 21 games (3 wins, 8 draws, 10 losses), 23 for and 37 against, and they drew 1-1 and 2-2 in November.",
+  "reads": 1,
+  "reason": "Maidenhead have just appointed Steve Pitt as manager, so a new-boss reaction is possible, though Dorking are sixth and Maidenhead 19th with 17 points.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Enterprise National League South - Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/national-league-south"
+   },
+   {
+    "title": "Dorking Wanderers first team results",
+    "url": "https://dwfc.co.uk/results/first-team/"
+   },
+   {
+    "title": "Dorking Wanderers vs Maidenhead United, 2026-12-19 - Telefootball",
+    "url": "https://www.telefootball.net/US/Dorking-Wanderers-Maidenhead-United-2026-12-19-687634.html"
+   },
+   {
+    "title": "Report: Rogalski's late goal steals Dorking three points - Folkestone Invicta",
+    "url": "https://folkestoneinvictafc.co.uk/2026/12/report-rogalskis-late-goal-steals-dorking-three-points/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Leicester Tigers v Sale Sharks|Leicester Tigers": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Leicester name an unchanged league XV captained by Ollie Chessum, while Sale bring back Luke Cowan-Dickie, Ben Curry and Tom Roebuck.",
+  "numbers": "Leicester are 1st with 26 points from 6 games (5 wins, 182 for, 141 against). Sale are 8th with 13 points (2 wins, 1 draw, 3 losses, 135 for, 159 against). Leicester have won 4 of their last 5 and Sale 2 of their last 5.",
+  "reads": 1,
+  "reason": "League leaders Leicester are unchanged and chasing a sixth straight league win at home, while eighth-placed Sale have won two of five and visit after a Leinster trip.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Leicester Tigers team news: 3 England stars boost Sale",
+    "url": "https://dave.sport/news/leicester-tigers-team-news-sale-england-trio/"
+   },
+   {
+    "title": "Gallagher Prem Table - Sky Sports",
+    "url": "https://www.skysports.com/rugby-union/gallagher-prem/table"
+   },
+   {
+    "title": "Leicester Tigers fixtures: complete 7-game winter guide",
+    "url": "https://dave.sport/news/leicester-tigers-fixtures-december-january/"
+   },
+   {
+    "title": "Leicester Tigers vs Sale Sharks \u00b7 Premiership",
+    "url": "https://octafield.com/match/leicester-tigers-vs-sale-sharks-premiership-2026-12-19"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Lijabatho v Limkokwing University|Lijabatho": {
   "at": "2026-12-18T20:48:11Z",
   "by": "desk",
@@ -121,5 +216,93 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Stormers v Lions|Stormers": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Stormers bring back several Springboks, though Kolbe is out. Lions captain Horn and Chamberlain are fit to start, but locks Delport and Oosthuizen and Ethan Adams are out.",
+  "numbers": "Stormers are 6th on 22 points (4 wins, 2 losses, 190 points for, 139 against). Lions are 11th on 14 points (3 wins, 3 losses, 146 for, 192 against). Stormers have lost to the Sharks 38-24 and Bordeaux 31-17 but beat Scarlets 52-40 and Bristol. Lions beat the Bulls 39-30 but lost to Toulouse. I could not confirm a full six-game run for either side.",
+  "reads": 1,
+  "reason": "Stormers are sixth against eleventh-placed Lions, have won the last three Cape Town meetings, and get Feinberg-Mngomezulu, De Villiers, Fouch\u00e9 and Kolisi back. Lions are missing locks.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sacha Feinberg-Mngomezulu back in action as Stormers stack team for Lions derby",
+    "url": "https://iol.co.za/sport/rugby/urc/2026-12-17-sacha-feinberg-mngomezulu-back-in-action-as-stormers-stack-team-for-lions-derby"
+   },
+   {
+    "title": "Lions duo fit to face Stormers in derby clash",
+    "url": "https://www.kickoff.com/rugby/urc/lions-team-van-rooyen-names-side-for-stormers-derby"
+   },
+   {
+    "title": "2026/27 URC: Stormers Vs Lions",
+    "url": "https://blog.hollywoodbets.net/rugby/united-rugby-championship/2026-27-urc-stormers-vs-lions-predictions-tactical-overview-preview-more/"
+   },
+   {
+    "title": "United Rugby Championship Standings 2026",
+    "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Walsall v Shrewsbury Town|Walsall": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Shrewsbury are without George Lloyd and Josh Davison, who are both suspended, while Walsall's Lewis Simper and Elicha Ahui may return and the defensive duo Declan Skura and James Connolly came through injuries to start last time.",
+  "numbers": "Walsall are 5th with 30 points from 18 games (7W 9D 2L, 28 scored, 16 conceded). Their last six in all competitions: W 2-0 at Rotherham, L 0-2 Crawley, D 2-2 Newport, W 3-0 Northampton, D 0-0 York, then a loss to Salford. Shrewsbury are 17th/18th on 21 points from 19 (24 scored, 37 conceded) and have lost four league games in a row, conceding 14 goals.",
+  "reads": 1,
+  "reason": "Walsall have won only two of their last six, drawing nine league games this season, so Shrewsbury's four straight defeats and suspensions don't make this accumulator-safe.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Walsall-Shrewsbury - League Two 2026/2027 Statistical Preview (WhoScored)",
+    "url": "https://creativezone.whoscored.com/matches/1990313/preview/england-league-two-2026-2027-walsall-shrewsbury"
+   },
+   {
+    "title": "Walsall v Shrewsbury Town League Two preview (Jimmy Kempton)",
+    "url": "https://jimmykemptonbets.substack.com/p/league-two-preview-b1d"
+   },
+   {
+    "title": "Walsall Football News, Fixtures, Results, Table (Sky Sports)",
+    "url": "https://www.skysports.com/walsall"
+   },
+   {
+    "title": "Walsall vs Shrewsbury Town, 2026-12-19 - League Two (Telefootball)",
+    "url": "https://www.telefootball.net/US/Walsall-Shrewsbury-Town-2026-12-19-687592.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Xanthi v Aetos Orfani|Xanthi": {
+  "at": "2026-12-19T00:26:29Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found: no injury, suspension, rotation or line-up reports for either side were found for this fixture.",
+  "numbers": "2026-27 Group 1: Megas Aetos Orfano is 4th after 3 games (1 win, 1 draw, 1 loss; 7 scored, 5 conceded, 4 points); Xanthi's 2026-27 table, goals and last six were not found. The last full 2025-26 table has Xanthi 2nd with 44 points (48 scored, 17 conceded) and Aetos Ofrynio 6th with 33 points.",
+  "reads": 1,
+  "reason": "No current team news or 2026-27 form for Xanthi was found, so the pick cannot be checked reliably for this fixture.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026\u201327 Gamma Ethniki",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamma_Ethniki"
+   },
+   {
+    "title": "2025\u201326 Gamma Ethniki",
+    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Gamma_Ethniki"
+   },
+   {
+    "title": "Xanthi F.C.",
+    "url": "https://en.wikipedia.org/wiki/Xanthi_F.C."
+   }
+  ],
+  "verdict": "unread"
  }
 }
