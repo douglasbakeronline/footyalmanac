@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-19T19:51:17Z",
+ "graded": "2026-12-19T20:06:11Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -20,7 +20,7 @@
   "unitsReturnedBest": 155.93,
   "clv": {
    "n": 282,
-   "shortened": 101,
+   "shortened": 100,
    "drifted": 112,
    "mean": -0.0022
   }
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 240,
-   "won": 206,
-   "rate": 0.8583,
-   "quoted": 0.8802,
-   "returned": 227.5,
-   "ret": -0.0521
+   "n": 241,
+   "won": 207,
+   "rate": 0.8589,
+   "quoted": 0.8804,
+   "returned": 228.58,
+   "ret": -0.0515
   },
   "notAtBook": {
-   "n": 471,
-   "won": 439,
-   "rate": 0.9321,
-   "quoted": 0.9202
+   "n": 472,
+   "won": 440,
+   "rate": 0.9322,
+   "quoted": 0.9203
   },
   "unchecked": {
    "n": 59,
@@ -285,17 +285,17 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 129,
-     "won": 116,
-     "rate": 0.8992,
-     "quoted": 0.9212,
-     "returned": 121.88,
-     "ret": -0.0552
+     "n": 130,
+     "won": 117,
+     "rate": 0.9,
+     "quoted": 0.9213,
+     "returned": 122.96,
+     "ret": -0.0542
     },
     "notAtBook": {
-     "n": 443,
-     "won": 414,
-     "rate": 0.9345,
+     "n": 444,
+     "won": 415,
+     "rate": 0.9347,
      "quoted": 0.9233
     },
     "unchecked": {
@@ -890,12 +890,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 170,
-   "landed": 141,
-   "rate": 0.8294,
-   "model": 0.8346,
-   "fair": 0.8035,
-   "zModel": -0.19
+   "legs": 174,
+   "landed": 145,
+   "rate": 0.8333,
+   "model": 0.8348,
+   "fair": 0.8038,
+   "zModel": -0.06
   },
   "caution": {
    "legs": 121,
@@ -915,12 +915,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 156,
-    "landed": 132,
-    "rate": 0.8462,
-    "model": 0.8444,
-    "fair": 0.8145,
-    "zModel": 0.06
+    "legs": 160,
+    "landed": 136,
+    "rate": 0.85,
+    "model": 0.8445,
+    "fair": 0.8146,
+    "zModel": 0.2
    },
    "caution": {
     "legs": 80,
@@ -1387,10 +1387,10 @@
  },
  "cardWithdrawn": {
   "groups": 24,
-  "settled": 23,
+  "settled": 24,
   "won": 8,
-  "expected": 9.579,
-  "unitsStaked": 46.0,
+  "expected": 10.156,
+  "unitsStaked": 48.0,
   "unitsReturned": 38.900000000000006,
   "from": "2026-11-26"
  },
@@ -1464,9 +1464,9 @@
   "unitsReturnedBest": 21.75,
   "clv": {
    "n": 80,
-   "shortened": 29,
+   "shortened": 28,
    "drifted": 36,
-   "mean": -0.0041
+   "mean": -0.0042
   }
  },
  "cardListLong": {
@@ -1915,7 +1915,7 @@
        "when": "2026-12-19T22:00Z",
        "odds": 1.14,
        "best": 1.14,
-       "lastOdds": 1.13,
+       "lastOdds": 1.14,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
