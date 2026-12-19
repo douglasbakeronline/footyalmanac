@@ -24,6 +24,52 @@
   "sport": "football",
   "start": "2026-12-19T16:00:00Z"
  },
+ "football|bromsgrove sporting|stamford": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Stamford",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Bromsgrove Sporting",
+  "news": "No team news found for either side.",
+  "numbers": "Bromsgrove Sporting 2nd, played 20, 14 wins 4 draws 2 defeats, goals 46-23, 46 points; lost 3-1 at Halesowen on 5 December then won 5-1 at Alvechurch. Stamford 22nd of 22, 2 wins 3 draws 15 defeats, goals 10-50, 9 points; won at Leiston and drew with Alvechurch this month.",
+  "pick": "Bromsgrove Sporting",
+  "reads": 1,
+  "reason": "Bromsgrove are second with fourteen wins from twenty; Stamford are bottom with two wins and fifteen defeats.",
+  "sources": [
+   {
+    "title": "Football Web Pages: Southern League Premier Central, 19 December 2026",
+    "url": "https://www.footballwebpages.co.uk/southern-football-league-premier-central-division/20261219"
+   },
+   {
+    "title": "Football Web Pages: December fixtures and results",
+    "url": "https://www.footballwebpages.co.uk/southern-football-league-premier-central-division/fixtures-results/december"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T15:00:00Z"
+ },
+ "football|cleethorpes town|leek town": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Leek Town",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Cleethorpes Town",
+  "news": "No team news found for either side.",
+  "numbers": "Cleethorpes Town 1st, played 22, 15 wins 3 draws 4 defeats, goals 46-15, 48 points; last five W W W W L, last three at home W L W. Leek Town 18th, 5 wins 8 draws 9 defeats, goals 43-48, 23 points; last five D W L D D.",
+  "pick": "Cleethorpes Town",
+  "reads": 1,
+  "reason": "Cleethorpes are top with fifteen wins from twenty-two and four straight wins; Leek are eighteenth with five wins.",
+  "sources": [
+   {
+    "title": "FootballPredictions.ai: Cleethorpes Town v Leek Town, 19 December 2026",
+    "url": "https://footballpredictions.ai/football-predictions/cleethorpes-town-vs-leek-town-predictions-tips-19-dec-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T15:00:00Z"
+ },
  "football|fc barcelona|real sociedad de fútbol": {
   "at": "2026-12-19T06:53:03Z",
   "away": "Real Sociedad de Fútbol",
@@ -56,6 +102,33 @@
   ],
   "sport": "football",
   "start": "2026-12-19T20:00:00Z"
+ },
+ "football|galatasaray|aytemiz alanyaspor": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Aytemiz Alanyaspor",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Galatasaray",
+  "news": "Victor Osimhen and Rafael Leão are listed out for Galatasaray and Özdemir for Alanyaspor, from reports and not a confirmed line-up; Okan Buruk remains in charge.",
+  "numbers": "Galatasaray 1st with 38 points from 15 games; won 4-0 at Eyüpspor on 12 December. Galatasaray have won 18 of 26 meetings with Alanyaspor, who have won 5.",
+  "pick": "Galatasaray",
+  "reads": 1,
+  "reason": "Galatasaray are top but striker Victor Osimhen is reported out with a knee injury, as is Rafael Leão with a muscle problem.",
+  "sources": [
+   {
+    "title": "Starting11: Galatasaray v Alanyaspor squads and predicted line-ups",
+    "url": "https://starting11.com/es/fixtures/galatasaray-vs-alanyaspor"
+   },
+   {
+    "title": "Milli Gazete: Galatasaray v Alanyaspor, when and what time",
+    "url": "https://www.milligazete.com.tr/galatasaray-alanyaspor-maci-ne-zaman-saat-kacta"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-19T16:00:00Z"
  },
  "football|lijabatho|limkokwing university": {
   "at": "2026-12-19T06:44:51Z",
@@ -311,6 +384,33 @@
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
  },
+ "ncaab|hampton pirates|maryland eastern shore hawks": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Maryland Eastern Shore Hawks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Hampton Pirates",
+  "news": "No injuries listed for either side.",
+  "numbers": "Hampton 3-9, last six W W L L L L, the wins over Norfolk State and a 122-59 game on Wednesday. Maryland Eastern Shore 2-13, last six all lost, the latest 77-41 at Saint Joseph's on Wednesday.",
+  "pick": "Hampton Pirates",
+  "reads": 1,
+  "reason": "Hampton are three and nine with two wins in their last six; Maryland Eastern Shore are two and thirteen and have lost six straight.",
+  "sources": [
+   {
+    "title": "Covers: Hampton Pirates schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/hampton-pirates"
+   },
+   {
+    "title": "Covers: Maryland-Eastern Shore Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/maryland-eastern-shore-hawks"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:00:00Z"
+ },
  "ncaab|idaho vandals|northwest indian redhawks": {
   "at": "2026-12-18T20:49:17Z",
   "away": "Northwest Indian RedHawks",
@@ -333,6 +433,29 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T02:00:00Z"
+ },
+ "ncaab|indiana state sycamores|murray state racers": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Murray State Racers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "home": "Indiana State Sycamores",
+  "news": "Neither side has an injury to report.",
+  "numbers": "Murray State 12-1, last six all won, the latest 95-69 v Illinois State on 17 December. Indiana State 5-7, 3-3 at home, last six L L L W W W, last played on 15 December.",
+  "pick": "Murray State Racers",
+  "reads": 1,
+  "reason": "Murray State are twelve and one but played at home on Thursday and travel on one day's rest; Indiana State have lost three straight.",
+  "sources": [
+   {
+    "title": "Covers: Murray State at Indiana State matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/393986"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T18:00:00Z"
  },
  "ncaab|kansas state wildcats|little rock trojans": {
   "at": "2026-12-18T20:49:17Z",
@@ -357,6 +480,56 @@
   "sport": "ncaab",
   "start": "2026-12-19T01:00:00Z"
  },
+ "ncaab|longwood lancers|morgan state bears": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Morgan State Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Longwood Lancers",
+  "news": "No injuries listed for either side.",
+  "numbers": "Longwood 7-6, last six L L W W W L, the latest a 90-85 defeat at Elon on Wednesday. Morgan State 4-7 as of 15 December, last six all lost.",
+  "pick": "Longwood Lancers",
+  "reads": 1,
+  "reason": "Longwood are seven and six with three wins in their last six; Morgan State had lost six straight on the latest record found.",
+  "sources": [
+   {
+    "title": "Covers: Longwood Lancers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/longwood-lancers"
+   },
+   {
+    "title": "Covers: Morgan State Bears schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/morgan-state-bears"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:00:00Z"
+ },
+ "ncaab|louisville cardinals|eastern michigan eagles": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Eastern Michigan Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Louisville Cardinals",
+  "news": "No injuries listed for either side.",
+  "numbers": "Louisville 7-3 as of 12 December, last six L L W W W W, the defeats to Texas and Michigan. Eastern Michigan 6-4 as of 12 December, last six L L W L W W. Results from the past week not found.",
+  "pick": "Louisville Cardinals",
+  "reads": 1,
+  "reason": "Louisville were seven and three with four wins in six on the latest record found; Eastern Michigan had lost two straight.",
+  "sources": [
+   {
+    "title": "Covers: Louisville Cardinals schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/louisville-cardinals"
+   },
+   {
+    "title": "Covers: Eastern Michigan Eagles schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-michigan-eagles"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T18:30:00Z"
+ },
  "ncaab|lsu tigers|high point panthers": {
   "at": "2026-12-18T20:49:17Z",
   "away": "High Point Panthers",
@@ -379,6 +552,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T01:00:00Z"
+ },
+ "ncaab|miami (oh) redhawks|ball state cardinals": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Ball State Cardinals",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Miami (OH) RedHawks",
+  "news": "No injuries listed for either side.",
+  "numbers": "Miami (OH) 7-2 as of 15 December, last six W W W W L L, the defeats 75-72 at Buffalo and 92-69 to High Point. Ball State 4-6 as of 16 December, last six L W L W W L. Each side's game on 16 December is not in the records found.",
+  "pick": "Miami (OH) RedHawks",
+  "reads": 1,
+  "reason": "Miami had seven wins from nine on the latest record found, with four wins in six; Ball State were four and six.",
+  "sources": [
+   {
+    "title": "Covers: Miami (OH) RedHawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/miami-oh-redhawks"
+   },
+   {
+    "title": "Covers: Ball State Cardinals schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/ball-state-cardinals"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T18:00:00Z"
  },
  "ncaab|missouri state bears|iowa state cyclones": {
   "at": "2026-12-18T20:49:17Z",
@@ -432,6 +630,31 @@
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
  },
+ "ncaab|northern illinois huskies|eastern illinois panthers": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Eastern Illinois Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Northern Illinois Huskies",
+  "news": "No injuries listed for either side.",
+  "numbers": "Northern Illinois 8-3 as of 12 December, last six W W W W W L, including 72-68 at Eastern Illinois on 28 November. Eastern Illinois 2-10 as of 11 December, last six L L L L W L. Results from the past week not found.",
+  "pick": "Northern Illinois Huskies",
+  "reads": 1,
+  "reason": "Northern Illinois had five straight wins on the latest record found, one of them at Eastern Illinois, who had two wins from twelve.",
+  "sources": [
+   {
+    "title": "Covers: Northern Illinois Huskies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/northern-illinois-huskies"
+   },
+   {
+    "title": "Covers: Eastern Illinois Panthers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-illinois-panthers"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:00:00Z"
+ },
  "ncaab|pacific tigers|southern jaguars": {
   "at": "2026-12-18T20:49:17Z",
   "away": "Southern Jaguars",
@@ -452,6 +675,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T04:00:00Z"
+ },
+ "ncaab|penn state nittany lions|lafayette leopards": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Lafayette Leopards",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Penn State Nittany Lions",
+  "news": "No injuries listed for either side.",
+  "numbers": "Penn State 8-4, last six W L L W W L, the defeats 115-63 at Illinois and 98-69 to Nebraska. Lafayette 5-6 as of 7 December, last six L W L W L W; later results not found.",
+  "pick": "Penn State Nittany Lions",
+  "reads": 1,
+  "reason": "Penn State are eight and four and beat UT Martin by 18 on Wednesday; Lafayette were five and six on the latest record found.",
+  "sources": [
+   {
+    "title": "Covers: Penn State Nittany Lions schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-state-nittany-lions"
+   },
+   {
+    "title": "Covers: Lafayette Leopards schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/lafayette-leopards"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:30:00Z"
  },
  "ncaab|pittsburgh panthers|georgia state panthers": {
   "at": "2026-12-18T20:49:17Z",
@@ -494,6 +742,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T00:00:00Z"
+ },
+ "ncaab|saint joseph's hawks|coppin state eagles": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Coppin State Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Joseph's Hawks",
+  "news": "No injuries listed for either side.",
+  "numbers": "Saint Joseph's 8-2 before a 77-41 win over Maryland Eastern Shore on 16 December; five wins in their last six. Coppin State 3-10, last six L W L L W L, the latest an 89-47 defeat at West Virginia.",
+  "pick": "Saint Joseph's Hawks",
+  "reads": 1,
+  "reason": "Saint Joseph's have nine wins from eleven and beat Maryland Eastern Shore by 36 on Wednesday; Coppin State are three and ten.",
+  "sources": [
+   {
+    "title": "Covers: Saint Joseph's Hawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/saint-joseph-s-hawks"
+   },
+   {
+    "title": "Covers: Coppin State Eagles schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/coppin-state-eagles"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:00:00Z"
  },
  "ncaab|saint mary's gaels|iona gaels": {
   "at": "2026-12-18T20:49:17Z",
@@ -540,6 +813,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T01:00:00Z"
+ },
+ "ncaab|st. bonaventure bonnies|mercyhurst lakers": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Mercyhurst Lakers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "St. Bonaventure Bonnies",
+  "news": "No injuries listed for either side.",
+  "numbers": "St. Bonaventure 8-2 as of 11 December, last six L W W W W W, the defeat 92-90 at Siena; their game at Temple on 12 December is not in the record found. Mercyhurst 7-8, last six L W L W W L, the latest an overtime defeat to Northwestern on Wednesday.",
+  "pick": "St. Bonaventure Bonnies",
+  "reads": 1,
+  "reason": "St. Bonaventure were eight and two with five wins in six on the latest record found; Mercyhurst are seven and eight.",
+  "sources": [
+   {
+    "title": "Covers: St. Bonaventure Bonnies schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/st.-bonaventure-bonnies"
+   },
+   {
+    "title": "Covers: Mercyhurst Lakers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/mercyhurst-lakers"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T17:00:00Z"
  },
  "ncaab|stanford cardinal|san josé state spartans": {
   "at": "2026-12-18T20:49:17Z",
@@ -590,6 +888,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-19T22:00:00Z"
+ },
+ "ncaab|texas state bobcats|texas southern tigers": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Texas Southern Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Texas State Bobcats",
+  "news": "No injuries listed for either side; Texas State hosted San Francisco on Wednesday, result not found.",
+  "numbers": "Texas State 13-1 as of 16 December, last six W W L W W W, the defeat 73-51 at Houston. Texas Southern 1-7 as of 2 December with six straight defeats; later results not found.",
+  "pick": "Texas State Bobcats",
+  "reads": 1,
+  "reason": "Texas State had thirteen wins from fourteen on the latest record found; Texas Southern had one win from eight.",
+  "sources": [
+   {
+    "title": "Covers: Texas State Bobcats schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/texas-state-bobcats"
+   },
+   {
+    "title": "Covers: Texas Southern Tigers schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/texas-southern-tigers"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T19:30:00Z"
  },
  "ncaab|the citadel bulldogs|tennessee tech golden eagles": {
   "at": "2026-12-19T06:44:51Z",
@@ -733,6 +1056,31 @@
   "sport": "ncaab",
   "start": "2026-12-19T21:30:00Z"
  },
+ "ncaab|ut martin skyhawks|champion christian tigers": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Champion Christian Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UT Martin Skyhawks",
+  "news": "No injuries listed for UT Martin, who have had two full days off since Penn State.",
+  "numbers": "UT Martin 8-5 before an 85-67 defeat at Penn State on Wednesday; last six L L W L W W, including a 72-65 home defeat to Northwestern State. No results found for Champion Christian.",
+  "pick": "UT Martin Skyhawks",
+  "reads": 1,
+  "reason": "UT Martin have eight wins this season and three in their last six; no record was found for Champion Christian.",
+  "sources": [
+   {
+    "title": "Covers: Tennessee-Martin Skyhawks schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/tennessee-martin-skyhawks"
+   },
+   {
+    "title": "Covers: Penn State Nittany Lions schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/penn-state-nittany-lions"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-19T20:00:00Z"
+ },
  "ncaab|valparaiso beacons|siu edwardsville cougars": {
   "at": "2026-12-18T20:49:17Z",
   "away": "SIU Edwardsville Cougars",
@@ -810,6 +1158,33 @@
   "sport": "rugby",
   "start": "2026-12-19T15:00:00Z"
  },
+ "rugby|la rochelle|castres olympique": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Castres Olympique",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "La Rochelle",
+  "news": "La Rochelle are listed to start Grégory Alldritt, Nolann Le Garrec and Pierre Bourgarit; no absences stated for either side.",
+  "numbers": "Round 12: Castres 7th, La Rochelle 14th. Last five meetings: Castres three wins, La Rochelle one, one draw.",
+  "pick": "La Rochelle",
+  "reads": 1,
+  "reason": "La Rochelle sit bottom of the Top 14 in fourteenth while Castres are seventh and have won three of the last five meetings.",
+  "sources": [
+   {
+    "title": "RugbyPass: La Rochelle v Castres, 19 December 2026",
+    "url": "https://www.rugbypass.com/fr/live/castres-vs-la-rochelle/"
+   },
+   {
+    "title": "Rugby365: La Rochelle v Castres team sheets",
+    "url": "https://rugby365.com/live/castres-vs-la-rochelle/teams/"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-19T15:35:00Z"
+ },
  "rugby|leicester tigers|sale sharks": {
   "at": "2026-12-19T06:53:03Z",
   "away": "Sale Sharks",
@@ -832,5 +1207,28 @@
   ],
   "sport": "rugby",
   "start": "2026-12-19T15:05:00Z"
+ },
+ "rugby|northampton saints|exeter chiefs": {
+  "at": "2026-12-19T06:55:32Z",
+  "away": "Exeter Chiefs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Northampton Saints",
+  "news": "No team sheets, injuries or coaching news found for either side.",
+  "numbers": "Round 7: Exeter Chiefs 6th, Northampton Saints 9th. The last five meetings are two wins each and a draw; Northampton won the last league meeting 26-17.",
+  "pick": "Northampton Saints",
+  "reads": 1,
+  "reason": "Northampton sit ninth in the table, three places below Exeter in sixth; no team sheets were found.",
+  "sources": [
+   {
+    "title": "RugbyPass: Northampton v Exeter, 19 December 2026",
+    "url": "https://www.rugbypass.com/live/exeter-chiefs-vs-northampton/?g=952980"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-19T17:30:00Z"
  }
 }
