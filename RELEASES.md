@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-ecuador-liga-pro: Ecuador Liga Pro read, no change (tag pending)
+
+**What changed:** nothing for a reader. A dated note records why ec.1's weak live record is not a model fault the history shows.
+
+**Evidence:** 2026 walk-forward on 309 games: home 45.6% v 42.9% quoted, draws 24.6% v 27.0%, each about one standard error. Home factor 1.00 -0.0006 (p(worse) 0.36); league RHO -0.03 -0.0010 (0.13, check season only, no fit season on file). Gates not met.
+
+**Files:** claude/ecuador-liga-pro-2026-12-20.md, RELEASES.md.
+
+**Not changed:** the model, home-advantage.json, calibration, the page.
+
+**Roll back:** revert this commit.
+
 ## 2026-12-20-desk-stale: the build warns when the context desk stops pushing reads (tag pending)
 
 **What changed:** the context desk's scheduled task failed on every run from 19 Dec 06:57 UTC (the plan's usage limit) and the build only printed "0 from the desk", so list and reserve picks at 70%+ went unread for 33 hours without a sign. The build log now prints the desk's newest read and its age, with a GitHub warning at 14 hours or more (`context_review.desk_freshness`, `desk_fresh_line`, `context.deskFresh`).
