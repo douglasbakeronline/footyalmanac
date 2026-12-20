@@ -149,6 +149,27 @@
   "sport": "ncaab",
   "start": "2026-12-20T19:00:00Z"
  },
+ "ncaab|florida international panthers|lehigh mountain hawks": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Lehigh Mountain Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Florida International Panthers",
+  "news": "nothing significant",
+  "numbers": "FIU 7-4, 4-2 at home; Lehigh 6-5, 1-1 away. FIU favoured by 10.5 points.",
+  "pick": "Florida International Panthers",
+  "reads": 1,
+  "reason": "FIU are 7-4 and 4-2 at home against a 6-5 Lehigh side with one road win, with no injuries reported.",
+  "sources": [
+   {
+    "title": "Lehigh Mountain Hawks at Florida International Panthers, 20 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522602-lehigh-mountain-hawks-at-florida-international-panthers-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
  "ncaab|florida state seminoles|houston cougars": {
   "at": "2026-12-20T17:23:24Z",
   "away": "Houston Cougars",
@@ -223,6 +244,33 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|harvard crimson|northern kentucky norse": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Northern Kentucky Norse",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Harvard Crimson",
+  "news": "nothing significant",
+  "numbers": "Harvard 3-8, 1-3 at home; Northern Kentucky 7-6, 3-3 away. Harvard favoured by 7.5 points.",
+  "pick": "Harvard Crimson",
+  "reads": 1,
+  "reason": "Harvard are 3-8 and 1-3 at home, a worse record than Northern Kentucky at 7-6.",
+  "sources": [
+   {
+    "title": "Northern Kentucky Norse at Harvard Crimson, 20 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489873-northern-kentucky-norse-at-harvard-crimson-2026-12-20/"
+   },
+   {
+    "title": "Men's basketball blows lead to Fordham",
+    "url": "https://www.thecrimson.com/article/2026/11/29/mens-basketball-blows-lead-to-fordham/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T21:00:00Z"
  },
  "ncaab|minnesota golden gophers|alcorn state braves": {
   "at": "2026-12-20T17:23:18Z",
@@ -501,5 +549,156 @@
   ],
   "sport": "nfl",
   "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl|las vegas raiders|denver broncos": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Denver Broncos",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Las Vegas Raiders",
+  "news": "Broncos lose D.J. Jones; Raiders start rookie Fernando Mendoza.",
+  "numbers": "Broncos 10-3, won two of the last three, 17 straight one-score wins, beat the Raiders 38-24 on 22 Nov; Raiders 5-8, lost 41-18 to the Chargers.",
+  "pick": "Denver Broncos",
+  "reads": 1,
+  "reason": "Denver are 10-3 and top of the AFC West, chasing the title, against a 5-8 Raiders side who have gone 2-8 since a 3-0 start.",
+  "sources": [
+   {
+    "title": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
+    "url": "https://abc7.com/post/broncos-chase-another-afc-west-title-raiders-seek-spark-rematch/20173297/"
+   },
+   {
+    "title": "Game preview: Raiders seek home redemption against division-leading Broncos",
+    "url": "https://www.raiders.com/news/game-preview-raiders-seek-home-redemption-against-division-leading-broncos"
+   },
+   {
+    "title": "Broncos D.J. Jones ruled out",
+    "url": "https://www.si.com/nfl/broncos/onsi/news/broncos-dj-jones-ruled-out-raiders-zach-allen-full-go"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-20T21:25:00Z"
+ },
+ "nfl|los angeles rams|dallas cowboys": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Dallas Cowboys",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Los Angeles Rams",
+  "news": "Nacua out for the season, Adams misses an eighth straight game, right tackle McClendon, Speights and Wallace out; Garrett questionable.",
+  "numbers": "Rams 7-6, lost two straight including 27-12 at San Francisco; Cowboys 5-8, lost 36-10 to Seattle, have not won two in a row this season.",
+  "pick": "Los Angeles Rams",
+  "reads": 1,
+  "reason": "The Rams are without Puka Nacua and Davante Adams and have won one of three since Nacua's injury, losing the last two.",
+  "sources": [
+   {
+    "title": "Rams, Cowboys both seek a skid-snapping win",
+    "url": "https://www.yourvalley.net/stories/rams-cowboys-both-seek-a-skid-snapping-win-late-in-seasons-rife-with-disappointment,750595"
+   },
+   {
+    "title": "Rams WR Puka Nacua has knee surgery, likely out for season",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/20/rams-wr-puka-nacua-has-knee-surgery-likely-out-for-season-mcvay-says"
+   },
+   {
+    "title": "Rams injury report week 15 2026 vs Cowboys",
+    "url": "https://www.therams.com/news/rams-injury-report-week-15-2026-vs-cowboys-omar-speights-and-josh-wallace-ruled-out-myles-garrett-questionable-but-expected-to-play-trent-mcduffie-good-to-go"
+   },
+   {
+    "title": "Big picture: 10 Cowboys-Rams storylines",
+    "url": "https://www.dallascowboys.com/news/big-picture-10-cowboys-rams-storylines"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-20T21:25:00Z"
+ },
+ "nfl|pittsburgh steelers|baltimore ravens": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Baltimore Ravens",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pittsburgh Steelers",
+  "news": "Steelers lose kicker Boswell, Murphy-Bunting and Sawyer; Ravens without Jackson, Wiggins, Martin and Hendrickson, Brissett starts.",
+  "numbers": "Steelers 8-5, 6-0 at home, AFC seventh seed, lost 27-9 at Jacksonville; Ravens 4-9, eight straight losses, lost 33-32 to Tampa Bay.",
+  "pick": "Pittsburgh Steelers",
+  "reads": 1,
+  "reason": "Pittsburgh are 8-5 and unbeaten in six at home, facing a Ravens side on eight straight defeats without Lamar Jackson.",
+  "sources": [
+   {
+    "title": "Week 15 injury report: Ravens",
+    "url": "https://www.steelers.com/news/week-15-injury-report-ravens"
+   },
+   {
+    "title": "Steelers and Ravens face off with new faces on the sideline",
+    "url": "https://wjla.com/sports/baltimore-ravens/steelers-and-ravens-face-off-with-new-faces-on-the-sideline-but-the-same-old-intensity"
+   },
+   {
+    "title": "Ravens vs Steelers prediction, odds, injuries, week 15 2026",
+    "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl|tampa bay buccaneers|new orleans saints": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "New Orleans Saints",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Tampa Bay Buccaneers",
+  "news": "Bucs without Bucky Irving, Antoine Winfield and Justin Skule; Saints without Shough, so Spencer Rattler starts.",
+  "numbers": "Buccaneers 5-8, won 33-32 at Baltimore last time out; Saints 3-10, Carolina lead the NFC South.",
+  "pick": "Tampa Bay Buccaneers",
+  "reads": 1,
+  "reason": "Tampa Bay are 5-8, a losing record in the bottom half of the league, though the 3-10 Saints are without quarterback Tyler Shough.",
+  "sources": [
+   {
+    "title": "2026 game preview: Saints at Buccaneers, week 15",
+    "url": "https://www.buccaneers.com/news/2026-game-preview-saints-buccaneers-week-15"
+   },
+   {
+    "title": "Buccaneers-Saints injury report Dec 18 week 15 2026",
+    "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
+   },
+   {
+    "title": "Steelers and Ravens face off with new faces on the sideline",
+    "url": "https://wjla.com/sports/baltimore-ravens/steelers-and-ravens-face-off-with-new-faces-on-the-sideline-but-the-same-old-intensity"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "rugby|bordeaux begles|pau": {
+  "at": "2026-12-20T17:23:27Z",
+  "away": "Pau",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Bordeaux Begles",
+  "news": "Line-ups not yet published.",
+  "numbers": "Bordeaux fifth, Pau second before round 12; the three were level on 32 points before round 11. Pau have won three of the last five meetings.",
+  "pick": "Bordeaux Begles",
+  "reads": 1,
+  "reason": "Bordeaux sit fifth, three places below second-placed Pau, and lost 20-6 at Toulon last round while Pau beat Stade Francais 45-9.",
+  "sources": [
+   {
+    "title": "Bordeaux v Pau, Top 14 round 12",
+    "url": "https://www.rugbypass.com/fr/live/bordeaux-vs-pau/"
+   },
+   {
+    "title": "Top 14 2026-2027 journee 11 resultats",
+    "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-20T20:05:00Z"
  }
 }
