@@ -78,6 +78,27 @@
   "sport": "nba",
   "start": "2026-12-20T23:00:00Z"
  },
+ "ncaab|cal state fullerton titans|utah tech trailblazers": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "Utah Tech Trailblazers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Cal State Fullerton Titans",
+  "news": "nothing significant",
+  "numbers": "Cal State Fullerton 6-4, 3-1 at home, lost their last game; Utah Tech 7-6, 6-0 at home, 1-5 away, five straight wins.",
+  "pick": "Cal State Fullerton Titans",
+  "reads": 1,
+  "reason": "Cal State Fullerton are 6-4 at home to a Utah Tech side that is 1-5 on the road despite five straight wins.",
+  "sources": [
+   {
+    "title": "Utah Tech Trailblazers at Cal State Fullerton Titans 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489874-utah-tech-trailblazers-at-cal-state-fullerton-titans-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T22:00:00Z"
+ },
  "ncaab|california golden bears|southern jaguars": {
   "at": "2026-12-20T17:23:21Z",
   "away": "Southern Jaguars",
@@ -127,6 +148,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|florida state seminoles|houston cougars": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "Houston Cougars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Florida State Seminoles",
+  "news": "nothing significant",
+  "numbers": "Houston 11-1, beaten 76-63 by LSU on 13 December, led by Mercy Miller and Dedan Thomas Jr; Florida State 9-3, led by Sebastian Rancik.",
+  "pick": "Houston Cougars",
+  "reads": 1,
+  "reason": "Houston are 11-1 with their only defeat to LSU, Florida State are 9-3, and no injury news for the Cougars.",
+  "sources": [
+   {
+    "title": "No. 14 LSU knocks off top-ranked Houston 76-63",
+    "url": "https://www.adn.com/sports/national-sports/2026/12/13/no-14-lsu-knocks-off-top-ranked-houston-76-63-in-a-matchup-of-unbeaten-teams/"
+   },
+   {
+    "title": "Houston Cougars at Florida State Seminoles 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489864-houston-cougars-at-florida-state-seminoles-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T18:00:00Z"
  },
  "ncaab|fordham rams|central connecticut blue devils": {
   "at": "2026-12-20T17:23:21Z",
@@ -205,6 +251,29 @@
   "sport": "ncaab",
   "start": "2026-12-20T19:00:00Z"
  },
+ "ncaab|montana state bobcats|north dakota fighting hawks": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "North Dakota Fighting Hawks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Montana State Bobcats",
+  "news": "nothing significant",
+  "numbers": "Montana State 5-6, 4-0 at home, 1-6 away; North Dakota 8-6, 4-1 at home, 3-4 away.",
+  "pick": "Montana State Bobcats",
+  "reads": 1,
+  "reason": "Montana State have a 5-6 losing record, worse than North Dakota at 8-6, though they are unbeaten in four home games.",
+  "sources": [
+   {
+    "title": "North Dakota Fighting Hawks at Montana State Bobcats 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14522606-north-dakota-fighting-hawks-at-montana-state-fighting-bobcats-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T23:00:00Z"
+ },
  "ncaab|nebraska cornhuskers|fairleigh dickinson knights": {
   "at": "2026-12-20T17:23:21Z",
   "away": "Fairleigh Dickinson Knights",
@@ -225,6 +294,54 @@
    {
     "title": "Fairleigh Dickinson Knights at Nebraska Cornhuskers 2026-12-20",
     "url": "https://www.sportbusy.com/games/ncaam/14489854-fairleigh-dickinson-knights-at-nebraska-cornhuskers-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T21:00:00Z"
+ },
+ "ncaab|north dakota state bison|idaho state bengals": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "Idaho State Bengals",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "North Dakota State Bison",
+  "news": "nothing significant",
+  "numbers": "North Dakota State 4-11, 3-2 at home; Idaho State 4-8, 1-7 away, 1-1 in the Big Sky.",
+  "pick": "North Dakota State Bison",
+  "reads": 1,
+  "reason": "North Dakota State are 4-11, a worse record than Idaho State at 4-8, and only 3-2 at home.",
+  "sources": [
+   {
+    "title": "Idaho State Bengals at North Dakota State Bison 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489871"
+   },
+   {
+    "title": "Idaho St at N Dakota St: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/bengals-bison-2026-12-20/simulation"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|north texas mean green|bethune-cookman wildcats": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "Bethune-Cookman Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "North Texas Mean Green",
+  "news": "nothing significant",
+  "numbers": "North Texas 8-4, 6-1 at home, led by Je'Shawn Stevenson; Bethune-Cookman 1-10, 0-9 away.",
+  "pick": "North Texas Mean Green",
+  "reads": 1,
+  "reason": "North Texas are 8-4 and 6-1 at home against a Bethune-Cookman side that is 1-10 and has lost all nine away games.",
+  "sources": [
+   {
+    "title": "Bethune-Cookman Wildcats at North Texas Mean Green 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14522604-bethune-cookman-wildcats-at-north-texas-mean-green-2026-12-20/"
    }
   ],
   "sport": "ncaab",
@@ -351,5 +468,38 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-20T21:00:00Z"
+ },
+ "nfl|green bay packers|miami dolphins": {
+  "at": "2026-12-20T17:23:24Z",
+  "away": "Miami Dolphins",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Green Bay Packers",
+  "news": "Packers lose tight end Tucker Kraft for the season and rule out Brandon Cisse, Karl Brooks, Warren Brinson and Collin Oliver; Miami without Willis, Kyle McCord starting.",
+  "numbers": "Green Bay 7-6, last six W W L L W L, latest a 40-37 home loss to Buffalo; Miami 1-12 after losing 29-23 to Chicago, a seventh straight defeat.",
+  "pick": "Green Bay Packers",
+  "reads": 1,
+  "reason": "Packers are 7-6 and chasing a play-off place at home to a 1-12 Miami on seven straight defeats, with Malik Willis out.",
+  "sources": [
+   {
+    "title": "Packers list three questionable, rule out four vs. Dolphins",
+    "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+   },
+   {
+    "title": "Packers fighting to keep playoff hopes alive against Dolphins",
+    "url": "https://www.yardbarker.com/nfl/articles/packers_fighting_to_keep_playoff_hopes_alive_against_dolphins/s1_17049_44723482"
+   },
+   {
+    "title": "Packers-Dolphins preview",
+    "url": "https://spectrumlocalnews.com/milwaukee/news/2026/12/15/packers-dolphins-preview"
+   },
+   {
+    "title": "Green Bay Packers schedule",
+    "url": "https://africa.espn.com/nfl/team/schedule/_/name/gb/games"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
  }
 }
