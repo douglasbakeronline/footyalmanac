@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-romania-lag-spellings: Romania's lagging results read under football-data's names (tag pending)
+
+**What changed:** the first CI read of this morning's lag fill refused Romania's Liga I whole on four API-Football names (Oţelul, Sepsi OSK Sfantu Gheorghe, Universitatea Cluj, Universitatea Craiova), so its 18 and 19 Dec results stayed unplayed and a core, Card-reachable table stayed a round behind. Oţelul's t with a cedilla (U+0163) now folds like the comma-below form, and the other three are aliases to football-data's short forms.
+
+**Evidence:** run 50616948699's build log ("rou.1: API-Football results not used, club names unmatched: ..."; ch.1 filled 2). All sixteen of API-Football's Liga I names map one to one onto the board's sixteen. `claude/fdx-lag-api-football-2026-12-20.md`.
+
+**Files:** `sources.py` (`_base`, `ALIASES`), `tests/test_af_lag.py`, `claude/fdx-lag-api-football-2026-12-20.md`.
+
+**Not changed:** no Card rule (`CARD_RULE` 14), no model constant, no extra API calls.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-20-fdx-lag: Polish, Swiss and Romanian results filled from API-Football while football-data lags (tag pending)
 
 **What changed:** football-data.co.uk, the only source for Poland's, Switzerland's and Romania's top flights, posts results one to three days late, so these core, Card-reachable leagues were rated on a table a round old into the midweek rounds. They now join the Czech route (`sources.AF_LAG`): results from the API-Football day pool the build already reads, the country checked, names all or nothing, filled only into unplayed rows, graded by `score.lag_results` the same way.

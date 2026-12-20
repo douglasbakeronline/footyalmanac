@@ -127,6 +127,32 @@ class FootballDataLeagues(unittest.TestCase):
         self.assertEqual((rows[0]["hg"], rows[0]["ag"], rows[0]["filledFrom"]), (0, 2, "apifootball"))
         self.assertEqual((rows[1]["hg"], rows[1]["ag"]), (1, 1))
 
+    # football-data's Liga I spellings on the 20 Dec board
+    ROMANIA = ["CFR Cluj", "Corvinul", "Csikszereda M. Ciuc", "Dinamo Bucuresti", "FC Arges",
+               "FC Botosani", "FC Rapid Bucuresti", "FC Voluntari", "FCSB", "Farul Constanta",
+               "Otelul", "Petrolul", "Sepsi Sf. Gheorghe", "U. Cluj", "UTA Arad", "Univ. Craiova"]
+
+    def test_romanian_spellings_match_one_club_each(self):
+        """20 Dec 2026: the first CI read refused rou.1 on Oţelul (t with a
+        cedilla, U+0163), Sepsi OSK Sfantu Gheorghe, Universitatea Cluj and
+        Universitatea Craiova."""
+        af_names = ["O\u0163elul", "Sepsi OSK Sfantu Gheorghe", "Universitatea Cluj",
+                    "Universitatea Craiova", "CFR 1907 Cluj", "Csikszereda", "Uta Arad", "FCSB",
+                    "Rapid", "Dinamo Bucuresti", "Farul Constan\u021ba", "Petrolul Ploiesti",
+                    "Arges Pitesti", "FC Botosani", "Corvinul Hunedoara", "FC Voluntari"]
+        got = [S.match_team(n, self.ROMANIA) for n in af_names]
+        self.assertNotIn(None, got)
+        self.assertEqual(len(set(got)), len(af_names))
+        self.assertEqual(S.match_team("O\u0163elul", self.ROMANIA), "Otelul")
+        self.assertEqual(S.match_team("Universitatea Cluj", self.ROMANIA), "U. Cluj")
+        self.assertEqual(S.match_team("CFR 1907 Cluj", self.ROMANIA), "CFR Cluj")
+        # the other Craiova club is never taken for Univ. Craiova
+        self.assertIsNone(S.match_team("FC U Craiova 1948", self.ROMANIA))
+
+    def test_both_romanian_t_forms_fold(self):
+        self.assertEqual(S._base("O\u0163elul"), S._base("O\u021belul"))
+        self.assertEqual(S._base("O\u0163elul"), "otelul")
+
     def test_a_romanian_id_answering_another_country_uses_nothing(self):
         f = af(1, "2026-12-19T17:00:00+00:00", "A", "B", 1, 0, country="Moldova")
         f["league"]["id"] = 283
