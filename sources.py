@@ -2633,7 +2633,11 @@ def _base(n):
                  # 18 Nov 2026: Czech letters (openfootball writes Viktoria
                  # Plzeň, API-Football Plzen), for the Czech results fill
                  ("ň", "n"), ("ř", "r"), ("ý", "y"), ("ů", "u"), ("ě", "e"),
-                 ("ť", "t"), ("ď", "d")):
+                 ("ť", "t"), ("ď", "d"),
+                 # 20 Dec 2026: Romanian t with a cedilla (U+0163), which
+                 # API-Football writes for Oţelul; the comma-below form above
+                 # (U+021B) was folded, this one was not
+                 ("ţ", "t")):
         n = n.replace(a, b)
     drop = {"fc", "cf", "afc", "sc", "ac", "as", "ss", "us", "cd", "ud", "rc",
             "sd", "ca", "sv", "tsg", "vfl", "vfb", "bv", "sk", "nk", "hnk",
@@ -2692,6 +2696,10 @@ ALIASES = {
     "sint truidense": "stvv", "union st gilloise": "royale union saint gilloise",
     # 18 Nov 2026: Czech First League, API-Football's short spelling
     "plzen": "viktoria plzen",
+    # 20 Dec 2026: Liga I, API-Football's full names for football-data's short
+    # ones (the first CI read of rou.1 in AF_LAG refused the fill on these)
+    "sepsi osk sfantu gheorghe": "sepsi sf gheorghe",
+    "universitatea cluj": "u cluj", "universitatea craiova": "univ craiova",
     "man city": "manchester city", "man utd": "manchester united",
     "man united": "manchester united", "spurs": "tottenham hotspur",
     "wolves": "wolverhampton wanderers", "nottm forest": "nottingham forest",

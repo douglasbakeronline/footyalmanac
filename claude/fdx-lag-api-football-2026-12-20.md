@@ -43,3 +43,22 @@ football-data has posted), and for rou.1 either a fill or the unmatched names.
 
 Not changed: no Card rule (`CARD_RULE` 14), no model constant, no source
 replaced. `git revert` rolls it back.
+
+## The first CI read (20 Dec 2026, 11:05 UTC build, run 50616948699)
+
+"lag ch.1: 2 result(s) filled from API-Football", as meant. Romania was
+refused, as expected: "rou.1: API-Football results not used, club names
+unmatched: Oţelul; Sepsi OSK Sfantu Gheorghe; Universitatea Cluj;
+Universitatea Craiova", so its 18 and 19 Dec games (five, among them Sepsi
+Sf. Gheorghe v Csikszereda M. Ciuc) stayed unplayed. pol.1 printed nothing
+(football-data had posted).
+
+Three were spellings, one a letter: API-Football writes Oţelul with t-cedilla
+(U+0163), and `sources._base` folded only the comma-below form (U+021B, ț). The
+fix (afternoon release): ("ţ", "t") in `_base`, and three `sources.ALIASES`
+(sepsi osk sfantu gheorghe, universitatea cluj, universitatea craiova to
+football-data's short forms). All sixteen of API-Football's Liga I names now
+map to one board club each (`tests/test_af_lag.py`), and FC U Craiova 1948
+(Liga II) is never taken for Univ. Craiova. The next build should print "lag
+rou.1: n result(s) filled from API-Football" or nothing once football-data
+posts.
