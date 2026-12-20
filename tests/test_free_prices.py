@@ -248,5 +248,59 @@ class BoardPrice(unittest.TestCase):
         self.assertEqual(P["tennis|alice tubello|tatjana maria"]["x"], "betfair")
 
 
+class SgoDayShare(Base):
+    """20 Dec 2026: the even daily share of SGO_MONTH was read against one
+    build's spend, so every build that found its cache older than SGO_TTL
+    spent a full share (NBA 33 objects, then college basketball 100): the
+    December allowance was gone by 19 Dec and the Card's NBA legs for 21 and
+    22 Dec had no price. The share is now a (UTC) day's, kept in the ledger, a
+    call asks for no more objects than the day has left, and a sport the
+    Card takes is asked first."""
+    def reply(self, url):
+        self.urls.append(url)
+        n = int(url.split("limit=")[1].split("&")[0])
+        return {"data": [{"status": {"startsAt": "2026-11-12T00:30:00Z"}, "teams": {}, "odds": {}}] * min(n, 30)}
+
+    def go(self, legs, now=NOW):
+        r = {}
+        with mock.patch.dict(os.environ, {"SGO_API_KEY": "k"}):
+            FP.price_sgo(legs, {"2026-11-11"}, r, cache_dir=self.dir, fetch=self.reply, now=now)
+        return r
+
+    def ledger(self): return json.load(open(os.path.join(self.dir, "sgo-ledger.json")))
+
+    def test_a_card_sport_is_asked_first(self):
+        self.urls = []
+        college = [dict(nba(home=f"A{i}", away=f"B{i}", pick=f"A{i}"), sport="ncaab", list=True) for i in range(5)]
+        self.go(college + [nba()])
+        self.assertIn("leagueID=NBA", self.urls[0])
+
+    def test_the_share_is_the_day_s_not_the_build_s(self):
+        self.urls = []
+        share = FP.SGO_MONTH / 20       # 11 Nov: 20 days left in November
+        day = {"month": "2026-11", "objects": 500, "days": {"2026-11-11": int(share)}}
+        with open(os.path.join(self.dir, "sgo-ledger.json"), "w") as f: json.dump(day, f)
+        r = self.go([nba()])
+        self.assertEqual(self.urls, []); self.assertEqual(r["sgoSkipped"], ["NBA"])
+
+    def test_a_call_asks_for_what_the_day_has_left(self):
+        self.urls = []
+        with open(os.path.join(self.dir, "sgo-ledger.json"), "w") as f:
+            json.dump({"month": "2026-11", "objects": 400, "days": {"2026-11-11": 90}}, f)
+        self.go([nba()])
+        # (2400 - (400 - 90)) / 20 days = 104.5 for the day, 90 spent
+        self.assertIn("limit=14&", self.urls[0])
+        L = self.ledger()
+        self.assertEqual((L["objects"], L["days"]["2026-11-11"]), (414, 104))
+
+    def test_a_new_day_starts_its_own_share(self):
+        self.urls = []
+        with open(os.path.join(self.dir, "sgo-ledger.json"), "w") as f:
+            json.dump({"month": "2026-11", "objects": 400, "days": {"2026-11-10": 300}}, f)
+        self.go([nba()])
+        self.assertIn("limit=100&", self.urls[0])
+        self.assertEqual(sorted(self.ledger()["days"]), ["2026-11-11"])
+
+
 if __name__ == "__main__":
     unittest.main()
