@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-colombia-b-repeat: Colombia Primera B asked again, still untestable (tag pending)
+
+**What changed:** a dated note only, `claude/colombia-primera-b-repeat-2026-12-20.md`.
+
+**Evidence:** no API key, no af.240 history and `AF_EXTRA` leagues are outside every replay, so no paired fit/check test exists; the 70-game record cannot be fitted on (Rule 1) and 39% draws cap strict accuracy.
+
+**Files:** `claude/colombia-primera-b-repeat-2026-12-20.md`, `RELEASES.md`.
+
+**Not changed:** any model, constant, rule or page.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-20-romania-lag-spellings: Romania's lagging results read under football-data's names (tag pending)
 
 **What changed:** the first CI read of this morning's lag fill refused Romania's Liga I whole on four API-Football names (Oţelul, Sepsi OSK Sfantu Gheorghe, Universitatea Cluj, Universitatea Craiova), so its 18 and 19 Dec results stayed unplayed and a core, Card-reachable table stayed a round behind. Oţelul's t with a cedilla (U+0163) now folds like the comma-below form, and the other three are aliases to football-data's short forms.
