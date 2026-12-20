@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T13:48:22Z",
+ "graded": "2026-12-20T16:09:44Z",
  "overall": {
   "groups": 168,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -2.2,
   "lost": 117,
   "pending": 1,
-  "legs": 566,
-  "legsWon": 406,
+  "legs": 567,
+  "legsWon": 407,
   "returned": 124.95,
   "staked": 167,
   "returnedBest": 128.64,
@@ -20,8 +20,8 @@
   "unitsReturnedBest": 155.93,
   "clv": {
    "n": 287,
-   "shortened": 103,
-   "drifted": 113,
+   "shortened": 104,
+   "drifted": 112,
    "mean": -0.0019
   }
  },
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 246,
-   "won": 212,
-   "rate": 0.8618,
-   "quoted": 0.8813,
-   "returned": 233.92,
-   "ret": -0.0491
+   "n": 248,
+   "won": 214,
+   "rate": 0.8629,
+   "quoted": 0.8806,
+   "returned": 236.2,
+   "ret": -0.0476
   },
   "notAtBook": {
    "n": 489,
@@ -233,20 +233,20 @@
    "quoted": 0.9204
   },
   "unchecked": {
-   "n": 60,
-   "won": 50,
-   "rate": 0.8333,
-   "quoted": 0.8398
+   "n": 61,
+   "won": 51,
+   "rate": 0.8361,
+   "quoted": 0.8394
   },
   "bySport": {
    "football": {
     "atBook": {
-     "n": 71,
-     "won": 60,
-     "rate": 0.8451,
-     "quoted": 0.8314,
-     "returned": 70.47,
-     "ret": -0.0075
+     "n": 73,
+     "won": 62,
+     "rate": 0.8493,
+     "quoted": 0.8305,
+     "returned": 72.75,
+     "ret": -0.0034
     },
     "notAtBook": {
      "n": 14,
@@ -255,10 +255,10 @@
      "quoted": 0.8464
     },
     "unchecked": {
-     "n": 36,
-     "won": 28,
-     "rate": 0.7778,
-     "quoted": 0.8118
+     "n": 37,
+     "won": 29,
+     "rate": 0.7838,
+     "quoted": 0.8119
     }
    },
    "nba": {
@@ -885,20 +885,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 195,
-   "landed": 165,
-   "rate": 0.8462,
-   "model": 0.839,
-   "fair": 0.8045,
-   "zModel": 0.28
+   "legs": 197,
+   "landed": 166,
+   "rate": 0.8426,
+   "model": 0.8374,
+   "fair": 0.802,
+   "zModel": 0.21
   },
   "caution": {
-   "legs": 126,
-   "landed": 91,
-   "rate": 0.7222,
-   "model": 0.7818,
-   "fair": 0.7314,
-   "zModel": -1.68
+   "legs": 127,
+   "landed": 92,
+   "rate": 0.7244,
+   "model": 0.7822,
+   "fair": 0.7313,
+   "zModel": -1.64
   },
   "against": {
    "legs": 21,
@@ -910,20 +910,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 181,
-    "landed": 156,
-    "rate": 0.8619,
-    "model": 0.8479,
-    "fair": 0.8141,
-    "zModel": 0.55
+    "legs": 183,
+    "landed": 157,
+    "rate": 0.8579,
+    "model": 0.846,
+    "fair": 0.8114,
+    "zModel": 0.47
    },
    "caution": {
-    "legs": 85,
-    "landed": 66,
-    "rate": 0.7765,
-    "model": 0.8002,
-    "fair": 0.7604,
-    "zModel": -0.57
+    "legs": 86,
+    "landed": 67,
+    "rate": 0.7791,
+    "model": 0.8005,
+    "fair": 0.7599,
+    "zModel": -0.52
    },
    "against": {
     "legs": 21,
@@ -1446,8 +1446,8 @@
   "z": -1.64,
   "lost": 24,
   "pending": 1,
-  "legs": 118,
-  "legsWon": 88,
+  "legs": 119,
+  "legsWon": 89,
   "returned": 21.12,
   "staked": 33,
   "returnedBest": 21.75,
@@ -1459,9 +1459,9 @@
   "unitsReturnedBest": 21.75,
   "clv": {
    "n": 85,
-   "shortened": 31,
-   "drifted": 37,
-   "mean": -0.0032
+   "shortened": 32,
+   "drifted": 36,
+   "mean": -0.003
   }
  },
  "cardListLong": {
@@ -1818,9 +1818,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 6,
+     "legsPending": 5,
      "legs": [
       {
        "pick": "Teramo",
@@ -1836,8 +1836,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8251,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-1",
        "opp": 11.39,
        "rule12Fault": null,
        "r12": false
@@ -1870,7 +1870,7 @@
        "when": "2026-12-20T19:00:00Z",
        "odds": 1.11,
        "best": 1.12,
-       "lastOdds": 1.11,
+       "lastOdds": 1.1,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1930,7 +1930,7 @@
        "when": "2026-12-21T00:00Z",
        "odds": 1.24,
        "best": 1.24,
-       "lastOdds": 1.25,
+       "lastOdds": 1.24,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
