@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T20:31:56Z",
+ "graded": "2026-12-20T21:09:29Z",
  "overall": {
   "groups": 169,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -2.2,
   "lost": 117,
   "pending": 2,
-  "legs": 567,
-  "legsWon": 407,
+  "legs": 568,
+  "legsWon": 408,
   "returned": 124.95,
   "staked": 167,
   "returnedBest": 128.64,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 250,
-   "won": 216,
-   "rate": 0.864,
-   "quoted": 0.881,
-   "returned": 238.22,
-   "ret": -0.0471
+   "n": 254,
+   "won": 220,
+   "rate": 0.8661,
+   "quoted": 0.8817,
+   "returned": 242.33,
+   "ret": -0.0459
   },
   "notAtBook": {
    "n": 491,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 134,
-     "won": 121,
-     "rate": 0.903,
-     "quoted": 0.9219,
-     "returned": 127.0,
-     "ret": -0.0522
+     "n": 137,
+     "won": 124,
+     "rate": 0.9051,
+     "quoted": 0.9226,
+     "returned": 130.03,
+     "ret": -0.0509
     },
     "notAtBook": {
      "n": 462,
@@ -307,12 +307,12 @@
    },
    "nfl": {
     "atBook": {
-     "n": 6,
-     "won": 6,
+     "n": 7,
+     "won": 7,
      "rate": 1.0,
-     "quoted": 0.8301,
-     "returned": 6.83,
-     "ret": 0.1383
+     "quoted": 0.8303,
+     "returned": 7.91,
+     "ret": 0.13
     },
     "notAtBook": {
      "n": 0,
@@ -894,12 +894,12 @@
    "zModel": 0.26
   },
   "caution": {
-   "legs": 128,
-   "landed": 93,
-   "rate": 0.7266,
-   "model": 0.7816,
-   "fair": 0.7306,
-   "zModel": -1.56
+   "legs": 129,
+   "landed": 94,
+   "rate": 0.7287,
+   "model": 0.782,
+   "fair": 0.7317,
+   "zModel": -1.52
   },
   "against": {
    "legs": 22,
@@ -919,12 +919,12 @@
     "zModel": 0.52
    },
    "caution": {
-    "legs": 87,
-    "landed": 68,
-    "rate": 0.7816,
-    "model": 0.7995,
-    "fair": 0.7584,
-    "zModel": -0.43
+    "legs": 88,
+    "landed": 69,
+    "rate": 0.7841,
+    "model": 0.7999,
+    "fair": 0.7598,
+    "zModel": -0.39
    },
    "against": {
     "legs": 22,
@@ -1447,8 +1447,8 @@
   "z": -1.64,
   "lost": 24,
   "pending": 1,
-  "legs": 119,
-  "legsWon": 89,
+  "legs": 120,
+  "legsWon": 90,
   "returned": 21.12,
   "staked": 33,
   "returnedBest": 21.75,
@@ -1819,9 +1819,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 5,
+     "legsPending": 4,
      "legs": [
       {
        "pick": "Teramo",
@@ -1857,8 +1857,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8316,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "28-7",
        "opp": 7.3,
        "rule12Fault": null,
        "r12": false
