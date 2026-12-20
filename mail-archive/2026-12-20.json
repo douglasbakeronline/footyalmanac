@@ -1,0 +1,577 @@
+{
+ "day": "2026-12-20",
+ "sentAt": "2026-12-20T07:13:12Z",
+ "subject": "The Daily List, Sun 20 Dec: 15 picks",
+ "list": [
+  {
+   "sport": "football",
+   "home": "Visakha",
+   "away": "National Defense",
+   "pick": "Visakha",
+   "comp": "Cambodia C-League",
+   "start": "2026-12-20T11:00:00Z",
+   "timed": true,
+   "conf": 0.9421,
+   "tested": 0.8997,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Notch",
+   "away": "FC Inter Wanica",
+   "pick": "Notch",
+   "comp": "Suriname Eerste Divisie",
+   "start": "2026-12-20T19:30:00Z",
+   "timed": true,
+   "conf": 0.9345,
+   "tested": 0.8997,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Oklahoma State Cowboys",
+   "away": "Northwestern Wildcats",
+   "pick": "Oklahoma State Cowboys",
+   "comp": "NCAA",
+   "start": "2026-12-20T18:00:00Z",
+   "timed": true,
+   "conf": 0.9049,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.05
+   },
+   "star": false,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Svay Rieng",
+   "away": "Kirivong Sok Sen Chey",
+   "pick": "Svay Rieng",
+   "comp": "Cambodia C-League",
+   "start": "2026-12-20T11:00:00Z",
+   "timed": true,
+   "conf": 0.8987,
+   "tested": 0.8997,
+   "px": {
+    "label": "Hill",
+    "price": 1.1
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Oregon Ducks",
+   "away": "Portland State Vikings",
+   "pick": "Oregon Ducks",
+   "comp": "NCAA",
+   "start": "2026-12-20T21:30:00Z",
+   "timed": true,
+   "conf": 0.8874,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.09,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Arizona State Sun Devils",
+   "away": "San Diego Toreros",
+   "pick": "Arizona State Sun Devils",
+   "comp": "NCAA",
+   "start": "2026-12-21T00:00:00Z",
+   "timed": true,
+   "conf": 0.8728,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Florida State Seminoles",
+   "away": "Houston Cougars",
+   "pick": "Houston Cougars",
+   "comp": "NCAA",
+   "start": "2026-12-20T18:00:00Z",
+   "timed": true,
+   "conf": 0.8676,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.08
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "PSV",
+   "away": "PEC Zwolle",
+   "pick": "PSV",
+   "comp": "Netherlands Eredivisie",
+   "start": "2026-12-20T19:00:00Z",
+   "timed": true,
+   "conf": 0.8647,
+   "tested": 0.8397,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "nba",
+   "home": "Miami Heat",
+   "away": "Sacramento Kings",
+   "pick": "Miami Heat",
+   "comp": "NBA",
+   "start": "2026-12-20T23:00:00Z",
+   "timed": true,
+   "conf": 0.8587,
+   "tested": 0.8816,
+   "px": {
+    "label": "Hill",
+    "price": 1.15
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "nfl",
+   "home": "Green Bay Packers",
+   "away": "Miami Dolphins",
+   "pick": "Green Bay Packers",
+   "comp": "NFL",
+   "start": "2026-12-20T18:00:00Z",
+   "timed": true,
+   "conf": 0.8316,
+   "tested": 0.8065,
+   "px": {
+    "label": "Hill",
+    "price": 1.08
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "nba",
+   "home": "New Orleans Pelicans",
+   "away": "San Antonio Spurs",
+   "pick": "San Antonio Spurs",
+   "comp": "NBA",
+   "start": "2026-12-21T00:00:00Z",
+   "timed": true,
+   "conf": 0.8287,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.22
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Teramo",
+   "away": "Recanatese",
+   "pick": "Teramo",
+   "comp": "Italy Serie D - Girone F",
+   "start": "2026-12-20T13:30:00Z",
+   "timed": true,
+   "conf": 0.8251,
+   "tested": 0.853,
+   "px": {
+    "label": "Hill",
+    "price": 1.2
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Vibonese",
+   "away": "Enna",
+   "pick": "Vibonese",
+   "comp": "Italy Serie D - Girone I",
+   "start": "2026-12-20T14:00:00Z",
+   "timed": true,
+   "conf": 0.8174,
+   "tested": 0.853,
+   "px": null,
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Faetano",
+   "away": "Virtus",
+   "pick": "Virtus",
+   "comp": "San Marino Campionato",
+   "start": "2026-12-20T14:00:00Z",
+   "timed": true,
+   "conf": 0.7708,
+   "tested": 0.8229,
+   "px": {
+    "label": "Hill",
+    "price": 1.08
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "rugby",
+   "home": "Bristol Rugby",
+   "away": "Harlequins",
+   "pick": "Bristol Rugby",
+   "comp": "Premiership",
+   "start": "2026-12-20T15:00:00Z",
+   "timed": true,
+   "conf": 0.8589,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.28,
+  "hill": null,
+  "stake": 1,
+  "p": 0.3946,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Teramo",
+    "event": "Teramo v Recanatese",
+    "sport": "football",
+    "comp": "Serie D - Girone F",
+    "when": "2026-12-20T13:30:00Z",
+    "p": 0.8251,
+    "odds": 1.17,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Green Bay Packers",
+    "event": "Green Bay Packers v Miami Dolphins",
+    "sport": "nfl",
+    "comp": "NFL",
+    "when": "2026-12-20T18:00Z",
+    "p": 0.8316,
+    "odds": 1.11,
+    "hill": 1.08,
+    "est": false
+   },
+   {
+    "pick": "PSV",
+    "event": "PSV v PEC Zwolle",
+    "sport": "football",
+    "comp": "Eredivisie",
+    "when": "2026-12-20T19:00:00Z",
+    "p": 0.8647,
+    "odds": 1.11,
+    "hill": 1.12,
+    "est": false
+   },
+   {
+    "pick": "Notch",
+    "event": "Notch v FC Inter Wanica",
+    "sport": "football",
+    "comp": "Eerste Divisie",
+    "when": "2026-12-20T19:30:00Z",
+    "p": 0.9345,
+    "odds": 1.11,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Miami Heat",
+    "event": "Miami Heat v Sacramento Kings",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-20T23:00Z",
+    "p": 0.8587,
+    "odds": 1.15,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "San Antonio Spurs",
+    "event": "New Orleans Pelicans v San Antonio Spurs",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-21T00:00Z",
+    "p": 0.8287,
+    "odds": 1.24,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [
+  {
+   "name": "Card 2x",
+   "seq": 1,
+   "odds": 2.24,
+   "hill": 2.19,
+   "stake": 2,
+   "p": 0.4417,
+   "short": false,
+   "legs": [
+    {
+     "pick": "Palermo",
+     "event": "Palermo v Virtus Entella",
+     "sport": "football",
+     "comp": "Serie B",
+     "when": "2026-12-20T16:15:00Z",
+     "p": 0.7139,
+     "odds": 1.4,
+     "hill": 1.4,
+     "est": false
+    },
+    {
+     "pick": "Arsenal",
+     "event": "Arsenal v Manchester United",
+     "sport": "football",
+     "comp": "Premier League",
+     "when": "2026-12-20T16:30:00Z",
+     "p": 0.7206,
+     "odds": 1.39,
+     "hill": 1.36,
+     "est": false
+    },
+    {
+     "pick": "Miami Heat",
+     "event": "Miami Heat v Sacramento Kings",
+     "sport": "nba",
+     "comp": "NBA",
+     "when": "2026-12-20T23:00Z",
+     "p": 0.8587,
+     "odds": 1.15,
+     "hill": 1.15,
+     "est": false
+    }
+   ]
+  }
+ ],
+ "cardShort": null,
+ "edge": [
+  {
+   "pick": "Celtic",
+   "opp": "Aberdeen",
+   "oppOdds": 5.73,
+   "comp": "Premiership",
+   "kickoff": "2026-12-20T12:00:00Z",
+   "odds": 1.45,
+   "best": 1.48
+  },
+  {
+   "pick": "STVV",
+   "opp": "KV Kortrijk",
+   "oppOdds": 6.29,
+   "comp": "Pro League",
+   "kickoff": "2026-12-20T15:00:00Z",
+   "odds": 1.39,
+   "best": 1.44
+  },
+  {
+   "pick": "Carlisle",
+   "opp": "Aldershot Town",
+   "oppOdds": 8.57,
+   "comp": "National League",
+   "kickoff": "2026-12-20T16:00:00Z",
+   "odds": 1.23,
+   "best": 1.25
+  },
+  {
+   "pick": "Beşiktaş",
+   "opp": "Çaykur Rizespor",
+   "oppOdds": 6.49,
+   "comp": "Super Lig",
+   "kickoff": "2026-12-20T16:00:00Z",
+   "odds": 1.36,
+   "best": 1.4
+  },
+  {
+   "pick": "Arsenal",
+   "opp": "Manchester United",
+   "oppOdds": 7.09,
+   "comp": "Premier League",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "odds": 1.36,
+   "best": 1.4
+  },
+  {
+   "pick": "Castellón",
+   "opp": "Granada",
+   "oppOdds": 6.71,
+   "comp": "LaLiga 2",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "odds": 1.38,
+   "best": 1.42
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "f|af.410|2026-12-20|Visakha|National Defense",
+    "sport": "football",
+    "pick": "Visakha",
+    "home": "Visakha",
+    "away": "National Defense",
+    "start": "2026-12-20T11:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.9421,
+    "chance": 0.8705,
+    "price": null,
+    "est": 1.01
+   },
+   {
+    "key": "f|af.410|2026-12-20|Svay Rieng|Kirivong Sok Sen Chey",
+    "sport": "football",
+    "pick": "Svay Rieng",
+    "home": "Svay Rieng",
+    "away": "Kirivong Sok Sen Chey",
+    "start": "2026-12-20T11:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8987,
+    "chance": 0.7599,
+    "price": null,
+    "est": 1.14
+   },
+   {
+    "key": "s|604648|Bristol Rugby|Harlequins",
+    "sport": "rugby",
+    "pick": "Bristol Rugby",
+    "home": "Bristol Rugby",
+    "away": "Harlequins",
+    "start": "2026-12-20T15:00:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.8589,
+    "chance": 0.7209,
+    "price": null,
+    "est": 1.28
+   },
+   {
+    "key": "f|nl.1|2026-12-20|PSV|PEC Zwolle",
+    "sport": "football",
+    "pick": "PSV",
+    "home": "PSV",
+    "away": "PEC Zwolle",
+    "start": "2026-12-20T19:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8647,
+    "chance": 0.7181,
+    "price": null,
+    "est": 1.21
+   },
+   {
+    "key": "s|401873133|Green Bay Packers|Miami Dolphins",
+    "sport": "nfl",
+    "pick": "Green Bay Packers",
+    "home": "Green Bay Packers",
+    "away": "Miami Dolphins",
+    "start": "2026-12-20T18:00:00Z",
+    "bet": "By 7 or more",
+    "conf": 0.8316,
+    "chance": 0.6964,
+    "price": null,
+    "est": 1.33
+   },
+   {
+    "key": "s|401910153|Miami Heat|Sacramento Kings",
+    "sport": "nba",
+    "pick": "Miami Heat",
+    "home": "Miami Heat",
+    "away": "Sacramento Kings",
+    "start": "2026-12-20T23:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8587,
+    "chance": 0.4667,
+    "price": null,
+    "est": 1.98
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|af.410|2026-12-20|Visakha|National Defense",
+     "f|af.410|2026-12-20|Svay Rieng|Kirivong Sok Sen Chey"
+    ],
+    "chance": 0.6615,
+    "price": null,
+    "est": 1.15
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|af.410|2026-12-20|Visakha|National Defense",
+     "f|af.410|2026-12-20|Svay Rieng|Kirivong Sok Sen Chey",
+     "f|nl.1|2026-12-20|PSV|PEC Zwolle"
+    ],
+    "chance": 0.475,
+    "price": null,
+    "est": 1.39
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|af.410|2026-12-20|Visakha|National Defense",
+     "f|af.410|2026-12-20|Svay Rieng|Kirivong Sok Sen Chey",
+     "f|nl.1|2026-12-20|PSV|PEC Zwolle",
+     "s|401873133|Green Bay Packers|Miami Dolphins"
+    ],
+    "chance": 0.3308,
+    "price": null,
+    "est": 1.85
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|af.410|2026-12-20|Visakha|National Defense",
+     "f|af.410|2026-12-20|Svay Rieng|Kirivong Sok Sen Chey",
+     "f|nl.1|2026-12-20|PSV|PEC Zwolle",
+     "s|401873133|Green Bay Packers|Miami Dolphins",
+     "f|af.380|2026-12-20|Hong Kong|Kitchee"
+    ],
+    "chance": 0.1955,
+    "price": null,
+    "est": 2.72
+   }
+  ]
+ }
+}
