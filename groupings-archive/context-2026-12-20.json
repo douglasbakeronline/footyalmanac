@@ -54,6 +54,29 @@
   ],
   "verdict": "against"
  },
+ "Arizona State Sun Devils v San Diego Toreros|Arizona State Sun Devils": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Arizona State 8-3, 7-0 at home, 0-1 away. San Diego 9-3, 7-1 at home, 0-2 away.",
+  "reads": 1,
+  "reason": "Arizona State are 7-0 at home in Tempe and San Diego, though 9-3, have lost both their road games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "San Diego Toreros at Arizona State Sun Devils",
+    "url": "https://www.sportbusy.com/games/ncaam/14489857"
+   },
+   {
+    "title": "San Diego at Arizona St: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/toreros-sun-devils-2026-12-20/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Arsenal v Manchester United|Arsenal": {
   "at": "2026-12-20T00:54:02Z",
   "call": "doubt",
@@ -85,6 +108,54 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Bordeaux Begles v Pau|Bordeaux Begles": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Line-ups not yet published.",
+  "numbers": "Bordeaux fifth, Pau second before round 12; the three were level on 32 points before round 11. Pau have won three of the last five meetings.",
+  "reads": 1,
+  "reason": "Bordeaux sit fifth, three places below second-placed Pau, and lost 20-6 at Toulon last round while Pau beat Stade Francais 45-9.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bordeaux v Pau, Top 14 round 12",
+    "url": "https://www.rugbypass.com/fr/live/bordeaux-vs-pau/"
+   },
+   {
+    "title": "Top 14 2026-2027 journee 11 resultats",
+    "url": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Boston Celtics v Detroit Pistons|Boston Celtics": {
+  "at": "2026-12-20T17:23:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Detroit without Cade Cunningham, Taurean Prince, Paul Reed and Javonte Green, Jalen Duren day to day; Boston only Neemias Queta day to day.",
+  "numbers": "Boston 20-8, 10-2 at home, eight of last ten won and eight straight; Detroit 16-11, five of last ten won.",
+  "reads": 1,
+  "reason": "Celtics have won eight straight and are 10-2 at home, while Detroit are without Cade Cunningham and several others.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Detroit at Boston: Injury Report",
+    "url": "https://www.teamrankings.com/nba/matchup/pistons-celtics-2026-12-20/injuries"
+   },
+   {
+    "title": "Detroit Pistons at Boston Celtics 2026-12-20",
+    "url": "https://www.sportbusy.com/games/nba/14330426-detroit-pistons-at-boston-celtics-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Bristol Rugby v Harlequins|Bristol Rugby": {
   "at": "2026-12-20T00:54:02Z",
@@ -118,6 +189,48 @@
    }
   ],
   "verdict": "against"
+ },
+ "Cal State Fullerton Titans v Utah Tech Trailblazers|Cal State Fullerton Titans": {
+  "at": "2026-12-20T17:23:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Cal State Fullerton 6-4, 3-1 at home, lost their last game; Utah Tech 7-6, 6-0 at home, 1-5 away, five straight wins.",
+  "reads": 1,
+  "reason": "Cal State Fullerton are 6-4 at home to a Utah Tech side that is 1-5 on the road despite five straight wins.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Utah Tech Trailblazers at Cal State Fullerton Titans 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489874-utah-tech-trailblazers-at-cal-state-fullerton-titans-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "California Golden Bears v Southern Jaguars|California Golden Bears": {
+  "at": "2026-12-20T17:23:21Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing significant; Nojus Indrusaitis and Michael Cooper lead Cal's scoring.",
+  "numbers": "Cal 9-3, 7-2 at home, losses only to Houston, USC and Vanderbilt. Southern 2-10, 0-10 away.",
+  "reads": 1,
+  "reason": "Cal are 9-3 at home in Haas Pavilion against a Southern side that is 2-10 and winless away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Jaguars at California Golden Bears 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489856-southern-jaguars-at-california-berkeley-golden-bears-2026-12-20/"
+   },
+   {
+    "title": "Coming off Power 4 wins, Cal faces Southeastern Louisiana",
+    "url": "https://fieldlevelmedia.com/ncaab/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
+   }
+  ],
+  "verdict": "clear"
  },
  "FC Halifax Town v Solihull Moors|FC Halifax Town": {
   "at": "2026-12-20T00:54:02Z",
@@ -237,6 +350,31 @@
   ],
   "verdict": "caution"
  },
+ "Harvard Crimson v Northern Kentucky Norse|Harvard Crimson": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Harvard 3-8, 1-3 at home; Northern Kentucky 7-6, 3-3 away. Harvard favoured by 7.5 points.",
+  "reads": 1,
+  "reason": "Harvard are 3-8 and 1-3 at home, a worse record than Northern Kentucky at 7-6.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Northern Kentucky Norse at Harvard Crimson, 20 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489873-northern-kentucky-norse-at-harvard-crimson-2026-12-20/"
+   },
+   {
+    "title": "Men's basketball blows lead to Fordham",
+    "url": "https://www.thecrimson.com/article/2026/11/29/mens-basketball-blows-lead-to-fordham/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Hong Kong v Kitchee|Kitchee": {
   "at": "2026-12-20T00:54:02Z",
   "call": "banker",
@@ -294,6 +432,339 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Kent State Golden Flashes v Omaha Mavericks|Kent State Golden Flashes": {
+  "at": "2026-12-20T17:23:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries reported, though one listing names Omaha as the host with the venue not yet announced.",
+  "numbers": "Kent State 8-3, 4-0 in the conference, seven straight wins; Omaha 6-7, 4-2 at home, 1-3 away.",
+  "reads": 1,
+  "reason": "Kent State are 8-3 on a seven-game winning run, while Omaha are 6-7 and 1-3 away from home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kent State Golden Flashes at Nebraska Omaha Mavericks 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14605196-kent-state-golden-flashes-at-nebraska-omaha-mavericks-2026-12-20/"
+   },
+   {
+    "title": "Kent State Golden Flashes schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2309"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Las Vegas Raiders v Denver Broncos|Denver Broncos": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Broncos lose D.J. Jones; Raiders start rookie Fernando Mendoza.",
+  "numbers": "Broncos 10-3, won two of the last three, 17 straight one-score wins, beat the Raiders 38-24 on 22 Nov; Raiders 5-8, lost 41-18 to the Chargers.",
+  "reads": 1,
+  "reason": "Denver are 10-3 and top of the AFC West, chasing the title, against a 5-8 Raiders side who have gone 2-8 since a 3-0 start.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
+    "url": "https://abc7.com/post/broncos-chase-another-afc-west-title-raiders-seek-spark-rematch/20173297/"
+   },
+   {
+    "title": "Game preview: Raiders seek home redemption against division-leading Broncos",
+    "url": "https://www.raiders.com/news/game-preview-raiders-seek-home-redemption-against-division-leading-broncos"
+   },
+   {
+    "title": "Broncos D.J. Jones ruled out",
+    "url": "https://www.si.com/nfl/broncos/onsi/news/broncos-dj-jones-ruled-out-raiders-zach-allen-full-go"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Los Angeles Rams v Dallas Cowboys|Los Angeles Rams": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "desk",
+  "news": "Nacua out for the season, Adams misses an eighth straight game, right tackle McClendon, Speights and Wallace out; Garrett questionable.",
+  "numbers": "Rams 7-6, lost two straight including 27-12 at San Francisco; Cowboys 5-8, lost 36-10 to Seattle, have not won two in a row this season.",
+  "reads": 1,
+  "reason": "The Rams are without Puka Nacua and Davante Adams and have won one of three since Nacua's injury, losing the last two.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rams, Cowboys both seek a skid-snapping win",
+    "url": "https://www.yourvalley.net/stories/rams-cowboys-both-seek-a-skid-snapping-win-late-in-seasons-rife-with-disappointment,750595"
+   },
+   {
+    "title": "Rams WR Puka Nacua has knee surgery, likely out for season",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/20/rams-wr-puka-nacua-has-knee-surgery-likely-out-for-season-mcvay-says"
+   },
+   {
+    "title": "Rams injury report week 15 2026 vs Cowboys",
+    "url": "https://www.therams.com/news/rams-injury-report-week-15-2026-vs-cowboys-omar-speights-and-josh-wallace-ruled-out-myles-garrett-questionable-but-expected-to-play-trent-mcduffie-good-to-go"
+   },
+   {
+    "title": "Big picture: 10 Cowboys-Rams storylines",
+    "url": "https://www.dallascowboys.com/news/big-picture-10-cowboys-rams-storylines"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Loyola Chicago Ramblers v Nevada Wolf Pack|Nevada Wolf Pack": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Nevada 10-2, 6-1 at home, 0-1 away; Loyola Chicago 8-4, 4-1 at home.",
+  "reads": 1,
+  "reason": "Nevada are 10-2 against an 8-4 Loyola Chicago, with no injuries reported for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Nevada Wolf Pack at Loyola Chicago Ramblers, 20 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14489862-nevada-reno-wolfpack-at-loyola-chicago-ramblers-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Heat v Sacramento Kings|Miami Heat": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Kings without Keegan Murray and Ben Simmons; Heat list Andrew Wiggins and Davion Mitchell only as day-to-day.",
+  "numbers": "Heat 18-9, 3rd in the East, 8-2 in the last ten, 11-3 at home, scoring 118.4 and allowing 116.0. Kings 4-22, 15th in the West, 2-8 in the last ten, 2-9 away, scoring 106.8 and allowing 118.1.",
+  "reads": 1,
+  "reason": "Miami are 18-9 and 11-3 at home, 8-2 in their last ten, against a Kings side at 4-22 without Keegan Murray and Ben Simmons.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sacramento Kings at Miami Heat 2026-12-20",
+    "url": "https://www.sportbusy.com/games/nba/14330423-sacramento-kings-at-miami-heat-2026-12-20/"
+   },
+   {
+    "title": "Kings v Heat prediction NBA Dec 20, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5683/sacramento-kings-v-miami-heat"
+   },
+   {
+    "title": "Match against Kings on December 20 2026",
+    "url": "https://www.nba.com/heat/game/0022600404"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Missouri Tigers v Illinois Fighting Illini|Illinois Fighting Illini": {
+  "at": "2026-12-20T17:23:21Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Leading scorer Andrej Stojakovic missed the Penn State game with a bruised sternum; no update on his status for the neutral-site game in St Louis.",
+  "numbers": "Illinois 10-1, 2-0 in the Big Ten, eight straight wins. Missouri 7-5 after a 7-1 start, losing to Pittsburgh, Kansas and Nebraska.",
+  "reads": 1,
+  "reason": "Illinois are 10-1 on eight straight wins and beat Penn State by 52 without Andrej Stojakovic; Missouri are 7-5.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 2 Illinois cruises past visiting Penn State",
+    "url": "https://chicago.suntimes.com/college-sports/2026/12/12/no-2-illinois-cruises-past-visiting-penn-state"
+   },
+   {
+    "title": "Illinois Basketball Gets Unfortunate Injury News for Breakout Star",
+    "url": "https://heavy.com/sports/illinois-basketball-gets-unfortunate-injury-news-for-breakout-star/"
+   },
+   {
+    "title": "Missouri Tigers at Illinois Fighting Illini 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14769870-missouri-tigers-at-illinois-fighting-illini-2026-12-20/"
+   },
+   {
+    "title": "Missouri and Illinois renew Braggin' Rights rivalry in St. Louis",
+    "url": "https://www.ticketnews.com/2026/11/missouri-tigers-basketball-st-louis-tickets-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Montana State Bobcats v North Dakota Fighting Hawks|Montana State Bobcats": {
+  "at": "2026-12-20T17:23:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Montana State 5-6, 4-0 at home, 1-6 away; North Dakota 8-6, 4-1 at home, 3-4 away.",
+  "reads": 1,
+  "reason": "Montana State have a 5-6 losing record, worse than North Dakota at 8-6, though they are unbeaten in four home games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "North Dakota Fighting Hawks at Montana State Bobcats 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14522606-north-dakota-fighting-hawks-at-montana-state-fighting-bobcats-2026-12-20/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Nebraska Cornhuskers v Fairleigh Dickinson Knights|Nebraska Cornhuskers": {
+  "at": "2026-12-20T17:23:21Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Freshman Jacob Lanier remains out with a knee sprain, but Nebraska have won throughout his absence.",
+  "numbers": "Nebraska 11-1, ranked 21st, four straight wins including 105-47 over Mount St. Mary's. Fairleigh Dickinson 7-4, three of four losses to power-conference sides.",
+  "reads": 1,
+  "reason": "Nebraska are 11-1 on a four-game winning streak at home, while Fairleigh Dickinson are mid road trip at 7-4.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 21 Huskers Battle Knights Sunday Afternoon",
+    "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon"
+   },
+   {
+    "title": "Fairleigh Dickinson Knights at Nebraska Cornhuskers 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489854-fairleigh-dickinson-knights-at-nebraska-cornhuskers-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "New Orleans Pelicans v San Antonio Spurs|San Antonio Spurs": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson, Tobias Harris and Jayden Quaintance, but beat the Clippers and the Raptors since Fox went down; Pelicans miss Mathurin and Matkovic.",
+  "numbers": "Spurs 23-6, 1st in the West, 8-2 in the last ten, 12-2 away, scoring 116.4 and allowing 106.6. Pelicans 8-21, 12th in the West, 3-7 in the last ten, 4-12 at home, scoring 114.2 and allowing 119.9.",
+  "reads": 1,
+  "reason": "Spurs top the West at 23-6 and are 12-2 away, and have won without Fox since his hamstring injury, against 8-21 New Orleans.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "San Antonio Spurs at New Orleans Pelicans 2026-12-20",
+    "url": "https://www.sportbusy.com/games/nba/14330425-san-antonio-spurs-at-new-orleans-pelicans-2026-12-20/"
+   },
+   {
+    "title": "Spurs v Pelicans prediction NBA Dec 20, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5685/san-antonio-spurs-v-new-orleans-pelicans"
+   },
+   {
+    "title": "Yardbarker: Spurs injuries",
+    "url": "https://www.yardbarker.com/r/20261214/0/ar/44708521_17045"
+   },
+   {
+    "title": "Spurs vs Raptors December 16, 2026",
+    "url": "https://fantasydata.com/nba/boxscore/24251-san-antonio-spurs-vs-toronto-raptors-dec-16-2026"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "North Texas Mean Green v Bethune-Cookman Wildcats|North Texas Mean Green": {
+  "at": "2026-12-20T17:23:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "North Texas 8-4, 6-1 at home, led by Je'Shawn Stevenson; Bethune-Cookman 1-10, 0-9 away.",
+  "reads": 1,
+  "reason": "North Texas are 8-4 and 6-1 at home against a Bethune-Cookman side that is 1-10 and has lost all nine away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bethune-Cookman Wildcats at North Texas Mean Green 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14522604-bethune-cookman-wildcats-at-north-texas-mean-green-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Notch v FC Inter Wanica|Notch": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Notch 4th of 11, 22 points from 11, 6-4-1, goals 25 for and 10 against, last five WWWDW. Inter Wanica 9th, 6 points from 11, 2-0-9, goals 7 for and 38 against, last five LLWLL.",
+  "reads": 1,
+  "reason": "Notch sit fourth having won four of their last five, including 3-0 at Inter Wanica, who have lost nine of eleven.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Notch vs FC Inter Wanica",
+    "url": "https://gioscore.com/football/match/notch-fc-inter-wanica/19613565"
+   },
+   {
+    "title": "FC Inter Wanica vs Notch 15 Nov 2026",
+    "url": "https://oddslot.com/football/match/eerste-divisie/fc-inter-wanica/notch/15-nov-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Oregon Ducks v Portland State Vikings|Oregon Ducks": {
+  "at": "2026-12-20T17:23:21Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Tyrone Riley IV is back from a hand injury; nothing else significant.",
+  "numbers": "Oregon 6-5 after beating Indiana State, with losses to Oregon State, St. John's and Texas Tech. Portland State 5-4 on 28 November, then five straight wins.",
+  "reads": 1,
+  "reason": "Oregon are only 6-5, while Portland State arrive on a five-game winning streak, so the record does not back the Ducks.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Malique Ewin steps up, carries Oregon past Indiana State 79-65",
+    "url": "https://fieldlevelmedia.com/?p=509206"
+   },
+   {
+    "title": "Portland State's new-look roster off to strong start",
+    "url": "https://katu.com/sports/college/story/portland-states-new-look-roster-off-to-strong-start-vikings-mens-basketball-ncaam-sports-big-sky-local"
+   },
+   {
+    "title": "Portland St Vikings team page",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/portland-st-vikings"
+   },
+   {
+    "title": "Oregon Ducks schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2483"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "PSV v PEC Zwolle|PSV": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "PSV are without Plea, Schouten, Mijnans, Ouaissa, Mauro Junior and Nagalo with Perisic doubtful, but have won five in a row; Zwolle miss Fichtinger, Krastev, Rahajaan and Thomas.",
+  "numbers": "PSV 1st, 38 points from 16, 12-2-2, goals 54 for and 18 against, last five league games all won. PEC Zwolle 14th, 17 points from 16, 4-5-7, goals 17 for and 28 against, last five league games DWDDL.",
+  "reads": 1,
+  "reason": "PSV top on 38 points after five straight league wins, at home to 14th-placed Zwolle, who have scored 17 in 16 games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "PSV vs Zwolle prediction 20-12-2026",
+    "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-zwolle-prediction-20-12-2026/"
+   },
+   {
+    "title": "Eredivisie 2026-27 Table & Standings",
+    "url": "https://www.sportsmole.co.uk/football/Eredivisie/table.html"
+   }
+  ],
+  "verdict": "clear"
  },
  "Palermo v Virtus Entella|Palermo": {
   "at": "2026-12-20T00:54:02Z",
@@ -359,6 +830,29 @@
   ],
   "verdict": "caution"
  },
+ "Saint Louis Billikens v Jackson State Tigers|Saint Louis Billikens": {
+  "at": "2026-12-20T17:23:18Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Saint Louis 8-4, 6-1 at home, recent results W 86-84 DePaul, W 98-73 Southeast Missouri State, W 110-65 Arkansas-Pine Bluff. Jackson State 2-9, 0-2 away.",
+  "reads": 1,
+  "reason": "Saint Louis are 8-4 and 6-1 at Chaifetz Arena, with recent wins over DePaul and Southeast Missouri State, against 2-9 Jackson State.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Jackson State Tigers at Saint Louis Billikens 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489861-jackson-state-tigers-at-saint-louis-billikens-2026-12-20/"
+   },
+   {
+    "title": "Saint Louis Billikens schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/139"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Tampa Bay Buccaneers v New Orleans Saints|Tampa Bay Buccaneers": {
   "at": "2026-12-20T04:46:09Z",
   "call": "avoid",
@@ -392,6 +886,37 @@
   ],
   "verdict": "against"
  },
+ "Tennessee Volunteers v Marist Red Foxes|Tennessee Volunteers": {
+  "at": "2026-12-20T17:23:21Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No Tennessee injuries reported; Terrence Hill Jr. leads the scoring.",
+  "numbers": "Tennessee 9-3, 7-0 at home; last six W L W L L W, beating Morehead State 82-41 after a 27-point loss at Purdue. Marist 4-6, 1-4 away.",
+  "reads": 1,
+  "reason": "Tennessee are 9-3 and unbeaten at home, fresh from an 82-41 rout of Morehead State, against a 4-6 Marist side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 25 Tennessee searches for answers vs. Morehead State",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261216_MOREHD@TENN/"
+   },
+   {
+    "title": "Marist Red Foxes at Tennessee Volunteers 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489866-marist-red-foxes-at-tennessee-volunteers-2026-12-20/"
+   },
+   {
+    "title": "Tennessee Volunteers schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2633"
+   },
+   {
+    "title": "Barnes hoping Vols can have a clue after a pair of uncharacteristic losses",
+    "url": "https://www.timesfreepress.com/news/2026/dec/14/barnes-hoping-vols-can-have-a-clue-after-a-pair-of-uncharacteristic-losses/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Teramo v Recanatese|Teramo": {
   "at": "2026-12-20T00:54:02Z",
   "call": "doubt",
@@ -423,5 +948,24 @@
    }
   ],
   "verdict": "caution"
+ },
+ "UTEP Miners v Howard Bison|UTEP Miners": {
+  "at": "2026-12-20T17:23:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UTEP 7-3, 4-1 at home; Howard 7-6, 2-3 away. UTEP favoured by 6.5 points.",
+  "reads": 1,
+  "reason": "UTEP are 7-3 and 4-1 at the Don Haskins Center against a 7-6 Howard side, with no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Howard Bison at UTEP Miners, 20 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605197-howard-bison-at-utep-miners-2026-12-20/"
+   }
+  ],
+  "verdict": "clear"
  }
 }
