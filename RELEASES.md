@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-unpriced-pool-read: which pool legs stay unpriced (tag pending)
+
+**What changed:** a dated note only, `claude/unpriced-pool-read-2026-12-20.md`.
+
+**Evidence:** 60%+ estimate-only pool rows 18 to 23 Dec: 32, 121, 55, 34, 68, 43 a day, mostly college basketball (off the Card) and football leagues no bookmaker lists (`noOdds`). No spelling or date fix found; sandbox had no network to probe a new source.
+
+**Files:** `claude/unpriced-pool-read-2026-12-20.md`, `RELEASES.md`.
+
+**Not changed:** any price source, rule or model.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-20-colombia-b-repeat: Colombia Primera B asked again, still untestable (tag pending)
 
 **What changed:** a dated note only, `claude/colombia-primera-b-repeat-2026-12-20.md`.
