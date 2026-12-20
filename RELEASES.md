@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-fdx-lag: Polish, Swiss and Romanian results filled from API-Football while football-data lags (tag pending)
+
+**What changed:** football-data.co.uk, the only source for Poland's, Switzerland's and Romania's top flights, posts results one to three days late, so these core, Card-reachable leagues were rated on a table a round old into the midweek rounds. They now join the Czech route (`sources.AF_LAG`): results from the API-Football day pool the build already reads, the country checked, names all or nothing, filled only into unplayed rows, graded by `score.lag_results` the same way.
+
+**Evidence:** the morning builds' "unplayed fixture(s) dated before" warning: pol.1 16-17 Dec on 18 Dec, rou.1 18 Dec on 19 Dec, ch.1 19 Dec and rou.1 18-19 Dec on 20 Dec. `claude/fdx-lag-api-football-2026-12-20.md`.
+
+**Files:** `sources.py` (`AF_LAG`), `build.py` (no forward or late re-dating for an FDX league), `tests/test_af_lag.py`, `claude/fdx-lag-api-football-2026-12-20.md`, `CLAUDE.md`.
+
+**Not changed:** no Card rule (`CARD_RULE` 14), no model constant, no extra API calls. Romania may be refused on names on the first CI read (logged, nothing used).
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-19-daylist-prev-retry: the previous daylist fetch retries and warns (tag pending)
 
 **What changed:** `daylist.previous_full` read the live site's `daylist.json` once and returned `{}` silently on any failure, so one blip dropped the carried-forward detail (team sheets, form, links) of every started pick for that build, as data.json has already dropped those games. It now retries transient failures (timeouts, resets, 5xx, 429) three times with backoff, treats a 4xx as an answer, and prints a WARNING when it gives up. A different day's file is still an empty result without a warning.

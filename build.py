@@ -1992,9 +1992,13 @@ def main():
                 print(f"    lag {c}: no API-Football results to fill (no key or none in the pool)",
                       file=sys.stderr)
                 continue
+            # A football-data league's file holds the season's results and the
+            # next round only, so a far row to bring forward or an old one
+            # played late is not a thing it holds: only the plain fill (20 Dec).
+            fdx = c in S.FDX
             filled, bad, unplaced = fill_lagging(fixtures[c], res, start, source="apifootball",
-                                                 forward=c not in S.AF_SPLIT,
-                                                 late=True)
+                                                 forward=c not in S.AF_SPLIT and not fdx,
+                                                 late=not fdx)
             if bad:
                 print(f"::warning::{c}: API-Football results not used, club names unmatched: "
                       + "; ".join(bad[:8]), file=sys.stderr)

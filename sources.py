@@ -1524,6 +1524,16 @@ def af_rows_from(src):
 # been flagged under Celtic's Law since 14 Nov (build.stale_leagues). The ids
 # were set by hand, so a row from another country is dropped (rule 6).
 AF_LAG = {"cze.1": 345}
+# 20 Dec 2026: football-data.co.uk's results reach Poland's, Switzerland's and
+# Romania's top flights (sources.FDX, their only source) one to three days
+# after the match: the 20 Dec 07:05 UTC build still held Swiss games of 19 Dec
+# and Romanian games of 18 and 19 Dec unplayed, 16 and 17 Dec's Polish games
+# on 18 Dec, so tables behind core, Card-reachable leagues ran a round behind
+# into the midweek rounds. The same day pool fills them under football-data's
+# spelling, all or nothing on names; football-data's own result stands once
+# it arrives (fill_lagging fills only unplayed rows). Finland and Ireland are
+# out of season. claude/fdx-lag-api-football-2026-12-20.md.
+AF_LAG.update({"pol.1": 106, "ch.1": 207, "rou.1": 283})
 
 
 def af_lag_results(code, season):
