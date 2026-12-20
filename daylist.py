@@ -380,6 +380,8 @@ def write_back(back, here=HERE):
 
 
 SITE = "https://sportsalmanac.bet/"
+PREV_TRIES = 3
+PREV_PAUSE = 1.5
 
 
 def previous_full(day, fetch=True):
@@ -390,10 +392,29 @@ def previous_full(day, fetch=True):
     start carries the full object forward here, so a started pick keeps the
     same click-through as an upcoming one (6 Oct 2026)."""
     if not fetch: return {}
+    import time
+    import urllib.error
     import urllib.request
-    try:
-        with urllib.request.urlopen(SITE + "daylist.json", timeout=30) as r: d = json.load(r)
-    except Exception:
+    d = None
+    err = None
+    # A blip used to return {} silently, so every started pick lost its detail
+    # for the build (data.json has dropped it). Retry transient failures with
+    # backoff; a 4xx other than 429 is an answer and is not retried. A failure
+    # is named in the build log, never swallowed (Rule 9).
+    for attempt in range(PREV_TRIES):
+        try:
+            with urllib.request.urlopen(SITE + "daylist.json", timeout=30) as r: d = json.load(r)
+            err = None
+            break
+        except urllib.error.HTTPError as e:
+            err = e
+            if 400 <= e.code < 500 and e.code != 429: break
+        except Exception as e:
+            err = e
+        if attempt + 1 < PREV_TRIES: time.sleep(PREV_PAUSE * (2 ** attempt))
+    if err is not None or not isinstance(d, dict):
+        print(f"WARNING: previous daylist unreadable ({type(err).__name__ if err else 'not an object'}: {err}); "
+              "started picks carry no detail forward this build", file=sys.stderr)
         return {}
     if d.get("date") != day: return {}
     return {it["key"]: it["full"] for it in (d.get("list") or []) + (d.get("reserve") or []) if it.get("full")}

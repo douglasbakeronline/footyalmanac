@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-19-daylist-prev-retry: the previous daylist fetch retries and warns (tag pending)
+
+**What changed:** `daylist.previous_full` read the live site's `daylist.json` once and returned `{}` silently on any failure, so one blip dropped the carried-forward detail (team sheets, form, links) of every started pick for that build, as data.json has already dropped those games. It now retries transient failures (timeouts, resets, 5xx, 429) three times with backoff, treats a 4xx as an answer, and prints a WARNING when it gives up. A different day's file is still an empty result without a warning.
+**Evidence:** audit of every fetch in `sources.py`, `sports.py`, `build_tennis.py`, `odds.py`, `rankings.py`: all already retry or fall back to a last good copy (openfootball, ESPN, football-data, API-Football, FIFA, tennis ranks); this was the one single-attempt, silent-empty fetch left. New `tests/test_daylist_previous_full.py` (fake failing source, 5 tests).
+**Files:** `daylist.py`, `tests/test_daylist_previous_full.py`.
+**Not changed:** any model, rating, list rule or page; the other sources.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-20-odds-api-slate: the build log says what an Odds API slate held for each unpriced leg (tag pending)
 
 **What changed:** log only. The 20 Dec 01:05 UTC build left 15 Card-reachable NBA legs unpriced, every one "UK slate read", which could not tell a game The Odds API's slate lists with no UK price from one it does not list. Each slate read now prints its games and priced games with the last priced start ("Odds API slates:", `odds_api_slate`, `odds_api_slate_line`), and each unpriced leg carries `ukSlate` (listed, no price / not listed), named on the "Card unpriced, other sports:" line.
