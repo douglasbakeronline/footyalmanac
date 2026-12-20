@@ -78,6 +78,85 @@
   "sport": "nba",
   "start": "2026-12-20T23:00:00Z"
  },
+ "ncaab|california golden bears|southern jaguars": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Southern Jaguars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "California Golden Bears",
+  "news": "Nothing significant; Nojus Indrusaitis and Michael Cooper lead Cal's scoring.",
+  "numbers": "Cal 9-3, 7-2 at home, losses only to Houston, USC and Vanderbilt. Southern 2-10, 0-10 away.",
+  "pick": "California Golden Bears",
+  "reads": 1,
+  "reason": "Cal are 9-3 at home in Haas Pavilion against a Southern side that is 2-10 and winless away.",
+  "sources": [
+   {
+    "title": "Southern Jaguars at California Golden Bears 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489856-southern-jaguars-at-california-berkeley-golden-bears-2026-12-20/"
+   },
+   {
+    "title": "Coming off Power 4 wins, Cal faces Southeastern Louisiana",
+    "url": "https://fieldlevelmedia.com/ncaab/coming-off-power-4-wins-cal-faces-tyler-rolison-southeastern-louisiana/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T20:00:00Z"
+ },
+ "ncaab|duquesne dukes|niagara purple eagles": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Niagara Purple Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Duquesne Dukes",
+  "news": "Nothing significant reported.",
+  "numbers": "Duquesne 8-3 before Delaware, every home game won, last two wins by 23 and 18. Niagara 5-6.",
+  "pick": "Duquesne Dukes",
+  "reads": 1,
+  "reason": "Duquesne are 8-3 and unbeaten at home, winning their last two comfortably, against a 5-6 Niagara.",
+  "sources": [
+   {
+    "title": "Duquesne Dukes team page",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/duquesne-dukes"
+   },
+   {
+    "title": "Duquesne Dukes schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2184"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|fordham rams|central connecticut blue devils": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Central Connecticut Blue Devils",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Fordham Rams",
+  "news": "Nothing significant; Lateef Patrick Jr. leads Fordham's scoring.",
+  "numbers": "Fordham 11-2, 8-0 at home, losses only to Kansas and San Diego. Central Connecticut 6-6, 2-5 away.",
+  "pick": "Fordham Rams",
+  "reads": 1,
+  "reason": "Fordham are 11-2 and unbeaten at Rose Hill, hosting a 6-6 Central Connecticut side that is 2-5 away.",
+  "sources": [
+   {
+    "title": "Central Connecticut State Blue Devils at Fordham Rams 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489863-central-connecticut-state-blue-devils-at-fordham-rams-2026-12-20/"
+   },
+   {
+    "title": "Fordham Rams schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2230/fordham-rams"
+   },
+   {
+    "title": "C Connecticut at Fordham: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/blue-devils-rams-2026-12-20/simulation"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
  "ncaab|georgia bulldogs|gardner-webb runnin' bulldogs": {
   "at": "2026-12-20T17:23:18Z",
   "away": "Gardner-Webb Runnin' Bulldogs",
@@ -126,6 +205,95 @@
   "sport": "ncaab",
   "start": "2026-12-20T19:00:00Z"
  },
+ "ncaab|nebraska cornhuskers|fairleigh dickinson knights": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Fairleigh Dickinson Knights",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Nebraska Cornhuskers",
+  "news": "Freshman Jacob Lanier remains out with a knee sprain, but Nebraska have won throughout his absence.",
+  "numbers": "Nebraska 11-1, ranked 21st, four straight wins including 105-47 over Mount St. Mary's. Fairleigh Dickinson 7-4, three of four losses to power-conference sides.",
+  "pick": "Nebraska Cornhuskers",
+  "reads": 1,
+  "reason": "Nebraska are 11-1 on a four-game winning streak at home, while Fairleigh Dickinson are mid road trip at 7-4.",
+  "sources": [
+   {
+    "title": "No. 21 Huskers Battle Knights Sunday Afternoon",
+    "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon"
+   },
+   {
+    "title": "Fairleigh Dickinson Knights at Nebraska Cornhuskers 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489854-fairleigh-dickinson-knights-at-nebraska-cornhuskers-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T21:00:00Z"
+ },
+ "ncaab|oklahoma state cowboys|northwestern wildcats": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Northwestern Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oklahoma State Cowboys",
+  "news": "No Oklahoma State injuries reported; Northwestern are without last season's star Nick Martinelli, who left.",
+  "numbers": "Oklahoma State 9-3: a five-game streak ended by Oklahoma, then a win over Oral Roberts. Northwestern 6-6.",
+  "pick": "Oklahoma State Cowboys",
+  "reads": 1,
+  "reason": "Oklahoma State are 9-3 with five wins in six, playing in-state against a 6-6 Northwestern that lost Nick Martinelli.",
+  "sources": [
+   {
+    "title": "Oklahoma State bids for bounce-back effort vs. Oral Roberts",
+    "url": "https://fieldlevelmedia.com/ncaab/oklahoma-state-bids-for-bounce-back-effort-vs-oral-roberts/"
+   },
+   {
+    "title": "Northwestern Wildcats at Oklahoma State Cowboys 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489855-northwestern-wildcats-at-oklahoma-state-cowboys-2026-12-20/"
+   },
+   {
+    "title": "Northwestern basketball to face Oklahoma State in Tulsa",
+    "url": "https://roundtable.io/sports/ncaa/northwestern/news/northwestern-basketball-to-face-oklahoma-state-in-tulsa"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "ncaab|oregon ducks|portland state vikings": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Portland State Vikings",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Oregon Ducks",
+  "news": "Tyrone Riley IV is back from a hand injury; nothing else significant.",
+  "numbers": "Oregon 6-5 after beating Indiana State, with losses to Oregon State, St. John's and Texas Tech. Portland State 5-4 on 28 November, then five straight wins.",
+  "pick": "Oregon Ducks",
+  "reads": 1,
+  "reason": "Oregon are only 6-5, while Portland State arrive on a five-game winning streak, so the record does not back the Ducks.",
+  "sources": [
+   {
+    "title": "Malique Ewin steps up, carries Oregon past Indiana State 79-65",
+    "url": "https://fieldlevelmedia.com/?p=509206"
+   },
+   {
+    "title": "Portland State's new-look roster off to strong start",
+    "url": "https://katu.com/sports/college/story/portland-states-new-look-roster-off-to-strong-start-vikings-mens-basketball-ncaam-sports-big-sky-local"
+   },
+   {
+    "title": "Portland St Vikings team page",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/portland-st-vikings"
+   },
+   {
+    "title": "Oregon Ducks schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2483"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T21:30:00Z"
+ },
  "ncaab|saint louis billikens|jackson state tigers": {
   "at": "2026-12-20T17:23:18Z",
   "away": "Jackson State Tigers",
@@ -150,5 +318,38 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-20T20:00:00Z"
+ },
+ "ncaab|tennessee volunteers|marist red foxes": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Marist Red Foxes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Tennessee Volunteers",
+  "news": "No Tennessee injuries reported; Terrence Hill Jr. leads the scoring.",
+  "numbers": "Tennessee 9-3, 7-0 at home; last six W L W L L W, beating Morehead State 82-41 after a 27-point loss at Purdue. Marist 4-6, 1-4 away.",
+  "pick": "Tennessee Volunteers",
+  "reads": 1,
+  "reason": "Tennessee are 9-3 and unbeaten at home, fresh from an 82-41 rout of Morehead State, against a 4-6 Marist side.",
+  "sources": [
+   {
+    "title": "No. 25 Tennessee searches for answers vs. Morehead State",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261216_MOREHD@TENN/"
+   },
+   {
+    "title": "Marist Red Foxes at Tennessee Volunteers 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489866-marist-red-foxes-at-tennessee-volunteers-2026-12-20/"
+   },
+   {
+    "title": "Tennessee Volunteers schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2633"
+   },
+   {
+    "title": "Barnes hoping Vols can have a clue after a pair of uncharacteristic losses",
+    "url": "https://www.timesfreepress.com/news/2026/dec/14/barnes-hoping-vols-can-have-a-clue-after-a-pair-of-uncharacteristic-losses/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T21:00:00Z"
  }
 }

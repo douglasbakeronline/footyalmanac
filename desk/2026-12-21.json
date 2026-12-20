@@ -56,5 +56,38 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-21T00:00:00Z"
+ },
+ "ncaab|missouri tigers|illinois fighting illini": {
+  "at": "2026-12-20T17:23:21Z",
+  "away": "Illinois Fighting Illini",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Missouri Tigers",
+  "news": "Leading scorer Andrej Stojakovic missed the Penn State game with a bruised sternum; no update on his status for the neutral-site game in St Louis.",
+  "numbers": "Illinois 10-1, 2-0 in the Big Ten, eight straight wins. Missouri 7-5 after a 7-1 start, losing to Pittsburgh, Kansas and Nebraska.",
+  "pick": "Illinois Fighting Illini",
+  "reads": 1,
+  "reason": "Illinois are 10-1 on eight straight wins and beat Penn State by 52 without Andrej Stojakovic; Missouri are 7-5.",
+  "sources": [
+   {
+    "title": "No. 2 Illinois cruises past visiting Penn State",
+    "url": "https://chicago.suntimes.com/college-sports/2026/12/12/no-2-illinois-cruises-past-visiting-penn-state"
+   },
+   {
+    "title": "Illinois Basketball Gets Unfortunate Injury News for Breakout Star",
+    "url": "https://heavy.com/sports/illinois-basketball-gets-unfortunate-injury-news-for-breakout-star/"
+   },
+   {
+    "title": "Missouri Tigers at Illinois Fighting Illini 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14769870-missouri-tigers-at-illinois-fighting-illini-2026-12-20/"
+   },
+   {
+    "title": "Missouri and Illinois renew Braggin' Rights rivalry in St. Louis",
+    "url": "https://www.ticketnews.com/2026/11/missouri-tigers-basketball-st-louis-tickets-2026/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-21T00:30:00Z"
  }
 }
