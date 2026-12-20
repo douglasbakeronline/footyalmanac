@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T21:09:29Z",
+ "graded": "2026-12-20T22:04:20Z",
  "overall": {
   "groups": 169,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -2.2,
   "lost": 117,
   "pending": 2,
-  "legs": 568,
-  "legsWon": 408,
+  "legs": 569,
+  "legsWon": 409,
   "returned": 124.95,
   "staked": 167,
   "returnedBest": 128.64,
@@ -96,7 +96,7 @@
    "n": 46,
    "shortened": 13,
    "drifted": 17,
-   "mean": -0.0056
+   "mean": -0.0054
   }
  },
  "cardLiveRule": 14,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 254,
+   "n": 255,
    "won": 220,
-   "rate": 0.8661,
+   "rate": 0.8627,
    "quoted": 0.8817,
    "returned": 242.33,
-   "ret": -0.0459
+   "ret": -0.0497
   },
   "notAtBook": {
-   "n": 491,
-   "won": 458,
-   "rate": 0.9328,
-   "quoted": 0.9201
+   "n": 492,
+   "won": 459,
+   "rate": 0.9329,
+   "quoted": 0.9202
   },
   "unchecked": {
    "n": 61,
@@ -249,10 +249,10 @@
      "ret": -0.0034
     },
     "notAtBook": {
-     "n": 14,
-     "won": 14,
+     "n": 15,
+     "won": 15,
      "rate": 1.0,
-     "quoted": 0.8464
+     "quoted": 0.8523
     },
     "unchecked": {
      "n": 37,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 137,
+     "n": 138,
      "won": 124,
-     "rate": 0.9051,
-     "quoted": 0.9226,
+     "rate": 0.8986,
+     "quoted": 0.9224,
      "returned": 130.03,
-     "ret": -0.0509
+     "ret": -0.0578
     },
     "notAtBook": {
      "n": 462,
@@ -894,20 +894,20 @@
    "zModel": 0.26
   },
   "caution": {
-   "legs": 129,
+   "legs": 130,
    "landed": 94,
-   "rate": 0.7287,
-   "model": 0.782,
-   "fair": 0.7317,
-   "zModel": -1.52
+   "rate": 0.7231,
+   "model": 0.7819,
+   "fair": 0.7321,
+   "zModel": -1.68
   },
   "against": {
-   "legs": 22,
+   "legs": 23,
    "landed": 19,
-   "rate": 0.8636,
-   "model": 0.7188,
-   "fair": 0.6843,
-   "zModel": 1.54
+   "rate": 0.8261,
+   "model": 0.7187,
+   "fair": 0.6864,
+   "zModel": 1.17
   },
   "rule2": {
    "clear": {
@@ -919,20 +919,20 @@
     "zModel": 0.52
    },
    "caution": {
-    "legs": 88,
+    "legs": 89,
     "landed": 69,
-    "rate": 0.7841,
-    "model": 0.7999,
-    "fair": 0.7598,
-    "zModel": -0.39
+    "rate": 0.7753,
+    "model": 0.7995,
+    "fair": 0.7599,
+    "zModel": -0.59
    },
    "against": {
-    "legs": 22,
+    "legs": 23,
     "landed": 19,
-    "rate": 0.8636,
-    "model": 0.7188,
-    "fair": 0.6843,
-    "zModel": 1.54
+    "rate": 0.8261,
+    "model": 0.7187,
+    "fair": 0.6864,
+    "zModel": 1.17
    }
   }
  },
@@ -959,7 +959,7 @@
     "n": 129,
     "shortened": 40,
     "drifted": 48,
-    "mean": -0.006
+    "mean": -0.0059
    }
   },
   "Card 3x": {
@@ -1276,7 +1276,7 @@
    "n": 144,
    "shortened": 48,
    "drifted": 55,
-   "mean": -0.0045
+   "mean": -0.0044
   }
  },
  "cardWide": {
@@ -1447,8 +1447,8 @@
   "z": -1.64,
   "lost": 24,
   "pending": 1,
-  "legs": 120,
-  "legsWon": 90,
+  "legs": 121,
+  "legsWon": 91,
   "returned": 21.12,
   "staked": 33,
   "returnedBest": 21.75,
@@ -1462,7 +1462,7 @@
    "n": 85,
    "shortened": 34,
    "drifted": 36,
-   "mean": -0.0028
+   "mean": -0.0027
   }
  },
  "cardListLong": {
@@ -1663,7 +1663,7 @@
     "n": 46,
     "shortened": 13,
     "drifted": 17,
-    "mean": -0.0056
+    "mean": -0.0054
    }
   }
  },
@@ -1690,7 +1690,7 @@
     "n": 98,
     "shortened": 30,
     "drifted": 37,
-    "mean": -0.0035
+    "mean": -0.0034
    }
   },
   "Daytime": {
@@ -1819,9 +1819,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 4,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Teramo",
@@ -1897,8 +1897,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.9345,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-1",
        "opp": 11.45,
        "rule12Fault": null,
        "r12": false
@@ -1911,7 +1911,7 @@
        "when": "2026-12-20T23:00Z",
        "odds": 1.15,
        "best": 1.15,
-       "lastOdds": 1.14,
+       "lastOdds": 1.13,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -2017,7 +2017,7 @@
        "when": "2026-12-20T23:00Z",
        "odds": 1.15,
        "best": 1.15,
-       "lastOdds": 1.14,
+       "lastOdds": 1.13,
        "lockOdds": 1.15,
        "lockBest": 1.15,
        "lockBook": null,
