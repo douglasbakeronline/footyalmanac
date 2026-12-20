@@ -1,0 +1,60 @@
+{
+ "nba|new orleans pelicans|san antonio spurs": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "San Antonio Spurs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "New Orleans Pelicans",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson, Tobias Harris and Jayden Quaintance, but beat the Clippers and the Raptors since Fox went down; Pelicans miss Mathurin and Matkovic.",
+  "numbers": "Spurs 23-6, 1st in the West, 8-2 in the last ten, 12-2 away, scoring 116.4 and allowing 106.6. Pelicans 8-21, 12th in the West, 3-7 in the last ten, 4-12 at home, scoring 114.2 and allowing 119.9.",
+  "pick": "San Antonio Spurs",
+  "reads": 1,
+  "reason": "Spurs top the West at 23-6 and are 12-2 away, and have won without Fox since his hamstring injury, against 8-21 New Orleans.",
+  "sources": [
+   {
+    "title": "San Antonio Spurs at New Orleans Pelicans 2026-12-20",
+    "url": "https://www.sportbusy.com/games/nba/14330425-san-antonio-spurs-at-new-orleans-pelicans-2026-12-20/"
+   },
+   {
+    "title": "Spurs v Pelicans prediction NBA Dec 20, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5685/san-antonio-spurs-v-new-orleans-pelicans"
+   },
+   {
+    "title": "Yardbarker: Spurs injuries",
+    "url": "https://www.yardbarker.com/r/20261214/0/ar/44708521_17045"
+   },
+   {
+    "title": "Spurs vs Raptors December 16, 2026",
+    "url": "https://fantasydata.com/nba/boxscore/24251-san-antonio-spurs-vs-toronto-raptors-dec-16-2026"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-21T00:00:00Z"
+ },
+ "ncaab|arizona state sun devils|san diego toreros": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "San Diego Toreros",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Arizona State Sun Devils",
+  "news": "nothing significant",
+  "numbers": "Arizona State 8-3, 7-0 at home, 0-1 away. San Diego 9-3, 7-1 at home, 0-2 away.",
+  "pick": "Arizona State Sun Devils",
+  "reads": 1,
+  "reason": "Arizona State are 7-0 at home in Tempe and San Diego, though 9-3, have lost both their road games.",
+  "sources": [
+   {
+    "title": "San Diego Toreros at Arizona State Sun Devils",
+    "url": "https://www.sportbusy.com/games/ncaam/14489857"
+   },
+   {
+    "title": "San Diego at Arizona St: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/toreros-sun-devils-2026-12-20/simulation"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-21T00:00:00Z"
+ }
+}

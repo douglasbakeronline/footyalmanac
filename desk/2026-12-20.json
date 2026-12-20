@@ -1,0 +1,154 @@
+{
+ "football|notch|fc inter wanica": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "FC Inter Wanica",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Notch",
+  "news": "nothing significant",
+  "numbers": "Notch 4th of 11, 22 points from 11, 6-4-1, goals 25 for and 10 against, last five WWWDW. Inter Wanica 9th, 6 points from 11, 2-0-9, goals 7 for and 38 against, last five LLWLL.",
+  "pick": "Notch",
+  "reads": 1,
+  "reason": "Notch sit fourth having won four of their last five, including 3-0 at Inter Wanica, who have lost nine of eleven.",
+  "sources": [
+   {
+    "title": "Notch vs FC Inter Wanica",
+    "url": "https://gioscore.com/football/match/notch-fc-inter-wanica/19613565"
+   },
+   {
+    "title": "FC Inter Wanica vs Notch 15 Nov 2026",
+    "url": "https://oddslot.com/football/match/eerste-divisie/fc-inter-wanica/notch/15-nov-2026/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-20T19:30:00Z"
+ },
+ "football|psv|pec zwolle": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "PEC Zwolle",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "PSV",
+  "news": "PSV are without Plea, Schouten, Mijnans, Ouaissa, Mauro Junior and Nagalo with Perisic doubtful, but have won five in a row; Zwolle miss Fichtinger, Krastev, Rahajaan and Thomas.",
+  "numbers": "PSV 1st, 38 points from 16, 12-2-2, goals 54 for and 18 against, last five league games all won. PEC Zwolle 14th, 17 points from 16, 4-5-7, goals 17 for and 28 against, last five league games DWDDL.",
+  "pick": "PSV",
+  "reads": 1,
+  "reason": "PSV top on 38 points after five straight league wins, at home to 14th-placed Zwolle, who have scored 17 in 16 games.",
+  "sources": [
+   {
+    "title": "PSV vs Zwolle prediction 20-12-2026",
+    "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-zwolle-prediction-20-12-2026/"
+   },
+   {
+    "title": "Eredivisie 2026-27 Table & Standings",
+    "url": "https://www.sportsmole.co.uk/football/Eredivisie/table.html"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-20T19:00:00Z"
+ },
+ "nba|miami heat|sacramento kings": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "Sacramento Kings",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Miami Heat",
+  "news": "Kings without Keegan Murray and Ben Simmons; Heat list Andrew Wiggins and Davion Mitchell only as day-to-day.",
+  "numbers": "Heat 18-9, 3rd in the East, 8-2 in the last ten, 11-3 at home, scoring 118.4 and allowing 116.0. Kings 4-22, 15th in the West, 2-8 in the last ten, 2-9 away, scoring 106.8 and allowing 118.1.",
+  "pick": "Miami Heat",
+  "reads": 1,
+  "reason": "Miami are 18-9 and 11-3 at home, 8-2 in their last ten, against a Kings side at 4-22 without Keegan Murray and Ben Simmons.",
+  "sources": [
+   {
+    "title": "Sacramento Kings at Miami Heat 2026-12-20",
+    "url": "https://www.sportbusy.com/games/nba/14330423-sacramento-kings-at-miami-heat-2026-12-20/"
+   },
+   {
+    "title": "Kings v Heat prediction NBA Dec 20, 2026",
+    "url": "https://www.legz.com.au/nba/matches/5683/sacramento-kings-v-miami-heat"
+   },
+   {
+    "title": "Match against Kings on December 20 2026",
+    "url": "https://www.nba.com/heat/game/0022600404"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-20T23:00:00Z"
+ },
+ "ncaab|georgia bulldogs|gardner-webb runnin' bulldogs": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "Gardner-Webb Runnin' Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgia Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Georgia 9-3, 7-0 at home, 2-0 away. Gardner-Webb 4-9, 4-3 at home, 0-6 away.",
+  "pick": "Georgia Bulldogs",
+  "reads": 1,
+  "reason": "Georgia are 9-3 and unbeaten in seven at Stegeman Coliseum, while Gardner-Webb are 4-9 and have lost all six away games.",
+  "sources": [
+   {
+    "title": "Gardner-Webb Runnin' Bulldogs at Georgia Bulldogs 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489867-gardner-webb-runnin-bulldogs-at-georgia-bulldogs-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|minnesota golden gophers|alcorn state braves": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "Alcorn State Braves",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Minnesota Golden Gophers",
+  "news": "nothing significant",
+  "numbers": "Minnesota 8-4, 5-1 at home, one win after a four-game losing streak. Alcorn State 0-12, 0-10 away.",
+  "pick": "Minnesota Golden Gophers",
+  "reads": 1,
+  "reason": "Minnesota beat Texas Southern only to end a four-game losing run, so they have won two or fewer of their last six.",
+  "sources": [
+   {
+    "title": "Minnesota snaps 4-game skid, beats Texas Southern",
+    "url": "https://fieldlevelmedia.com/ncaab/minnesota-snaps-4-game-skid-beats-texas-southern/"
+   },
+   {
+    "title": "Alcorn State Braves at Minnesota Golden Gophers 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489858-alcorn-state-braves-at-minnesota-golden-gophers-2026-12-20/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T19:00:00Z"
+ },
+ "ncaab|saint louis billikens|jackson state tigers": {
+  "at": "2026-12-20T17:23:18Z",
+  "away": "Jackson State Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Louis Billikens",
+  "news": "nothing significant",
+  "numbers": "Saint Louis 8-4, 6-1 at home, recent results W 86-84 DePaul, W 98-73 Southeast Missouri State, W 110-65 Arkansas-Pine Bluff. Jackson State 2-9, 0-2 away.",
+  "pick": "Saint Louis Billikens",
+  "reads": 1,
+  "reason": "Saint Louis are 8-4 and 6-1 at Chaifetz Arena, with recent wins over DePaul and Southeast Missouri State, against 2-9 Jackson State.",
+  "sources": [
+   {
+    "title": "Jackson State Tigers at Saint Louis Billikens 2026-12-20",
+    "url": "https://www.sportbusy.com/games/ncaam/14489861-jackson-state-tigers-at-saint-louis-billikens-2026-12-20/"
+   },
+   {
+    "title": "Saint Louis Billikens schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/139"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-20T20:00:00Z"
+ }
+}
