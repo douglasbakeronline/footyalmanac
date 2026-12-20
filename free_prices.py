@@ -298,22 +298,37 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
     lo, hi = _window(dates)
     by_league = {}
     for l in want: by_league.setdefault(SGO_LEAGUES[l["sport"]], []).append(l)
-    # leagues with the most Daily List games first; each spends from an even daily share
-    for lg in sorted(by_league, key=lambda k: -sum(1 for l in by_league[k] if l.get("list"))):
+    # 20 Dec 2026: the even share is a day's, not a build's. It was read
+    # against one build's spend (`rep`), so every build finding its cache
+    # older than SGO_TTL spent a full share, NBA (about 33 objects) and then
+    # college basketball (100): 2,446 objects by 19 Dec, and the Card's NBA
+    # legs for 21 and 22 Dec had no price (SGO had first priced 47 of the
+    # pool's December NBA rows). The day's spend is kept in the ledger
+    # (`days`, today only), a call asks for no more objects than the day has
+    # left (`limit`), and a sport the Card takes (not CARD_SPORTS_OFF) is
+    # asked first, then the league with the most Daily List games.
+    today = now.strftime("%Y-%m-%d")
+    spent = (led.get("days") or {}).get(today, 0)
+    led["days"] = {today: spent}
+    day_share = (SGO_MONTH - (led["objects"] - spent)) / days_left
+    def _rank(k):
+        legs = by_league[k]
+        return (-sum(1 for l in legs if l["sport"] not in G.CARD_SPORTS_OFF), -sum(1 for l in legs if l.get("list")))
+    for lg in sorted(by_league, key=_rank):
         path = os.path.join(cache_dir, f"sgo-{lg}.json")
         events = _cached(path, SGO_TTL)
         if events is None and paused:
             report.setdefault("sgoSkipped", []).append(lg); continue
         if events is None:
-            share = (SGO_MONTH - led["objects"]) / days_left
-            if led["objects"] >= SGO_MONTH or rep["objects"] >= share:
+            room = int(min(day_share, SGO_MONTH - led["objects"]) - led["days"][today])
+            if room < 1:
                 report.setdefault("sgoSkipped", []).append(lg); continue
             try:
                 q = urllib.parse.urlencode({"leagueID": lg, "oddsAvailable": "true", "startsAfter": _iso(max(lo, now)),
-                                            "startsBefore": _iso(hi), "limit": 100, "apiKey": key})
+                                            "startsBefore": _iso(hi), "limit": min(100, room), "apiKey": key})
                 d = fetch(f"{SGO_BASE}?{q}") or {}
                 events = d.get("data") or []; rep["calls"] += 1
-                rep["objects"] += len(events); led["objects"] += len(events)
+                rep["objects"] += len(events); led["objects"] += len(events); led["days"][today] += len(events)
                 _keep(path, events)
             except Exception as e:
                 report.setdefault("errors", []).append(f"sgo {lg}: {str(e)[:120]}")
@@ -354,6 +369,7 @@ def price_sgo(L, dates, report, cache_dir=None, fetch=None, now=None):
                 rep["matched"] += 1; break
     _keep(led_path, led)
     rep["monthObjects"] = led["objects"]
+    rep["dayObjects"], rep["dayShare"] = led["days"][today], round(day_share)
     if led.get("pausedUntil"): rep["paused"] = led["pausedUntil"]
     # 11 Nov 2026: the first build with a key matched none of 128 objects; when
     # nothing matches, the log shows what an event and a leg look like

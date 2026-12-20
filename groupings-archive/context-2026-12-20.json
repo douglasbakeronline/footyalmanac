@@ -1,0 +1,427 @@
+{
+ "Al Urooba v Gulf United|Al Urooba": {
+  "at": "2026-12-20T04:46:09Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found; no current injury, suspension or line-up reports were located for either side.",
+  "numbers": "Sofascore lists Al-Orooba 6th and Gulf United 11th in the current table. The only points and goals data I found is a January 2026 table: Al Urooba 31 points from 17 matches (22 for, 11 against), Gulf United 20 points from 18 (29 for, 35 against). Last-six results for both sides were not found.",
+  "reads": 2,
+  "reason": "No current team news or recent form found for this fixture, so the pick cannot be checked properly and should stay off any accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al-Orooba vs Gulf United live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/gulf-united-al-orooba/DJTbsCBZc"
+   },
+   {
+    "title": "First Division League Table: Football Scores, Results & Fixtures",
+    "url": "https://www.tntsports.co.uk/football/first-division-league/2025-2026/al-urooba-gulf-united-fc_mtc1621624/live-table.shtml"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Aris Thessaloniki v AEK|AEK": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Aris will be without the injured Richards, Jensen and Basiru, with Racic likely to return; no AEK absences or line-up were found.",
+  "numbers": "AEK are 2nd with 32 points from 13, goals 34 for and 8 against, and have won their last five. Aris are 5th with 25 points from 14, goals 19 for and 22 against, and their last five are W W L L W.",
+  "reads": 1,
+  "reason": "AEK are only three places above fifth-placed Aris and face Olympiacos away three days later, so changes are likely; Aris are also decent at home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "\u0386\u03c1\u03b7\u03c2: \u0388\u03c4\u03bf\u03b9\u03bc\u03bf\u03c2 \u03b3\u03b9\u03b1 \u0391\u0395\u039a! (Novasports)",
+    "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15298829/aris-etoimos-gia-aek-2/"
+   },
+   {
+    "title": "AEK Athens: Table & Standings (365Scores)",
+    "url": "https://www.365scores.com/football/team/aek-athens-1024/standings"
+   },
+   {
+    "title": "2026\u201327 AEK Athens F.C. season (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_AEK_Athens_F.C._season"
+   },
+   {
+    "title": "AEK Athens Standings, Matches and Scores (Futbol24)",
+    "url": "https://www.futbol24.com/team/greece/aek-athens"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Arsenal v Manchester United|Arsenal": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Bukayo Saka is out and Martin Zubimendi is doubtful for Arsenal, while United have Yoro, Baleba, Ugarte and Sesko out and de Ligt, Martinez and Cunha doubtful.",
+  "numbers": "Arsenal are 1st with 34 points from 15 (25 scored, 12 conceded), unbeaten at home with 19 points from seven, and their last six are D D D D L W. Manchester United are 19th with 11 points and two league wins, after a 2-1 loss at Crystal Palace.",
+  "reads": 1,
+  "reason": "Arsenal have won only one of their last six, drawing four and losing to Real Madrid before beating Bournemouth, so they are not accumulator-safe despite United's 19th place.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Arsenal v Manchester United - Arsenal.com",
+    "url": "https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK"
+   },
+   {
+    "title": "Premier League table 2026/27 - footballtransfers.com",
+    "url": "https://www.footballtransfers.com/en/leagues-cups/national/uk/premier-league"
+   },
+   {
+    "title": "Arsenal 2026 Results - ESPN",
+    "url": "https://www.espn.com/soccer/team/results/_/id/359/arsenal"
+   },
+   {
+    "title": "Arsenal vs Manchester United prediction and betting tips 20 December 2026",
+    "url": "https://dailysports.net/predictions/leader-vs-bottom-dweller-arsenal-vs-manchester-united-prediction"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Bristol Rugby v Harlequins|Bristol Rugby": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Rees-Zammit is out for Bristol, and Gabriel Ibitoye replaces him on the wing. Harlequins are without George Furbank, and Marcus Smith is not in their matchday 23.",
+  "numbers": "Bristol are 4th with 20 points from six games (4 wins, 2 losses, 156 for, 135 against), and they lost to Munster in the Champions Cup last weekend. Harlequins are 7th with 14 points from six (2 wins, 4 losses, 133 for, 184 against).",
+  "reads": 1,
+  "reason": "Bristol are without Louis Rees-Zammit, the league's top try-scorer, injured with a knee sprain, and sit only three places above seventh-placed Harlequins.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Team news: Bristol Bears vs Harlequins - Bristol Bears Rugby",
+    "url": "https://www.bristolbearsrugby.com/news/team-news-bristol-bears-vs-harlequins-5/"
+   },
+   {
+    "title": "2026\u201327 Premiership Rugby - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby"
+   },
+   {
+    "title": "Gallagher PREM Rugby round seven team news - TNT Sports",
+    "url": "https://www.tntsports.co.uk/rugby/prem/2026-2027/round-seven-team-news-finn-russell-bath-newcastle-harlequins-bristol-george-furbank_sto23365975/story.shtml"
+   },
+   {
+    "title": "AccountsIQ Match Preview: Bristol Bears v Harlequins",
+    "url": "https://www.quins.co.uk/article/accountsiq-match-preview-bristol-bears-v-harlequins-20-12-26"
+   }
+  ],
+  "verdict": "against"
+ },
+ "FC Halifax Town v Solihull Moors|FC Halifax Town": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Nothing significant: Halifax's preview lists no injuries or suspensions, and Solihull's loanee goalkeeper Sam Johnson can't play against his parent club.",
+  "numbers": "Halifax are 10th with 31 points from 20 games and a goal difference of +13 (37 for, 24 against), with six home league wins. Their last six were W5-0 Woking, W2-0 Fylde, L1-3 Eastleigh, D1-1 Gateshead, W4-0 Fylde (FA Trophy) and W4-0 Liversedge (county cup). Solihull are 20th with 22 points from 21 games, 7 wins and 13 defeats, and a goal difference of -20. They have won six of their last eight, bu",
+  "reads": 1,
+  "reason": "Tenth-placed Halifax are at home to 20th-placed Solihull, with no reported absences, no manager change and no cup game within days. Solihull are the weaker side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Solihull Moors: Match Preview - FC Halifax Town",
+    "url": "https://fchalifaxtown.com/news/solihull-moors-match-preview-26/"
+   },
+   {
+    "title": "National League Table - Sky Sports",
+    "url": "https://www.skysports.com/football/carlisle-united-vs-hartlepool-united/table/566641"
+   },
+   {
+    "title": "National League table, fixtures & results",
+    "url": "https://football-live-score.com/en/league/151"
+   },
+   {
+    "title": "FC Halifax Town Fixtures",
+    "url": "https://fchalifaxtown.com/fixtures/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Florida State Seminoles v Houston Cougars|Houston Cougars": {
+  "at": "2026-12-20T04:46:09Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Florida State is without Shon Abaev for the season and Anthony Robinson II for several weeks, while Houston's reported issue is Braden East's head injury, with no confirmed absence.",
+  "numbers": "Houston is 11-1, averaging 83.7 points and allowing 62.5. Florida State is listed as 9-3 or 8-2 depending on source, averaging 88.8 points and allowing 73.3; I could not find either side's last six results or league table position.",
+  "reads": 1,
+  "reason": "No flag applies: Houston (11-1, ranked No. 3) has no reported absences, while Florida State's injuries (Abaev out, Robinson sidelined) hit the opponent.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Houston vs. Florida State Predictions - Dec. 20",
+    "url": "https://1070thezone.iheart.com/content/2026-12-20-houston-vs-florida-state-predictions-dec-20/"
+   },
+   {
+    "title": "Houston vs. Florida State (20 Dec, 2026) Live Score - ESPN (UK)",
+    "url": "https://www.espn.co.uk/mens-college-basketball/game/_/gameId/401909703/houston-florida-st"
+   },
+   {
+    "title": "FSU basketball injury updates: Shon Abaev out for season, Anthony Robinson II sidelined with shoulder injury",
+    "url": "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/142447/fsu-injury-updates-shon-abaev-anthony-robinson"
+   },
+   {
+    "title": "Houston forward Braden East receives 12 stitches in forehead after violent collision with teammate",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/houston-forward-braden-east-receives-041152578.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Folgore v Domagnano|Folgore": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant; no injury, suspension or line-up news found, and sources conflict on Domagnano's coach (Gasperoni vs Fabbri), which I could not confirm as a change.",
+  "numbers": "Folgore: 4 wins in last five, reported as league leaders, though one preview lists them 4th; goals not found. Domagnano: 13th with 12 points from 13 games (3W 3D 7L), and one win in their last seven; goals not found.",
+  "reads": 1,
+  "reason": "Folgore won four of their last five and sit top per local reporting, while Domagnano have won only once recently; no absence, rotation or manager flag is reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Folgore vs SP Domagnano Live Stream - Stats and Predictions",
+    "url": "https://www.footballstreams.com/matches/folgore-vs-sp-domagnano-20261220/"
+   },
+   {
+    "title": "Nel week end l'ultimo impegno dell'anno - Altarimini",
+    "url": "https://altarimini.it/nel-week-end-lultimo-impegno-dellanno-itllhk.php"
+   },
+   {
+    "title": "Campionato San Marino. Il Domagnano chiude il 2026 con una sconfitta per 1-3 contro la Folgore",
+    "url": "https://giornalesm.com/campionato-san-marino-il-domagnano-chiude-il-2026-con-una-sconfitta-per-1-3-contro-la-folgore"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Green Bay Packers v Miami Dolphins|Green Bay Packers": {
+  "at": "2026-12-20T04:46:09Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Packers ruled out Cisse, Brooks, Brinson and Oliver, with Skyy Moore and Aaron Banks questionable; Dolphins missing Malik Willis and Trey Moore, with Ollie Gordon and Dante Trader doubtful or questionable.",
+  "numbers": "Green Bay is 7-6 with 309 points scored and 307 conceded, 2-3 in its last five, and 3-3 at home. Miami is 1-12 with 202 scored and 343 conceded, 0-5 in its last five, and 0-6 at home.",
+  "reads": 1,
+  "reason": "Packers face a Dolphins side at 1-12 without Malik Willis, but Green Bay's defensive depth is thinned by Karl Brooks, Brandon Cisse and Warren Brinson absences, so it stays off the accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Packers list three questionable, rule out four vs. Dolphins",
+    "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+   },
+   {
+    "title": "Game time: Fast facts, odds and injury report for Dolphins at Packers",
+    "url": "https://sports.yahoo.com/nfl/articles/game-time-fast-facts-odds-130000478.html"
+   },
+   {
+    "title": "2026 NFL League Standings",
+    "url": "https://www.nfl.com/standings/league/2026/reg"
+   },
+   {
+    "title": "Packers-Dolphins Wednesday Injury Report: Impossible Shoes to Fill",
+    "url": "https://www.si.com/nfl/packers/onsi/packers-dolphins-wednesday-injury-report-impossible-shoes-to-fill"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Hong Kong v Kitchee|Kitchee": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Kitchee: 6 wins, 2 draws, 0 defeats in 8 league games this season, with 24 goals scored and 9 conceded. Hong Kong: no current table position, goals or last-six run found; their last-six form is unverified.",
+  "reads": 1,
+  "reason": "Kitchee have won six of eight league games and beat Hong Kong 4-0 in October; no absences or rotation reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hong Kong vs Kitchee Prediction 20/12/2026",
+    "url": "https://scores24.live/en/soccer/m-20-12-2026-hong-kong-kitchee-prediction"
+   },
+   {
+    "title": "Hong Kong FC v Kitchee Predictions, Fixtures, Form & Stats",
+    "url": "https://footywow.com/teams/4453-kitchee/"
+   },
+   {
+    "title": "Kitchee SC 2-0 Kuching (3 Dec, 2026) Final Score - ESPN",
+    "url": "https://africa.espn.com/soccer/match?gameId=401912733&action=summary"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Joanna Garland v Ekaterina Alexandrova|Ekaterina Alexandrova": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Alexandrova, the top seed and wildcard, won her quarter-final 6-4, 6-2 in 1 hour 14 minutes, and the final follows the semi-final on the next day.",
+  "numbers": "Alexandrova is ranked 32nd, with a career high of 10, and the sources describe her 2026 season as difficult; no league table applies. Garland is ranked 137th and has won 12 straight matches, with 25 wins and 8 losses on hard courts in 2026; goals and points do not apply.",
+  "reads": 1,
+  "reason": "Alexandrova is playing consecutive days to reach the final after beating Tubello, while Garland arrives on a 12-match winning streak.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Defending champion Alexandrova reaches Limoges semi-finals to set up Zhang clash",
+    "url": "https://www.tennismajors.com/wta-tour-news/defending-champion-alexandrova-reaches-limoges-semi-finals-to-set-up-zhang-clash-868421.html"
+   },
+   {
+    "title": "Joanna Garland vs Jessika Ponchet Prediction & Picks - Limoges, France",
+    "url": "https://www.sportytrader.com/us/picks/joanna-garland-jessika-ponchet-395369/"
+   },
+   {
+    "title": "Ekaterina Alexandrova live score & schedule",
+    "url": "https://www.sofascore.com/tennis/player/alexandrova-ekaterina/67759"
+   },
+   {
+    "title": "Open BLS de Limoges 2026 Overview",
+    "url": "https://www.wtatennis.com/tournaments/1072/limoges-125/2026"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Palermo v Virtus Entella|Palermo": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Palermo are without Joronen, Bani, Pierozzi, Strefezza and Estevez, but Perin, Pohjanpalo and Johnsen are available, and Peda is a doubt after a knock at Bologna.",
+  "numbers": "Palermo: 1st, 38 points from 17 games, 38 scored and 21 conceded, last six in all competitions W D D W W plus a Coppa Italia loss on penalties at Bologna after 1-1. Entella: 18th, 14 points from 17, 15 scored and 23 conceded, last six league L L D L W L, one point from the last four.",
+  "reads": 1,
+  "reason": "Entella sacked Chiappella on 11 December and Marcolini is in his second game, a new-coach risk, though Palermo lead the table and Entella are 18th.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Palermo\u2013Virtus Entella: probabili formazioni del 20 dicembre - Mediagol",
+    "url": "https://www.mediagol.it/palermo/palermo-virtus-entella-le-probabili-formazioni-i-dubbi-dopo-bologna/"
+   },
+   {
+    "title": "Palermo - Virtus Entella l'ultima recita del 2026 al Barbera",
+    "url": "https://www.laltroparlante.it/palermo-virtus-entella-serie-b-pippo-inzaghi/"
+   },
+   {
+    "title": "Classifica Serie B LIVE - Sampnews24",
+    "url": "https://www.sampnews24.com/classifica-serie-b-2026-27/"
+   },
+   {
+    "title": "La Virtus Entella esonera Chiappella, il nuovo allenatore \u00e8 Marcolini - ANSA",
+    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/virtus-entella-esonera-chiappella-nuovo-allenatore-e-marcolini_c8f67f0e-efa0-4360-a0cb-9b324e7bbbfd.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Pittsburgh Steelers v Baltimore Ravens|Pittsburgh Steelers": {
+  "at": "2026-12-20T04:46:09Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Steelers kicker Chris Boswell is questionable with a back injury and Jack Sawyer, Donte Kent and Sean Murphy-Bunting are out; Ravens are missing Trey Hendrickson, Nate Wiggins, Keyon Martin and Devontez Walker, with Mike Green questionable.",
+  "numbers": "Steelers are 8-5, third in the AFC North, with 263 points scored and 243 conceded, and are 2-3 over their last five after losing at Jacksonville. Ravens are 4-9, fourth in the AFC North, with 297 scored and 353 conceded, and have lost eight straight with an 0-5 last five.",
+  "reads": 1,
+  "reason": "Steelers are only one place above Ravens in the AFC North table and Boswell is questionable at kicker, so the pick is not an accumulator leg.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Steelers vs. Ravens rivalry set for historic first in 20 years - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-rivalry-set-100748703.html"
+   },
+   {
+    "title": "Pittsburgh Steelers Standings 2026 - Standings Today",
+    "url": "https://standingstoday.com/nfl/teams/pittsburgh-steelers/"
+   },
+   {
+    "title": "Pittsburgh Steelers Division Standings - Fox Sports",
+    "url": "https://www.foxsports.com/nfl/pittsburgh-steelers-team-standings"
+   },
+   {
+    "title": "Ravens vs. Steelers Dec. 20: Injuries, Lineups, TV - Baltimore Chronicle",
+    "url": "https://baltimorechronicle.com/sport/ravens-vs-steelers-december-20-2026-injury-report-starting-lineups-and-how-to-watch/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Tampa Bay Buccaneers v New Orleans Saints|Tampa Bay Buccaneers": {
+  "at": "2026-12-20T04:46:09Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Tampa Bay ruled out Bucky Irving, safety Antoine Winfield Jr. and tackle Justin Skule, while the Saints are without starting quarterback Tyler Shough, with Spencer Rattler starting.",
+  "numbers": "Buccaneers 5-8, scoring 22.8 and conceding 22.4 points per game, on a two-game winning streak. Saints 3-10, scoring 21.5 and conceding 27.8 per game, on a five-game losing streak.",
+  "reads": 1,
+  "reason": "Bucky Irving, Tampa's leading rusher, is out and his NFL future is uncertain, while Winfield and Skule also miss out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+    "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70431/buccaneers-vs-saints-final-injury-report-bucky-irving-antoine-winfield-jr-among-three-ruled-out"
+   },
+   {
+    "title": "Buccaneers Week 15 injury report vs. Saints: Bucky Irving nowhere to be found",
+    "url": "https://clutchpoints.com/nfl/tampa-bay-buccaneers/buccaneers-week-15-injury-report-vs-saints-bucky-irving-nowhere-to-be-found"
+   },
+   {
+    "title": "2026 Game Preview: Saints-Buccaneers, Week 15",
+    "url": "https://www.buccaneers.com/news/2026-game-preview-saints-buccaneers-week-15"
+   },
+   {
+    "title": "Saints at Buccaneers NFL Picks: Sunday Dec 20 Preview",
+    "url": "https://www.predictem.com/nfl/saints-at-buccaneers-nfl-picks-sunday-dec-20-preview/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Teramo v Recanatese|Teramo": {
+  "at": "2026-12-20T00:54:02Z",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Influenza hit Teramo's squad this week, with numerous absences and only 10 players training one day, while Recanatese are also in poor form.",
+  "numbers": "Teramo lead Girone F with 29 points from 12 games, 30 scored and 15 conceded; Recanatese are 10th with 10 points, 13 scored and 18 conceded. Teramo's recent form reads V V V N V in the last five, and Recanatese have not won since 25 October; sources disagree on exact totals, so treat these as approximate.",
+  "reads": 1,
+  "reason": "Flu has depleted Teramo's squad, though Recanatese haven't won since 25 October; keep Teramo off accumulators.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Serie D, l'ultima dell'anno: il Teramo contro influenza e Recanatese",
+    "url": "https://www.iltrafiletto.it/notizie/serie-d-l-ultima-dell-anno-il-teramo-contro-influenza-e-recanatese/9-22672.html"
+   },
+   {
+    "title": "Classifica Serie D Girone F - Tuttocampo.it",
+    "url": "https://www.tuttocampo.it/Italia/SerieD/GironeF/Classifica"
+   },
+   {
+    "title": "Teramo \u00b7 iamcalcio Campobasso",
+    "url": "https://www.iamcalcio.it/campobasso/squadra/373-teramo"
+   },
+   {
+    "title": "Serie D Girone F: il Teramo allunga in testa, ecco risultati e classifica",
+    "url": "https://www.seried.it/2026/11/serie-d-girone-f-il-teramo-allunga-in-testa-ecco-risultati-e-classifica/"
+   }
+  ],
+  "verdict": "caution"
+ }
+}
