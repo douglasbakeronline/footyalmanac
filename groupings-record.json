@@ -1,12 +1,12 @@
 {
- "graded": "2026-12-20T16:09:44Z",
+ "graded": "2026-12-20T16:26:51Z",
  "overall": {
-  "groups": 168,
+  "groups": 169,
   "settled": 167,
   "won": 50,
   "z": -2.2,
   "lost": 117,
-  "pending": 1,
+  "pending": 2,
   "legs": 567,
   "legsWon": 407,
   "returned": 124.95,
@@ -19,7 +19,7 @@
   "unitsReturned": 151.85,
   "unitsReturnedBest": 155.93,
   "clv": {
-   "n": 287,
+   "n": 288,
    "shortened": 104,
    "drifted": 112,
    "mean": -0.0019
@@ -75,12 +75,12 @@
   }
  },
  "cardLive": {
-  "groups": 25,
+  "groups": 26,
   "settled": 25,
   "won": 3,
   "z": -3.05,
   "lost": 22,
-  "pending": 0,
+  "pending": 1,
   "legs": 75,
   "legsWon": 46,
   "returned": 8.09,
@@ -93,10 +93,10 @@
   "unitsReturned": 16.18,
   "unitsReturnedBest": 16.7,
   "clv": {
-   "n": 44,
+   "n": 46,
    "shortened": 12,
    "drifted": 17,
-   "mean": -0.0061
+   "mean": -0.0058
   }
  },
  "cardLiveRule": 14,
@@ -937,12 +937,12 @@
  },
  "byBand": {
   "Card 2x": {
-   "groups": 63,
+   "groups": 64,
    "settled": 63,
    "won": 15,
    "z": -2.56,
    "lost": 48,
-   "pending": 0,
+   "pending": 1,
    "legs": 188,
    "legsWon": 125,
    "returned": 35.84,
@@ -955,7 +955,7 @@
    "unitsReturned": 62.74,
    "unitsReturnedBest": 63.78,
    "clv": {
-    "n": 127,
+    "n": 129,
     "shortened": 39,
     "drifted": 48,
     "mean": -0.0061
@@ -1254,12 +1254,12 @@
   }
  },
  "card": {
-  "groups": 69,
+  "groups": 70,
   "settled": 69,
   "won": 17,
   "z": -2.15,
   "lost": 52,
-  "pending": 0,
+  "pending": 1,
   "legs": 207,
   "legsWon": 134,
   "returned": 46.7,
@@ -1272,10 +1272,10 @@
   "unitsReturned": 71.51,
   "unitsReturnedBest": 72.7,
   "clv": {
-   "n": 142,
+   "n": 144,
    "shortened": 47,
    "drifted": 55,
-   "mean": -0.0046
+   "mean": -0.0045
   }
  },
  "cardWide": {
@@ -1641,12 +1641,12 @@
    }
   },
   "14": {
-   "groups": 25,
+   "groups": 26,
    "settled": 25,
    "won": 3,
    "z": -3.05,
    "lost": 22,
-   "pending": 0,
+   "pending": 1,
    "legs": 75,
    "legsWon": 46,
    "returned": 8.09,
@@ -1659,21 +1659,21 @@
    "unitsReturned": 16.18,
    "unitsReturnedBest": 16.7,
    "clv": {
-    "n": 44,
+    "n": 46,
     "shortened": 12,
     "drifted": 17,
-    "mean": -0.0061
+    "mean": -0.0058
    }
   }
  },
  "cardByWindow": {
   "Day": {
-   "groups": 53,
+   "groups": 54,
    "settled": 53,
    "won": 13,
    "z": -2.13,
    "lost": 40,
-   "pending": 0,
+   "pending": 1,
    "legs": 158,
    "legsWon": 105,
    "returned": 34.48,
@@ -1686,7 +1686,7 @@
    "unitsReturned": 59.29,
    "unitsReturnedBest": 60.26,
    "clv": {
-    "n": 96,
+    "n": 98,
     "shortened": 29,
     "drifted": 37,
     "mean": -0.0036
@@ -1939,6 +1939,92 @@
        "status": "pending",
        "result": null,
        "opp": 4.3,
+       "rule12Fault": null,
+       "r12": false
+      }
+     ]
+    },
+    {
+     "name": "Card 2x",
+     "rank": "Day",
+     "window": "Day",
+     "seq": 1,
+     "rule": 14,
+     "wideRule": null,
+     "odds": 2.16,
+     "p": 0.4421,
+     "status": "pending",
+     "stake": 2,
+     "wide": false,
+     "late": false,
+     "locked": true,
+     "lockAt": "2026-12-20T16:15:00Z",
+     "span": null,
+     "basis": "model",
+     "paid": 0,
+     "paidBest": 0,
+     "paidLock": null,
+     "legsWon": 0,
+     "legsLost": 0,
+     "legsPending": 3,
+     "legs": [
+      {
+       "pick": "Palermo",
+       "event": "Palermo v Virtus Entella",
+       "sport": "football",
+       "comp": "Serie B",
+       "when": "2026-12-20T16:15:00Z",
+       "odds": 1.37,
+       "best": 1.4,
+       "lastOdds": null,
+       "lockOdds": null,
+       "lockBest": null,
+       "lockBook": null,
+       "est": false,
+       "p": 0.7144,
+       "status": "pending",
+       "result": null,
+       "opp": 7.76,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Arsenal",
+       "event": "Arsenal v Manchester United",
+       "sport": "football",
+       "comp": "Premier League",
+       "when": "2026-12-20T16:30:00Z",
+       "odds": 1.37,
+       "best": 1.37,
+       "lastOdds": 1.37,
+       "lockOdds": 1.37,
+       "lockBest": 1.36,
+       "lockBook": "William Hill",
+       "est": false,
+       "p": 0.7206,
+       "status": "pending",
+       "result": null,
+       "opp": 7.48,
+       "rule12Fault": null,
+       "r12": false
+      },
+      {
+       "pick": "Miami Heat",
+       "event": "Miami Heat v Sacramento Kings",
+       "sport": "nba",
+       "comp": "NBA",
+       "when": "2026-12-20T23:00Z",
+       "odds": 1.15,
+       "best": 1.15,
+       "lastOdds": 1.15,
+       "lockOdds": 1.15,
+       "lockBest": 1.15,
+       "lockBook": null,
+       "est": false,
+       "p": 0.8587,
+       "status": "pending",
+       "result": null,
+       "opp": 5.8,
        "rule12Fault": null,
        "r12": false
       }
