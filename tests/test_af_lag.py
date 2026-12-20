@@ -89,5 +89,49 @@ class Fill(unittest.TestCase):
         self.assertEqual(rows[0]["away"], "Viktoria Plzeň")
 
 
+class FootballDataLeagues(unittest.TestCase):
+    """20 Dec 2026: Poland, Switzerland and Romania (sources.FDX) filled from
+    the day pool while football-data.co.uk's results lag a day or three."""
+    SWISS = ["Basel", "Grasshoppers", "Lausanne", "Lugano", "Luzern", "Servette", "Sion",
+             "St. Gallen", "Thun", "Vaduz", "Young Boys", "Zurich"]
+
+    def test_in_af_lag_with_their_ids(self):
+        self.assertEqual({c: S.AF_LAG[c] for c in ("pol.1", "ch.1", "rou.1")},
+                         {"pol.1": 106, "ch.1": 207, "rou.1": 283})
+        self.assertEqual(S.AF_LAG["cze.1"], 345)
+        for c in ("pol.1", "ch.1", "rou.1"):
+            self.assertIn(c, S.FDX)
+
+    def test_swiss_spellings_match_one_club_each(self):
+        af_names = ["FC Basel 1893", "Grasshoppers", "Lausanne", "FC Lugano", "FC Luzern",
+                    "Servette FC", "FC Sion", "FC ST. Gallen", "FC Thun", "FC Vaduz",
+                    "BSC Young Boys", "FC Zurich"]
+        got = [S.match_team(n, self.SWISS) for n in af_names]
+        self.assertNotIn(None, got)
+        self.assertEqual(len(set(got)), len(af_names))
+
+    def test_swiss_result_fills_the_unplayed_row(self):
+        def ch(fid, when, home, away, hg, ag):
+            f = af(fid, when, home, away, hg, ag, country="Switzerland")
+            f["league"]["id"] = 207
+            return f
+        rows = [{"date": "2026-12-19", "home": "Grasshoppers", "away": "Luzern",
+                 "hg": None, "ag": None, "time": "17:00", "round": None},
+                {"date": "2026-09-20", "home": "Grasshoppers", "away": "Luzern",
+                 "hg": 1, "ag": 1, "time": "15:30", "round": None}]
+        res, why = S.af_lag_pick("ch.1", "2026-27",
+                                 [ch(1, "2026-12-19T17:00:00+00:00", "Grasshoppers", "FC Luzern", 0, 2)])
+        self.assertIsNone(why)
+        n, bad, un = B.fill_lagging(rows, res, date(2026, 12, 20), source="apifootball")
+        self.assertEqual((n, bad, un), (1, [], 0))
+        self.assertEqual((rows[0]["hg"], rows[0]["ag"], rows[0]["filledFrom"]), (0, 2, "apifootball"))
+        self.assertEqual((rows[1]["hg"], rows[1]["ag"]), (1, 1))
+
+    def test_a_romanian_id_answering_another_country_uses_nothing(self):
+        f = af(1, "2026-12-19T17:00:00+00:00", "A", "B", 1, 0, country="Moldova")
+        f["league"]["id"] = 283
+        self.assertEqual(S.af_lag_pick("rou.1", "2026-27", [f])[0], [])
+
+
 if __name__ == "__main__":
     unittest.main()
