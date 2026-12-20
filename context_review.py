@@ -41,6 +41,7 @@ groupings-archive/context-<date>.json (committed with the archive).
 """
 import json, os, re, sys, urllib.error, urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARCHIVE = os.path.join(HERE, "groupings-archive")
@@ -518,6 +519,51 @@ def desk_load(day, fetch=None):
         out = {}
     _DESK[day] = out
     return out
+
+
+# 20 Dec 2026: the desk's scheduled task can stop without a sound (from 19 Dec
+# 06:57 UTC every run failed on the plan's usage limit, and every build read
+# "0 from the desk"). The desk runs at 06:40, 12:40 and 20:40 London, so its
+# longest planned gap is ten hours; past DESK_STALE_H the build says so.
+DESK_STALE_H = 14
+
+
+def desk_freshness(now, load=None):
+    """How fresh the desk's reads are: the newest read's time across the UK
+    day's file and the day before's, the reads on file, and whether the
+    newest is DESK_STALE_H or more old (or there is none). Never raises."""
+    load = load or desk_load
+    uk = now.astimezone(ZoneInfo("Europe/London")).date()
+    days = [(uk - timedelta(days=1)).isoformat(), uk.isoformat()]
+    reads, newest = 0, None
+    for d in days:
+        try: f = load(d) or {}
+        except Exception: f = {}
+        for v in f.values():
+            at = parse_when((v or {}).get("at")) if isinstance(v, dict) else None
+            if not at: continue
+            if at.tzinfo is None: at = at.replace(tzinfo=timezone.utc)
+            if at > now: continue     # nothing stamped ahead of now counts (desk_read's rule)
+            reads += 1
+            if newest is None or at > newest: newest = at
+    hours = round((now - newest).total_seconds() / 3600, 1) if newest else None
+    return {"days": days, "reads": reads,
+            "newest": newest.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if newest else None,
+            "hoursOld": hours, "stale": hours is None or hours >= DESK_STALE_H}
+
+
+def desk_fresh_line(f):
+    """The build log's line for desk_freshness, with a GitHub warning when stale."""
+    if not f: return None
+    span = " and ".join(d[5:] for d in f.get("days") or [])
+    if f.get("newest"):
+        head = (f"  context desk: newest read {f['newest'][5:16].replace('T', ' ')} UTC ({f['hoursOld']}h old), "
+                f"{f['reads']} read(s) on file for {span}")
+    else:
+        head = f"  context desk: no read on file for {span}"
+    if not f.get("stale"): return head
+    return (head + f"\n::warning::the context desk has pushed no read for {DESK_STALE_H}h or more: its scheduled task "
+            "(Almanac context desk) may be failing, so list and reserve picks at 70%+ go unread unless the API reads them")
 
 
 def desk_read(l, day, desk):

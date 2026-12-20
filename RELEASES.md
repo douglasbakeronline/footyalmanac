@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-desk-stale: the build warns when the context desk stops pushing reads (tag pending)
+
+**What changed:** the context desk's scheduled task failed on every run from 19 Dec 06:57 UTC (the plan's usage limit) and the build only printed "0 from the desk", so list and reserve picks at 70%+ went unread for 33 hours without a sign. The build log now prints the desk's newest read and its age, with a GitHub warning at 14 hours or more (`context_review.desk_freshness`, `desk_fresh_line`, `context.deskFresh`).
+
+**Evidence:** the `context-desk` branch's last commit 19 Dec 06:57 UTC; the task's last four runs `USAGE_LIMIT_REACHED`; the new line on the live branch: 33.8h old, 61 reads, warning. `claude/context-desk-stale-2026-12-20.md`.
+
+**Files:** `context_review.py`, `groupings.py`, `tests/test_context_desk_fresh.py`, `claude/context-desk-stale-2026-12-20.md`, `CLAUDE.md`.
+
+**Not changed:** no Card rule (`CARD_RULE` 14), no model constant, what a desk read does, the scheduled task.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-20-unpriced-pool-read: which pool legs stay unpriced (tag pending)
 
 **What changed:** a dated note only, `claude/unpriced-pool-read-2026-12-20.md`.
