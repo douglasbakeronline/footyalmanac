@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-sgo-day-share: SportsGameOdds spends a day's share, the Card's NBA first (tag pending)
+
+**What changed:** SportsGameOdds' free allowance (2,400 objects a month) was meant to be spent in an even daily share, but the share was read against one build's spend, so every build with a stale cache spent a full share again, college basketball (100 objects a call, never on the Card) before the NBA. December's allowance was gone by 19 Dec (2,446) and the Card's NBA legs for 21 and 22 Dec had no price (`espn: nba 3/22`, 15 NBA legs in "Card unpriced, other sports"). The day's spend is now kept in the ledger, a call asks for no more than the day has left (`limit`), and a sport the Card takes is asked first.
+
+**Evidence:** pool, NBA legs at 60%+ from 10 Nov: SGO first priced 78 of 207 (ESPN 103); in December SGO first priced 47 NBA rows and about 230 college rows. `claude/sgo-day-share-2026-12-20.md`.
+
+**Files:** `free_prices.py` (`price_sgo`), `tests/test_free_prices.py` (`SgoDayShare`), `claude/sgo-day-share-2026-12-20.md`, `CLAUDE.md`.
+
+**Not changed:** no Card rule (`CARD_RULE` 14), no model input. December's allowance stays spent, so nothing changes before 1 Jan 2027.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-19-odds-groupings-reread: group bands re-read against their stated chance, no rule change (tag pending)
 
 **What changed:** a dated note only (report, not a change). **Evidence:** `byBand` at 19 Dec: Card 2x 15 won of 63 v 24.88 stated (z -2.56, was 41 settled z -0.86 on 26 Nov); Card 3x 7 of 16 v 4.25 (z +1.56); retired bands frozen and under 100 groups each. A replay of the retired 65% / 30 rules is not possible without pre-30 Oct prices or the scoreboard (rule 1).
