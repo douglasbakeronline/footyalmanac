@@ -776,6 +776,7 @@ def card_unpriced_other(L, now, keep=None, hours=None):
         m = {"sport": l["sport"], "comp": l.get("comp") or l.get("tournament") or "?",
              "event": " v ".join(str(n) for n in names if n), "pModel": round(l.get("pModel") or 0, 3),
              "uk": bool(l.get("ukChecked"))}
+        if l.get("ukSlate"): m["ukSlate"] = l["ukSlate"]   # 20 Dec 2026: listed / noPrice / notListed
         if h is not None: m["hours"] = round(h, 1)
         named.append(m)
     return {"cardUnpriced": len(out), "near": sum(1 for _, h in out if h is not None and h <= hours),
@@ -1238,6 +1239,43 @@ def _odds_keys(l, active, guess=True):
     return out
 
 
+# 20 Dec 2026: how an unpriced leg stood on the Odds API slate read for it
+UK_SLATE_WORDS = {"noPrice": ": listed, no price yet", "notListed": ": not listed",
+                  "listed": ": listed, priced at no UK book"}
+
+
+def odds_api_slate(events):
+    """What one Odds API slate held (20 Dec 2026): its games, those with an
+    h2h price at any bookmaker, and the first and last start among the priced
+    ones, so a slate that lists tomorrow's games before any UK book prices
+    them can be told from one that does not list them."""
+    priced = []
+    for ev in events or []:
+        if any(o.get("price") for b in ev.get("bookmakers") or [] for m in b.get("markets") or []
+               if m.get("key") == "h2h" for o in m.get("outcomes") or []):
+            ct = parse(ev.get("commence_time"))
+            if ct: priced.append(ct)
+    out = {"games": len(events or []), "priced": len(priced)}
+    if priced:
+        out["pricedFrom"], out["pricedTo"] = iso(min(priced)), iso(max(priced))
+    return out
+
+
+def odds_api_slate_line(rep, keys=None):
+    """The build log's "Odds API slates:" line: each slate read this build,
+    games and priced games, with the last priced start (None when nothing was
+    read). `keys` limits it to those slates."""
+    sl = (rep or {}).get("slates") if isinstance(rep, dict) else None
+    if not sl: return None
+    bits = []
+    for k, s in sorted(sl.items()):
+        if keys is not None and k not in keys: continue
+        b = f"{k} {s['priced']} of {s['games']} priced"
+        if s.get("pricedTo"): b += f" to {s['pricedTo'][5:16].replace('T', ' ')}"
+        bits.append(b)
+    return ("  Odds API slates: " + "; ".join(bits))[:1500] if bits else None
+
+
 def list_books_wanted(l):
     """A Daily List pick with no UK bookmaker's price yet, in a sport The Odds
     API's UK region carries (10 Nov 2026). Priced or estimated alike: a 98%
@@ -1418,7 +1456,9 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             # 10 Dec 2026: a guessed key whose free event list holds none of
             # its legs is not bought (the slate would price nothing); its
             # legs are not listed by The Odds API, so the UK slate counts as read
-            for l in need[k]: l["ukChecked"] = True
+            for l in need[k]:
+                l["ukChecked"] = True
+                if not l.get("odds"): l.setdefault("ukSlate", "notListed")
             rep.setdefault("guessNotListed", []).append(k); continue
         if events is None:
             spent = led["days"].get(day, 0)
@@ -1433,6 +1473,12 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
             if left is not None: led["left"] = left
         else:
             rep["cached"] += 1
+        # 20 Dec 2026: what the slate held (odds_api_slate), so "UK slate read"
+        # on an unpriced Card leg tells a game the slate lists with no price
+        # from one it does not list: the 20 Dec 01:05 UTC build left 15
+        # Card-reachable NBA legs unpriced, every one "UK slate read", and The
+        # Odds API had first priced 16 NBA pool legs from 10 Nov v 541 college
+        if not football: rep.setdefault("slates", {})[k] = odds_api_slate(events)
         for l in need[k]:
             # 10 Nov 2026: this UK slate was read for the leg, so a leg it does
             # not list was not found at a UK book (as against never looked up)
@@ -1471,6 +1517,8 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                                     if pr > top[0]: top = (pr, b.get("title") or b.get("key"))
                                     if _O.uk_book(b.get("title")): uk_px[_O.uk_name(b.get("title"))] = round(pr, 2)
                                 except (KeyError, ValueError): pass
+                # 20 Dec 2026: listed on the slate; "noPrice" until a price is read
+                if not l.get("odds"): l["ukSlate"] = "listed" if prices else "noPrice"
                 if books_only:
                     if uk_px: l["bookOdds"] = uk_px; rep["matched"] += 1
                     break
@@ -1487,6 +1535,7 @@ def price_odds_api(L, dates, report, cache_dir=None, now=None, fetch=None, books
                              src="The Odds API, UK average of " + (f"{len(books)} bookmakers" if len(books) != 1 else next(iter(books))))
                     rep["matched"] += 1
                 break
+            if not hit and not l.get("odds") and not l.get("ukSlate"): l["ukSlate"] = "notListed"
             # 12 Dec 2026: a Card leg a bought football slate left unpriced is
             # named with why (_oaf_miss), as Pinnacle's and API-Sports' are:
             # the 12 Dec 16:05 UTC build bought soccer_spl for Celtic v
@@ -5391,8 +5440,12 @@ def main():
               + (" (" + ", ".join(f"{k} {v}" for k, v in ou["bySport"].items()) + ")" if ou["bySport"] else "")
               + f", {ou['near']} within {CARD_UNPRICED_NEAR_H}h of the start" + (": " + "; ".join(
             f"{m['comp']}: {m['event']} ({m['pModel']:.0%}" + (f", {m['hours']:.0f}h out" if m.get("hours") is not None else "")
-            + (", UK slate read" if m["uk"] else ", not asked of The Odds API") + ")"
+            + (", UK slate read" + UK_SLATE_WORDS.get(m.get("ukSlate"), "") if m["uk"] else ", not asked of The Odds API") + ")"
             for m in ou["legs"])[:1500] if ou["legs"] else ""), file=sys.stderr)
+    # 20 Dec 2026: what each slate held, beside the legs it left unpriced
+    for r in (oa, report.get("oddsApiList")):
+        sline = odds_api_slate_line(r)
+        if sline: print(sline + (" (list pass)" if r is report.get("oddsApiList") else ""), file=sys.stderr)
     # 4 Dec 2026: the API-Sports legs no game matched, with the games beside
     # them, so a spelling can be mapped from the log (apisports_miss_line)
     ml = apisports_miss_line(report.get("apiSports"))

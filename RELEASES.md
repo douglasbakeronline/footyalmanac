@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-odds-api-slate: the build log says what an Odds API slate held for each unpriced leg (tag pending)
+
+**What changed:** log only. The 20 Dec 01:05 UTC build left 15 Card-reachable NBA legs unpriced, every one "UK slate read", which could not tell a game The Odds API's slate lists with no UK price from one it does not list. Each slate read now prints its games and priced games with the last priced start ("Odds API slates:", `odds_api_slate`, `odds_api_slate_line`), and each unpriced leg carries `ukSlate` (listed, no price / not listed), named on the "Card unpriced, other sports:" line.
+
+**Evidence:** pool from 10 Nov, NBA rows first priced by The Odds API 16 (ESPN 126, SportsGameOdds 94) against 541 college basketball rows. `claude/odds-api-slate-2026-12-20.md`.
+
+**Files:** `groupings.py`, `tests/test_odds_api_slate.py`, `claude/odds-api-slate-2026-12-20.md`, `CLAUDE.md`.
+
+**Not changed:** no Card rule (`CARD_RULE` 14), no price source, no credit spent, nothing on the page.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-20-sgo-day-share: SportsGameOdds spends a day's share, the Card's NBA first (tag pending)
 
 **What changed:** SportsGameOdds' free allowance (2,400 objects a month) was meant to be spent in an even daily share, but the share was read against one build's spend, so every build with a stale cache spent a full share again, college basketball (100 objects a call, never on the Card) before the NBA. December's allowance was gone by 19 Dec (2,446) and the Card's NBA legs for 21 and 22 Dec had no price (`espn: nba 3/22`, 15 NBA legs in "Card unpriced, other sports"). The day's spend is now kept in the ledger, a call asks for no more than the day has left (`limit`), and a sport the Card takes is asked first.
