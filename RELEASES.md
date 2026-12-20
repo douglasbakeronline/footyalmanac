@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-20-shrink-to-prior: shrinking toward the side's own prior, tested and rejected (tag pending)
+
+**What changed:** nothing for a reader. A dated note records a ratings test.
+**Evidence:** one-step `(P*raw + K*prior)/(P+K)` in place of shrink-to-1.00 then blend, paired and bootstrapped, 2025/26 fit (8,977) and 2026/27 check (2,977). Best K 18: fit -0.0004 (p(worse) 0.22) under the live curve, under the 0.0005 gain gate; check -0.0015 (0.08). K 8-10 gain most on check (-0.0027 / -0.0031) but are worse on fit (+0.0024 / +0.0010).
+**Files:** `claude/shrink-to-prior-2026-12-20.md`, `tools/shrink_to_prior_eval.py`, `RELEASES.md`.
+**Not changed:** engine constants, calibration, any model number.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-20-colombia-b-repeat: Colombia Primera B asked again, still untestable (tag pending)
 
 **What changed:** a dated note only, `claude/colombia-primera-b-repeat-2026-12-20.md`.
