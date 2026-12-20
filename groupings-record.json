@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T11:08:28Z",
+ "graded": "2026-12-20T13:09:07Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 244,
-   "won": 210,
-   "rate": 0.8607,
-   "quoted": 0.881,
-   "returned": 231.75,
-   "ret": -0.0502
+   "n": 246,
+   "won": 212,
+   "rate": 0.8618,
+   "quoted": 0.8813,
+   "returned": 233.92,
+   "ret": -0.0491
   },
   "notAtBook": {
    "n": 489,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 69,
-     "won": 58,
-     "rate": 0.8406,
-     "quoted": 0.8289,
-     "returned": 68.3,
-     "ret": -0.0101
+     "n": 71,
+     "won": 60,
+     "rate": 0.8451,
+     "quoted": 0.8314,
+     "returned": 70.47,
+     "ret": -0.0075
     },
     "notAtBook": {
      "n": 14,
@@ -792,11 +792,11 @@
    "ncaab|cal state northridge matadors|la sierra golden eagles|2026-12-20": -1,
    "ncaab|mount st. mary's mountaineers|central penn knights|2026-12-20": -1,
    "ncaab|rutgers scarlet knights|army black knights|2026-12-20": 1.01,
-   "ncaab|boston college eagles|new haven chargers|2026-12-20": 1.0,
-   "ncaab|duquesne dukes|niagara purple eagles|2026-12-20": 1.03,
+   "ncaab|boston college eagles|new haven chargers|2026-12-20": 1.01,
+   "ncaab|duquesne dukes|niagara purple eagles|2026-12-20": 1.04,
    "ncaab|minnesota golden gophers|alcorn state braves|2026-12-20": 1.0,
    "ncaab|fordham rams|central connecticut blue devils|2026-12-20": 1.03,
-   "ncaab|georgia bulldogs|gardner-webb runnin' bulldogs|2026-12-20": 0,
+   "ncaab|georgia bulldogs|gardner-webb runnin' bulldogs|2026-12-20": 1.0,
    "ncaab|california golden bears|southern jaguars|2026-12-20": 1.01,
    "ncaab|saint louis billikens|jackson state tigers|2026-12-20": 1.0,
    "ncaab|nebraska cornhuskers|fairleigh dickinson knights|2026-12-20": 0,
