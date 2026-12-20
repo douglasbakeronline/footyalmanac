@@ -5327,6 +5327,8 @@ def main():
             if api or cx_desk(l):
                 l["ukDate"] = s_[0]; l["cxCard"] = card; l["cxNoApi"] = not api; cands.append(l)
         CX.review(cands, now, report, desk=CX.desk_load)
+        # 20 Dec 2026: whether the desk is still pushing reads (desk_freshness)
+        report.setdefault("context", {})["deskFresh"] = CX.desk_freshness(now)
         for l in cands: l.pop("ukDate", None); l.pop("cxCard", None); l.pop("cxNoApi", None)
     except Exception as e:
         report.setdefault("errors", []).append(f"context: {type(e).__name__}: {str(e)[:120]}")
@@ -5509,6 +5511,17 @@ def main():
           f"{cx.get('read', 0)} picks with a verdict ({cx.get('listRead', 0)} off the Card, {cx.get('desk', 0)} from the desk), {cx.get('banker', 0)} banker, {cx.get('doubt', 0)} doubt, {cx.get('against', 0)} avoid, "
           f"{cx.get('today', 0)} of {cx.get('dailyCap', 0)} units spent today ({cx.get('listToday', 0)} of {cx.get('listShare', 0)} on list reads); "
           + "; ".join(e for e in report.get("errors", []) if e.startswith("context"))[:600], file=sys.stderr)
+    if cx.get("deskFresh"):
+        try:
+            import context_review as CX
+            line = CX.desk_fresh_line(cx["deskFresh"])
+            if line:
+                # the ::warning:: must start a line of stdout for GitHub to annotate it
+                head, _, warn = line.partition("\n")
+                print(head, file=sys.stderr)
+                if warn: print(warn, flush=True)
+        except Exception:
+            pass
     for d in days:
         r = d["review"]
         print(f"  {d['date']}: {r['holding']} holding, {r['replacement']} replaced, {r['new']} new, "
