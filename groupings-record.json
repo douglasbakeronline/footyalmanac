@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T08:59:09Z",
+ "graded": "2026-12-20T10:53:26Z",
  "overall": {
   "groups": 168,
   "settled": 168,
@@ -782,7 +782,7 @@
    "football|visakha|national defense|2026-12-20": 1.07,
    "football|notch|fc inter wanica|2026-12-20": 0,
    "football|svay rieng|kirivong sok sen chey|2026-12-20": 1.1,
-   "football|psv|pec zwolle|2026-12-20": 1.12,
+   "football|psv|pec zwolle|2026-12-20": 1.11,
    "football|teramo|recanatese|2026-12-20": 1.2,
    "football|faetano|virtus|2026-12-20": 1.08,
    "nfl|green bay packers|miami dolphins|2026-12-20": 1.08,
@@ -885,12 +885,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 194,
-   "landed": 164,
-   "rate": 0.8454,
-   "model": 0.8396,
-   "fair": 0.8048,
-   "zModel": 0.23
+   "legs": 195,
+   "landed": 165,
+   "rate": 0.8462,
+   "model": 0.839,
+   "fair": 0.8045,
+   "zModel": 0.28
   },
   "caution": {
    "legs": 126,
@@ -910,12 +910,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 180,
-    "landed": 155,
-    "rate": 0.8611,
-    "model": 0.8486,
-    "fair": 0.8145,
-    "zModel": 0.49
+    "legs": 181,
+    "landed": 156,
+    "rate": 0.8619,
+    "model": 0.8479,
+    "fair": 0.8141,
+    "zModel": 0.55
    },
    "caution": {
     "legs": 85,
