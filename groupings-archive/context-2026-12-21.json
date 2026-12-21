@@ -1,27 +1,57 @@
 {
  "Al-Shabab v Saham|Al-Shabab": {
-  "at": "2026-12-21T01:17:44Z",
+  "at": "2026-12-21T11:07:57Z",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant was found: no injury, suspension or line-up reports for this fixture were located.",
-  "numbers": "As of 10 December 2026, Saham were 3rd with 14 points from 9 games (goal difference 0), and Al-Shabab were 4th with 12 points from 6 games (goal difference +7, 14 scored). Last-six form and goals conceded for both sides were not found.",
-  "reads": 1,
+  "news": "Nothing significant: no confirmed line-ups, injury, suspension or illness reports were found for this fixture.",
+  "numbers": "Al-Shabab: 3rd, 15 points from 7 games (5W 0D 2L), 16 scored, 8 conceded, last five W L W W W. Saham: 4th, 15 points from 10 games (4W 3D 3L), 9 scored, 9 conceded, last five D D W D L.",
+  "reads": 2,
   "reason": "Saham sat above Al-Shabab in the table, 3rd to 4th, on the latest standings found; no team news was found, so keep it off an accumulator.",
   "rule": 2,
   "sources": [
    {
-    "title": "Oman Professional League Stats 2026/27",
-    "url": "https://www.oddalerts.com/leagues/oman/professional-league"
+    "title": "Professional League Table 2026/2027 (GOAL)",
+    "url": "https://www.goal.com/en-om/competition/professional-league/table/1txej2dzohnydl21zc9pgx6hy"
    },
    {
-    "title": "Al Shabab v Saham live scores & match info",
-    "url": "https://uk.soccerway.com/match/al-shabab-MsVAD4Kb/saham-tMWj6OR3/"
+    "title": "Al Shabab vs Saham: Kick-off Time and TV Channels (YSScores)",
+    "url": "https://www.ysscores.com/en/match/6857201/Al-Shabab-SC-(Oman)-vs-Saham-Club"
    }
   ],
   "verdict": "caution"
+ },
+ "East Texas A&M Lions v McNeese Cowboys|McNeese Cowboys": {
+  "at": "2026-12-21T11:07:57Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: Covers lists no McNeese injuries for December 20, and the coach has not changed.",
+  "numbers": "McNeese is 9-2 overall and 2-0 in the Southland, first in the conference, averaging 83.3 points and allowing 72.2 per game. East Texas A&M is 4-7 overall and 0-2 in conference; I found no scoring figures for them, and no verified last-six results for either side.",
+  "reads": 1,
+  "reason": "McNeese, 9-2 and top of the Southland, report no injuries and face East Texas A&M, 0-2 in conference and 4-7 overall.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "McNeese Cowboys Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2377/mcneese-cowboys"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 20, 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   },
+   {
+    "title": "2026\u201327 McNeese Cowboys basketball team - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_McNeese_Cowboys_basketball_team"
+   },
+   {
+    "title": "Men's college basketball: Demons can't conjure late-game magic, fall to McNeese - Bossier Press",
+    "url": "https://bossierpress.com/mens-college-basketball-demons-cant-conjure-late-game-magic-fall-to-mcneese/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Los Angeles Lakers v Indiana Pacers|Los Angeles Lakers": {
   "at": "2026-12-21T05:24:36Z",
@@ -49,6 +79,36 @@
    {
     "title": "Lakers Standings - StatMuse",
     "url": "https://www.statmuse.com/nba/ask/lakers-standings"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Heat v Chicago Bulls|Miami Heat": {
+  "at": "2026-12-21T11:07:57Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Bulls ruled out Caleb Wilson (hand) and Jalen Smith (calf), with Noa Essengue questionable; I found no reported Heat absence for this game, though Pelle Larsson was questionable earlier in the month.",
+  "numbers": "Miami are 19-9 and averaging 118.5 points per game, ranked first in the NBA, and have won 5 of their last 6. Chicago are 12-16, ninth in the East, and have won 6 of their last 10. Their points-against figures were not in the current pages I found.",
+  "reads": 1,
+  "reason": "Heat are home with 12 straight home wins and in form, while the Bulls are missing Caleb Wilson and Jalen Smith, so no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Chicago Bulls Announce Injury Report vs. Miami Heat (Dec. 21)",
+    "url": "https://heavy.com/sports/nba/chicago-bulls/injury-report-vs-heat-december-21/"
+   },
+   {
+    "title": "Miami Heat vs Chicago Bulls prediction and betting tips 21 December 2026",
+    "url": "https://dailysports.net/predictions/can-miami-make-it-13-straight-home-wins-miami-heat-vs-chicago-bulls-prediction-december-22-2026/"
+   },
+   {
+    "title": "Heat vs Bulls Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-22-12-2026-miami-heat-chicago-bulls-prediction"
+   },
+   {
+    "title": "Bulls vs. Heat Injury Report (Dec 21)",
+    "url": "https://legionreport.com/bulls-vs-heat/"
    }
   ],
   "verdict": "clear"
@@ -144,35 +204,98 @@
   ],
   "verdict": "against"
  },
- "Rio Ave v Sport Lisboa e Benfica|Sport Lisboa e Benfica": {
-  "at": "2026-12-21T05:24:36Z",
+ "Richmond Spiders v Lafayette Leopards|Richmond Spiders": {
+  "at": "2026-12-21T11:07:57Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Benfica are without Leandro Barreiro (knee), and Rio Ave are missing Marios Vrousai and Z\u00e9 Carlos, with goalkeeper Cezary Miszta reported sidelined and Georgios Liavas due back from suspension.",
-  "numbers": "Benfica: 2nd, 37 points from 14 games, 41 scored and 12 conceded, last five W4 D0 L1 per one source and five straight wins per another. Rio Ave: 15th, 12 points from 14 games, 13 scored and 27 conceded, last five W1 D2 L2.",
+  "news": "Nothing significant: no current injury report for this game was found, and the injury items located were from earlier in the 2025-26 season.",
+  "numbers": "Richmond is 8-5 overall and averages 83.0 points for and 75.8 against, with Lafayette at 5-8 (one preview says 4-8) and averaging about 72-73 points for and 74.0 against. Last six results for either side were not found.",
   "reads": 1,
+  "reason": "Richmond has the home edge (5-1 at home) against a Lafayette side with a 0-6 road record and reported three straight losses; no absence, form or travel flag found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lafayette faces Richmond, aims to end road skid - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/lafayette-faces-richmond-aims-end-092312981.html"
+   },
+   {
+    "title": "Lafayette vs Richmond Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/lafayette-leopards-vs-richmond-spiders-prediction-2026-12-21/"
+   },
+   {
+    "title": "Lafayette Leopards vs Richmond Spiders Prediction, 12/21/2026 College Basketball Picks",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/lafayette-leopards-vs-richmond-spiders-prediction-12-21-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Richmond Spiders Injuries 2025-2026 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/richmond-spiders/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Rio Ave v Sport Lisboa e Benfica|Sport Lisboa e Benfica": {
+  "at": "2026-12-21T11:07:57Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Barreiro is out with a cruciate injury; Rio Ave lack Cezary Miszta, with Vrousai and Z\u00e9 Carlos doubtful.",
+  "numbers": "Benfica: second, 37 points from 14 games, 41 scored, 12 conceded, seven straight league wins. Rio Ave: 15th, 12 points, 13 scored, 27 conceded, unbeaten in three league games after a stoppage-time win.",
+  "reads": 2,
   "reason": "Benfica sit second with a strong run and only Leandro Barreiro is out; Rio Ave are 15th with 12 points and missing Vrousai and Z\u00e9 Carlos.",
   "rule": 2,
   "sources": [
    {
-    "title": "Rio Ave vs Benfica - prediction, team news, lineups - Sports Mole",
+    "title": "Rio Ave-Benfica Statistical Preview (WhoScored)",
+    "url": "https://www.whoscored.com/matches/1997732/preview/portugal-liga-portugal-2026-2027-rio-ave-benfica"
+   },
+   {
+    "title": "Rio Ave vs Benfica prediction, preview & betting tips (Football Whispers)",
+    "url": "https://footballwhispers.com/blog/rio-ave-vs-benfica-prediction-21-12-2026/"
+   },
+   {
+    "title": "Rio Ave vs Benfica LIVE on beIN SPORTS",
+    "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/how-and-where-to-watch-rio-ave-vs-benfica-live-on-bein-sports-2026-12-20"
+   },
+   {
+    "title": "Rio Ave vs Benfica - prediction, team news, lineups (Sports Mole)",
     "url": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html"
-   },
-   {
-    "title": "Rio Ave vs Benfica Prediction, Odds & Betting Tips",
-    "url": "https://www.mightytips.com/football-predictions/rio-ave-vs-benfica-prediction-21-12-2026/"
-   },
-   {
-    "title": "Rio Ave vs Benfica (21 Dec) Pre-Match Breakdown & Analysis",
-    "url": "https://m.dongqiudi.com/en/preview/54506877"
-   },
-   {
-    "title": "Primeira Liga standings 2026/27: table, points and form",
-    "url": "https://www.vavel.com/en/data/primeira-liga/standings/"
    }
   ],
   "verdict": "clear"
+ },
+ "San Antonio Spurs v Milwaukee Bucks|San Antonio Spurs": {
+  "at": "2026-12-21T11:07:57Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "De'Aaron Fox and Keldon Johnson are out with right hamstring strains, Tobias Harris is day-to-day, and Victor Wembanyama is no longer listed as out.",
+  "numbers": "Spurs are 24-6, first in the West, with four wins in their last five and 3,377 points scored in 29 games; points conceded not found. Bucks are 5-25, bottom of the East, having lost four straight, with no reliable points-conceded figure for this season found.",
+  "reads": 1,
+  "reason": "Fox and Johnson are out with hamstring strains, and the Spurs play the second night of a back-to-back.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bucks vs. Spurs Injury Report \u2013 Dec. 21",
+    "url": "https://foxsports1070.iheart.com/content/2026-12-21-bucks-vs-spurs-injury-report-dec-21/"
+   },
+   {
+    "title": "Spurs vs. Bucks: How to watch the game, who's starting, who's out",
+    "url": "https://sports.yahoo.com/nba/articles/spurs-vs-bucks-watch-game-214148194.html"
+   },
+   {
+    "title": "Preview: San Antonio Spurs vs. Milwaukee Bucks: Player props, injury report and prediction",
+    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-milwaukee-bucks-player-props-injury-report-and-prediction--nba_611593.html"
+   },
+   {
+    "title": "Bucks vs. Spurs: free picks & statistics 12/22/2026",
+    "url": "https://basketball.realgm.com/betting/picks/milwaukee-bucks-vs-san-antonio-spurs-prediction-12-21-2026/"
+   }
+  ],
+  "verdict": "against"
  },
  "UAB Blazers v UNC Asheville Bulldogs|UAB Blazers": {
   "at": "2026-12-21T07:08:26Z",
@@ -207,31 +330,31 @@
   "verdict": "caution"
  },
  "Univ. Craiova v Otelul|Univ. Craiova": {
-  "at": "2026-12-21T00:26:40Z",
+  "at": "2026-12-21T11:07:57Z",
   "call": "banker",
   "flags": [],
   "model": "claude-sonnet-5-5",
-  "news": "Goalkeeper Pavlo Isenko is listed out for Craiova, but Popescu is the expected starter and nothing else significant is reported for either side.",
-  "numbers": "Craiova: 1st, 42 points after 18 games, 13 wins, 3 draws, 2 losses, goals 44-13, 10 wins in their last 11 league games, then a 0-3 Conference League loss to Copenhagen. O\u021belul: 14th, 16 points, goals 20-29, and only two wins since the start of autumn.",
-  "reads": 1,
+  "news": "Isenko is only listed among the substitutes while Popescu starts in goal, and O\u021belul's Lungu is suspended, with Postelnicu, Brito and Lopes also out.",
+  "numbers": "Craiova are 2nd with 42 points, two behind Rapid with two games in hand, and have scored 44 league goals, the most in the league. O\u021belul are 12th with 19 points and have 3 points from 9 away games; Craiova lost 0-3 at home to Copenhagen in Europe, and O\u021belul won 1-0 at home to Petrolul. I found no exact last-six record for either side.",
+  "reads": 2,
   "reason": "Leaders Craiova have won 12 of their last 13 home league games against 14th-placed O\u021belul, who have won only twice since autumn. No key absence is reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "Universitatea Craiova - league table, form guide and next opponent (FotMob)",
-    "url": "https://www.fotmob.com/teams/480286/table/universitatea-craiova"
+    "title": "Pronostico Universitatea Craiova-Otelul Galati",
+    "url": "https://www.infobetting.com/blog/universitatea-craiova-otelul-galati-21-12-2026-formazioni-quote-pronostici-20262027-liga-1-romania/"
    },
    {
-    "title": "Universitatea Craiova vs Otelul Prediction 21/12/2026 (Scores24)",
-    "url": "https://scores24.live/en/soccer/m-19-12-2026-craiova-asc-otelul-galati-prediction"
+    "title": "Cine transmite la TV Universitatea Craiova - O\u021belul Gala\u021bi, echipele probabile",
+    "url": "https://oficiuldestiri.ro/cine-transmite-la-tv-universitatea-craiova-otelul-galati-meciul-in-etapa-20-din-superliga-ora-meciului-si-echipele-probabile"
    },
    {
-    "title": "Craiova vs O\u021belul \u2013 Ponturi pariuri Superliga 21 decembrie 2026",
-    "url": "https://www.pontul-zilei.com/ponturi-pariuri/craiova-vs-otelul-ponturi-pariuri-superliga-21-decembrie-2026/"
+    "title": "O\u021belul, la ultima partid\u0103 oficial\u0103 din 2026!",
+    "url": "https://www.expressdedunare.ro/otelul-la-ultima-partida-oficiala-din-2026/"
    },
    {
-    "title": "Universitatea Craiova - O\u021belul Gala\u021bi - Ponturi Pariuri Superliga - 21.12.2026 (XBets)",
-    "url": "https://xbets.ro/ponturi/fotbal/liga-1/universitatea-craiova-otelul-galati-21-12-2026/"
+    "title": "Universitatea Craiova \u00eent\u00e2lne\u0219te O\u021belul Gala\u021bi \u00een etapa a 20-a a Superligii",
+    "url": "https://news.ournet.ro/story/florin-andrei-chivulete-va-arbitra-meciul-universitatea-505a34ae261221roro"
    }
   ],
   "verdict": "clear"

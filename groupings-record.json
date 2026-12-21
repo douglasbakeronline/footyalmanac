@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-21T07:09:12Z",
+ "graded": "2026-12-21T11:10:30Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -792,12 +792,12 @@
    "ncaab|east carolina pirates|virginia lynchburg dragons|2026-12-21": -1,
    "ncaab|vanderbilt commodores|milwaukee panthers|2026-12-21": 0,
    "ncaab|western illinois leathernecks|east west phantoms|2026-12-21": -1,
-   "ncaab|virginia tech hokies|vmi keydets|2026-12-21": 0,
+   "ncaab|virginia tech hokies|vmi keydets|2026-12-21": 1.0,
    "ncaab|purdue boilermakers|california baptist lancers|2026-12-21": 1.01,
    "ncaab|iowa state cyclones|northern arizona lumberjacks|2026-12-21": 1.0,
    "football|sporting clube de portugal|gd estoril praia|2026-12-22": 1.18,
    "nba|orlando magic|sacramento kings|2026-12-22": 1.18,
-   "nba|san antonio spurs|milwaukee bucks|2026-12-22": 1.11,
+   "nba|san antonio spurs|milwaukee bucks|2026-12-22": 1.1,
    "ncaab|florida gators|florida a&m rattlers|2026-12-22": 0,
    "ncaab|west virginia mountaineers|south carolina state bulldogs|2026-12-22": 0,
    "ncaab|hofstra pride|bucknell bison|2026-12-22": 0,
@@ -1358,7 +1358,7 @@
   }
  },
  "cardWithdrawn": {
-  "groups": 24,
+  "groups": 25,
   "settled": 24,
   "won": 8,
   "expected": 10.156,
