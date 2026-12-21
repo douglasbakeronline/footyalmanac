@@ -1,0 +1,347 @@
+{
+ "day": "2026-12-21",
+ "sentAt": "2026-12-21T07:11:47Z",
+ "subject": "The Daily List, Mon 21 Dec: 9 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Kansas State Wildcats",
+   "away": "Lindenwood Lions",
+   "pick": "Kansas State Wildcats",
+   "comp": "NCAA",
+   "start": "2026-12-22T01:00:00Z",
+   "timed": true,
+   "conf": 0.9296,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Wichita State Shockers",
+   "away": "Jacksonville State Gamecocks",
+   "pick": "Wichita State Shockers",
+   "comp": "NCAA",
+   "start": "2026-12-22T00:00:00Z",
+   "timed": true,
+   "conf": 0.9229,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Al Ula",
+   "away": "Al Taee",
+   "pick": "Al Ula",
+   "comp": "Saudi Arabia Division 1",
+   "start": "2026-12-21T12:35:00Z",
+   "timed": true,
+   "conf": 0.9223,
+   "tested": 0.8997,
+   "px": {
+    "label": "Hill",
+    "price": 1.1
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Pepperdine Waves",
+   "away": "Quinnipiac Bobcats",
+   "pick": "Pepperdine Waves",
+   "comp": "NCAA",
+   "start": "2026-12-22T00:00:00Z",
+   "timed": true,
+   "conf": 0.9049,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "nba",
+   "home": "San Antonio Spurs",
+   "away": "Milwaukee Bucks",
+   "pick": "San Antonio Spurs",
+   "comp": "NBA",
+   "start": "2026-12-22T01:00:00Z",
+   "timed": true,
+   "conf": 0.904,
+   "tested": 0.8816,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Richmond Spiders",
+   "away": "Lafayette Leopards",
+   "pick": "Richmond Spiders",
+   "comp": "NCAA",
+   "start": "2026-12-22T00:00:00Z",
+   "timed": true,
+   "conf": 0.8744,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "UAB Blazers",
+   "away": "UNC Asheville Bulldogs",
+   "pick": "UAB Blazers",
+   "comp": "NCAA",
+   "start": "2026-12-21T20:00:00Z",
+   "timed": true,
+   "conf": 0.8711,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.08
+   },
+   "star": false,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Al Riyadh",
+   "away": "Al Hilal",
+   "pick": "Al Hilal",
+   "comp": "Saudi Arabia Pro League",
+   "start": "2026-12-21T14:45:00Z",
+   "timed": true,
+   "conf": 0.8412,
+   "tested": 0.8397,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "nba",
+   "home": "Orlando Magic",
+   "away": "Sacramento Kings",
+   "pick": "Orlando Magic",
+   "comp": "NBA",
+   "start": "2026-12-22T00:00:00Z",
+   "timed": true,
+   "conf": 0.816,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.18
+   },
+   "star": false,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.58,
+  "hill": null,
+  "stake": 1,
+  "p": 0.3132,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Univ. Craiova",
+    "event": "Univ. Craiova v Otelul",
+    "sport": "football",
+    "comp": "Liga I",
+    "when": "2026-12-21T18:00:00Z",
+    "p": 0.778,
+    "odds": 1.25,
+    "hill": 1.25,
+    "est": false
+   },
+   {
+    "pick": "Sport Lisboa e Benfica",
+    "event": "Rio Ave v Sport Lisboa e Benfica",
+    "sport": "football",
+    "comp": "Primeira Liga",
+    "when": "2026-12-21T18:45:00Z",
+    "p": 0.7985,
+    "odds": 1.11,
+    "hill": 1.11,
+    "est": false
+   },
+   {
+    "pick": "Miami Heat",
+    "event": "Miami Heat v Chicago Bulls",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-22T00:30Z",
+    "p": 0.7211,
+    "odds": 1.33,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "San Antonio Spurs",
+    "event": "San Antonio Spurs v Milwaukee Bucks",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-22T01:00Z",
+    "p": 0.904,
+    "odds": 1.12,
+    "hill": 1.11,
+    "est": false
+   },
+   {
+    "pick": "Los Angeles Lakers",
+    "event": "Los Angeles Lakers v Indiana Pacers",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-22T03:00Z",
+    "p": 0.7733,
+    "odds": 1.25,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: 2 picks clear the rule so far, and a group needs 3. A blank day is the rule working.",
+ "edge": [
+  {
+   "pick": "Trabzonspor",
+   "opp": "Kocaelispor",
+   "oppOdds": 5.89,
+   "comp": "Super Lig",
+   "kickoff": "2026-12-21T17:00:00Z",
+   "odds": 1.44,
+   "best": 1.48
+  },
+  {
+   "pick": "FC Porto",
+   "opp": "FC Famalicão",
+   "oppOdds": 6.6,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-21T20:45:00Z",
+   "odds": 1.43,
+   "best": 1.48
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "f|af.308|2026-12-21|Al Ula|Al Taee",
+    "sport": "football",
+    "pick": "Al Ula",
+    "home": "Al Ula",
+    "away": "Al Taee",
+    "start": "2026-12-21T12:35:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.9223,
+    "chance": 0.8139,
+    "price": null,
+    "est": 1.07
+   },
+   {
+    "key": "f|sa.1|2026-12-21|Al Riyadh|Al Hilal",
+    "sport": "football",
+    "pick": "Al Hilal",
+    "home": "Al Riyadh",
+    "away": "Al Hilal",
+    "start": "2026-12-21T14:45:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8412,
+    "chance": 0.6604,
+    "price": null,
+    "est": 1.32
+   },
+   {
+    "key": "s|401910155|New Orleans Pelicans|San Antonio Spurs",
+    "sport": "nba",
+    "pick": "San Antonio Spurs",
+    "home": "New Orleans Pelicans",
+    "away": "San Antonio Spurs",
+    "start": "2026-12-21T00:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8287,
+    "chance": 0.4667,
+    "price": null,
+    "est": 1.98
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|af.308|2026-12-21|Al Ula|Al Taee",
+     "f|sa.1|2026-12-21|Al Riyadh|Al Hilal"
+    ],
+    "chance": 0.5375,
+    "price": null,
+    "est": 1.41
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|af.308|2026-12-21|Al Ula|Al Taee",
+     "f|sa.1|2026-12-21|Al Riyadh|Al Hilal",
+     "f|pt.1|2026-12-21|Rio Ave|Sport Lisboa e Benfica"
+    ],
+    "chance": 0.3374,
+    "price": null,
+    "est": 1.96
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|af.308|2026-12-21|Al Ula|Al Taee",
+     "f|sa.1|2026-12-21|Al Riyadh|Al Hilal",
+     "f|pt.1|2026-12-21|Rio Ave|Sport Lisboa e Benfica",
+     "f|rou.1|2026-12-21|Univ. Craiova|Otelul"
+    ],
+    "chance": 0.1862,
+    "price": null,
+    "est": 3.83
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|af.308|2026-12-21|Al Ula|Al Taee",
+     "f|sa.1|2026-12-21|Al Riyadh|Al Hilal",
+     "f|pt.1|2026-12-21|Rio Ave|Sport Lisboa e Benfica",
+     "f|rou.1|2026-12-21|Univ. Craiova|Otelul",
+     "f|af.406|2026-12-21|Al-Shabab|Saham"
+    ],
+    "chance": 0.0907,
+    "price": null,
+    "est": 9.19
+   }
+  ]
+ }
+}
