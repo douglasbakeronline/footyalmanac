@@ -53,6 +53,32 @@
   ],
   "verdict": "clear"
  },
+ "Missouri State Bears v UIC Flames|UIC Flames": {
+  "at": "2026-12-21T07:08:26Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Covers lists no injuries for Missouri State, and no current report was found for UIC.",
+  "numbers": "UIC is 9-4 and Missouri State is 5-6, with the Bears 5-2 at home this season. I could not find league table positions, points, goals for and against, or last-six results for either side.",
+  "reads": 1,
+  "reason": "No flag found: UIC is 9-4 against Missouri State's 5-6, and no current injury, rotation, or coaching issue was reported for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Missouri State Closes Out Non-Conference Slate Monday vs. UIC",
+    "url": "https://missouristatebears.com/news/2026/12/20/mens-basketball-missouri-state-closes-out-non-conference-slate-monday-vs-uic"
+   },
+   {
+    "title": "UIC vs Missouri State Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/uic-flames-vs-missouri-state-bears-prediction-2026-12-21/"
+   },
+   {
+    "title": "Missouri State Bears Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/missouri-state-bears/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
  "New Orleans Pelicans v Memphis Grizzlies|Memphis Grizzlies": {
   "at": "2026-12-21T05:24:36Z",
   "call": "doubt",
@@ -147,6 +173,38 @@
    }
   ],
   "verdict": "clear"
+ },
+ "UAB Blazers v UNC Asheville Bulldogs|UAB Blazers": {
+  "at": "2026-12-21T07:08:26Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found on injuries or absences for either side.",
+  "numbers": "UAB is 6-6 overall with a recent skid, and its last six games include wins only on Nov 27 and Dec 5. UNC Asheville is 2-4, fourth in the Big South, and the points-for and points-against totals for both sides were not found.",
+  "reads": 1,
+  "reason": "UAB is on a losing skid into this game, with only two wins in its last six, so it does not belong on an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Blazers Look to Stop Skid Against Bulldogs - UAB Athletics",
+    "url": "https://uabsports.com/news/2026/12/20/mens-basketball-blazers-look-to-stop-skid-against-bulldogs"
+   },
+   {
+    "title": "UAB Blazers News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/UAB/uab-blazers/"
+   },
+   {
+    "title": "2026-27 UNC Asheville Bulldogs Basketball Schedule & Scores - Fox Sports",
+    "url": "https://www.foxsports.com/college-basketball/unc-asheville-bulldogs-team-schedule"
+   },
+   {
+    "title": "Bulldogs Return to Kimmel Arena to Host Morehead State Saturday - UNC Asheville Athletics",
+    "url": "https://uncabulldogs.com/news/2026/12/18/mens-basketball-bulldogs-return-to-kimmel-arena-to-host-morehead-state-saturday"
+   }
+  ],
+  "verdict": "caution"
  },
  "Univ. Craiova v Otelul|Univ. Craiova": {
   "at": "2026-12-21T00:26:40Z",
