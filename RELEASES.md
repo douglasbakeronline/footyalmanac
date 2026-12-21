@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-21-live-score-sides: live scores follow the team names (tag pending)
+
+**What changed:** a started pick's live score (row, At a glance, the live tally) read ESPN's home and away by position. When ESPN lists the sides the other way round from the row, the score showed the loser's points first and Won / Lost turned round: Kent State won 63-56 at Omaha and the row read "56-63 Lost". `liveRead` now matches the row's home by name, as the grader has since 9 Nov (`sports.settle`) and the tennis path already did.
+
+**Evidence:** every graded row re-checked against its result: 3,514 US-sport and rugby, 20,617 football, none graded wrong. 50 college basketball games since 3 Nov, all on a neutral court, had their sides the other way round from ESPN; the record graded all 50 right, the overlay showed each the wrong way round until the next build (2 Daily List, 26 reserve, none on the Card).
+
+**Files:** `index.html`, `tests/test_live_scores.py`, `RELEASES.md`.
+
+**Not changed:** grading, the record, the model.
+
+**Roll back:** revert this commit.
+
 ## 2026-12-20-ecuador-liga-pro: Ecuador Liga Pro read, no change (tag pending)
 
 **What changed:** nothing for a reader. A dated note records why ec.1's weak live record is not a model fault the history shows.

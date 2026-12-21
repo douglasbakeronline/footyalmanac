@@ -6153,11 +6153,20 @@ function tennisRead(g, s){
   }
   return {lead, final, detail: s.detail, score: Array.from({length:n}, (_, i) => `${a.sets[i]}–${b.sets[i]}`).join(" ")};
 }
+// 21 Dec 2026: ESPN can list a game's sides the other way round from the row
+// (most often at a neutral court, or when ESPN re-files a game after the
+// build). Read by position, the score showed the loser's points first and the
+// pick's Won / Lost turned round: Kent State won 63-56 at Omaha and the row
+// read "56-63 Lost". The build's grader has followed the names since 9 Nov
+// (sports.settle); this now does the same, so the row's home is matched by name.
 function liveRead(g, s){
   if(s && s.tennis) return tennisRead(g, s);
   if(!s || s.state === "pre" || isNaN(s.home.score) || isNaN(s.away.score)) return null;
-  const mine = g.side === "a" ? s.away.score : s.home.score, theirs = g.side === "a" ? s.home.score : s.away.score;
-  return {lead: mine > theirs ? "ahead" : mine < theirs ? "behind" : "level", score:`${s.home.score}–${s.away.score}`,
+  const flip = nm(s.home.name) !== nm(s.away.name) && (nm(s.home.name) === nm(g.home) ? false
+    : nm(s.away.name) === nm(g.home) || nm(s.home.name) === nm(g.away));
+  const h = flip ? s.away : s.home, a = flip ? s.home : s.away;
+  const mine = g.side === "a" ? a.score : h.score, theirs = g.side === "a" ? h.score : a.score;
+  return {lead: mine > theirs ? "ahead" : mine < theirs ? "behind" : "level", score:`${h.score}–${a.score}`,
           final: s.state === "post" || s.done, detail: s.detail};
 }
 function livePaint(el, g){
