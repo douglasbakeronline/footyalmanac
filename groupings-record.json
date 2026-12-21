@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-21T20:32:37Z",
+ "graded": "2026-12-21T21:08:27Z",
  "overall": {
   "groups": 165,
   "settled": 163,
@@ -22,7 +22,7 @@
    "n": 292,
    "shortened": 107,
    "drifted": 113,
-   "mean": -0.002
+   "mean": -0.0019
   }
  },
  "cardLegsBySport": {
@@ -227,10 +227,10 @@
    "ret": -0.0464
   },
   "notAtBook": {
-   "n": 500,
-   "won": 466,
-   "rate": 0.932,
-   "quoted": 0.9204
+   "n": 501,
+   "won": 467,
+   "rate": 0.9321,
+   "quoted": 0.9205
   },
   "unchecked": {
    "n": 61,
@@ -293,10 +293,10 @@
      "ret": -0.0569
     },
     "notAtBook": {
-     "n": 470,
-     "won": 439,
-     "rate": 0.934,
-     "quoted": 0.9234
+     "n": 471,
+     "won": 440,
+     "rate": 0.9342,
+     "quoted": 0.9235
     },
     "unchecked": {
      "n": 13,
@@ -1439,7 +1439,7 @@
    "n": 88,
    "shortened": 34,
    "drifted": 38,
-   "mean": -0.0037
+   "mean": -0.0036
   }
  },
  "cardListLong": {
@@ -1954,7 +1954,7 @@
        "when": "2026-12-22T01:00Z",
        "odds": 1.12,
        "best": 1.12,
-       "lastOdds": 1.21,
+       "lastOdds": 1.2,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
