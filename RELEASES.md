@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-21-calibration-rerun: calibration by band and sport, rerun, no change (tag pending)
+
+**What changed:** nothing for a reader. A dated note records the weekly calibration read.
+
+**Evidence:** football check season 3,015 calls: 55%+ +4.8 [+1.9,+7.8], 70%+ +4.3 [-1.7,+9.9], span 60-70% +5.3 [+0.8,+9.6], absent in the 2025-26 fit season (+0.1), so no refit passes Rule 3. 85%+ over-confident pooled (-18.2) but 7 check calls. Hockey (-8.3 at 60-70%) and college basketball (-3.1) under quote on the check window only.
+
+**Files:** claude/calibration-rerun-2026-12-21.md, RELEASES.md.
+
+**Not changed:** calibration.json, sports.json, any code, the page.
+
+**Roll back:** revert this commit.
+
 ## 2026-12-21-live-score-sides: live scores follow the team names (tag pending)
 
 **What changed:** a started pick's live score (row, At a glance, the live tally) read ESPN's home and away by position. When ESPN lists the sides the other way round from the row, the score showed the loser's points first and Won / Lost turned round: Kent State won 63-56 at Omaha and the row read "56-63 Lost". `liveRead` now matches the row's home by name, as the grader has since 9 Nov (`sports.settle`) and the tennis path already did.
