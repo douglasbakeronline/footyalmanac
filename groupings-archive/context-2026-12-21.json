@@ -23,6 +23,131 @@
   ],
   "verdict": "caution"
  },
+ "Los Angeles Lakers v Indiana Pacers|Los Angeles Lakers": {
+  "at": "2026-12-21T05:24:36Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Doncic is off the injury report and will play. Thybulle and Thiero are questionable, and the Pacers are without Haliburton, Sheppard, Jackson and Braden Smith.",
+  "numbers": "Lakers are 22-6 and 2nd in the West, 9-3 at home, scoring 117.7 and conceding 111.9 per game. Their last six include four straight wins after a loss to Utah on Dec 10. Pacers are 11-16 and 10th in the East, scoring 113.4 per game, with 6-7 on the road and 6-4 in their last ten.",
+  "reads": 1,
+  "reason": "Luka Doncic is cleared to play, the Lakers are 22-6 and on a four-game win streak, and the Pacers are without Tyrese Haliburton.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Los Angeles Lakers Announce Injury Report vs. Indiana Pacers (Dec. 21) - Heavy",
+    "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-pacers-december-21/"
+   },
+   {
+    "title": "Lakers Injury Report: Luka Doncic Available, Thybulle, Thiero Questionable Vs. Pacers - Yardbarker",
+    "url": "https://www.yardbarker.com/nba/articles/lakers_injury_report_luka_doncic_available_matisse_thybulle_adou_thiero_questionable_vs_pacers/s1_17074_44740730"
+   },
+   {
+    "title": "Indiana Pacers vs Los Angeles Lakers Prediction & Odds \u2013 December 21, 2026 - Bang the Book",
+    "url": "https://bangthebook.com/indiana-pacers-vs-los-angeles-lakers-prediction-2026-12-21/"
+   },
+   {
+    "title": "Lakers Standings - StatMuse",
+    "url": "https://www.statmuse.com/nba/ask/lakers-standings"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "New Orleans Pelicans v Memphis Grizzlies|Memphis Grizzlies": {
+  "at": "2026-12-21T05:24:36Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Memphis are without Cameron Boozer (ankle), Ty Jerome (hamstring), Karim Lopez (hamstring) and Quinten Post (ankle), while New Orleans are missing Bennedict Mathurin, Karlo Matkovic and Trendon Watford.",
+  "numbers": "Memphis are 19-11 and were 8th in the league before Sunday, with a strong road record of 11-3 before that game. They are 5-5 in their last 10 and have lost three straight. New Orleans are 8-21 and 12th in the West, with 4 wins in 16 home games. They have lost four of their last five and concede 119.9 points a game, 29th in the league.",
+  "reads": 1,
+  "reason": "Memphis lost 105-96 at home to Phoenix on Sunday night and now play the second night of a back-to-back, with Boozer, Jerome and Lopez still out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Grizzlies vs. Pelicans (Dec 21, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910165/grizzlies-pelicans"
+   },
+   {
+    "title": "Suns 105-96 Grizzlies (Dec 20, 2026) Game Recap - ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910151"
+   },
+   {
+    "title": "Cameron Boozer gets positive update on nagging ankle injury - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/cameron-boozer-gets-positive-nagging-012249542.html"
+   },
+   {
+    "title": "Grizzlies vs Pelicans Prediction, Pick & Odds - Bang the Book",
+    "url": "https://bangthebook.com/memphis-grizzlies-vs-new-orleans-pelicans-prediction-2026-12-21/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Orlando Magic v Sacramento Kings|Orlando Magic": {
+  "at": "2026-12-21T05:24:36Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "other"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Banchero (ankle), Wagner (ankle, 7-10 days), Bitadze (torn pectoral, season over), Jonathan Isaac and Noah Penda are out for Orlando, while Keegan Murray and Ben Simmons are out for Sacramento.",
+  "numbers": "Orlando are 12-11 after the 76ers win and were 13-12 before the Hawks loss, sixth in the East at last report. They are 2-8 at home and 11-4 away, and the last six read L, W, W, L, W, L. Sacramento are 4-22, bottom of the Pacific, and have lost nearly every recent game.",
+  "reads": 1,
+  "reason": "Orlando are without Paolo Banchero and Franz Wagner, their two leading scorers, plus Goga Bitadze, who is out for the season. They are also 2-8 at home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kings vs Magic Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/sacramento-kings-vs-orlando-magic-prediction-2026-12-21"
+   },
+   {
+    "title": "Magic's Goga Bitadze ruled out for remainder of NBA season due to injury - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/magic-goga-bitadze-ruled-remainder-195900612.html"
+   },
+   {
+    "title": "Magic vs Nets: Prediction, Team News and Orlando Without Banchero and Wagner",
+    "url": "https://www.squawka.com/ca/news/nba/magic-vs-nets-prediction-team-news/"
+   },
+   {
+    "title": "Magic eye home win No. 2 as they begin week minus Franz Wagner vs. 76ers",
+    "url": "https://www.si.com/nba/magic/onsi/magic-eye-home-win-no-2-as-they-begin-week-minus-franz-wagner-vs-76ers-preview-starters-injuries-how-to-watch-01m9v7ydwk2b"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Rio Ave v Sport Lisboa e Benfica|Sport Lisboa e Benfica": {
+  "at": "2026-12-21T05:24:36Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Benfica are without Leandro Barreiro (knee), and Rio Ave are missing Marios Vrousai and Z\u00e9 Carlos, with goalkeeper Cezary Miszta reported sidelined and Georgios Liavas due back from suspension.",
+  "numbers": "Benfica: 2nd, 37 points from 14 games, 41 scored and 12 conceded, last five W4 D0 L1 per one source and five straight wins per another. Rio Ave: 15th, 12 points from 14 games, 13 scored and 27 conceded, last five W1 D2 L2.",
+  "reads": 1,
+  "reason": "Benfica sit second with a strong run and only Leandro Barreiro is out; Rio Ave are 15th with 12 points and missing Vrousai and Z\u00e9 Carlos.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rio Ave vs Benfica - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html"
+   },
+   {
+    "title": "Rio Ave vs Benfica Prediction, Odds & Betting Tips",
+    "url": "https://www.mightytips.com/football-predictions/rio-ave-vs-benfica-prediction-21-12-2026/"
+   },
+   {
+    "title": "Rio Ave vs Benfica (21 Dec) Pre-Match Breakdown & Analysis",
+    "url": "https://m.dongqiudi.com/en/preview/54506877"
+   },
+   {
+    "title": "Primeira Liga standings 2026/27: table, points and form",
+    "url": "https://www.vavel.com/en/data/primeira-liga/standings/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Univ. Craiova v Otelul|Univ. Craiova": {
   "at": "2026-12-21T00:26:40Z",
   "call": "banker",
