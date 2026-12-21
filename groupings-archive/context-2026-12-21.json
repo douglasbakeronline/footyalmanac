@@ -298,36 +298,37 @@
   "verdict": "against"
  },
  "UAB Blazers v UNC Asheville Bulldogs|UAB Blazers": {
-  "at": "2026-12-21T07:08:26Z",
-  "call": "doubt",
+  "at": "2026-12-21T13:00:16Z",
+  "call": "avoid",
   "flags": [
-   "form"
+   "form",
+   "absence"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found on injuries or absences for either side.",
-  "numbers": "UAB is 6-6 overall with a recent skid, and its last six games include wins only on Nov 27 and Dec 5. UNC Asheville is 2-4, fourth in the Big South, and the points-for and points-against totals for both sides were not found.",
-  "reads": 1,
-  "reason": "UAB is on a losing skid into this game, with only two wins in its last six, so it does not belong on an accumulator.",
+  "news": "Justyn Fernandez, UAB's leading scorer at 15.2 points per game, tore his ACL in practice and is out for the season.",
+  "numbers": "UAB is 6-7 with no conference games yet, averaging 78.2 points and allowing 76.6. UNC Asheville is 5-9, outscored by 3.2 per game, and has lost three straight; both sides are on three-game skids.",
+  "reads": 2,
+  "reason": "Leading scorer Justyn Fernandez tore an ACL and is out for the season, and UAB has lost three straight since.",
   "rule": 2,
   "sources": [
+   {
+    "title": "UAB Suffers Third Straight Loss After Losing Fernandez for Season - The BANNER",
+    "url": "https://www.bhambanner.com/archive-1/hc636klcyzd6cht-54hnw-bfcxx-rcj9d-bx98s-xcj5h-p9lek"
+   },
    {
     "title": "Blazers Look to Stop Skid Against Bulldogs - UAB Athletics",
     "url": "https://uabsports.com/news/2026/12/20/mens-basketball-blazers-look-to-stop-skid-against-bulldogs"
    },
    {
-    "title": "UAB Blazers News, Scores and Stats 2026-27 - CBS Sports",
-    "url": "https://www.cbssports.com/college-basketball/teams/UAB/uab-blazers/"
+    "title": "How to Watch UAB Blazers vs. UNC Asheville Bulldogs: Live Stream or on TV - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/20/how-to-watch-uab-blazers-vs-unc-asheville-bulldogs-live-stream-or-on-tv/"
    },
    {
-    "title": "2026-27 UNC Asheville Bulldogs Basketball Schedule & Scores - Fox Sports",
-    "url": "https://www.foxsports.com/college-basketball/unc-asheville-bulldogs-team-schedule"
-   },
-   {
-    "title": "Bulldogs Return to Kimmel Arena to Host Morehead State Saturday - UNC Asheville Athletics",
-    "url": "https://uncabulldogs.com/news/2026/12/18/mens-basketball-bulldogs-return-to-kimmel-arena-to-host-morehead-state-saturday"
+    "title": "UAB Blazers Aim to End Skid vs. UNC Asheville Bulldogs - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/20/uab-blazers-aim-to-end-skid-vs-unc-asheville-bulldogs/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  },
  "Univ. Craiova v Otelul|Univ. Craiova": {
   "at": "2026-12-21T11:07:57Z",

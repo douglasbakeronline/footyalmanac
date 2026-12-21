@@ -144,7 +144,7 @@
    "market": {
     "all": {
      "gain": 0.0195,
-     "n": 5386,
+     "n": 5387,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,7 +153,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 5724,
+    "priced": 5725,
     "top": {
      "gain": 0.01,
      "n": 747,
@@ -165,7 +165,7 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11643,
+     "n": 11645,
      "pWorse": 0.007,
      "pass": true
     },
@@ -175,10 +175,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": true,
-    "picks": 12037,
+    "picks": 12039,
     "top": {
      "gain": 0.0004,
-     "n": 1741,
+     "n": 1742,
      "pWorse": 0.321,
      "pass": false
     },
@@ -563,7 +563,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-21T11:38:46Z",
+ "generated": "2026-12-21T13:01:41Z",
  "rule": 1,
  "tags": [
   {
@@ -967,32 +967,32 @@
    "z": 0.91
   },
   {
-   "landed": 0.6592,
-   "n": 2890,
+   "landed": 0.6593,
+   "n": 2891,
    "quoted": 0.6473,
    "recent": {
-    "landed": 0.687,
-    "n": 853,
+    "landed": 0.6874,
+    "n": 854,
     "quoted": 0.6509,
-    "z": 2.25
+    "z": 2.28
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.35
+   "z": 1.37
   },
   {
-   "landed": 0.6014,
-   "n": 1741,
+   "landed": 0.6016,
+   "n": 1742,
    "quoted": 0.5919,
    "recent": {
-    "landed": 0.6319,
-    "n": 489,
-    "quoted": 0.5903,
-    "z": 1.87
+    "landed": 0.6327,
+    "n": 490,
+    "quoted": 0.5904,
+    "z": 1.91
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
-   "z": 0.81
+   "z": 0.82
   },
   {
    "landed": 0.7042,
@@ -1079,18 +1079,18 @@
    "z": 0.37
   },
   {
-   "landed": 0.6971,
-   "n": 373,
+   "landed": 0.6979,
+   "n": 374,
    "quoted": 0.629,
    "recent": {
-    "landed": 0.6838,
-    "n": 117,
+    "landed": 0.6864,
+    "n": 118,
     "quoted": 0.6315,
-    "z": 1.19
+    "z": 1.25
    },
    "state": "over",
    "tag": "football-wider: away picks",
-   "z": 2.75
+   "z": 2.78
   },
   {
    "landed": 0.6414,
