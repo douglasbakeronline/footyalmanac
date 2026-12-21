@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-20T22:41:35Z",
+ "graded": "2026-12-21T00:28:48Z",
  "overall": {
   "groups": 169,
   "settled": 167,
@@ -7,8 +7,8 @@
   "z": -2.2,
   "lost": 117,
   "pending": 2,
-  "legs": 569,
-  "legsWon": 409,
+  "legs": 572,
+  "legsWon": 412,
   "returned": 124.95,
   "staked": 167,
   "returnedBest": 128.64,
@@ -27,12 +27,12 @@
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 77,
-   "landed": 52,
-   "expected": 53.43,
-   "rate": 0.6753,
-   "quoted": 0.6939,
-   "z": -0.36,
+   "legs": 79,
+   "landed": 54,
+   "expected": 54.87,
+   "rate": 0.6835,
+   "quoted": 0.6945,
+   "z": -0.21,
    "tripwire": false
   },
   "nba": {
@@ -81,8 +81,8 @@
   "z": -3.05,
   "lost": 22,
   "pending": 1,
-  "legs": 75,
-  "legsWon": 46,
+  "legs": 77,
+  "legsWon": 48,
   "returned": 8.09,
   "staked": 25,
   "returnedBest": 8.35,
@@ -102,12 +102,12 @@
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 37,
-   "landed": 24,
-   "expected": 26.41,
-   "rate": 0.6486,
-   "quoted": 0.7136,
-   "z": -0.88,
+   "legs": 39,
+   "landed": 26,
+   "expected": 27.84,
+   "rate": 0.6667,
+   "quoted": 0.7138,
+   "z": -0.66,
    "tripwire": false
   },
   "nba": {
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 257,
-   "won": 222,
-   "rate": 0.8638,
-   "quoted": 0.8822,
-   "returned": 244.34,
-   "ret": -0.0493
+   "n": 258,
+   "won": 223,
+   "rate": 0.8643,
+   "quoted": 0.8821,
+   "returned": 245.45,
+   "ret": -0.0486
   },
   "notAtBook": {
-   "n": 492,
-   "won": 459,
-   "rate": 0.9329,
-   "quoted": 0.9202
+   "n": 495,
+   "won": 461,
+   "rate": 0.9313,
+   "quoted": 0.9204
   },
   "unchecked": {
    "n": 61,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 73,
-     "won": 62,
-     "rate": 0.8493,
-     "quoted": 0.8305,
-     "returned": 72.75,
-     "ret": -0.0034
+     "n": 74,
+     "won": 63,
+     "rate": 0.8514,
+     "quoted": 0.8309,
+     "returned": 73.86,
+     "ret": -0.0019
     },
     "notAtBook": {
      "n": 15,
@@ -293,10 +293,10 @@
      "ret": -0.0569
     },
     "notAtBook": {
-     "n": 462,
-     "won": 432,
-     "rate": 0.9351,
-     "quoted": 0.9232
+     "n": 465,
+     "won": 434,
+     "rate": 0.9333,
+     "quoted": 0.9234
     },
     "unchecked": {
      "n": 13,
@@ -359,31 +359,6 @@
    }
   },
   "picks": {
-   "football|tornado pekanbaru|persiba balikpapan|2026-11-29": 1.11,
-   "football|slavia praha|baník ostrava|2026-11-29": 1.2,
-   "football|virtus|cailungo|2026-11-29": 1.15,
-   "nfl|cincinnati bengals|new orleans saints|2026-11-29": 1.2,
-   "nba|portland trail blazers|new orleans pelicans|2026-11-29": 1.18,
-   "ncaab|santa clara broncos|utah tech trailblazers|2026-11-29": 0,
-   "ncaab|duquesne dukes|south carolina state bulldogs|2026-11-29": 0,
-   "ncaab|notre dame fighting irish|stonehill skyhawks|2026-11-29": 0,
-   "ncaab|app state mountaineers|dartmouth big green|2026-11-29": -1,
-   "ncaab|uic flames|canisius golden griffins|2026-11-29": 1.01,
-   "ncaab|oregon state beavers|milwaukee panthers|2026-11-29": 0,
-   "ncaab|tulsa golden hurricane|iu indianapolis jaguars|2026-11-29": -1,
-   "ncaab|sacred heart pioneers|njit highlanders|2026-11-29": 0,
-   "ncaab|tulane green wave|ul monroe warhawks|2026-11-29": 0,
-   "ncaab|charlotte 49ers|western carolina catamounts|2026-11-29": 0,
-   "ncaab|longwood lancers|maryland eastern shore hawks|2026-11-29": 0,
-   "ncaab|wyoming cowboys|eastern washington eagles|2026-11-29": 0,
-   "ncaab|oklahoma state cowboys|tennessee state tigers|2026-11-29": 0,
-   "ncaab|houston cougars|queens university royals|2026-11-29": 0,
-   "ncaab|southern miss golden eagles|grambling tigers|2026-11-29": 0,
-   "ncaab|stanford cardinal|portland pilots|2026-11-29": 0,
-   "ncaab|american university eagles|hampton pirates|2026-11-29": -1,
-   "ncaab|texas state bobcats|nicholls colonels|2026-11-29": 0,
-   "ncaab|ohio state buckeyes|lipscomb bisons|2026-11-29": 0,
-   "ncaab|florida state seminoles|west florida argonauts|2026-11-29": 0,
    "nba|sacramento kings|minnesota timberwolves|2026-11-30": 1.25,
    "ncaab|washington huskies|norfolk state spartans|2026-11-30": 0,
    "ncaab|grand canyon lopes|incarnate word cardinals|2026-11-30": 0,
@@ -808,33 +783,33 @@
    "ncaab|missouri tigers|illinois fighting illini|2026-12-21": 0,
    "ncaab|unc greensboro spartans|carolina university bruins|2026-12-21": -1,
    "ncaab|winthrop eagles|toccoa falls eagles|2026-12-21": -1,
-   "ncaab|miami hurricanes|south carolina upstate spartans|2026-12-21": -1,
+   "ncaab|miami hurricanes|south carolina upstate spartans|2026-12-21": 0,
    "ncaab|morehead state eagles|kentucky christian knights|2026-12-21": -1,
-   "ncaab|texas a&m aggies|north florida ospreys|2026-12-21": -1,
+   "ncaab|texas a&m aggies|north florida ospreys|2026-12-21": 0,
    "ncaab|florida international panthers|trinity college of jacksonville eagles|2026-12-21": -1,
-   "ncaab|notre dame fighting irish|le moyne dolphins|2026-12-21": -1,
-   "ncaab|michigan wolverines|detroit mercy titans|2026-12-21": -1,
+   "ncaab|notre dame fighting irish|le moyne dolphins|2026-12-21": 1.0,
+   "ncaab|michigan wolverines|detroit mercy titans|2026-12-21": 0,
    "ncaab|east carolina pirates|virginia lynchburg dragons|2026-12-21": -1,
-   "ncaab|vanderbilt commodores|milwaukee panthers|2026-12-21": -1,
+   "ncaab|vanderbilt commodores|milwaukee panthers|2026-12-21": 0,
    "ncaab|western illinois leathernecks|east west phantoms|2026-12-21": -1,
-   "ncaab|virginia tech hokies|vmi keydets|2026-12-21": -1,
+   "ncaab|virginia tech hokies|vmi keydets|2026-12-21": 0,
    "ncaab|purdue boilermakers|california baptist lancers|2026-12-21": 0,
    "ncaab|iowa state cyclones|northern arizona lumberjacks|2026-12-21": 0,
    "football|sporting clube de portugal|gd estoril praia|2026-12-22": 1.18,
    "nba|orlando magic|sacramento kings|2026-12-22": -1,
    "nba|san antonio spurs|milwaukee bucks|2026-12-22": -1,
-   "ncaab|florida gators|florida a&m rattlers|2026-12-22": -1,
+   "ncaab|florida gators|florida a&m rattlers|2026-12-22": 0,
    "ncaab|west virginia mountaineers|south carolina state bulldogs|2026-12-22": -1,
-   "ncaab|hofstra pride|bucknell bison|2026-12-22": -1,
+   "ncaab|hofstra pride|bucknell bison|2026-12-22": 0,
    "ncaab|pepperdine waves|quinnipiac bobcats|2026-12-22": 0,
    "ncaab|high point panthers|loyola maryland greyhounds|2026-12-22": -1,
-   "ncaab|wichita state shockers|jacksonville state gamecocks|2026-12-22": -1,
-   "ncaab|richmond spiders|lafayette leopards|2026-12-22": -1,
-   "ncaab|pittsburgh panthers|cleveland state vikings|2026-12-22": -1,
+   "ncaab|wichita state shockers|jacksonville state gamecocks|2026-12-22": 0,
+   "ncaab|richmond spiders|lafayette leopards|2026-12-22": 0,
+   "ncaab|pittsburgh panthers|cleveland state vikings|2026-12-22": 0,
    "ncaab|texas longhorns|prairie view a&m panthers|2026-12-22": -1,
    "ncaab|utah valley wolverines|justice lions|2026-12-22": -1,
-   "ncaab|north carolina tar heels|the citadel bulldogs|2026-12-22": -1,
-   "ncaab|arizona wildcats|northern illinois huskies|2026-12-22": -1,
+   "ncaab|north carolina tar heels|the citadel bulldogs|2026-12-22": 0,
+   "ncaab|arizona wildcats|northern illinois huskies|2026-12-22": 0,
    "ncaab|kentucky wildcats|sacred heart pioneers|2026-12-22": -1,
    "ncaab|nc state wolfpack|alabama a&m bulldogs|2026-12-22": -1,
    "ncaab|davidson wildcats|ut martin skyhawks|2026-12-22": -1,
@@ -881,58 +856,59 @@
    "ncaab|cal state northridge matadors|north dakota state bison|2026-12-23": -1,
    "ncaab|seattle u redhawks|uc davis aggies|2026-12-23": -1,
    "ncaab|hawai'i rainbow warriors|alabama state hornets|2026-12-23": -1,
-   "ncaab|uconn huskies|georgetown hoyas|2026-12-23": -1
+   "ncaab|uconn huskies|georgetown hoyas|2026-12-23": -1,
+   "ncaab|arizona state sun devils|idaho vandals|2026-12-24": -1
   }
  },
  "cardContext": {
   "clear": {
-   "legs": 198,
-   "landed": 167,
-   "rate": 0.8434,
-   "model": 0.837,
-   "fair": 0.8024,
-   "zModel": 0.26
+   "legs": 202,
+   "landed": 170,
+   "rate": 0.8416,
+   "model": 0.8385,
+   "fair": 0.8038,
+   "zModel": 0.12
   },
   "caution": {
-   "legs": 130,
-   "landed": 94,
-   "rate": 0.7231,
-   "model": 0.7819,
-   "fair": 0.7321,
-   "zModel": -1.68
+   "legs": 135,
+   "landed": 98,
+   "rate": 0.7259,
+   "model": 0.7786,
+   "fair": 0.7313,
+   "zModel": -1.53
   },
   "against": {
-   "legs": 23,
+   "legs": 24,
    "landed": 19,
-   "rate": 0.8261,
-   "model": 0.7187,
-   "fair": 0.6864,
-   "zModel": 1.17
+   "rate": 0.7917,
+   "model": 0.7149,
+   "fair": 0.6807,
+   "zModel": 0.85
   },
   "rule2": {
    "clear": {
-    "legs": 184,
-    "landed": 158,
-    "rate": 0.8587,
-    "model": 0.8455,
-    "fair": 0.8117,
-    "zModel": 0.52
+    "legs": 188,
+    "landed": 161,
+    "rate": 0.8564,
+    "model": 0.847,
+    "fair": 0.813,
+    "zModel": 0.37
    },
    "caution": {
-    "legs": 89,
-    "landed": 69,
-    "rate": 0.7753,
-    "model": 0.7995,
-    "fair": 0.7599,
-    "zModel": -0.59
+    "legs": 94,
+    "landed": 73,
+    "rate": 0.7766,
+    "model": 0.7938,
+    "fair": 0.7571,
+    "zModel": -0.43
    },
    "against": {
-    "legs": 23,
+    "legs": 24,
     "landed": 19,
-    "rate": 0.8261,
-    "model": 0.7187,
-    "fair": 0.6864,
-    "zModel": 1.17
+    "rate": 0.7917,
+    "model": 0.7149,
+    "fair": 0.6807,
+    "zModel": 0.85
    }
   }
  },
@@ -944,8 +920,8 @@
    "z": -2.56,
    "lost": 48,
    "pending": 1,
-   "legs": 188,
-   "legsWon": 125,
+   "legs": 190,
+   "legsWon": 127,
    "returned": 35.84,
    "staked": 63,
    "returnedBest": 36.49,
@@ -1261,8 +1237,8 @@
   "z": -2.15,
   "lost": 52,
   "pending": 1,
-  "legs": 207,
-  "legsWon": 134,
+  "legs": 209,
+  "legsWon": 136,
   "returned": 46.7,
   "staked": 69,
   "returnedBest": 47.5,
@@ -1447,8 +1423,8 @@
   "z": -1.64,
   "lost": 24,
   "pending": 1,
-  "legs": 121,
-  "legsWon": 91,
+  "legs": 122,
+  "legsWon": 92,
   "returned": 21.12,
   "staked": 33,
   "returnedBest": 21.75,
@@ -1648,8 +1624,8 @@
    "z": -3.05,
    "lost": 22,
    "pending": 1,
-   "legs": 75,
-   "legsWon": 46,
+   "legs": 77,
+   "legsWon": 48,
    "returned": 8.09,
    "staked": 25,
    "returnedBest": 8.35,
@@ -1675,8 +1651,8 @@
    "z": -2.13,
    "lost": 40,
    "pending": 1,
-   "legs": 158,
-   "legsWon": 105,
+   "legs": 160,
+   "legsWon": 107,
    "returned": 34.48,
    "staked": 53,
    "returnedBest": 35.06,
@@ -1819,9 +1795,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 3,
+     "legsWon": 4,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Teramo",
@@ -1877,8 +1853,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8647,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "1-0",
        "opp": 17.58,
        "rule12Fault": null,
        "r12": false
@@ -1965,9 +1941,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Palermo",
@@ -1983,8 +1959,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7144,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "5-0",
        "opp": 7.76,
        "rule12Fault": null,
        "r12": false
@@ -2003,8 +1979,8 @@
        "lockBook": "William Hill",
        "est": false,
        "p": 0.7206,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-2",
        "opp": 7.48,
        "rule12Fault": null,
        "r12": false

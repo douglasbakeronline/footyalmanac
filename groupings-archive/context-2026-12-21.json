@@ -1,0 +1,32 @@
+{
+ "Univ. Craiova v Otelul|Univ. Craiova": {
+  "at": "2026-12-21T00:26:40Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Goalkeeper Pavlo Isenko is listed out for Craiova, but Popescu is the expected starter and nothing else significant is reported for either side.",
+  "numbers": "Craiova: 1st, 42 points after 18 games, 13 wins, 3 draws, 2 losses, goals 44-13, 10 wins in their last 11 league games, then a 0-3 Conference League loss to Copenhagen. O\u021belul: 14th, 16 points, goals 20-29, and only two wins since the start of autumn.",
+  "reads": 1,
+  "reason": "Leaders Craiova have won 12 of their last 13 home league games against 14th-placed O\u021belul, who have won only twice since autumn. No key absence is reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Universitatea Craiova - league table, form guide and next opponent (FotMob)",
+    "url": "https://www.fotmob.com/teams/480286/table/universitatea-craiova"
+   },
+   {
+    "title": "Universitatea Craiova vs Otelul Prediction 21/12/2026 (Scores24)",
+    "url": "https://scores24.live/en/soccer/m-19-12-2026-craiova-asc-otelul-galati-prediction"
+   },
+   {
+    "title": "Craiova vs O\u021belul \u2013 Ponturi pariuri Superliga 21 decembrie 2026",
+    "url": "https://www.pontul-zilei.com/ponturi-pariuri/craiova-vs-otelul-ponturi-pariuri-superliga-21-decembrie-2026/"
+   },
+   {
+    "title": "Universitatea Craiova - O\u021belul Gala\u021bi - Ponturi Pariuri Superliga - 21.12.2026 (XBets)",
+    "url": "https://xbets.ro/ponturi/fotbal/liga-1/universitatea-craiova-otelul-galati-21-12-2026/"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
