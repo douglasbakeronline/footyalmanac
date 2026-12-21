@@ -1145,14 +1145,14 @@
   "fitted": 1.0254
  },
  "checkSeason": {
-  "n": 3761,
-  "shipped": 1.008,
-  "fitted": 1.0082,
+  "n": 3929,
+  "shipped": 1.0071,
+  "fitted": 1.0073,
   "delta": 0.0002,
-  "sd": 0.0001,
-  "pWorse": 0.999,
-  "shippedAcc": 0.5068,
-  "fittedAcc": 0.5068
+  "sd": 0.0,
+  "pWorse": 1.0,
+  "shippedAcc": 0.5075,
+  "fittedAcc": 0.5075
  },
  "gates": {
   "enoughData": true,
@@ -1160,7 +1160,7 @@
   "worthIt": false
  },
  "pass": false,
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "consecutivePasses": 0,
  "applied": false
 }

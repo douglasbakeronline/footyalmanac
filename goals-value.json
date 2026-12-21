@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:48:48+00:00",
+ "generated": "2026-12-21T12:30:29+00:00",
  "market": "over/under 2.5",
  "source": "football-data.co.uk",
  "edge": 0.05,
@@ -76,9 +76,9 @@
    "pricedMatches": 7274
   },
   "check": {
-   "n": 1759,
-   "logLossModel": 0.6793,
-   "logLossMarket": 0.6615,
+   "n": 1850,
+   "logLossModel": 0.6781,
+   "logLossMarket": 0.6596,
    "bands": {
     "0-40": {
      "n": 0,
@@ -87,34 +87,34 @@
      "market": null
     },
     "40-45": {
-     "n": 41,
-     "landed": 0.537,
+     "n": 45,
+     "landed": 0.533,
      "model": 0.436,
-     "market": 0.424
+     "market": 0.43
     },
     "45-50": {
-     "n": 461,
-     "landed": 0.527,
+     "n": 484,
+     "landed": 0.521,
      "model": 0.48,
      "market": 0.507
     },
     "50-55": {
-     "n": 842,
-     "landed": 0.578,
+     "n": 886,
+     "landed": 0.581,
      "model": 0.525,
      "market": 0.565
     },
     "55-60": {
-     "n": 372,
-     "landed": 0.685,
+     "n": 390,
+     "landed": 0.697,
      "model": 0.569,
      "market": 0.64
     },
     "60-65": {
-     "n": 42,
-     "landed": 0.786,
+     "n": 44,
+     "landed": 0.795,
      "model": 0.613,
-     "market": 0.743
+     "market": 0.745
     },
     "65-101": {
      "n": 1,
@@ -123,28 +123,28 @@
      "market": 0.773
     }
    },
-   "bets": 1043,
-   "hit": 0.352,
+   "bets": 1101,
+   "hit": 0.351,
    "quoted": 0.382,
-   "roi": -0.1087,
-   "pRoiNotPositive": 0.996,
-   "clvBets": 1043,
-   "clv": -0.0292,
+   "roi": -0.1149,
+   "pRoiNotPositive": 0.999,
+   "clvBets": 1101,
+   "clv": -0.0293,
    "pClvNotPositive": 1.0,
    "bySide": {
     "over": {
-     "bets": 140,
-     "won": 66,
-     "roi": 0.0439
+     "bets": 147,
+     "won": 70,
+     "roi": 0.0553
     },
     "under": {
-     "bets": 903,
-     "won": 301,
-     "roi": -0.1324
+     "bets": 954,
+     "won": 316,
+     "roi": -0.1411
     }
    },
    "season": "2026-27",
-   "pricedMatches": 2934
+   "pricedMatches": 3114
   }
  },
  "valueGate": false,
