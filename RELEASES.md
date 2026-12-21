@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-21-list-bar: Daily List bar replay rerun (tag pending)
+
+**What changed:** nothing for a reader. A dated write-up in `claude/daily-list.md`.
+
+**Evidence:** `tools/list_bar_replay.py`, paired bootstrap against the 80% league bar. Fit season 8,951 win picks: 75% -1.5 (-5.9 to +2.9), 77.5% +0.4 (-3.0 to +3.6), 85% -11.7 (-21.1 to -3.4). Check season 3,012 picks: 77.5% +4.5 (-2.6 to +12.3), 75% +0.8 (-10.3 to +11.5). Only 85% differs, and it is worse. No league has 30 calls at 80% (largest pt.1 17/23). Gates fail.
+
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+
+**Not changed:** the 80% league bar, per-league bars.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-21-calibration-rerun: calibration by band and sport, rerun, no change (tag pending)
 
 **What changed:** nothing for a reader. A dated note records the weekly calibration read.
