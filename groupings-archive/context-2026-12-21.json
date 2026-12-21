@@ -1,4 +1,28 @@
 {
+ "Al-Shabab v Saham|Al-Shabab": {
+  "at": "2026-12-21T01:17:44Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was found: no injury, suspension or line-up reports for this fixture were located.",
+  "numbers": "As of 10 December 2026, Saham were 3rd with 14 points from 9 games (goal difference 0), and Al-Shabab were 4th with 12 points from 6 games (goal difference +7, 14 scored). Last-six form and goals conceded for both sides were not found.",
+  "reads": 1,
+  "reason": "Saham sat above Al-Shabab in the table, 3rd to 4th, on the latest standings found; no team news was found, so keep it off an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oman Professional League Stats 2026/27",
+    "url": "https://www.oddalerts.com/leagues/oman/professional-league"
+   },
+   {
+    "title": "Al Shabab v Saham live scores & match info",
+    "url": "https://uk.soccerway.com/match/al-shabab-MsVAD4Kb/saham-tMWj6OR3/"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Univ. Craiova v Otelul|Univ. Craiova": {
   "at": "2026-12-21T00:26:40Z",
   "call": "banker",
