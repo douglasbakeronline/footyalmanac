@@ -5,9 +5,9 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0178,
-     "n": 33,
-     "pWorse": 0.02,
+     "gain": 0.0219,
+     "n": 34,
+     "pWorse": 0.016,
      "pass": false
     },
     "applied": false,
@@ -15,7 +15,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 157,
+    "priced": 158,
     "top": {
      "gain": 0.0138,
      "n": 27,
@@ -27,8 +27,8 @@
    "offset": {
     "all": {
      "gain": -0.0014,
-     "n": 407,
-     "pWorse": 0.703,
+     "n": 408,
+     "pWorse": 0.707,
      "pass": false
     },
     "applied": false,
@@ -37,7 +37,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 515,
+    "picks": 516,
     "top": {
      "gain": -0.0014,
      "n": 321,
@@ -303,7 +303,7 @@
    "offset": {
     "all": {
      "gain": -0.0006,
-     "n": 2083,
+     "n": 2084,
      "pWorse": 0.782,
      "pass": false
     },
@@ -313,10 +313,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 2212,
+    "picks": 2213,
     "top": {
      "gain": -0.0004,
-     "n": 1730,
+     "n": 1731,
      "pWorse": 0.661,
      "pass": false
     },
@@ -563,18 +563,18 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-21T23:03:25Z",
+ "generated": "2026-12-21T23:30:42Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8916,
-   "n": 1338,
+   "landed": 0.8917,
+   "n": 1339,
    "quoted": 0.8835,
    "recent": {
-    "landed": 0.9053,
-    "n": 602,
-    "quoted": 0.9054,
-    "z": -0.01
+    "landed": 0.9055,
+    "n": 603,
+    "quoted": 0.9055,
+    "z": -0.0
    },
    "state": "on quote",
    "tag": "Daily List picks",
@@ -595,32 +595,32 @@
    "z": -2.63
   },
   {
-   "landed": 0.706,
-   "n": 449,
-   "quoted": 0.7309,
+   "landed": 0.7067,
+   "n": 450,
+   "quoted": 0.7306,
    "recent": {
-    "landed": 0.7564,
-    "n": 78,
-    "quoted": 0.7255,
-    "z": 0.63
+    "landed": 0.7595,
+    "n": 79,
+    "quoted": 0.7238,
+    "z": 0.73
    },
    "state": "on quote",
    "tag": "cfb: every pick at 55%+",
-   "z": -1.23
+   "z": -1.18
   },
   {
-   "landed": 0.5948,
-   "n": 116,
-   "quoted": 0.5999,
+   "landed": 0.5983,
+   "n": 117,
+   "quoted": 0.5998,
    "recent": {
-    "landed": 0.6667,
-    "n": 24,
-    "quoted": 0.6029,
-    "z": 0.64
+    "landed": 0.68,
+    "n": 25,
+    "quoted": 0.6024,
+    "z": 0.79
    },
    "state": "on quote",
    "tag": "cfb: 55-65%",
-   "z": -0.11
+   "z": -0.03
   },
   {
    "landed": 0.669,
@@ -1221,13 +1221,13 @@
    "z": -0.74
   },
   {
-   "landed": 0.7751,
-   "n": 2001,
-   "quoted": 0.7881,
+   "landed": 0.7752,
+   "n": 2002,
+   "quoted": 0.7882,
    "recent": {
-    "landed": 0.7626,
-    "n": 1091,
-    "quoted": 0.79,
+    "landed": 0.7628,
+    "n": 1092,
+    "quoted": 0.7901,
     "z": -2.35
    },
    "state": "on quote",
@@ -1278,26 +1278,26 @@
   },
   {
    "landed": 0.9354,
-   "n": 758,
+   "n": 759,
    "quoted": 0.9237,
    "recent": {
-    "landed": 0.9359,
-    "n": 437,
-    "quoted": 0.9292,
-    "z": 0.55
+    "landed": 0.9361,
+    "n": 438,
+    "quoted": 0.9293,
+    "z": 0.56
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
    "z": 1.23
   },
   {
-   "landed": 0.9352,
-   "n": 756,
+   "landed": 0.9353,
+   "n": 757,
    "quoted": 0.9239,
    "recent": {
-    "landed": 0.9356,
-    "n": 435,
-    "quoted": 0.9296,
+    "landed": 0.9358,
+    "n": 436,
+    "quoted": 0.9297,
     "z": 0.5
    },
    "state": "on quote",

@@ -465,8 +465,8 @@
      "firstOdds": 1.36,
      "lastOdds": 1.36,
      "lastBest": 1.36,
-     "lastAt": "2026-12-21T23:02:02Z",
-     "lastPricedAt": "2026-12-21T23:03:08Z",
+     "lastAt": "2026-12-21T23:30:21Z",
+     "lastPricedAt": "2026-12-21T23:30:30Z",
      "lockPrice": {
       "odds": 1.36,
       "best": 1.36,
@@ -684,8 +684,8 @@
      "firstOdds": 1.55,
      "lastOdds": 1.54,
      "lastBest": 1.54,
-     "lastAt": "2026-12-21T23:02:02Z",
-     "lastPricedAt": "2026-12-21T23:03:08Z",
+     "lastAt": "2026-12-21T23:30:21Z",
+     "lastPricedAt": "2026-12-21T23:30:30Z",
      "lockPrice": {
       "odds": 1.54,
       "best": 1.54,
@@ -1343,8 +1343,8 @@
      "firstOdds": 1.33,
      "lastOdds": 1.36,
      "lastBest": 1.36,
-     "lastAt": "2026-12-21T23:02:02Z",
-     "lastPricedAt": "2026-12-21T23:03:08Z"
+     "lastAt": "2026-12-21T23:30:21Z",
+     "lastPricedAt": "2026-12-21T23:30:30Z"
     },
     {
      "sport": "nba",
@@ -1527,8 +1527,8 @@
      "firstOdds": 1.12,
      "lastOdds": 1.19,
      "lastBest": 1.19,
-     "lastAt": "2026-12-21T23:02:02Z",
-     "lastPricedAt": "2026-12-21T23:03:08Z"
+     "lastAt": "2026-12-21T23:30:21Z",
+     "lastPricedAt": "2026-12-21T23:30:30Z"
     },
     {
      "sport": "nba",
@@ -1734,8 +1734,8 @@
      "firstOdds": 1.25,
      "lastOdds": 1.25,
      "lastBest": 1.25,
-     "lastAt": "2026-12-21T23:02:02Z",
-     "lastPricedAt": "2026-12-21T23:03:08Z"
+     "lastAt": "2026-12-21T23:30:21Z",
+     "lastPricedAt": "2026-12-21T23:30:30Z"
     }
    ],
    "tested": 0.3502,
