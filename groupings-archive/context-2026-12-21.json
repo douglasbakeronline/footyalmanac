@@ -331,31 +331,31 @@
   "verdict": "against"
  },
  "Univ. Craiova v Otelul|Univ. Craiova": {
-  "at": "2026-12-21T11:07:57Z",
+  "at": "2026-12-21T16:08:36Z",
   "call": "banker",
   "flags": [],
   "model": "claude-sonnet-5-5",
-  "news": "Isenko is only listed among the substitutes while Popescu starts in goal, and O\u021belul's Lungu is suspended, with Postelnicu, Brito and Lopes also out.",
-  "numbers": "Craiova are 2nd with 42 points, two behind Rapid with two games in hand, and have scored 44 league goals, the most in the league. O\u021belul are 12th with 19 points and have 3 points from 9 away games; Craiova lost 0-3 at home to Copenhagen in Europe, and O\u021belul won 1-0 at home to Petrolul. I found no exact last-six record for either side.",
-  "reads": 2,
+  "news": "Craiova are without suspended defenders Rus and Romanchuk and injured Roux, but Popescu starts in goal and the attack of Matei, Al Hamlawi and Baiaram is intact, while O\u021belul are missing suspended Lungu plus injured Jelev, Lopes and Postelnicu.",
+  "numbers": "Craiova are 2nd on 42 points, two behind leaders Rapid. They have failed to win only one of their last eleven league rounds, and a preview credits them with 2.44 goals scored and 0.77 conceded per game. O\u021belul are 12th on 19 points after 19 rounds, with 1.11 scored and 1.61 conceded per game. I did not find an exact last-six record for either side.",
+  "reads": 3,
   "reason": "Leaders Craiova have won 12 of their last 13 home league games against 14th-placed O\u021belul, who have won only twice since autumn. No key absence is reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "Pronostico Universitatea Craiova-Otelul Galati",
-    "url": "https://www.infobetting.com/blog/universitatea-craiova-otelul-galati-21-12-2026-formazioni-quote-pronostici-20262027-liga-1-romania/"
+    "title": "LIVE Universitatea Craiova - O\u021belul (Prosport)",
+    "url": "https://www.prosport.ro/fotbal-intern/superliga/universitatea-craiova-otelul-live-text-online-de-la-2000-in-etapa-a-20-a-din-superliga-campioana-vrea-sa-revina-in-varf-echipele-probabile-20593456"
    },
    {
-    "title": "Cine transmite la TV Universitatea Craiova - O\u021belul Gala\u021bi, echipele probabile",
+    "title": "Cine transmite la TV Universitatea Craiova - O\u021belul Gala\u021bi, echipele probabile (Oficiul de \u0218tiri)",
     "url": "https://oficiuldestiri.ro/cine-transmite-la-tv-universitatea-craiova-otelul-galati-meciul-in-etapa-20-din-superliga-ora-meciului-si-echipele-probabile"
    },
    {
-    "title": "O\u021belul, la ultima partid\u0103 oficial\u0103 din 2026!",
+    "title": "O\u021belul, la ultima partid\u0103 oficial\u0103 din 2026! (Express de Dun\u0103rea)",
     "url": "https://www.expressdedunare.ro/otelul-la-ultima-partida-oficiala-din-2026/"
    },
    {
-    "title": "Universitatea Craiova \u00eent\u00e2lne\u0219te O\u021belul Gala\u021bi \u00een etapa a 20-a a Superligii",
-    "url": "https://news.ournet.ro/story/florin-andrei-chivulete-va-arbitra-meciul-universitatea-505a34ae261221roro"
+    "title": "Ponturi pariuri U Craiova - O\u021belul Gala\u021bi (Pontul Nostru)",
+    "url": "https://www.pontulnostru.ro/biletul-zilei/universitatea-craiova-otelul-galati-oltenii-pot-incheia-anul-pe-locul-1-in-fata-unei-echipe-macinate-de-scandal-pariu-in-cota-200/"
    }
   ],
   "verdict": "clear"

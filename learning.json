@@ -144,7 +144,7 @@
    "market": {
     "all": {
      "gain": 0.0195,
-     "n": 5387,
+     "n": 5408,
      "pWorse": 0.0,
      "pass": true
     },
@@ -153,11 +153,11 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 5725,
+    "priced": 5746,
     "top": {
-     "gain": 0.01,
-     "n": 747,
-     "pWorse": 0.113,
+     "gain": 0.0099,
+     "n": 748,
+     "pWorse": 0.117,
      "pass": true
     },
     "w": 1.0
@@ -165,7 +165,7 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11645,
+     "n": 11674,
      "pWorse": 0.007,
      "pass": true
     },
@@ -175,11 +175,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": true,
-    "picks": 12039,
+    "picks": 12068,
     "top": {
      "gain": 0.0004,
-     "n": 1742,
-     "pWorse": 0.321,
+     "n": 1743,
+     "pWorse": 0.319,
      "pass": false
     },
     "value": 0.0924
@@ -563,22 +563,22 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-21T13:01:41Z",
+ "generated": "2026-12-21T16:10:32Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.891,
-   "n": 1330,
+   "landed": 0.8911,
+   "n": 1331,
    "quoted": 0.8831,
    "recent": {
-    "landed": 0.904,
-    "n": 594,
+    "landed": 0.9042,
+    "n": 595,
     "quoted": 0.9048,
-    "z": -0.06
+    "z": -0.05
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.92
+   "z": 0.93
   },
   {
    "landed": 0.6899,
@@ -967,32 +967,32 @@
    "z": 0.91
   },
   {
-   "landed": 0.6593,
-   "n": 2891,
+   "landed": 0.6591,
+   "n": 2895,
    "quoted": 0.6473,
    "recent": {
-    "landed": 0.6874,
-    "n": 854,
+    "landed": 0.6865,
+    "n": 858,
     "quoted": 0.6509,
-    "z": 2.28
+    "z": 2.23
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.37
+   "z": 1.34
   },
   {
-   "landed": 0.6016,
-   "n": 1742,
+   "landed": 0.6011,
+   "n": 1745,
    "quoted": 0.5919,
    "recent": {
-    "landed": 0.6327,
-    "n": 490,
-    "quoted": 0.5904,
-    "z": 1.91
+    "landed": 0.6308,
+    "n": 493,
+    "quoted": 0.5902,
+    "z": 1.84
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
-   "z": 0.82
+   "z": 0.79
   },
   {
    "landed": 0.7042,
@@ -1023,32 +1023,32 @@
    "z": 1.21
   },
   {
-   "landed": 0.8966,
-   "n": 87,
-   "quoted": 0.8893,
+   "landed": 0.8977,
+   "n": 88,
+   "quoted": 0.8896,
    "recent": {
-    "landed": 0.8485,
-    "n": 33,
-    "quoted": 0.8939,
-    "z": -0.85
+    "landed": 0.8529,
+    "n": 34,
+    "quoted": 0.8947,
+    "z": -0.8
    },
    "state": "on quote",
    "tag": "football-wider: 85-100%",
-   "z": 0.22
+   "z": 0.24
   },
   {
-   "landed": 0.8174,
-   "n": 219,
-   "quoted": 0.8162,
+   "landed": 0.8182,
+   "n": 220,
+   "quoted": 0.8166,
    "recent": {
-    "landed": 0.7945,
-    "n": 73,
-    "quoted": 0.8224,
-    "z": -0.63
+    "landed": 0.7973,
+    "n": 74,
+    "quoted": 0.8238,
+    "z": -0.6
    },
    "state": "on quote",
    "tag": "football-wider: on the Daily List",
-   "z": 0.05
+   "z": 0.06
   },
   {
    "landed": 0.6622,
@@ -1065,46 +1065,46 @@
    "z": -0.7
   },
   {
-   "landed": 0.6536,
-   "n": 2517,
+   "landed": 0.6534,
+   "n": 2519,
    "quoted": 0.6501,
    "recent": {
-    "landed": 0.6875,
-    "n": 736,
-    "quoted": 0.654,
-    "z": 1.95
-   },
-   "state": "on quote",
-   "tag": "football-wider: home picks",
-   "z": 0.37
-  },
-  {
-   "landed": 0.6979,
-   "n": 374,
-   "quoted": 0.629,
-   "recent": {
-    "landed": 0.6864,
-    "n": 118,
-    "quoted": 0.6315,
-    "z": 1.25
-   },
-   "state": "over",
-   "tag": "football-wider: away picks",
-   "z": 2.78
-  },
-  {
-   "landed": 0.6414,
-   "n": 700,
-   "quoted": 0.6407,
-   "recent": {
-    "landed": 0.7014,
-    "n": 211,
-    "quoted": 0.6393,
+    "landed": 0.687,
+    "n": 738,
+    "quoted": 0.6542,
     "z": 1.91
    },
    "state": "on quote",
+   "tag": "football-wider: home picks",
+   "z": 0.35
+  },
+  {
+   "landed": 0.6968,
+   "n": 376,
+   "quoted": 0.6287,
+   "recent": {
+    "landed": 0.6833,
+    "n": 120,
+    "quoted": 0.6305,
+    "z": 1.22
+   },
+   "state": "over",
+   "tag": "football-wider: away picks",
+   "z": 2.76
+  },
+  {
+   "landed": 0.6396,
+   "n": 702,
+   "quoted": 0.6405,
+   "recent": {
+    "landed": 0.6948,
+    "n": 213,
+    "quoted": 0.6386,
+    "z": 1.73
+   },
+   "state": "on quote",
    "tag": "football-wider: blind-spot flag",
-   "z": 0.04
+   "z": -0.05
   },
   {
    "landed": 0.7778,

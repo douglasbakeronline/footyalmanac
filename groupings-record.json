@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-21T13:01:26Z",
+ "graded": "2026-12-21T16:10:18Z",
  "overall": {
   "groups": 169,
   "settled": 169,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 260,
-   "won": 225,
-   "rate": 0.8654,
-   "quoted": 0.8819,
-   "returned": 247.79,
-   "ret": -0.047
+   "n": 261,
+   "won": 226,
+   "rate": 0.8659,
+   "quoted": 0.8821,
+   "returned": 248.89,
+   "ret": -0.0464
   },
   "notAtBook": {
    "n": 496,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 74,
-     "won": 63,
-     "rate": 0.8514,
-     "quoted": 0.8309,
-     "returned": 73.86,
-     "ret": -0.0019
+     "n": 75,
+     "won": 64,
+     "rate": 0.8533,
+     "quoted": 0.8322,
+     "returned": 74.96,
+     "ret": -0.0005
     },
     "notAtBook": {
      "n": 15,
@@ -834,6 +834,7 @@
    "ncaab|california golden bears|northeastern huskies|2026-12-22": -1,
    "ncaab|pennsylvania quakers|american university eagles|2026-12-22": -1,
    "ncaab|florida state seminoles|bethune-cookman wildcats|2026-12-22": -1,
+   "football|al hussein|shabab al ordon|2026-12-23": 0,
    "ncaab|indiana hoosiers|fairleigh dickinson knights|2026-12-23": -1,
    "ncaab|cincinnati bearcats|marist red foxes|2026-12-23": -1,
    "ncaab|vcu rams|morgan state bears|2026-12-23": -1,
