@@ -48,6 +48,19 @@ console.log(JSON.stringify({{s, reads: picks.map(g => liveRead(g, s[String(g.id)
         lead = [x and [x["lead"], x["final"], x["score"]] for x in r["reads"]]
         self.assertEqual(lead, [["ahead", False, "40–30"], ["behind", False, "40–30"], ["ahead", True, "60–70"], None, None])
 
+    def test_sides_listed_the_other_way_round_follow_the_names(self):
+        # 21 Dec 2026: Kent State won 63-56 at Omaha; ESPN filed Omaha as home,
+        # the row had Kent State first, and the page read "56-63 Lost"
+        def ev(eid, state, hs, as_, done=False):
+            return {"id": eid, "competitions": [{"status": {"type": {"state": state, "completed": done, "shortDetail": "Final"}},
+                    "competitors": [{"homeAway": "home", "score": str(hs), "team": {"displayName": "Omaha Mavericks"}},
+                                    {"homeAway": "away", "score": str(as_), "team": {"displayName": "Kent State Golden Flashes"}}]}]}
+        payload = {"events": [ev(1, "post", 56, 63, done=True), ev(2, "in", 40, 30), ev(3, "post", 56, 63, done=True)]}
+        row = {"home": "Kent State Golden Flashes", "away": "Omaha Mavericks"}
+        r = self.run_js(payload, [{"id": 1, "side": "h", **row}, {"id": 2, "side": "h", **row}, {"id": 3, "side": "a", **row}])
+        lead = [[x["lead"], x["final"], x["score"]] for x in r["reads"]]
+        self.assertEqual(lead, [["ahead", True, "63–56"], ["behind", False, "30–40"], ["behind", True, "63–56"]])
+
     def test_tennis_sets_in_row_order_and_who_leads(self):
         def comp(cid, a, b, state, win=False, flip=False):
             cs = [{"athlete": {"displayName": "Ana Home"}, "linescores": [{"value": v} for v in a], "winner": win},
