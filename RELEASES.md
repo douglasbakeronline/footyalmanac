@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-antigua-note: Antigua and Barbuda Premier Division test not possible (tag pending)
+
+**What changed:** nothing a reader sees. A dated note records why af.1048's 30% over 30 games cannot be tested or fixed yet.
+
+**Evidence:** `tune.py` excludes `AF_EXTRA` leagues, no history for af.1048 is committed, no API key in the session, and the league's graded games are in `record.json` (Rule 1). A season is about 90 games, under the 250-fixture check gate.
+
+**Files:** `claude/antigua-premier-division-2026-12-22.md`, `RELEASES.md`.
+
+**Not changed:** the model, home advantage, calibration, the page.
+
+**Roll back:** `git revert` the merge; docs only.
+
 ## 2026-12-22-rows-in-place: a tapped row opens and closes without moving the page (tag pending)
 
 **What changed:** tapping a fixture row opens its detail beneath it, and tapping again closes it, with the page staying where it is. Two causes removed: a tap closed the row opened before it (a tall one above moved the page by its height), and a tap redrew the whole board and scrolled back to the row, missing on the Football tab. A row now stays open until it is tapped again. Every fixture row on every tab, and Horse racing's tips and runners. Starring a row, which does redraw, keeps the page's height while it does.
