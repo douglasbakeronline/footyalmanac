@@ -145,34 +145,36 @@
   "verdict": "clear"
  },
  "Sporting Clube de Portugal v GD Estoril Praia|Sporting Clube de Portugal": {
-  "at": "2026-12-22T01:46:32Z",
-  "call": "banker",
-  "flags": [],
+  "at": "2026-12-22T13:32:37Z",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
   "model": "claude-sonnet-5-5",
-  "news": "Sporting are without injured winger Nuno Santos and suspended full-back Maxi Ara\u00fajo, with Vagiannidis expected to cover, while Estoril are missing Fabr\u00edcio Garcia and Israel Salazar. The Benfica derby is a week away on 29 December.",
-  "numbers": "Sporting are 3rd with 30 points from 14 games (31 for, 15 against); last six in all competitions: D, L, W, D, W, W (7-1 Ta\u00e7a win most recent). Estoril are 18th with 6 points from 13 games (8 for, 23 against), 0 points from 6 away games, last six league: L, L, L, L, D, W.",
-  "reads": 1,
-  "reason": "Third-placed Sporting host bottom side Estoril, who have lost all six away league games. Only Nuno Santos and suspended Maxi Ara\u00fajo are out, and Luis Suarez leads the line.",
+  "news": "Maxi Ara\u00fajo is suspended and Nuno Santos has retired, but Su\u00e1rez is due to start despite a yellow-card risk before the derby. Estoril are still without Fabr\u00edcio Garcia and Israel Salazar.",
+  "numbers": "Sporting are 3rd with 30 points from 14 games. They have won their last two home league games and scored 11 goals in them. Estoril are 18th and last with 6 points from 13 games. They had no win in their first 12 league games and have lost all six away league games.",
+  "reads": 2,
+  "reason": "Sporting are strong favourites at home to bottom side Estoril, with Su\u00e1rez starting. But Estoril's Jo\u00e3o Gi\u00e3o only took over about three weeks ago, which makes this too risky for an accumulator.",
   "rule": 2,
   "sources": [
    {
-    "title": "Sporting prepara rece\u00e7\u00e3o ao Estoril com duas aus\u00eancias - Maisfutebol",
-    "url": "https://maisfutebol.iol.pt/liga/sporting/sporting-prepara-rececao-ao-estoril-com-duas-ausencias"
+    "title": "Sporting x Estoril Praia: antevis\u00e3o, aus\u00eancias e onzes prov\u00e1veis (zerozero)",
+    "url": "https://www.zerozero.pt/noticias/sporting-x-estoril-praia-antevisao-ausencias-e-onzes-provaveis/1293206"
    },
    {
-    "title": "Sporting recebe Estoril sem Maxi e Nuno Santos - Di\u00e1rio de Jogo",
-    "url": "https://diadejogo.pt/noticias/sporting-recebe-estoril-sem-maxi-e-nuno-santos-2026-12-19"
+    "title": "Sporting-Estoril: Su\u00e1rez na frente, sem Maxi (Dia de Jogo)",
+    "url": "https://diadejogo.pt/noticias/sporting-estoril-suarez-na-frente-sem-maxi-2026-12-22"
    },
    {
-    "title": "Sporting CP vs Estoril prediction and betting tips 22 December 2026 - Daily Sports",
-    "url": "https://dailysports.net/predictions/sporting-hit-a-scoring-streak-as-estoril-end-their-winless-run-sporting-vs-estoril-prediction/"
+    "title": "Sporting host Estoril as Su\u00e1rez faces suspension risk (Pollar)",
+    "url": "https://pollar.news/en/event/sporting-estoril-surez-card-risk"
    },
    {
-    "title": "Sporting CP-Estoril - Liga Portugal 2026/2027 Statistical Preview - WhoScored",
-    "url": "https://creativezone.whoscored.com/matches/1997740/preview/portugal-liga-portugal-2026-2027-sporting-cp-estoril"
+    "title": "Sporting CP vs Estoril Betting Tips & Live Stream (FreeTips)",
+    "url": "https://www.freetips.com/football/primeira-liga/sporting-cp-vs-estoril-betting-tips-live-stream-20261221-0016/"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Tennessee Tech Golden Eagles v Mercer Bears|Tennessee Tech Golden Eagles": {
   "at": "2026-12-22T11:09:11Z",
