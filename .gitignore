@@ -35,3 +35,4 @@ team-record.js
 
 # The days behind for the sport tabs, one file a UK day, rebuilt by daylist.py on every deploy (3 Dec 2026)
 days/
+.domesticcupcache/

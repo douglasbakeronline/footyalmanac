@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-division-gap: cup ties give the higher division its due (tag pending)
+
+**What changed:** in a cup tie between two divisions the model had the gap too small, so the higher side was underrated (Barnet, League Two, favourite over Leicester City, League One). The gap is now fitted on past cup results instead of set by hand, for the English, German, Spanish and Italian divisions on file.
+
+**Evidence:** 973 cup ties to 2023-24: the higher division's side won 59.8%, the model said 47.6%, now 56.2%. 255 ties the fit never saw (2024-25 to 20 Dec 2026): log loss -0.0349, p(worse) 0.007, gates pass. Applied to every country it was level this season, worse on 14 Dutch, French and other ties, so those keep the old value. `claude/domestic-strengths-2026-12-22.md`.
+
+**Files:** `engine.py`, `build.py`, `tools/domestic_strengths.py`, `tests/test_domestic_strengths.py`, `claude/domestic-strengths-2026-12-22.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** league fixtures, carried ratings, European ties, the cup calibration, the record.
+
+**Roll back:** `git revert` the merge, or `DOMESTIC_STRETCH = 1.0`.
+
 ## 2026-12-22-cup-division: cup sides that moved division are rated on this season (tag pending)
 
 **What changed:** a club promoted or relegated in the summer was priced and shown in every cup tie on last season alone, under last season's division (Barnet v Leicester City: Leicester as a Championship side, no form, no games). It is now rated in the division it plays in, with this season's games, form and points, and its chip names that division.
