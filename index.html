@@ -2584,7 +2584,7 @@ if(!D || !D.days){
 }
 const $ = s => document.querySelector(s);
 const pct = x => Math.round(x*100);
-const state = { leagues:new Set(), sort:"conf", open:null, board:"win",
+const state = { leagues:new Set(), sort:"conf", open:new Set(), board:"win",
                 show:"all", expanded:new Set() };
 /* 22 Nov 2026 (Douglas: "the daily list needs filter by sport" and "all
    sports and daily list need a filter by banding"): one confidence-band filter
@@ -2681,7 +2681,7 @@ const FVIEWS = {
             sport: {get: () => STAR.sports, set: v => { STAR.sports = v; saveStarView(); }}, redraw: () => renderStarred()},
   fixtures: {show: ["all", "read", "list", "reserve", "edge", "lopsided"], order: ["strength", "upset", "goals", "time"],
              unset: k => { if(k === "comp") fbClearComps(); }, clear: () => fbClearComps(),
-             before: a => { if(a === "show") state.open = null; }, redraw: () => render()},
+             before: a => { if(a === "show") state.open.clear(); }, redraw: () => render()},
   tennis: {show: ["all", "list", "reserve"], order: ["strength", "time"], redraw: () => renderTennis()},
   sport: {show: ["all", "list", "reserve"], order: ["strength", "time"], redraw: () => state.sportView && renderSport(state.sportView)},
   today: {band: false, show: ["all"], order: [], sport: {get: () => BETS_SPORTS, set: v => { BETS_SPORTS = v; fSportSave("betsSport", v); }}, redraw: () => renderToday()},
@@ -3302,7 +3302,7 @@ function fbClearComps(){
    time holds. */
 document.addEventListener("click", e=>{
   const b = e.target.closest("#boards [data-board]"); if(!b) return;
-  state.board = b.dataset.board; state.open = null;
+  state.board = b.dataset.board; state.open.clear();
   if(FILT.order !== "time" && FILT.order !== "strength"){ FILT.order = "strength"; fSave(); }
   render(); updateReadbar();
   navWrite(false);
@@ -3858,13 +3858,8 @@ function appendFixture(sec, g, i, dayDate, btts){
     <div class="side away"><div class="club">${flag(g.iso,g.country)}<span>${g.away.name}</span>${btts ? "" : winStar(g, "football", "a")}</div>${sideStats(g.away, g.cup)}</div>
     <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "") : rowChips(g, "football")}</div>${btts ? "" : cxNote("football", g.home.name, g.away.name) + bookNote(g, "football")}`;
   btn.dataset.oid = id;
-  btn.addEventListener("click", ()=> holdPlace(btn, id, () => {
-    state.open = state.open===id ? null : id;
-    render();
-    if(!$("#starred").hidden) renderStarred();
-    if(!$("#list").hidden) renderList();
-    if(!$("#today").hidden) renderToday();
-  }));
+  btn.rowDetail = () => detail(g);
+  btn.addEventListener("click", () => toggleRow(btn, state.open, id, btn.rowDetail));
 
   line.appendChild(star);
   line.appendChild(btn);
@@ -4129,13 +4124,15 @@ function starSync(id){
 document.addEventListener("click", e => {
   const b = e.target.closest("button.star-btn[data-star]");
   if(!b || b.dataset.own) return;
-  const id = b.dataset.star, y = window.scrollY;
+  const id = b.dataset.star, y = window.scrollY, body = document.body;
+  body.style.minHeight = body.scrollHeight + "px";   // no clamp while a board redraws (holdPlace)
   state.starred.has(id) ? state.starred.delete(id) : state.starred.add(id);
   saveStarred(); starSync(id);
   // Starred lists the stars and the Daily List names the day's Most nailed on from them
   if(!$("#starred").hidden) renderStarred();
   if(!$("#list").hidden) renderList();
   window.scrollTo(0, y);
+  queueMicrotask(() => { window.scrollTo(0, y); body.style.minHeight = ""; });
   const again = [...document.querySelectorAll("button.star-btn[data-star]")].find(x => x.dataset.star === id && x.offsetParent !== null);
   if(again && again !== document.activeElement) try { again.focus({preventScroll: true}); } catch(err) {}
 });
@@ -5624,14 +5621,35 @@ const accLine = (a, g) => !a ? "" : accLive(a)
    redraw empties the board for a moment, so the browser clamped the scroll
    near the top. The tapped row is put back where it was on the screen. */
 function holdPlace(btn, id, redraw){
-  const top = btn.getBoundingClientRect().top;
-  redraw();
+  const top = btn.getBoundingClientRect().top, body = document.body;
+  // 22 Dec 2026: the page keeps its height while the board is empty, so the
+  // browser has no reason to clamp the scroll before the row is put back
+  body.style.minHeight = body.scrollHeight + "px";
   const sel = `[data-oid="${window.CSS && CSS.escape ? CSS.escape(id) : id.replace(/"/g, '\\"')}"]`;
-  const now = [...document.querySelectorAll(sel)].find(b => b.offsetParent !== null);
-  if(!now) return;
-  const dy = now.getBoundingClientRect().top - top;
-  if(Math.abs(dy) > 1) window.scrollBy({top: dy, left: 0, behavior: "auto"});
-  try { now.focus({preventScroll: true}); } catch(err) {}
+  const settle = () => {
+    const now = [...document.querySelectorAll(sel)].find(b => b.offsetParent !== null);
+    if(!now) return;
+    const dy = now.getBoundingClientRect().top - top;
+    if(Math.abs(dy) > 1) window.scrollBy({top: dy, left: 0, behavior: "auto"});
+    try { now.focus({preventScroll: true}); } catch(err) {}
+  };
+  try { redraw(); settle(); }
+  // started rows left open re-open in a microtask (pinnedRow): settle after them too
+  finally { queueMicrotask(() => { settle(); body.style.minHeight = ""; }); }
+}
+/* 22 Dec 2026 (Douglas: "When I click the table row, I don't want to move
+   anywhere on the page. I just want it to expand beneath me ... And same when
+   I close it"): a tapped row opens or closes in place. Nothing is redrawn and
+   no other row is touched. Until now a tap redrew the whole board and closed
+   the row opened before it, and a tall one closing above moved the page by its
+   height. Rows stay open until tapped again; `open` (a Set) keeps them open
+   through a later redraw. */
+function toggleRow(btn, open, id, html){
+  const line = btn.closest(".row-line"), nx = line.nextElementSibling;
+  const shut = !!(nx && nx.classList.contains("detail"));
+  if(shut){ nx.remove(); open.delete(id); }
+  else { line.insertAdjacentHTML("afterend", html()); open.add(id); }
+  btn.setAttribute("aria-expanded", String(!shut));
 }
 /* 11 Nov 2026 (Douglas, after Casper Ruud lost at 1.22: "Tennis score must
    go lower"; then "Both"): a tennis pick under 80% says so. Graded tennis at
@@ -5999,13 +6017,19 @@ function teamRecBlock(sport, code, home, away){
     added up to, so a ${who} above it has been easier to call than the numbers said, and one below it harder. This is the record, not a forecast:
     the model never reads it, and under ${min} ${sport === "tennis" ? "matches" : "fixtures"} it says very little.</p></div>`;
 }
-/* team-record.js has landed: an open row is redrawn with its record, held in place */
+/* team-record.js has landed: each open row's detail is redrawn with its record,
+   in place; what the reader is looking at is held where it is on the screen */
 function teamRecLanded(){
-  const redraw = () => { render(); rerenderOpen(); };
-  if(state.open){
-    const b = [...document.querySelectorAll("[data-oid]")].find(x => x.dataset.oid === state.open && x.offsetParent !== null);
-    b ? holdPlace(b, state.open, redraw) : redraw();
-  } else if(STAR.open && !$("#starred").hidden) renderStarred();
+  const rows = [...document.querySelectorAll('.row[aria-expanded="true"]')].filter(b => b.rowDetail && b.offsetParent !== null);
+  if(!rows.length) return;
+  const at = [...document.querySelectorAll(".row-line")].find(x => x.offsetParent !== null && x.getBoundingClientRect().bottom > 0);
+  const top = at ? at.getBoundingClientRect().top : 0;
+  rows.forEach(b => {
+    const nx = b.closest(".row-line").nextElementSibling;
+    if(nx && nx.classList.contains("detail")) nx.outerHTML = b.rowDetail();
+  });
+  const dy = at ? at.getBoundingClientRect().top - top : 0;
+  if(Math.abs(dy) > 1) window.scrollBy({top: dy, left: 0, behavior: "auto"});
 }
 
 function formLines(f){
@@ -6339,7 +6363,7 @@ const PIN_OPEN = new Set();
 // 22 Nov 2026: Starred's "Full details" draws every row open (rowOpen); set
 // only while Starred draws its rows.
 let OPEN_ALL = false;
-function rowOpen(id){ return state.open === id || OPEN_ALL; }
+function rowOpen(id){ return state.open.has(id) || OPEN_ALL; }
 function pinnedDetail(g){
   const vs = g.home + " v " + g.away, r = g.result || {};
   const comp = g.comp || (g.sport === "football" ? (lname(g.league) || {}).name || "" : "");
@@ -6402,7 +6426,8 @@ function sportRow(g, i, showSport, host){
       <div class="stat">${g.statA || ratingStat(g.eloA, g.gamesA, "games")}</div></div>
     <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}${bookNote(g, g.sport)}`;
   btn.dataset.oid = id;
-  btn.addEventListener("click", () => holdPlace(btn, id, () => { state.open = state.open === id ? null : id; rerenderOpen(); }));
+  btn.rowDetail = () => sportDetail(g);
+  btn.addEventListener("click", () => toggleRow(btn, state.open, id, btn.rowDetail));
   line.appendChild(star); line.appendChild(btn);
   if(!g.timeTbc) boardResult(line, g.sport, g.home, g.away, g.when, "");
   const frag = document.createDocumentFragment();
@@ -8922,7 +8947,7 @@ function renderScale(){
    winners, running profit, by band, what the model is learning). The bar's
    three colours carry over: yellow the chance to win, grey to place without
    winning, red out of the places. Display only; racing.js is racing.py's. */
-let RC_BOARD = "tips", RC_DAY = null, RC_RACE = null, RC_OPEN = null, RC_PICKED = false;
+let RC_BOARD = "tips", RC_DAY = null, RC_RACE = null, RC_OPEN = new Set(), RC_PICKED = false;
 const rcE = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const rcPct = p => p == null ? "–" : Math.round(p * 100) + "%";
 const rcPrice = d => d == null ? "–" : Number(d).toFixed(2);
@@ -8940,7 +8965,7 @@ function rcWindow(off){ const h = parseInt(off, 10); return isNaN(h) ? 2 : h < 1
 const RC_WINDOWS = [["Midday to 3pm", "bet by 11:30"], ["3pm to 6pm", "bet at lunchtime"], ["Evening", "bet early evening"]];
 
 function rcTipRow(race, i){
-  const t = race.tip, top = race.runners[0] || {}, k = rcTier(t.p)[0], open = RC_OPEN === race.id;
+  const t = race.tip, top = race.runners[0] || {}, k = rcTier(t.p)[0], open = RC_OPEN.has(race.id);
   const dg = t.danger ? `<div class="club">${rcE(t.danger.horse)}</div><div class="stat">${t.danger.price ? "price " + rcPrice(t.danger.price) + " · " : ""}${rcPct(t.danger.p)}</div>` : "";
   return `<div class="row-line"><button type="button" class="row" data-rc-open="${rcE(race.id)}" aria-expanded="${open}">
     <span class="rank t${k}">${i + 1}</span>
@@ -9046,7 +9071,7 @@ function rcCard(races){
   const ruler = `<div class="ruler"><span>No.</span><span>Age · weight</span><span>Horse</span><span class="r-bar"><span>Win</span><span>Place</span><span>Out</span></span><span style="text-align:center">Price</span><span style="text-align:right">Form · rating</span><span style="text-align:right">Chance</span></div>`;
   const tipId = race.tip && race.tip.id;
   const rows = race.runners.map(r => {
-    const tk = r.id === tipId ? rcTier(r.p)[0] : 0, open = RC_OPEN === race.id + "|" + r.id;
+    const tk = r.id === tipId ? rcTier(r.p)[0] : 0, open = RC_OPEN.has(race.id + "|" + r.id);
     const st = Math.floor((r.lbs || 0) / 14), lb = Math.round((r.lbs || 0) - st * 14);
     return `<div class="row-line"><button type="button" class="row" data-rc-runner="${rcE(race.id + "|" + r.id)}" aria-expanded="${open}">
       <span class="rank${tk ? " t" + tk : ""}">${rcE(r.no || "")}</span>
@@ -9156,11 +9181,16 @@ function renderRacing(){
     if(!b) return;
     e.preventDefault();
     const d = b.dataset;
+    // 22 Dec 2026: a tip or a runner opens in place, with no redraw (toggleRow)
+    if(d.rcOpen || d.rcRunner){
+      const id = d.rcOpen || d.rcRunner, race = races.find(x => x.id === (d.rcOpen || RC_RACE));
+      const r = race && (d.rcOpen ? race.runners[0] : race.runners.find(x => race.id + "|" + x.id === id));
+      if(r) toggleRow(b, RC_OPEN, id, () => rcDetail(race, r));
+      return;
+    }
     if(d.rcBoard){ RC_BOARD = d.rcBoard; RC_PICKED = true; }
-    else if(d.rcOpen) RC_OPEN = RC_OPEN === d.rcOpen ? null : d.rcOpen;
     else if(d.rcCourse){ const r = races.find(x => x.course === d.rcCourse); RC_RACE = r && r.id; RC_BOARD = "card"; }
-    else if(d.rcRace){ RC_RACE = d.rcRace; RC_BOARD = "card"; RC_OPEN = null; }
-    else if(d.rcRunner) RC_OPEN = RC_OPEN === d.rcRunner ? null : d.rcRunner;
+    else if(d.rcRace){ RC_RACE = d.rcRace; RC_BOARD = "card"; RC_OPEN.clear(); }
     renderRacing();
   };
 }
