@@ -28,12 +28,18 @@ tier. `cup_replay` uses the same division (`CUP_REPLAY_VERSION` 6).
 Graded cup ties 2 Oct to 20 Dec 2026, each repriced as of its own morning, old
 code against new: 518 priced, 48 changed. On those 48 log loss 1.0817 to
 1.0539, p(worse) 0.18; right picks 21 of 48 both ways. The other 470 are
-identical. Under the 250-fixture gate, so this ships as a bug fix (the data
-was missing), not as a tuned model change. Offline build: no football-data
+identical. Shipped on that as a bug fix (the data was missing), under the
+250-fixture gate. Offline build: no football-data
 prior fill, no API-Football leagues, cup calibration not refitted.
 
-Barnet v Leicester, same build: 45 / 26 / 29 to 43 / 27 / 30, Leicester 1.53
-points a game over 19 with its last five shown. The bookmakers make Leicester
+Read again after the deploy on the live build's own cup replay, before and after (`current/af-cup-replay.json`, versions 5 and 6): 2,995 ties, 576 changed,
+log loss 1.0419 to 1.0200, p(worse) 0.04, right picks 281 to 293. That clears
+the gates (250 fixtures, p(worse) 0.30, gain 0.0005).
+
+Barnet v Leicester, live: 45 / 26 / 29 to 47 / 26 / 27 (offline, on one set of
+data, 42 / 27 / 31 to 43 / 27 / 30). Leicester now read 1.53 points a game over
+19 with the last five shown. (This note first set the live number before
+against the offline one after and called it a fall; it rose.) The bookmakers make Leicester
 about 56%; that gap is the model's, not this fault.
 
 ## Seen and left
