@@ -1,0 +1,32 @@
+{
+ "Sporting Clube de Portugal v GD Estoril Praia|Sporting Clube de Portugal": {
+  "at": "2026-12-22T01:46:32Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Sporting are without injured winger Nuno Santos and suspended full-back Maxi Ara\u00fajo, with Vagiannidis expected to cover, while Estoril are missing Fabr\u00edcio Garcia and Israel Salazar. The Benfica derby is a week away on 29 December.",
+  "numbers": "Sporting are 3rd with 30 points from 14 games (31 for, 15 against); last six in all competitions: D, L, W, D, W, W (7-1 Ta\u00e7a win most recent). Estoril are 18th with 6 points from 13 games (8 for, 23 against), 0 points from 6 away games, last six league: L, L, L, L, D, W.",
+  "reads": 1,
+  "reason": "Third-placed Sporting host bottom side Estoril, who have lost all six away league games. Only Nuno Santos and suspended Maxi Ara\u00fajo are out, and Luis Suarez leads the line.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sporting prepara rece\u00e7\u00e3o ao Estoril com duas aus\u00eancias - Maisfutebol",
+    "url": "https://maisfutebol.iol.pt/liga/sporting/sporting-prepara-rececao-ao-estoril-com-duas-ausencias"
+   },
+   {
+    "title": "Sporting recebe Estoril sem Maxi e Nuno Santos - Di\u00e1rio de Jogo",
+    "url": "https://diadejogo.pt/noticias/sporting-recebe-estoril-sem-maxi-e-nuno-santos-2026-12-19"
+   },
+   {
+    "title": "Sporting CP vs Estoril prediction and betting tips 22 December 2026 - Daily Sports",
+    "url": "https://dailysports.net/predictions/sporting-hit-a-scoring-streak-as-estoril-end-their-winless-run-sporting-vs-estoril-prediction/"
+   },
+   {
+    "title": "Sporting CP-Estoril - Liga Portugal 2026/2027 Statistical Preview - WhoScored",
+    "url": "https://creativezone.whoscored.com/matches/1997740/preview/portugal-liga-portugal-2026-2027-sporting-cp-estoril"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
