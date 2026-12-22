@@ -1,0 +1,322 @@
+{
+ "day": "2026-12-22",
+ "sentAt": "2026-12-22T07:11:59Z",
+ "subject": "The Daily List, Tue 22 Dec: 10 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "George Mason Patriots",
+   "away": "Bryant Bulldogs",
+   "pick": "George Mason Patriots",
+   "comp": "NCAA",
+   "start": "2026-12-23T00:00:00Z",
+   "timed": true,
+   "conf": 0.9285,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Charlotte 49ers",
+   "away": "North Carolina A&T Aggies",
+   "pick": "Charlotte 49ers",
+   "comp": "NCAA",
+   "start": "2026-12-22T23:00:00Z",
+   "timed": true,
+   "conf": 0.9204,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "California Golden Bears",
+   "away": "Northeastern Huskies",
+   "pick": "California Golden Bears",
+   "comp": "NCAA",
+   "start": "2026-12-22T23:00:00Z",
+   "timed": true,
+   "conf": 0.9149,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.06,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Utah Utes",
+   "away": "Southern Utah Thunderbirds",
+   "pick": "Utah Utes",
+   "comp": "NCAA",
+   "start": "2026-12-23T02:00:00Z",
+   "timed": true,
+   "conf": 0.9149,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.06,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Seattle U Redhawks",
+   "away": "UC Davis Aggies",
+   "pick": "Seattle U Redhawks",
+   "comp": "NCAA",
+   "start": "2026-12-23T03:00:00Z",
+   "timed": true,
+   "conf": 0.9059,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Rice Owls",
+   "away": "Texas Southern Tigers",
+   "pick": "Rice Owls",
+   "comp": "NCAA",
+   "start": "2026-12-22T19:00:00Z",
+   "timed": true,
+   "conf": 0.898,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Louisiana Tech Bulldogs",
+   "away": "Jackson State Tigers",
+   "pick": "Louisiana Tech Bulldogs",
+   "comp": "NCAA",
+   "start": "2026-12-22T20:00:00Z",
+   "timed": true,
+   "conf": 0.8821,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.08
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Tennessee Tech Golden Eagles",
+   "away": "Mercer Bears",
+   "pick": "Tennessee Tech Golden Eagles",
+   "comp": "NCAA",
+   "start": "2026-12-23T00:30:00Z",
+   "timed": true,
+   "conf": 0.8693,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "football",
+   "home": "Sporting Clube de Portugal",
+   "away": "GD Estoril Praia",
+   "pick": "Sporting Clube de Portugal",
+   "comp": "Portugal Primeira Liga",
+   "start": "2026-12-22T20:45:00Z",
+   "timed": true,
+   "conf": 0.8352,
+   "tested": 0.8397,
+   "px": {
+    "label": "Hill",
+    "price": 1.18
+   },
+   "star": true,
+   "A": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Clemson Tigers",
+   "away": "Colgate Raiders",
+   "pick": "Clemson Tigers",
+   "comp": "NCAA",
+   "start": "2026-12-22T19:00:00Z",
+   "timed": true,
+   "conf": 0.8745,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.07
+   },
+   "star": false,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 1.17,
+  "hill": 1.18,
+  "stake": 1,
+  "p": 0.8352,
+  "short": true,
+  "legs": [
+   {
+    "pick": "Sporting Clube de Portugal",
+    "event": "Sporting Clube de Portugal v GD Estoril Praia",
+    "sport": "football",
+    "comp": "Primeira Liga",
+    "when": "2026-12-22T20:45:00Z",
+    "p": 0.8352,
+    "odds": 1.17,
+    "hill": 1.18,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: one pick clears the rule so far, and a group needs 3. A blank day is the rule working.",
+ "edge": [
+  {
+   "pick": "Sporting Clube de Braga",
+   "opp": "Académico de Viseu",
+   "oppOdds": 7.5,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-22T18:45:00Z",
+   "odds": 1.4,
+   "best": 1.42
+  },
+  {
+   "pick": "Sporting Clube de Portugal",
+   "opp": "GD Estoril Praia",
+   "oppOdds": 13.13,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-22T20:45:00Z",
+   "odds": 1.17,
+   "best": 1.18
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "f|pt.1|2026-12-22|Sporting Clube de Portugal|GD Estoril Praia",
+    "sport": "football",
+    "pick": "Sporting Clube de Portugal",
+    "home": "Sporting Clube de Portugal",
+    "away": "GD Estoril Praia",
+    "start": "2026-12-22T20:45:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.8352,
+    "chance": 0.6502,
+    "price": null,
+    "est": 1.34
+   },
+   {
+    "key": "s|401910161|Orlando Magic|Sacramento Kings",
+    "sport": "nba",
+    "pick": "Orlando Magic",
+    "home": "Orlando Magic",
+    "away": "Sacramento Kings",
+    "start": "2026-12-22T00:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.816,
+    "chance": 0.4894,
+    "price": null,
+    "est": 1.89
+   },
+   {
+    "key": "s|401910166|San Antonio Spurs|Milwaukee Bucks",
+    "sport": "nba",
+    "pick": "San Antonio Spurs",
+    "home": "San Antonio Spurs",
+    "away": "Milwaukee Bucks",
+    "start": "2026-12-22T01:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.904,
+    "chance": 0.4894,
+    "price": null,
+    "est": 1.89
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|pt.1|2026-12-22|Sporting Clube de Portugal|GD Estoril Praia",
+     "f|en.7ss|2026-12-22|Taunton Town|Frome Town"
+    ],
+    "chance": 0.3239,
+    "price": null,
+    "est": 2.35
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|pt.1|2026-12-22|Sporting Clube de Portugal|GD Estoril Praia",
+     "f|en.7ss|2026-12-22|Taunton Town|Frome Town",
+     "f|afc.206|2026-12-22|Fenerbahçe|24 Erzincanspor"
+    ],
+    "chance": 0.1603,
+    "price": null,
+    "est": 4.13
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|pt.1|2026-12-22|Sporting Clube de Portugal|GD Estoril Praia",
+     "f|en.7ss|2026-12-22|Taunton Town|Frome Town",
+     "f|afc.206|2026-12-22|Fenerbahçe|24 Erzincanspor",
+     "f|af.308|2026-12-22|Al Zulfi|Al Okhdood"
+    ],
+    "chance": 0.0715,
+    "price": null,
+    "est": 9.08
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|pt.1|2026-12-22|Sporting Clube de Portugal|GD Estoril Praia",
+     "f|en.7ss|2026-12-22|Taunton Town|Frome Town",
+     "f|afc.206|2026-12-22|Fenerbahçe|24 Erzincanspor",
+     "f|af.308|2026-12-22|Al Zulfi|Al Okhdood",
+     "f|af.308|2026-12-22|Al-Raed|Al Jandal"
+    ],
+    "chance": 0.0271,
+    "price": null,
+    "est": 27.24
+   }
+  ]
+ }
+}
