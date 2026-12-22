@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-nba-legs-third-read: Card NBA legs third read, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note records that the NBA Card shortfall is inside noise.
+**Evidence:** `cardLegsBySport.nba` 49 of 71 v 52.25, z -0.88; ledger 65%+ home 97 of 141 v 106.3 (z -1.84), away 58 of 79 v 57.7; 70%+ home z -0.74. Below the two-standard-error tripwire.
+**Files:** `claude/card-nba-legs-third-read-2026-12-22.md`, `RELEASES.md`.
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_RULE`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-price-band-reread-4: Card 1.30-1.60 legs, fourth read, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note records that the 1.30-1.60 band lands on the model.
