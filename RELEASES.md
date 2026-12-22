@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-rows-in-place: a tapped row opens and closes without moving the page (tag pending)
+
+**What changed:** tapping a fixture row opens its detail beneath it, and tapping again closes it, with the page staying where it is. Two causes removed: a tap closed the row opened before it (a tall one above moved the page by its height), and a tap redrew the whole board and scrolled back to the row, missing on the Football tab. A row now stays open until it is tapped again. Every fixture row on every tab, and Horse racing's tips and runners. Starring a row, which does redraw, keeps the page's height while it does.
+
+**Evidence:** Chrome at 390 and 1280 wide, scroll anchoring off, 24 taps a tab. Before: the page scrolled by up to 884px on the Daily List, and the tapped row moved up to 814px on Football and 136px on college basketball. After: 0 on both counts on the Daily List, a past day, Football, college basketball, Starred, How it went and racing. Not run on an iPhone; Bets had no group to open in the test build (it draws the same rows).
+
+**Files:** `index.html` (`toggleRow`, `holdPlace`, `teamRecLanded`), `tests/test_row_in_place.py`, `RELEASES.md`.
+
+**Not changed:** the model, any rule, what a row or its detail shows.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-21-list-bar: Daily List bar replay rerun (tag pending)
 
 **What changed:** nothing for a reader. A dated write-up in `claude/daily-list.md`.
