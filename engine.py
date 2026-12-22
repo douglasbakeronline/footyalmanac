@@ -1259,6 +1259,35 @@ def tie_strength(league, cup_code):
     return LEAGUES[league]["strength"]
 
 
+# Domestic cup ties between divisions: the hand-set strengths have the gaps
+# between a country's divisions too small. Priced as of their own morning, the
+# higher division's side won 60% of 973 FA Cup, League Cup, DFB-Pokal, Copa del
+# Rey and Coppa Italia ties to 2023-24 and was quoted 48%; one stretch of every
+# gap, fitted there, holds on the seasons after
+# (tools/domestic_strengths.py, claude/domestic-strengths-2026-12-22.md, 22 Dec
+# 2026). Read by cup ties alone: league fixtures and a promoted or relegated
+# side's carried rating keep the hand-set values, which the league replay was
+# tuned on. A structural constant: refit by hand. 1.0 switches it off.
+DOMESTIC_STRETCH = 1.7
+# Only the divisions the fit had ties for: Dutch and French cups, never in it,
+# were worse for the stretch this season (14 ties).
+DOMESTIC_FITTED = frozenset(("en.1", "en.2", "en.3", "en.4", "en.5", "de.1", "de.2", "de.3",
+                             "es.1", "es.2", "it.1", "it.2"))
+
+
+def tie_strengths(h_league, a_league, cup_code):
+    """Both sides' strengths for one cup tie. A tie between two fitted
+    divisions of one country has its gap stretched (DOMESTIC_STRETCH); every
+    other tie, continental ones included, is as tie_strength has it."""
+    s_h, s_a = tie_strength(h_league, cup_code), tie_strength(a_league, cup_code)
+    if (h_league == a_league or continental(cup_code)
+            or h_league not in DOMESTIC_FITTED or a_league not in DOMESTIC_FITTED
+            or LEAGUES[h_league]["country"] != LEAGUES[a_league]["country"]):
+        return s_h, s_a
+    top = max(s_h, s_a)
+    return top * (s_h / top) ** DOMESTIC_STRETCH, top * (s_a / top) ** DOMESTIC_STRETCH
+
+
 def cup_frame(s_home, s_away):
     """The shared yardstick for a tie between two competitions."""
     return (s_home + s_away) / 2.0

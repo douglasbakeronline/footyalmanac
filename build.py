@@ -900,7 +900,7 @@ def team_leagues(history):
 # fitted on record.json; nothing is fitted at all, the model is unchanged.
 # ---------------------------------------------------------------------------
 CUP_REPLAY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "current", "af-cup-replay.json")
-CUP_REPLAY_VERSION = 6        # 6: sides that moved rated in this season's division; 4: every priced tie kept ("rows"); 5: gate on cup-calibrated prices
+CUP_REPLAY_VERSION = 7        # 7: the gap between divisions stretched (engine.DOMESTIC_STRETCH); 6: sides that moved rated in this season's division; 4: every priced tie kept ("rows"); 5: gate on cup-calibrated prices
 CUP_REPLAY_DAYS = 330          # how far back the day files are read
 CUP_BARS = (0.75, 0.80)        # the AF-extra and league bars; never lower
 CUP_MIN_N, CUP_MIN_HIT = 30, 0.80
@@ -2512,7 +2512,8 @@ def main():
                     continue
                 meta = E.LEAGUES[code]
                 cup_mu = (league_mu.get(h_src, 1.35) + league_mu.get(a_src, 1.35)) / 2
-                p = E.cup_match(hr, E.tie_strength(h_src, code), ar, E.tie_strength(a_src, code), cup_mu,
+                s_h, s_a = E.tie_strengths(h_src, a_src, code)
+                p = E.cup_match(hr, s_h, ar, s_a, cup_mu,
                                 tier=meta["tier"], form_h=E.form_factor(hb["form"]),
                                 form_a=E.form_factor(ab["form"]))
                 flags = []
@@ -2707,8 +2708,7 @@ def main():
                             p["xg_home"], p["xg_away"] = g["xg_home"], g["xg_away"]
                             p["likely_score"] = g["likely_score"]
             elif meta.get("cup"):
-                s_h = E.tie_strength(h_league, code)
-                s_a = E.tie_strength(a_league, code)
+                s_h, s_a = E.tie_strengths(h_league, a_league, code)
                 cup_mu = (league_mu.get(h_league, 1.35) + league_mu.get(a_league, 1.35)) / 2
                 p = E.cup_match(rh, s_h, ra, s_a, cup_mu,
                                 tier=meta["tier"], form_h=fh, form_a=fa,
