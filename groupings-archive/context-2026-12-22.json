@@ -84,6 +84,36 @@
   ],
   "verdict": "clear"
  },
+ "San Diego Toreros v Cal State Bakersfield Roadrunners|San Diego Toreros": {
+  "at": "2026-12-22T07:08:46Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No current injury, suspension or line-up news was published for either side; player statuses were not returned in the latest check.",
+  "numbers": "San Diego are 9-4 overall and average 74.5 points scored against 68.8 allowed. Bakersfield are 7-4, averaging 80.7 scored and 72.1 conceded; I could not verify either side's last six results or current league table.",
+  "reads": 1,
+  "reason": "No flag found: San Diego (9-4, 7-1 at home) has no reported injuries, and Bakersfield's known injury news is from an earlier season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "San Diego vs. CSU Bakersfield: Free Live Stream, TV Channel, How to Watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/21/san-diego-vs-csu-bakersfield-free-live-stream-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "San Diego vs. CSU Bakersfield Prediction: Expert Picks, Odds, Stats and Best Bets",
+    "url": "https://www.bleachernation.com/picks/2026/12/21/san-diego-vs-csu-bakersfield-prediction-expert-picks-odds-stats-and-best-bets-tuesday-december-22-2026/"
+   },
+   {
+    "title": "Cal State Bakersfield vs San Diego Basketball Prediction",
+    "url": "https://bangthebook.com/cal-state-bakersfield-roadrunners-vs-san-diego-toreros-prediction-2026-12-22/"
+   },
+   {
+    "title": "San Diego vs Cal State Bakersfield Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-22-12-2026-san-diego-toreros-cal-state-bakersfield-prediction"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Sporting Clube de Portugal v GD Estoril Praia|Sporting Clube de Portugal": {
   "at": "2026-12-22T01:46:32Z",
   "call": "banker",
