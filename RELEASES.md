@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-cup-division: cup sides that moved division are rated on this season (tag pending)
+
+**What changed:** a club promoted or relegated in the summer was priced and shown in every cup tie on last season alone, under last season's division (Barnet v Leicester City: Leicester as a Championship side, no form, no games). It is now rated in the division it plays in, with this season's games, form and points, and its chip names that division.
+
+**Evidence:** 518 graded cup ties since 2 Oct repriced as of their own morning: 48 changed, log loss 1.0817 to 1.0539, p(worse) 0.18, the rest identical. Under the 250-fixture gate: shipped as a bug fix, league fixtures already worked this way. `claude/cup-current-division-2026-12-22.md`.
+
+**Files:** `build.py`, `tests/test_cup_division.py`, `claude/cup-current-division-2026-12-22.md`, `CLAUDE.md`, `RELEASES.md`.
+
+**Not changed:** league fixtures, any model constant, the cup calibration, the record of past ties.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-antigua-note: Antigua and Barbuda Premier Division test not possible (tag pending)
 
 **What changed:** nothing a reader sees. A dated note records why af.1048's 30% over 30 games cannot be tested or fixed yet.

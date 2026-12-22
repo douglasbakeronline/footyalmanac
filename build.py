@@ -835,6 +835,37 @@ def current_club_of(team, tables, ok):
     return max(where[alt], key=lambda c: (E.LEAGUES[c]["strength"], c)), alt
 
 
+def cup_division(team, prior_name, src, tables, ok):
+    """The division a cup side plays in this season (22 Dec 2026, Douglas on
+    Barnet v Leicester City). `src` is the division its prior season names.
+    A club promoted or relegated in the summer is not in that division's
+    table any more, so it was priced and shown on last season alone:
+    Leicester, 1.13 points a game in the Championship, with its League One
+    season unseen. Returns `src` unless this season's table for `src` has
+    started without the club and exactly one other division of the same
+    country, in this season's tables, holds it: by exact name, else by the
+    matcher's conservative match (current_club_of). Anything unclear stays
+    on `src` (rule 6: a wrong match is worse than a missed one)."""
+    home = tables.get(src) or {}
+    names = [n for n in (team, prior_name) if n]
+    if not any((row or {}).get("P") for row in home.values()):
+        return src                                 # the new season has not started there
+    if any(n in home or S.match_team(n, set(home)) for n in names):
+        return src
+    land = E.canon_country(E.LEAGUES[src]["country"])
+    near = lambda c: (c != src and ok(c) and not E.LEAGUES[c].get("u21")
+                      and E.canon_country(E.LEAGUES[c]["country"]) == land)
+    exact = {c for c, tbl in tables.items() if c in E.LEAGUES and not E.LEAGUES[c].get("cup") and near(c)
+             and any((tbl.get(n) or {}).get("P") for n in names)}
+    if exact:
+        return exact.pop() if len(exact) == 1 else src
+    for n in names:
+        cur, _ = current_club_of(n, tables, near)
+        if cur:
+            return cur
+    return src
+
+
 def cur_matched_line(found, keep=UNRATED_WHY_KEEP):
     """14 Dec 2026: the cup sides current_club_of found under another
     spelling in their division's table, so each join can be checked by eye
@@ -869,7 +900,7 @@ def team_leagues(history):
 # fitted on record.json; nothing is fitted at all, the model is unchanged.
 # ---------------------------------------------------------------------------
 CUP_REPLAY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "current", "af-cup-replay.json")
-CUP_REPLAY_VERSION = 5        # 4: every priced tie kept ("rows"); 5: gate on cup-calibrated prices
+CUP_REPLAY_VERSION = 6        # 6: sides that moved rated in this season's division; 4: every priced tie kept ("rows"); 5: gate on cup-calibrated prices
 CUP_REPLAY_DAYS = 330          # how far back the day files are read
 CUP_BARS = (0.75, 0.80)        # the AF-extra and league bars; never lower
 CUP_MIN_N, CUP_MIN_HIT = 30, 0.80
@@ -2220,6 +2251,8 @@ def main():
     rated_pool = {t for t, c in last_league.items() if c not in S.AF_EXTRA}
     leagues_of = team_leagues(history)
     _dom_cache = {}
+    _cup_div = {}           # 22 Dec 2026: (fixture name, cup) -> its division this season (cup_side)
+    cup_tables = dict(cur_tables)      # the whole season's tables: cup_replay swaps cur_tables day by day
     _unrated_why = {}       # 13 Dec 2026: (fixture name, code) -> why it is unrated
     _cur_matched = {}       # 14 Dec 2026: (fixture name, table name, league) -> cup, current_club_of's fuzzy finds
 
@@ -2269,6 +2302,27 @@ def main():
                 src = None                         # unpriced against seniors until fitted
             _dom_cache[key] = (src, name)
         return _dom_cache[key]
+
+    def cup_side(team, comp):
+        """(the division a cup side is rated in, the one its prior season names).
+        The two differ for a club that moved in the summer: it is rated in its
+        new division exactly as in a league fixture, the prior carried across
+        (transfer_rating) and this season's games blended in (cup_division)."""
+        src, name = domestic_of(team, comp)
+        if not src:
+            return None, None
+        if (team, comp) not in _cup_div:
+            now = cup_division(team, name, src, cup_tables, lambda c: E.eligible_league(c, comp))
+            # the league route must find the same club in the same country, never
+            # a namesake (its prior may be an older season in the new division:
+            # Cambridge United, League One in 2024-25 and again now)
+            if now != src:
+                p_src, p_name = domestic_of(team, now)
+                if (p_name != name or not p_src or not u21_cup_ok(now, comp)
+                        or E.canon_country(E.LEAGUES[p_src]["country"]) != E.canon_country(E.LEAGUES[src]["country"])):
+                    now = src
+            _cup_div[(team, comp)] = now
+        return _cup_div[(team, comp)], src
 
     def rating_for(team, code):
         """Prior (carried across divisions if needed) blended with this season.
@@ -2342,7 +2396,10 @@ def main():
             # own domestic league (there's no table for the cup itself), so
             # this is the one place a reader can see which league a club's
             # stats below actually belong to without already knowing it.
-            "league": E.LEAGUES[src]["name"] if src in E.LEAGUES else None,
+            # Since 22 Dec 2026 a cup side that moved in the summer reads its
+            # division this season (code), not last season's (cup_side).
+            "league": (E.LEAGUES[code]["name"] if carried and code in E.LEAGUES and not E.LEAGUES[code].get("cup")
+                       else E.LEAGUES[src]["name"] if src in E.LEAGUES else None),
             "form": fp,
             "adj": {"att": adj.get("att", 1.0), "def": adj.get("def", 1.0),
                     "why": adj.get("why")} if adj else None,
@@ -2432,11 +2489,11 @@ def main():
                 if cup_other(code, home, away):
                     skip["womenYouth"] += 1
                     continue
-                h_src, a_src = domestic_of(home, code)[0], domestic_of(away, code)[0]
+                (h_src, h_was), (a_src, a_was) = cup_side(home, code), cup_side(away, code)
                 if not h_src or not a_src:
                     skip["unrated"] += 1
                     continue
-                if any(prior_end.get(x, "") >= d for x in (h_src, a_src)):
+                if any(prior_end.get(x, "") >= d for x in (h_src, a_src, h_was, a_was)):
                     skip["priorAfter"] += 1      # the prior season had not finished
                     continue
                 if d != day:
@@ -2486,6 +2543,7 @@ def main():
             cur_tables.clear(); cur_tables.update(saved_t)
             cur_ratings.clear(); cur_ratings.update(saved_r)
             _dom_cache.clear()
+            _cup_div.clear()
         if not rows:
             # No day files (a local build, a lost cache): keep what is on file.
             if old:
@@ -2562,8 +2620,8 @@ def main():
             is_intl = meta.get("international")
             is_youth = meta.get("ageProxy")
             is_women = meta.get("women")
-            h_src = domestic_of(r["home"], code)[0] if meta.get("cup") else None
-            a_src = domestic_of(r["away"], code)[0] if meta.get("cup") else None
+            h_src = cup_side(r["home"], code)[0] if meta.get("cup") else None
+            a_src = cup_side(r["away"], code)[0] if meta.get("cup") else None
             h_league = h_src or code
             a_league = a_src or code
             if is_youth:
@@ -2726,10 +2784,13 @@ def main():
                         # Same tier is a sideways move (English step 3 clubs are
                         # moved between its four leagues each summer for
                         # geography), not a promotion or relegation.
-                        if moved["tier"] == meta["tier"]:
+                        # In a cup the move is judged against the side's own
+                        # division, not the cup's tier (22 Dec 2026).
+                        into = E.LEAGUES[(h_src if side == "home" else a_src) or code]["tier"]
+                        if moved["tier"] == into:
                             reasons.append(f"{t['name']} moved across from the {moved['name']}")
                         else:
-                            updown = "up from" if moved["tier"] > meta["tier"] else "down from"
+                            updown = "up from" if moved["tier"] > into else "down from"
                             reasons.append(f"{t['name']} came {updown} the {moved['name']}")
                     src_code = t["carriedFrom"] or (h_src if side == "home" else a_src) or code
                     if src_code in partial_prior and not t["unrated"]:
