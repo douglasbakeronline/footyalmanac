@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-calibration-65-70-note: football 65-70% band third read, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note records that the 65-70% surplus (z +2.8) is the same one-season effect as 13 and 21 Dec.
+**Evidence:** check 2026-27 65-70% +7.1 [+0.5,+13.6] (n 121); fit 2025-26 span 60-70% +0.1; 60-65% on quote. Fails Rule 3's two-season agreement; under-confident side. `claude/calibration-65-70-band-2026-12-22.md`.
+**Files:** `claude/calibration-65-70-band-2026-12-22.md`, `RELEASES.md`.
+**Not changed:** `calibration.json`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-division-gap: cup ties give the higher division its due (tag pending)
 
 **What changed:** in a cup tie between two divisions the model had the gap too small, so the higher side was underrated (Barnet, League Two, favourite over Leicester City, League One). The gap is now fitted on past cup results instead of set by hand, for the English, German, Spanish and Italian divisions on file.
