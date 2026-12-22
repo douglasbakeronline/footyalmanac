@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-card-seasons-already-read: Card three-season replay already done, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note points to the two existing five-season reads and summarises them.
+**Evidence:** `claude/card-seasons-2026-11-09.md`, `claude/card-five-seasons-variants-2026-12-17.md`: live rule 215 groups, 91 won v 90.27 expected over five seasons; no gap band positive every season; opposition 9+ positive four of five.
+**Files:** `claude/card-seasons-already-read-2026-12-22.md`, `RELEASES.md`.
+**Not changed:** any code, `CARD_RULE`, any constant.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-nba-legs-third-read: Card NBA legs third read, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note records that the NBA Card shortfall is inside noise.
