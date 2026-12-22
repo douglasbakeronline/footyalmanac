@@ -33,31 +33,61 @@
   "verdict": "against"
  },
  "Davidson Wildcats v UT Martin Skyhawks|Davidson Wildcats": {
-  "at": "2026-12-22T06:38:18Z",
+  "at": "2026-12-22T11:09:11Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "Nothing significant: Davidson's injury report lists no players, and UT Martin's coach Jeremy Shulman is in his second season.",
-  "numbers": "Davidson: 11-2, first in the Atlantic 10, 73.7 points scored and 61.6 allowed per game. UT Martin: 9-6, second in the OVC, 85.8 scored and 68.5 allowed per game. Last-six results could not be confirmed for either side, but Davidson's 11-2 record means it has lost no more than two games all season.",
-  "reads": 1,
+  "numbers": "Davidson are 11-2 overall, averaging 73.7 points and allowing 61.6, and have won their last five games. UT Martin are 9-6, averaging 85.8 points and allowing 68.5, and are scoring 81.9 over their last 10.",
+  "reads": 2,
   "reason": "Davidson are 11-2 and first in the A-10, with no reported injuries, at home against 9-6 UT Martin.",
   "rule": 2,
   "sources": [
    {
-    "title": "Davidson Wildcats Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2166/davidson-wildcats"
+    "title": "Davidson vs. UT Martin: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/21/davidson-vs-ut-martin-start-time-streaming-live-tv-channel-how-to-watch/"
    },
    {
-    "title": "UT Martin Skyhawks Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2630/ut-martin-skyhawks"
+    "title": "Davidson Wildcats Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/davidson-wildcats/injuries"
    },
    {
-    "title": "College Basketball Injuries 2026-2027 - Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+    "title": "Davidson Wildcats News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/DAVID/davidson-wildcats/"
    },
    {
-    "title": "UT Martin Skyhawks men's basketball - Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/UT_Martin_Skyhawks_men%27s_basketball"
+    "title": "Davidson men's basketball 2026-27: predictions, rating, schedule",
+    "url": "https://probablestats.com/ncaam/teams/davidson"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Drexel Dragons v Norfolk State Spartans|Drexel Dragons": {
+  "at": "2026-12-22T11:09:11Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Martin de LaPorterie is listed out indefinitely with a lower-body injury, but he averaged only 3.0 points, and Yahoo Sports lists no Drexel injuries.",
+  "numbers": "Drexel are 6-6 overall, scoring 67.3 and conceding about 71.4 per game, with roughly three wins from their last six. Norfolk State are 5-11, scoring 71.6 and conceding 76.6 per game, and have lost their last road games, including 72-84 at Campbell.",
+  "reads": 1,
+  "reason": "Drexel are 6-6 at home against a 5-11 Norfolk State side that has been winless on the road, and no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Norfolk State vs Drexel Basketball Prediction",
+    "url": "https://bangthebook.com/norfolk-state-spartans-vs-drexel-dragons-prediction-2026-12-22/"
+   },
+   {
+    "title": "Betting Drexel - Norfolk State",
+    "url": "https://gainblers.com/ca/bets/basketball/usa/ncaa-basket/drexel-norfolkstate/"
+   },
+   {
+    "title": "Norfolk State vs. Drexel: Time and Preview (Dec. 22)",
+    "url": "https://ballexclusives.com/drexel-hosts-norfolk-state-on-tuesday/"
+   },
+   {
+    "title": "Drexel Hosts Norfolk State after Walker's 30-point performance",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/drexel-hosts-norfolk-state-walkers-092609606.html"
    }
   ],
   "verdict": "clear"
@@ -140,6 +170,36 @@
    {
     "title": "Sporting CP-Estoril - Liga Portugal 2026/2027 Statistical Preview - WhoScored",
     "url": "https://creativezone.whoscored.com/matches/1997740/preview/portugal-liga-portugal-2026-2027-sporting-cp-estoril"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Tennessee Tech Golden Eagles v Mercer Bears|Tennessee Tech Golden Eagles": {
+  "at": "2026-12-22T11:09:11Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Tennessee Tech's injury report showed no player statuses in the latest check, and no absences or lineup changes were reported.",
+  "numbers": "Tennessee Tech is 11-3 (2-0 SoCon), scoring 100.1 and outscoring opponents by 19.9 a game, with 4-1 in its last five. Mercer is 7-7 (2-0 SoCon), averaging 78.8 points and allowing 79.6, with its last six results not found.",
+  "reads": 1,
+  "reason": "Tennessee Tech is 11-3 and unbeaten at home, with no reported absences, rest problems or motivation gap found against Mercer.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Golden Eagles Return Home to Host Mercer - Tennessee Tech University",
+    "url": "https://ttusports.com/news/2026/12/21/mens-basketball-golden-eagles-return-home-to-host-mercer"
+   },
+   {
+    "title": "Mercer vs Tennessee Tech Odds, Picks & Predictions - December 22, 2026",
+    "url": "https://www.actionnetwork.com/ncaab-game/mercer-bears-tennessee-tech-golden-eagles/298518"
+   },
+   {
+    "title": "Mercer vs Tennessee Tech Basketball Prediction",
+    "url": "https://bangthebook.com/mercer-bears-vs-tennessee-tech-golden-eagles-prediction-2026-12-22/"
+   },
+   {
+    "title": "Mercer Bears vs Tennessee Tech Golden Eagles Prediction, 12/22/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/mercer-bears-vs-tennessee-tech-golden-eagles-prediction-12-22-2026-college-basketball-picks-best-bets-odds.html"
    }
   ],
   "verdict": "clear"

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-22T07:09:05Z",
+ "graded": "2026-12-22T11:10:03Z",
  "overall": {
   "groups": 165,
   "settled": 165,
@@ -807,10 +807,10 @@
    "ncaab|kentucky wildcats|sacred heart pioneers|2026-12-22": 1.0,
    "ncaab|nc state wolfpack|alabama a&m bulldogs|2026-12-22": 1.0,
    "ncaab|davidson wildcats|ut martin skyhawks|2026-12-22": 0,
-   "ncaab|rice owls|texas southern tigers|2026-12-22": 1.07,
+   "ncaab|rice owls|texas southern tigers|2026-12-22": 1.06,
    "ncaab|eastern illinois panthers|east west phantoms|2026-12-22": -1,
-   "ncaab|james madison dukes|coppin state eagles|2026-12-22": 1.03,
-   "ncaab|louisiana tech bulldogs|jackson state tigers|2026-12-22": 1.08,
+   "ncaab|james madison dukes|coppin state eagles|2026-12-22": 1.02,
+   "ncaab|louisiana tech bulldogs|jackson state tigers|2026-12-22": 1.07,
    "ncaab|ucla bruins|uc riverside highlanders|2026-12-22": 0,
    "ncaab|ole miss rebels|southern miss golden eagles|2026-12-22": 0,
    "ncaab|liberty flames|maryland eastern shore hawks|2026-12-22": 1.0,
@@ -850,7 +850,7 @@
    "ncaab|usc trojans|western michigan broncos|2026-12-23": 0,
    "ncaab|cal state northridge matadors|north dakota state bison|2026-12-23": 0,
    "ncaab|seattle u redhawks|uc davis aggies|2026-12-23": 0,
-   "ncaab|hawai'i rainbow warriors|alabama state hornets|2026-12-23": -1,
+   "ncaab|hawai'i rainbow warriors|alabama state hornets|2026-12-23": 0,
    "ncaab|uconn huskies|georgetown hoyas|2026-12-23": -1,
    "ncaab|arizona state sun devils|idaho vandals|2026-12-24": -1
   }
