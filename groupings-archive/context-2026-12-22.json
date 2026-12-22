@@ -28,5 +28,65 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Tulane Green Wave v Western Kentucky Hilltoppers|Western Kentucky Hilltoppers": {
+  "at": "2026-12-22T03:22:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: a bookmaker preview reported no Western Kentucky player statuses in its latest check, and the only injury reports found were from earlier seasons.",
+  "numbers": "Western Kentucky is 8-4 with 80.8 points scored and 72.8 allowed per game, and has won six of its last ten tracked games. Tulane is 7-6 with 75.6 scored and 71.9 allowed per game, and has won five of its last ten tracked games. League standings for 2026-27 were not found.",
+  "reads": 1,
+  "reason": "Western Kentucky, 8-4 and on a two-game streak, faces 7-6 Tulane on a neutral court with no current absences reported. Price is short, so treat with care.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Green Wave Squares Off with Western Kentucky on Neutral Floor Tuesday - Tulane University Athletics",
+    "url": "https://tulanegreenwave.com/news/2026/12/21/mens-basketball-green-wave-squares-off-with-western-kentucky-on-neutral-floor-tuesday"
+   },
+   {
+    "title": "Western Kentucky vs Tulane Basketball Prediction",
+    "url": "https://bangthebook.com/western-kentucky-hilltoppers-vs-tulane-green-wave-prediction-2026-12-22/"
+   },
+   {
+    "title": "Betting Tulane - Western Kentucky",
+    "url": "https://gainblers.com/ca/bets/basketball/usa/ncaa-basket/tulane-westernkentucky/"
+   },
+   {
+    "title": "College Basketball Predictions Dec. 22",
+    "url": "https://blog.youwager.lv/2026/12/21/college-basketball-predictions-december-22-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "William & Mary Tribe v Coastal Carolina Chanticleers|William & Mary Tribe": {
+  "at": "2026-12-22T03:22:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injury, suspension or illness report was found for either side.",
+  "numbers": "William & Mary is 8-5, first in the CAA, 5-0 at home, averaging 82.9 points and allowing 79.2. Coastal Carolina is 8-6, 2-0 in the Sun Belt, 3-4 on the road, and has won its last five, averaging 82.8 points in that run.",
+  "reads": 1,
+  "reason": "William & Mary is unbeaten at home and first in the CAA, while Coastal arrives on a five-game win streak. No flag applies, so it is a banker.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "William & Mary Tribe Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2729/william-mary-tribe"
+   },
+   {
+    "title": "Coastal Takes Five-Game Win Streak To William & Mary - Coastal Carolina University Athletics",
+    "url": "https://goccusports.com/news/2026/12/21/mens-basketball-coastal-take-five-game-win-streak-to-william-mary"
+   },
+   {
+    "title": "Cross leads Coastal Carolina against William & Mary after 31-point game - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/cross-leads-coastal-carolina-against-092611677.html"
+   },
+   {
+    "title": "Preview: Spider Brews, Red Panda Halftime Show Featured as Part of Friday Night's Men's Basketball Game - University of ",
+    "url": "https://richmondspiders.com/news/2026/12/17/mens-basketball-preview-spider-brews-red-panda-halftime-show-add-to-friday-nights-mbb-game"
+   }
+  ],
+  "verdict": "clear"
  }
 }

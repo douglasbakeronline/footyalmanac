@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-22T02:42:19Z",
+ "graded": "2026-12-22T03:22:49Z",
  "overall": {
   "groups": 165,
   "settled": 163,
@@ -7,8 +7,8 @@
   "z": -1.68,
   "lost": 111,
   "pending": 2,
-  "legs": 549,
-  "legsWon": 401,
+  "legs": 552,
+  "legsWon": 404,
   "returned": 129.39,
   "staked": 163,
   "returnedBest": 133.21,
@@ -36,12 +36,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 69,
-   "landed": 47,
-   "expected": 50.84,
-   "rate": 0.6812,
-   "quoted": 0.7368,
-   "z": -1.06,
+   "legs": 70,
+   "landed": 48,
+   "expected": 51.56,
+   "rate": 0.6857,
+   "quoted": 0.7366,
+   "z": -0.98,
    "tripwire": false
   },
   "tennis": {
@@ -81,8 +81,8 @@
   "z": -2.77,
   "lost": 22,
   "pending": 1,
-  "legs": 79,
-  "legsWon": 50,
+  "legs": 80,
+  "legsWon": 51,
   "returned": 10.25,
   "staked": 26,
   "returnedBest": 10.56,
@@ -111,12 +111,12 @@
    "tripwire": false
   },
   "nba": {
-   "legs": 23,
-   "landed": 13,
-   "expected": 17.83,
-   "rate": 0.5652,
-   "quoted": 0.7752,
-   "z": -2.43,
+   "legs": 24,
+   "landed": 14,
+   "expected": 18.55,
+   "rate": 0.5833,
+   "quoted": 0.7729,
+   "z": -2.24,
    "tripwire": false
   },
   "rugby": {
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 268,
-   "won": 233,
-   "rate": 0.8694,
-   "quoted": 0.8831,
-   "returned": 256.15,
-   "ret": -0.0442
+   "n": 269,
+   "won": 234,
+   "rate": 0.8699,
+   "quoted": 0.8832,
+   "returned": 257.25,
+   "ret": -0.0437
   },
   "notAtBook": {
-   "n": 512,
-   "won": 476,
-   "rate": 0.9297,
-   "quoted": 0.9208
+   "n": 515,
+   "won": 479,
+   "rate": 0.9301,
+   "quoted": 0.921
   },
   "unchecked": {
    "n": 61,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 40,
-     "won": 30,
-     "rate": 0.75,
-     "quoted": 0.8413,
-     "returned": 35.16,
-     "ret": -0.121
+     "n": 41,
+     "won": 31,
+     "rate": 0.7561,
+     "quoted": 0.8428,
+     "returned": 36.26,
+     "ret": -0.1156
     },
     "notAtBook": {
      "n": 1,
@@ -293,10 +293,10 @@
      "ret": -0.0548
     },
     "notAtBook": {
-     "n": 482,
-     "won": 449,
-     "rate": 0.9315,
-     "quoted": 0.9237
+     "n": 485,
+     "won": 452,
+     "rate": 0.932,
+     "quoted": 0.924
     },
     "unchecked": {
      "n": 13,
@@ -857,12 +857,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 216,
-   "landed": 184,
-   "rate": 0.8519,
-   "model": 0.8351,
-   "fair": 0.8024,
-   "zModel": 0.69
+   "legs": 217,
+   "landed": 185,
+   "rate": 0.8525,
+   "model": 0.8346,
+   "fair": 0.802,
+   "zModel": 0.74
   },
   "caution": {
    "legs": 137,
@@ -873,21 +873,21 @@
    "zModel": -1.39
   },
   "against": {
-   "legs": 26,
-   "landed": 21,
-   "rate": 0.8077,
-   "model": 0.7245,
-   "fair": 0.6932,
-   "zModel": 0.97
+   "legs": 27,
+   "landed": 22,
+   "rate": 0.8148,
+   "model": 0.7311,
+   "fair": 0.6992,
+   "zModel": 1.0
   },
   "rule2": {
    "clear": {
-    "legs": 202,
-    "landed": 175,
-    "rate": 0.8663,
-    "model": 0.8428,
-    "fair": 0.8108,
-    "zModel": 0.96
+    "legs": 203,
+    "landed": 176,
+    "rate": 0.867,
+    "model": 0.8422,
+    "fair": 0.8104,
+    "zModel": 1.01
    },
    "caution": {
     "legs": 96,
@@ -898,12 +898,12 @@
     "zModel": -0.27
    },
    "against": {
-    "legs": 26,
-    "landed": 21,
-    "rate": 0.8077,
-    "model": 0.7245,
-    "fair": 0.6932,
-    "zModel": 0.97
+    "legs": 27,
+    "landed": 22,
+    "rate": 0.8148,
+    "model": 0.7311,
+    "fair": 0.6992,
+    "zModel": 1.0
    }
   }
  },
@@ -915,8 +915,8 @@
    "z": -2.4,
    "lost": 48,
    "pending": 1,
-   "legs": 192,
-   "legsWon": 129,
+   "legs": 193,
+   "legsWon": 130,
    "returned": 38.0,
    "staked": 64,
    "returnedBest": 38.7,
@@ -1232,8 +1232,8 @@
   "z": -1.99,
   "lost": 52,
   "pending": 1,
-  "legs": 211,
-  "legsWon": 138,
+  "legs": 212,
+  "legsWon": 139,
   "returned": 48.86,
   "staked": 70,
   "returnedBest": 49.71,
@@ -1418,8 +1418,8 @@
   "z": -1.4,
   "lost": 24,
   "pending": 1,
-  "legs": 126,
-  "legsWon": 96,
+  "legs": 128,
+  "legsWon": 98,
   "returned": 23.4,
   "staked": 34,
   "returnedBest": 24.11,
@@ -1619,8 +1619,8 @@
    "z": -2.77,
    "lost": 22,
    "pending": 1,
-   "legs": 79,
-   "legsWon": 50,
+   "legs": 80,
+   "legsWon": 51,
    "returned": 10.25,
    "staked": 26,
    "returnedBest": 10.56,
@@ -1646,8 +1646,8 @@
    "z": -1.96,
    "lost": 40,
    "pending": 1,
-   "legs": 162,
-   "legsWon": 109,
+   "legs": 163,
+   "legsWon": 110,
    "returned": 36.64,
    "staked": 54,
    "returnedBest": 37.27,
@@ -1790,9 +1790,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Univ. Craiova",
@@ -1828,8 +1828,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7211,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "128-122",
        "opp": 3.28,
        "rule12Fault": null,
        "r12": false
@@ -1876,9 +1876,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 4,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Univ. Craiova",
@@ -1934,8 +1934,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7211,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "128-122",
        "opp": 3.46,
        "rule12Fault": null,
        "r12": false
@@ -1954,8 +1954,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.904,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "118-103",
        "opp": 6.66,
        "rule12Fault": null,
        "r12": false
