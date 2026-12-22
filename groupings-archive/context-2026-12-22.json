@@ -1,4 +1,89 @@
 {
+ "Clemson Tigers v Colgate Raiders|Clemson Tigers": {
+  "at": "2026-12-22T06:38:18Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Zac Foster has a torn ACL and is out for the season, Carter Welling is out with a torn ACL, and Dillon Hunter has not gained eligibility.",
+  "numbers": "Clemson is 6-7 overall, 5-2 at home, and 18th in the ACC table with 908 points scored and 886 allowed in 13 games. Colgate is 7-6, averaging 73.2 points per game, and I could not find its last six results.",
+  "reads": 1,
+  "reason": "Clemson's 6-7 record, 18th-place league standing, and missing Zac Foster, Carter Welling and ineligible Dillon Hunter make the 1.11 price a clear avoid.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Important Takeaways From Clemson Basketball's Loss to Cincinnati - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/important-takeaways-clemson-basketballs-loss-044302343.html"
+   },
+   {
+    "title": "Top Clemson MBB guard suffers major knee injury - Yahoo Sports",
+    "url": "https://sports.yahoo.com/articles/top-clemson-mbb-guard-suffers-150344494.html"
+   },
+   {
+    "title": "Clemson Tigers Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/clemson-tigers/injuries"
+   },
+   {
+    "title": "Clemson Basketball's Glaring Issue May Be Here to Stay - SI",
+    "url": "https://www.si.com/college/clemson/basketball/clemson-basketball-s-glaring-issue-may-be-here-to-stay"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Davidson Wildcats v UT Martin Skyhawks|Davidson Wildcats": {
+  "at": "2026-12-22T06:38:18Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: Davidson's injury report lists no players, and UT Martin's coach Jeremy Shulman is in his second season.",
+  "numbers": "Davidson: 11-2, first in the Atlantic 10, 73.7 points scored and 61.6 allowed per game. UT Martin: 9-6, second in the OVC, 85.8 scored and 68.5 allowed per game. Last-six results could not be confirmed for either side, but Davidson's 11-2 record means it has lost no more than two games all season.",
+  "reads": 1,
+  "reason": "Davidson are 11-2 and first in the A-10, with no reported injuries, at home against 9-6 UT Martin.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Davidson Wildcats Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2166/davidson-wildcats"
+   },
+   {
+    "title": "UT Martin Skyhawks Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2630/ut-martin-skyhawks"
+   },
+   {
+    "title": "College Basketball Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
+   },
+   {
+    "title": "UT Martin Skyhawks men's basketball - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/UT_Martin_Skyhawks_men%27s_basketball"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Louisiana Tech Bulldogs v Jackson State Tigers|Louisiana Tech Bulldogs": {
+  "at": "2026-12-22T06:38:18Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Covers lists no injuries for Louisiana Tech, and I found no reported Jackson State team news.",
+  "numbers": "Louisiana Tech are 9-5 (1-1 Sun Belt) and average 69.1 points, outscoring opponents by 6.0 per game, with a 7-2 home record. Jackson State are 2-10 on a seven-game slide; I found no current table position, goals-against or last-six sequence for either side.",
+  "reads": 1,
+  "reason": "Louisiana Tech, 9-5 and 7-2 at home, hosts a 2-10 Jackson State side on a seven-game losing streak, with no reported Bulldogs injuries.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Jackson State takes on Louisiana Tech, looks to stop 7-game skid - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/jackson-state-takes-louisiana-tech-092440158.html"
+   },
+   {
+    "title": "Louisiana Tech Bulldogs Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/louisiana-tech-bulldogs/injuries"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Sporting Clube de Portugal v GD Estoril Praia|Sporting Clube de Portugal": {
   "at": "2026-12-22T01:46:32Z",
   "call": "banker",
@@ -58,6 +143,38 @@
    }
   ],
   "verdict": "clear"
+ },
+ "UCF Knights v Towson Tigers|UCF Knights": {
+  "at": "2026-12-22T06:38:18Z",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Isaiah Malone (UCF forward) is out for the season with a knee injury, and UCF have still won several games since, so this is not a flag; nothing else significant was reported.",
+  "numbers": "UCF are 7-6, scoring 82.2 and conceding 76.5 per game, with a 6-2 home record. Towson are 7-5, scoring 70.8 and conceding 64.2, and have won 4 of their last 5. I could not confirm either side's full last-six results or league table positions.",
+  "reads": 1,
+  "reason": "UCF arrive on a reported three-game losing streak, while Dior Johnson leads the Knights in scoring; the 1.19 price is a heavy favourite.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UCF vs. Towson: Start Time, Streaming Live, TV Channel, How to Watch - Bleacher Nation",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/21/ucf-vs-towson-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Towson vs. UCF Time, TV & Stream - iHeart",
+    "url": "https://969thegame.iheart.com/content/2026-12-22-towson-vs-ucf-time-tv-stream-dec-22/"
+   },
+   {
+    "title": "UCF Knights vs Indiana Hoosiers Game Overview - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/390787"
+   },
+   {
+    "title": "UCF Men's Basketball Lose Isaiah Malone To Season-Ending Injury - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ucf-men-basketball-lose-isaiah-162420590.html"
+   }
+  ],
+  "verdict": "caution"
  },
  "William & Mary Tribe v Coastal Carolina Chanticleers|William & Mary Tribe": {
   "at": "2026-12-22T03:22:03Z",
