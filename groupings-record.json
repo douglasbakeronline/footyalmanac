@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-22T21:27:40Z",
+ "graded": "2026-12-22T21:53:50Z",
  "overall": {
   "groups": 160,
   "settled": 159,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 271,
-   "won": 236,
-   "rate": 0.8708,
-   "quoted": 0.8836,
-   "returned": 259.25,
-   "ret": -0.0434
+   "n": 273,
+   "won": 237,
+   "rate": 0.8681,
+   "quoted": 0.8842,
+   "returned": 260.27,
+   "ret": -0.0466
   },
   "notAtBook": {
-   "n": 517,
-   "won": 481,
-   "rate": 0.9304,
-   "quoted": 0.9211
+   "n": 518,
+   "won": 482,
+   "rate": 0.9305,
+   "quoted": 0.921
   },
   "unchecked": {
    "n": 61,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 147,
-     "won": 133,
-     "rate": 0.9048,
-     "quoted": 0.924,
-     "returned": 139.05,
-     "ret": -0.0541
+     "n": 149,
+     "won": 134,
+     "rate": 0.8993,
+     "quoted": 0.9245,
+     "returned": 140.07,
+     "ret": -0.0599
     },
     "notAtBook": {
-     "n": 487,
-     "won": 454,
-     "rate": 0.9322,
-     "quoted": 0.924
+     "n": 488,
+     "won": 455,
+     "rate": 0.9324,
+     "quoted": 0.9239
     },
     "unchecked": {
      "n": 13,
