@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-22",
+ "published": "2026-12-22T21:08:48Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 1.17,
+   "p": 0.835,
+   "pFair": 0.8069,
+   "implied": 0.8547,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Sporting Clube de Portugal v GD Estoril Praia",
+     "home": "Sporting Clube de Portugal",
+     "away": "GD Estoril Praia",
+     "side": "h",
+     "pick": "Sporting Clube de Portugal",
+     "code": "pt.1",
+     "comp": "Primeira Liga",
+     "country": "Portugal",
+     "when": "2026-12-22T20:45:00Z",
+     "date": "2026-12-22",
+     "pModel": 0.835,
+     "p": 0.835,
+     "fx": {
+      "u21Side": false,
+      "league": "pt.1",
+      "leagueName": "Primeira Liga",
+      "short": "PRI",
+      "country": "Portugal",
+      "iso": "prt",
+      "tier": 1,
+      "order": 15,
+      "round": "Matchday 15",
+      "cup": false,
+      "date": "2026-12-22",
+      "time": "20:45",
+      "kickoff": "2026-12-22T20:45:00Z",
+      "home": {
+       "name": "Sporting Clube de Portugal",
+       "att": 1.58,
+       "def": 0.749,
+       "played": 14,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "WWLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 25,
+        "D": 7,
+        "L": 2,
+        "GF": 89,
+        "GA": 24,
+        "GD": 65,
+        "Pts": 82,
+        "PPG": 2.412
+       },
+       "now": {
+        "P": 14,
+        "W": 9,
+        "D": 3,
+        "L": 2,
+        "GF": 31,
+        "GA": 15,
+        "GD": 16,
+        "Pts": 30,
+        "PPG": 2.143
+       }
+      },
+      "away": {
+       "name": "GD Estoril Praia",
+       "att": 0.761,
+       "def": 1.215,
+       "played": 13,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Primeira Liga",
+       "form": {
+        "pts": 4,
+        "max": 15,
+        "seq": "LLLDW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 34,
+        "W": 10,
+        "D": 9,
+        "L": 15,
+        "GF": 54,
+        "GA": 57,
+        "GD": -3,
+        "Pts": 39,
+        "PPG": 1.147
+       },
+       "now": {
+        "P": 13,
+        "W": 1,
+        "D": 3,
+        "L": 9,
+        "GF": 8,
+        "GA": 23,
+        "GD": -15,
+        "Pts": 6,
+        "PPG": 0.462
+       }
+      },
+      "p": {
+       "h": 0.835,
+       "d": 0.1144,
+       "a": 0.0505
+      },
+      "xg": [
+       3.02,
+       0.66
+      ],
+      "btts": 0.5094,
+      "over25": 0.597,
+      "score": [
+       3,
+       0
+      ],
+      "confidence": 0.835,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7965,
+        0.1284,
+        0.0751
+       ],
+       "best": [
+        1.2,
+        8.5,
+        12.41
+       ],
+       "avg": [
+        1.17,
+        7.26,
+        12.41
+       ],
+       "ev": [
+        0.002,
+        -0.0276,
+        -0.3733
+       ]
+      },
+      "rank": 1,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8397,
+       "n": 131,
+       "cumHit": 0.8397,
+       "cumN": 131,
+       "season": "2025-26"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.17,
+       "best": 1.2,
+       "opp": 12.41,
+       "fair": 0.7965,
+       "model": 0.835,
+       "rule": 2
+      }
+     },
+     "hit": 0.8397,
+     "n": 131,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1144,
+     "multOnly": false,
+     "odds": 1.17,
+     "best": 1.18,
+     "books": 6,
+     "opp": 13.13,
+     "draw": 7.7,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.18,
+      "Bet365": 1.18,
+      "BetVictor": 1.15
+     },
+     "margin": 1.0593,
+     "pricedAt": "2026-12-22T17:58:54Z",
+     "src": "API-Football, average of 6 bookmakers",
+     "implied": 0.8547,
+     "pTested": 0.835,
+     "fair": 0.8069,
+     "edge": -0.0559,
+     "context": {
+      "at": "2026-12-22T17:59:39Z",
+      "call": "doubt",
+      "flags": [
+       "manager"
+      ],
+      "model": "claude-sonnet-5-5",
+      "news": "Maxi Araújo is suspended and Nuno Santos has retired, while captain Suárez is due to start despite four yellow cards, and Estoril are without Fabrício Garcia and Israel Salazar.",
+      "numbers": "Sporting are 3rd with 30 points from 14 games and are chasing a third straight win, while Estoril are 18th and bottom with six points from 13 games (another source says eight). Estoril have lost all six away league games, conceding 2.5 a game, and I found no reliable last-six record for either side.",
+      "reads": 3,
+      "reason": "Sporting are strong favourites at home to bottom side Estoril, with Suárez starting. But Estoril's João Gião only took over about three weeks ago, which makes this too risky for an accumulator.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Sporting x Estoril Praia: antevisão, ausências e onzes prováveis",
+        "url": "https://www.zerozero.pt/noticias/sporting-x-estoril-praia-antevisao-ausencias-e-onzes-provaveis/1293206"
+       },
+       {
+        "title": "Sporting-Estoril: Suárez na frente, sem Maxi",
+        "url": "https://diadejogo.pt/noticias/sporting-estoril-suarez-na-frente-sem-maxi-2026-12-22"
+       },
+       {
+        "title": "Sporting host Estoril as Suárez faces suspension risk",
+        "url": "https://pollar.news/en/event/sporting-estoril-surez-card-risk"
+       },
+       {
+        "title": "Sporting CP vs Estoril - Prediction, where to watch, kick-off time and line-ups",
+        "url": "https://onefootball.com/en/betting/predictions/sporting-cp-vs-estoril-22-12-2026"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.17
+    }
+   ],
+   "tested": 0.8077,
+   "short": true,
+   "tiers": [
+    "list"
+   ],
+   "bestOdds": 1.18,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-22T18:26:15Z",
+   "checked": "2026-12-22T18:26:15Z",
+   "lockAt": "2026-12-22T20:45:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": 1.18,
+   "archivedAt": "2026-12-22T21:08:48Z"
+  }
+ ]
+}
