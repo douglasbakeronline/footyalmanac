@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-22-price-band-reread-4: Card 1.30-1.60 legs, fourth read, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note records that the 1.30-1.60 band lands on the model.
+**Evidence:** ledger 161 legs, 113 landed v 114.87 model, z -0.33, flat +1.0%; 1.60-1.90 z -2.62 (already `m7cap160`, rejected); `m7floor130` football-data p(worse) 0.258, 1 of 2 seasons ahead.
+**Files:** `claude/card-price-band-reread-2026-12-22.md`, `RELEASES.md`.
+**Not changed:** `CARD_ODDS`, `CARD_RULE`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-calibration-65-70-note: football 65-70% band third read, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note records that the 65-70% surplus (z +2.8) is the same one-season effect as 13 and 21 Dec.
