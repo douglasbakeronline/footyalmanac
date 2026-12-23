@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-23T17:57:20Z",
+ "graded": "2026-12-23T18:19:23Z",
  "overall": {
   "groups": 159,
   "settled": 158,
@@ -1762,7 +1762,7 @@
        "when": "2026-12-24T00:30Z",
        "odds": 1.33,
        "best": 1.33,
-       "lastOdds": 1.4,
+       "lastOdds": 1.41,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
