@@ -268,6 +268,39 @@
   ],
   "verdict": "caution"
  },
+ "Washington Wizards v Toronto Raptors|Toronto Raptors": {
+  "at": "2026-12-22T23:58:55Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Toronto are missing Barnes (knee, back around Dec 28), Leonard (knee surgery, back around the All-Star break) and Jackson-Davis (ankle), and Poeltl (oblique) is a game-time decision; Washington are missing Champagnie, Vukcevic and Watkins, and Tre Johnson is questionable.",
+  "numbers": "Toronto are 12-16 and eighth in the East (ninth by one count), scoring 111.9 and conceding 111.5 per game. Washington are 10-19 and 13th or 14th, scoring 108.8 and conceding 115.2. A full last six isn't published for either side: Toronto beat Houston 108-106 after losing to San Antonio 106-93, and Washington beat Indiana and New York in early December.",
+  "reads": 1,
+  "reason": "Toronto are without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis, with Jakob Poeltl doubtful, and as the eighth-placed East side they are only five places above Washington.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Raptors vs. Wizards Injury Report: 6 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/washington-wizards/toronto-raptors-vs-washington-wizards-injury-report-december-22-2026"
+   },
+   {
+    "title": "Raptors vs. Wizards (Dec 22, 2026) - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards"
+   },
+   {
+    "title": "Gameday: Raptors @ Wizards, December 22 - Raptors Republic",
+    "url": "https://raptorsrepublic.com/2026/12/22/gameday-raptors-wizards-december-22/"
+   },
+   {
+    "title": "Raptors vs Wizards Player Props & Best Bets",
+    "url": "https://predictem.com/nba/raptors-vs-wizards-player-props-best-bets-dec-22"
+   }
+  ],
+  "verdict": "against"
+ },
  "William & Mary Tribe v Coastal Carolina Chanticleers|William & Mary Tribe": {
   "at": "2026-12-22T03:22:03Z",
   "call": "banker",

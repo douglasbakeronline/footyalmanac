@@ -1,0 +1,62 @@
+{
+ "Los Angeles Lakers v Denver Nuggets|Los Angeles Lakers": {
+  "at": "2026-12-22T23:58:55Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Doncic is back from his calf problem (39 points in his last game) and only Thiero is out for the Lakers, while Denver's Brazile is out and its three new trade arrivals are in the squad.",
+  "numbers": "Lakers 23-6, second in West, W5, scoring 117.4 and allowing 111.7 a game; Nuggets 15-12, eighth, W1 after beating the Clippers by 38, scoring 115.5 and allowing 115.0. I found no full last-six list for either side.",
+  "reads": 1,
+  "reason": "Lakers are second in the West on a five-game win streak, at home, with Doncic back and only Adou Thiero out. Eighth-placed Denver has Brazile out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Denver Nuggets vs. Los Angeles Lakers: Player props, injury report and prediction",
+    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/denver-nuggets-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611630.html"
+   },
+   {
+    "title": "Nuggets at Lakers Wed, Dec 23: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-23-den-at-lal"
+   },
+   {
+    "title": "Lakers Get Encouraging Injury News After Latest Setback - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/lakers-encouraging-injury-news-latest-045615837.html"
+   },
+   {
+    "title": "2026-27 NBA Power Rankings Week 10 - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-135319421.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Orlando Magic v Charlotte Hornets|Orlando Magic": {
+  "at": "2026-12-22T23:58:55Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-sonnet-5-5",
+  "news": "Orlando are without Banchero, Wagner, Bitadze (out for the season), Isaac, Penda and Nelson, while Charlotte lack only Kon Knueppel.",
+  "numbers": "Orlando are 15-13 and sixth in the East, allowing 108.5 points a game, and went 4-2 in their last six. Charlotte are 10-18 and 13th, 2-9 away, but won five of their last six.",
+  "reads": 1,
+  "reason": "Orlando has won without Banchero and Wagner, including a 136-103 rout of Sacramento, and hosts a 13th-placed Charlotte side that is 2-9 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Magic Announce Franz Wagner Injury Update Before Hornets Game - Athlon",
+    "url": "https://athlonsports.com/nba/orlando-magic/franz-wagner-injury-status-magic-hornets-december-23-2026"
+   },
+   {
+    "title": "Hornets visit a short-handed Magic team in Orlando on Wednesday",
+    "url": "https://hoopsnightly.com/games/2026-12-23-cha-at-orl"
+   },
+   {
+    "title": "Desmond Bane's 30-Point Explosion Sets Up Magic vs Hornets Clash",
+    "url": "https://thedesignswork.com/article/desmond-bane-s-30-point-explosion-sets-up-magic-vs-hornets-clash"
+   },
+   {
+    "title": "Magic guard Jalen Suggs finds groove as Hornets come to town next - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/magic-guard-jalen-suggs-finds-201200871.html"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
