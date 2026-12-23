@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-southern-central: Southern League Premier Central v its quotes, still no test possible (tag pending)
+
+**What changed:** nothing in the model or the page. A dated note.
+
+**Evidence:** planner 94 of 156 (z -2.5) counts draw reads as landed. Strictly 71 of 156 won v 79.7 expected (about z -1.3). Home picks 56 of 126 v 65.9; away picks 15 v 13.8; away wins 35.3% v 28.0% quoted. Promoted sides and months do not explain it. No en.7sc history and no API-Football key in the sandbox, so no paired replay; fitting on the live rows would break Rule 1.
+
+**Files:** `claude/southern-central-gap-2026-12-23.md`.
+
+**Not changed:** model, home advantage, calibration, grading.
+
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-23-stake-line: Card stake line, still not built (tag pending)
 
 **What changed:** a note only. The Bets page line (unit size for a stated bankroll) is not built: the pool replay of the live rule holds 44 groups, the build condition is 100.
