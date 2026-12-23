@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-23T02:19:56Z",
+ "graded": "2026-12-23T05:57:27Z",
  "overall": {
   "groups": 160,
   "settled": 160,
@@ -227,10 +227,10 @@
    "ret": -0.0449
   },
   "notAtBook": {
-   "n": 538,
-   "won": 502,
-   "rate": 0.9331,
-   "quoted": 0.9217
+   "n": 553,
+   "won": 517,
+   "rate": 0.9349,
+   "quoted": 0.9218
   },
   "unchecked": {
    "n": 61,
@@ -293,9 +293,9 @@
      "ret": -0.0579
     },
     "notAtBook": {
-     "n": 508,
-     "won": 475,
-     "rate": 0.935,
+     "n": 523,
+     "won": 490,
+     "rate": 0.9369,
      "quoted": 0.9246
     },
     "unchecked": {
@@ -838,8 +838,8 @@
    "ncaab|cal state northridge matadors|north dakota state bison|2026-12-23": 0,
    "ncaab|seattle u redhawks|uc davis aggies|2026-12-23": 0,
    "ncaab|hawai'i rainbow warriors|alabama state hornets|2026-12-23": 0,
-   "ncaab|uconn huskies|georgetown hoyas|2026-12-23": 0,
-   "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 0,
+   "ncaab|uconn huskies|georgetown hoyas|2026-12-23": 1.05,
+   "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 1.01,
    "football|partick thistle|queen's park|2026-12-26": 1.22,
    "football|al faisaly|al buqa'a|2026-12-26": 0,
    "rugby|bristol rugby|newcastle falcons|2026-12-26": -1
@@ -847,12 +847,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 224,
-   "landed": 192,
-   "rate": 0.8571,
-   "model": 0.8342,
+   "legs": 225,
+   "landed": 193,
+   "rate": 0.8578,
+   "model": 0.8345,
    "fair": 0.8013,
-   "zModel": 0.96
+   "zModel": 0.98
   },
   "caution": {
    "legs": 140,
@@ -863,21 +863,21 @@
    "zModel": -1.22
   },
   "against": {
-   "legs": 28,
+   "legs": 29,
    "landed": 23,
-   "rate": 0.8214,
-   "model": 0.7335,
-   "fair": 0.7054,
-   "zModel": 1.08
+   "rate": 0.7931,
+   "model": 0.7284,
+   "fair": 0.6981,
+   "zModel": 0.8
   },
   "rule2": {
    "clear": {
-    "legs": 210,
-    "landed": 183,
-    "rate": 0.8714,
-    "model": 0.8415,
+    "legs": 211,
+    "landed": 184,
+    "rate": 0.872,
+    "model": 0.8418,
     "fair": 0.8093,
-    "zModel": 1.24
+    "zModel": 1.26
    },
    "caution": {
     "legs": 99,
@@ -888,12 +888,12 @@
     "zModel": -0.08
    },
    "against": {
-    "legs": 28,
+    "legs": 29,
     "landed": 23,
-    "rate": 0.8214,
-    "model": 0.7335,
-    "fair": 0.7054,
-    "zModel": 1.08
+    "rate": 0.7931,
+    "model": 0.7284,
+    "fair": 0.6981,
+    "zModel": 0.8
    }
   }
  },

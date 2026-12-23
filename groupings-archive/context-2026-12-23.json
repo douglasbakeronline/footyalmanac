@@ -29,6 +29,39 @@
   ],
   "verdict": "clear"
  },
+ "LA Clippers v Golden State Warriors|Golden State Warriors": {
+  "at": "2026-12-23T05:54:43Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "standing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Curry (elbow) sat out Tuesday and is not confirmed for tonight, Butler, Porzingis and Moody are out, and Clippers Beal and Miller are out.",
+  "numbers": "Warriors 15-13 before Tuesday's 122-110 home loss to Dallas, 10th in the West, 5-5 in their last 10, 113.2 points for and 113.2 against, 5-11 on the road. Clippers 5-23, 14th, lost eight straight and 1-9 in their last 10, 108.1 for and 116.1 against, 1-14 on the road.",
+  "reads": 1,
+  "reason": "Warriors play the second night of a back-to-back after losing to Dallas without Curry and Green, with Butler and Porzingis out, and sit only 10th in the West.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Warriors at Clippers Wed, Dec 23: TV, time, how to watch",
+    "url": "https://hoopsnightly.com/games/2026-12-23-gsw-at-lac"
+   },
+   {
+    "title": "Is Steph Curry playing tonight? Latest NBA injury report for Warriors vs. Mavs",
+    "url": "https://fansided.com/nba/is-steph-curry-playing-tonight-latest-nba-injury-report-for-warriors-vs-mavs-01mafad0ahpn"
+   },
+   {
+    "title": "Mavericks vs. Warriors Injury Report: 12 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/golden-state-warriors/dallas-mavericks-vs-golden-state-warriors-injury-report-december-22-2026"
+   },
+   {
+    "title": "Dallas Mavericks vs Golden State Warriors Live Score and Stats - CBS Sports",
+    "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261222_DAL@GS/"
+   }
+  ],
+  "verdict": "against"
+ },
  "Los Angeles Lakers v Denver Nuggets|Los Angeles Lakers": {
   "at": "2026-12-22T23:58:55Z",
   "call": "banker",
@@ -58,6 +91,39 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Milwaukee Bucks v Minnesota Timberwolves|Minnesota Timberwolves": {
+  "at": "2026-12-23T05:54:43Z",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Minnesota are without Anthony Edwards (knee surgery), Donte DiVincenzo (Achilles) and Joan Beringer (knee), with Bones Hyland doubtful; Milwaukee are without Myles Turner, Caris LeVert and Jaime Jaquez Jr., and Tyler Herro is questionable.",
+  "numbers": "Minnesota are 20-10 and sit fourth in the West, but have lost three in a row. Milwaukee are 5-26 and on an eight-game losing streak, and are 10.5-point underdogs at home. I couldn't confirm goals for and against or a full last six for either side.",
+  "reads": 1,
+  "reason": "Minnesota play Oklahoma City on Christmas Day, two days later, and are on one day's rest after losing three straight, with Edwards and DiVincenzo out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Timberwolves vs. Bucks Injury Report",
+    "url": "https://kfan.iheart.com/content/2026-12-23-timberwolves-vs-bucks-injury-report-dec-23/"
+   },
+   {
+    "title": "Timberwolves vs. Bucks Predictions, Odds & Stats",
+    "url": "https://kfan.iheart.com/content/2026-12-23-timberwolves-vs-bucks-predictions-odds-stats-dec-23/"
+   },
+   {
+    "title": "Timberwolves drop third straight in loss to Phoenix - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/timberwolves-drop-third-straight-loss-033400530.html"
+   },
+   {
+    "title": "Timberwolves Get More Bad Injury News Amid Anthony Edwards' Absence - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/timberwolves-more-bad-injury-news-214506838.html"
+   }
+  ],
+  "verdict": "against"
  },
  "New York Knicks v Utah Jazz|New York Knicks": {
   "at": "2026-12-23T01:20:01Z",
@@ -153,5 +219,67 @@
    }
   ],
   "verdict": "against"
+ },
+ "Sacramento Kings v Dallas Mavericks|Dallas Mavericks": {
+  "at": "2026-12-23T05:54:43Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Irving, Lively, Washington, Jett Howard, Sergio de Larrea and Tarik Biberovic are out and Naji Marshall is day-to-day, while Sacramento are without Keegan Murray and Ben Simmons, with Domantas Sabonis day-to-day.",
+  "numbers": "Dallas are 16-11 and sixth in the West, scoring 113.7 and allowing 111.7, 6-6 away, and 4-1 in their last five. Sacramento are 4-24 and 15th, scoring 106.6 and allowing 118.8, 2-13 at home, and 1-4 in their last five.",
+  "reads": 1,
+  "reason": "Dallas play the second night of a back-to-back after Tuesday at Golden State, without Kyrie Irving, Dereck Lively and P.J. Washington, so tired legs are likely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mavericks at Kings preview: Dallas shorthanded in Sacramento",
+    "url": "https://hoopsnightly.com/games/2026-12-23-dal-at-sac"
+   },
+   {
+    "title": "Mavericks vs Kings Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/dallas-mavericks-vs-sacramento-kings-prediction-2026-12-23/"
+   },
+   {
+    "title": "Mavericks at Kings Prediction and Odds: Dec. 23, 2026 - OG.com",
+    "url": "https://og.com/learn/mavericks-at-kings-prediction-dec-23-2026"
+   },
+   {
+    "title": "Warriors vs. Mavericks injury report: Steph Curry, Kyrie Irving out",
+    "url": "https://www.goldenstateofmind.com/warriors-injury-report/114255/warriors-mavericks-injury-report-steph-curry-draymond-green-kyrie-irving"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Stranraer v Annan Athletic|Stranraer": {
+  "at": "2026-12-23T05:54:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Lewis Dobbie is set to start for Stranraer and Aidan Smith for Annan, with no significant absences reported for either side.",
+  "numbers": "Stranraer were second with 39 points from 17 games (12W 3D 2L) per Sports Mole, while SPFL's 12 December table showed 36 points from 16 with a goal difference of +25. I could not find current goals for and against, last-six records or Annan's current table position and points.",
+  "reads": 1,
+  "reason": "Stranraer are second with a six-match winning run, Lewis Dobbie starts, and no absences or rotation issues were reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Stranraer vs Annan Athletic - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/stranraer/preview/stranraer-vs-annan-prediction-team-news-lineups_611617.html"
+   },
+   {
+    "title": "Stranraer Football Club - SPFL",
+    "url": "https://spfl.co.uk/clubs/stranraer"
+   },
+   {
+    "title": "Annan Athletic preview - Stranraer FC",
+    "url": "https://stranraerfc.org/annan-athletic-preview-16/"
+   },
+   {
+    "title": "Stranraer vs Annan Athletic prediction 23 December 2026 - Goal.mu",
+    "url": "https://goal.mu/predictions/22801/stranraer-vs-annan-athletic-prediction-23-december-2026.html"
+   }
+  ],
+  "verdict": "clear"
  }
 }
