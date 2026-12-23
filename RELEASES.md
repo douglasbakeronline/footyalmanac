@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-legs-16-22-gap: legs priced 1.6-2.2 v their chance (tag pending)
+
+**What changed:** nothing a reader sees. A dated note.
+
+**Evidence:** ledger, 609 settled 60%+ picks at 1.60-2.20: 308 won v 401.2 the model expects v 345.0 by raw price (margin still in). The model is the number too high, not the margin removal; college basketball is 95 v 138.8 (price 112.5), football 155 v 184.1 (price 164.8). The cap variants (`m7cap160`, `m7short`) already failed.
+
+**Files:** `claude/legs-1.6-2.2-gap-2026-12-23.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_ODDS`, leg chance, model.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-23-tennis-legs-gap: tennis group legs 49 of 76, ninth gap read (tag pending)
 
 **What changed:** nothing a reader sees. A dated note.
