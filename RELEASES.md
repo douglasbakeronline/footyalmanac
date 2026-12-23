@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-card-rugby-legs-read: Card rugby legs 12 of 18, no change (tag pending)
+
+**What changed for a reader:** nothing. A dated note locates the rugby Card shortfall and records why no rule ships.
+**Evidence:** `cardLegsBySport.rugby` 12 of 18 v 13.89 expected, z -1.08 (tripwire needs 50+ legs at z -2). Cuts: URC 7 of 9, Top 14 4 of 4, Premiership 1 of 5 (post-hoc, five legs); no price, opposition or venue cut separates the misses. No rugby history with real prices exists to run the Rule 3 gate on.
+**Files:** `claude/card-rugby-legs-2026-12-23.md`, `RELEASES.md`.
+**Not changed:** `CARD_SPORTS_OFF`, `CARD_RULE`, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-22-card-seasons-already-read: Card three-season replay already done, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note points to the two existing five-season reads and summarises them.
