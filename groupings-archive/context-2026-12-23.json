@@ -1,12 +1,12 @@
 {
  "Al Hussein v Shabab Al Ordon|Al Hussein": {
-  "at": "2026-12-23T02:19:30Z",
+  "at": "2026-12-23T11:08:52Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "Nothing significant confirmed: no line-ups are published yet, and the only goalkeeper injury report I found is undated.",
   "numbers": "Al Hussein are fourth, with overall form of WDWWD across their last five. Shabab Al-Ordon are 11th, with one win from 11 games and last-five form of WDDLL. Goals for and against were not found for either side.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Al Hussein sit fourth, unbeaten in their last five, against a struggling Shabab side with one win; no confirmed absences found.",
   "rule": 2,
   "sources": [
@@ -25,6 +25,98 @@
    {
     "title": "Al Hussein Irbid Results, Fixtures & Stats",
     "url": "https://www.football.com/ng/team/football/al%20hussein%20irbid"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Boston Celtics v Portland Trail Blazers|Boston Celtics": {
+  "at": "2026-12-23T11:08:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Queta is listed day-to-day with a knee issue, while Portland have Morant doubtful and Williams questionable, with Lillard and Sharpe out.",
+  "numbers": "Boston 21-8, first in the East, 113.8 points scored and 104.5 allowed per game, six straight wins. Portland 17-12, seventh in the West, 113.2 scored and 110.5 allowed per game; a recent 4-6 stretch is reported without a clear window.",
+  "reads": 1,
+  "reason": "Celtics are on a ten-game win streak, first in the East, with only Neemias Queta day-to-day; Portland are missing Lillard and Sharpe.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Trail Blazers vs. Celtics (Dec 23, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910175"
+   },
+   {
+    "title": "Celtics get injury updates ahead of game against Trail Blazers",
+    "url": "https://sportsnewsreport.com/stories/celtics-get-injury-updates-ahead-of-game-against-trail-blazers-mxzl46wm-t6kc"
+   },
+   {
+    "title": "Celtics Receive Significant Injury Updates Before Trail Blazers Game",
+    "url": "https://nesn.com/boston-celtics/news/celtics-receive-significant-injury-updates-trail-blazers-game/bd036e14485e0122140e5403"
+   },
+   {
+    "title": "Celtics play the Trail Blazers on 10-game win streak",
+    "url": "https://spectrumnewsnecn.com/necn/new-england/sports/2026/12/22/celtics-play-the-trail-blazers-on-10-game-win-streak"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Brooklyn Nets v San Antonio Spurs|San Antonio Spurs": {
+  "at": "2026-12-23T11:08:52Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Spurs without De'Aaron Fox and Keldon Johnson (hamstrings) and Jayden Quaintance (knee), with Victor Wembanyama back from rest. Nets without Nolan Traore (hamstring), with Day'Ron Sharpe questionable (hip); one report also lists Trey Murphy III and Mikel Brown Jr. out.",
+  "numbers": "Spurs are 25-6, first in the West, 13-2 on the road, averaging 111.4 points and conceding 103.2. Nets are 11-18, 12th in the East, 4-10 at home, allowing 114.9 points per game. Spurs have won four of their last five; Nets have won three of their last five.",
+  "reads": 1,
+  "reason": "Spurs play on one day's rest after a Monday win, and Fox and Johnson are out. Too risky for an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Spurs vs. Nets (Dec 23, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910176"
+   },
+   {
+    "title": "Preview: San Antonio Spurs vs. Brooklyn Nets: Player props, injury report and prediction - Sportsmole",
+    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-brooklyn-nets-player-props-injury-report-and-prediction--nba_611641.html"
+   },
+   {
+    "title": "Spurs vs Nets Game Preview (Dec 23, 2026) - Statchasers",
+    "url": "https://statchasers.com/nba/brooklyn-nets-vs-san-antonio-spurs/"
+   },
+   {
+    "title": "San Antonio takes on Brooklyn, aims for 4th straight road win - myMotherLode.com",
+    "url": "https://mymotherlode.com/sports/basketball-general-news/11409281/san-antonio-takes-on-brooklyn-aims-for-4th-straight-road-win.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Butler Bulldogs v Marquette Golden Eagles|Marquette Golden Eagles": {
+  "at": "2026-12-23T11:08:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Butler guard Jalen Jackson missed the last two games after an injury against Providence and his availability is unclear, while Marquette has no reported absences.",
+  "numbers": "Marquette 9-4 (1-0 Big East), ranked 23rd in KenPom, allowing 57.6 points per game, on a five-game winning streak. Butler 8-5 (0-1 Big East), ranked 89th in KenPom, allowing 72.4 points per game, and has won its last two games.",
+  "reads": 1,
+  "reason": "Marquette's five-game winning streak and elite defence outweigh Butler's uncertain star Jalen Jackson, who has missed recent games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Marquette vs Butler Prediction, Pick, College Basketball Odds for Wednesday, Dec. 23",
+    "url": "https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-butler-bulldogs-prediction-pick-odds-college-basketball-wednesday-december-23"
+   },
+   {
+    "title": "Marquette and Butler to Face Off in Big East Road Game on the 23rd",
+    "url": "https://news.jkn.co.kr/editions/english/post/1188189"
+   },
+   {
+    "title": "Marquette vs Butler Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/marquette-golden-eagles-vs-butler-bulldogs-prediction-2026-12-23/"
+   },
+   {
+    "title": "Marquette vs. Butler Predictions - Dec. 23",
+    "url": "https://foxsports1070.iheart.com/content/2026-12-23-marquette-vs-butler-predictions-dec-23/"
    }
   ],
   "verdict": "clear"
@@ -88,6 +180,36 @@
    {
     "title": "2026-27 NBA Power Rankings Week 10 - Yahoo Sports",
     "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-135319421.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Heat v Chicago Bulls|Miami Heat": {
+  "at": "2026-12-23T11:08:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Heat have no reported absences for this game, and Andrew Wiggins's earlier back-spasm questionable tag was for the December 21 meeting, which he played in.",
+  "numbers": "Heat are 20-9, third or second in the East depending on the source, scoring 118.9 and allowing about 116 per game, and have won 6 of their last 7. Bulls are 12-17, around ninth or tenth in the East, scoring 115.7 and allowing 119.2 per game, and have won 4 of their last 7.",
+  "reads": 1,
+  "reason": "Heat are 20-9 on a three-game win streak with no Heat absences reported; Bulls are 12-17 and missing Jalen Smith and Caleb Wilson.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bulls vs. Heat Injury Report: 2 Players Ruled Out - Athlon",
+    "url": "https://athlonsports.com/nba/miami-heat/chicago-bulls-vs-miami-heat-injury-report-december-21-2026"
+   },
+   {
+    "title": "Chicago Bulls vs Miami Heat Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/chicago-bulls-vs-miami-heat-prediction-2026-12-23/"
+   },
+   {
+    "title": "Miami Heat vs Chicago Bulls prediction and betting tips 23 December 2026",
+    "url": "https://dailysports.net/predictions/can-chicago-bulls-stop-miamis-winning-run-in-their-third-season-meeting-prediction-24122026/"
+   },
+   {
+    "title": "Bulls vs. Heat Predictions, Odds & Stats",
+    "url": "https://foxsports940.iheart.com/content/2026-12-23-bulls-vs-heat-predictions-odds-stats-dec-23/"
    }
   ],
   "verdict": "clear"
@@ -251,6 +373,36 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Seton Hall Pirates v St. John's Red Storm|St. John's Red Storm": {
+  "at": "2026-12-23T11:08:52Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Seton Hall's injury report shows no injuries, and reports cite no confirmed St. John's absences for this game; St. John's Zsombor Maronka injury setback was reported earlier in the season.",
+  "numbers": "St. John's is 11-2 (1-0 Big East) and Seton Hall is 12-1 (1-0 Big East), with Seton Hall allowing 61.0 points per game and scoring 73.6 per one preview. I could not find a reliable last-six sequence for either side.",
+  "reads": 1,
+  "reason": "St. John's has 11-2 form and no reported absences, while Seton Hall has no injuries; the 1.29 price is short, but no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "St. John's vs Seton Hall Basketball Prediction",
+    "url": "https://bangthebook.com/st-john-s-red-storm-vs-seton-hall-pirates-prediction-2026-12-23/"
+   },
+   {
+    "title": "St. John's-Seton Hall Picks, Predictions & Odds: College Basketball",
+    "url": "https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/"
+   },
+   {
+    "title": "Seton Hall Pirates Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/seton-hall-pirates/injuries"
+   },
+   {
+    "title": "St. John's basketball preparing for 'fight' in road challenge against Seton Hall",
+    "url": "https://stormthepaint.com/st-johns-basketball-preparing-for-fight-in-road-challenge-against-seton-hall"
+   }
+  ],
+  "verdict": "clear"
  },
  "Stranraer v Annan Athletic|Stranraer": {
   "at": "2026-12-23T05:54:43Z",
