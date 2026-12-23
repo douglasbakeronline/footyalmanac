@@ -92,31 +92,31 @@
   "verdict": "caution"
  },
  "Butler Bulldogs v Marquette Golden Eagles|Marquette Golden Eagles": {
-  "at": "2026-12-23T11:08:52Z",
+  "at": "2026-12-23T15:12:53Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Butler guard Jalen Jackson missed the last two games after an injury against Providence and his availability is unclear, while Marquette has no reported absences.",
-  "numbers": "Marquette 9-4 (1-0 Big East), ranked 23rd in KenPom, allowing 57.6 points per game, on a five-game winning streak. Butler 8-5 (0-1 Big East), ranked 89th in KenPom, allowing 72.4 points per game, and has won its last two games.",
-  "reads": 1,
+  "news": "Butler guard Jalen Jackson has missed the last two games after a head injury, while Marquette has no reported absences.",
+  "numbers": "Marquette is 9-4 and ranked #23 on KenPom, scoring 78.6 and allowing 57.6 per game. Butler is 8-5 and ranked #89, scoring 81.8 and allowing 72.4 per game, and its two most recent wins came without Jackson.",
+  "reads": 2,
   "reason": "Marquette's five-game winning streak and elite defence outweigh Butler's uncertain star Jalen Jackson, who has missed recent games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Marquette vs Butler Prediction, Pick, College Basketball Odds for Wednesday, Dec. 23",
-    "url": "https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-butler-bulldogs-prediction-pick-odds-college-basketball-wednesday-december-23"
+    "title": "Marquette Men's Basketball Big East Game Preview: at Butler Bulldogs",
+    "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41742/golden-eagles-big-east-game-preview-butler-bulldogs-jackson-djulovic-jones"
    },
    {
-    "title": "Marquette and Butler to Face Off in Big East Road Game on the 23rd",
-    "url": "https://news.jkn.co.kr/editions/english/post/1188189"
+    "title": "College Basketball Injuries 2026-2027 - Full Report for Dec 21, 2026",
+    "url": "https://www.covers.com/sport/basketball/ncaab/injuries"
    },
    {
-    "title": "Marquette vs Butler Basketball Prediction & Pick",
+    "title": "Marquette Golden Eagles vs Butler Bulldogs Prediction & Odds - December 23, 2026",
     "url": "https://bangthebook.com/marquette-golden-eagles-vs-butler-bulldogs-prediction-2026-12-23/"
    },
    {
-    "title": "Marquette vs. Butler Predictions - Dec. 23",
-    "url": "https://foxsports1070.iheart.com/content/2026-12-23-marquette-vs-butler-predictions-dec-23/"
+    "title": "Marquette vs. Butler prediction favors Golden Eagles on Dec. 23, 2026",
+    "url": "https://www.dimers.com/cbb/news/marquette-vs-butler-prediction-12-23-2026-ac"
    }
   ],
   "verdict": "clear"
