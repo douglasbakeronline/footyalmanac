@@ -405,13 +405,13 @@
   "verdict": "clear"
  },
  "Stranraer v Annan Athletic|Stranraer": {
-  "at": "2026-12-23T05:54:43Z",
+  "at": "2026-12-23T12:20:11Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Lewis Dobbie is set to start for Stranraer and Aidan Smith for Annan, with no significant absences reported for either side.",
-  "numbers": "Stranraer were second with 39 points from 17 games (12W 3D 2L) per Sports Mole, while SPFL's 12 December table showed 36 points from 16 with a goal difference of +25. I could not find current goals for and against, last-six records or Annan's current table position and points.",
-  "reads": 1,
+  "news": "No significant absences reported; Tommy Muir and Aidan Smith are expected to start for Annan, and Dean Clelland for Stranraer.",
+  "numbers": "Stranraer are second in League Two with 39 points from 17 games (12 wins, 3 draws, 2 defeats) and are chasing a sixth straight league win. Annan's current table position, last six results and goal totals were not confirmed in the sources found.",
+  "reads": 2,
   "reason": "Stranraer are second with a six-match winning run, Lewis Dobbie starts, and no absences or rotation issues were reported.",
   "rule": 2,
   "sources": [
@@ -420,16 +420,16 @@
     "url": "https://www.sportsmole.co.uk/football/stranraer/preview/stranraer-vs-annan-prediction-team-news-lineups_611617.html"
    },
    {
-    "title": "Stranraer Football Club - SPFL",
-    "url": "https://spfl.co.uk/clubs/stranraer"
-   },
-   {
     "title": "Annan Athletic preview - Stranraer FC",
     "url": "https://stranraerfc.org/annan-athletic-preview-16/"
    },
    {
-    "title": "Stranraer vs Annan Athletic prediction 23 December 2026 - Goal.mu",
-    "url": "https://goal.mu/predictions/22801/stranraer-vs-annan-athletic-prediction-23-december-2026.html"
+    "title": "Stranraer vs Annan Athletic prediction - goal.mu",
+    "url": "https://www.goal.mu/predictions/22801/stranraer-vs-annan-athletic-prediction-23-december-2026.html"
+   },
+   {
+    "title": "Fixture Amendment - Annan Athletic FC",
+    "url": "https://www.annanathleticfc.com/fixture-amendment-3/"
    }
   ],
   "verdict": "clear"
