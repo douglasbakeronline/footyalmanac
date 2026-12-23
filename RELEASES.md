@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-card-book-reread: Which book to write the Card for, re-read (tag pending)
+
+**What changed:** nothing on the site. A dated note, `claude/card-book-reread-2026-12-23.md`, re-reads the Card's bookmaker on 664 pool legs.
+**Evidence:** Bet365 +0.36% a pick over William Hill at the first price (305 paired, p 0.001), +0.72% at the last (453); Betfair -0.77%, BetVictor -1.63%; best UK price +1.21% / +1.36% over Hill, under the 2-point bar. Bet365's lead has shrunk from +1.1% in November.
+**Files:** `claude/card-book-reread-2026-12-23.md`, `RELEASES.md`.
+**Not changed:** `CARD_BOOK` (William Hill, Douglas's book), the Bets page, any code.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-23-card-rugby-legs-read: Card rugby legs 12 of 18, no change (tag pending)
 
 **What changed for a reader:** nothing. A dated note locates the rugby Card shortfall and records why no rule ships.
