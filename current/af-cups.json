@@ -1,6 +1,6 @@
 {
 "note": "Domestic cups found on API-Football by sources.af_refresh_cups; written by the build.",
-"checked": 1797806348,
+"checked": 1798069716,
 "cups": [
 {
 "code": "afc.707",
@@ -966,7 +966,7 @@
 "id": 824,
 "name": "Emir Cup",
 "country": "Qatar",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.841",
