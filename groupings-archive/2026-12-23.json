@@ -1,0 +1,877 @@
+{
+ "date": "2026-12-23",
+ "published": "2026-12-23T16:09:00Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.87,
+   "p": 0.3693,
+   "pFair": 0.2814,
+   "implied": 0.3486,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Al Hussein v Shabab Al Ordon",
+     "home": "Al Hussein",
+     "away": "Shabab Al Ordon",
+     "side": "h",
+     "pick": "Al Hussein",
+     "code": "af.387",
+     "comp": "League",
+     "country": "Jordan",
+     "when": "2026-12-23T16:00:00Z",
+     "date": "2026-12-23",
+     "pModel": 0.7917,
+     "p": 0.7917,
+     "fx": {
+      "u21Side": false,
+      "league": "af.387",
+      "leagueName": "League",
+      "short": "LEA",
+      "country": "Jordan",
+      "iso": "jor",
+      "tier": 2,
+      "order": 519,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-23",
+      "time": "16:00",
+      "kickoff": "2026-12-23T16:00:00Z",
+      "home": {
+       "name": "Al Hussein",
+       "att": 1.514,
+       "def": 0.957,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League",
+       "form": {
+        "pts": 11,
+        "max": 15,
+        "seq": "WDWWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 27,
+        "W": 19,
+        "D": 5,
+        "L": 3,
+        "GF": 70,
+        "GA": 17,
+        "GD": 53,
+        "Pts": 62,
+        "PPG": 2.296
+       },
+       "now": {
+        "P": 11,
+        "W": 5,
+        "D": 4,
+        "L": 2,
+        "GF": 18,
+        "GA": 15,
+        "GD": 3,
+        "Pts": 19,
+        "PPG": 1.727
+       }
+      },
+      "away": {
+       "name": "Shabab Al Ordon",
+       "att": 0.719,
+       "def": 1.162,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League",
+       "form": {
+        "pts": 5,
+        "max": 15,
+        "seq": "WDDLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 27,
+        "W": 7,
+        "D": 8,
+        "L": 12,
+        "GF": 22,
+        "GA": 37,
+        "GD": -15,
+        "Pts": 29,
+        "PPG": 1.074
+       },
+       "now": {
+        "P": 11,
+        "W": 1,
+        "D": 5,
+        "L": 5,
+        "GF": 8,
+        "GA": 16,
+        "GD": -8,
+        "Pts": 8,
+        "PPG": 0.727
+       }
+      },
+      "p": {
+       "h": 0.7917,
+       "d": 0.1349,
+       "a": 0.0734
+      },
+      "xg": [
+       2.91,
+       0.81
+      ],
+      "btts": 0.5344,
+      "over25": 0.599,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7917,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7291,
+        0.1763,
+        0.0946
+       ],
+       "best": [
+        1.25,
+        5.25,
+        10.0
+       ],
+       "avg": [
+        1.25,
+        5.15,
+        9.6
+       ],
+       "ev": [
+        -0.0104,
+        -0.2918,
+        -0.266
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 3,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1349,
+     "multOnly": false,
+     "odds": 1.25,
+     "best": 1.25,
+     "books": 9,
+     "opp": 9.6,
+     "draw": 5.15,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.25,
+      "Betfair": 1.22,
+      "BetVictor": 1.25
+     },
+     "margin": 1.1007,
+     "pricedAt": "2026-12-23T05:53:49Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.8,
+     "pTested": 0.7832,
+     "fair": 0.7268,
+     "edge": -0.0915,
+     "context": {
+      "at": "2026-12-23T02:19:30Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant confirmed: no line-ups are published yet, and the only goalkeeper injury report I found is undated.",
+      "numbers": "Al Hussein are fourth, with overall form of WDWWD across their last five. Shabab Al-Ordon are 11th, with one win from 11 games and last-five form of WDDLL. Goals for and against were not found for either side.",
+      "reads": 1,
+      "reason": "Al Hussein sit fourth, unbeaten in their last five, against a struggling Shabab side with one win; no confirmed absences found.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Al Hussein vs Shabab Al-Ordon Live Stream - Stats and Predictions",
+        "url": "https://www.footballstreams.com/matches/al-hussein-vs-shabab-al-ordon-20261223/"
+       },
+       {
+        "title": "Al Hussein - Shabab Al Ordon Live Score, Odds, Stats & Stream",
+        "url": "https://oddspedia.com/us/soccer/al-hussein-shabab-al-ordon-139634"
+       },
+       {
+        "title": "Al-Hussein vs Shabab Al-Ordon: Kick-off Time and TV Channels",
+        "url": "https://www.ysscores.com/en/match/29410843/Al-Hussein-SC-(Irbid)-vs-Shabab-Al-Ordon-Club"
+       },
+       {
+        "title": "Al Hussein Irbid Results, Fixtures & Stats",
+        "url": "https://www.football.com/ng/team/football/al%20hussein%20irbid"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "list",
+     "firstOdds": 1.25
+    },
+    {
+     "sport": "nba",
+     "event": "New York Knicks v Utah Jazz",
+     "home": "New York Knicks",
+     "away": "Utah Jazz",
+     "pick": "New York Knicks",
+     "comp": "NBA",
+     "when": "2026-12-24T00:30Z",
+     "date": "2026-12-24",
+     "id": "401910178",
+     "pModel": 0.7849,
+     "p": 0.7849,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910178",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-24T00:30Z",
+      "home": "New York Knicks",
+      "away": "Utah Jazz",
+      "neutral": false,
+      "pHome": 0.7849,
+      "pick": "New York Knicks",
+      "confidence": 0.7849,
+      "tier": "Strong",
+      "eloH": 1541,
+      "eloA": 1351,
+      "gamesH": 326,
+      "gamesA": 276,
+      "hfa": 25,
+      "eloDiff": 215.1,
+      "line": {
+       "spread": -8.5,
+       "total": 223.5,
+       "mlH": -304.0,
+       "mlA": 247.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "100-107",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-12-22"
+       },
+       {
+        "r": "L",
+        "score": "105-108",
+        "opp": "Washington Wizards",
+        "home": false,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "W",
+        "score": "114-113",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "113-107",
+        "opp": "Houston Rockets",
+        "home": false,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "98-104",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-13"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "115-119",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-12-20"
+       },
+       {
+        "r": "L",
+        "score": "129-144",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "L",
+        "score": "96-131",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "115-119",
+        "opp": "Minnesota Timberwolves",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "L",
+        "score": "123-137",
+        "opp": "Denver Nuggets",
+        "home": true,
+        "date": "2026-12-13"
+       }
+      ],
+      "recordH": {
+       "w": 15,
+       "l": 14,
+       "d": 0
+      },
+      "recordA": {
+       "w": 7,
+       "l": 23,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-03-12",
+        "home": "Utah Jazz",
+        "away": "New York Knicks",
+        "score": "117-134"
+       },
+       {
+        "date": "2025-12-06",
+        "home": "New York Knicks",
+        "away": "Utah Jazz",
+        "score": "146-112"
+       },
+       {
+        "date": "2025-01-02",
+        "home": "New York Knicks",
+        "away": "Utah Jazz",
+        "score": "119-103"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.33,
+     "margin": 1.0401,
+     "opp": 3.47,
+     "src": "ESPN, Draft Kings moneyline",
+     "pricedAt": "2026-12-23T05:56:23Z",
+     "implied": 0.7519,
+     "pTested": 0.7668,
+     "fair": 0.7229,
+     "edge": -0.0385,
+     "context": {
+      "at": "2026-12-23T01:20:01Z",
+      "call": "doubt",
+      "flags": [
+       "form"
+      ],
+      "model": "claude-sonnet-5-5",
+      "news": "Brunson (wrist, cortisone shot) is questionable, and Clarkson, McBride, Shamet and Diawara are out, while Utah is without Darryn Peterson and Josh Green.",
+      "numbers": "Knicks are 15-14 and 7th in the East, scoring 109.0 and conceding 106.6 a game. They went 3-3 on their six-game road trip and are 7-6 at home. Jazz are 7-23 and 13th in the West, scoring 110.8 and conceding 117.4, on a five-game losing streak and 4-11 away.",
+      "reads": 1,
+      "reason": "Knicks have lost three straight at home and are 3-7 in their last ten, and Jalen Brunson is questionable with a sore wrist, though Utah is 7-23.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "New York hosts Utah on home skid - Fox Sports",
+        "url": "https://www.foxsports.com/articles/nba/new-york-hosts-utah-on-home-skid"
+       },
+       {
+        "title": "Knicks' Jalen Brunson: Questionable for Wednesday - CBS Sports",
+        "url": "https://www.cbssports.com/fantasy/basketball/news/knicks-jalen-brunson-questionable-for-wednesday-545104/"
+       },
+       {
+        "title": "Jazz at Knicks: TV, time, how to watch - Hoopsnightly",
+        "url": "https://hoopsnightly.com/games/2026-12-23-uta-at-nyk"
+       },
+       {
+        "title": "NBA Team Standings & Stats",
+        "url": "https://www.nba.com/standings"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.33,
+     "lastOdds": 1.4,
+     "lastBest": 1.4,
+     "lastAt": "2026-12-23T16:09:00Z",
+     "lastPricedAt": "2026-12-23T16:09:05Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Brooklyn Nets v San Antonio Spurs",
+     "home": "Brooklyn Nets",
+     "away": "San Antonio Spurs",
+     "pick": "San Antonio Spurs",
+     "comp": "NBA",
+     "when": "2026-12-24T00:30Z",
+     "date": "2026-12-24",
+     "id": "401910176",
+     "pModel": 0.7776,
+     "p": 0.7776,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910176",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-24T00:30Z",
+      "home": "Brooklyn Nets",
+      "away": "San Antonio Spurs",
+      "neutral": false,
+      "pHome": 0.2224,
+      "pick": "San Antonio Spurs",
+      "confidence": 0.7776,
+      "tier": "Strong",
+      "eloH": 1422,
+      "eloA": 1677,
+      "gamesH": 275,
+      "gamesA": 302,
+      "hfa": 25,
+      "eloDiff": -230.1,
+      "line": {
+       "spread": 11.5,
+       "total": 216.5,
+       "mlH": 398.0,
+       "mlA": -524.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "112-95",
+        "opp": "Portland Trail Blazers",
+        "home": true,
+        "date": "2026-12-22"
+       },
+       {
+        "r": "W",
+        "score": "105-102",
+        "opp": "Washington Wizards",
+        "home": true,
+        "date": "2026-12-20"
+       },
+       {
+        "r": "L",
+        "score": "97-101",
+        "opp": "Orlando Magic",
+        "home": true,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "L",
+        "score": "118-124",
+        "opp": "Dallas Mavericks",
+        "home": true,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "108-106",
+        "opp": "Detroit Pistons",
+        "home": false,
+        "date": "2026-12-15"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "118-103",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-12-22"
+       },
+       {
+        "r": "W",
+        "score": "109-96",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-12-21"
+       },
+       {
+        "r": "L",
+        "score": "107-111",
+        "opp": "Chicago Bulls",
+        "home": true,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "W",
+        "score": "106-93",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "117-113",
+        "opp": "Cleveland Cavaliers",
+        "home": false,
+        "date": "2026-12-16"
+       }
+      ],
+      "recordH": {
+       "w": 11,
+       "l": 18,
+       "d": 0
+      },
+      "recordA": {
+       "w": 25,
+       "l": 7,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-02-27",
+        "home": "Brooklyn Nets",
+        "away": "San Antonio Spurs",
+        "score": "110-126"
+       },
+       {
+        "date": "2025-10-26",
+        "home": "San Antonio Spurs",
+        "away": "Brooklyn Nets",
+        "score": "118-107"
+       },
+       {
+        "date": "2025-03-05",
+        "home": "San Antonio Spurs",
+        "away": "Brooklyn Nets",
+        "score": "127-113"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.19,
+     "margin": 1.0411,
+     "opp": 4.98,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.18,
+      "Bet365": 1.18,
+      "Betfair": 1.17,
+      "BetVictor": 1.17
+     },
+     "pricedAt": "2026-12-23T05:56:23Z",
+     "implied": 0.8403,
+     "pTested": 0.7668,
+     "fair": 0.8071,
+     "edge": -0.0875,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.19,
+     "lastOdds": 1.19,
+     "lastBest": 1.19,
+     "lastAt": "2026-12-23T16:09:00Z",
+     "lastPricedAt": "2026-12-23T16:09:05Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Sacramento Kings v Dallas Mavericks",
+     "home": "Sacramento Kings",
+     "away": "Dallas Mavericks",
+     "pick": "Dallas Mavericks",
+     "comp": "NBA",
+     "when": "2026-12-24T03:00Z",
+     "date": "2026-12-24",
+     "id": "401910185",
+     "pModel": 0.7642,
+     "p": 0.7642,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910185",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-24T03:00Z",
+      "home": "Sacramento Kings",
+      "away": "Dallas Mavericks",
+      "neutral": false,
+      "pHome": 0.2358,
+      "pick": "Dallas Mavericks",
+      "confidence": 0.7642,
+      "tier": "Strong",
+      "eloH": 1294,
+      "eloA": 1535,
+      "gamesH": 277,
+      "gamesA": 297,
+      "hfa": 25,
+      "eloDiff": -216.8,
+      "line": {
+       "spread": 5.5,
+       "total": 226.5,
+       "mlH": 186.0,
+       "mlA": -224.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "103-136",
+        "opp": "Orlando Magic",
+        "home": false,
+        "date": "2026-12-22"
+       },
+       {
+        "r": "L",
+        "score": "107-119",
+        "opp": "Miami Heat",
+        "home": false,
+        "date": "2026-12-20"
+       },
+       {
+        "r": "W",
+        "score": "123-112",
+        "opp": "New Orleans Pelicans",
+        "home": false,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "L",
+        "score": "102-113",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "L",
+        "score": "110-122",
+        "opp": "New Orleans Pelicans",
+        "home": true,
+        "date": "2026-12-14"
+       }
+      ],
+      "formA": [
+       {
+        "r": "W",
+        "score": "128-107",
+        "opp": "Chicago Bulls",
+        "home": true,
+        "date": "2026-12-20"
+       },
+       {
+        "r": "L",
+        "score": "108-111",
+        "opp": "Philadelphia 76ers",
+        "home": false,
+        "date": "2026-12-18"
+       },
+       {
+        "r": "W",
+        "score": "124-118",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-17"
+       },
+       {
+        "r": "W",
+        "score": "119-104",
+        "opp": "Milwaukee Bucks",
+        "home": true,
+        "date": "2026-12-15"
+       },
+       {
+        "r": "W",
+        "score": "129-95",
+        "opp": "Portland Trail Blazers",
+        "home": true,
+        "date": "2026-12-11"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 24,
+       "d": 0
+      },
+      "recordA": {
+       "w": 16,
+       "l": 11,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-03",
+        "home": "Dallas Mavericks",
+        "away": "Sacramento Kings",
+        "score": "100-115"
+       },
+       {
+        "date": "2026-02-27",
+        "home": "Dallas Mavericks",
+        "away": "Sacramento Kings",
+        "score": "121-130"
+       },
+       {
+        "date": "2026-01-07",
+        "home": "Sacramento Kings",
+        "away": "Dallas Mavericks",
+        "score": "98-100"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.45,
+     "margin": 1.0393,
+     "opp": 2.86,
+     "src": "ESPN, Draft Kings moneyline",
+     "pricedAt": "2026-12-23T05:56:23Z",
+     "implied": 0.6897,
+     "pTested": 0.7642,
+     "fair": 0.6636,
+     "edge": -0.0378,
+     "context": {
+      "reason": "Dallas play the second night of a back-to-back after Tuesday at Golden State, without Kyrie Irving, Dereck Lively and P.J. Washington, so tired legs are likely.",
+      "numbers": "Dallas are 16-11 and sixth in the West, scoring 113.7 and allowing 111.7, 6-6 away, and 4-1 in their last five. Sacramento are 4-24 and 15th, scoring 106.6 and allowing 118.8, 2-13 at home, and 1-4 in their last five.",
+      "news": "Irving, Lively, Washington, Jett Howard, Sergio de Larrea and Tarik Biberovic are out and Naji Marshall is day-to-day, while Sacramento are without Keegan Murray and Ben Simmons, with Domantas Sabonis day-to-day.",
+      "sources": [
+       {
+        "title": "Mavericks at Kings preview: Dallas shorthanded in Sacramento",
+        "url": "https://hoopsnightly.com/games/2026-12-23-dal-at-sac"
+       },
+       {
+        "title": "Mavericks vs Kings Prediction, Pick & Odds",
+        "url": "https://bangthebook.com/dallas-mavericks-vs-sacramento-kings-prediction-2026-12-23/"
+       },
+       {
+        "title": "Mavericks at Kings Prediction and Odds: Dec. 23, 2026 - OG.com",
+        "url": "https://og.com/learn/mavericks-at-kings-prediction-dec-23-2026"
+       },
+       {
+        "title": "Warriors vs. Mavericks injury report: Steph Curry, Kyrie Irving out",
+        "url": "https://www.goldenstateofmind.com/warriors-injury-report/114255/warriors-mavericks-injury-report-steph-curry-draymond-green-kyrie-irving"
+       }
+      ],
+      "verdict": "caution",
+      "call": "doubt",
+      "flags": [
+       "rotation"
+      ],
+      "rule": 2,
+      "at": "2026-12-23T05:54:43Z",
+      "model": "claude-sonnet-5-5",
+      "reads": 1
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.45,
+     "lastOdds": 1.34,
+     "lastBest": 1.34,
+     "lastAt": "2026-12-23T16:09:00Z",
+     "lastPricedAt": "2026-12-23T16:09:05Z"
+    }
+   ],
+   "tested": 0.2793,
+   "short": false,
+   "tiers": [
+    "list",
+    "reserve"
+   ],
+   "bestOdds": 2.87,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-23T05:54:43Z",
+   "checked": "2026-12-23T05:54:43Z",
+   "lockAt": "2026-12-23T16:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-23T16:09:00Z"
+  }
+ ]
+}

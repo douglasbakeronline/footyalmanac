@@ -433,5 +433,37 @@
    }
   ],
   "verdict": "clear"
+ },
+ "UConn Huskies v Georgetown Hoyas|UConn Huskies": {
+  "at": "2026-12-23T16:09:00Z",
+  "call": "avoid",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Demary will miss at least four to six weeks after left hand surgery, and Khamenia has been out since November 9 with a foot injury.",
+  "numbers": "UConn is 8-4 (0-0 Big East), scoring 81.4 and conceding 65.3 per game, ranked No. 21 in the AP poll. Georgetown is 9-4 (0-1 Big East), scoring 84.2 and conceding 74.2 per game; its last six results were not confirmed.",
+  "reads": 1,
+  "reason": "Silas Demary Jr., UConn's starting point guard and second-leading scorer, is out 4-6 weeks after hand surgery; Nik Khamenia has not played since November.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UConn's Silas Demary Jr. suffers hand injury in practice - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+   },
+   {
+    "title": "Silas Demary Jr. to undergo hand surgery as UConn's injury woes continue - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/silas-demary-jr-undergo-hand-141902658.html"
+   },
+   {
+    "title": "UConn vs. Georgetown Prediction: Picks and Betting Odds",
+    "url": "https://www.bleachernation.com/picks/2026/12/22/uconn-vs-georgetown-prediction-picks-and-betting-odds-wednesday-december-23-2026/"
+   },
+   {
+    "title": "Georgetown vs. UConn Predictions - Dec. 23",
+    "url": "https://iheartsportsdc.iheart.com/content/2026-12-23-georgetown-vs-uconn-predictions-dec-23/"
+   }
+  ],
+  "verdict": "against"
  }
 }
