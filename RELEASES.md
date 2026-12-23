@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-tennis-legs-gap: tennis group legs 49 of 76, ninth gap read (tag pending)
+
+**What changed:** nothing a reader sees. A dated note.
+
+**Evidence:** Card tennis legs 24 of 44 v 31.56 (z -2.57); at the 75% floor 12 of 18 v 14.35 (z -1.38), unchanged since 18 Dec. No tennis price history before 30 Oct, so no rule can pass Rule 3; cuts on the record would break Rule 1.
+
+**Files:** `claude/tennis-legs-gap-2026-12-23.md`, `RELEASES.md`.
+
+**Not changed:** `CARD_SPORT_MIN`, `CARD_SPORTS_OFF`, model.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-23-price-timing-reread: when to take the Card's prices, re-read (tag pending)
 
 **What changed:** nothing a reader sees. A dated note only.
