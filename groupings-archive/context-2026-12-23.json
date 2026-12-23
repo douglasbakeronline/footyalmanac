@@ -1,4 +1,34 @@
 {
+ "Al Hussein v Shabab Al Ordon|Al Hussein": {
+  "at": "2026-12-23T02:19:30Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant confirmed: no line-ups are published yet, and the only goalkeeper injury report I found is undated.",
+  "numbers": "Al Hussein are fourth, with overall form of WDWWD across their last five. Shabab Al-Ordon are 11th, with one win from 11 games and last-five form of WDDLL. Goals for and against were not found for either side.",
+  "reads": 1,
+  "reason": "Al Hussein sit fourth, unbeaten in their last five, against a struggling Shabab side with one win; no confirmed absences found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Hussein vs Shabab Al-Ordon Live Stream - Stats and Predictions",
+    "url": "https://www.footballstreams.com/matches/al-hussein-vs-shabab-al-ordon-20261223/"
+   },
+   {
+    "title": "Al Hussein - Shabab Al Ordon Live Score, Odds, Stats & Stream",
+    "url": "https://oddspedia.com/us/soccer/al-hussein-shabab-al-ordon-139634"
+   },
+   {
+    "title": "Al-Hussein vs Shabab Al-Ordon: Kick-off Time and TV Channels",
+    "url": "https://www.ysscores.com/en/match/29410843/Al-Hussein-SC-(Irbid)-vs-Shabab-Al-Ordon-Club"
+   },
+   {
+    "title": "Al Hussein Irbid Results, Fixtures & Stats",
+    "url": "https://www.football.com/ng/team/football/al%20hussein%20irbid"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Los Angeles Lakers v Denver Nuggets|Los Angeles Lakers": {
   "at": "2026-12-22T23:58:55Z",
   "call": "banker",
