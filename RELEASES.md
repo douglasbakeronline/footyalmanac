@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-stake-line: Card stake line, still not built (tag pending)
+
+**What changed:** a note only. The Bets page line (unit size for a stated bankroll) is not built: the pool replay of the live rule holds 44 groups, the build condition is 100.
+**Evidence:** pool replay (rule 14, 19 Nov to 22 Dec) 44 groups, 17 won v 18.9 expected, 0.43 a day; season bankroll 154 units from it v 57 from the football-data replay (81 groups), so the two disagree by 2.7x. `claude/card-stake-line-2026-12-23.md`.
+**Files:** `claude/card-stake-line-2026-12-23.md`, `RELEASES.md`.
+**Not changed:** `CARD_STAKE`, `CARD_RULE`, `tools/staking.py`, any record, the page.
+**Roll back:** `git revert` this commit.
+
 ## 2026-12-23-card-book-reread: Which book to write the Card for, re-read (tag pending)
 
 **What changed:** nothing on the site. A dated note, `claude/card-book-reread-2026-12-23.md`, re-reads the Card's bookmaker on 664 pool legs.
