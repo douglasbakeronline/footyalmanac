@@ -58,5 +58,38 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Phoenix Suns v Indiana Pacers|Phoenix Suns": {
+  "at": "2026-12-23T00:08:13Z",
+  "call": "avoid",
+  "flags": [
+   "standing",
+   "travel"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Haliburton is out for Indiana, and Braden Smith and T.J. McConnell are doubtful. Phoenix are without Mark Williams, Gillespie and Peat, and Brooks is a game-time call.",
+  "numbers": "Suns are 15-14, 11th in the West, home 7-8, and had scored 2936 and conceded 2975 through 26 games; they have won five straight. Pacers are 12-17, 10th or 11th in the East, averaging 114.1 for and 113.9 against, and are 3-2 in their last five.",
+  "reads": 1,
+  "reason": "Phoenix are only 15-14 and 11th in the West, and both sides are on one day's rest, so a 1.70 price is too thin for an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pacers at Suns preview: Phoenix rides a five-game win streak into Wednesday",
+    "url": "https://hoopsnightly.com/games/2026-12-23-ind-at-phx"
+   },
+   {
+    "title": "Indiana Pacers vs Phoenix Suns Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/indiana-pacers-vs-phoenix-suns-prediction-2026-12-23"
+   },
+   {
+    "title": "Suns extend win streak to 5 games, down T-Wolves to close road trip",
+    "url": "https://sports.yahoo.com/nba/articles/suns-extend-win-streak-5-044008186.html"
+   },
+   {
+    "title": "Indiana Pacers Conference Standings - NBA",
+    "url": "https://www.foxsports.com/nba/indiana-pacers-team-standings"
+   }
+  ],
+  "verdict": "against"
  }
 }

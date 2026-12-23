@@ -11,6 +11,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -32,6 +33,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -49,19 +51,20 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0272,
-     "n": 4289,
+     "gain": 0.0271,
+     "n": 4294,
      "pWorse": 0.0,
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 4438,
+    "priced": 4443,
     "top": {
-     "gain": 0.0337,
-     "n": 638,
+     "gain": 0.0336,
+     "n": 639,
      "pWorse": 0.0,
      "pass": true
     },
@@ -70,20 +73,21 @@
    "offset": {
     "all": {
      "gain": 0.0012,
-     "n": 5341,
-     "pWorse": 0.085,
+     "n": 5346,
+     "pWorse": 0.082,
      "pass": true
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "picks": 5466,
+    "picks": 5471,
     "top": {
      "gain": 0.003,
-     "n": 782,
-     "pWorse": 0.085,
+     "n": 783,
+     "pWorse": 0.086,
      "pass": true
     },
     "value": 0.1128
@@ -93,16 +97,17 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0867,
-     "n": 806,
+     "gain": 0.0873,
+     "n": 807,
      "pWorse": 0.0,
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 982,
+    "priced": 983,
     "top": {
      "gain": 0.0352,
      "n": 154,
@@ -113,17 +118,18 @@
    },
    "offset": {
     "all": {
-     "gain": 0.0023,
-     "n": 1479,
-     "pWorse": 0.034,
+     "gain": 0.0022,
+     "n": 1480,
+     "pWorse": 0.039,
      "pass": true
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1579,
+    "picks": 1580,
     "top": {
      "gain": 0.0026,
      "n": 240,
@@ -143,6 +149,7 @@
      "pass": true
     },
     "applied": false,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -164,6 +171,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": true,
@@ -187,6 +195,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -208,6 +217,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -231,6 +241,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -252,6 +263,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -269,19 +281,20 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0579,
-     "n": 1247,
+     "gain": 0.0584,
+     "n": 1248,
      "pWorse": 0.0,
      "pass": true
     },
     "applied": true,
+    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 1371,
+    "priced": 1372,
     "top": {
-     "gain": 0.0644,
-     "n": 996,
+     "gain": 0.065,
+     "n": 997,
      "pWorse": 0.0,
      "pass": true
     },
@@ -290,20 +303,21 @@
    "offset": {
     "all": {
      "gain": -0.0005,
-     "n": 2145,
-     "pWorse": 0.753,
+     "n": 2146,
+     "pWorse": 0.745,
      "pass": false
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 2274,
+    "picks": 2275,
     "top": {
      "gain": -0.0003,
-     "n": 1785,
-     "pWorse": 0.644,
+     "n": 1786,
+     "pWorse": 0.627,
      "pass": false
     },
     "value": -0.0609
@@ -319,6 +333,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -340,6 +355,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -363,6 +379,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -384,6 +401,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -407,6 +425,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -428,6 +447,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -451,6 +471,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -472,6 +493,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -495,6 +517,7 @@
      "pass": false
     },
     "applied": false,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -516,6 +539,7 @@
     },
     "applied": false,
     "guard": true,
+    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -539,22 +563,22 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-23T00:00:13Z",
+ "generated": "2026-12-23T00:10:20Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.893,
-   "n": 1374,
-   "quoted": 0.8849,
+   "landed": 0.8931,
+   "n": 1375,
+   "quoted": 0.8848,
    "recent": {
-    "landed": 0.9054,
-    "n": 613,
-    "quoted": 0.9081,
-    "z": -0.24
+    "landed": 0.9055,
+    "n": 614,
+    "quoted": 0.908,
+    "z": -0.21
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 0.97
+   "z": 0.98
   },
   {
    "landed": 0.6898,
@@ -663,18 +687,18 @@
    "z": -0.57
   },
   {
-   "landed": 0.67,
-   "n": 1318,
-   "quoted": 0.637,
+   "landed": 0.6702,
+   "n": 1319,
+   "quoted": 0.6371,
    "recent": {
-    "landed": 0.6449,
-    "n": 459,
-    "quoted": 0.6449,
-    "z": -0.0
+    "landed": 0.6457,
+    "n": 460,
+    "quoted": 0.6454,
+    "z": 0.01
    },
    "state": "over",
    "tag": "football-core: every pick at 55%+",
-   "z": 2.52
+   "z": 2.53
   },
   {
    "landed": 0.6312,
@@ -705,18 +729,18 @@
    "z": 0.77
   },
   {
-   "landed": 0.823,
-   "n": 113,
-   "quoted": 0.7928,
+   "landed": 0.8246,
+   "n": 114,
+   "quoted": 0.7931,
    "recent": {
-    "landed": 0.8571,
-    "n": 49,
-    "quoted": 0.7924,
-    "z": 1.12
+    "landed": 0.86,
+    "n": 50,
+    "quoted": 0.7932,
+    "z": 1.17
    },
    "state": "on quote",
    "tag": "football-core: 75-85%",
-   "z": 0.79
+   "z": 0.83
   },
   {
    "landed": 0.9091,
@@ -733,18 +757,18 @@
    "z": 0.36
   },
   {
-   "landed": 0.913,
-   "n": 23,
-   "quoted": 0.8406,
+   "landed": 0.9167,
+   "n": 24,
+   "quoted": 0.8404,
    "recent": {
     "landed": 1.0,
-    "n": 10,
-    "quoted": 0.8518,
-    "z": 1.32
+    "n": 11,
+    "quoted": 0.8503,
+    "z": 1.39
    },
    "state": "thin",
    "tag": "football-core: on the Daily List",
-   "z": 0.95
+   "z": 1.02
   },
   {
    "landed": 0.6974,
@@ -761,18 +785,18 @@
    "z": 0.48
   },
   {
-   "landed": 0.6641,
-   "n": 1161,
-   "quoted": 0.639,
+   "landed": 0.6644,
+   "n": 1162,
+   "quoted": 0.6392,
    "recent": {
-    "landed": 0.6368,
-    "n": 391,
-    "quoted": 0.6474,
-    "z": -0.44
+    "landed": 0.6378,
+    "n": 392,
+    "quoted": 0.6479,
+    "z": -0.42
    },
    "state": "on quote",
    "tag": "football-core: home picks",
-   "z": 1.8
+   "z": 1.81
   },
   {
    "landed": 0.7134,
@@ -1727,12 +1751,12 @@
    "z": 1.22
   },
   {
-   "landed": 0.7857,
-   "n": 98,
-   "quoted": 0.7906,
+   "landed": 0.7879,
+   "n": 99,
+   "quoted": 0.791,
    "state": "on quote",
    "tag": "Context check: doubt",
-   "z": -0.12
+   "z": -0.08
   },
   {
    "landed": 0.8214,

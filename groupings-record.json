@@ -1,23 +1,23 @@
 {
- "graded": "2026-12-23T00:00:00Z",
+ "graded": "2026-12-23T00:10:10Z",
  "overall": {
   "groups": 160,
-  "settled": 159,
-  "won": 54,
-  "z": -1.16,
+  "settled": 160,
+  "won": 55,
+  "z": -1.13,
   "lost": 105,
-  "pending": 1,
-  "legs": 525,
-  "legsWon": 385,
-  "returned": 134.52,
-  "staked": 159,
-  "returnedBest": 138.39,
+  "pending": 0,
+  "legs": 526,
+  "legsWon": 386,
+  "returned": 135.69,
+  "staked": 160,
+  "returnedBest": 139.57,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 61.03,
-  "unitsStaked": 212,
-  "unitsReturned": 166.13,
-  "unitsReturnedBest": 170.46,
+  "expected": 61.86,
+  "unitsStaked": 213,
+  "unitsReturned": 167.3,
+  "unitsReturnedBest": 171.64,
   "clv": {
    "n": 292,
    "shortened": 107,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 277,
-   "won": 241,
-   "rate": 0.87,
-   "quoted": 0.8852,
-   "returned": 264.34,
-   "ret": -0.0457
+   "n": 278,
+   "won": 242,
+   "rate": 0.8705,
+   "quoted": 0.885,
+   "returned": 265.52,
+   "ret": -0.0449
   },
   "notAtBook": {
    "n": 523,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 76,
-     "won": 65,
-     "rate": 0.8553,
-     "quoted": 0.8323,
-     "returned": 76.03,
-     "ret": 0.0004
+     "n": 77,
+     "won": 66,
+     "rate": 0.8571,
+     "quoted": 0.8324,
+     "returned": 77.21,
+     "ret": 0.0027
     },
     "notAtBook": {
      "n": 15,
@@ -839,7 +839,10 @@
    "ncaab|seattle u redhawks|uc davis aggies|2026-12-23": 0,
    "ncaab|hawai'i rainbow warriors|alabama state hornets|2026-12-23": 0,
    "ncaab|uconn huskies|georgetown hoyas|2026-12-23": 0,
-   "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 0
+   "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 0,
+   "football|partick thistle|queen's park|2026-12-26": 1.22,
+   "football|al faisaly|al buqa'a|2026-12-26": 0,
+   "rugby|bristol rugby|newcastle falcons|2026-12-26": -1
   }
  },
  "cardContext": {
@@ -852,12 +855,12 @@
    "zModel": 0.94
   },
   "caution": {
-   "legs": 139,
-   "landed": 102,
-   "rate": 0.7338,
-   "model": 0.7767,
-   "fair": 0.7306,
-   "zModel": -1.26
+   "legs": 140,
+   "landed": 103,
+   "rate": 0.7357,
+   "model": 0.7772,
+   "fair": 0.7312,
+   "zModel": -1.22
   },
   "against": {
    "legs": 28,
@@ -877,12 +880,12 @@
     "zModel": 1.22
    },
    "caution": {
-    "legs": 98,
-    "landed": 77,
-    "rate": 0.7857,
-    "model": 0.7906,
-    "fair": 0.755,
-    "zModel": -0.12
+    "legs": 99,
+    "landed": 78,
+    "rate": 0.7879,
+    "model": 0.791,
+    "fair": 0.7556,
+    "zModel": -0.08
    },
    "against": {
     "legs": 28,
@@ -1375,22 +1378,22 @@
  },
  "cardDaily": {
   "groups": 36,
-  "settled": 35,
-  "won": 11,
-  "z": -1.15,
+  "settled": 36,
+  "won": 12,
+  "z": -1.08,
   "lost": 24,
-  "pending": 1,
-  "legs": 129,
-  "legsWon": 99,
-  "returned": 25.98,
-  "staked": 35,
-  "returnedBest": 26.72,
+  "pending": 0,
+  "legs": 130,
+  "legsWon": 100,
+  "returned": 27.15,
+  "staked": 36,
+  "returnedBest": 27.9,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 14.28,
-  "unitsStaked": 35,
-  "unitsReturned": 25.98,
-  "unitsReturnedBest": 26.72,
+  "expected": 15.11,
+  "unitsStaked": 36,
+  "unitsReturned": 27.15,
+  "unitsReturnedBest": 27.9,
   "clv": {
    "n": 88,
    "shortened": 34,
@@ -1741,7 +1744,7 @@
      "wideRule": null,
      "odds": 1.17,
      "p": 0.835,
-     "status": "pending",
+     "status": "won",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1749,12 +1752,12 @@
      "lockAt": "2026-12-22T20:45:00Z",
      "span": null,
      "basis": "model",
-     "paid": 0,
-     "paidBest": 0,
+     "paid": 1.17,
+     "paidBest": 1.18,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Sporting Clube de Portugal",
@@ -1770,8 +1773,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.835,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-1",
        "opp": 13.13,
        "rule12Fault": null,
        "r12": false
