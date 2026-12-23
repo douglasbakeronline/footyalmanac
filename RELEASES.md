@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-price-timing-reread: when to take the Card's prices, re-read (tag pending)
+
+**What changed:** nothing a reader sees. A dated note only.
+
+**Evidence:** pool, 693 legs: settled late gain +0.57 points all sports (656 legs, p 0.102, no clear read); NBA +2.34 points on 223 legs (p 0.003, late), football -0.35 on 382 (p 0.90). The page already words the habit by sport, and the Card is frozen from the overnight prices, so no push or build time moves. `claude/price-timing-reread-2026-12-23.md`.
+
+**Files:** `claude/price-timing-reread-2026-12-23.md`, `RELEASES.md`.
+
+**Not changed:** `notify.py`, `SLOTS`, build times, `placeHabit`.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-23-southern-central: Southern League Premier Central v its quotes, still no test possible (tag pending)
 
 **What changed:** nothing in the model or the page. A dated note.
