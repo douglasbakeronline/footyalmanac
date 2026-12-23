@@ -29,6 +29,38 @@
   ],
   "verdict": "clear"
  },
+ "New York Knicks v Utah Jazz|New York Knicks": {
+  "at": "2026-12-23T01:20:01Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-sonnet-5-5",
+  "news": "Brunson (wrist, cortisone shot) is questionable, and Clarkson, McBride, Shamet and Diawara are out, while Utah is without Darryn Peterson and Josh Green.",
+  "numbers": "Knicks are 15-14 and 7th in the East, scoring 109.0 and conceding 106.6 a game. They went 3-3 on their six-game road trip and are 7-6 at home. Jazz are 7-23 and 13th in the West, scoring 110.8 and conceding 117.4, on a five-game losing streak and 4-11 away.",
+  "reads": 1,
+  "reason": "Knicks have lost three straight at home and are 3-7 in their last ten, and Jalen Brunson is questionable with a sore wrist, though Utah is 7-23.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "New York hosts Utah on home skid - Fox Sports",
+    "url": "https://www.foxsports.com/articles/nba/new-york-hosts-utah-on-home-skid"
+   },
+   {
+    "title": "Knicks' Jalen Brunson: Questionable for Wednesday - CBS Sports",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/knicks-jalen-brunson-questionable-for-wednesday-545104/"
+   },
+   {
+    "title": "Jazz at Knicks: TV, time, how to watch - Hoopsnightly",
+    "url": "https://hoopsnightly.com/games/2026-12-23-uta-at-nyk"
+   },
+   {
+    "title": "NBA Team Standings & Stats",
+    "url": "https://www.nba.com/standings"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Orlando Magic v Charlotte Hornets|Orlando Magic": {
   "at": "2026-12-22T23:58:55Z",
   "call": "banker",
