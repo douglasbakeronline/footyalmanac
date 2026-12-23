@@ -1,21 +1,21 @@
 {
- "graded": "2026-12-23T18:19:23Z",
+ "graded": "2026-12-23T21:11:06Z",
  "overall": {
   "groups": 159,
-  "settled": 158,
+  "settled": 159,
   "won": 54,
-  "z": -1.2,
-  "lost": 104,
-  "pending": 1,
-  "legs": 516,
+  "z": -1.26,
+  "lost": 105,
+  "pending": 0,
+  "legs": 517,
   "legsWon": 379,
   "returned": 133.15,
-  "staked": 158,
+  "staked": 159,
   "returnedBest": 136.9,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 61.23,
-  "unitsStaked": 211,
+  "expected": 61.6,
+  "unitsStaked": 212,
   "unitsReturned": 164.76,
   "unitsReturnedBest": 168.97,
   "clv": {
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 278,
+   "n": 279,
    "won": 242,
-   "rate": 0.8705,
-   "quoted": 0.885,
+   "rate": 0.8674,
+   "quoted": 0.8847,
    "returned": 265.52,
-   "ret": -0.0449
+   "ret": -0.0483
   },
   "notAtBook": {
    "n": 554,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 77,
+     "n": 78,
      "won": 66,
-     "rate": 0.8571,
-     "quoted": 0.8324,
+     "rate": 0.8462,
+     "quoted": 0.8319,
      "returned": 77.21,
-     "ret": 0.0027
+     "ret": -0.0101
     },
     "notAtBook": {
      "n": 15,
@@ -847,12 +847,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 225,
+   "legs": 226,
    "landed": 193,
-   "rate": 0.8578,
-   "model": 0.8345,
-   "fair": 0.8013,
-   "zModel": 0.98
+   "rate": 0.854,
+   "model": 0.8343,
+   "fair": 0.8009,
+   "zModel": 0.83
   },
   "caution": {
    "legs": 140,
@@ -872,12 +872,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 211,
+    "legs": 212,
     "landed": 184,
-    "rate": 0.872,
-    "model": 0.8418,
-    "fair": 0.8093,
-    "zModel": 1.26
+    "rate": 0.8679,
+    "model": 0.8415,
+    "fair": 0.8089,
+    "zModel": 1.1
    },
    "caution": {
     "legs": 99,
@@ -1353,20 +1353,20 @@
  },
  "cardDaily": {
   "groups": 37,
-  "settled": 36,
+  "settled": 37,
   "won": 12,
-  "z": -1.08,
-  "lost": 24,
-  "pending": 1,
-  "legs": 130,
+  "z": -1.19,
+  "lost": 25,
+  "pending": 0,
+  "legs": 131,
   "legsWon": 100,
   "returned": 27.15,
-  "staked": 36,
+  "staked": 37,
   "returnedBest": 27.9,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 15.11,
-  "unitsStaked": 36,
+  "expected": 15.48,
+  "unitsStaked": 37,
   "unitsReturned": 27.15,
   "unitsReturnedBest": 27.9,
   "clv": {
@@ -1719,7 +1719,7 @@
      "wideRule": null,
      "odds": 2.87,
      "p": 0.3693,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1731,8 +1731,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 4,
+     "legsLost": 1,
+     "legsPending": 3,
      "legs": [
       {
        "pick": "Al Hussein",
@@ -1748,8 +1748,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7917,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "1-4",
        "opp": 9.6,
        "rule12Fault": null,
        "r12": false
