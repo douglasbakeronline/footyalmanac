@@ -1,0 +1,154 @@
+{
+ "day": "2026-12-23",
+ "sentAt": "2026-12-23T07:13:48Z",
+ "subject": "The Daily List, Wed 23 Dec: 2 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "UConn Huskies",
+   "away": "Georgetown Hoyas",
+   "pick": "UConn Huskies",
+   "comp": "NCAA",
+   "start": "2026-12-23T20:00:00Z",
+   "timed": true,
+   "conf": 0.9059,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.05
+   },
+   "star": true,
+   "A": true
+  },
+  {
+   "sport": "football",
+   "home": "Al Hussein",
+   "away": "Shabab Al Ordon",
+   "pick": "Al Hussein",
+   "comp": "Jordan League",
+   "start": "2026-12-23T16:00:00Z",
+   "timed": true,
+   "conf": 0.7917,
+   "tested": 0.8229,
+   "px": {
+    "label": "Hill",
+    "price": 1.25
+   },
+   "star": true,
+   "A": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.87,
+  "hill": null,
+  "stake": 1,
+  "p": 0.3693,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Al Hussein",
+    "event": "Al Hussein v Shabab Al Ordon",
+    "sport": "football",
+    "comp": "League",
+    "when": "2026-12-23T16:00:00Z",
+    "p": 0.7917,
+    "odds": 1.25,
+    "hill": 1.25,
+    "est": false
+   },
+   {
+    "pick": "New York Knicks",
+    "event": "New York Knicks v Utah Jazz",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-24T00:30Z",
+    "p": 0.7849,
+    "odds": 1.33,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "San Antonio Spurs",
+    "event": "Brooklyn Nets v San Antonio Spurs",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-24T00:30Z",
+    "p": 0.7776,
+    "odds": 1.19,
+    "hill": 1.18,
+    "est": false
+   },
+   {
+    "pick": "Dallas Mavericks",
+    "event": "Sacramento Kings v Dallas Mavericks",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-24T03:00Z",
+    "p": 0.7642,
+    "odds": 1.45,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "cardShort": "No Card group today: 4 picks clear the rule, but from 1 competition, and a group takes at most two from one. A blank day is the rule working.",
+ "edge": [],
+ "scale": {
+  "picks": [],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|af.183|2026-12-23|Ross County|Montrose",
+     "f|af.278|2026-12-23|Johor Darul Takzim|Selangor"
+    ],
+    "chance": 0.3868,
+    "price": 2.11,
+    "est": null
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "f|af.183|2026-12-23|Ross County|Montrose",
+     "f|af.278|2026-12-23|Johor Darul Takzim|Selangor",
+     "f|af.308|2026-12-23|Al Jabalain|Al-Adalah"
+    ],
+    "chance": 0.1967,
+    "price": null,
+    "est": 3.6
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "f|af.183|2026-12-23|Ross County|Montrose",
+     "f|af.278|2026-12-23|Johor Darul Takzim|Selangor",
+     "f|af.308|2026-12-23|Al Jabalain|Al-Adalah",
+     "f|af.184|2026-12-23|Stranraer|Annan Athletic"
+    ],
+    "chance": 0.0848,
+    "price": null,
+    "est": 7.56
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "f|af.183|2026-12-23|Ross County|Montrose",
+     "f|af.278|2026-12-23|Johor Darul Takzim|Selangor",
+     "f|af.308|2026-12-23|Al Jabalain|Al-Adalah",
+     "f|af.184|2026-12-23|Stranraer|Annan Athletic",
+     "f|af.184|2026-12-23|Elgin City|Forfar Athletic"
+    ],
+    "chance": 0.0326,
+    "price": null,
+    "est": 17.02
+   }
+  ]
+ }
+}
