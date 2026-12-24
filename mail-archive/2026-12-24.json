@@ -1,0 +1,62 @@
+{
+ "day": "2026-12-24",
+ "sentAt": "2026-12-24T07:12:51Z",
+ "subject": "The Daily List, Thu 24 Dec: 1 pick",
+ "list": [
+  {
+   "sport": "football",
+   "home": "Simba",
+   "away": "Mbeya City",
+   "pick": "Simba",
+   "comp": "Tanzania Ligi kuu Bara",
+   "start": "2026-12-24T15:15:00Z",
+   "timed": true,
+   "conf": 0.765,
+   "tested": 0.8229,
+   "px": null,
+   "star": true,
+   "A": false,
+   "read": false
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 1.3,
+  "hill": null,
+  "stake": 1,
+  "p": 0.6269,
+  "short": true,
+  "legs": [
+   {
+    "pick": "Houston Texans",
+    "event": "Philadelphia Eagles v Houston Texans",
+    "sport": "nfl",
+    "comp": "NFL",
+    "when": "2026-12-25T01:15Z",
+    "p": 0.6269,
+    "odds": 1.3,
+    "hill": null,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "edge": [],
+ "scale": {
+  "picks": [],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "f|af.322|2026-12-24|Waterhouse|Humble Lions",
+     "f|af.301|2026-12-24|Al Nasr|Khorfakkan"
+    ],
+    "chance": 0.2183,
+    "price": 2.34,
+    "est": null
+   }
+  ]
+ }
+}
