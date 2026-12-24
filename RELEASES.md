@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-list-two-tiers: the Daily List in two tiers again (tag pending)
+
+**What changed for a reader:** each day of the Daily List opens with the list proper under a yellow heading, and the Reserve sits apart below it under a grey one, each numbered from 01 and quoting its own record across every sport. A day with no list pick says so before the reserve. Past days and How it went's days are drawn the same way. On At a glance and Days at a glance a large dot is a list pick and a small one a reserve pick.
+
+**Why:** Douglas, 24 Dec 2026: "I need some visible differentiation on the daily list between what the real daily list picks are and the reserve picks. Let's go back to having the two-tier system." It reverses the single run of 27 Nov (`claude/daily-list-bands-2026-11-27.md`). Record at 24 Dec: list 1,256 of 1,404 (89%), reserve 2,180 of 3,157 (69%).
+
+**Files:** `index.html` (`LTIER`, `listTierRecord`, `tierHead`, `dayTiers`, `glRes`, `reviewRows`), `build.py` (`record_summary` carries the tennis and sports reserve record), `tests/test_list_tiers.py`, `tests/test_record_summary.py`, `CLAUDE.md`, `claude/daily-list-two-tiers-2026-12-24.md`.
+
+**Not changed:** which picks are list or reserve, any model, bar, grade, filter or its 70%+ default, the email (list picks only), Starred (one run), Bets, Scale.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-23-wta-surface-7: WTA below quote, surface seventh read, nothing to ship (tag pending)
 
 **What changed:** a note only. Not a gate pass: the evidence fails Rule 3, so a note rather than a change.

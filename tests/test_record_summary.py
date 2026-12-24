@@ -42,6 +42,11 @@ class RecordSummary(unittest.TestCase):
         self.assertIsNone(build.record_summary(None, None, None))
         self.assertEqual(build.record_summary(None, None, {"list": {"n": 1}}), {"tennis": {"list": {"n": 1}}})
 
+    def test_the_reserve_travels_with_every_sport(self):
+        s = build.record_summary(None, {"list": {"n": 2}, "reserve": {"n": 7, "correct": 5}}, {"list": {"n": 1}, "reserve": {"n": 3, "correct": 2}})
+        self.assertEqual(s["sports"]["reserve"], {"n": 7, "correct": 5})
+        self.assertEqual(s["tennis"]["reserve"], {"n": 3, "correct": 2})
+
     def test_live_record_summary_is_small(self):
         path = os.path.join(HERE, "record.json")
         if not os.path.exists(path):

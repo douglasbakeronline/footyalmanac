@@ -1702,6 +1702,22 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .resvtag{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px dashed var(--ink-2);border-radius:3px;
   font-family:var(--f-ui);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   line-height:1.5;white-space:nowrap;color:var(--ink-2)}
+/* 24 Dec 2026 (Douglas: "go back to having the two-tier system of the daily
+   list"): a day opens with the list proper under the year band's yellow, and
+   the reserve follows apart, under the jacket's grey with a grey rail. */
+.ltier + .ltier{margin-top:var(--s5)}
+.ltier.res,.ltier.board{border-left:4px solid var(--grey)}
+.ltier-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px var(--s3);padding:var(--s2) var(--s3);
+  background:var(--yellow);border:1px solid var(--cover-ink);border-top:0;color:var(--cover-ink)}
+.ltier-head h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:var(--t-lg);line-height:1.15;
+  letter-spacing:.02em;text-transform:uppercase}
+.ltier-head .n{font-family:var(--f-num);font-size:var(--t-sm);font-weight:700}
+.ltier-head p{margin:0;flex:1 1 100%;font-family:var(--f-ui);font-size:var(--t-sm);line-height:1.4}
+.ltier.res .ltier-head,.ltier.board .ltier-head{background:var(--grey);border:0}
+.ltier.res .ltier-head h3,.ltier.board .ltier-head h3{font-size:var(--t-md)}
+.list-off + .ltier .ltier-head{border-top:1px solid var(--cover-ink)}
+.ltier-none{margin:0;padding:var(--s4) var(--s3);background:var(--surface);border-bottom:1px solid var(--rule);
+  font-family:var(--f-ui);font-size:var(--t-base);line-height:1.45;color:var(--ink-2)}
 /* 23 Nov 2026: the college basketball tier (collegeTier), one chip under the
    number: Banker filled green, Solid green outline, Caution amber outline,
    Leave out filled red. */
@@ -4340,7 +4356,38 @@ const SHORT_PRICE = slipMin();    // under this a pick is too short for a slip: 
 const lbOf = c => { const v = Math.round((c || 0) * 100); return LBANDS.find(b => v >= Math.round(b.lo * 100)) || LBANDS[LBANDS.length - 1]; };
 const lbSigned = x => (x >= 0 ? "+" : "\u2212") + Math.abs(x * 100).toFixed(1) + "%";
 const lbSettled = it => it.kind === "pinned" && ["won", "lost", "void"].includes(it.g.status);
-// one day of the Daily List (or Starred): rows [{it, reserve}] in one run
+/* 24 Dec 2026 (Douglas: "some visible differentiation on the daily list between
+   what the real daily list picks are and the reserve picks. Let's go back to
+   having the two-tier system"): the Daily List, its past days and How it
+   went's day draw the list proper first and the reserve apart below it, each
+   with its own heading, record and numbering. The flags are the pipelines'
+   own (list, reserve); display only, nothing regraded. Starred stays one run. */
+const LTIER = {list: ["", "Daily List", "Highest confidence: cleared the bar in testing"],
+  res: [" res", "Reserve", "Second tier: under the bar, a riskier pick"],
+  board: [" board", "From the board", "Edge games on neither the list nor the reserve"]};
+// the live record of a tier over every sport: {n, correct}
+function listTierRecord(k){
+  const Rx = R || {}, tn = TT || (RS && RS.tennis) || {}, sp = SR || (RS && RS.sports) || {};
+  return [Rx[k], tn[k], sp[k]].filter(Boolean).reduce((a, r) => ({n: a.n + (r.n || 0), correct: a.correct + (r.correct || 0)}), {n: 0, correct: 0});
+}
+function tierHead(k, n){
+  const [, name, what] = LTIER[k], rec = k === "board" ? {n: 0} : listTierRecord(k === "res" ? "reserve" : "list");
+  return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
+    <p>${what}${rec.n ? `. <b>${Math.round(rec.correct / rec.n * 100)}%</b> landed so far (${rec.correct.toLocaleString("en-GB")} of ${rec.n.toLocaleString("en-GB")})` : ""}.</p></div>`;
+}
+// one day in its tiers; `none` is what the list tier says when it is empty
+function dayTiers(sec, rows, date, o){
+  const of = {list: rows.filter(r => !r.reserve && !r.board), res: rows.filter(r => r.reserve), board: rows.filter(r => r.board)};
+  Object.keys(LTIER).forEach(k => {
+    if(!of[k].length && !(k === "list" && o.none)) return;
+    const box = document.createElement("div");
+    box.className = "ltier" + LTIER[k][0];
+    box.innerHTML = tierHead(k, of[k].length) + (of[k].length ? "" : `<p class="ltier-none">${o.none}</p>`);
+    dayRows(box, of[k], date, o);
+    sec.appendChild(box);
+  });
+}
+// one run of rows [{it, reserve}]: a tier of the Daily List, or a Starred day
 function dayRows(sec, rows, date, o){
   // 6 Dec 2026: a pick the context check marks Not for slips (a doubt or an
   // avoid) sits below every other pick of the day, strongest first among
@@ -4706,6 +4753,8 @@ function glanceWidth(){
    bar hid. renderList sets GL_KEEP to its own Sport and Confidence test, so a
    dot is always a row on the page. */
 var GL_KEEP = () => true;   // var, not let: never in a temporal dead zone however early a redraw runs
+const glRes = it => !!it.reserve || (!!it.g.reserve && !it.g.list);   // 24 Dec 2026: the reserve's dots are the small ones
+const GL_TIER_KEY = `<span>Large dot: Daily List</span><span>Small dot: reserve</span>`;
 function glanceDay(date, i, W, given){
   // 27 Nov 2026 (Douglas: "the at a glance infographic to match all of the fixtures at 70% upwards"):
   // list and reserve picks, the same rows the day shows
@@ -4741,7 +4790,7 @@ function glanceDay(date, i, W, given){
     return `<line x1="${x}" x2="${x}" y1="${YB}" y2="${YB + 5}" class="gl-tk"/><text x="${x}" y="${YB + 18}" text-anchor="${h === 0 ? "start" : h === 24 ? "end" : "middle"}" class="gl-tt">${String(h % 24).padStart(2, "0")}:00</text>`; }).join("");
   const now = Date.now(), nowX = X(now);
   const word = {won:"Won", lost:"Lost", void:"Void", up:"To come", due:"Result due", play:"In play", ahead:"In play, ahead", behind:"In play, behind", level:"In play, level", fwon:"Finished, won (not yet graded)", flost:"Finished, lost (not yet graded)"};
-  const dots = placed.map(d => `<g class="gl-hit"${i < 0 ? ` aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}"` : ` data-pk="${lbKey(d.p.sport, d.p.home, d.p.away).replace(/"/g, "&quot;")}" role="button" tabindex="0" aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}: go to the pick"`}><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="11" class="gl-tap"/><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="5.5" class="gl-d ${d.st === "due" ? "up" : d.st}"><title>${localTime(new Date(d.t).toISOString())} · ${d.p.pick} to beat ${d.p.opp} · ${d.p.label} · ${pct(d.p.conf)}% · ${word[d.st]}${d.score ? " " + d.score : ""}</title></circle></g>`).join("");
+  const dots = placed.map(d => `<g class="gl-hit"${i < 0 ? ` aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}"` : ` data-pk="${lbKey(d.p.sport, d.p.home, d.p.away).replace(/"/g, "&quot;")}" role="button" tabindex="0" aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}: go to the pick"`}><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="11" class="gl-tap"/><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="${glRes(d.it) ? 3.5 : 6}" class="gl-d ${d.st === "due" ? "up" : d.st}"><title>${glRes(d.it) ? "Reserve · " : "Daily List · "}${localTime(new Date(d.t).toISOString())} · ${d.p.pick} to beat ${d.p.opp} · ${d.p.label} · ${pct(d.p.conf)}% · ${word[d.st]}${d.score ? " " + d.score : ""}</title></circle></g>`).join("");
   const parts = [won && `<b class="g-won">${won} won</b>`, lost && `<b class="g-lost">${lost} lost</b>`, live && `<b class="g-live">${live} in play</b>`,
                  fin && `<b>${fin} finished, not yet graded</b>`, up && `<b>${up} to come</b>`, due && `<b>${due} result due</b>`].filter(Boolean).join(" · ");
   const dd = new Date(date + "T12:00:00");
@@ -4778,7 +4827,7 @@ function todayGlance(sel){
   return `<section class="glance" id="glance" aria-label="${d.name} at a glance">
     <div class="gl-top"><h3>At a glance</h3></div>
     <div class="gl-track" tabindex="-1">${d.html}</div>
-    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d ahead"></i>In play, ahead</span><span><i class="gl-d behind"></i>In play, behind</span><span><i class="gl-d play"></i>In play</span><span><i class="gl-d up"></i>To come</span></div>
+    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d ahead"></i>In play, ahead</span><span><i class="gl-d behind"></i>In play, behind</span><span><i class="gl-d play"></i>In play</span><span><i class="gl-d up"></i>To come</span>${GL_TIER_KEY}</div>
   </section>`;
 }
 // The first draw guesses the width; redraw once if it guessed wrong, so text stays true size.
@@ -4848,7 +4897,7 @@ function listPastDay(host, date, items, byTime){
   sec.innerHTML = `<div class="day-head"><h2>${fmtDay(date)}</h2>
     <div class="count">${xs.length} pick${xs.length === 1 ? "" : "s"} · ${won} won · ${lost} lost${open ? ` · ${open} not graded` : ""}<span class="sofar">The list as it stood before each game started</span></div></div>`;
   const byT = (a, b) => String(a.g.start || "").localeCompare(String(b.g.start || "")) || listByStrength(a, b);
-  dayRows(sec, rows, date, {byStrength: listByStrength, byTime: byT, time: byTime,
+  dayTiers(sec, rows, date, {byStrength: listByStrength, byTime: byT, time: byTime,
     put: (fold, it, i, d) => fold.appendChild(pinnedRow(pastAsPin(it.g, d), i, d))});
   host.appendChild(sec);
 }
@@ -4884,7 +4933,7 @@ function renderList(){
   host.innerHTML = `
     <div class="lede">
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
-      <p>Every pick from 70% up, strongest first: the Daily List and, marked Reserve, the picks just under its bar. The confidence filter takes it to 60%, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
+      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both start at 70%, and the confidence filter takes them to 60%, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 10+ points lower. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
@@ -4899,9 +4948,9 @@ function renderList(){
         clubs with no prior season) and never picks a draw. Tennis leaves out qualifying rounds.
         World rankings feed in where testing showed they help: FIFA for internationals, ATP for men's tennis.
         An international also needs the model's own number to clear the bar before the ranking moves it.</p>
-        <p>Every pick that clears the bar is shown, and beside them the <b>reserve</b>: games just under
-        their sport's bar but otherwise clean, each marked Reserve. On the record a pick lands at its confidence whether it is on the list or the reserve, so both sit together, numbered in strength order across the day.
-        The reserve is still graded as its own group, so it never flatters the list's record.</p>
+        <p>Every pick that clears the bar is shown, and below them, in a section of its own, the <b>reserve</b>: games just under
+        their sport's bar but otherwise clean, each marked Reserve and numbered separately.
+        The reserve is graded as its own group, so it never flatters the list's record.</p>
         <p>Everything is the model's own read, with no bookmaker input. Roughly one pick in five or
         six will still miss; that is sport, and no bar removes it.
         ${liveN ? "" : "The list's live record starts from its first graded day."}</p>
@@ -4915,8 +4964,8 @@ function renderList(){
   // a cap would hide graded picks (10 Oct 2026 had 36). Beside them the
   // reserve: games under the bar but otherwise clean, Firm or better, flagged
   // by each pipeline before kick-off and graded as their own group
-  // (record.json "reserve"), never in the list's record. Since 27 Nov 2026
-  // both sit in one run, the reserve marked (dayRows).
+  // (record.json "reserve"), never in the list's record. Since 24 Dec 2026
+  // the two are drawn apart again, the list first (dayTiers).
   const {byDay, resDay, offDay, edgeDay} = listCollect();
   computeNailed(byDay);
   // 22 Nov 2026: the sport and confidence-band filters, counted on every list
@@ -5022,7 +5071,9 @@ function renderList(){
       <div class="count">${allItems.length} clear the bar${allExtra.length ? ` · ${allExtra.length} reserve` : ""}${boardX.length ? ` · ${boardX.length} from the board` : ""}${sofar}<span data-livetally="${date}"></span></div></div>
       ${offHill ? `
       <p class="list-off">${offHill} college basketball pick${offHill === 1 ? "" : "s"} left off: no price at ${listPriceMin("ncaab").toFixed(2)} or better on file${(offDay[date] || []).some(it => itemTier(it) === "leave") ? `, or tiered Leave out` : ""}. <button type="button" data-goview="sport:ncaab">On the college basketball tab</button></p>` : ""}`;
-    dayRows(sec, rows, date, {byStrength, byTime, time: LIST_ORDER === "time"});
+    dayTiers(sec, rows, date, {byStrength, byTime, time: LIST_ORDER === "time",
+      none: edgeOn ? "" : (byDay[date] || []).length ? "No Daily List pick on this day matches these filters."
+        : "No Daily List pick to show on this day." + (allExtra.length ? " The reserve below is not a replacement for it." : "")});
     host.appendChild(sec);
   });
   if((dates.length || one) && filtered && !host.querySelector("section.day")){
@@ -6815,10 +6866,12 @@ function bandTable(){
     <div class="bt-wrap"><table><thead><tr><th scope="col">Sport</th>${cols.map(b => `<th scope="col">${b.label}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>
   </section>`;
 }
-// How it went's day, as the Daily List: list and reserve together in one run, strongest first, reserve marked (27 Nov 2026)
-function reviewRows(items, resItems, row){
-  const all = [...items.map(x => ({x, r: false})), ...resItems.map(x => ({x, r: true}))].sort((p, q) => (q.x.conf || 0) - (p.x.conf || 0));
-  return all.map((o, i) => { const h = row(o.x, i); return o.r ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>') : h; }).join("");
+// How it went's day, as the Daily List: the list first, the reserve apart below it (24 Dec 2026)
+function reviewRows(items, resItems, row, ruler){
+  const run = (k, xs) => !xs.length ? "" : `<div class="ltier${LTIER[k][0]}">${tierHead(k, xs.length)}${ruler}${
+    xs.slice().sort((p, q) => (q.conf || 0) - (p.conf || 0)).map((x, i) => { const h = row(x, i);
+      return k === "res" ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>') : h; }).join("")}</div>`;
+  return run("list", items) + run("res", resItems);
 }
 function listReview(){
   const days = listReviewDays();
@@ -6865,7 +6918,7 @@ function listReview(){
     <div class="day-head" style="margin-top:22px"><h2>${fmtDay(day.date)}</h2>
       <div class="count">${day.items.length ? `${day.won} of ${day.won + day.lost} landed${day.open ? ` · ${day.open} to finish` : ""} · ${sports.join(", ")}`
         : "no pick cleared the bar"}</div></div>
-    ${items.length || resItems.length ? ruler + reviewRows(items, resItems, row) : day.items.length ? fbEmpty("results", "No list pick on this day matches this confidence band.") : ""}`;
+    ${items.length || resItems.length ? reviewRows(items, resItems, row, ruler) : day.items.length ? fbEmpty("results", "No list pick on this day matches this confidence band.") : ""}`;
 }
 
 /* ---------- days at a glance (10 Nov 2026, Douglas: "add the Today at a
@@ -6919,7 +6972,7 @@ function daysGlance(days, sel){
     const bands = [100, 90, 80, 70, 60].map(b => `<line x1="${ML}" x2="${W - M}" y1="${Y(b / 100)}" y2="${Y(b / 100)}" class="${b === LO ? "gl-ax" : "gl-grid"}"/><text x="${ML - 5}" y="${Y(b / 100) + 3.5}" text-anchor="end" class="gl-tt dg-pc">${b}%</text>`).join("");
     const grid = step.map(h => `<line x1="${X(h)}" x2="${X(h)}" y1="${YB}" y2="${YB + 4}" class="gl-tk"/>`).join("");
     const dots = placed.map(p => { const x = p.x;
-      return `<circle cx="${p.cx.toFixed(1)}" cy="${p.cy}" r="${R}" class="gl-d ${cls(x.status)}"><title>${localTime(new Date(p.t).toISOString())} · ${x.pick} to beat ${x.pick === x.home ? x.away : x.home} · ${x.sport} · ${pct(x.conf)}% · ${word[x.status] || x.status}${x.small ? " · " + x.small : ""}</title></circle>`; }).join("");
+      return `<circle cx="${p.cx.toFixed(1)}" cy="${p.cy}" r="${x.grp === "reserve" ? R - 1.5 : R}" class="gl-d ${cls(x.status)}"><title>${x.grp === "reserve" ? "Reserve · " : "Daily List · "}${localTime(new Date(p.t).toISOString())} · ${x.pick} to beat ${x.pick === x.home ? x.away : x.home} · ${x.sport} · ${pct(x.conf)}% · ${word[x.status] || x.status}${x.small ? " · " + x.small : ""}</title></circle>`; }).join("");
     const d = r.d, n = d.won + d.lost, rate = n ? d.won / n : null;
     return `<button type="button" class="dg-row" data-day="${d.date}" aria-pressed="${d.date === sel}"
         aria-label="${fmtShort(d.date)}: ${d.won} of ${n} landed${d.open ? `, ${d.open} to settle` : ""}. Open this day.">
@@ -6931,7 +6984,7 @@ function daysGlance(days, sel){
   return `<section class="glance dglance" aria-label="Days at a glance">
     <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick at ${BANDS.find(b => b.k === bandOf("list")).label} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
     <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map(line).join("")}</div>
-    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span><span>Times are your local time</span></div>
+    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span>${GL_TIER_KEY}<span>Times are your local time</span></div>
   </section>`;
 }
 
