@@ -16,7 +16,7 @@ return at the recorded price, by band and by sport. A tally, never a fit:
 nothing here moves a number on the page.
 
 The page shows the result as the Bookies mark (`bookGapChip` in index.html):
-a row whose model sits GAP_WARN (10 points) or more above the bookmakers'
+a row whose model sits GAP_WARN (5 points, 10 until 24 Dec 2026) or more above the bookmakers'
 fair chance says what the bookmakers give. The fair chance comes from the
 build's own price (`groupings.board_prices` `f`), the football market line,
 or, for a US game no UK book prices, ESPN's free moneyline (`ml_fair`, the
@@ -30,7 +30,8 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(HERE, "results-ledger.json.gz")
-GAP_WARN = 0.10          # mirrored as BOOK_GAP in index.html
+GAP_WARN = 0.05          # mirrored as BOOK_GAP in index.html (0.10 until 24 Dec 2026)
+GAP_DOUBT = 0.10         # mirrored as BOOK_DOUBT: the line under the row, the day's order, the slip checker
 LEDGER_MARGIN = 1.05     # the ledger keeps the pick's price, not the market's margin
 GAP_UPSET = 0.05         # the page's Upset watch filter (UPSET.gap in index.html, 30 Nov 2026)
 BANDS = ((None, 0.0, "under"), (0.0, 0.05, "0-5"), (0.05, 0.10, "5-10"), (0.10, 0.15, "10-15"), (0.15, None, "15+"))

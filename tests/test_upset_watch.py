@@ -1,8 +1,8 @@
 """Upset watch (30 Nov 2026, claude/upset-watch-2026-11-30.md): the Daily
 List's filter for picks the bookmakers rate 5+ points under the model. The
 page's line and margin must be the ones the record was read on
-(tools/market_gap.py), the Bookies mark and the star must stay on the
-10-point line, and the filter must not be able to stop the page loading."""
+(tools/market_gap.py), the Bookies mark and the star read the same
+line since 24 Dec 2026, and the filter must not be able to stop the page loading."""
 import os
 import re
 import sys
@@ -32,7 +32,7 @@ class Page(unittest.TestCase):
         self.assertTrue(m)
         self.assertEqual(float(m.group(1)), mg.GAP_UPSET)
         self.assertEqual(float(m.group(2)), mg.LEDGER_MARGIN)
-        self.assertLess(mg.GAP_UPSET, mg.GAP_WARN)
+        self.assertEqual(mg.GAP_UPSET, mg.GAP_WARN)   # 24 Dec 2026: one line for the filter, the mark and the star
 
     def test_the_list_offers_it_and_labels_it(self):
         self.assertRegex(HTML, r'list: \{[^}]*show: \["all", "prime", "upset"[,\]]')   # 1 Dec 2026: Lopsided follows it
@@ -46,8 +46,8 @@ class Page(unittest.TestCase):
         self.assertIn("BOOK_GAP", m)
         self.assertNotIn("upset", m.lower())
 
-    def test_the_chip_keeps_the_mark_when_the_filter_is_off(self):
-        self.assertIn("upsetOn() ? UPSET.gap : BOOK_GAP", body("bookGapChip"))
+    def test_the_chip_reads_the_mark_line(self):
+        self.assertIn("b.gap >= BOOK_GAP", body("bookGapChip"))
 
     def test_the_switch_cannot_stop_the_page(self):
         # navView is a const far below; read before it exists it must answer false, not throw
@@ -69,7 +69,7 @@ class Tool(unittest.TestCase):
     ]
 
     def test_upset_line_takes_the_five_to_ten_band(self):
-        mark, upset = mg.warned(self.ROWS), mg.warned(self.ROWS, gap=mg.GAP_UPSET)
+        mark, upset = mg.warned(self.ROWS, gap=mg.GAP_DOUBT), mg.warned(self.ROWS, gap=mg.GAP_UPSET)
         self.assertEqual((mark["warn"]["n"], mark["rest"]["n"]), (1, 2))
         self.assertEqual((upset["warn"]["n"], upset["rest"]["n"]), (2, 1))
         self.assertEqual(upset["warn"]["landed"], 0.5)
