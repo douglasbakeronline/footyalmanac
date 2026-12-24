@@ -240,8 +240,8 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0152,
-     "n": 145,
+     "gain": 0.015,
+     "n": 146,
      "pWorse": 0.027,
      "pass": false
     },
@@ -251,20 +251,20 @@
     "on": true,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 245,
+    "priced": 246,
     "top": {
-     "gain": 0.0097,
-     "n": 100,
-     "pWorse": 0.155,
+     "gain": 0.0094,
+     "n": 101,
+     "pWorse": 0.158,
      "pass": false
     },
     "w": 0.65
    },
    "offset": {
     "all": {
-     "gain": 0.0001,
-     "n": 345,
-     "pWorse": 0.42,
+     "gain": 0.0003,
+     "n": 346,
+     "pWorse": 0.378,
      "pass": false
     },
     "applied": false,
@@ -273,11 +273,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 452,
+    "picks": 453,
     "top": {
-     "gain": 0.0005,
-     "n": 243,
-     "pWorse": 0.32,
+     "gain": 0.0006,
+     "n": 244,
+     "pWorse": 0.291,
      "pass": false
     },
     "value": -0.0662
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-24T05:58:19Z",
+ "generated": "2026-12-24T07:09:36Z",
  "rule": 1,
  "tags": [
   {
@@ -1138,32 +1138,32 @@
    "z": 1.69
   },
   {
-   "landed": 0.6623,
-   "n": 382,
-   "quoted": 0.6873,
+   "landed": 0.6606,
+   "n": 383,
+   "quoted": 0.6871,
    "recent": {
-    "landed": 0.6139,
-    "n": 158,
-    "quoted": 0.6919,
-    "z": -2.17
+    "landed": 0.6101,
+    "n": 159,
+    "quoted": 0.6914,
+    "z": -2.26
    },
    "state": "on quote",
    "tag": "nba: every pick at 55%+",
-   "z": -1.07
+   "z": -1.14
   },
   {
-   "landed": 0.6013,
-   "n": 153,
+   "landed": 0.5974,
+   "n": 154,
    "quoted": 0.6003,
    "recent": {
-    "landed": 0.6129,
-    "n": 62,
+    "landed": 0.6032,
+    "n": 63,
     "quoted": 0.6017,
-    "z": 0.18
+    "z": 0.02
    },
    "state": "on quote",
    "tag": "nba: 55-65%",
-   "z": 0.03
+   "z": -0.07
   },
   {
    "landed": 0.622,
@@ -1774,12 +1774,12 @@
    "z": -0.17
   },
   {
-   "landed": 0.7812,
-   "n": 32,
-   "quoted": 0.7325,
+   "landed": 0.7576,
+   "n": 33,
+   "quoted": 0.7275,
    "state": "thin",
    "tag": "Context check: avoid",
-   "z": 0.64
+   "z": 0.4
   }
  ]
 }

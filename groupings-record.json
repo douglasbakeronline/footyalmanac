@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-24T05:58:04Z",
+ "graded": "2026-12-24T07:09:23Z",
  "overall": {
   "groups": 159,
   "settled": 159,
@@ -840,12 +840,12 @@
    "zModel": -1.28
   },
   "against": {
-   "legs": 32,
+   "legs": 33,
    "landed": 25,
-   "rate": 0.7812,
-   "model": 0.7325,
-   "fair": 0.703,
-   "zModel": 0.64
+   "rate": 0.7576,
+   "model": 0.7275,
+   "fair": 0.7,
+   "zModel": 0.4
   },
   "rule2": {
    "clear": {
@@ -865,12 +865,12 @@
     "zModel": -0.17
    },
    "against": {
-    "legs": 32,
+    "legs": 33,
     "landed": 25,
-    "rate": 0.7812,
-    "model": 0.7325,
-    "fair": 0.703,
-    "zModel": 0.64
+    "rate": 0.7576,
+    "model": 0.7275,
+    "fair": 0.7,
+    "zModel": 0.4
    }
   }
  },
