@@ -4319,7 +4319,7 @@ const lbSettled = it => it.kind === "pinned" && ["won", "lost", "void"].includes
    own (list, reserve); display only, nothing regraded. Starred stays one run. */
 const LTIER = {list: ["", "Daily List", "Highest confidence: cleared the bar in testing"],
   res: [" res", "Reserve", "Second tier: under the bar, a riskier pick"],
-  board: [" board", "From the board", "Edge games on neither the list nor the reserve"]};
+  board: [" board", "From the board", "Games this filter found on neither the list nor the reserve"]};
 // the live record of a tier over every sport: {n, correct}
 function listTierRecord(k){
   const Rx = R || {}, tn = TT || (RS && RS.tennis) || {}, sp = SR || (RS && RS.sports) || {};
