@@ -629,11 +629,12 @@ def record_summary(record, sports=None, tennis=None):
     if rows:
         out["listRecentAll"] = rows
     if sports:
-        out["sports"] = {"list": sports.get("list"),
+        # the reserve's record beside the list's: each tier's heading quotes its own (24 Dec 2026)
+        out["sports"] = {"list": sports.get("list"), **({"reserve": sports["reserve"]} if sports.get("reserve") else {}),
                          "bySport": {k: ({"n": v.get("n"), "correct": v.get("correct")} if isinstance(v, dict) else v)
                                      for k, v in (sports.get("bySport") or {}).items()}}
     if tennis:
-        out["tennis"] = {"list": tennis.get("list")}
+        out["tennis"] = {"list": tennis.get("list"), **({"reserve": tennis["reserve"]} if tennis.get("reserve") else {})}
     return out
 
 
