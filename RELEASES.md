@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-card-short-band: Card legs at 1.00-1.30, third read (tag pending)
+
+**What changed:** a note only, `claude/card-price-band-short-2026-12-24.md`.
+
+**Evidence:** 42 of 57 landed v 45.5 expected, z -1.1 (planner). The idea is `m7floor130`, already pre-registered and read: p(worse) 0.258, ahead in 1 of 2 football-data seasons, no pass. Ledger band 1.15-1.30 on the model, z -0.25. The Card is stopped (24 Dec), so no Card constant may change.
+
+**Files:** `claude/card-price-band-short-2026-12-24.md`.
+
+**Not changed:** `CARD_ODDS`, any rule, the page.
+
+**Roll back:** delete the note.
+
 ## 2026-12-24-card-stopped: the Card is stopped and the slip retired (tag pending)
 
 **What changed:** the Bets tab no longer offers the Card or the slip, and neither is in the emails. Both records stay, in a Stopped section at the foot of Bets and on the Cards board. The one Card group already published, for 26 December, is kept as shown and will be graded.
