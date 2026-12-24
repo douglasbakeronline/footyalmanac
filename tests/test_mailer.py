@@ -80,7 +80,9 @@ class DailyList(unittest.TestCase):
         S = src()
         S["groupings"]["contexts"] = {
             M.lb_key("football", "Home0", "Away0"): {"verdict": "against", "rule": 2, "call": "avoid", "reason": "The striker is out"}}
-        self.assertEqual(M.daily_email(DAY, S, now=NOW)["html"], M.daily_email(DAY, src(), now=NOW)["html"])
+        m = M.daily_email(DAY, S, now=NOW)
+        for gone in ("NOT FOR SLIPS", "AVOID", "The striker is out"):
+            self.assertNotIn(gone, m["html"]); self.assertNotIn(gone, m["text"])
         self.assertEqual(M.list_items(S, DAY, NOW)[0][0]["pick"], "Home0")
 
     def test_short_price_marked(self):
@@ -214,6 +216,51 @@ class Run(unittest.TestCase):
             M.run(now=NOW, env={"RESEND_API_KEY": "k", "MAILER_SECRET": "s"}, post=lambda *a: self.fail("no network"), src=s)
         self.assertIn("outside the 07:00-11:59", out.getvalue())
         self.assertIn("daily skipped", out.getvalue())
+
+
+class WhatTheEmailSays(unittest.TestCase):
+    """24 Dec 2026 (claude/mailer-accuracy-2026-12-24.md)."""
+
+    def test_overnight_start_names_its_day(self):
+        self.assertEqual(M.when_on("2026-11-23T19:00:00Z", DAY), "19:00")
+        self.assertEqual(M.when_on("2026-11-24T00:30:00Z", DAY), "00:30 Tue")
+        self.assertEqual(M.when_on("2026-07-06T23:30:00Z", "2026-07-06"), "00:30 Tue")    # BST: the UK date, not UTC's
+        self.assertEqual(M.when_on("2026-11-24T00:30:00Z", None), "00:30")
+        self.assertEqual(M.when_on(None, DAY), "")
+        s = src([pick("nba", "Spurs", "Bucks", 0.9)])
+        s["daylist"]["early"] = [pick("nba", "Magic", "Kings", 0.88, start="2026-11-24T00:30:00Z")]
+        m = M.daily_email(DAY, s, now=NOW)
+        self.assertIn("  00:30 Tue  Magic", m["text"]); self.assertIn("  19:00  Spurs", m["text"])
+        self.assertIn("00:30 Tue", m["html"])
+
+    def test_news_line_counts_only_real_calls(self):
+        s = src([pick("football", "A", "B", 0.9), pick("football", "C", "D", 0.88)])
+        self.assertIn("News check: none of the 2 picks had been read", M.daily_email(DAY, s, now=NOW)["text"])
+        k = s["groupings"]["contexts"]
+        k[M.lb_key("football", "C", "D")] = {"verdict": "unread", "rule": 2}
+        k[M.lb_key("football", "A", "B")] = {"verdict": "clear", "rule": 2}
+        self.assertIn("News check: 1 of 2 picks had been read", M.daily_email(DAY, s, now=NOW)["text"])
+        k[M.lb_key("football", "C", "D")] = {"verdict": "against", "rule": 2, "reason": "Out"}
+        self.assertIn("News check: all 2 picks had been read", M.daily_email(DAY, s, now=NOW)["text"])
+        snap = M.snapshot(DAY, s, NOW)["list"]
+        self.assertEqual([(x["read"], x.get("cx")) for x in snap], [(True, None), (True, "avoid")])
+
+    def ledger(self, home, won, conf, sport="football", start="2026-11-17T19:00:00Z"):
+        return {"sport": sport, "home": home, "away": "Away", "pick": home, "side": "h", "conf": conf, "list": True,
+                "date": start[:10], "start": start, "result": "won" if won else "lost", "score": "1-0"}
+
+    def test_weekly_headline_is_the_emailed_picks(self):
+        s = src()
+        s["ledger"] = {"rows": [self.ledger("Seen", True, 0.8), self.ledger("Missed", False, 0.8),
+                                self.ledger("Unseen", True, 0.99, "ncaab")]}
+        s["mail"] = {"2026-11-17": {"day": "2026-11-17", "list": [
+            {"sport": "football", "home": h, "away": "Away", "pick": h, "conf": 0.8, "start": "2026-11-17T19:00:00Z"} for h in ("Seen", "Missed")]}}
+        m = M.weekly_email("2026-11-21", s)
+        self.assertIn("list 1 of 2", m["subject"]); self.assertIn("1 of 2 landed (50%)", m["text"])
+        self.assertIn("2 of 3 (67%)", m["text"])          # the whole list, said apart
+        self.assertNotIn("Unseen", m["text"])
+        s["mail"] = {}                                      # no kept email: every list pick, as before
+        self.assertIn("list 2 of 3", M.weekly_email("2026-11-21", s)["subject"])
 
 
 if __name__ == "__main__":

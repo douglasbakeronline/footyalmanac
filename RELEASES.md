@@ -15,6 +15,18 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge.
 
+## 2026-12-24-mailer-accuracy: the emails say what they carried (tag pending)
+
+**What changed for a reader:** the Weekly Record's headline, table, wins and misses now count the picks the morning emails carried, with the whole list on one line below. Each morning email says how many of its picks the news check had read. A game after midnight shows its day ("00:30 Wed").
+
+**Why:** Douglas, 24 Dec 2026, on the morning email: up to date and as accurate as possible. For 12 to 18 Dec the headline said 151 of 156 (97%); 86 of the week's 157 list picks were college basketball no email showed, and the emailed picks landed 70 of 77 (91%). `claude/mailer-accuracy-2026-12-24.md`.
+
+**Files:** `mailer.py` (`sent_mail`, `week_sent`, `week_list`, `news_read`, `news_line`, `when_on`, `snapshot`), `tests/test_mailer.py`, `CLAUDE.md`, the note.
+
+**Not changed:** which picks are sent, any model, bar, price, stake or send time.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-glance-every-sport: At a glance on every sport tab, four confidence filters (tag pending)
 
 **What changed for a reader:** Football, Tennis and every sport tab open with the Daily List's At a glance clock, drawing exactly the games the filters leave, on every day; a swipe turns the day and keeps the filter, and a day with nothing under it keeps an empty clock. The Confidence filter is All, 70%+, 80%+, 90%+ on every page. The Daily List still opens on 70%+.
