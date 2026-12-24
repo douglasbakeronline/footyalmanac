@@ -33,7 +33,7 @@ class EdgeFilter(unittest.TestCase):
     def test_board_games_come_only_through_edge_day(self):
         b = body("listCollect")
         self.assertIn("edgeDay", b)
-        self.assertRegex(b, r"g\.edge && add\(edgeDay")
+        self.assertRegex(b, r"\(g\.edge \|\| g\.mismatch\) && add\(edgeDay")
         self.assertRegex(b, r"return \{byDay, resDay, offDay, edgeDay\}")
 
     def test_board_rows_are_marked(self):

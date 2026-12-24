@@ -182,7 +182,7 @@ def parse(text):
     return out
 
 
-def _num(r, k):
+def _cell(r, k):
     try:
         return float(r.get(k) or "")
     except ValueError:
@@ -190,15 +190,15 @@ def _num(r, k):
 
 
 def _score(r):
-    h, a = _num(r, "FTHG"), _num(r, "FTAG")
+    h, a = _cell(r, "FTHG"), _cell(r, "FTAG")
     return None if h is None or a is None else [int(h), int(a)]
 
 
 def _handicap(r):
-    line, h, a = _num(r, "AHh"), _num(r, "AvgAHH"), _num(r, "AvgAHA")
+    line, h, a = _cell(r, "AHh"), _cell(r, "AvgAHH"), _cell(r, "AvgAHA")
     if line is None or not h or not a or h <= 1 or a <= 1:
         return None
-    return {"line": line, "avg": [h, a], "max": [_num(r, "MaxAHH") or h, _num(r, "MaxAHA") or a]}
+    return {"line": line, "avg": [h, a], "max": [_cell(r, "MaxAHH") or h, _cell(r, "MaxAHA") or a]}
 
 
 def fair(odds):

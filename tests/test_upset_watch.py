@@ -35,7 +35,7 @@ class Page(unittest.TestCase):
         self.assertEqual(mg.GAP_UPSET, mg.GAP_WARN)   # 24 Dec 2026: one line for the filter, the mark and the star
 
     def test_the_list_offers_it_and_labels_it(self):
-        self.assertRegex(HTML, r'list: \{[^}]*show: \["all", "prime", "upset"[,\]]')   # 1 Dec 2026: Lopsided follows it
+        self.assertRegex(HTML, r'list: \{[^}]*show: \["all", "mismatch", "prime", "upset"[,\]]')   # 1 Dec 2026: Lopsided follows it
         self.assertIn('upset: "Upset watch"', HTML)
 
     def test_the_star_reads_the_mark_not_the_filter(self):

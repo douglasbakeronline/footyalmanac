@@ -3463,6 +3463,35 @@ def edge_flag(g):
     return {"side": side, "odds": round(avg[j], 2), "best": round(max(best, avg[j]), 2), "opp": round(avg[o], 2),
             "fair": round(fair[j], 4), "model": round(p[side], 4), "rule": EDGE_RULE}
 
+# 24 Dec 2026 (Douglas: "find sports fixtures around the world on any given day
+# that are going to win, have good odds, and maybe even will win by a
+# considerable margin"): Mismatch, a Daily List filter. The `opp9` cut of
+# tools/prime_seasons.py, word for word: the model's pick (never the draw) in a
+# football-data league, its average price MISMATCH_ODDS, the other side at
+# MISMATCH_OPP or longer, whatever the model's number. Five seasons (2022-23 to
+# 24 Dec 2026, run 51503654402): 1,144 of 1,379 won, 786 by two goals or more,
+# +1.3% at the average price and +3.7% at the best, ahead at the best price in
+# all five. The home-only 1.20 to 1.30 version asked for first did not hold.
+# Unlike Edge it keeps no model bar and no blind-spot exclusion, because the
+# replay had neither. Display only; the model never sees a price.
+# claude/mismatch-filter-2026-12-24.md. Bump MISMATCH_RULE when it changes.
+MISMATCH_RULE, MISMATCH_ODDS, MISMATCH_OPP = 1, (1.10, 1.40), 9.0
+
+def mismatch_flag(g):
+    """The Mismatch mark for one football fixture as build.py writes it, in
+    edge_flag's shape so score.edge_record grades both, or None."""
+    p, mk = g.get("p") or {}, g.get("market") or {}
+    avg, fair = mk.get("avg"), mk.get("p")
+    if not p or not avg or not fair or len(avg) != 3 or not all(avg): return None
+    if g.get("unrated") or g.get("league") not in edge_leagues(): return None
+    side = max(p, key=p.get)
+    if side == "d": return None
+    j = "hda".index(side); o = 2 - j
+    if not MISMATCH_ODDS[0] <= avg[j] <= MISMATCH_ODDS[1] or avg[o] < MISMATCH_OPP: return None
+    best = (mk.get("best") or avg)[j]
+    return {"side": side, "odds": round(avg[j], 2), "best": round(max(best, avg[j]), 2), "opp": round(avg[o], 2),
+            "fair": round(fair[j], 4), "model": round(p[side], 4), "rule": MISMATCH_RULE}
+
 def model_fault(l):
     """Why a leg cannot sit on the Model card (31 Oct 2026), or None. The
     model's own value call: its number at or above the bookmakers'."""
