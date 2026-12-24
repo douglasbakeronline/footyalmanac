@@ -31,7 +31,8 @@ the site's gates (MIN_N picks judged, log loss better by MIN_GAIN, a day-
 resampled p(worse) of MAX_P_WORSE or less), on every pick AND on the picks the
 model rates TOP or better (the end readers bet), today AND as the record stood
 a week ago (rule 5's two passes, read from the record itself, so no pending
-file). It switches itself off the same way.
+file). It switches itself off the same way. One exception, Douglas's call on
+24 Dec 2026: the NBA's bookmakers' weight, on before MIN_N games (EARLY).
 
 What is applied: sports.py reads learning.json and rates its games through
 `rate` (the Elo sports: NFL, NBA, college sports, rugby, baseball). Football
@@ -67,6 +68,13 @@ MARKET = True          # the bookmakers' weight may be applied (False: learnt an
 # Families a pipeline takes its rating from this file for. sports.py is the
 # only hook so far; a family not here is learnt and reported, never applied.
 HOOKED = {"nfl", "nba", "wnba", "mlb", "ncaab", "cfb", "rugby"}
+
+# Families whose bookmakers' weight Douglas switched on before MIN_N priced
+# games were judged (24 Dec 2026: "Fine, just for NBA"). `early_on`: on while
+# the replay's gain is at or over MIN_GAIN on every game and at TOP+, off the
+# day it is not. Once both of the gate's passes hold MIN_N games the ordinary
+# gate decides alone. Take a family out of here to put it back behind the gate.
+EARLY = {"nba"}
 
 # Gates, as tune.py and sports.py.
 MIN_N, MAX_P_WORSE, MIN_GAIN = 250, 0.30, 0.0005
@@ -354,6 +362,15 @@ def learn_weight(rows, until=None, seed=""):
             "pass": bool(g_all["pass"] and g_top["pass"])}
 
 
+def early_on(fam, now, then):
+    """True while a family in EARLY takes its bookmakers' weight ahead of the
+    gate: today's read or last week's still holds under MIN_N judged games (on
+    every game or at TOP+), and today's gain is MIN_GAIN or better on both."""
+    if fam not in EARLY: return False
+    if min(g[k]["n"] for g in (now, then) for k in ("all", "top")) >= MIN_N: return False
+    return all((now[k]["gain"] or 0) >= MIN_GAIN for k in ("all", "top"))
+
+
 # ---------------------------------------------------------------------------
 # 1. tags
 # ---------------------------------------------------------------------------
@@ -427,15 +444,17 @@ def learn(today=None, ledger=None, sports_graded=None, pred_dir=None, groups_rec
         w_now, w_then = learn_weight(fk, seed=fam), learn_weight(fk, until=week_ago, seed=fam)
         hooked = fam in HOOKED
         off_on = bool(LIVE and off_now["pass"] and off_then["pass"])
-        w_on = bool(MARKET and w_now["pass"] and w_then["pass"] and w_now["w"] > 0)
+        early = early_on(fam, w_now, w_then)
+        w_on = bool(MARKET and ((w_now["pass"] and w_then["pass"]) or early) and w_now["w"] > 0)
         fams[fam] = {
             "offset": {**off_now, "passWeekAgo": off_then["pass"], "on": off_on, "applied": bool(off_on and hooked)},
-            "market": {**w_now, "passWeekAgo": w_then["pass"], "on": w_on, "applied": bool(w_on and hooked)},
+            "market": {**w_now, "passWeekAgo": w_then["pass"], "on": w_on, "applied": bool(w_on and hooked),
+                       "early": bool(w_on and early)},
             "hooked": hooked}
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "rule": RULE,
             "asOf": today.isoformat(),
             "gates": {"minN": MIN_N, "maxPWorse": MAX_P_WORSE, "minGain": MIN_GAIN, "top": TOP, "ridge": RIDGE,
-                      "live": LIVE, "market": MARKET},
+                      "live": LIVE, "market": MARKET, "early": sorted(EARLY)},
             "families": fams, "tags": tags(published_rows(L), today, groups_record)}
 
 
@@ -487,7 +506,7 @@ def rate(fam, p_home, fair=None, cfg=None):
 
 # ---------------------------------------------------------------------------
 
-HELD = ("on", "applied")
+HELD = ("on", "applied", "early")
 
 
 def hold(out, prev):
@@ -496,8 +515,11 @@ def hold(out, prev):
     off between builds, and a weight step moves every lined game's rating.
     So what the first build of a day decided (on or off, the offset, the
     weight) stands for that day: later builds refresh the evidence beside it
-    and say `held`. A new day, a new RULE or no earlier file decides afresh."""
+    and say `held`. A new day, a new RULE, a change to EARLY or no earlier
+    file decides afresh."""
     if not isinstance(prev, dict) or prev.get("rule") != out["rule"] or prev.get("asOf") != out["asOf"]:
+        return out
+    if (prev.get("gates") or {}).get("early", []) != (out.get("gates") or {}).get("early", []):
         return out
     for fam, f in out["families"].items():
         p = (prev.get("families") or {}).get(fam)
@@ -517,7 +539,7 @@ def lines(out):
         o, m = f["offset"], f["market"]
         def read(g):
             return "no picks judged" if not g["n"] else f"{g['n']} judged, {g['gain']:+.4f}, p(worse) {g['pWorse']:.2f}"
-        state = lambda x: "ON" if x["applied"] else "passes, no hook yet" if x["on"] else "off"
+        state = lambda x: "ON (early, the owner's call)" if x["applied"] and x.get("early") else "ON" if x["applied"] else "passes, no hook yet" if x["on"] else "off"
         yield (f"  {fam}: live correction {o['value']:+.3f} on {o['picks']} picks ({read(o['all'])}; "
                f"{int(TOP * 100)}%+ {read(o['top'])}) -> {state(o)}")
         if m["priced"]:

@@ -33,7 +33,7 @@ blind-spot exclusions and no draws, no tennis qualifying rounds, and a
 ranked international must clear its bar before the FIFA ranking too. Raised
 from 75% on 29 Sep 2026 at Douglas's request (`claude/ranking-review.md`). Every
 row shows its tested rate (tennis: the live own-band rate once a band has 30 graded picks, else no chip, 26 Oct 2026). See `claude/multi-sport.md`. It is the
-model's own independent read, with no bookmaker input, by Douglas's decision; since 9 Dec 2026, also his decision, an Elo-sport game's rating may be the learning loop's (`learn.py`: today a college basketball game with a money line is rated at the bookmakers' fair chance, the model's own number kept beside it, `claude/learning-loop-2026-12-09.md`).
+model's own independent read, with no bookmaker input, by Douglas's decision; since 9 Dec 2026, also his decision, an Elo-sport game's rating may be the learning loop's (`learn.py`: today a college basketball game with a money line is rated at the bookmakers' fair chance, and since 24 Dec 2026 an NBA game at a blend of the model and that chance, the model's own number kept beside it, `claude/learning-loop-2026-12-09.md`).
 The full board sits one tap behind it.
 
 ## Working as an AI agent
@@ -105,6 +105,7 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/nba-blend-early-2026-12-24.md` | The NBA rated at a blend of the model and the bookmakers' line before the learning loop's 250-game minimum (Douglas, 24 Dec 2026, after the night of 23 Dec): `learn.EARLY`, `early_on`, what waives and what does not, when the gate takes over, the evidence. Read before touching the NBA's rating or adding a family to `EARLY`. |
 | `claude/flags-that-work-2026-12-24.md` | Every row mark graded and cut to the ones the record backs (Douglas, 24 Dec 2026): the Bookies mark and the ⭐ at 5 points (`BOOK_GAP`), the line under the row, order and slip checker at 10 (`BOOK_DOUBT`), the opposition mark (`oppMark`), what came off the row and why, what still reads the context check. Overtakes the older notes on those marks. Read before adding, moving or removing any mark on a row. |
 | `claude/mailer-accuracy-2026-12-24.md` | What the emails claim against what they carried (24 Dec 2026, Douglas): the Weekly Record counts the picks in the kept emails (`week_sent`; 12-18 Dec 70 of 77, not 151 of 156), the morning email says how many picks the news check had read (`news_line`), overnight starts carry their day (`when_on`); the 28-morning read. Read before touching the weekly headline. |
 | `claude/glance-every-sport-2026-12-24.md` | At a glance on Football, Tennis and every sport tab, drawing the filtered games of the day in view (`tabGlance`, `glanceDay`, `glanceEl`), and the one set of confidence filters, All / 70%+ / 80%+ / 90%+, on every page (`BANDS`, `BAND_WAS`; Douglas, 24 Dec 2026). Read before touching a confidence band, the clock or its swipe. |
@@ -616,7 +617,8 @@ These were each learned the hard way. Do not break them without asking.
    site's one honest claim is that its numbers were published in advance.
    One stated exception (Douglas, 9 Dec 2026): `learn.py`'s live correction
    and bookmakers' weight are learnt from the published record, walk-forward,
-   damped and gated, and applied on top of a model; no model constant is
+   damped and gated (the NBA's weight on ahead of the 250-game minimum since
+   24 Dec 2026, Douglas's call for the NBA alone, `learn.EARLY`), and applied on top of a model; no model constant is
    ever fitted there, and the Elo sports' `--refit` judges on this season's
    games replayed, as football's Monday refit does.
 2. **Every model comparison is paired and bootstrapped.** Two log losses near
