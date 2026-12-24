@@ -2290,6 +2290,7 @@ footer b{color:var(--ink-2)}
 .mb-top b{font-family:var(--f-display);font-weight:400;font-size:24px;letter-spacing:.02em;text-transform:uppercase}
 .mb-top .src{margin-left:auto;font:var(--t-xs)/1.2 var(--f-num);color:#cfc5b3}
 .mb-sum{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--cover-ink)}
+.mb-sum.three{grid-template-columns:repeat(3,1fr)}
 .mb-sum > div{padding:10px 8px;border-right:1px solid var(--rule);min-width:0}
 .mb-sum > div:last-child{border-right:0}
 .mb-sum .l{display:block;font:700 10.5px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
@@ -2330,6 +2331,7 @@ footer b{color:var(--ink-2)}
 .mb-key i{display:inline-block;width:12px;height:8px;margin-right:5px;vertical-align:0;background:var(--home);border-radius:2px}
 .mb-key i.tick{height:2px;background:var(--cover-ink);vertical-align:3px}
 .mb-mult{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mb-mult.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mb-mult > div{min-width:0}
 .mb-mult b{display:block;font:700 var(--t-xs)/1.2 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
 .mb-mult .n{display:block;font:600 var(--t-md)/1.2 var(--f-num);margin:2px 0 4px}
@@ -2468,7 +2470,7 @@ footer b{color:var(--ink-2)}
 <section class="m-lede">
   <div class="m-label">The Mailer</div>
   <h2>The Daily List, in your inbox</h2>
-  <p>Every morning at 7: the day's Daily List, strongest first, with the Daily 2x, the Card and the Edge picks, and the day's Scale bets if you want them. Every pick is graded in public the morning after.</p>
+  <p>Every morning at 7: the day's Daily List, strongest first, with the Daily 2x and the Edge picks, and the day's Scale bets if you want them. Every pick is graded in public the morning after.</p>
 </section>
 
 <div class="mailer">
@@ -2479,7 +2481,7 @@ footer b{color:var(--ink-2)}
     </div>
     <fieldset style="border:0;margin:0;padding:0">
       <legend class="m-label" style="padding:0;margin-bottom:6px">What you get</legend>
-      <label class="m-opt"><input type="checkbox" name="daily" checked><span><b>The Daily List</b> <em>· every morning at 7</em><small>The day's list picks, strongest first, with times and William Hill's prices; the Daily 2x, the Card and the Edge picks.</small></span></label>
+      <label class="m-opt"><input type="checkbox" name="daily" checked><span><b>The Daily List</b> <em>· every morning at 7</em><small>The day's list picks, strongest first, with times and William Hill's prices; the Daily 2x and the Edge picks.</small></span></label>
       <label class="m-opt"><input type="checkbox" name="scale"><span><b>Scale</b><span class="m-tag">Beta</span><small>The day's bigger-odds bet, inside the daily email.</small></span></label>
       <label class="m-opt"><input type="checkbox" name="sunday" checked><span><b>Weekly Record</b> <em>· Saturday mornings</em><small>How the week's list went, each card's week, and the list at real prices.</small></span></label>
     </fieldset>
@@ -2533,7 +2535,7 @@ footer b{color:var(--ink-2)}
       <ol>
         <li>The Daily List, strongest first: time, the model's chance, the tested rate and William Hill's price, short prices marked.</li>
         <li>The Daily 2x: one slip a day, each pick and the price at William Hill.</li>
-        <li>The Card, with its stake, or the reason there is none today; then the day's Edge picks.</li>
+        <li>The day's Edge picks: football favourites priced against a clear outsider.</li>
         <li>The Scale bets, if you've chosen them: the list's winners with a second condition, for bigger odds.</li>
       </ol>
     </div>
@@ -3980,7 +3982,7 @@ function slipFlags(legs){
   const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const out = [], names = a => a.map(l => e(l.pick)).join(", ");
   if(legs.length > SLIP_LEGS_MAX)
-    out.push(`<b>${legs.length} legs.</b> The Card and the slip on the Bets tab stop at ${SLIP_LEGS_MAX}. Every leg past that is one more way to lose the lot.`);
+    out.push(`<b>${legs.length} legs.</b> The slips tested here stopped at ${SLIP_LEGS_MAX}. Every leg past that is one more way to lose the lot.`);
   const short = legs.filter(l => l.short);
   if(short.length){
     const m = short.reduce((a, l) => a * l.px, 1), one = short.length === 1;
@@ -7221,6 +7223,7 @@ function ogStatus(g){
     const say = s === "locked" ? `frozen at its first kick-off (${lk}): the version in the record`
       : s === "late" ? `added after the window locked, from games not yet started; locked as it is`
       : s === "underway" ? `under way: leave it, the result shows here once every pick has finished`
+      : !cardOn() ? `published before the Card was stopped and kept as it was shown. It starts at ${lk} and is graded with the rest of the record; if you had not placed it, leave it`
       : `open until its first kick-off at ${lk}. Place it any time before then; it only changes if a pick fails the rule, and the reason is logged below`;
     return `<div class="og-st"><b class="${s}">${OG_STATUS[s] || s}</b><span>${say}</span></div>`;
   }
@@ -7417,7 +7420,7 @@ function ogCard(g){
         return g.bookOdds ? `<span class="best">${g.bookOdds.toFixed(2)} at ${ogEsc(g.book || "the bookmaker")} · £${(u * g.bookOdds).toFixed(2)}</span>` : g.bestOdds && g.bestOdds > g.odds + 0.005 ? `<span class="best">${g.bestOdds.toFixed(2)} at best prices · £${(u * g.bestOdds).toFixed(2)}</span>` : ""; })()}</div></div>
     ${ogStatus(g)}${card ? ogPlacedNote(g, OG_DAY) : ""}
     <div class="og-k"><span class="og-k-l">All ${n} land</span>${ogFigures(g)}</div>
-    <div>${legs}</div>${card || paper ? ogBooks(g) : ""}${card ? ogBench(g) : ""}${card && g.status !== "underway" ? `<div class="og-pl"><button type="button" class="og-placed-btn${ogPlaced(g, OG_DAY) ? " on" : ""}" data-slot="${ogEsc(ogSlotKey(g, OG_DAY))}">${ogPlaced(g, OG_DAY) ? "Placed ✓ (tap to undo)" : "Mark as placed"}</button></div>` : ""}
+    <div>${legs}</div>${card || paper ? ogBooks(g) : ""}${card ? ogBench(g) : ""}${card && g.status !== "underway" && (cardOn() || ogPlaced(g, OG_DAY)) ? `<div class="og-pl"><button type="button" class="og-placed-btn${ogPlaced(g, OG_DAY) ? " on" : ""}" data-slot="${ogEsc(ogSlotKey(g, OG_DAY))}">${ogPlaced(g, OG_DAY) ? "Placed ✓ (tap to undo)" : "Mark as placed"}</button></div>` : ""}
     <div class="og-f">${g.span ? "<b>Two days.</b> Nothing on the first day made a group, so this one takes the next day's picks too, under the same rule. Place it before its first pick starts; it settles when the last one finishes. " : ""}${g.wide ? "<b>Wider rule.</b> Nothing in this window cleared the full rule, so this group takes three to five picks priced 1.08 to 2.10 at the bookmakers' ${Math.round((((OG.rules || {}).card || {}).wideFairMin || 0.6) * 100)}%+, the model still within 5 points of them. Rebuilt on every build until the window locks, and replaced by a full-rule group if one can be made. Graded apart. " : ""}${started ? `<b>${started} of ${g.legs.length} already started</b>, so this group can no longer be placed as it stands. ` : ""}${!paper && g.basis === "model" ? (g.rule >= 13 ? "Each pick is chosen on the model's number alone, and the group's chance is the model's own. " : "Each pick is one the model rates at or above the bookmakers' chance, and the group's chance is the model's own. ") : ""}${daily ? `<b>One 2x a day.</b> The model's strongest picks priced 1.10 or more, the Daily List first, then the reserve, then the day's strongest football, then other sports, college sports left out, added until the slip pays 2x.${g.short ? " <b>Today nothing more qualified, so this slip pays under 2x.</b>" : ""} Graded on its own line. ` : listPaper ? `<b>The list's picks.</b> ${g.name === "List long" ? "Any price, up to ten picks" : "Priced 1.15+, up to six picks"}, strongest first, until the slip pays 2x. Each pick's chance shown is the model's; the Tested figure is the ledger's landed rate for each pick's sport and price band, multiplied. Graded on its own line. ` : paper ? "<b>On paper.</b> Each pick's chance is the model's own, and each pick is one the model rates at or above the bookmakers' chance. Graded like the card, never staked. " : mult && g.basis !== "model" ? "Each pick's chance is the bookmakers' own (the price less their margin); the model only vetoes picks it rates well above the market. " : ""}${g.estimates ? `${g.estimates} of ${g.legs.length} price${g.estimates === 1 ? " is marked est.: estimated" : "s are marked est.: estimated"} from the model, not a bookmaker price (the model's price less a typical margin; no bookmaker price found yet).` : "Every price is a bookmaker average, read at the time shown."}${g.legs.some(l => l.stale) ? " A \"last price\" could not be read this build, so the last confirmed price stands." : ""}</div></article>`;
 }
 
@@ -7758,12 +7761,14 @@ function tbRecord(){
   const ret = x => { if(!x || !x.settled) return "–"; const [n, st, rt] = units(x); return `${sgn(n)} on ${st} (${pc(rt, st)})`; };
   const down = k.settled && units(k)[0] < 0;
   const zr = k.z == null ? null : Math.round(k.z * 10) / 10 || 0;
-  const verdict = zr == null ? ["", "No settled groups yet."]
+  const off = stoppedOn("card");
+  const verdict = off && zr != null ? ["", `Stopped on ${off} after ${k.settled} groups: ${k.won} won against ${k.expected.toFixed(1)} expected. No new groups are built.`]
+    : zr == null ? ["", "No settled groups yet."]
     : zr <= -fz && k.settled >= fn ? ["bad", `Under the floor: ${fz} standard errors under expected on ${k.settled} groups. The rule is retired.`]
     : zr < 0 ? ["warn", `Winning a little less often than expected (${zr.toFixed(1)} standard errors), inside normal luck. It is retired at ${fz} under on ${fn}+ groups.`]
     : down ? ["warn", `Winning as often as expected (${zr > 0 ? "+" : ""}${zr.toFixed(1)} standard errors), but that is not enough to make money at these prices.`]
     : ["ok", `Winning as often as expected or better (${zr > 0 ? "+" : ""}${zr.toFixed(1)} standard errors), and ahead. It is retired only at ${fz} under on ${fn}+ groups.`];
-  const ruleLine = live ? `<p class="tb-rule-line"><b>Card rule ${C.rule}</b>${liveFrom ? `, from ${liveFrom}` : ""}: ${ogEsc(RULE_WHAT[String(C.rule)] || "the current rule")}. The figures below are this rule's own groups; every rule since 25 Oct is under More numbers.</p>` : "";
+  const ruleLine = live ? `<p class="tb-rule-line"><b>Card rule ${C.rule}</b>${liveFrom ? `, from ${liveFrom}` : ""}: ${ogEsc(RULE_WHAT[String(C.rule)] || "the current rule")}. The figures ${off ? "here" : "below"} are this rule's own groups; every rule since 25 Oct is under More numbers.</p>` : "";
   // 23 Nov 2026 (UX release 6): the won / lost / return headline is the Card's ledger, under the card;
   // the verdict, the sport table and More numbers stay here.
   const head = ruleLine + (k.settled ? `
@@ -7776,10 +7781,10 @@ function tbRecord(){
     const st = t.tripwire ? ["bad", "Coming off"] : u.z != null && u.z <= -fz ? ["bad", `Watch: ${Math.max(fn - u.legs, 0)} more legs${at} decide`]
       : t.atFloor && t.z != null && t.z < 0 ? ["warn", `Under; judged at ${pct(t.floor)}%+ (${u.legs} so far)`]
       : t.z != null && t.z < 0 ? ["warn", "Slightly under"] : ["ok", "On or above"];
-    return `<tr><th>${ogEsc(OG_SPORT[s_] || s_)}</th><td>${t.landed} / ${t.legs}</td><td>${pct(t.rate)}%</td><td>${pct(t.quoted)}%</td><td><span class="tb-st ${st[0]}">${st[1]}</span></td></tr>`; }).join("");
+    return `<tr><th>${ogEsc(OG_SPORT[s_] || s_)}</th><td>${t.landed} / ${t.legs}</td><td>${pct(t.rate)}%</td><td>${pct(t.quoted)}%</td>${off ? "" : `<td><span class="tb-st ${st[0]}">${st[1]}</span></td>`}</tr>`; }).join("");
   const sportTbl = sp.length ? `<table class="tb-tbl"><caption>Picks by sport, ${live ? `rule ${C.rule}'s groups` : "every group"}</caption>
-      <thead><tr><th>Sport</th><th>Landed</th><th>Rate</th><th>Expected</th><th></th></tr></thead><tbody>${sportRows}</tbody></table>
-    <p class="tb-note">A sport comes off the Card when it lands ${fz} standard errors under expected over ${fn}+ legs${sp.some(([, t]) => t.atFloor) ? "; a sport with its own floor counts only the picks that floor would take today" : ""}.</p>` : "";
+      <thead><tr><th>Sport</th><th>Landed</th><th>Rate</th><th>Expected</th>${off ? "" : "<th></th>"}</tr></thead><tbody>${sportRows}</tbody></table>
+    ${off ? "" : `<p class="tb-note">A sport comes off the Card when it lands ${fz} standard errors under expected over ${fn}+ legs${sp.some(([, t]) => t.atFloor) ? "; a sport with its own floor counts only the picks that floor would take today" : ""}.</p>`}` : "";
   const wl = x => x && x.settled ? `${x.won} of ${x.settled}` : "–";
   const more = [];
   if(live && R.card && R.card.settled) more.push(["The Card, every rule since 25 Oct", wl(R.card), ret(R.card)]);
@@ -8060,7 +8065,8 @@ function ledScrollAll(){
 // A Card day tapped: open its fold in the day-by-day results and go to it
 function ledFold(d){
   const f = document.querySelector(`.og-rd[data-date="${d}"]`); if(!f) return false;
-  f.open = true; scrollClear(f); return true;
+  for(let p = f; p; p = p.parentElement.closest("details")) p.open = true;
+  scrollClear(f); return true;
 }
 document.addEventListener("click", e => {
   const r = e.target.closest(".led [data-led-range]");
@@ -8074,7 +8080,7 @@ document.addEventListener("click", e => {
 // Open a card's ledger and go to it (a Cards board row, or an address with ?card=)
 function ledGo(id){
   const el = document.getElementById("led-" + id); if(!el) return;
-  const f = el.closest("details"); if(f) f.open = true;
+  for(let f = el.closest("details"); f; f = f.parentElement.closest("details")) f.open = true;
   scrollClear(el);
 }
 // The detail under the strip for a day of groups (Daily 2x, List card)
@@ -8148,6 +8154,7 @@ const LEDGER_CARDS = {
     title: "The slip's record", sub: "one unit on every slip", view0: "today",
     ok: () => !!SLIP,
     ranges: () => [["all", "All"], ["live", "Live"], ["14", "Last 14 days"]],
+    def: () => SLIP.retired ? "live" : "all",     // the record it ended on: the slips it published
     since: () => SLIP && SLIP.from ? fmtShort(SLIP.from) : "",
     view(r){
       const rec = (SLIP.record && SLIP.record.recent) || [];
@@ -8285,7 +8292,9 @@ function ledSpark(rows){
   return `<svg class="cb-spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}"/><polyline class="${ledCls(c)}" points="${v.map((y, i) => X(i).toFixed(1) + "," + Y(y).toFixed(1)).join(" ")}"/><circle class="${ledCls(c)}" cx="${X(v.length - 1).toFixed(1)}" cy="${Y(c).toFixed(1)}" r="2.2"/></svg>`;
 }
 function cardsBoard(){
-  const rows = LED_ORDER.map(([id, name]) => {
+  // a stopped card keeps its row, after the ones still in play
+  const order = LED_ORDER.filter(([id]) => !stoppedOn(id)).concat(LED_ORDER.filter(([id]) => stoppedOn(id)));
+  const rows = order.map(([id, name]) => {
     const C = LEDGER_CARDS[id];
     if(!C.ok()) return `<tr class="quiet"><th scope="row">${name}</th><td colspan="6">No record in this build${id === "racing" ? " (the racing feed sends no results yet)" : ""}.</td></tr>`;
     // the live record wherever a card has one (its own rule, or its days since it went live), else everything
@@ -8294,7 +8303,7 @@ function cardsBoard(){
     const short = x => x.short != null ? x.short : x.staked ? `${ledPc(x.net, x.staked)} (${ledSign(x.net)} units)` : "";
     const ret = short(h) || "–";
     const href = `#${C.view0}?card=${id}`;
-    return `<tr><th scope="row"><a href="${href}" data-led-go="${id}">${name}</a>${def === "live" && id === "card" ? `<small>rule ${ledCardRule()}</small>` : def === "live" ? "<small>live only</small>" : ""}</th>
+    return `<tr><th scope="row"><a href="${href}" data-led-go="${id}">${name}</a>${stoppedOn(id) ? `<small>stopped ${stoppedOn(id)}</small>` : def === "live" && id === "card" ? `<small>rule ${ledCardRule()}</small>` : def === "live" ? "<small>live only</small>" : ""}</th>
       <td>${ogEsc(C.since() || "–")}</td><td class="n">${h.settled}${h.pending ? `<small>${h.pending} to settle</small>` : ""}</td>
       <td class="n">${h.settled ? `${h.won} v ${h.exp != null ? h.exp.toFixed(1) : "–"}` : "–"}</td>
       <td class="r">${h.settled ? ogEsc(ret) : "–"}</td>
@@ -8305,7 +8314,7 @@ function cardsBoard(){
     <p class="led-sub">Each card's own record, as its tracker shows it: won against the number expected, the return at the stakes its page uses, the last fortnight and its profit line. A row opens that card's tracker.</p>
     <div class="cb-wrap"><table class="tb-tbl cb-tbl"><thead><tr><th>Card</th><th>Live since</th><th>Settled</th><th>Won v expected</th><th>Return at its stakes</th><th>Last 14 days</th><th>Profit</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
-    <p class="tb-note">Each row is the card's live record: the Card under its current rule (every rule since 25 Oct is a range on its tracker), the slip, the Edge picks and Scale since they went live (their replayed days are a range on each tracker). Read the cards side by side here, never one card's good week against another's.</p></section>`;
+    <p class="tb-note">Each row is the card's live record: the Card under its current rule (every rule since 25 Oct is a range on its tracker), the slip, the Edge picks and Scale since they went live (their replayed days are a range on each tracker). ${stoppedOn("card") ? "The Card and the slip are stopped: no new groups, their records kept as they ended. " : ""}Read the cards side by side here, never one card's good week against another's.</p></section>`;
 }
 
 /* 10 Nov 2026, Douglas ("accurate signalled bets to put on as I'm on the
@@ -8337,6 +8346,14 @@ function sigEdgeEvidence(){
   const e = RS && RS.edge && RS.edge.all;
   return `Tested over five seasons: 388 of 459 won, ${"+"}5.4% at the best price, +3.0% at the average.${e && e.n ? ` On this site ${e.won} of ${e.n}, ${sigPct(e.returnBest)} at the best.` : ""} Take the best price.`;
 }
+// 24 Dec 2026 (Douglas): the Card is stopped and the slip retired. The build says so
+// (rules.card.on, slip.js `retired`); their records stay, under Stopped at the foot of
+// Bets and at the foot of the Cards board. claude/card-stopped-2026-12-24.md
+function cardOn(){ return (((OG && OG.rules) || {}).card || {}).on !== false; }
+function stoppedOn(id){
+  const d = id === "card" ? (cardOn() ? null : OG.rules.card.stopped) : id === "slip" ? (SLIP && SLIP.retired) : null;
+  return d ? fmtShort(d) : "";
+}
 function sigList(now){
   const out = [], skip = [];
   const C = (OG && OG.rules && OG.rules.card) || {}, B = C.book || "William Hill";
@@ -8362,7 +8379,7 @@ function sigList(now){
       why: `Bookmakers give it ${pct(two[0].fair * two[1].fair)}% to land.`,
       ev: "Tested over five seasons: 170 of 252 doubles won, +4.6% at the best price, +0.1% at the average, ahead in four seasons of five. Take the best price."});
   });
-  ((OG && OG.days) || []).forEach(d => d.groups.forEach(g => {
+  if(cardOn()) ((OG && OG.days) || []).forEach(d => d.groups.forEach(g => {
     if(!String(g.name).startsWith("Card") || g.late || g.status === "underway" || g.status === "locked") return;
     const t = sigFirst(g); if(!(t > now)) return;
     const all = g.legs.every(l => (l.bookOdds || {})[B]);
@@ -8641,6 +8658,14 @@ function placeHabit(t) {
   return `<b>Place once, before the first start.</b> Nearer it than not: ${why} The price gives no reason to wait or to hurry: ${on}, the first and the last pre-start prices paid about the same.`;
 }
 
+/* 24 Dec 2026: what is stopped, at the foot of the open part of Bets: any Card group
+   published before the stop until it settles, then both records in closed folds. */
+function stoppedSection(last){
+  return `<section class="tb-win tb-stopped"><h3 class="tb-h">Stopped <small>no new groups; the records stay</small></h3>
+    <p class="tb-snap">The Card and the slip were stopped on ${stoppedOn("card")}: both won less often than their own numbers said they would. Nothing here is a bet to place.</p>
+    ${last.length ? `<details class="tb-older"><summary>${last.length === 1 ? "The last Card group" : `The last ${last.length} Card groups`}, published before the stop and still to be graded</summary><div class="og-grid">${last.map(ogCard).join("")}</div></details>` : ""}
+    ${ledgerFold("card")}${ledgerFold("slip")}</section>`;
+}
 function renderToday(){
   const host = $("#today"); if(!host) return;
   if(!OG || !(OG.days || []).length){
@@ -8680,8 +8705,11 @@ function renderToday(){
   // 23 Nov 2026 (UX release 2): Sport only on Bets, and it never breaks a group apart: a group
   // (the Card, the Daily 2x, the List card, the slip) shows when any of its picks is in the
   // chosen sports; the Edge picks list and the Card's other picks filter their rows.
-  const slipDay = SLIP && (SLIP.days || []).find(d => d.date === day.date);
-  const units = [...day.groups.filter(g => g.status !== "underway" || isCard(g) || isModel(g) || isList(g)).map(g => (g.legs || []).map(l => l.sport)),
+  const on = cardOn(), slipOn = !stoppedOn("slip");
+  const lastCard = on ? [] : day.groups.filter(isCard).filter(betsOk);     // published before the stop, still to settle
+  const nDay = d => on ? nCard(d) : d.groups.filter(g => !isModel(g) && !isCard(g) && g.status !== "underway").length;
+  const slipDay = slipOn && SLIP && (SLIP.days || []).find(d => d.date === day.date);
+  const units = [...day.groups.filter(g => on || !isCard(g)).filter(g => g.status !== "underway" || isCard(g) || isModel(g) || isList(g)).map(g => (g.legs || []).map(l => l.sport)),
     ...(slipDay && slipDay.slip ? [slipDay.slip.legs.map(l => l.sport)] : []),
     ...((D.days.find(d => d.date === day.date) || {games: []}).games.filter(g => g.edge).map(() => ["football"]))];
   const bsCount = {};
@@ -8690,26 +8718,27 @@ function renderToday(){
   const bsKeys = Object.keys(bsCount).sort((a, b) => bsCount[b] - bsCount[a] || sportLabel(a).localeCompare(sportLabel(b)));
   const betsBar = filterBar("today", {sports: {opts: bsKeys.map(k => ({k, n: bsCount[k]})), total: units.length},
     count: {shown: units.filter(u => !BETS_SPORTS.length || u.some(k => BETS_SPORTS.includes(k))).length, total: units.length, noun: units.length === 1 ? "group or pick" : "groups and picks"}});
-  host.innerHTML = `<div class="lede"><h2>Bets</h2><p>Today's slips first: the 2x, the Card, the List card, the slip and Edge picks, each with its record. The rules, the logs and the full scoreboard are folded at the foot.</p></div>${weekNext()}
+  host.innerHTML = `<div class="lede"><h2>Bets</h2><p>${on ? "Today's slips first: the 2x, the Card, the List card, the slip and Edge picks" : "Today's bets first: the 2x, the List card and the Edge picks"}, each with its record. ${on ? "The rules, the logs and the full scoreboard are folded at the foot." : `The Card and the slip were stopped on ${stoppedOn("card")}; their records are at the foot.`}</p></div>${weekNext()}
     <p class="tb-snap">Prices are a snapshot: each shows when it was read (UK time) and, on a group you can still place, is marked <b>stale</b> after ${OG_STALE_H} hours, meaning it may have moved: check it before placing anything. A locked group keeps the price it was locked with.</p>
-    <div class="og-days">${dayRibbon("today", OG.days.map(d => ({d: d.date, n: nCard(d), none: !nCard(d)})), day.date)}
+    <div class="og-days">${dayRibbon("today", OG.days.map(d => ({d: d.date, n: nDay(d), none: !nDay(d)})), day.date)}
       <label class="og-stake">Stake £<input id="tbStake" type="number" min="1" step="1" value="${ogStake()}" inputmode="decimal"></label></div>
     ${betsBar}
     ${dailySection(day)}
-    ${wins.map(winHtml).join("")}
-    <section class="tb-win tb-ledger">${ledger("card")}</section>
+    ${on ? `${wins.map(winHtml).join("")}
+    <section class="tb-win tb-ledger">${ledger("card")}</section>` : ""}
     <!-- 17 Nov 2026, Douglas: "at least one or two cards a day just made up of the daily list picks ... having no cards is awful". The List card, in the open. -->
     <section class="tb-win tb-list"><h3 class="tb-h">The List card <small>the Daily List's own picks combined to 2x; on trial, each with its tested chance</small></h3>
       ${lists.length ? `<div class="og-grid">${lists.map(ogCard).join("")}</div>`
         : listsAll.length ? betsEmpty("List card") : `<div class="empty">No List card on ${fmtDay(day.date)} yet: the Daily List's picks priced 1.10 or more (college sports left out) don't reach 2x in ten. It is rebuilt on every build as prices and picks arrive.</div>`}
       <p class="tb-snap"><b>How it is built.</b> The Daily List's picks with a bookmaker price, college sports left out, the model's strongest first, added one at a time until the slip pays 2x: the <b>List 2x</b> from picks at 1.15 or more (up to six), and when that cannot be made the <b>List long</b> from picks at 1.10 or more (up to ten; any price until 6 Dec, when the floor every slip here now keeps went in: a pick under 1.10 adds pennies and is one more way to lose). "Tested" is the chance it lands on the ledger's own landed rates by sport and price band; "Model" is the model's. The pattern review behind it (17 Nov): the list lands as quoted in every cut, by sport, side, band, price, day and time, so this is the list's winners combined, not a value rule, and every extra pick adds the bookmaker's margin again. Graded apart (List 2x and List long on their own lines); staking is yours.</p>
       ${ledgerFold("list")}</section>
-    ${slipSection(day.date)}
+    ${slipOn ? slipSection(day.date) : ""}
     ${edgeSection(day.date)}
+    ${on ? "" : stoppedSection(lastCard)}
     <!-- 27 Nov 2026 (Douglas: the Bets tab tidied, what to place first): the Card's rule, the
          old-rule and paper groups, the re-check log, the scoreboard and the October rules sit in one fold. -->
     <details class="how tb-tail"><summary>Rules, logs and the scoreboard</summary>
-    <details class="how tb-rule tb-part"><summary>The Card: its rule in full</summary><div class="lede">
+    <details class="how tb-rule tb-part"><summary>The Card: its rule in full${on ? "" : ", as it ran"}</summary><div class="lede">
       ${C.modelRule ? `<p><b>The model's own picks</b> (from 11 Nov 2026). ${(C.build || []).length === 1 ? `Up to three groups a day from different fixtures, each paying <b>2x or more</b> (the 3x was dropped on 11 Nov: replayed on five football seasons and the last fortnight, it lost in three seasons of four and dragged the card down), from every game
       kicking off between 07:00 and 07:00 the next morning, three to five picks each.` : `Up to six groups a day from different fixtures, paying <b>2x or more</b> or <b>3x or more</b>, from every game
       kicking off between 07:00 and 07:00 the next morning, three to five picks each.`} Every pick is one the model rates ${pct(C.fairMin || 0.6)}%+${C.modelEdge == null ? " (the model's number alone: no comparison with the bookmakers' chance, no condition on the opposition's price)" : " and at or above the bookmakers' own chance"}, priced 1.15 to 1.90 by a bookmaker,
@@ -8721,14 +8750,14 @@ function renderToday(){
       live record, a tennis pick needs the model and its tested rate both at 85%+ (75% from 29 Oct to 11 Nov 2026), and a football pick comes from the core leagues with the model 5 to 10 points under the bookmakers' chance (29 Oct 2026: only those legs landed above their quote on the archive, and groups built from wider-league picks lost on the replay; 31 Oct: 10+ under lost on every sample) and the opposition priced 9 or longer (6 Nov 2026: on last season's replay favourites with the opposition at 9+ landed 84% against 76% quoted, and with the opposition under 6 they landed below quote; the opposition's price is shown on every pick). Cards are built for today and the next three days. There is no clock: a group is open until its first kick-off, place it any time before, and it only changes if a pick fails the rule (the reason is logged). At its first kick-off it is frozen as published and that is what the record grades.
       Prices are written for ${ogEsc(C.book || "William Hill")}; a pick ${ogEsc(C.book || "William Hill")} doesn't offer says so and names who does, and each group carries substitutes for a pick you can't get.
       A day the full rule leaves empty gets a <b>wider-rule</b> group (three to five picks, 1.08 to 2.10, bookmakers ${Math.round((((OG.rules || {}).card || {}).wideFairMin || 0.6) * 100)}%+), marked and graded apart.</p>`}</div>
-    <ol class="tb-play">
+    ${!on ? "" : `<ol class="tb-play">
       <li>${placeHabit(OG.timing)} A pick that isn't offered takes a substitute from its group; never merge two groups.</li>
       <li><b>Stake flat.</b> ${(C.build || []).length === 1 ? "Two units on each 2x, every day the same; the stake box below is one unit. Up to three groups a day, each from different fixtures." : "Two units on each 2x, one on each 3x, every day the same; the stake box below is one unit. Up to six groups a day, each from different fixtures."}</li>
       <li><b>Leave it.</b> No checking mid-game, no cash out, no topping up. Results show here once every pick has finished.</li>
       <li><b>Only the card.</b> And the Edge picks below; nothing else.</li>
       <li><b>Best price.</b> Use the bookmaker shown beside each pick.</li>
       <li><b>Review weekly.</b> Read the scoreboard on Mondays; change nothing mid-week.</li>
-    </ol></details>
+    </ol>`}</details>
     ${other.length ? `<details class="tb-older"><summary>${other.length} group${other.length === 1 ? "" : "s"} from the old rules, published before the card (not recommended)</summary>
       <div class="og-grid">${other.map(ogCard).join("")}</div></details>` : ""}
     <!-- 11 Nov 2026: the Card is the model's own picks (rule 7), so the paper Model card is no longer built; the fold shows only on a day that still has one. -->
@@ -8739,7 +8768,7 @@ function renderToday(){
 
     <!-- 10 Nov 2026, Douglas: Leave these out, Check a slip and the Accumulator removed ("Remove these sections"). -->
     ${ogLog(day)}
-    <h3 class="tb-h">Is it working? <small>read on Mondays · every card side by side on <a href="./#results?board=cards" data-goto="results">How it went</a></small></h3>
+    <h3 class="tb-h">${on ? "Is it working?" : "The Card's final figures"} <small>${on ? "read on Mondays" : `stopped ${stoppedOn("card")}`} · every card side by side on <a href="./#results?board=cards" data-goto="results">How it went</a></small></h3>
     ${tbRecord()}
     ${ogRecord(true)}
     <details class="how tb-why-rules"><summary>Why these rules: the weekend of 24-25 October</summary>
@@ -9524,7 +9553,8 @@ function renderMailbox(){
     const rec = [];
     if(d.daily) rec.push(`the Daily 2x (${d.daily.legs.length} picks) ${d.daily.st === "won" ? "won" : d.daily.st === "lost" ? "lost" : "is still to finish"}`);
     (d.cards || []).forEach(g => rec.push(`the ${esc(g.name)} ${g.st === "won" ? "won" : g.st === "lost" ? "lost" : "is still to finish"}`));
-    if(!(d.cards || []).length) rec.push("no Card group");
+    const hadCard = (d.cards || []).length || d.cardShort;     // from 24 Dec 2026 the email has no Card section
+    if(hadCard && !(d.cards || []).length) rec.push("no Card group");
     if((d.edge || []).length) rec.push(`${s.edge.won} of ${s.edge.won + s.edge.lost || s.edge.n} Edge pick${s.edge.n === 1 ? "" : "s"} landed`);
     const lt = s.list.won + s.list.lost;
     const lead = L.length ? `${L.length} list pick${L.length === 1 ? "" : "s"}${lt ? `, ${s.list.won} of ${lt} landed` : ""}` : "no list picks";
@@ -9532,10 +9562,10 @@ function renderMailbox(){
     return `<article class="mb-mail" aria-label="The email for ${dayName(d.day)}">
       <header class="mb-top"><span class="k">The Daily List</span><b>${dayName(d.day)}</b>
         <span class="src" title="${d.source === "sent" ? "The email's own contents, kept when it went out" : "Rebuilt from the archives: the email as sent was kept from 26 Nov 2026"}">${d.source === "sent" ? "As sent " + hm(d.sentAt) : "Rebuilt"}</span></header>
-      <div class="mb-sum">
+      <div class="mb-sum${hadCard ? "" : " three"}">
         ${sumTile("List", tally(s.list))}
         ${sumTile("Daily 2x", d.daily ? pill(d.daily.st) : `<span class="v">None</span>`)}
-        ${sumTile("Card", cardSum)}
+        ${hadCard ? sumTile("Card", cardSum) : ""}
         ${sumTile("Edge", (d.edge || []).length ? tally(s.edge) : `<span class="v">None</span>`)}
       </div>
       <p class="mb-rec">${lead}; ${rec.join(", ")}.</p>
@@ -9543,7 +9573,7 @@ function renderMailbox(){
         ${L.length ? first.map(lrow).join("") : `<p class="why">Nothing cleared the bar.</p>`}
         ${rest.length ? `<details class="mb-more"><summary>${rest.length} more pick${rest.length === 1 ? "" : "s"}</summary>${rest.map(lrow).join("")}</details>` : ""}</section>
       ${d.daily ? grp("The Daily 2x", d.daily) : ""}
-      ${(d.cards || []).map(g => grp(esc(g.name), g)).join("") || `<section class="mb-sec"><h3>The Card</h3><p class="why">${esc(d.cardShort || "No Card group that day.")}</p></section>`}
+      ${(d.cards || []).map(g => grp(esc(g.name), g)).join("") || (hadCard ? `<section class="mb-sec"><h3>The Card</h3><p class="why">${esc(d.cardShort)}</p></section>` : "")}
       ${(d.edge || []).length ? `<section class="mb-sec"><h3>Edge picks<span class="o">${d.edge.length}</span></h3>${d.edge.map(e =>
         row(e.st, e.kickoff ? hm(e.kickoff) : "", `<b>${esc(e.pick)}</b>${typeof e.opp === "string" && e.opp ? ` <span class="v">v ${esc(e.opp)}</span>` : ""}`, sportEmoji("football") + " " + esc(e.comp || "Football"),
           e.best ? (+e.best).toFixed(2) : e.odds ? (+e.odds).toFixed(2) : "")).join("")}</section>` : ""}
@@ -9568,7 +9598,7 @@ function renderMailbox(){
       tr("The Daily List", `singles at the email's price${L.priced < L.n ? `, ${L.priced} of ${L.n} priced` : ""}${L.n ? ` · the model said ${pc(L.quoted / L.n)}` : ""}`, L, L.priced || 0, L.returned || 0),
       tr("Most nailed on", "the day's first ⭐, single", N, N.priced || 0, N.returned || 0),
       tr("The Daily 2x", "one unit a slip", ln.daily, (ln.daily || {}).staked || 0, (ln.daily || {}).returned || 0),
-      tr("The Card", "at its stake, two units a 2x", ln.card, (ln.card || {}).staked || 0, (ln.card || {}).returned || 0),
+      tr("The Card", `at its stake, two units a 2x${stoppedOn("card") ? ` · stopped ${stoppedOn("card")}` : ""}`, ln.card, (ln.card || {}).staked || 0, (ln.card || {}).returned || 0),
       tr("Edge picks", "singles at the best price", ln.edge, (ln.edge || {}).staked || 0, (ln.edge || {}).returned || 0),
       tr("Scale groups", sc.n ? `Scale emails only${sc.est ? ` · ${sc.est} at an estimated price` : ""}` : "Scale emails only · tracked from 11 Dec", sc, sc.staked || 0, sc.returned || 0)
     ].join("");
@@ -9633,14 +9663,15 @@ function renderMailbox(){
         <path d="${line}" fill="none" stroke="var(--home)" stroke-width="2" stroke-linejoin="round"/>${dots}</svg>
       <small>${staked.toFixed(staked % 1 ? 1 : 0)} ${unitWord} staked over ${settled} day${settled === 1 ? "" : "s"}${staked ? `, ${(end / staked * 100 >= 0 ? "+" : "−") + Math.abs(end / staked * 100).toFixed(0)}% on stakes` : ""}</small></div>`;
   };
+  const cardDays = cardOn() || (T.card || []).some(r => r.staked);    // stopped 24 Dec 2026: its line goes once its last day leaves the window
   trend.innerHTML = `
     <div class="mb-chart"><h3>The Daily List by day · ${span}</h3>
       <p>${listT[1] ? `${listT[0]} of ${listT[1]} settled picks landed (${pc(listT[0] / listT[1])}), against the model's ${pc(listT[2] / listT[1])}.` : "No settled list picks yet."}</p>
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="The Daily List's landed rate by day against the model's chance">${grid}${bars}</svg>
       <div class="mb-key"><span><i></i>Landed</span><span><i class="tick"></i>The model's chance</span></div></div>
     <div class="mb-chart"><h3>Each card, running units · ${span}</h3>
-      <p>Profit or loss at the page's stakes, settled days only: the Daily 2x one unit, the Card its stake, Edge picks one unit each at the best price.</p>
-      <div class="mb-mult">${spark("daily", "Daily 2x", "units")}${spark("card", "The Card", "units")}${spark("edge", "Edge picks", "units")}</div></div>`;
+      <p>Profit or loss at the page's stakes, settled days only: the Daily 2x one unit, ${cardDays ? "the Card its stake, " : ""}Edge picks one unit each at the best price.</p>
+      <div class="mb-mult${cardDays ? "" : " two"}">${spark("daily", "Daily 2x", "units")}${cardDays ? spark("card", "The Card", "units") : ""}${spark("edge", "Edge picks", "units")}</div></div>`;
 }
 // 16 Nov 2026: the Mailer tab's links back into the page
 document.querySelectorAll("#mailer [data-goto]").forEach(a => a.onclick = e => { e.preventDefault();

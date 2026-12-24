@@ -1,5 +1,6 @@
 """The nightly Card review's live-days section (tools/card_review_post.live_days_section, 13 Nov 2026)."""
 import json, os, sys, tempfile, unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "tools"))
@@ -18,7 +19,9 @@ class TestLiveDays(unittest.TestCase):
             day("2026-11-12", [{"name": "Model 3x", "rule": 8}], t)   # paper only: not a Card group
             day("2026-11-14", [{"name": "Card 2x", "rule": 11}], t)   # today, not finished: not read
             with open(os.path.join(t, "briefed.json"), "w") as f: json.dump({}, f)
-            out = "\n".join(C.live_days_section(t, today_="2026-11-14", days=7))
+            # the alarm is for a Card that is on; it was stopped on 24 Dec 2026
+            with mock.patch("groupings.CARD_ON", True):
+                out = "\n".join(C.live_days_section(t, today_="2026-11-14", days=7))
         self.assertIn("2026-11-07 to 2026-11-13", out)
         self.assertIn("Days with a group: 2 of 7; groups 2;", out)
         self.assertIn("last group published for 2026-11-10", out)

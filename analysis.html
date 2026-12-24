@@ -708,17 +708,17 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
     <p>The strongest single picks of the day across every sport: only levels of confidence that landed at least four times in five in testing. Roughly one pick in five or six still misses.</p>
     <div class="ab-strip" aria-label="The Daily List, the last seven days and today"></div>
   </div>
-  <div class="ab-prod" id="ab-card">
-    <div class="ab-head"><h3>Bets: the Card</h3><span class="ab-chip r2">Riskier</span></div>
-    <p>Three to five of the model's picks combined into one bet paying about twice the stake. Every pick has to land, so one miss loses the lot, and some days build no group at all. On trial.</p>
-    <div class="ab-strip" aria-label="The Card, the last seven days and today"></div>
+  <div class="ab-prod" id="ab-daily">
+    <div class="ab-head"><h3>Bets: the Daily 2x</h3><span class="ab-chip r2">Riskier</span></div>
+    <p>One slip a day: the model's strongest priced picks combined to pay about twice the stake. Every pick has to land, so one miss loses the lot, and it loses more days than it wins. On trial.</p>
+    <div class="ab-strip" aria-label="The Daily 2x, the last seven days and today"></div>
   </div>
   <div class="ab-prod" id="ab-scale">
     <div class="ab-head"><h3>Scale</h3><span class="ab-chip r3">Riskiest</span></div>
     <p>The model's winners with a second condition for bigger odds: to win with over 2.5 goals in football, in straight sets in tennis, by a margin in the US sports and rugby. Bigger prices because they lose far more often. The highest risk on the site.</p>
     <div class="ab-strip" aria-label="Scale, the last seven days and today"></div>
   </div>
-  <p class="ab-key"><i class="w"></i>won <i class="l"></i>lost <i class="p"></i>to come or not yet graded. Each tile is one day: the Daily List and Scale count picks, the Card counts groups.</p>
+  <p class="ab-key"><i class="w"></i>won <i class="l"></i>lost <i class="p"></i>to come or not yet graded. Each tile is one day: the Daily List and Scale count picks, the Daily 2x counts its one slip.</p>
 </section>
 
 <script src="daylist.js"></script>
@@ -726,8 +726,8 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
 <script src="scale.js"></script>
 <script>
 /* About strips: the last seven days and today for the Daily List (daylist.js),
-   the Card (groupings-data.js, record days, Card groups only, the wider-rule
-   filler left out) and Scale (scale.js glance). Display only. */
+   the Daily 2x (groupings-data.js, record days; the Card's place until it was
+   stopped on 24 Dec 2026) and Scale (scale.js glance). Display only. */
 (() => {
   const ukDay = () => new Date().toLocaleDateString("en-CA", {timeZone: "Europe/London"});
   const today = ukDay();
@@ -757,9 +757,9 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
   } catch(e) { draw("ab-list", null); }
   try {
     const R = window.__GROUPINGS__ && window.__GROUPINGS__.record, m = {};
-    (R && R.days || []).forEach(d => m[d.date] = (d.groups || []).filter(g => /^Card/.test(g.name || "") && !g.wide).map(g => g.status === "pending" ? "open" : g.status));
-    draw("ab-card", R ? m : null);
-  } catch(e) { draw("ab-card", null); }
+    (R && R.days || []).forEach(d => m[d.date] = (d.groups || []).filter(g => g.name === "Daily 2x").map(g => g.status === "pending" ? "open" : g.status));
+    draw("ab-daily", R ? m : null);
+  } catch(e) { draw("ab-daily", null); }
   try {
     const S = window.__SCALE__, m = {};
     (S && S.glance || []).forEach(g => m[g.date] = (g.dots || []).map(d => d.state));
@@ -832,7 +832,7 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
 <div class="prose">
   <p><b>Only prices published before kick-off count.</b> Each morning's predictions are archived as they were published, with the publish time recorded since 2 October. Results are matched back on both team names. A price that appeared after kick-off is never graded, and nothing is ever fitted on this record.</p>
   <p><b>Won and read right.</b> The model almost never picks a draw, because a draw is rarely the single likeliest result. So "won" is strict: the top pick happened. "Read right" adds games where the predicted scoreline was a draw and the game ended level. That is a correct read of the match, so the headline record uses it. Its quoted side adds the draw chance on those games, so a band's quoted and landed figures stay comparable.</p>
-  <p><b>Bets are different.</b> On the Bets tab a group is a bet, so a draw still loses a win leg there. The Card, the Edge flag, the slip and the Scale tab each keep their own record, graded at the prices that were available before the start, and each has a pre-registered test it must pass before it is called a method rather than an experiment.</p>
+  <p><b>Bets are different.</b> On the Bets tab a group is a bet, so a draw still loses a win leg there. The Daily 2x, the List card, the Edge flag and the Scale tab each keep their own record, graded at the prices that were available before the start, and each has a pre-registered test it must pass before it is called a method rather than an experiment. The Card and the slip did not get there: both were stopped on 24 December 2026, and their records stay on the site.</p>
   <p><b>What the priced record says so far</b> (the results ledger, every pick with a pre-start bookmaker price): short favourites hold their value (picks at 1.00-1.15 land 94.7% against 95.1% implied), and the longer the price the more a pick loses to the margin (1.50-1.80: 53.5% landed against 62% implied). Picks where the model sits five or more points above the market land about half the time. An accumulator cannot make an edge its legs do not have; it compounds whatever each leg gives up.</p>
   <p><b>Where the results come from.</b> openfootball fills in results a few days after the whistle. ESPN covers the gap and the competitions openfootball does not. Results are kept once settled, so the record never forgets a game.</p>
 </div>

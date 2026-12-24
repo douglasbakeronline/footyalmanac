@@ -39,7 +39,7 @@ class Keep(unittest.TestCase):
             self.assertEqual([x["pick"] for x in snap["list"]], ["A"])
             self.assertTrue(snap["list"][0]["A"])
             self.assertEqual(snap["daily"]["legs"][0]["pick"], "A")
-            self.assertEqual(snap["cards"], []); self.assertIn("No Card group", snap["cardShort"])
+            self.assertEqual(snap["cards"], []); self.assertNotIn("cardShort", snap)   # the Card left the email on 24 Dec 2026
             src["daylist"]["list"] = []
             M.keep("2026-11-26", src, now, {"subject": "S"}, folder=d)
             self.assertEqual(len(json.load(open(p))["list"]), 1)

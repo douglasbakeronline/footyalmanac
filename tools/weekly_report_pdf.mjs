@@ -24,18 +24,15 @@ const sport = (s) => SPORT[s] || s;
 
 const w = r.card.week, t = r.card.toDate, p = r.period;
 const tone = (x) => (x == null ? "" : x > 0 ? "good" : x < 0 ? "bad" : "");
+const lt = r.emailed || r.listTotal, live = r.live;   // the picks the emails carried, where they are on file
+const wonOf = (x) => (x.n ? `${x.won} of ${x.n}` : "none");
 const kpis = [
-  { label: "Card groups", value: `${w.won} of ${w.groups}`, note: `${w.expected} expected${w.z != null ? `, z ${w.z}` : ""}` },
-  { label: "Return, average price", value: w.return == null ? "n/a" : signed(w.return - 1), note: `one unit a group, ${w.units} units`, tone: tone(w.return == null ? null : w.return - 1) },
-  { label: "Return, best price", value: w.returnBest == null ? "n/a" : signed(w.returnBest - 1), note: `since ${niceDate(t.from)}: ${signed((t.return || 1) - 1)} on ${t.units} units`, tone: tone(w.returnBest == null ? null : w.returnBest - 1) },
-  { label: "Days with a Card", value: `${w.daysWithCard} of ${w.daysInRecord}`, note: `Card 3x built: ${w.card3x}` },
+  { label: r.emailed ? "Emailed picks landed" : "List picks landed", value: lt.n ? `${lt.landed} of ${lt.n}` : "none", note: lt.n ? `${pct(lt.rate)} against ${pct(lt.quoted)} quoted` : "nothing settled" },
+  ...Object.entries(live.week).map(([name, x]) => ({ label: name, value: x.n ? signed(x.return - 1) : "n/a", tone: tone(x.n ? x.return - 1 : null), note: x.n ? `${wonOf(x)} won, average price` : "nothing settled" })),
 ];
-
-const legRows = Object.entries(w.legsBySport).map(([s, v]) =>
-  `<tr><td>${esc(sport(s))}</td><td class="n">${v.legs}</td><td class="n">${v.landed} <span class="mute">(${pct(v.landed / v.legs)})</span></td><td class="n">${pct(v.quoted)}</td><td class="n ${tone(v.landed / v.legs - v.quoted)}">${signed(v.landed / v.legs - v.quoted, 1)}</td></tr>`).join("");
-
-const groupRows = w.groupList.map((g) =>
-  `<tr class="${g.status}"><td class="nowrap">${esc(niceDate(g.date))}</td><td class="nowrap">${esc(g.name)}</td><td class="n">${g.odds}</td><td class="n">${pct(g.p)}</td><td class="status">${g.status}</td><td class="legs">${esc(g.legs.join("; "))}</td></tr>`).join("");
+const liveRows = Object.entries(live.week).map(([name, x]) => { const d = live.toDate[name];
+  const cell = (v) => `<td class="n">${wonOf(v)}${v.expected != null ? ` <span class="mute">v ${v.expected.toFixed(1)}</span>` : ""}</td><td class="n ${tone(v.n ? v.return - 1 : null)}">${v.n ? signed(v.return - 1) : ""}</td><td class="n">${v.n ? signed(v.returnBest - 1) : ""}</td>`;
+  return `<tr><td>${esc(name)}</td>${cell(x)}${cell(d)}</tr>`; }).join("");
 
 const listRows = Object.entries(r.list).filter(([, v]) => v.list.n || v.reserve.n).map(([s, v]) => {
   const li = v.list, re = v.reserve;
@@ -89,17 +86,18 @@ const html = `<!doctype html>
   <div class="star">Weekly report</div>
   <div class="title"><h1><span class="sports">Sports</span>Almanac</h1>
     <p>Week ${esc(longDate(p.from))} to ${esc(longDate(p.to))}. Prepared ${esc(longDate(r.reportDate))}. Every number comes from the published record; nothing is fitted or restated.</p></div>
-  <div class="band">The Card: ${w.won} of ${w.groups} groups won, ${w.return == null ? "no return" : signed(w.return - 1) + " at the average price"}</div>
+  <div class="band">The Daily List${r.emailed ? ", as emailed" : ""}: ${lt.n ? `${lt.landed} of ${lt.n} landed, ${pct(lt.rate)} against ${pct(lt.quoted)} quoted` : "nothing settled this week"}</div>
 </div>
 
-<h2>The Card <small>Bets tab, full-rule groups settled this week</small></h2>
 <div class="kpis">${kpis.map((k) => `<div class="kpi"><div class="label">${esc(k.label)}</div><div class="value ${k.tone || ""}">${esc(k.value)}</div><div class="note">${esc(k.note)}</div></div>`).join("")}</div>
-<table><thead><tr><th>Legs by sport</th><th class="n">Legs</th><th class="n">Landed</th><th class="n">Quoted</th><th class="n">Gap</th></tr></thead><tbody>${legRows}</tbody></table>
-<table><thead><tr><th>Day</th><th>Group</th><th class="n">Price</th><th class="n">Chance</th><th>Result</th><th>Legs</th></tr></thead><tbody>${groupRows || `<tr><td colspan="6" class="mute">No Card group settled this week.</td></tr>`}</tbody></table>
-<p class="read">Since ${esc(niceDate(t.from))}: ${t.groups} groups, ${t.won} won against ${t.expected} expected (z ${t.z}), ${signed((t.return || 1) - 1)} at the average price and ${signed((t.returnBest || 1) - 1)} at the best, one unit a group.</p>
 
 <h2>The Daily List <small>picks that cleared the bar, landed against the quoted chance</small></h2>
 <table><thead><tr><th>Sport</th><th class="n">List picks</th><th class="n">Landed</th><th class="n">Quoted</th><th class="n">Gap</th><th class="n">Reserve</th></tr></thead><tbody>${listRows}</tbody></table>
+${r.emailed ? `<p class="read">The table counts every pick that cleared the bar (${r.listTotal.landed} of ${r.listTotal.n}); the headline counts the ${r.emailed.n} the morning emails carried.</p>` : ""}
+
+<h2>Cards in play <small>one unit a slip or pick, won against expected</small></h2>
+<table><thead><tr><th>Card</th><th class="n">This week</th><th class="n">Average</th><th class="n">Best</th><th class="n">Since 10 Nov</th><th class="n">Average</th><th class="n">Best</th></tr></thead><tbody>${liveRows}</tbody></table>
+<p class="read">The Card was stopped on ${esc(niceDate(r.cardStopped))}. Its record since ${esc(niceDate(t.from))}: ${t.groups} groups, ${t.won} won against ${t.expected} expected, ${signed((t.return || 1) - 1)} at the average price.${w.groups ? ` ${w.groups} settled this week, ${w.won} won.` : ""}</p>
 
 ${r.health?.length ? `<h2>Health</h2><ul class="plain">${bullets(r.health)}</ul>` : ""}
 
@@ -109,7 +107,7 @@ ${r.health?.length ? `<h2>Health</h2><ul class="plain">${bullets(r.health)}</ul>
 ${r.next?.length ? `<h2>Next week</h2><ul class="plain">${bullets(r.next)}</ul>` : ""}
 ${r.decisions?.length ? `<h2>Decisions waiting on Douglas</h2><ul class="plain">${bullets(r.decisions)}</ul>` : ""}
 
-<div class="foot">Sports Almanac, douglasbakeronline.github.io/footyalmanac. Record files graded ${esc(r.stamps["groupings-record.json"] || "")} (groups), ${esc(r.stamps["record.json"] || "")} (football). Returns assume one unit on every group at the published average price; "best" is the best UK bookmaker price recorded at publication.</div>
+<div class="foot">Sports Almanac, sportsalmanac.bet. Record files graded ${esc(r.stamps["groupings-record.json"] || "")} (groups), ${esc(r.stamps["record.json"] || "")} (football). Returns assume one unit on every group at the published average price; "best" is the best UK bookmaker price recorded at publication.</div>
 </body></html>`;
 
 if (htmlOut) fs.writeFileSync(htmlOut, html);

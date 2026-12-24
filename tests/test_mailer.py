@@ -118,8 +118,10 @@ class DailyList(unittest.TestCase):
         self.assertIn("≈ 1.70 estimate", sc["text"])
         self.assertNotIn("ScaleRes", sc["text"])    # the Daily List tier only
 
-    def test_card_reason_when_none(self):
-        self.assertIn("No Card group today", M.daily_email(DAY, src(), now=NOW)["text"])
+    def test_no_card_section(self):
+        # 24 Dec 2026 (Douglas): the Card is stopped and out of the email
+        m = M.daily_email(DAY, src(), now=NOW)
+        self.assertNotIn("THE CARD", m["text"]); self.assertNotIn("No Card group", m["html"])
 
 
 class Sending(unittest.TestCase):

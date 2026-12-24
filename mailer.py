@@ -5,8 +5,8 @@ from the page's HTML and never regraded:
 
 - **The Daily List** at 07:00 UK every morning, about today's UK day: the
   Daily List (one list, strongest first; not the reserve) with the page's own
-  display rules, the Daily 2x, the Card (or the page's reason there is none),
-  the Edge picks and, for subscribers who ticked Scale, the day's Scale bets
+  display rules, the Daily 2x (the Card was stopped on 24 Dec 2026), the Edge
+  picks and, for subscribers who ticked Scale, the day's Scale bets
   from the Daily List tier and the Scale groups.
 - **The Weekly Record** on Saturday at 07:00 UK (the sign-up form's "sunday"
   column), the seven UK days Saturday to Friday just ended: the Daily List
@@ -14,7 +14,7 @@ from the page's HTML and never regraded:
   week in the ledger's headline pattern, and the list at William Hill's prices.
 
 Sources (read, never written): daylist.json (daylist.py), groupings-data.js
-(groupings.py: listBooks, prices, contexts, each day's groups and cardShort),
+(groupings.py: listBooks, prices, contexts, each day's groups),
 data.json (build.py: the football board's Edge flags), scale.json (scale.py),
 slip.json (slip.py), results-ledger.json.gz (ledger.py), groupings-record.json,
 record.json (edge), sports-data.js (sport names).
@@ -458,24 +458,6 @@ def is_short(it):
     return bool(px and px < SHORT_PRICE and it.get("status") in (None, "upcoming"))
 
 
-def card_short_text(s):
-    """cardShortText, without the page's re-check sentence (an email is not rebuilt)."""
-    if not s: return "No Card group today: too few picks clear the rule so far. A blank day is the rule working."
-    n, kind = s.get("picks") or 0, s.get("kind") or "group"
-    band = s.get("band") or [2, 3]
-    lo, hi = f"{float(band[0]):.2f}", f"{float(band[1] or 0):.2f}"
-    why, best = s.get("why"), s.get("best")
-    tail = " A blank day is the rule working."
-    if why == "long": return f"No Card group today: {n} picks clear the rule, but every set of them pays more than a {kind} can (the cheapest {float(best):.2f}, over its {hi} top).{tail}"
-    if why == "short": return f"No Card group today: {n} picks clear the rule, but together they pay at most {float(best):.2f}, under the {kind}'s {lo}.{tail}"
-    if why == "spread":
-        c = s.get("comps") or 0
-        return f"No Card group today: {n} picks clear the rule, but from {c} competition{'' if c == 1 else 's'}, and a group takes at most two from one.{tail}"
-    if why == "chance": return f"No Card group today: {n} picks clear the rule, but no set paying {lo} to {hi} has the Sports Almanac model's combined chance high enough.{tail}"
-    picks = "one pick clears" if n == 1 else f"{'no' if n == 0 else n} picks clear"
-    return f"No Card group today: {picks} the rule so far, and a group needs {s.get('need') or 3}.{tail}"
-
-
 def g_day(src, day):
     return next((d for d in (src.get("groupings") or {}).get("days") or [] if d.get("date") == day), None)
 
@@ -784,29 +766,9 @@ def daily_email(day, src=None, with_scale=False, now=None):
         rows.append(section("The Daily 2x", "one slip a day", _p(msg, 14, INK2, "padding-top:10px")))
         text.append("\nTHE DAILY 2X\n  " + msg)
 
-    # 3. The Card
-    cards = [g for g in groups if str(g.get("name", "")).startswith("Card") and not g.get("wide")]
-    if cards:
-        inner = []
-        text.append("\nTHE CARD")
-        for g in cards:
-            oh, ot = group_odds(g)
-            stake = g.get("stake") or 1
-            n = len(g.get("legs") or [])
-            inner.append(group_head(g["name"] + (" (second)" if (g.get("seq") or 1) > 1 else ""),
-                                    f"{n} picks · {stake} unit{'' if stake == 1 else 's'} · open until its first start", oh))
-            inner += [leg_row(src, l, day=day) for l in g.get("legs") or []]
-            text.append(f"  {g['name']} · {ot} · {stake} unit{'' if stake == 1 else 's'}")
-            text += [f"    {when_on(l.get('when'), day)}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))}"
-                     f"{' · Hill %.2f' % l['bookOdds'][BOOK] if (l.get('bookOdds') or {}).get(BOOK) else ' · not at Hill'}" for l in g.get("legs") or []]
-        inner.append(_p("Place once, before the first start; a group can still change until then, so check the Bets tab before placing. No cash out, no topping up.", 12, MUTE, "padding-top:8px"))
-        rows.append(section("The Card", "the Sports Almanac model's own picks, staked", "".join(inner)))
-    else:
-        msg = card_short_text(gd.get("cardShort"))
-        rows.append(section("The Card", "the Sports Almanac model's own picks, staked", _p(E(msg), 14, INK2, "padding-top:10px")))
-        text.append("\nTHE CARD\n  " + msg)
+    # (24 Dec 2026, Douglas: the Card is stopped and out of the email. claude/card-stopped-2026-12-24.md)
 
-    # 4. Edge picks
+    # 3. Edge picks
     edges = edge_picks(src, day)
     if edges:
         inner = []
@@ -886,15 +848,13 @@ def snapshot(day, src, now=None, mail=None):
     gd = g_day(src, day) or {}
     groups = gd.get("groups") or []
     d2 = next((g for g in groups if g.get("name") == "Daily 2x"), None)
-    cards = [g for g in groups if str(g.get("name", "")).startswith("Card") and not g.get("wide")]
     return {"day": day, "sentAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "subject": (mail or {}).get("subject"),
             "list": [{"sport": it.get("sport"), "home": it.get("home"), "away": it.get("away"), "pick": it.get("pick"),
                       "comp": it.get("comp"), "start": it.get("start"), "timed": it.get("timed", True),
                       "conf": it.get("confidence"), "tested": tested(it), "px": it.get("px"), "star": bool(it.get("star")),
                       "A": i < nA, "read": bool(it.get("read")), **({"cx": it["cx"]["call"]} if it.get("cx") else {})} for i, it in enumerate(items)],
             "daily": _group(d2) if d2 else None,
-            "cards": [_group(g) for g in cards],
-            "cardShort": None if cards else card_short_text(gd.get("cardShort")),
+            "cards": [],      # 24 Dec 2026: the Card is stopped and no longer in the email
             "edge": [{"pick": e["pick"], "opp": e["opp"], "oppOdds": e.get("oppOdds"), "comp": e.get("comp"), "kickoff": e.get("kickoff"),
                       "odds": e.get("odds"), "best": e.get("best")} for e in edge_picks(src, day)],
             # 10 Dec 2026 (Douglas: "make sure its all fully tracked"): the Scale section Scale
@@ -991,19 +951,16 @@ def head_line(h, per="the page's stakes", unit="units"):
     return s
 
 
+# 24 Dec 2026 (Douglas): the Card and the slip are stopped, so neither has a
+# line here; the week they stopped says so, and the site keeps their records.
+CARDS_STOPPED = "2026-12-24"
+STOPPED_NOTE = "The Card and the slip were stopped on 24 December, because they were losing. Their full records stay on the site."
+
+
 def week_cards(src, a, b):
     out = []
-    is_card = lambda g: str(g.get("name", "")).startswith("Card") and not g.get("wide") and not g.get("late")
-    out.append(("The Card", head_line(_groups_week(src, a, b, is_card), "the page's stakes")))
     out.append(("Daily 2x", head_line(_groups_week(src, a, b, lambda g: g.get("name") == "Daily 2x"), "one unit a slip")))
     out.append(("List card", head_line(_groups_week(src, a, b, lambda g: g.get("name") in ("List 2x", "List long")), "one unit a group")))
-    # the slip: the live slips settled this week (slip.json record.recent)
-    rec = [x for x in (((src.get("slip") or {}).get("record") or {}).get("recent") or []) if a <= x.get("date", "") <= b]
-    real = [x for x in rec if x.get("state") in ("won", "lost")]
-    net = sum((x.get("ret") or 0) - 1 for x in real)
-    h = {"won": sum(x["state"] == "won" for x in real), "settled": len(real), "exp": sum(x.get("chance") or 0 for x in real), "pending": 0,
-         "net": net, "staked": len(real), "ret": f"{signed_pc(net, len(real))} at one unit a slip ({signed(net)} units)" if real else None}
-    out.append(("The slip", head_line(h)))
     # Edge picks: record.json edge days, one unit a pick at the best and the average price
     ps = [p for d in ((src.get("record") or {}).get("edge") or {}).get("days") or [] if a <= d.get("d", "") <= b for p in d.get("p") or []]
     nb = sum((p[3] - 1) if p[4] else -1 for p in ps); na = sum((p[2] - 1) if p[4] else -1 for p in ps)
@@ -1087,9 +1044,12 @@ def weekly_email(day, src=None):
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid {RULE}"><tr>'
         f'<td width="120" valign="top" style="padding:9px 8px 9px 0;font-family:{F_HEAD};font-size:13px;color:{INK}">{E(n)}</td>'
         f'<td valign="top" style="padding:9px 0;font-family:{F_BODY};font-size:14px;line-height:1.45;color:{INK2}">{E(l)}</td></tr></table>' for n, l in lines)
+    if a <= CARDS_STOPPED <= b:
+        inner += _p(STOPPED_NOTE, 13, INK2, "padding-top:8px")
     inner += _p("Expected is each group's chance added up. A group wins only when every pick does. Each card's full ledger is on the site.", 12, MUTE, "padding-top:8px")
     rows.append(section("Every card's week", "won against expected", inner))
     text.append("\nEVERY CARD'S WEEK"); text += [f"  {n}: {l}" for n, l in lines]
+    if a <= CARDS_STOPPED <= b: text.append("  " + STOPPED_NOTE)
 
     # 3. At real prices
     lab = (src.get("grecord") or {}).get("listAtBook") or {}

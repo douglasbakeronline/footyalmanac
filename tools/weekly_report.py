@@ -14,12 +14,16 @@ report by the session that runs it (health lines, decisions waiting, the
 scoreboard's open questions), since gh and the Actions API are not the
 record's business. Standard library only.
 
-Sections: the Card this week and to date (full-rule groups by first start,
+Sections (24 Dec 2026, the Card stopped by Douglas): the Daily List by sport
+(list picks landed v quoted, reserve apart); the cards still in play (Daily 2x,
+List card, Edge picks) this week and to date, one unit each; the stopped Card's
+final record in one line, with its week while a group still settled in it;
+what shipped (RELEASES.md headings dated in the window); the week's record
+files' generated stamps. The Card's own block in the JSON is unchanged:
+the Card this week and to date (full-rule groups by first start,
 one unit a group as groupings-record.json stakes them, won against expected,
 return at the average and best price, legs by sport landed v quoted, Card 3x
-count, empty days); the Daily List by sport (list picks landed v quoted,
-reserve apart); what shipped (RELEASES.md headings dated in the window);
-the week's record files' generated stamps.
+count, empty days).
 """
 import json, math, os, re, sys
 from collections import defaultdict
@@ -27,6 +31,8 @@ from datetime import date, datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CARD_FROM = "2026-10-25"   # the Card's first day
+CARD_STOPPED = "2026-12-24"   # Douglas stopped it; groupings.CARD_ON
+LIVE_CARDS = (("Daily 2x", ("Daily 2x",)), ("List card", ("List 2x", "List long")))
 
 
 def load(name, default=None):
@@ -62,7 +68,7 @@ def card_section(rec, lo, hi):
         if not (lo <= d["date"] <= hi): continue
         all_days.add(d["date"])
         for g in d.get("groups") or []:
-            if not str(g.get("name", "")).startswith("Card") or g.get("wide") or g.get("status") not in ("won", "lost"): continue
+            if not str(g.get("name", "")).startswith("Card") or g.get("wide") or g.get("late") or g.get("status") not in ("won", "lost"): continue
             groups.append(g); days_with.add(d["date"])
             if g["name"] == "Card 3x": three += 1
             for l in g.get("legs") or []:
@@ -83,6 +89,47 @@ def card_section(rec, lo, hi):
            "groupList": [{"date": g.get("lockAt", "")[:10], "name": g["name"], "odds": g["odds"], "p": g.get("p"), "status": g["status"],
                           "legs": [f"{l.get('pick')} ({l.get('sport')}, {l.get('odds')})" for l in g.get("legs") or []]} for g in groups]}
     return out
+
+
+def live_section(rec, football, lo, hi):
+    """The cards still in play, [lo, hi], one unit a slip or pick: the Daily
+    2x and the List card from groupings-record.json, Edge picks from
+    record.json at the average and best price. Won v expected, units back."""
+    out = {}
+    for label, names in LIVE_CARDS:
+        gs = [g for d in rec.get("days") or [] if lo <= d["date"] <= hi for g in d.get("groups") or []
+              if g.get("name") in names and g.get("status") in ("won", "lost")]
+        won = [g for g in gs if g["status"] == "won"]
+        out[label] = {"n": len(gs), "won": len(won), "expected": round(sum(g.get("p") or 0 for g in gs), 2) if gs else None,
+                      "return": round(sum(g.get("paid") or g["odds"] for g in won) / len(gs), 3) if gs else None,
+                      "returnBest": round(sum(g.get("paidBest") or g.get("bestOdds") or g["odds"] for g in won) / len(gs), 3) if gs else None}
+    ps = [p for d in ((football or {}).get("edge") or {}).get("days") or [] if lo <= d.get("d", "") <= hi for p in d.get("p") or []]
+    out["Edge picks"] = {"n": len(ps), "won": sum(bool(p[4]) for p in ps), "expected": None,
+                         "return": round(sum(p[2] for p in ps if p[4]) / len(ps), 3) if ps else None,
+                         "returnBest": round(sum(p[3] for p in ps if p[4]) / len(ps), 3) if ps else None}
+    return out
+
+
+def emailed(lo, hi):
+    """The list picks the morning emails carried this week, landed v quoted
+    (mailer.week_sent): the college picks no email showed are out, as in the
+    Weekly Record. None when no sent email is on file for the week."""
+    try:
+        sys.path.insert(0, HERE)
+        import mailer as M
+        src = M.load(); sent, mornings = M.week_sent(src, lo, hi)
+        if not sent: return None
+        t = M.week_list(src, lo, hi, sent)[0]
+        return {"n": t["n"], "landed": t["won"], "rate": round(t["won"] / t["n"], 3), "quoted": round(t["q"] / t["n"], 3), "mornings": mornings} if t["n"] else None
+    except Exception as e:
+        print(f"weekly report: emailed picks not read ({type(e).__name__}: {e})", file=sys.stderr); return None
+
+
+def list_total(sections):
+    """Every sport's list picks together: landed v quoted."""
+    n = sum(v["list"]["n"] for v in sections.values()); won = sum(v["list"]["landed"] for v in sections.values())
+    q = sum((v["list"]["quoted"] or 0) * v["list"]["n"] for v in sections.values())
+    return {"n": n, "landed": won, "rate": round(won / n, 3) if n else None, "quoted": round(q / n, 3) if n else None}
 
 
 def list_section(lo, hi):
@@ -136,12 +183,14 @@ def build(to=None, extra=None):
     today = uk_today()
     to_d = date.fromisoformat(to) if to else today - timedelta(days=1)
     lo, hi = (to_d - timedelta(days=6)).isoformat(), to_d.isoformat()
-    rec = load("groupings-record.json")
+    rec, football, lst = load("groupings-record.json"), load("record.json"), list_section(lo, hi)
     report = {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "reportDate": today.isoformat(),
               "period": {"from": lo, "to": hi},
               "card": {"week": card_section(rec, lo, hi), "toDate": card_section(rec, CARD_FROM, hi), "recordBlock": rec.get("card"),
                        "graded": rec.get("graded")},
-              "list": list_section(lo, hi),
+              "cardStopped": CARD_STOPPED,
+              "live": {"week": live_section(rec, football, lo, hi), "toDate": live_section(rec, football, "2026-11-10", hi)},
+              "list": lst, "listTotal": list_total(lst), "emailed": emailed(lo, hi),
               "shipped": shipped_section(lo, today.isoformat()),
               "stamps": {"record.json": load("record.json").get("generated"), "tennis-record.json": load("tennis-record.json").get("generated"),
                          "sports-record.json": load("sports-record.json").get("generated"), "groupings-record.json": rec.get("graded")}}
@@ -152,26 +201,27 @@ def build(to=None, extra=None):
 def markdown(r):
     p = r["period"]; w = r["card"]["week"]; t = r["card"]["toDate"]
     L = [f"# Sports Almanac, week {p['from']} to {p['to']}", ""]
-    L += ["## The Card", ""]
-    if w["groups"]:
-        L.append(f"{w['groups']} groups settled, {w['won']} won against {w['expected']} expected (z {w['z']}), "
-                 f"{w['returned']} back on {w['units']} units ({ret(w['return'])}; at best prices {ret(w['returnBest'])}). "
-                 f"Card 3x built: {w['card3x']}. Days with a Card: {w['daysWithCard']} of {w['daysInRecord']}.")
-        L.append("")
-        L.append("| sport | legs | landed | quoted |"); L.append("|---|---|---|---|")
-        for s, v in w["legsBySport"].items():
-            L.append(f"| {s} | {v['legs']} | {v['landed']} ({pct(v['landed'] / v['legs'])}) | {pct(v['quoted'])} |")
-        L.append("")
-        for g in w["groupList"]:
-            L.append(f"- {g['date']} {g['name']} at {g['odds']}: {g['status']}. " + "; ".join(g["legs"]))
-    else:
-        L.append("No Card group settled this week.")
-    L += ["", f"Since {t['from']}: {t['groups']} groups, {t['won']} won against {t['expected']} expected (z {t['z']}), "
-              f"return {ret(t['return'])} at the average price, {ret(t['returnBest'])} at best.", ""]
-    L += ["## The Daily List", "", "| sport | list picks | landed | quoted | reserve |", "|---|---|---|---|---|"]
+    lt = r["listTotal"]
+    L += ["## The Daily List", ""]
+    L += [f"{lt['landed']} of {lt['n']} landed ({pct(lt['rate'])}) against {pct(lt['quoted'])} quoted." if lt["n"] else "No list pick settled this week.", ""]
+    if r.get("emailed"):
+        e = r["emailed"]; L += [f"The ones the morning emails carried: {e['landed']} of {e['n']} ({pct(e['rate'])}) against {pct(e['quoted'])} quoted.", ""]
+    L += ["| sport | list picks | landed | quoted | reserve |", "|---|---|---|---|---|"]
     for s, v in r["list"].items():
         li, re_ = v["list"], v["reserve"]
+        if not (li["n"] or re_["n"]): continue
         L.append(f"| {s} | {li['n']} | {li['landed']} ({pct(li['rate'])}) | {pct(li['quoted'])} | {re_['landed']}/{re_['n']} ({pct(re_['rate'])}) |")
+    L += ["", "## Cards in play", "", "One unit a slip or pick; returns at the average price, then the best.", "",
+          "| card | this week | return | since 10 Nov | return |", "|---|---|---|---|---|"]
+    cell = lambda x: f"{x['won']} of {x['n']} won" + (f" v {x['expected']:.1f} expected" if x["expected"] is not None else "") if x["n"] else "none settled"
+    back = lambda x: f"{ret(x['return'])} / {ret(x['returnBest'])}" if x["n"] else ""
+    for name, x in r["live"]["week"].items():
+        td = r["live"]["toDate"][name]
+        L.append(f"| {name} | {cell(x)} | {back(x)} | {cell(td)} | {back(td)} |")
+    L += ["", "## Stopped", ""]
+    L.append(f"The Card was stopped on {r['cardStopped']}. Its record since {t['from']}: {t['groups']} groups, {t['won']} won against "
+             f"{t['expected']} expected, {ret(t['return'])} at the average price."
+             + (f" {w['groups']} of them settled this week, {w['won']} won." if w["groups"] else ""))
     L += ["", "## Shipped", ""]
     for s in r["shipped"]:
         L.append(f"- {s['date']} {s['title']}" + (f": {s['what']}" if s["what"] else ""))

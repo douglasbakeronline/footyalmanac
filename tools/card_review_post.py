@@ -2215,6 +2215,11 @@ def group_verdict(res):
     return None
 
 
+CARD_OFF_NOTE = ("**The Card was stopped on {day} by Douglas** (`groupings.CARD_ON` False): an empty day is expected. The Card rows and "
+                 "replays below are for information only. No session changes a Card constant, pre-registers a variant or turns the "
+                 "Card back on; that is his decision (`claude/card-stopped-2026-12-24.md`).")
+
+
 def live_days_section(archive="groupings-archive", today_=None, days=14, record=None, now=None, ledger=None):
     """13 Nov 2026: the live Card's own output, day by day. The Card has built
     nothing since 10 Nov (rule 6's last group; rules 7 to 11 went live on
@@ -2285,7 +2290,11 @@ def live_days_section(archive="groupings-archive", today_=None, days=14, record=
     lines += withdrawn_lines(span, archive, now, ledger)
     for d in sorted(still):
         lines.append(f"Still open from {d}: " + "; ".join(f"{nm} ({', '.join(p)}), first start {st}" for nm, p, st in still[d]) + ".")
-    if run >= 3:
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import groupings as _G
+    if not _G.CARD_ON:
+        lines.append(CARD_OFF_NOTE.format(day=_G.CARD_STOPPED))
+    elif run >= 3:
         lines.append(f"**{run} days running with no Card group (to {span[-1]}).** Empty days stay empty by Douglas's decision "
                      "(11 Nov, `CARD_FILLER` False); the funnel below names the condition that costs them, and every volume "
                      "relief replayed so far (m7under5, m7legs2, pay25, with3x) failed the gate.")

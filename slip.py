@@ -333,7 +333,13 @@ def replay(rows, upto, since=None):
 
 # ---------------------------------------------------------------------- build
 
-def build(now=None, here=HERE):
+# 24 Dec 2026 (Douglas): the slip is retired. No new slip is built; the ones
+# already published are graded and the record stays on the page.
+# claude/card-stopped-2026-12-24.md
+RETIRED = "2026-12-24"
+
+
+def build(now=None, here=HERE, retired=None):
     now = now or datetime.now(timezone.utc)
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     ledger = _load(os.path.join(here, LEDGER), {}) or {}
@@ -348,7 +354,7 @@ def build(now=None, here=HERE):
         cx_off = CX.off_keys(here)
     except Exception:
         cx_off = set()
-    for k in range(0, DAYS_AHEAD):
+    for k in range(0, 0 if retired else DAYS_AHEAD):
         day = (today + timedelta(days=k)).isoformat()
         path = os.path.join(adir, f"{day}.json")
         legs, off = candidates(day, rows, rates, now, off_keys=cx_off)
@@ -375,7 +381,7 @@ def build(now=None, here=HERE):
         if day >= (today - timedelta(days=GLANCE_DAYS)).isoformat():
             days_out.append(d)
     rp = replay(rows, LIVE_FROM)
-    out = {"generated": stamp, "rule": RULE, "book": BOOK, "today": today.isoformat(), "from": LIVE_FROM,
+    out = {"generated": stamp, "rule": RULE, "book": BOOK, "today": today.isoformat(), "from": LIVE_FROM, "retired": retired,
            "replay": {k: v for k, v in rp.items() if k != "days"},
            # 22 Nov 2026: every replayed slip, for the tracker's line (was the last 20)
            "replayDays": [d for d in rp["days"] if d.get("price")][-REPLAY_KEEP:],
@@ -392,7 +398,8 @@ def build(now=None, here=HERE):
 
 
 def main():
-    out = build()
+    out = build(retired=RETIRED)
+    if RETIRED: print(f"slip: retired {RETIRED}, no new slip; the record below stays")
     for d in out["days"]:
         if d["date"] < out["today"]: continue
         s = d.get("slip")

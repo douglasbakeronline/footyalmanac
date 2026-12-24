@@ -235,6 +235,12 @@ def _short(text, n=70):
     return t if len(t) <= n else t[:n - 1].rsplit(" ", 1)[0] + "…"
 
 
+def card_on(og):
+    """False once the Card is stopped (24 Dec 2026, groupings.CARD_ON): the
+    briefings stop naming it, open groups included."""
+    return (((og.get("rules") or {}).get("card") or {}).get("on")) is not False
+
+
 def briefing(og, data, now, slot="morning", idx=None):
     """(title, body) for one slot, or None when there is nothing to back."""
     uk = now.astimezone(UK); day = uk.date().isoformat()
@@ -249,7 +255,7 @@ def briefing(og, data, now, slot="morning", idx=None):
     open_ = [l for l in picks if (when(l.get("when") or "") or now) > now]
     edge = [g for dd in (data.get("days") or []) for g in dd.get("games") or []
             if g.get("edge") and (when(g.get("kickoff") or "") or now) > now and _uk_day({"when": g.get("kickoff")}, dd.get("date")) == day]
-    card = [g for dd in og.get("days") or [] if dd.get("date") == day for g in dd.get("groups") or []
+    card = [] if not card_on(og) else [g for dd in og.get("days") or [] if dd.get("date") == day for g in dd.get("groups") or []
             if str(g.get("name", "")).startswith("Card") and not g.get("wide") and g.get("status") != "underway"]
     if not open_ and not card and not edge: return None
     d = uk.strftime('%a %d %b')
@@ -286,7 +292,7 @@ def briefing(og, data, now, slot="morning", idx=None):
     if card:
         hill = [g.get("bookOdds") for g in card if g.get("bookOdds")]
         lines.append(f"Card: {len(card)} group{'s' if len(card) != 1 else ''} open" + (f", Hill {', '.join(f'{x:.2f}' for x in hill)}" if hill else ""))
-    elif slot == "morning":
+    elif slot == "morning" and card_on(og):
         lines.append("Card: nothing qualifies yet; prices are read again on every build")
     # 1 Dec 2026: a lapsed API-Football plan starves the Card's football
     # prices; say so in the briefing (claude/af-plan-lapse-2026-12-01.md)
