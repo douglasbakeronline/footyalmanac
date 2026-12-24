@@ -3,6 +3,15 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+
+## 2026-12-24-own-band-rerun: Own-band List admission, fourth ask (tag pending)
+
+**What changed:** nothing on the site. A note records that the planner's task is already shipped (20 Oct 2026).
+**Evidence:** live bars from `sports.stored_threshold`: NFL 80%, NBA 80%, rugby 85%, cfb 80% (off list), ncaab 85%, WNBA 85%. Held-out numbers in `claude/own-band-admission-2026-10-20.md`.
+**Files:** `claude/own-band-rerun-2026-12-24.md`.
+**Not changed:** all code and constants.
+**Roll back:** delete the note.
+
 ## 2026-12-24-card-short-band: Card legs at 1.00-1.30, third read (tag pending)
 
 **What changed:** a note only, `claude/card-price-band-short-2026-12-24.md`.
