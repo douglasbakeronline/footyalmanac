@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-24-tennis-keys: Tennis Odds API keys, fourth look (tag pending)
+
+**What changed:** nothing in the pipeline. A dated note records that the live key list is still unseen.
+**Evidence:** no `ODDS_API_KEY` here; no committed report holds `oddsApi.tennisKeys`. Logging already shipped and is tested.
+**Files:** `claude/odds-api-tennis-keys-2026-12-24.md`.
+**Not changed:** `_odds_keys` (no list to test a matcher against; prices feed no model).
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-af-new-recheck: Croatia, Serbia, Ukraine, Hungary, Korea, UAE re-checked (tag pending)
 
 **What changed:** nothing for a reader. All six countries are already on the board through API-Football; a dated note records the fourth check.
