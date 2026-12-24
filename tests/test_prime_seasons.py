@@ -43,7 +43,31 @@ class Cuts(unittest.TestCase):
     def test_cuts(self):
         L = [leg(0.82, 0.78, opp=10.0), leg(0.80, 0.70, opp=6.0), leg(0.77, 0.76, opp=12.0), leg(0.60, 0.72, opp=7.0)]
         n = {k: v["n"] for k, v in P.cuts_of(L).items()}
-        self.assertEqual(n, {"band": 4, "prime": 2, "primeOpp9": 1, "primeNear": 1, "opp9": 2, "model75": 1})
+        self.assertEqual(n, {"band": 4, "prime": 2, "primeOpp9": 1, "primeNear": 1, "opp9": 2, "model75": 1,
+                             "homeFav": 0, "awayFav": 0, "homeShort": 0, "homeLong": 0})   # no side on these legs
+
+    def test_home_banker_cut(self):
+        ok = P.CUTS["homeFav"]
+        self.assertTrue(ok(dict(leg(price=1.20, opp=9.0), side="h"))); self.assertTrue(ok(dict(leg(price=1.30), side="h")))
+        for l in (dict(leg(price=1.19), side="h"), dict(leg(price=1.31), side="h"), dict(leg(opp=8.99), side="h"), dict(leg(), side="a"), dict(leg(opp=None), side="h")):
+            self.assertFalse(ok(l))
+
+    def test_handicap(self):
+        self.assertEqual(P.ah_return(2, -1.5, 1.9), 1.9); self.assertEqual(P.ah_return(1, -1.5, 1.9), 0.0)
+        self.assertEqual(P.ah_return(1, -1.0, 1.9), 1.0)                                  # a push
+        self.assertAlmostEqual(P.ah_return(1, -1.25, 1.9), 0.5)                           # half push, half lost
+        self.assertAlmostEqual(P.ah_return(2, -1.75, 1.9), 1.45)                          # half won, half push
+        r = dict(row([1.25, 6.0, 11.0], 0), goals=[3, 0], ah={"line": -1.5, "avg": [1.9, 1.95], "max": [1.95, 2.0]})
+        d = P.by_distance(r, 0); self.assertEqual((d["margin"], d["ahRet"], d["ahRetBest"]), (3, 1.9, 1.95))
+        self.assertEqual(P.by_distance(r, 2)["ahLine"], 1.5)                              # the away side gets the start
+        self.assertEqual(P.by_distance(row([1.25, 6, 11], 0), 0), {})
+
+    def test_home_gate_leaves_this_season_out(self):
+        L = lambda s, won: [dict(leg(won=won or i % 10 > 0, price=1.25, date=f"{s[:4]}-10-{i % 28 + 1:02d}"), side="h") for i in range(60)]
+        by = {s: L(s, False) for s in P.HOME_TEST}
+        self.assertTrue(P.home_verdict(by)["holds"]); self.assertEqual(P.home_verdict(by)["n"], 240)
+        self.assertEqual(P.home_verdict({**by, "2026-27": L("2026", True)})["n"], 240)
+        self.assertFalse(P.home_verdict({k: by[k] for k in P.HOME_TEST[:3]})["holds"])     # too few legs
 
     def test_return_at_average_and_best(self):
         L = [leg(price=1.20, best=1.25, won=True), leg(price=1.30, best=1.30, won=False), leg(price=1.40, best=1.50, won=True, date="2025-09-02")]

@@ -41,6 +41,18 @@ pooled, with a day-resampled chance of a loss:
   opp9        the opposition at 9 or longer, any model number
   model75     the band under the bar, 75 to 80%: is 80 a line or a slope?
 
+and since 24 Dec 2026 (Douglas: fixtures "that are going to win, have good
+odds, and maybe even will win by a considerable margin"):
+
+  homeFav     the model backs the home side at 1.20 to 1.30 with the
+              opposition at 9 or longer: the "Home banker" filter's rule
+  awayFav     the same, away: the comparison
+  homeShort   the same at home, 1.10 to 1.19: the comparison under it
+  homeLong    the same at home, 1.31 to 1.40: the comparison over it
+
+each with how many won by two goals or more, and what the home side returned
+on football-data's Asian handicap line (backing the distance itself).
+
 What it cannot replay: the Daily List's own bar (a tested rate of 80%, the
 blind-spot exclusions) is not rebuilt here, so "prime" is the model's number
 alone; and football-data's leagues are the main leagues of eleven countries
@@ -67,6 +79,17 @@ ABOVE_MAX = 0.05            # the 5-point line (MAX_ABOVE_BOOK, UPSET.gap)
 # Edge flag's own standard (ahead in four seasons of five).
 GATE_N, GATE_P, GATE_SEASONS, SEASON_MIN_N = 250, 0.10, 4, 20
 
+# Pre-registered on 24 Dec 2026, before any past season was read for this cut.
+# It was drawn from this autumn's ledger, so 2026-27 cannot test it: homeFav
+# "holds" only on the four completed seasons, 2022-23 to 2025-26, at HOME_N+
+# legs, a positive return at the best price with p(loss) HOME_P or less, and
+# ahead in HOME_SEASONS of the four. The other home and away cuts are there
+# to be read beside it and cannot pass in its place.
+HOME_PRICE, HOME_TEST = (1.20, 1.30), ("2022-23", "2023-24", "2024-25", "2025-26")
+HOME_N, HOME_P, HOME_SEASONS = 200, 0.10, 3
+opp9_ = lambda l: (l.get("opp") or 0) >= OPP_MIN
+home_ = lambda l: l.get("side") == "h" and opp9_(l)
+
 CUTS = {
     "band": lambda l: True,
     "prime": lambda l: l["model"] >= MODEL_MIN,
@@ -74,6 +97,10 @@ CUTS = {
     "primeNear": lambda l: l["model"] >= MODEL_MIN and l["model"] < l["fair"] + ABOVE_MAX,
     "opp9": lambda l: (l.get("opp") or 0) >= OPP_MIN,
     "model75": lambda l: 0.745 <= l["model"] < MODEL_MIN,
+    "homeFav": lambda l: home_(l) and HOME_PRICE[0] <= l["price"] <= HOME_PRICE[1],
+    "awayFav": lambda l: l.get("side") == "a" and opp9_(l) and HOME_PRICE[0] <= l["price"] <= HOME_PRICE[1],
+    "homeShort": lambda l: home_(l) and l["price"] < HOME_PRICE[0],
+    "homeLong": lambda l: home_(l) and l["price"] > HOME_PRICE[1],
 }
 
 
@@ -93,7 +120,32 @@ def prime_legs(pairs):
         out.append({"date": r["date"], "code": r["code"], "home": r["home"], "away": r["away"],
                     "side": "h" if pick == 0 else "a", "model": mp[pick], "fair": O.fair(r["avg"])[pick],
                     "price": price, "best": O.best(r)[pick], "won": r["result"] == pick,
-                    "opp": r["avg"][2 if pick == 0 else 0]})
+                    "opp": r["avg"][2 if pick == 0 else 0], **by_distance(r, pick)})
+    return out
+
+
+def ah_return(margin, line, price):
+    """What one unit returns on an Asian handicap: `margin` the backed side's
+    goals less the other's, `line` its handicap (-1.5 gives a start of one and
+    a half away). A quarter line is two half stakes on the lines beside it."""
+    if abs(line * 2 - round(line * 2)) > 1e-9:
+        return (ah_return(margin, line - 0.25, price) + ah_return(margin, line + 0.25, price)) / 2
+    m = margin + line
+    return price if m > 1e-9 else 1.0 if m > -1e-9 else 0.0
+
+
+def by_distance(r, pick):
+    """The picked side's winning margin and its handicap return, where the
+    file has them ({} otherwise)."""
+    g, ah = r.get("goals"), r.get("ah")
+    if not g: return {}
+    margin = g[0] - g[1] if pick == 0 else g[1] - g[0]
+    out = {"margin": margin}
+    if ah:
+        i, line = (0, ah["line"]) if pick == 0 else (1, -ah["line"])
+        avg, mx = ah["avg"][i], ah["max"][i]
+        mx = mx if mx <= avg * O.MAX_SANE else avg
+        out.update(ahLine=line, ahPrice=avg, ahRet=ah_return(margin, line, avg), ahRetBest=ah_return(margin, line, mx))
     return out
 
 
@@ -103,8 +155,12 @@ def _ret(L, key):
 
 def p_loss(L, key, n=4000, seed=7):
     """The share of day resamples whose level-stake return is nil or worse."""
+    return p_loss_of([(l["date"], ((l.get(key) or l["price"]) if l["won"] else 0.0) - 1) for l in L], n, seed)
+
+
+def p_loss_of(profits, n=4000, seed=7):
     days = defaultdict(list)
-    for l in L: days[l["date"]].append(((l.get(key) or l["price"]) if l["won"] else 0.0) - 1)
+    for d, x in profits: days[d].append(x)
     days = list(days.values())
     if not days: return None
     rnd, bad = random.Random(seed), 0
@@ -123,7 +179,28 @@ def summary(L):
             "model": round(sum(l["model"] for l in L) / n, 4), "fair": round(sum(l["fair"] for l in L) / n, 4),
             "price": round(sum(l["price"] for l in L) / n, 3),
             "roi": round(_ret(L, "price"), 4), "roiBest": round(_ret(L, "best"), 4),
-            "pLoss": p_loss(L, "price"), "pLossBest": p_loss(L, "best")}
+            "pLoss": p_loss(L, "price"), "pLossBest": p_loss(L, "best"), **distance(L)}
+
+
+def distance(L):
+    """Won by two or more, and the handicap's return, on the legs that carry them."""
+    out, M, A = {}, [l for l in L if l.get("margin") is not None], [l for l in L if l.get("ahRet") is not None]
+    if M: out["by2"] = {"n": len(M), "won": sum(l["margin"] >= 2 for l in M)}
+    if A:
+        k = len(A)
+        out["handicap"] = {"n": k, "line": round(sum(l["ahLine"] for l in A) / k, 2), "price": round(sum(l["ahPrice"] for l in A) / k, 3),
+                           "roi": round(sum(l["ahRet"] for l in A) / k - 1, 4), "roiBest": round(sum(l["ahRetBest"] for l in A) / k - 1, 4),
+                           "pLossBest": p_loss_of([(l["date"], l["ahRetBest"] - 1) for l in A])}
+    return out
+
+
+def home_verdict(by_season):
+    """homeFav's own gate, on the completed seasons it was not drawn from."""
+    per = {s: summary([l for l in by_season[s] if CUTS["homeFav"](l)]) for s in HOME_TEST if s in by_season}
+    p = summary([l for s in per for l in by_season[s] if CUTS["homeFav"](l)])
+    ahead = sum(1 for c in per.values() if c["n"] and c["roiBest"] > 0)
+    ok = p["n"] >= HOME_N and p["roiBest"] > 0 and p["pLossBest"] <= HOME_P and ahead >= HOME_SEASONS
+    return {"holds": bool(ok), "seasonsAhead": ahead, "seasonsRead": len(per), **p}
 
 
 def cuts_of(L):
@@ -189,7 +266,9 @@ def show(label, cuts):
     for name, c in cuts.items():
         if not c.get("n"): print(f"  {name:10s} none"); continue
         print(f"  {name:10s} {c['won']:4d} of {c['n']:4d} ({c['landed'] * 100:.1f}%)  model {c['model'] * 100:.1f}  bookmakers {c['fair'] * 100:.1f}"
-              f"  avg price {c['price']:.2f}  return {pct(c['roi'])} (p(loss) {c['pLoss']})  at best {pct(c['roiBest'])} (p(loss) {c['pLossBest']})")
+              f"  avg price {c['price']:.2f}  return {pct(c['roi'])} (p(loss) {c['pLoss']})  at best {pct(c['roiBest'])} (p(loss) {c['pLossBest']})"
+              + (f"  by 2+ {c['by2']['won']} of {c['by2']['n']}" if c.get("by2") else "")
+              + (f"  handicap {c['handicap']['line']:+.2f} at {c['handicap']['price']:.2f}: {pct(c['handicap']['roi'])}, best {pct(c['handicap']['roiBest'])} (p(loss) {c['handicap']['pLossBest']})" if c.get("handicap") else ""))
 
 
 def report_of(by_season, partial=False):
@@ -198,7 +277,8 @@ def report_of(by_season, partial=False):
     return {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "source": "football-data.co.uk",
             "rule": {"price": list(PRICE), "modelMin": MODEL_MIN, "oppMin": OPP_MIN, "aboveMax": ABOVE_MAX},
             "gate": {"n": GATE_N, "pLossBest": GATE_P, "seasonsAhead": GATE_SEASONS, "seasonMinN": SEASON_MIN_N},
-            "partial": partial, "seasons": per, "pooled": pooled, "verdict": verdict(per, pooled)}
+            "partial": partial, "seasons": per, "pooled": pooled, "verdict": verdict(per, pooled),
+            "homeFav": home_verdict(by_season)}
 
 
 def main(argv=None):
@@ -228,6 +308,10 @@ def main(argv=None):
     for name, v in rep["verdict"].items():
         print(f"  {name:10s} {'HOLDS' if v['holds'] else 'does not hold'}: {v['n']} legs, at best "
               f"{'n/a' if v['roiBest'] is None else format(v['roiBest'] * 100, '+.1f') + '%'}, p(loss) {v['pLossBest']}, ahead in {v['seasonsAhead']} of {v['seasonsRead']} seasons")
+    h = rep["homeFav"]
+    print(f"\nhomeFav on {', '.join(HOME_TEST)}: {HOME_N}+ legs, ahead at the best price, p(loss) {HOME_P} or less, ahead in {HOME_SEASONS} of 4")
+    if h["n"]:
+        show(f"  {'HOLDS' if h['holds'] else 'does not hold'}: ahead in {h['seasonsAhead']} of {h['seasonsRead']}", {"homeFav": h})
     rep["log"] = log[-20:]
     if arg("--out"):
         with open(arg("--out"), "w") as f: json.dump(rep, f, indent=1)

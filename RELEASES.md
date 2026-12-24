@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-mismatch: Mismatch, a filter for likely winners at a fair price (tag pending)
+
+**What changed for a reader:** the Daily List has a new button, Mismatch. It shows football favourites in the main European leagues at 1.10 to 1.40 with the other side at 9.0 or longer, whether or not they are on the list, and says how they have done.
+
+**Why:** Douglas, 24 Dec 2026: fixtures "that are going to win, have good odds, and maybe even will win by a considerable margin".
+
+**Evidence:** five seasons, 1,144 of 1,379 won, 786 by two or more, +1.3% at the average price and +3.7% at the best, ahead at the best price in all five. The home-only version at 1.20 to 1.30 failed its pass mark and was not built. `claude/mismatch-filter-2026-12-24.md`.
+
+**Files:** `groupings.py`, `build.py`, `score.py`, `odds.py`, `index.html`, `tools/prime_seasons.py`, tests, the note, `CLAUDE.md`.
+
+**Not changed:** the Daily List, its bar, any rating, card or email.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-card-stopped: the Card is stopped and the slip retired (tag pending)
 
 **What changed:** the Bets tab no longer offers the Card or the slip, and neither is in the emails. Both records stay, in a Stopped section at the foot of Bets and on the Cards board. The one Card group already published, for 26 December, is kept as shown and will be graded.

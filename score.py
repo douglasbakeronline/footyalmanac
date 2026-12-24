@@ -718,9 +718,9 @@ def graded_rows(save=True):
     # kick-off ("replayed": the rule applied to what the page showed).
     try:
         import groupings as GR
-        flag_of = GR.edge_flag
+        flag_of, mis_of = GR.edge_flag, GR.mismatch_flag
     except Exception:
-        flag_of = lambda g: None
+        flag_of = mis_of = lambda g: None
     rows = []
     for key, g in preds.items():
         if key not in results:
@@ -746,6 +746,8 @@ def graded_rows(save=True):
             "score": tuple(g.get("score") or (-1, -1)), "result": (hg, ag),
             "published": g.get("published"), "kickoff": g.get("kickoff"),
             "edge": edge_of(g, flag_of),
+            # 24 Dec 2026: the Mismatch filter's mark, the same way
+            "mismatch": edge_of(g, mis_of, "mismatch"),
         })
     # One row per match (21 Nov 2026, #464): a match archived under two
     # spellings is graded once.
@@ -839,11 +841,11 @@ def drop_duplicates(rows, window=NEAR_DAYS):
     return [r for i, r in enumerate(rows) if i not in drop], pairs
 
 
-def edge_of(g, flag_of):
+def edge_of(g, flag_of, key="edge"):
     """The Edge flag a row carried (live) or would have carried on its
     archived prices (replayed), compact, or None."""
-    live = "edge" in g
-    e = g.get("edge") if live else flag_of(g)
+    live = key in g
+    e = g.get(key) if live else flag_of(g)
     if not e: return None
     # rule: 1 = opposition 9+ (to 10 Nov), 2 = opposition 5.0+ / 4/1 (11 Nov 2026);
     # a live row before rule 2 carries no rule key and was published under 1
@@ -879,6 +881,17 @@ def edge_record(rows):
             "byRule": {str(k): tally([r for r in fl if (r["edge"].get("rule") or 1) == k]) for k in rules},
             "rule": __import__("groupings").EDGE_RULE if fl else None}
 
+
+
+def mismatch_record(rows):
+    """The Mismatch filter's record: edge_record's tally on the rows it marked
+    ("live" as published, earlier ones replayed on their archived prices), and
+    how many won by two goals or more (24 Dec 2026)."""
+    fl = [dict(r, edge=r["mismatch"]) for r in rows if r.get("mismatch")]
+    rec = edge_record(fl)
+    by = [(r["result"][0] - r["result"][1]) * (1 if r["edge"]["side"] == "h" else -1) for r in fl]
+    return {"all": rec["all"], "live": rec["live"], "by2": sum(m >= 2 for m in by), "days": rec["days"],
+            "rule": __import__("groupings").MISMATCH_RULE}
 
 
 def main():
@@ -992,6 +1005,8 @@ def main():
         "tiers": tier_table(rows),
         # 10 Nov 2026: the green Edge flag's own record (edge_record)
         "edge": edge_record(rows),
+        # 24 Dec 2026: the Mismatch filter's own record, live from that day
+        "mismatch": mismatch_record(rows),
         # The Daily List on its own. Only fixtures archived with the flag set,
         # which means from the day the list was first published: membership is
         # never worked out afterwards from the numbers, because the list is

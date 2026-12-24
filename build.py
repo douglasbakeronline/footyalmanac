@@ -378,7 +378,7 @@ def load_json_or_none(path):
 # A few KB. Everything per fixture stays in record-data.js, loaded when a
 # reader opens "How it went".
 SUMMARY_KEYS = ("generated", "graded", "overall", "settled", "celtic", "tiers",
-                "ladder", "list", "reserve", "reserveTiers", "bands", "range", "edge")
+                "ladder", "list", "reserve", "reserveTiers", "bands", "range", "edge", "mismatch")
 LIST_RECENT = 30
 LIST_RECENT_KEYS = ("league", "home", "away", "pick", "actual", "confidence", "tier",
                     "k", "result", "ok", "won", "drawRead")
@@ -3006,6 +3006,7 @@ def main():
         for d in days:
             for g in d["games"]:
                 g["edge"] = GR.edge_flag(g)
+                g["mismatch"] = GR.mismatch_flag(g)   # 24 Dec 2026: the Mismatch filter
     except Exception as e:
         print(f"edge flag skipped: {type(e).__name__}: {e}", file=sys.stderr)
 
@@ -3031,6 +3032,7 @@ def main():
              "list": g["list"], "reserve": g["reserve"], "why": g.get("why"),
              # archived so the prices a reader saw can be graded later
              "market": g.get("market"), "value": g.get("value"), "edge": g.get("edge"),
+             "mismatch": g.get("mismatch"),
              # the tested rate shown on the row, so daylist.py can order a
              # pinned pick as the page did (28 Oct 2026: a started football
              # pick sorted last for want of it)

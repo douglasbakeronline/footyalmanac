@@ -174,8 +174,31 @@ def parse(text):
             "close": (_triple(r, ("PSCH", "PSCD", "PSCA"))
                       or _triple(r, ("AvgCH", "AvgCD", "AvgCA"))),
             "result": {"H": 0, "D": 1, "A": 2}.get(ftr),
+            # 24 Dec 2026: the final score and the Asian handicap (the home
+            # side's line, then home and away prices), for the "wins by a
+            # distance" read in tools/prime_seasons.py. No model reads them.
+            "goals": _score(r), "ah": _handicap(r),
         })
     return out
+
+
+def _cell(r, k):
+    try:
+        return float(r.get(k) or "")
+    except ValueError:
+        return None
+
+
+def _score(r):
+    h, a = _cell(r, "FTHG"), _cell(r, "FTAG")
+    return None if h is None or a is None else [int(h), int(a)]
+
+
+def _handicap(r):
+    line, h, a = _cell(r, "AHh"), _cell(r, "AvgAHH"), _cell(r, "AvgAHA")
+    if line is None or not h or not a or h <= 1 or a <= 1:
+        return None
+    return {"line": line, "avg": [h, a], "max": [_cell(r, "MaxAHH") or h, _cell(r, "MaxAHA") or a]}
 
 
 def fair(odds):
