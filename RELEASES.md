@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-nba-blend: NBA ratings take the bookies' line into account (tag pending)
+
+**What changed for a reader:** an NBA game with a money line is rated at a blend of the model and the bookmakers' fair chance (60% the line today). The row shows "Model NN" when the two are 5+ points apart, and the open row says where the rating came from.
+
+**Why:** Douglas, 24 Dec 2026, after the review of the 23 Dec NBA night: "Fine, just for NBA". His call ahead of the learning loop's 250-game minimum, not a gate pass.
+
+**Evidence:** walk-forward on 134 judged games +0.0133 log loss a game, p(worse) 0.04; on 89 at 60%+ +0.0061, p(worse) 0.24. `claude/nba-blend-early-2026-12-24.md`.
+
+**Files:** `learn.py` (`EARLY`, `early_on`, `hold`), `learning.json` (the first read with it on), `tests/test_learn.py`, `CLAUDE.md`, the note.
+
+**Not changed:** the NBA model, its list bar (80%), any other sport, the cards' use of the model's own number. It switches itself off if the blend stops beating the model.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-flags-that-work: only the row marks the record backs (tag pending)
 
 **What changed:** the Bookies mark shows from a 5-point gap (was 10) and the ⭐ gives way at the same line, on the page and in the email. Football picks at 60%+ carry the opposition's price as a mark: green at 9.0 or longer, amber under 5.0 when the bookmakers also rate the pick under the model. Gone from the row: the context check's Avoid, Doubt and Banker, college Caution, Behind .500, Away, Neutral, Under 80, the league caution mark, the value tag and Celtic's Law's label (its reason stays in the open row). Avoids keep their place in the day's order.

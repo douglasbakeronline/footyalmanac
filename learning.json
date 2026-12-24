@@ -11,7 +11,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -22,7 +22,7 @@
      "pWorse": 0.108,
      "pass": false
     },
-    "w": 0.5
+    "w": 0.55
    },
    "offset": {
     "all": {
@@ -33,7 +33,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -44,7 +43,7 @@
      "pWorse": 0.717,
      "pass": false
     },
-    "value": -0.0116
+    "value": -0.0159
    }
   },
   "football-core": {
@@ -57,7 +56,7 @@
      "pass": true
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -79,7 +78,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -103,7 +101,7 @@
      "pass": true
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -125,7 +123,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -149,7 +146,7 @@
      "pass": true
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -171,7 +168,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": true,
@@ -195,7 +191,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -217,7 +213,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -240,9 +235,9 @@
      "pWorse": 0.037,
      "pass": false
     },
-    "applied": false,
-    "held": true,
-    "on": false,
+    "applied": true,
+    "early": true,
+    "on": true,
     "pass": false,
     "passWeekAgo": false,
     "priced": 234,
@@ -263,7 +258,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -274,7 +268,7 @@
      "pWorse": 0.39,
      "pass": false
     },
-    "value": -0.0643
+    "value": -0.0624
    }
   },
   "ncaab": {
@@ -287,7 +281,7 @@
      "pass": true
     },
     "applied": true,
-    "held": true,
+    "early": false,
     "on": true,
     "pass": true,
     "passWeekAgo": true,
@@ -309,7 +303,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -320,7 +313,7 @@
      "pWorse": 0.66,
      "pass": false
     },
-    "value": -0.0602
+    "value": -0.0601
    }
   },
   "nfl": {
@@ -333,7 +326,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -355,7 +348,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -379,7 +371,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -401,7 +393,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -425,7 +416,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -447,7 +438,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -471,7 +461,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -493,7 +483,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -517,7 +506,7 @@
      "pass": false
     },
     "applied": false,
-    "held": true,
+    "early": false,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -539,7 +528,6 @@
     },
     "applied": false,
     "guard": true,
-    "held": true,
     "on": false,
     "pass": false,
     "passWeekAgo": false,
@@ -555,6 +543,9 @@
   }
  },
  "gates": {
+  "early": [
+   "nba"
+  ],
   "live": true,
   "market": true,
   "maxPWorse": 0.3,
@@ -563,7 +554,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-24T02:47:37Z",
+ "generated": "2026-12-24T02:59:08Z",
  "rule": 1,
  "tags": [
   {

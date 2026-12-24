@@ -272,6 +272,51 @@ class TwoPasses(unittest.TestCase):
         self.assertIn("ncaab", learn.HOOKED)
 
 
+class Early(unittest.TestCase):
+    """24 Dec 2026: the NBA's bookmakers' weight on before MIN_N games (EARLY)."""
+    @staticmethod
+    def read(n=134, top=89, gain=0.01, top_gain=0.006):
+        return {"all": {"n": n, "gain": gain}, "top": {"n": top, "gain": top_gain}}
+
+    def test_on_under_the_sample_while_it_helps(self):
+        self.assertTrue(learn.early_on("nba", self.read(), self.read(90, 60)))
+
+    def test_no_other_family(self):
+        self.assertEqual(learn.EARLY, {"nba"})
+        for fam in ("nfl", "cfb", "wnba", "rugby", "ncaab", "football-core"):
+            self.assertFalse(learn.early_on(fam, self.read(), self.read()))
+
+    def test_off_when_the_gain_goes_on_either_read(self):
+        self.assertFalse(learn.early_on("nba", self.read(gain=0.0004), self.read()))
+        self.assertFalse(learn.early_on("nba", self.read(top_gain=-0.001), self.read()))
+        self.assertFalse(learn.early_on("nba", self.read(0, 0, None, None), self.read()))
+
+    def test_the_gate_takes_over_once_both_passes_hold_enough(self):
+        full = self.read(400, 260)
+        self.assertTrue(learn.early_on("nba", full, self.read(370, 240)))
+        self.assertFalse(learn.early_on("nba", full, self.read(380, 251)))
+
+    def test_learn_applies_it_and_marks_it(self):
+        rng = random.Random(3)
+        graded = []
+        for r in _priced(_days(40), 5, rng):
+            ml = lambda p: -100 * p / (1 - p) if p >= 0.5 else 100 * (1 - p) / p
+            graded.append({"sport": "nba", "when": r["date"] + "T20:00Z", "home": "A", "away": "B",
+                           "pHome": r["pm"][0], "winner": "A" if r["out"] == 0 else "B",
+                           "line": {"mlH": ml(min(r["pk"][0] * 1.02, 0.99)), "mlA": ml(min(r["pk"][1] * 1.02, 0.99))}})
+        out = learn.learn(date(2026, 12, 9), {"rows": []}, {"graded": graded}, "/nonexistent", {})
+        m = out["families"]["nba"]["market"]
+        self.assertLess(m["all"]["n"], learn.MIN_N)
+        self.assertFalse(m["pass"])
+        self.assertTrue(m["applied"] and m["early"])
+
+    def test_a_change_to_the_list_is_not_held_back_a_day(self):
+        fam = lambda on: {"nba": {"market": {"on": on, "applied": on, "early": on, "w": 0.6}, "offset": {}}}
+        prev = {"rule": 1, "asOf": "d", "gates": {}, "families": fam(False)}
+        new = {"rule": 1, "asOf": "d", "gates": {"early": ["nba"]}, "families": fam(True)}
+        self.assertTrue(learn.hold(new, prev)["families"]["nba"]["market"]["applied"])
+
+
 class Hook(unittest.TestCase):
     CFG = {"rule": learn.RULE, "families": {
         "ncaab": {"offset": {"applied": False, "value": 0.2}, "market": {"applied": True, "w": 1.0}},
