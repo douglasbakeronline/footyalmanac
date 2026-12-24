@@ -1,0 +1,62 @@
+{
+ "Al-Jazira v Al-Dhafra|Al-Jazira": {
+  "at": "2026-12-24T23:39:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "nothing significant",
+  "numbers": "Al-Jazira are 1st with 24 points from 10 league games (7W 3D 0L, GD +12); Al-Dhafra are 10th with 9 points from 11 (3W 8L, GD -7). Al-Jazira's last five is 4 wins per FotMob but 3W 2D per YSScores, while Al-Dhafra's last five is 1W 4L; goals for and against were not confirmed.",
+  "reads": 1,
+  "reason": "No flags found: Al-Jazira sit top on 24 points with a strong recent run, Al-Dhafra are 10th, and no injuries were reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al-Jazira fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/102101/overview/al-jazira"
+   },
+   {
+    "title": "Friday's football tips: Al Jazira vs Al Dhafra",
+    "url": "https://footballgroundguide.com/mrfixitstips/fridays-football-tips-half-time-draw-looks-good-at-evens-in-algiers-derby-between-usm-and-mc.html"
+   },
+   {
+    "title": "Al-Jazira vs Al-Dhafra: Kick-off Time and TV Channels",
+    "url": "https://www.ysscores.com/en/match/6366078/Al-Jazira-Club-vs-Al-Dhafra-FC"
+   },
+   {
+    "title": "Al-Jazira vs Al-Dhafra live score, H2H and lineups",
+    "url": "https://www.sofascore.com/football/match/al-dhafra-al-jazira/PldsfBH"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Persepolis v Chadormalu|Persepolis": {
+  "at": "2026-12-24T23:39:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Hossein Kanani (meniscus tear) and Ali Alipour (meniscus injury, sidelined since September) are reported out, but Persepolis have won most of their recent games without them.",
+  "numbers": "Persepolis sit 2nd with 23 points from 12 games, 20 scored and 13 conceded, record 7W 2D 3L; latest table shows 33 points from 16 games with 28 scored and 9 conceded. Chadormalu are 7th on 17 points from 12 games (12 scored, 12 conceded), or 10th on 20 points from 16 games (17 scored, 24 conceded) in a later table. Reliable last-six results for both sides were not found.",
+  "reads": 1,
+  "reason": "Persepolis is the table leader's close rival with a 10-win record and no reported suspensions or rotation risk, against a mid-table Chadormalu side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Persepolis Live Score, 26-27 Fixtures, Results - AiScore",
+    "url": "https://www.aiscore.com/team-fc-persepolis/9gklzi06mxi17xd"
+   },
+   {
+    "title": "Iranian Gulf Pro League standings - Betting-insider",
+    "url": "https://betting-insider.com/en/football/iran/iran-pro-league/standings/"
+   },
+   {
+    "title": "Persepolis vs Chadormalu: Kick-off Time and TV Channels - YSScores",
+    "url": "https://www.ysscores.com/en/match/47595115/Persepolis-FC-vs-Chadormalu-SC"
+   },
+   {
+    "title": "Iran Pro League Standings, 26/27 Tables - AiScore",
+    "url": "https://m.aiscore.com/tournament-iran-pro-league/0m2q15i2e0up76x/standings"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
