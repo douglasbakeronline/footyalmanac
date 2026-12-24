@@ -1,0 +1,37 @@
+{
+ "football|simba|mbeya city": {
+  "at": "2026-12-24T06:44:03Z",
+  "away": "Mbeya City",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "other"
+  ],
+  "home": "Simba",
+  "news": "The Tanzanian Premier League Board rescheduled the match to 4 January 2027 at Simba's request after they missed a connecting flight home from Morocco.",
+  "numbers": "League positions not found; one preview has Simba winning their last five and unbeaten at home this season, and Mbeya City five wins, three draws and five defeats away.",
+  "pick": "Simba",
+  "reads": 1,
+  "reason": "The league moved Simba v Mbeya City from 24 December to 4 January after Simba's travel trouble returning from Morocco, so it is not played today.",
+  "sources": [
+   {
+    "title": "Simba's match against Mbeya City rescheduled to January 4",
+    "url": "https://www.therespondents.co.tz/2026/12/simbas-match-against-mbeya-city.html"
+   },
+   {
+    "title": "Simba-Mbeya City clash moved to January 4",
+    "url": "https://www.therespondents.co.tz/2026/12/simba-mbeya-city-clash-moved-to-january.html"
+   },
+   {
+    "title": "Simba's Mbeya City clash rescheduled for January",
+    "url": "https://panafricafootball.com/article/simba-mbeya-city-rescheduled"
+   },
+   {
+    "title": "Simba v Mbeya City: Hosts target sixth straight win",
+    "url": "https://ghanasoccernet.com/simba-v-mbeya-city-hosts-target-sixth-straight-win-in-december-24-league-clash"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-24T15:15:00Z"
+ }
+}
