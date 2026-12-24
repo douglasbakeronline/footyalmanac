@@ -3,7 +3,6 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
-<<<<<<< HEAD
 ## 2026-12-24-nba-blend: NBA ratings take the bookies' line into account (tag pending)
 
 **What changed for a reader:** an NBA game with a money line is rated at a blend of the model and the bookmakers' fair chance (60% the line today), from the second build after the merge. The row shows "Model NN" when the two are 5+ points apart, and the open row says where the rating came from.
@@ -15,11 +14,9 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Files:** `learn.py` (`EARLY`, `early_on`, `hold`), `tests/test_learn.py`, `CLAUDE.md`, the note.
 
 **Not changed:** the NBA model, its list bar (80%), any other sport, the cards' use of the model's own number. It switches itself off if the blend stops beating the model.
-=======
 ## 2026-12-24-flags-key: the Football tab's key matches its marks (tag pending)
 
 **What changed:** "Tiers and flags" on the Football tab no longer describes the "flagged" label, off the row since 2026-12-24-flags-that-work, and explains Bookies and Opp. Copy only (`index.html`).
->>>>>>> origin/main
 
 **Roll back:** `git revert` the merge.
 
