@@ -15,6 +15,18 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 
 **Roll back:** `git revert` the merge.
 
+## 2026-12-24-glance-every-sport: At a glance on every sport tab, four confidence filters (tag pending)
+
+**What changed for a reader:** Football, Tennis and every sport tab open with the Daily List's At a glance clock, drawing exactly the games the filters leave, on every day; a swipe turns the day and keeps the filter, and a day with nothing under it keeps an empty clock. The Confidence filter is All, 70%+, 80%+, 90%+ on every page. The Daily List still opens on 70%+.
+
+**Why:** Douglas, 24 Dec 2026: "I want that for every sport tab ... in line with what filters are applied ... All, 70% plus, 80% plus, 90% plus."
+
+**Files:** `index.html` (`BANDS`, `BAND_WAS`, `tabGlance`, `glanceDay`, `glanceBox`, `glanceEl`), `analysis.html`, `tests/test_glance_tabs.py`, `CLAUDE.md`, `claude/glance-every-sport-2026-12-24.md`.
+
+**Not changed:** any pick, rating, grade or record; Bets, Scale's own glance, horse racing.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-list-two-tiers: the Daily List in two tiers again (tag pending)
 
 **What changed for a reader:** each day of the Daily List opens with the list proper under a yellow heading, and the Reserve sits apart below it under a grey one, each numbered from 01 and quoting its own record across every sport. A day with no list pick says so before the reserve. Past days and How it went's days are drawn the same way. On At a glance and Days at a glance a large dot is a list pick and a small one a reserve pick.
