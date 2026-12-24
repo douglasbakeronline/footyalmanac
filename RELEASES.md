@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-24-leg-property-ninth: leg properties, ninth look, no rule (tag pending)
+
+**What changed:** a dated note only.
+**Evidence:** pool 59 files, 225 football legs at model 65%+ on a loose filter, strict real-priced count lower; under the 250 the Rule 3 gates need. No outcomes read.
+**Files:** `claude/leg-property-ninth-2026-12-24.md`, `RELEASES.md`.
+**Not changed:** `groupings.py`, any leg rule, any model.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-24-tennis-surface-8: tennis surface, eighth read, nothing to ship (tag pending)
 
 **What changed:** a dated note only.
