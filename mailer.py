@@ -62,7 +62,7 @@ RETRIES = 2                         # a 429, a 5xx or a lost connection, twice m
 GROUP_A_MIN = 0.85                  # GROUP_A_MIN
 LIST_PRICE_MIN = {"ncaab": 1.05}    # listPriceMin: the best price on file, any source (27 Nov 2026)
 WIN_FB_MAX = 1.40                   # WIN_FB_MAX
-BOOK_GAP = 0.10                     # BOOK_GAP
+BOOK_GAP = 0.05                     # BOOK_GAP (0.10 until 24 Dec 2026)
 TIER_MIN, TIER_BANKER, TIER_CAUTION, TIER_WAIT_H = 0.70, 12, 6, 18   # collegeTier
 WARY_SPORTS = {"ncaab", "cfb"}      # sideWary
 BOOK = "William Hill"
@@ -319,15 +319,13 @@ def likely_winner(g, sport, G, now):
     if tennis_wary(g) or side_wary(g) or trail_wary(g): return False
     if book_gap(g, sport, G): return False
     if college_tier(g, now) in ("caution", "leave"): return False
-    c = ((G or {}).get("contexts") or {}).get(lb_key(sport, name_of(g.get("home")), name_of(g.get("away"))))
-    return not (c and (c.get("verdict") == "against" or cx_off_call(c, G)))
+    return True     # 24 Dec 2026: the context check no longer takes a star off, as on the page
 
 
 # 6 Dec 2026 (Douglas, after Lens 0-1 Le Havre: "Yes build all"): the context
 # check's committed call on a pick (context_review.RULE 2; the page's cxCall).
-# A doubt or an avoid is "Not for slips": no ⭐, below every other pick of the
-# list, with its reason on the row. A verdict from before the change carries
-# no `rule` and is not a call.
+# A verdict from before the change carries no `rule` and is not a call. Since
+# 24 Dec 2026 the email's list carries no mark from it, as on the page.
 CX_CALLS = {"clear": "banker", "caution": "doubt", "against": "avoid"}
 
 
@@ -440,11 +438,10 @@ def list_items(src, day, now):
     for it in items:
         g, sport = item_game(it)
         row_ = {**it, "star": likely_winner(g, sport, G, now), "px": list_price(it, G), "read": news_read(it, G)}
+        # 24 Dec 2026: an avoid carries no mark and keeps its place, as on the page; the call is kept in the archive (snapshot)
         c = cx_off(g, sport, G)
         if c: row_["cx"] = {"call": cx_call(c), "reason": c.get("reason") or ""}
         out.append(row_)
-    # 6 Dec 2026: picks marked Not for slips after every other pick, strongest first among themselves
-    out.sort(key=lambda r: 1 if r.get("cx") else 0)
     return out, off
 
 
@@ -583,13 +580,9 @@ def list_row(src, it, day=None):
     st = status_word(it)
     if st: meta.append(f'<b style="color:{GREEN if it.get("status") == "won" else RED if it.get("status") == "lost" else INK2}">{E(st)}</b>')
     when = when_on(it.get("start"), day) if it.get("timed", True) else "TBC"
-    cx = it.get("cx")
-    if cx:     # the reason in the row, as on the page (cxNote)
-        meta.append(f'<br><b style="color:{RED if cx["call"] == "avoid" else INK};letter-spacing:.04em">{cx["call"].upper()} · NOT FOR SLIPS</b> '
-                    f'<span style="color:{INK}">{E(cx.get("reason"))}</span>')
     return row(E(when), E(sport_name(src, it.get("sport"))),
                f'<b>{E(it.get("pick"))}</b>{star} <span style="color:{MUTE}">v {E(opp)}</span>',
-               " · ".join(meta).replace(" · <br>", "<br>"), pct(it.get("confidence")),
+               " · ".join(meta), pct(it.get("confidence")),
                price_html(it.get("px")) + (f'<br><span style="color:{RED};font-size:10px;font-weight:bold;letter-spacing:.04em">SHORT</span>' if is_short(it) else ""))
 
 
@@ -752,19 +745,13 @@ def daily_email(day, src=None, with_scale=False, now=None):
             text.append(f"  {when_on(it.get('start'), day) if it.get('timed', True) else 'TBC'}  {it.get('pick')}{' *' if it.get('star') else ''} v {opp}"
                         f" · {sport_name(src, it.get('sport'))} · {it.get('comp') or ''} · {pct(it.get('confidence'))}"
                         f"{f' · tested {pct(t)}' if t else ''} · {price_text(it.get('px'))}{' (too short for a slip)' if is_short(it) else ''}{f' · {st}' if st else ''}")
-            if it.get("cx"):
-                text.append(f"         {it['cx']['call'].upper()}, NOT FOR SLIPS: {it['cx'].get('reason') or 'see the site'}")
         nailed = next((it for it in items if it.get("star")), None)
         if any(it.get("star") for it in items):
             inner.append(_p(f"⭐ marks a likely winner: a list pick that passes every check the record backs (football under {WIN_FB_MAX:.2f}, "
-                            "no college away, neutral or behind .500 pick, no tennis under 80%, no Bookies mark, no doubt or avoid from the news check where it has read the pick).", 12, MUTE, "padding-top:10px"))
+                            "no college away, neutral or behind .500 pick, no tennis under 80%, nothing the bookmakers rate 5 or more points lower).", 12, MUTE, "padding-top:10px"))
             text.append(f"\n* likely winner. Most nailed on: {nailed['pick']} ({pct(nailed['confidence'])}).")
         checked = news_line(items)
         inner.append(_p(E(checked), 12, INK2, "padding-top:10px")); text.append("\n" + checked)
-        if any(it.get("cx") for it in items):
-            note = ("Not for slips: the news check (team news, rotation, form, the table, managers) found a named reason the pick is less safe than its number. "
-                    "It may still win; it does not belong on an accumulator. These sit below the rest of the list.")
-            inner.append(_p(note, 12, MUTE, "padding-top:10px")); text.append("\n" + note)
         if off:
             text.append(f"\n{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out.")
             inner.append(_p(f"{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out. On the college basketball tab.", 12, MUTE))

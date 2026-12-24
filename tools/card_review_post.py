@@ -411,6 +411,7 @@ def star_section():
         rep = SR.report(".")
         body = SR.lines(rep)
         read = SR.verdict(rep)   # 17 Dec 2026: the 14-day read, written by the review
+        body += SR.opp_lines(SR.opp_tally("."))   # 24 Dec 2026: the opposition mark, graded forward
     except Exception as e:   # advisory: never stop the review over it
         return ["## Likely winner star", f"Not read: {type(e).__name__}: {e}", ""]
     return ["## Likely winner star (live rule v football and tennis at 85%+)", ""] + body + [read, ""]
@@ -956,13 +957,13 @@ def decisions_section(rec, rep, hist=None, today_=None, floor_z=-2.0, floor_n=50
     # asked for `tools/market_gap.py` at the 30 Nov review: "if marked picks
     # stop landing under the model, the mark goes". Display only, so the next
     # session acts. Read from the results ledger (market_gap.warned, the
-    # page's BOOK_GAP 10 points), never fitted (Rule 1).
+    # page's BOOK_GAP, 5 points since 24 Dec 2026), never fitted (Rule 1).
     if bookies and bookies.get("n"):
         n, ld, md, bk = bookies["n"], bookies.get("landed") or 0, bookies.get("model") or 0, bookies.get("bookies") or 0
         sd = (md * (1 - md) / n) ** 0.5 if 0 < md < 1 else 0
         z = round((ld - md) / sd, 1) if sd else 0
         st = "waiting" if days_left > 0 else ("**fired**" if ld >= md else "reviewed, stays")
-        row("The Bookies mark", f"{REVIEW_DAY}: marked picks (model 10+ points above the bookmakers) landing at or above the model; the mark goes",
+        row("The Bookies mark", f"{REVIEW_DAY}: marked picks (model 5+ points above the bookmakers, 10+ until 24 Dec 2026) landing at or above the model; the mark goes",
             f"{n} marked picks landed {ld * 100:.1f}% v the model's {md * 100:.1f}% and the bookmakers' {bk * 100:.1f}% (z {z:+.1f} v the model)",
             st, "the next session, without asking (display only)")
     # 12, 13. The Model card's rule and the empty-day filler (29 Nov 2026). The

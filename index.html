@@ -744,7 +744,6 @@ button.chip:focus-visible{outline:2px solid var(--home);outline-offset:2px}
      default   parchment
      alternate a half-tone band, so the eye can track across a wide row
      unrated   faded, the model has no rating for a side
-     celtic    amber rail, the model is working blind
      noread    muted type, the number is close to a guess
    Nothing else changes the background, so a tint always means something. */
 .row{
@@ -993,11 +992,9 @@ button.chip:focus-visible{outline:2px solid var(--home);outline-offset:2px}
    overrides the column count, since there's no score/xG slot here. */
 .trow .comp span{max-width:132px}
 .sp-emo{margin-left:4px;font-size:.9em;line-height:1;flex:none}
-.caut{margin-left:4px;font-size:.85em;line-height:1;opacity:.75;cursor:help;flex:none}
-.caut:hover{opacity:1}
 /* Emoji are taller than the 10px caps line: the row's ellipsis rule
    (.ko .comp span: overflow hidden) clipped their top and bottom (21 Nov 2026). */
-.ko .comp .sp-emo,.ko .comp .caut{overflow:visible;text-overflow:clip;max-width:none;
+.ko .comp .sp-emo{overflow:visible;text-overflow:clip;max-width:none;
   line-height:normal;padding:1px 0;font-size:var(--t-xs)}
 .tour-chip{
   font-family:var(--f-display);font-weight:400;font-size:9px;letter-spacing:.03em;
@@ -1036,7 +1033,6 @@ button.chip:focus-visible{outline:2px solid var(--home);outline-offset:2px}
   padding:9px 8px;font-size:15px;
 }
 .rrow.alt{background:#f6efdc}
-.rrow.celtic{box-shadow:inset 3px 0 0 var(--draw)}
 .rrow .sc{font-family:var(--f-num);font-size:15px;font-weight:600;text-align:center;letter-spacing:-.03em}
 .rrow .sc.pred{font-size:var(--t-sm);font-weight:400;color:var(--mute)}
 .rrow .lg{font-family:var(--f-num);font-size:var(--t-xs);color:var(--mute);font-weight:500}
@@ -1549,9 +1545,7 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
    so nothing competes with it. */
 .row.alt{background:#f6efe0}
 .row.alt{background:#f6efdc}
-.row.celtic{box-shadow:inset 3px 0 0 var(--draw)}
 .row.unrated{opacity:.72}
-.row.celtic.alt{background:#f6efe0}
 .row:hover,.row.alt:hover{background:#fdf6d8}
 /* The bookmakers' number for the outcome the model favours, sitting under
    that outcome's segment of the bar so it reads as belonging to it. */
@@ -1563,7 +1557,7 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .mkt b{color:var(--ink);font-weight:600}
 .mkt.h{text-align:left}.mkt.d{text-align:center}.mkt.a{text-align:right}
 .mkt .val{background:var(--cover-ink);color:var(--yellow);padding:0 4px;border-radius:2px;font-weight:700}
-.mkt .hda b{font-weight:500;color:var(--mute-ink,#6e6355)}.mkt .hda b.pk{font-weight:700;color:var(--ink)}.mkt .hda b.opp-long{color:var(--red);font-weight:600}
+.mkt .hda b{font-weight:500;color:var(--mute-ink,#6e6355)}.mkt .hda b.pk{font-weight:700;color:var(--ink)}.mkt .hda b.opp-long{color:var(--edge);font-weight:600}
 .mkt .hda i{font-style:normal;margin:0 3px;color:var(--rule)}
 .og-l small .opp{color:var(--ink);font-family:var(--f-num)}
 .tb-score{border:1px solid var(--rule);background:var(--surface);padding:16px 18px;margin-top:12px}
@@ -1596,13 +1590,8 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .tb-more .tb-tbl td{white-space:normal}
 .tb-more .tb-tbl td:nth-child(2){white-space:nowrap}
 @media (max-width:480px){.tb-score{padding:14px 12px}.tb-tbl th,.tb-tbl td{padding:7px 4px}.tb-sum-n b{font-size:30px}}
-.cxchip{display:inline-block;margin-left:5px;font:700 9.5px/1 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;padding:2px 4px;border:1px solid currentColor;vertical-align:middle}
-.cxchip.clear{color:var(--edge)}
-.cxchip.caution{color:#7a5a12}
-.cxchip.against{color:#fff;background:var(--away);border-color:var(--away)}
 /* 6 Dec 2026: the committed calls. A banker is quiet (green outline, as Clear was),
    a doubt is filled so it reads before the number does, an avoid is the red it was. */
-.cxchip.call.caution{color:#4a3712;background:var(--draw-soft);border-color:#b8a06a}
 /* The reason under the row: one line of plain words across the full width of the
    row, on the paper tone of the page's other notes, with a 3px rule in the call's
    colour (the border tokens allow no dark border thicker than 1px: these are the
@@ -1719,14 +1708,19 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .ltier-none{margin:0;padding:var(--s4) var(--s3);background:var(--surface);border-bottom:1px solid var(--rule);
   font-family:var(--f-ui);font-size:var(--t-base);line-height:1.45;color:var(--ink-2)}
 /* 23 Nov 2026: the college basketball tier (collegeTier), one chip under the
-   number: Banker filled green, Solid green outline, Caution amber outline,
+   number: Banker filled green, Solid green outline (Caution off since 24 Dec 2026),
    Leave out filled red. */
 .ctier{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px solid currentColor;border-radius:3px;
   font-family:var(--f-ui);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   line-height:1.5;white-space:nowrap;cursor:help}
+/* 24 Dec 2026: the opposition's price on a football pick (oppMark) */
+.oppmark{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px solid currentColor;border-radius:3px;
+  font-family:var(--f-ui);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  line-height:1.5;white-space:nowrap;cursor:help}
+.oppmark.long{color:var(--edge);background:var(--edge-soft)}
+.oppmark.short{color:#7a5a12;background:var(--draw-soft)}
 .ctier.banker{background:var(--edge);border-color:var(--edge);color:#fff}
 .ctier.solid{color:var(--edge);background:var(--edge-soft)}
-.ctier.caution{color:#7a5a12;background:var(--draw-soft)}
 .ctier.leave{background:var(--away);border-color:var(--away);color:#fff}
 /* 23 Nov 2026 (Douglas: the tags' hover text "isnt readible" on mobile): a
    tap on any tag on a row opens its explanation in a small card (tagTip). */
@@ -3405,16 +3399,6 @@ function sportEmoji(sport){
   const e = SPORT_EMOJI[sport];
   return e ? `<span class="sp-emo" aria-hidden="true">${e}</span>` : "";
 }
-/* The caution mark (21 Nov 2026, Douglas: "a little caution emoji discreetly
-   ... with the correct alt text on hover"): football leagues whose graded
-   picks landed 1.5+ standard errors under the model's number on 50+ picks
-   (build.unpredictable_leagues, recomputed every build). Display only. */
-function cautionMark(league){
-  const c = RS && RS.caution && RS.caution[league];
-  if(!c) return "";
-  const why = `Unpredictable league: on its graded record the model's picks here landed ${c.won} of ${c.n} (${pct(c.won/c.n)}%) against the ${pct(c.quoted)}% it quoted. Read its calls with care.`;
-  return `<span class="caut" role="img" aria-label="${why}" title="${why}">⚠️</span>`;
-}
 
 function sideStats(t, isCup){
   // Only shown for cup ties: in an ordinary league fixture the competition
@@ -3547,7 +3531,7 @@ function cxFor(sport, home, away){
    (context_review.RULE 2): banker, doubt or avoid, from named flags. A doubt
    or an avoid is "Not for slips": it drops to the foot of the day's list
    (dayRows), loses the ⭐ (likelyWinner) and says why in a line under the row
-   that reads on a phone (cxNote), where the old chip kept its reason in a
+   that read on a phone (cxNote, off the row since 24 Dec 2026), where the old chip kept its reason in a
    hover title. A verdict from before the change (no `rule`) hedged, so it
    keeps its old chip and is never marked. Display only: the model's number
    never moves. claude/context-calls-2026-12-06.md. */
@@ -3560,40 +3544,15 @@ function cxCall(c){
 // (groupings.CARD_CONTEXT_DOUBT, off since the calls tripwire fired); an avoid always is
 function cxDoubtOff(){ const G = window.__GROUPINGS__; return !(G && G.cxDoubt === false); }
 function cxOff(c){ const k = cxCall(c); return k === "avoid" || (k === "doubt" && cxDoubtOff()); }
-// A banker is the word for a Daily List pick; off the list a clean read is only "Clear".
-function cxLabel(c, list){
-  const k = cxCall(c);
-  if(k) return k === "banker" ? (list ? "Banker" : "Clear") : k === "doubt" ? "Doubt" : "Avoid";
-  return {clear: "Clear", caution: "Caution", against: "Against"}[c && c.verdict] || "";
-}
 function cxWhen(c){
   const t = c && c.at ? new Date(c.at) : null; if(!t || isNaN(t)) return "";
   return t.toLocaleString("en-GB", {weekday: "short", hour: "2-digit", minute: "2-digit"});
-}
-function cxChip(sport, home, away, list){
-  const c = cxFor(sport, home, away); if(!c) return "";
-  const lab = cxLabel(c, list), k = cxCall(c);
-  return lab ? `<span class="cxchip ${ogEsc(c.verdict)}${k ? " call" : ""}" title="Context check: ${ogEsc(c.reason || "")}">${lab}</span>` : "";
-}
-// The reason, in the row itself: a doubt or an avoid always, so nobody has to
-// hover or open anything to see why a pick is marked.
-function cxNote(sport, home, away){
-  const c = cxFor(sport, home, away); if(!cxOff(c)) return "";
-  const k = cxCall(c), when = cxWhen(c);
-  return `<div class="cxnote ${k}"><span class="cx-k">${k === "avoid" ? "Avoid" : "Doubt"}<i> · Not for slips</i></span>`
-    + `<span class="cx-r">${ogEsc(c.reason || "See the row for the news.")}</span>`
-    + (when ? `<span class="cx-t">Checked ${ogEsc(when)}${(c.reads || 1) > 1 ? ", twice" : ""}</span>` : "") + `</div>`;
 }
 // The whole read in an open row (6 Dec 2026): the call, its reason, the news,
 // the season's numbers and the sources, for a banker as well as a doubt.
 function cxDetail(sport, home, away){
   const c = cxFor(sport, home, away); if(!c || !c.verdict) return "";
   return `<div class="cxfull">${ogContext({context: c}).replace("<details ", "<details open ")}</div>`;
-}
-function cxOffGame(g, sport){
-  if(!g) return false;
-  const fb = !!(g.home && typeof g.home === "object");
-  return cxOff(cxFor(sport || g.sport, fb ? g.home.name : g.home, fb ? g.away.name : g.away));
 }
 function hillChip(sport, home, away){
   const G = window.__GROUPINGS__, k = lbKey(sport, home, away), m = G && G.listBooks && G.listBooks[k];
@@ -3645,8 +3604,7 @@ function mktLine(g){
   if(!g.market) return "";
   const mp = [g.p.h, g.p.d, g.p.a];
   const i = mp.indexOf(Math.max(...mp));
-  const v = g.value ? ` · <b class="val">value +${Math.round(g.value.ev*100)}%</b>` : "";
-  return `<div class="mkt ${"hda"[i]}" title="Bookmakers' average with their margin taken out, and the best single price on file, for the outcome the model favours. ${g.market.src === "API-Football" ? `API-Football, ${g.market.books} bookmaker${g.market.books === 1 ? "" : "s"}, refreshed with each build` : "Collected Friday for the weekend and Tuesday for midweek"}, so it may have moved.">Bookies <b>${pct(g.market.p[i])}%</b> · ${hdaChip(g.market, i)}${v}</div>`;
+  return `<div class="mkt ${"hda"[i]}" title="Bookmakers' average with their margin taken out, and the best single price on file, for the outcome the model favours. ${g.market.src === "API-Football" ? `API-Football, ${g.market.books} bookmaker${g.market.books === 1 ? "" : "s"}, refreshed with each build` : "Collected Friday for the weekend and Tuesday for midweek"}, so it may have moved.">Bookies <b>${pct(g.market.p[i])}%</b> · ${hdaChip(g.market, i)}</div>`;
 }
 
 function bar(g){
@@ -3746,7 +3704,7 @@ function detail(g){
         <em>54%</em> base rate across all fixtures. Goals markets are much harder to call from
         season averages than the result is, so treat this as a nudge rather than a read.
       </div>`;
-    return `<div class="detail">${research}${cxDetail("football", g.home.name, g.away.name)}${bv}
+    return `<div class="detail">${research}${cxDetail("football", g.home.name, g.away.name)}${bv}${cl}
       <div class="detail-grid" style="margin-top:16px">${teamSheet(g.home,"Home")}${teamSheet(g.away,"Away")}</div>
       ${teamRecBlock("football", g.league, g.home.name, g.away.name)}
     </div>`;
@@ -3765,8 +3723,8 @@ function detail(g){
          <b>No read, because it is flagged.</b> The model makes ${side} ${pct(g.confidence)}%, a
          ${raw.name} call on the numbers alone. ${g.accuracy ? accLine(g.accuracy) : `Fixtures quoted around
          ${pct(g.confidence)}% came in ${raw.was} of the time last season.`} It is shown a tier lower
-         because of the flag below: flagged fixtures, where the model cannot see something that
-         matters, have landed under their quote on the graded record.
+         because of the flag below: the model cannot see something that matters here. On this
+         season's graded record flagged fixtures have won about as often as unflagged ones at the same number.
        </div>`
     : T.k === 0
     ? `<div class="why" style="border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:0">
@@ -3855,17 +3813,17 @@ function appendFixture(sec, g, i, dayDate, btts){
 
   const btn = document.createElement("button");
   btn.className = "row" + (i % 2 ? " alt" : "")
-                + (g.unrated ? " unrated" : "") + (g.celtic ? " celtic" : "")
+                + (g.unrated ? " unrated" : "")
                 + (T.k === 0 ? " noread" : "");
   btn.setAttribute("aria-expanded", rowOpen(id) ? "true":"false");
   btn.innerHTML = `
     <div class="rank t${T.k}" title="${T.k ? T.name + " read" : "No read"}">${String(i+1).padStart(2,"0")}</div>
-    <div class="ko"><time${g.kickoff?` datetime="${g.kickoff}"`:""}>${koText(g)}</time><div class="comp" title="${g.country} · ${compName(g)}">${flag(g.iso,g.country)}<span>${compName(g)}</span>${sportEmoji("football")}${cautionMark(g.league)}</div></div>
+    <div class="ko"><time${g.kickoff?` datetime="${g.kickoff}"`:""}>${koText(g)}</time><div class="comp" title="${g.country} · ${compName(g)}">${flag(g.iso,g.country)}<span>${compName(g)}</span>${sportEmoji("football")}</div></div>
     <div class="side"><div class="club">${flag(g.iso,g.country)}<span>${g.home.name}</span>${btts ? "" : winStar(g, "football", "h")}</div>${sideStats(g.home, g.cup)}</div>
     <div class="barcell">${btts ? bttsBar(g) : bar(g) + mktLine(g)}</div>
     <div class="pred"><b>${g.score[0]}–${g.score[1]}</b><small>${g.xg[0].toFixed(2)}–${g.xg[1].toFixed(2)}</small></div>
     <div class="side away"><div class="club">${flag(g.iso,g.country)}<span>${g.away.name}</span>${btts ? "" : winStar(g, "football", "a")}</div>${sideStats(g.away, g.cup)}</div>
-    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "") : rowChips(g, "football")}</div>${btts ? "" : cxNote("football", g.home.name, g.away.name) + bookNote(g, "football")}`;
+    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? "" : rowChips(g, "football")}</div>${btts ? "" : bookNote(g, "football")}`;
   btn.dataset.oid = id;
   btn.rowDetail = () => detail(g);
   btn.addEventListener("click", () => toggleRow(btn, state.open, id, btn.rowDetail));
@@ -3909,7 +3867,7 @@ function starredLegs(){
       warn.push(`the FIFA ranking carried it: the model's own number was ${pct(g.modelConfidence)}%`);
     if(g.celtic) warn.push("Celtic's Law: " + g.celtic.reasons.join("; "));
     if(g.unrated) warn.push("a side has no rating on file");
-    if(bookMarked(g, "football")) warn.push("the bookies doubt it: priced well longer than its rating");
+    if(bookDoubted(g, "football")) warn.push("the bookies doubt it: priced well longer than its rating");
     legs.push({name: `${g.home.name} v ${g.away.name}`, pick, p: g.p[k], acc: g.accuracy,
       blind: !!(g.celtic || g.unrated), px: k === "d" ? null : itemPrice({kind: "football", g}),
       list: g.list, reserve: g.reserve, warn, where: `Football · ${g.leagueName}`, when: g.kickoff,
@@ -3922,7 +3880,7 @@ function starredLegs(){
   others.filter(g => state.starred.has("s|" + (g.id || (g.when + "|" + g.home + "|" + g.away)))).forEach(g => {
     const warn = [];
     if(/qualif/i.test(g.label || "")) warn.push("a qualifying round: thin ratings, and not what was tested");
-    if(bookMarked(g, g.sport)) warn.push("the bookies doubt it: priced well longer than its rating");
+    if(bookDoubted(g, g.sport)) warn.push("the bookies doubt it: priced well longer than its rating");
     legs.push({name: `${g.home} v ${g.away}`, pick: g.pick, p: g.confidence, acc: g.accuracy,
       px: itemPrice({kind: "sport", g}),
       list: g.list, reserve: g.reserve, warn, when: g.when, cx: cxFor(g.sport, g.home, g.away),
@@ -4148,7 +4106,9 @@ document.addEventListener("click", e => {
 /* One chip order on every row, every sport (UX release 5): the price, the
    Bookies mark, the context check, then the sport's own marks (Edge, Celtic's
    Law, tennis under 80, the college venue, tier and record marks). Reserve is
-   added last where a reserve fold draws its rows. The caution mark stays on
+   added last where a reserve fold draws its rows. (24 Dec 2026: the context call, Celtic's
+   Law, Under 80, the college venue, Behind .500 and the league caution mark
+   came off: claude/flags-that-work-2026-12-24.md.) The caution mark stayed on
    the competition name, where every row carries it. */
 /* 27 Nov 2026: a leg of a two-legged tie or play-off series (build.tie_marks:
    the reverse fixture 1 to 8 days away in the same league). The model rates
@@ -4175,10 +4135,8 @@ function tieChip(g){
 function rowChips(g, sport){
   const fb = !!(g.home && typeof g.home === "object");
   const h = fb ? g.home.name : g.home, a = fb ? g.away.name : g.away;
-  return hillChip(sport, h, a) + bookGapChip(g, sport) + ratedChip(g) + cxChip(sport, h, a, !!g.list)
-    + (fb ? edgeFlag(g) + tieChip(g) : "")
-    + (g.celtic ? `<span class="flagged" title="Celtic's Law: the model is working partly blind here, so this fixture is dropped one tier. Tap the row for why.">flagged</span>` : "")
-    + tennisWary(g) + sideWaryChip(g);
+  return hillChip(sport, h, a) + bookGapChip(g, sport) + ratedChip(g)
+    + (fb ? oppMark(g) + edgeFlag(g) + tieChip(g) : "") + collegeTierChip(g);
 }
 const STAR = (() => { const d = {sport: "all", sports: [], open: false};
   try { Object.assign(d, JSON.parse(localStorage.getItem("starView") || "{}")); } catch(e){}
@@ -4382,13 +4340,10 @@ function dayTiers(sec, rows, date, o){
 }
 // one run of rows [{it, reserve}]: a tier of the Daily List, or a Starred day
 function dayRows(sec, rows, date, o){
-  // 6 Dec 2026: a pick the context check marks Not for slips (a doubt or an
-  // avoid) sits below every other pick of the day, strongest first among
-  // themselves, whatever its confidence; ordered by time it keeps its place.
   // 14 Dec 2026: a pick the bookies doubt (bookNote) sits below the unmarked
-  // picks and above the context check's doubts and avoids, the same way.
-  const off = r => { const x = itemGame(r.it); return !x ? 0 : cxOffGame(x.g, x.sport) ? 2
-    : (x.g.list || x.g.reserve) && bookMarked(x.g, x.sport) ? 1 : 0; };
+  // picks. 24 Dec 2026: the context check's avoids keep their place (25 of 31
+  // won; claude/flags-that-work-2026-12-24.md).
+  const off = r => { const x = itemGame(r.it); return x && (x.g.list || x.g.reserve) && bookDoubted(x.g, x.sport) ? 1 : 0; };
   const all = rows.slice().sort((a, b) => off(a) - off(b) || o.byStrength(a.it, b.it));
   const rank = new Map(all.map((r, i) => [r.it, i]));
   const run = o.time ? rows.slice().sort((p, q) => o.byTime(p.it, q.it)) : all;
@@ -4561,7 +4516,7 @@ function primeOk(it){
    and form, team news and hot form were each tested and add nothing
    (claude/bookies-mark-2026-11-20.md). Under the filter every row carries its
    Bookies chip (bookGapChip reads the 5-point line while it is on; the
-   Bookies mark itself and the star stay at BOOK_GAP, 10). A past day's pick
+   Bookies mark and the star moved to the same 5 points on 24 Dec 2026). A past day's pick
    reads its ledger price (px) at the usual margin, as the tool does. Display
    only: no bookmaker number reaches a model and nothing is re-ranked.
    claude/upset-watch-2026-11-30.md. */
@@ -4995,7 +4950,7 @@ function renderList(){
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
       <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
-        <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 10+ points lower. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
+        <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 5+ points lower. <b>Bookies</b> and a number marks a pick the bookmakers rate 5+ points under the model, the one warning the record backs. In football, <b>Opp</b> is the other side's price: green at 9.0 or longer is a good sign, amber under 5.0 is not. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
         <p><b>Upset watch</b>, beside it, keeps the picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. On the record those are the favourites most often beaten: at 70%+ they landed 64% where the rest landed 86% (73% against 83% with college basketball left out). It shows the gap; it does not change the model's number.</p>
         <p><b>Lopsided</b>, the third, keeps ${lopsidedWhat()}. It is the Card's own rule with the opposition test, the best-tested rule on file as groups of three (73 of 150 won over five seasons, +17.5%), and it shows a pick whatever the Confidence filter says.</p>
@@ -5548,7 +5503,7 @@ function resultDetailFootball(g, d){
   return `<div class="detail rdetail">${gLinks([["Match report", `${vs} ${d} match report`], ["Highlights", `${vs} highlights`],
       ["Head to head", `${vs} head to head`], [`${L.name} table`, `${L.name} ${L.country} table`]])}
     <div class="why"><b>${read}</b> Split ${pct(g.p[0])}–${pct(g.p[1])}–${pct(g.p[2])}, predicted ${g.predScore[0]}–${g.predScore[1]},
-      final ${g.result[0]}–${g.result[1]}.</div>
+      final ${g.result[0]}–${g.result[1]}.${g.celtic ? " Flagged before kick-off under Celtic's Law: the model was working partly blind." : ""}</div>
     ${g.formH || g.formA ? `<div class="detail-grid" style="margin-top:16px">${side(g.home, g.formH)}${side(g.away, g.formA)}</div>
       <div class="stat" style="margin-top:8px">Form before this game, in the same competition.</div>`
       : `<div class="stat">Form for this game fills in from the next build.</div>`}</div>`;
@@ -5586,14 +5541,14 @@ const OUTCOME = {h:"home win", d:"draw", a:"away win"};
 function resultRow(g, i){
   const L = lname(g.league) || {short:g.league, iso:"", country:""};
   const h = pct(g.p[0]), d = pct(g.p[1]), a = 100-h-d;
-  return `<div class="rrow${i%2?" alt":""}${g.celtic?" celtic":""}${fbWon(g)?"":" miss"}"${rxAttr(resultDetailFootball(g, resState.day))}>
+  return `<div class="rrow${i%2?" alt":""}${fbWon(g)?"":" miss"}"${rxAttr(resultDetailFootball(g, resState.day))}>
     <div class="lg">${L.short}</div>
     <div class="side"><div class="club">${flag(L.iso,L.country)}<span>${g.home}</span></div></div>
     ${probBar(h, d, a, 15)}
     <div class="sc pred" title="predicted scoreline">${g.predScore[0]}–${g.predScore[1]}</div>
     <div class="sc act" title="final score">${g.result[0]}–${g.result[1]}</div>
     <div class="side away"><div class="club">${flag(L.iso,L.country)}<span>${g.away}</span></div></div>
-    <div class="conf">${pct(g.confidence)}<span class="tier t${g.k}">${g.tier}</span>${g.celtic?`<span class="flagged" title="Celtic's Law: flagged before kick-off and dropped one tier">flagged</span>`:""}</div>
+    <div class="conf">${pct(g.confidence)}<span class="tier t${g.k}">${g.tier}</span></div>
     ${mark(fbWon(g), g.drawRead)}
   </div>`;
 }
@@ -5776,8 +5731,8 @@ function toggleRow(btn, open, id, html){
    70-80% lands about as quoted (75.6% v 74.5%), so one in four loses: fine as
    a single read, costly in an accumulator. The Card takes tennis at 85%+. */
 function tennisWary(g){
-  if(!g || g.sport !== "tennis" || !(g.confidence < 0.80)) return "";
-  return `<span class="flagged wary" title="A tennis pick under 80%: about one in four of these loses, so it is a weak accumulator leg. The Card takes tennis only at 85% and over.">Under 80</span>`;
+  if(!g || g.sport !== "tennis" || !(g.confidence < 0.80)) return false;
+  return true;
 }
 /* 15 Nov 2026 (Douglas, after Saturday's reserve): a college pick away from
    home or on a neutral court says so. The replay (70%+, Aug-Dec, both test
@@ -5793,12 +5748,6 @@ function sideWary(g){
   if(g.neutral) return {kind: "neutral", label: "Neutral", why: "A college pick on a neutral court: in testing these land under their quote (college basketball 75% v 78%) while home picks land above it."};
   if(g.pick && g.home && g.pick !== g.home) return {kind: "away", label: "Away", why: "A college pick away from home: in testing these land as quoted while home picks land above it; on the live record they have landed under it (college basketball 11 of 21, college football 36 of 54 at 70%+)."};
   return null;
-}
-function sideWaryChip(g){
-  const w = sideWary(g);
-  // 23 Nov 2026: a tiered college basketball row says its venue in the tier chip
-  if(w && collegeTier(g)) return collegeTierChip(g) + trailWaryChip(g);
-  return (w ? `<span class="flagged wary" title="${w.why}">${w.label}</span>` : "") + collegeTierChip(g) + trailWaryChip(g);
 }
 /* 23 Nov 2026 (Douglas: "I like the idea of signaling bankers solid and
    caution and leave out"): a college basketball pick at 70%+ is tiered by
@@ -5836,19 +5785,19 @@ function tierRecord(t){
   return r && r.n ? r : TIER_FALLBACK[t];
 }
 function collegeTierChip(g){
-  const t = collegeTier(g); if(!t) return "";
+  const t = collegeTier(g); if(!t || t === "caution") return "";   // 24 Dec 2026: Caution landed as rated (203 of 248), so it is no longer a mark
   const [label, what] = TIER_TEXT[t], r = tierRecord(t);
   const rec = r ? ` College basketball picks like this at 70%+ have landed ${r.landed} of ${r.n} (${Math.round(r.landed / r.n * 100)}%) against ${Math.round(r.quoted * 100)}% quoted.` : "";
   return `<span class="ctier ${t}" title="${label}: ${what}.${rec} Display only: the tier changes no number on the row.">${label}</span>`;
 }
 function tierKey(){
-  const items = Object.keys(TIER_TEXT).map(t => {
+  const items = Object.keys(TIER_TEXT).filter(t => t !== "caution").map(t => {
     const [label, what] = TIER_TEXT[t], r = tierRecord(t);
     return `<span class="it"><span class="ctier ${t}" title="${label}: ${what}.">${label}</span>${r ? `${Math.round(r.landed / r.n * 100)}% of ${r.n} v ${Math.round(r.quoted * 100)}% quoted` : ""}</span>`;
   }).join("");
   return `<p class="tierkey"><b>Tiers for picks at 70%+</b>, by venue and the bookmakers' line: ${items}<br>
-    Banker: at home, favoured by 12+ points. Solid: at home, no line posted. Caution: a neutral court, or favoured by 6 to 12.
-    Leave out: away, or favoured by under 6. Games more than ${TIER_WAIT_H} hours away show their tier once the line is out. A tier changes no number on the row.</p>`;
+    Banker: at home, favoured by 12+ points. Solid: at home, no line posted.
+    Leave out: away, or favoured by under 6. Any other pick carries no tier. Games more than ${TIER_WAIT_H} hours away show their tier once the line is out. A tier changes no number on the row.</p>`;
 }
 /* A college basketball pick in November-December whose side has played three
    or more games this season and lost more than it has won is marked "Behind
@@ -5865,10 +5814,6 @@ function trailWary(g){
   if(!rec || (rec.w + rec.l) < 3 || !(rec.l > rec.w)) return null;
   return {label: "Behind .500", why: `${g.pick} are ${rec.w}-${rec.l} this season. College picks of a side with a losing record in November and December have landed about 75% against 80% quoted in testing: the rating is still carrying last season's team.`};
 }
-function trailWaryChip(g){
-  const w = trailWary(g);
-  return w ? `<span class="flagged wary" title="${w.why}">${w.label}</span>` : "";
-}
 /* 20 Nov 2026 (Douglas, after a hand review of the day's slip: "Can we learn
    from this method ... for automation", then "build now"): the Bookies mark.
    A pick the model rates BOOK_GAP (10 points) or more above the bookmakers'
@@ -5880,7 +5825,8 @@ function trailWaryChip(g){
    football market line, else ESPN's free moneyline for a US game no UK book
    prices (mlFair, tools/market_gap.ml_fair). Shown, never hidden: the model's
    number is unchanged and no bookmaker number reaches a model. */
-const BOOK_GAP = 0.10;
+const BOOK_GAP = 0.05;     // 24 Dec 2026: 10 points before; the 5 to 10 gap went 88-50 since 30 Nov, unmarked
+const BOOK_DOUBT = 0.10;   // the line under the row (bookNote), the day's order and the slip checker stay here
 function mlImplied(ml){
   ml = Number(ml); if(!ml || !isFinite(ml)) return null;
   return ml < 0 ? -ml / (-ml + 100) : 100 / (ml + 100);
@@ -5915,6 +5861,27 @@ function bookGap(g, sport){   // the model's lead over the bookmakers for the ro
 function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter: the star's rule reads this
   const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
   return !!b && conf - b.fair >= BOOK_GAP;
+}
+function bookDoubted(g, sport){   // the wider gap that earns the line under the row
+  const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
+  return !!b && conf - b.fair >= BOOK_DOUBT;
+}
+/* 24 Dec 2026 (Douglas, after the review of every flag: "carry out all of
+   those changes"): the opposition's price as a mark on football picks at 60%+.
+   At 9.0 or longer the pick won 322 of 387 since 6 Nov (his own observation of
+   9 Nov). Under 5.0 it won 147 of 262, but only where the bookmakers also rate
+   the pick 5+ points under the model (174 of 328 over the season against 36 of
+   58 without the gap, as rated), so the short mark needs that gap too. The
+   average price, as graded. Display only. claude/flags-that-work-2026-12-24.md. */
+const OPP_MARK = {conf: 0.60, long: 9, short: 5};
+function oppMark(g){
+  if(!g || !((g.confidence || 0) >= OPP_MARK.conf)) return "";
+  const side = pickSide(g, "football"), avg = g.market && g.market.avg;
+  const o = side && avg && +avg[side === "h" ? 2 : 0]; if(!o) return "";
+  const who = side === "h" ? g.away : g.home, opp = ogEsc(who && who.name || who || "The opposition");
+  if(o >= OPP_MARK.long) return `<span class="oppmark long" title="${opp} are priced ${o.toFixed(2)}. Football picks at 60%+ whose opposition is 9.0 or longer won 322 of 387 from 6 Nov to 23 Dec. Display only.">Opp ${o.toFixed(1)}</span>`;
+  if(o < OPP_MARK.short && bookMarked(g, "football")) return `<span class="oppmark short" title="${opp} are priced only ${o.toFixed(2)}, and the bookmakers rate the pick well under the model. Football picks like this won 174 of 328 from 22 Sep to 23 Dec. Display only.">Opp ${o.toFixed(1)}</span>`;
+  return "";
 }
 /* 9 Dec 2026 (Douglas: "I need this platform to be able to learn from itself
    continuously and iteratively improve the accuracy of predictions"; "Build
@@ -5959,11 +5926,9 @@ function ratedLine(g){
 }
 function bookGapChip(g, sport){
   const b = bookGap(g, sport), conf = b && b.conf;
-  if(!b || !(b.gap >= (upsetOn() ? UPSET.gap : BOOK_GAP))) return "";
+  if(!b || !(b.gap >= BOOK_GAP)) return "";
   const m = Math.round(conf * 100), f = Math.round(b.fair * 100);
-  // 30 Nov 2026: under Upset watch the chip also shows from 5 points, with that line's own record
-  if(b.gap < BOOK_GAP) return `<span class="flagged wary gap" title="The bookmakers (${ogEsc(b.by)}) give ${ogEsc(b.pick)} ${f}%, ${m - f} points under the model's ${m}%. Since 3 Oct, picks at 70%+ that the bookmakers rated 5+ points under the model landed 64% (381 picks) where the rest landed 86%; with college basketball left out, 73% against 83%. Display only: the model's number is unchanged.">Bookies ${f}</span>`;
-  return `<span class="flagged wary gap" title="The bookmakers (${ogEsc(b.by)}) give ${ogEsc(b.pick)} ${f}%, ${m - f} points under the model's ${m}%. Since 3 Oct, picks the model rated 10+ points above the bookmakers landed 51% (193 picks), near the bookmakers' 53%, not the model's 71%. Display only: the model's number is unchanged.">Bookies ${f}</span>`;
+  return `<span class="flagged wary gap" title="The bookmakers (${ogEsc(b.by)}) give ${ogEsc(b.pick)} ${f}%, ${m - f} points under the model's ${m}%. From 30 Nov to 23 Dec, Daily List and Reserve picks with a gap of 5 points or more won 190 and lost 142; the other priced picks won 748 and lost 147. Display only: the model's number is unchanged.">Bookies ${f}</span>`;
 }
 /* 14 Dec 2026 (Douglas, after the review of the Daily List's heavy losses at
    a high rating, claude/heavy-losses-review-2026-12-14.md: "Ok can you mark
@@ -5979,7 +5944,7 @@ function bookGapChip(g, sport){
    game rated from the bookies' line (learning loop, 10 Dec) has no gap left
    and no note. */
 function bookNote(g, sport){
-  if(!g || !(g.list || g.reserve) || !bookMarked(g, sport)) return "";
+  if(!g || !(g.list || g.reserve) || !bookDoubted(g, sport)) return "";
   const b = bookFair(g, sport), conf = g.confidence;
   if(!b || !conf) return "";
   const side = pickSide(g, sport), px = side ? pickPrice(g, sport, side) : null;
@@ -6034,9 +5999,7 @@ function likelyWinner(g, sport){
   if(tennisWary(g) || sideWary(g) || trailWary(g)) return false;
   if(bookMarked(g, sport)) return false;
   const ct = collegeTier(g); if(ct === "caution" || ct === "leave") return false;   // 23 Nov 2026
-  const home = g.home && g.home.name || g.home, away = g.away && g.away.name || g.away;
-  const c = cxFor(sport, home, away);
-  return !(c && (c.verdict === "against" || cxOff(c)));     // 6 Dec 2026: nor on a doubt
+  return true;   // 24 Dec 2026: the context check no longer takes a star off
 }
 // Each UK day's Most nailed on: the strongest likely winner of the day's
 // Daily List, the same on every tab and whatever filter is on. Keys (lbKey)
@@ -6073,7 +6036,7 @@ function winStar(g, sport, side){
   if(NAILED === null) computeNailed();
   const home = g.home && g.home.name || g.home, away = g.away && g.away.name || g.away;
   const top = NAILED.has(lbKey(sport || g.sport, home, away));
-  return `<i class="winstar${top ? " top" : ""}" role="img" aria-label="${top ? "Most nailed on today" : "Likely winner"}" title="${top ? "Most nailed on: the day's strongest likely winner. " : ""}Likely winner: a Daily List pick that passes every check the record backs: football under ${WIN_FB_MAX.toFixed(2)}, no college away, neutral or behind .500 pick, no tennis under 80%, no Bookies mark, no context check against.">⭐</i>`;
+  return `<i class="winstar${top ? " top" : ""}" role="img" aria-label="${top ? "Most nailed on today" : "Likely winner"}" title="${top ? "Most nailed on: the day's strongest likely winner. " : ""}Likely winner: a Daily List pick that passes every check the record backs: football under ${WIN_FB_MAX.toFixed(2)}, no college away, neutral or behind .500 pick, no tennis under 80%, nothing the bookmakers rate 5+ points lower.">⭐</i>`;
 }
 // The game behind a list item, with its sport (a pinned item carries its full row).
 function itemGame(it){
@@ -6454,14 +6417,14 @@ function pinnedRow(g, i, date){
     <button type="button" class="row trow pinned${k === 0 ? " noread" : ""}${i % 2 ? " alt" : ""}" aria-expanded="false">
     <div class="rank t${k}">${String(i+1).padStart(2,"0")}</div>
     <div class="ko"><time datetime="${g.start}">${g.timed === false ? "" : localTime(g.start)}</time>
-      <div class="comp"><span>${g.comp || name}</span>${sportEmoji(g.sport)}${g.sport === "football" ? cautionMark(g.league) : ""}</div></div>
+      <div class="comp"><span>${g.comp || name}</span>${sportEmoji(g.sport)}</div></div>
     <div class="side"><div class="club${g.side === "h" ? " pick" : ""}"><span>${g.home}</span></div>
       <div class="stat">Pick: ${g.pick}</div></div>
     <div class="barcell">${barHtml}${pastLine(g)}</div>
     <div class="pred"><span class="pin-st ${cls}">${label}</span>${detail ? `<small>${detail}</small>` : ""}${g.sport === "tennis" && tennisSets(r.note) ? `<small class="sets">${tennisSets(r.note)}</small>` : ""}</div>
     <div class="side away"><div class="club${g.side === "a" ? " pick" : ""}"><span>${g.away}</span></div>
       <div class="stat">${r.note || (cls === "live" || cls === "due" ? "Frozen at the pre-start price" : "")}</div></div>
-    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}${bookNote(g, g.sport)}</button>`;
+    <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${bookNote(g, g.sport)}</button>`;
   liveWatch(line.querySelector(".pred"), g, g.date);
   // 21 Nov 2026 (Douglas: "Why do some cards not clickable to reveal further
   // info and links"): a started game is drawn from its pre-start copy, which
@@ -6544,7 +6507,7 @@ function sportRow(g, i, showSport, host){
     <div class="pred" aria-hidden="true"></div>
     <div class="side away"><div class="club${!homePick?" pick":""}"><span>${g.away}</span>${winStar(g, g.sport, "a")}</div>
       <div class="stat">${g.statA || ratingStat(g.eloA, g.gamesA, "games")}</div></div>
-    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${cxNote(g.sport, g.home, g.away)}${bookNote(g, g.sport)}`;
+    <div class="conf">${Math.round(g.confidence*100)}<span class="tier t${k}">${g.tier}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${bookNote(g, g.sport)}`;
   btn.dataset.oid = id;
   btn.rowDetail = () => sportDetail(g);
   btn.addEventListener("click", () => toggleRow(btn, state.open, id, btn.rowDetail));

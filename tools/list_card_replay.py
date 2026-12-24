@@ -57,7 +57,7 @@ import groupings as G  # noqa: E402
 
 LEDGER = os.path.join(HERE, "results-ledger.json.gz")
 VARIANTS = ("live", "confidence", "nobookies")
-from market_gap import GAP_WARN as GAP, LEDGER_MARGIN  # noqa: E402
+from market_gap import GAP_DOUBT as GAP, LEDGER_MARGIN  # noqa: E402
 CARDS = ("daily", "list")
 GATE_LEGS = 100
 GATE_P = 0.30

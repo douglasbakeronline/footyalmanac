@@ -13,12 +13,12 @@ fit; nothing on the page reads it. Printed in the nightly Card review
 
 The rule here follows the page's, from the archived rows:
 - football: on the list, not Celtic's Law or unrated, the pick's best price on
-  file under 1.40 (no price passes), the model under 10 points above the
+  file under 1.40 (no price passes), the model under 10 points (5 from 24 Dec 2026) above the
   bookmakers' fair chance;
 - college basketball and football: no away or neutral pick at 70%+ (the
   losing-record mark needs the season record, which the graded rows do not
   keep, so it is not applied);
-- other sports: the model under 10 points above ESPN's moneyline where one
+- other sports: the model under 10 points (5 from 24 Dec 2026) above ESPN's moneyline where one
   is kept;
 - tennis: 80%+.
 The context check is not applied (paused to 1 Dec, and not archived on rows).
@@ -30,7 +30,12 @@ LIVE_FROM = "2026-11-23"     # the star went live this day
 READ_DAYS = 14               # the pre-registered read: the two side by side at 14 days live
 REPLAY_FROM = "2026-09-28"
 FB_MAX = 1.40
-GAP = 0.10
+GAP = 0.10                   # the star's line until GAP_FROM
+GAP_NOW = 0.05               # 24 Dec 2026: the Bookies mark and the star at 5 points
+GAP_FROM = "2026-12-24"      # each day is graded by the line it was shown under
+OPP = {"conf": 0.60, "long": 9.0, "short": 5.0}   # index.html OPP_MARK
+OPP_FROM = "2026-12-24"      # the opposition mark went live this day
+gap_on = lambda d: GAP_NOW if str(d or "")[:10] >= GAP_FROM else GAP
 STRICT = {"football": 0.85, "tennis": 0.85}   # the variant Douglas chose to track, not ship
 
 _norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s or "").lower())
@@ -67,7 +72,7 @@ def football_star(p):
     fair = (m.get("p") or [None] * 3)[i]
     if price and price >= FB_MAX:
         return False, side
-    if fair and p.get("confidence", 0) - fair >= GAP:
+    if fair and p.get("confidence", 0) - fair >= gap_on(p.get("date")):
         return False, side
     return True, side
 
@@ -77,7 +82,7 @@ def sport_star(x):
     if x.get("sport") in ("ncaab", "cfb") and x.get("confidence", 0) >= 0.70 and (x.get("neutral") or side == "a"):
         return False
     f = ml_fair(x.get("line"), side)
-    return not (f is not None and x.get("confidence", 0) - f >= GAP)
+    return not (f is not None and x.get("confidence", 0) - f >= gap_on(x.get("when")))
 
 
 def picks(root=".", since=REPLAY_FROM):
@@ -147,6 +152,48 @@ def report(root=".", since=REPLAY_FROM, live_from=LIVE_FROM):
     return out
 
 
+def opp_mark(p):
+    """index.html oppMark on an archived football row: "long", "short" or None."""
+    pp = p.get("p") or {}
+    if not pp or (p.get("confidence") or 0) < OPP["conf"]:
+        return None
+    side = max(("h", "d", "a"), key=lambda s: pp.get(s, 0))
+    if side == "d":
+        return None
+    m, i = p.get("market") or {}, 0 if side == "h" else 2
+    o = (m.get("avg") or [None] * 3)[2 - i]
+    fair = (m.get("p") or [None] * 3)[i]
+    if not o:
+        return None
+    if o >= OPP["long"]:
+        return "long"
+    return "short" if o < OPP["short"] and fair and p["confidence"] - fair >= GAP_NOW else None
+
+
+def opp_tally(root=".", since=OPP_FROM):
+    """The opposition mark graded forward from the day it went live."""
+    res = {(r["date"], _norm(r["home"]), _norm(r["away"])): r
+           for r in (_load(os.path.join(root, "record-graded.json")).get("graded") or []) if r.get("result") is not None}
+    rows = {"long": [], "short": []}
+    for f in sorted(glob.glob(os.path.join(root, "predictions", "20*.json"))):
+        d = os.path.basename(f)[:10]
+        if d < since:
+            continue
+        for p in (_load(f) or []):
+            k = opp_mark(p) if isinstance(p, dict) and p.get("date") == d else None
+            g = k and res.get((d, _norm(p.get("home")), _norm(p.get("away"))))
+            if not g:
+                continue
+            h, a = g["result"][:2]
+            side = max(("h", "d", "a"), key=lambda s: p["p"].get(s, 0))
+            rows[k].append({"conf": p["confidence"], "won": ("h" if h > a else "a" if a > h else "d") == side})
+    return {k: tally(v) for k, v in rows.items()}
+
+
+def opp_lines(t):
+    return [f"**Opposition mark, live from {OPP_FROM}**: 9.0+ {_fmt(t.get('long') or {})} · under 5.0 with the Bookies mark {_fmt(t.get('short') or {})}"]
+
+
 def _fmt(t):
     return f"{t['won']} of {t['n']} ({t['rate'] * 100:.0f}%)" if t.get("n") else "none"
 
@@ -199,4 +246,4 @@ def lines(rep):
 
 if __name__ == "__main__":
     root = sys.argv[1] if len(sys.argv) > 1 else "."
-    print("\n".join(lines(report(root))))
+    print("\n".join(lines(report(root)) + opp_lines(opp_tally(root))))

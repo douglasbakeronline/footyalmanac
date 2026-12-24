@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-flags-that-work: only the row marks the record backs (tag pending)
+
+**What changed:** the Bookies mark shows from a 5-point gap (was 10) and the ⭐ gives way at the same line, on the page and in the email. Football picks at 60%+ carry the opposition's price as a mark: green at 9.0 or longer, amber under 5.0 when the bookmakers also rate the pick under the model. Gone from the row: the context check's Avoid, Doubt and Banker, college Caution, Behind .500, Away, Neutral, Under 80, the league caution mark, the value tag and Celtic's Law's label (its reason stays in the open row). Avoids keep their place in the day's order.
+
+**Evidence:** `claude/flags-that-work-2026-12-24.md`: 24,495 settled picks. Bookies 5 to 10 gap 88-50, starred picks in it 30-8 v 400-18 for the rest; opposition 9.0+ 322-65; Avoid 25-6, Behind .500 117-27, Caution 203-45 as rated.
+
+**Not changed:** no model, list membership, Card rule or record. The line under the row, the day's order and the slip checker stay at 10 points. A site-built slip still leaves out an Avoid.
+
+**Files:** `index.html`, `mailer.py`, `tools/market_gap.py`, `tools/star_record.py`, `tools/list_card_replay.py`, `tools/card_review_post.py`, `tests/test_flags_that_work.py`, `tests/test_mailer.py`, `tests/test_upset_watch.py`.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-mailer-accuracy: the emails say what they carried (tag pending)
 
 **What changed for a reader:** the Weekly Record's headline, table, wins and misses now count the picks the morning emails carried, with the whole list on one line below. Each morning email says how many of its picks the news check had read. A game after midnight shows its day ("00:30 Wed").
