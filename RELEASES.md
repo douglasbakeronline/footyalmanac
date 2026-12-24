@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-24-af-new-recheck: Croatia, Serbia, Ukraine, Hungary, Korea, UAE re-checked (tag pending)
+
+**What changed:** nothing for a reader. All six countries are already on the board through API-Football; a dated note records the fourth check.
+
+**Evidence:** `af-leagues.json` and `sources.AF_NEW` carry them; 23 Dec archive holds UAE fixtures, the others are in winter break; extra allowance per build 0; `nametest.py` clear. No replay possible without prior-season history, so no gates run.
+
+**Files:** `claude/af-new-leagues-recheck-2026-12-24.md`.
+
+**Not changed:** the leagues stay off the Daily List.
+
+**Roll back:** delete the note.
+
 ## 2026-12-24-own-band-rerun: Own-band List admission, fourth ask (tag pending)
 
 **What changed:** nothing on the site. A note records that the planner's task is already shipped (20 Oct 2026).
