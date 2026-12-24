@@ -791,7 +791,7 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
 <div class="chart" id="calchart"></div>
 
 <h2 class="sect" id="days">Day by day</h2>
-<div class="prose"><p>Every graded day, newest first, for the games in one confidence band. The bands are the Almanac's own (90%+, 85-89%, 80-84%, 70-79%, 60-69%, under 60%), and the choice is shared with its filters: the page opens on the band last chosen there, and a band chosen here holds when you go back. A bad day is one where the band landed well below its quoted chance, and it is usually a round full of draws and away wins. A band is read on the chance before rounding, so a call at 89.6% counts in 85-89% here and shows as 90% on a row.</p></div>
+<div class="prose"><p>Every graded day, newest first, for the games at the confidence you pick. The choices are the Almanac's own (All, 70%+, 80%+, 90%+), and the choice is shared with its filters: the page opens on the band last chosen there, and a band chosen here holds when you go back. A bad day is one where the band landed well below its quoted chance, and it is usually a round full of draws and away wins. A band is read on the chance before rounding, so a call at 89.6% counts in 80%+ but not 90%+ here, and shows as 90% on a row.</p></div>
 <div class="brk" id="brk">
   <div class="fbar-g" role="group" aria-label="Confidence"><span class="ctl-label" aria-hidden="true">Confidence</span><div class="seg" id="brkseg"></div></div>
 </div>
@@ -1041,32 +1041,27 @@ function renderChart(R){
    its band key; show and order are left as they are). The cumulative 60%+,
    70%+ and 80%+ figures stay as a line under it. */
 const BANDS = [
+  // 24 Dec 2026 (Douglas: "I want to make sure that the filters are as follows. All, 70% plus, 80% plus, 90% plus"):
+  // the same four on every page, always all four. The five-point slices (85-89% ...) and the list's 60%+ went.
   {k: "all", label: "All"},
-  // 24 Nov 2026 (Douglas: "make the default filter show all banding from 60% upwards", then 70%+ the same evening): one band
-  // spanning the rest, the Daily List's default (FVIEWS.list.bandDefault, read through bandOf).
   {k: "70up", lo: 70, hi: 101, label: "70%+"},
-  // 27 Nov 2026 (Douglas: the Daily List's confidence "60% plus, 70% plus, 80% plus, 90% plus, and that's it"):
-  // the cumulative bands the Daily List offers (FVIEWS.list.bands); other pages keep BAND_KEYS.
-  {k: "60up", lo: 60, hi: 101, label: "60%+"},
   {k: "80up", lo: 80, hi: 101, label: "80%+"},
   {k: "90", lo: 90, hi: 101, label: "90%+"},
-  {k: "85", lo: 85, hi: 90, label: "85-89%"},
-  {k: "80", lo: 80, hi: 85, label: "80-84%"},
-  {k: "70", lo: 70, hi: 80, label: "70-79%"},
-  {k: "60", lo: 60, hi: 70, label: "60-69%"},
-  {k: "lo", lo: 0, hi: 60, label: "Under 60%"},
 ];
+// A band kept in a reader's browser or an old link from before then reads as the one that holds it.
+const BAND_WAS = {"85": "80up", "80": "80up", "70": "70up", "60up": "all", "60": "all", "lo": "all"};
+const bandKey = k => BANDS.some(b => b.k === k) ? k : BAND_WAS[k] || null;
 const FILT_KEY = "almanacFilters";
 function filtRead(){
   try { const o = JSON.parse(localStorage.getItem(FILT_KEY) || "null"); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; }
   catch(e){ return {}; }
 }
-function filtBand(){ const k = filtRead().band; return BANDS.some(b => b.k === k) ? k : "all"; }
+function filtBand(){ return bandKey(filtRead().band) || "all"; }
 function filtSave(k){ try { const o = filtRead(); o.band = k; localStorage.setItem(FILT_KEY, JSON.stringify(o)); } catch(e){} }
 // the 5-point slots a band covers in b5 (slot i is i*5% to (i+1)*5%; the top slot takes 100%)
 const bandSlots = b => b.k === "all" ? [0, 20] : [b.lo / 5, Math.min(20, Math.ceil(b.hi / 5))];
 // the Almanac's band a 5-point band of the table sits in
-const bandOfFrom = f => { const v = Math.round(f * 100); return (BANDS.find(b => b.k !== "all" && !/up$/.test(b.k) && v >= b.lo && v < b.hi) || BANDS[0]); };
+const bandOfFrom = f => { const v = Math.round(f * 100); return BANDS.filter(b => b.k !== "all" && v >= b.lo).pop() || BANDS[0]; };
 const bandHref = (view, k) => `./#${view}?band=${encodeURIComponent(k)}`;
 function sumDays(bd, s){
   return bd.map(d => {

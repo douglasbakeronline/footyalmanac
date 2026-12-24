@@ -22,7 +22,7 @@ sport, one ranking per day, confidence first and tested rate second
 having the two-tier system"; one run from 27 Nov): the list first, the reserve apart below it, each with its own
 heading, record and numbering (`dayTiers`, `claude/daily-list-two-tiers-2026-12-24.md`), strongest first within
 each (`dayRows`), from the Daily List's confidence
-filter down (60%+, 70%+, 80%+, 90%+, default 70%+, `FVIEWS.list.bands`); At
+filter down (All, 70%+, 80%+, 90%+ on every page since 24 Dec 2026, the list's default 70%+, `BANDS`); At
 a glance, past days (`daylist.past_days` keeps the reserve too) and How it
 went's Days at a glance show the same picks. Group A / Group B are gone, and
 the confidence bands tried the same morning were taken out that afternoon at
@@ -105,6 +105,7 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/glance-every-sport-2026-12-24.md` | At a glance on Football, Tennis and every sport tab, drawing the filtered games of the day in view (`tabGlance`, `glanceDay`, `glanceEl`), and the one set of confidence filters, All / 70%+ / 80%+ / 90%+, on every page (`BANDS`, `BAND_WAS`; Douglas, 24 Dec 2026). Read before touching a confidence band, the clock or its swipe. |
 | `claude/daily-list-two-tiers-2026-12-24.md` | The Daily List in two tiers again (Douglas, 24 Dec 2026): the list proper, then the reserve apart below it, on the days ahead, past days and How it went (`dayTiers`, `LTIER`, `tierHead`, `listTierRecord`), large and small dots on both glances; reverses the 27 Nov single run. Read before touching the list's layout. |
 | `claude/domestic-strengths-2026-12-22.md` | The gap between a country's divisions in cup ties, fitted for the first time (Douglas on Barnet v Leicester City): the higher division's side won 60% of 973 past ties the model quoted at 48%; `engine.DOMESTIC_STRETCH` 1.7 through `engine.tie_strengths`, the English, German, Spanish and Italian divisions on file only (`DOMESTIC_FITTED`), cup ties only; 255 unseen ties -0.0349 log loss, p(worse) 0.007; `tools/domestic_strengths.py`. Read before touching a division's strength, `tie_strengths` or the cup calibration. |
 | `claude/cup-current-division-2026-12-22.md` | A cup side promoted or relegated in the summer was priced on last season alone (Barnet v Leicester City, shown as a Championship side): `build.cup_division` / `cup_side` rate it in this season's division as a league fixture does, the chip and `cup_replay` (version 6) too; 576 of 2,995 replayed ties changed, log loss 1.0419 to 1.0200, p(worse) 0.04; "Bury" read as Shrewsbury Town by `match_team` seen and left. Read before touching `domestic_of`, `cup_side` or a cup row's division. |
