@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-mailer-accuracy: the emails say what they carried (tag pending)
+
+**What changed for a reader:** the Weekly Record's headline, table, wins and misses now count the picks the morning emails carried, with the whole list on one line below. Each morning email says how many of its picks the news check had read. A game after midnight shows its day ("00:30 Wed").
+
+**Why:** Douglas, 24 Dec 2026, on the morning email: up to date and as accurate as possible. For 12 to 18 Dec the headline said 151 of 156 (97%); 86 of the week's 157 list picks were college basketball no email showed, and the emailed picks landed 70 of 77 (91%). `claude/mailer-accuracy-2026-12-24.md`.
+
+**Files:** `mailer.py` (`sent_mail`, `week_sent`, `week_list`, `news_read`, `news_line`, `when_on`, `snapshot`), `tests/test_mailer.py`, `CLAUDE.md`, the note.
+
+**Not changed:** which picks are sent, any model, bar, price, stake or send time.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-list-two-tiers: the Daily List in two tiers again (tag pending)
 
 **What changed for a reader:** each day of the Daily List opens with the list proper under a yellow heading, and the Reserve sits apart below it under a grey one, each numbered from 01 and quoting its own record across every sport. A day with no list pick says so before the reserve. Past days and How it went's days are drawn the same way. On At a glance and Days at a glance a large dot is a list pick and a small one a reserve pick.

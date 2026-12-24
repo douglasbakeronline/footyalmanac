@@ -116,7 +116,16 @@ def load(root=HERE):
             "sports": _js(p("sports-data.js")),
             "ledger": _json(p("results-ledger.json.gz")),
             "grecord": _json(p("groupings-record.json")),
-            "record": _json(p("record.json"))}
+            "record": _json(p("record.json")),
+            "mail": sent_mail(p("mail-archive"))}
+
+
+def sent_mail(folder):
+    """{day: the Daily List email kept that morning} (mailer.keep). {} without the folder."""
+    try: names = sorted(n for n in os.listdir(folder) if re.match(r"^\d{4}-\d\d-\d\d\.json$", n))
+    except OSError: return {}
+    out = {n[:10]: _json(os.path.join(folder, n)) for n in names}
+    return {d: x for d, x in out.items() if isinstance(x, dict)}
 
 
 # ---------------------------------------------------------------- small helpers
@@ -147,6 +156,16 @@ def parse_utc(s):
 def uk_time(s):
     d = parse_utc(s)
     return d.astimezone(UK).strftime("%H:%M") if d else ""
+
+
+def when_on(s, day):
+    """The UK time, with the weekday when it falls on another date than `day`
+    (24 Dec 2026): the email runs 07:00 to 07:00, so "00:30" alone read as a
+    game already played. "00:30 Thu"."""
+    d = parse_utc(s)
+    if not d: return ""
+    d = d.astimezone(UK)
+    return d.strftime("%H:%M") + ("" if not day or d.date().isoformat() == day else d.strftime(" %a"))
 
 
 def long_day(day):
@@ -332,6 +351,25 @@ def cx_off(g, sport, G):
     return c if cx_off_call(c, G) else None
 
 
+def news_read(it, G):
+    """Whether the news check made a call on this pick (banker, doubt or avoid)."""
+    c = ((G or {}).get("contexts") or {}).get(lb_key(it.get("sport"), name_of(it.get("home")), name_of(it.get("away"))))
+    return cx_call(c) is not None
+
+
+def news_line(items):
+    """How much of the list the news check had read when the email was built (24 Dec
+    2026: from 20 Dec the desk was down and the emails still implied a check)."""
+    n, k = len(items), sum(1 for it in items if it.get("read"))
+    if not n: return ""
+    who = "the pick" if n == 1 else f"all {n} picks"
+    if k == n: return f"News check: {who} had been read when this email was sent."
+    if not k: return (f"News check: {'the pick' if n == 1 else f'none of the {n} picks'} had {'not ' if n == 1 else ''}been read when this email "
+                      f"was sent. Look at the team news before relying on {'it' if n == 1 else 'them'}.")
+    return (f"News check: {k} of {n} picks had been read when this email was sent. Look at the team news before relying on "
+            f"the other{'s' if n - k > 1 else ''}.")
+
+
 def list_price(it, G):
     """The row's price chip: William Hill's, else the bookmakers' average (labelled)."""
     k = lb_key(it["sport"], it.get("home"), it.get("away"))
@@ -401,7 +439,7 @@ def list_items(src, day, now):
     out = []
     for it in items:
         g, sport = item_game(it)
-        row_ = {**it, "star": likely_winner(g, sport, G, now), "px": list_price(it, G)}
+        row_ = {**it, "star": likely_winner(g, sport, G, now), "px": list_price(it, G), "read": news_read(it, G)}
         c = cx_off(g, sport, G)
         if c: row_["cx"] = {"call": cx_call(c), "reason": c.get("reason") or ""}
         out.append(row_)
@@ -536,7 +574,7 @@ def status_word(it):
     return ""
 
 
-def list_row(src, it):
+def list_row(src, it, day=None):
     opp = it["away"] if it.get("side") == "h" else it["home"]
     star = ' <span style="font-size:11px;line-height:1;vertical-align:1px" title="Likely winner">⭐</span>' if it.get("star") else ""
     t = tested(it)
@@ -544,7 +582,7 @@ def list_row(src, it):
     meta.append(f"tested {pct(t)}" if t else "no tested rate yet")
     st = status_word(it)
     if st: meta.append(f'<b style="color:{GREEN if it.get("status") == "won" else RED if it.get("status") == "lost" else INK2}">{E(st)}</b>')
-    when = uk_time(it.get("start")) if it.get("timed", True) else "TBC"
+    when = when_on(it.get("start"), day) if it.get("timed", True) else "TBC"
     cx = it.get("cx")
     if cx:     # the reason in the row, as on the page (cxNote)
         meta.append(f'<br><b style="color:{RED if cx["call"] == "avoid" else INK};letter-spacing:.04em">{cx["call"].upper()} · NOT FOR SLIPS</b> '
@@ -555,14 +593,14 @@ def list_row(src, it):
                price_html(it.get("px")) + (f'<br><span style="color:{RED};font-size:10px;font-weight:bold;letter-spacing:.04em">SHORT</span>' if is_short(it) else ""))
 
 
-def leg_row(src, l, tint=None):
+def leg_row(src, l, tint=None, day=None):
     bo = l.get("bookOdds") or {}
     hill = bo.get(BOOK)
     if hill: price = f"Hill <b>{hill:.2f}</b>"
     elif l.get("est"): price = f"est. <b>{float(l['odds']):.2f}</b>"
     else: price = f"Avg <b>{float(l['odds']):.2f}</b>" + ("<br>not at Hill" if bo else "")
     meta = [E(l.get("event") or ""), E(l.get("comp") or sport_name(src, l.get("sport")))]
-    return row(E(uk_time(l.get("when"))), E(sport_name(src, l.get("sport"))), f'<b>{E(l.get("pick"))}</b>',
+    return row(E(when_on(l.get("when"), day)), E(sport_name(src, l.get("sport"))), f'<b>{E(l.get("pick"))}</b>',
                " · ".join(meta), pct(l.get("p")), price, tint)
 
 
@@ -707,11 +745,11 @@ def daily_email(day, src=None, with_scale=False, now=None):
         text.append(f"THE DAILY LIST · {len(items)} pick{'' if len(items) == 1 else 's'} clear the bar")
         text.append("")
         for it in items:
-            inner.append(list_row(src, it))
+            inner.append(list_row(src, it, day))
             opp = it["away"] if it.get("side") == "h" else it["home"]
             t = tested(it)
             st = status_word(it)
-            text.append(f"  {uk_time(it.get('start')) if it.get('timed', True) else 'TBC'}  {it.get('pick')}{' *' if it.get('star') else ''} v {opp}"
+            text.append(f"  {when_on(it.get('start'), day) if it.get('timed', True) else 'TBC'}  {it.get('pick')}{' *' if it.get('star') else ''} v {opp}"
                         f" · {sport_name(src, it.get('sport'))} · {it.get('comp') or ''} · {pct(it.get('confidence'))}"
                         f"{f' · tested {pct(t)}' if t else ''} · {price_text(it.get('px'))}{' (too short for a slip)' if is_short(it) else ''}{f' · {st}' if st else ''}")
             if it.get("cx"):
@@ -719,8 +757,10 @@ def daily_email(day, src=None, with_scale=False, now=None):
         nailed = next((it for it in items if it.get("star")), None)
         if any(it.get("star") for it in items):
             inner.append(_p(f"⭐ marks a likely winner: a list pick that passes every check the record backs (football under {WIN_FB_MAX:.2f}, "
-                            "no college away, neutral or behind .500 pick, no tennis under 80%, no Bookies mark, no doubt or avoid from the news check).", 12, MUTE, "padding-top:10px"))
+                            "no college away, neutral or behind .500 pick, no tennis under 80%, no Bookies mark, no doubt or avoid from the news check where it has read the pick).", 12, MUTE, "padding-top:10px"))
             text.append(f"\n* likely winner. Most nailed on: {nailed['pick']} ({pct(nailed['confidence'])}).")
+        checked = news_line(items)
+        inner.append(_p(E(checked), 12, INK2, "padding-top:10px")); text.append("\n" + checked)
         if any(it.get("cx") for it in items):
             note = ("Not for slips: the news check (team news, rotation, form, the table, managers) found a named reason the pick is less safe than its number. "
                     "It may still win; it does not belong on an accumulator. These sit below the rest of the list.")
@@ -745,12 +785,12 @@ def daily_email(day, src=None, with_scale=False, now=None):
         oh, ot = group_odds(d2)
         n = len(d2.get("legs") or [])
         line = f"{n} picks, the Sports Almanac model's strongest at 1.10+" + (" · <b>short of 2x today</b>" if d2.get("short") else " · on trial")
-        inner = [group_head("Today's 2x", line, oh)] + [leg_row(src, l) for l in d2.get("legs") or []]
+        inner = [group_head("Today's 2x", line, oh)] + [leg_row(src, l, day=day) for l in d2.get("legs") or []]
         if d2.get("short"): inner.append(_p("Nothing more qualified today, so this slip pays under 2x.", 12, MUTE, "padding-top:8px"))
         inner.append(_p(f"All {n} land: Sports Almanac model {pct(d2.get('p'))}. One unit; graded on its own line.", 12, MUTE, "padding-top:8px"))
         rows.append(section("The Daily 2x", "one slip a day", "".join(inner)))
         text.append(f"\nTHE DAILY 2X · {ot}{' · short of 2x today' if d2.get('short') else ''}")
-        text += [f"  {uk_time(l.get('when'))}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))} · "
+        text += [f"  {when_on(l.get('when'), day)}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))} · "
                  f"{'Hill %.2f' % l['bookOdds'][BOOK] if (l.get('bookOdds') or {}).get(BOOK) else 'avg %.2f' % float(l['odds'])}" for l in d2.get("legs") or []]
     else:
         msg = "No 2x yet today: no priced pick at 1.10+ has come in. It is rebuilt on every build; the Bets tab has the latest."
@@ -768,9 +808,9 @@ def daily_email(day, src=None, with_scale=False, now=None):
             n = len(g.get("legs") or [])
             inner.append(group_head(g["name"] + (" (second)" if (g.get("seq") or 1) > 1 else ""),
                                     f"{n} picks · {stake} unit{'' if stake == 1 else 's'} · open until its first start", oh))
-            inner += [leg_row(src, l) for l in g.get("legs") or []]
+            inner += [leg_row(src, l, day=day) for l in g.get("legs") or []]
             text.append(f"  {g['name']} · {ot} · {stake} unit{'' if stake == 1 else 's'}")
-            text += [f"    {uk_time(l.get('when'))}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))}"
+            text += [f"    {when_on(l.get('when'), day)}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))}"
                      f"{' · Hill %.2f' % l['bookOdds'][BOOK] if (l.get('bookOdds') or {}).get(BOOK) else ' · not at Hill'}" for l in g.get("legs") or []]
         inner.append(_p("Place once, before the first start; a group can still change until then, so check the Bets tab before placing. No cash out, no topping up.", 12, MUTE, "padding-top:8px"))
         rows.append(section("The Card", "the Sports Almanac model's own picks, staked", "".join(inner)))
@@ -785,10 +825,10 @@ def daily_email(day, src=None, with_scale=False, now=None):
         inner = []
         text.append("\nEDGE PICKS")
         for e in edges:
-            inner.append(row(E(uk_time(e.get("kickoff"))), "Football", f'<b style="color:{GREEN}">{E(e["pick"])}</b> <span style="color:{MUTE}">v {E(e["opp"])}</span>',
+            inner.append(row(E(when_on(e.get("kickoff"), day)), "Football", f'<b style="color:{GREEN}">{E(e["pick"])}</b> <span style="color:{MUTE}">v {E(e["opp"])}</span>',
                              f'{E(e.get("comp") or "")} · bookmakers {pct(e.get("fair"))}, Sports Almanac model {pct(e.get("model"))}, {E(e["opp"])} priced {float(e.get("oppOdds") or 0):.2f}',
                              f'{float(e["odds"]):.2f}', f'best {float(e.get("best") or e["odds"]):.2f}', GREEN_SOFT))
-            text.append(f"  {uk_time(e.get('kickoff'))}  {e['pick']} v {e['opp']} · {e.get('comp') or ''} · {float(e['odds']):.2f} (best {float(e.get('best') or e['odds']):.2f})")
+            text.append(f"  {when_on(e.get('kickoff'), day)}  {e['pick']} v {e['opp']} · {e.get('comp') or ''} · {float(e['odds']):.2f} (best {float(e.get('best') or e['odds']):.2f})")
         inner.append(_p("Football favourites at 1.15 to 1.90 whose opponent is priced 5.0 or more. Take the best price: at the average the edge is thin.", 12, MUTE, "padding-top:8px"))
         rows.append(section("Edge picks", f"{len(edges)} today", "".join(inner)))
     else:
@@ -807,10 +847,10 @@ def daily_email(day, src=None, with_scale=False, now=None):
             elif p.get("est"): pr, prt = f'≈ <b>{p["est"]:.2f}</b> estimate', f"≈ {p['est']:.2f} estimate"
             else: pr, prt = "no price", "no price"
             opp = p["away"] if p.get("side") == "h" else p["home"]
-            inner.append(row(E(uk_time(p.get("start"))), E(sport_name(src, p.get("sport"))),
+            inner.append(row(E(when_on(p.get("start"), day)), E(sport_name(src, p.get("sport"))),
                              f'<b>{E(p.get("pick"))}</b> <span style="color:{MUTE}">{E(bet.lower())}</span>',
                              f'v {E(opp)} · winner {pct(p.get("conf"))}', pct(p.get("chance")), pr))
-            txt.append(f"  {uk_time(p.get('start'))}  {p.get('pick')} {bet.lower()} v {opp} · {pct(p.get('chance'))} · {prt}")
+            txt.append(f"  {when_on(p.get('start'), day)}  {p.get('pick')} {bet.lower()} v {opp} · {pct(p.get('chance'))} · {prt}")
         if not picks:
             inner.append(_p("No Scale bets from today's Daily List.", 14, INK2, "padding-top:10px")); txt.append("  No Scale bets from today's Daily List.")
         for g in sgroups:
@@ -864,7 +904,7 @@ def snapshot(day, src, now=None, mail=None):
             "list": [{"sport": it.get("sport"), "home": it.get("home"), "away": it.get("away"), "pick": it.get("pick"),
                       "comp": it.get("comp"), "start": it.get("start"), "timed": it.get("timed", True),
                       "conf": it.get("confidence"), "tested": tested(it), "px": it.get("px"), "star": bool(it.get("star")),
-                      "A": i < nA} for i, it in enumerate(items)],
+                      "A": i < nA, "read": bool(it.get("read")), **({"cx": it["cx"]["call"]} if it.get("cx") else {})} for i, it in enumerate(items)],
             "daily": _group(d2) if d2 else None,
             "cards": [_group(g) for g in cards],
             "cardShort": None if cards else card_short_text(gd.get("cardShort")),
@@ -905,9 +945,27 @@ def week_of(day):
     return start.isoformat(), end.isoformat()
 
 
-def week_list(src, a, b):
-    rows = [r for r in (src.get("ledger") or {}).get("rows") or []
-            if r.get("list") and a <= (r.get("date") or "") <= b and not r.get("movedTo") and not r.get("duplicate")]
+def week_sent(src, a, b):
+    """The picks the week's morning emails carried, as ledger-shaped rows, graded
+    from the results ledger the way the Mailer tab grades them. Returns
+    (rows, mornings kept)."""
+    import mail_page as P     # imports this module, so only when needed
+    days = [d for d in sorted(src.get("mail") or {}) if a <= d <= b]
+    LX = P.ledger_index(src.get("ledger"), a)
+    rows = []
+    for d in days:
+        for it in src["mail"][d].get("list") or []:
+            st, score = P.ledger_result(LX, it)
+            rows.append({**it, "date": d, "list": True, "result": st, "score": score,
+                         "side": "h" if it.get("pick") == it.get("home") else "a"})
+    return rows, len(days)
+
+
+def week_list(src, a, b, rows=None):
+    """The week's totals, by sport, wins and misses, over `rows` or every list pick on the ledger."""
+    if rows is None:
+        rows = [r for r in (src.get("ledger") or {}).get("rows") or []
+                if r.get("list") and a <= (r.get("date") or "") <= b and not r.get("movedTo") and not r.get("duplicate")]
     done = [r for r in rows if r.get("result") in ("won", "lost")]
     by = {}
     for r in done:
@@ -985,7 +1043,12 @@ def weekly_email(day, src=None):
     """The Saturday email: the seven UK days Saturday to Friday before `day`."""
     src = src if src is not None else load()
     a, b = week_of(day)
-    tot, by, wins, misses = week_list(src, a, b)
+    # 24 Dec 2026: the headline counts what the emails carried. It had counted every
+    # list-flagged pick, 86 of 157 of them short college picks no email showed
+    # (12-18 Dec: 97% against the emails' 91%). claude/mailer-accuracy-2026-12-24.md
+    sent, mornings = week_sent(src, a, b)
+    full = week_list(src, a, b)[0]
+    tot, by, wins, misses = week_list(src, a, b, sent) if sent else week_list(src, a, b)
     span = f"{short_day(a)} to {short_day(b)}"
     rows, text = [], [f"THE SPORTS ALMANAC · THE WEEKLY RECORD · {span}\n"]
 
@@ -994,6 +1057,12 @@ def weekly_email(day, src=None):
     if tot["n"]:
         head = f"{tot['won']} of {tot['n']} landed ({pct(tot['won'] / tot['n'])}) against {pct(tot['q'] / tot['n'])} quoted"
         inner.append(f'<p style="margin:10px 0 8px 0;font-family:{F_HEAD};font-size:20px;line-height:1.25;color:{INK}">{E(head)}</p>')
+        if sent:
+            line = f"The picks in {'all seven' if mornings == 7 else mornings} morning email{'' if mornings == 1 else 's'}."
+            if full["n"] > tot["n"]:
+                line += (f" Every pick that cleared the bar, with those the emails left off (mostly college basketball with no price "
+                         f"at {LIST_PRICE_MIN['ncaab']:.2f} or better): {full['won']} of {full['n']} ({pct(full['won'] / full['n'])}).")
+            inner.append(_p(E(line), 12, MUTE))
         extra = [f"{tot['void']} void" if tot["void"] else "", f"{tot['pending']} still to settle" if tot["pending"] else ""]
         if any(extra): inner.append(_p(", ".join(x for x in extra if x) + ".", 12, MUTE))
         cells = "".join(
@@ -1004,7 +1073,7 @@ def weekly_email(day, src=None):
             for k, t in sorted(by.items(), key=lambda kv: -kv[1]["n"]))
         th = f'font-family:{F_BODY};font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:{MUTE};padding:4px 0;border-bottom:2px solid {INK}'
         inner.append(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="{th}">Sport</td><td align="right" style="{th}">Landed</td><td align="right" style="{th}">Rate</td><td align="right" style="{th}">Quoted</td></tr>{cells}</table>')
-        text.append("THE DAILY LIST\n  " + head)
+        text.append("THE DAILY LIST\n  " + head + (f"\n  {line}" if sent else ""))
         text += [f"  {sport_name(src, k)}: {t['won']} of {t['n']} ({pct(t['won'] / t['n'])}) v {pct(t['q'] / t['n'])} quoted" for k, t in sorted(by.items(), key=lambda kv: -kv[1]["n"])]
 
         def pick_line(r):
