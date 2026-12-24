@@ -3,6 +3,12 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-flags-key: the Football tab's key matches its marks (tag pending)
+
+**What changed:** "Tiers and flags" on the Football tab no longer describes the "flagged" label, off the row since 2026-12-24-flags-that-work, and explains Bookies and Opp. Copy only (`index.html`).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-flags-that-work: only the row marks the record backs (tag pending)
 
 **What changed:** the Bookies mark shows from a 5-point gap (was 10) and the ⭐ gives way at the same line, on the page and in the email. Football picks at 60%+ carry the opposition's price as a mark: green at 9.0 or longer, amber under 5.0 when the bookmakers also rate the pick under the model. Gone from the row: the context check's Avoid, Doubt and Banker, college Caution, Behind .500, Away, Neutral, Under 80, the league caution mark, the value tag and Celtic's Law's label (its reason stays in the open row). Avoids keep their place in the day's order.

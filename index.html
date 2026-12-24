@@ -3231,9 +3231,11 @@ function updateReadbar(){
          for the reasoning.
          <details class="how"><summary>Tiers and flags</summary>
          <p><b>Strong</b> (yellow on black), <b>Firm</b> and <b>Lean</b> are confident reads; <b>No read</b>
-         is close to guesswork, and <b>Confident only</b> hides those. A row marked <b>flagged</b> is one
-         the model is partly blind to (a promoted side, a cross-division cup tie, a club with no prior
-         season) and drops one tier.${oddsNote()}</p></details>`;
+         is close to guesswork, and <b>Confident only</b> hides those. A fixture the model is partly
+         blind to (a promoted side, a cross-division cup tie, a club with no prior season) drops one tier;
+         open the row for why. <b>Bookies</b> and a number marks a pick the bookmakers rate 5 or more points
+         under the model. <b>Opp</b> is the other side's price on picks at 60% and up: green at 9.0 or longer
+         is a good sign, amber under 5.0 is not.${oddsNote()}</p></details>`;
   }
 }
 // First run happens beside the first render(), once the tier ladders below
