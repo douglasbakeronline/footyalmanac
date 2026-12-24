@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+
+## 2026-12-24-odds-edge-ninth: Edge over the price, ninth run, still none (tag pending)
+
+**What changed:** a note only. Legs the model rates 2, 4 or 6 points above the bookmakers' fair chance still land below it.
+**Evidence:** fit -0.8 / -1.2 / -1.9 (n 6,393 / 3,902 / 2,429), check -1.1 / -2.0 / -1.8 (n 1,971 / 1,237 / 799); control (model below price) +2.4 / +1.7. No price, side or band cell with 250+ legs is positive on both seasons.
+**Files:** `claude/odds-edge-retest-2026-12-24.md`, `claude/odds-groupings.md`, `RELEASES.md`.
+**Not changed:** code, model, any group rule.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-24-tennis-surface-8: tennis surface, eighth read, nothing to ship (tag pending)
 
 **What changed:** a dated note only.
