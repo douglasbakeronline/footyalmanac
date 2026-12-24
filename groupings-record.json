@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-23T23:51:15Z",
+ "graded": "2026-12-24T00:08:25Z",
  "overall": {
   "groups": 159,
   "settled": 159,
@@ -359,34 +359,6 @@
    }
   },
   "picks": {
-   "football|shkendija|aresimi|2026-12-02": 1.1,
-   "football|vardar skopje|bashkimi kumanovo|2026-12-02": 0,
-   "football|tre fiori|libertas|2026-12-02": 1.33,
-   "football|besa kavajë|sopoti librazhd|2026-12-02": 0,
-   "ncaab|tennessee volunteers|florida state seminoles|2026-12-02": 1.4,
-   "ncaab|east tennessee state buccaneers|virginia lynchburg dragons|2026-12-02": -1,
-   "ncaab|ucf knights|jacksonville dolphins|2026-12-02": 1.02,
-   "ncaab|west virginia mountaineers|mercyhurst lakers|2026-12-02": 1.0,
-   "ncaab|penn state nittany lions|ualbany great danes|2026-12-02": 1.02,
-   "ncaab|rhode island rams|brown bears|2026-12-02": 1.11,
-   "ncaab|george washington revolutionaries|se louisiana lions|2026-12-02": -1,
-   "ncaab|providence friars|stonehill skyhawks|2026-12-02": 0,
-   "ncaab|marquette golden eagles|wagner seahawks|2026-12-02": 0,
-   "ncaab|kansas jayhawks|northern iowa panthers|2026-12-02": 0,
-   "ncaab|indiana hoosiers|rutgers scarlet knights|2026-12-02": 0,
-   "ncaab|omaha mavericks|mount marty lancers|2026-12-02": -1,
-   "ncaab|michigan wolverines|mississippi valley state delta devils|2026-12-02": 0,
-   "ncaab|iowa state cyclones|alcorn state braves|2026-12-02": 0,
-   "ncaab|depaul blue demons|north alabama lions|2026-12-02": 0,
-   "ncaab|arizona wildcats|lsu new orleans privateers|2026-12-02": 0,
-   "ncaab|san diego toreros|hawai'i rainbow warriors|2026-12-02": 0,
-   "ncaab|saint mary's gaels|hofstra pride|2026-12-02": 0,
-   "ncaab|ucla bruins|oregon ducks|2026-12-02": 0,
-   "ncaab|seattle u redhawks|norfolk state spartans|2026-12-02": 0,
-   "ncaab|memphis tigers|jackson state tigers|2026-12-02": 1.01,
-   "ncaab|stony brook seawolves|maryland eastern shore hawks|2026-12-02": 1.03,
-   "football|mash'al|neftchi|2026-12-02": 1.17,
-   "ncaab|northwestern state demons|ecclesia royals|2026-12-02": -1,
    "nba|milwaukee bucks|new york knicks|2026-12-03": 1.3,
    "nba|san antonio spurs|toronto raptors|2026-12-03": 1.15,
    "ncaab|stetson hatters|trinity college of jacksonville eagles|2026-12-03": -1,
@@ -842,7 +814,12 @@
    "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 1.01,
    "football|partick thistle|queen's park|2026-12-26": 1.22,
    "football|al faisaly|al buqa'a|2026-12-26": 0,
-   "rugby|bristol rugby|newcastle falcons|2026-12-26": -1
+   "rugby|bristol rugby|newcastle falcons|2026-12-26": -1,
+   "nba|orlando magic|milwaukee bucks|2026-12-27": -1,
+   "rugby|benetton treviso|zebre|2026-12-27": -1,
+   "rugby|montpellier herault|bayonne|2026-12-27": -1,
+   "rugby|stade toulousain|toulon|2026-12-27": -1,
+   "ncaab|duquesne dukes|cleary university cougars|2026-12-27": -1
   }
  },
  "cardContext": {
