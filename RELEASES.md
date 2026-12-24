@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-23-wta-surface-7: WTA below quote, surface seventh read, nothing to ship (tag pending)
+
+**What changed:** a note only. Not a gate pass: the evidence fails Rule 3, so a note rather than a change.
+
+**Evidence:** live WTA 25 Nov to 20 Dec, 55%+: 59 of 92 v 64.7 expected; indoor hard (Limoges, Angers) 41 of 59 v 41.5, clay (Quito, Argentina Open) 18 of 33 v 23.2, so the gap is the two clay 125s rated as hard. Location only (Rule 1). No surface source (Sackmann 2026 404, tennis-data 403, ESPN none). The map was tested on history on 13 Oct: WTA n=2,686 +0.0024 log loss, p(worse) 0.88; WTA clay events n=631 +0.0060, p(worse) 0.86.
+
+**Files:** `claude/wta-below-quote-surface-2026-12-23.md`, `RELEASES.md`.
+
+**Not changed:** any model, `surfaceWeight`, the Daily List, tennis ratings.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-23-legs-16-22-gap: legs priced 1.6-2.2 v their chance (tag pending)
 
 **What changed:** nothing a reader sees. A dated note.
