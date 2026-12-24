@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-24-tennis-surface-8: tennis surface, eighth read, nothing to ship (tag pending)
+
+**What changed:** a dated note only.
+**Evidence:** Sackmann 2026 files 404, tennis-data.co.uk 403, ESPN no surface field. The tournament map was rejected on history on 13 Oct (WTA +0.0024 log loss, p(worse) 0.88, n=2,686; clay events +0.0060, p 0.86; ATP +0.0031, p 0.95). Live gap is 33 clay picks, too few to fit on.
+**Files:** `claude/tennis-surface-eighth-check-2026-12-24.md`, `RELEASES.md`.
+**Not changed:** `build_tennis.py`, `surfaceWeight`, the Daily List, any model.
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-24-tennis-keys: Tennis Odds API keys, fourth look (tag pending)
 
 **What changed:** nothing in the pipeline. A dated note records that the live key list is still unseen.
