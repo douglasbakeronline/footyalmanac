@@ -2219,6 +2219,8 @@ footer b{color:var(--ink-2)}
 /* Today at a glance: each dot is a button to its pick (a 22px hit area). */
 .glance .gl-hit{cursor:pointer;outline:none}
 .glance .gl-tap{fill:transparent}
+.gl-many .gl-d{stroke-width:1;fill-opacity:.7;stroke-opacity:.8}
+.gl-band{font:700 var(--t-xs) var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .glance .gl-hit:hover .gl-d,.glance .gl-hit:focus-visible .gl-d{stroke-width:3}
 .glance .gl-hit:focus-visible .gl-tap{stroke:var(--home);stroke-width:1.5}
 @keyframes rowflash{0%{box-shadow:inset 0 0 0 2px var(--red)}100%{box-shadow:inset 0 0 0 2px transparent}}
@@ -2606,26 +2608,21 @@ const state = { leagues:new Set(), sort:"conf", open:new Set(), board:"win",
    sports and daily list need a filter by banding"): one confidence-band filter
    for the Daily List, the football board, tennis and every sport tab, read on
    the number the row shows (rounded as shown, so a row reading 90% is in
-   90%+). A band with no rows is not offered. Display only: nothing is
+   90%+). Display only: nothing is
    re-ranked or regraded. Since 23 Nov 2026 one choice for every tab (FILT,
    the filter bar below). analysis.html carries a copy for its day-by-day
    control (UX release 7; tests/test_shell_sync.py keeps the two equal). */
 const BANDS = [
+  // 24 Dec 2026 (Douglas: "I want to make sure that the filters are as follows. All, 70% plus, 80% plus, 90% plus"):
+  // the same four on every page, always all four. The five-point slices (85-89% ...) and the list's 60%+ went.
   {k: "all", label: "All"},
-  // 24 Nov 2026 (Douglas: "make the default filter show all banding from 60% upwards", then 70%+ the same evening): one band
-  // spanning the rest, the Daily List's default (FVIEWS.list.bandDefault, read through bandOf).
   {k: "70up", lo: 70, hi: 101, label: "70%+"},
-  // 27 Nov 2026 (Douglas: the Daily List's confidence "60% plus, 70% plus, 80% plus, 90% plus, and that's it"):
-  // the cumulative bands the Daily List offers (FVIEWS.list.bands); other pages keep BAND_KEYS.
-  {k: "60up", lo: 60, hi: 101, label: "60%+"},
   {k: "80up", lo: 80, hi: 101, label: "80%+"},
   {k: "90", lo: 90, hi: 101, label: "90%+"},
-  {k: "85", lo: 85, hi: 90, label: "85-89%"},
-  {k: "80", lo: 80, hi: 85, label: "80-84%"},
-  {k: "70", lo: 70, hi: 80, label: "70-79%"},
-  {k: "60", lo: 60, hi: 70, label: "60-69%"},
-  {k: "lo", lo: 0, hi: 60, label: "Under 60%"},
 ];
+// A band kept in a reader's browser or an old link from before then reads as the one that holds it.
+const BAND_WAS = {"85": "80up", "80": "80up", "70": "70up", "60up": "all", "60": "all", "lo": "all"};
+const bandKey = k => BANDS.some(b => b.k === k) ? k : BAND_WAS[k] || null;
 /* ---------- the filter bar (23 Nov 2026, UX release 2) ----------
    Douglas, 23 Nov 2026: "Filter and nav options consistent across pages", and
    filters shared across tabs. One component, filterBar(view, opts), draws the
@@ -2644,7 +2641,7 @@ const ORDER_LABEL = {strength: "Strongest", time: "Kick-off time", upset: "Upset
 const own = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
 function fClean(v){
   const o = v && typeof v === "object" && !Array.isArray(v) ? v : {};
-  return {band: o.band === "auto" || BANDS.some(b => b.k === o.band) ? o.band : "auto",
+  return {band: bandKey(o.band) || "auto",
           show: own(SHOW_LABEL, o.show) ? o.show : "all",
           order: own(ORDER_LABEL, o.order) ? o.order : "strength"};
 }
@@ -2655,21 +2652,23 @@ function fMigrate(){
   const obj = k => { try { const v = JSON.parse(get(k) || "null"); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; } catch(e){ return {}; } };
   const bb = obj("bandBy"), sv = obj("starView"), d = {};
   d.band = ["list", "fixtures", "tennis", "starred"].map(k => bb[k]).concat(Object.values(bb))
-    .find(k => k !== "all" && BANDS.some(b => b.k === k));
+    .find(k => k !== "all" && bandKey(k));
   d.show = get("listBook") === "hill" ? "hill" : sv.tag;
   d.order = get("listOrder") === "time" || get("tabOrder") === "time" ? "time" : sv.order;
   return fClean(d);
 }
 /* 24 Nov 2026: Confidence "auto" means no band chosen, so each page shows its own default
    (bandOf; the Daily List 70%+, every other page All). Once, a stored "All" from before
-   this day becomes "auto", as every reader had "All" stored whether chosen or not. */
+   this day becomes "auto", as every reader had "All" stored whether chosen or not.
+   24 Dec 2026 (v 3): once more, as the Daily List now offers All too and a stored All
+   from another tab would have opened it below 70%. */
 const FILT_V = "almanacFiltersV";
 function fBandAuto(f){
   let v = null;
   try { v = localStorage.getItem(FILT_V); } catch(e){}
-  if(v !== "2"){
+  if(v !== "3"){
     if(f.band === "all") f.band = "auto";
-    try { localStorage.setItem(FILT_V, "2"); localStorage.setItem(FILT_KEY, JSON.stringify(f)); } catch(e){}
+    try { localStorage.setItem(FILT_V, "3"); localStorage.setItem(FILT_KEY, JSON.stringify(f)); } catch(e){}
   }
   return f;
 }
@@ -2678,7 +2677,7 @@ const FILT = (() => {
   try { raw = localStorage.getItem(FILT_KEY); } catch(e){}
   if(raw != null){ let f; try { f = fClean(JSON.parse(raw)); } catch(e){ f = fClean(null); } return fBandAuto(f); }
   const d = fMigrate();
-  try { localStorage.setItem(FILT_KEY, JSON.stringify(d)); localStorage.setItem(FILT_V, "2"); } catch(e){}
+  try { localStorage.setItem(FILT_KEY, JSON.stringify(d)); localStorage.setItem(FILT_V, "3"); } catch(e){}
   return d;
 })();
 function fSave(){ try { localStorage.setItem(FILT_KEY, JSON.stringify(FILT)); } catch(e){} }
@@ -2691,7 +2690,7 @@ let BETS_SPORTS = fSportLoad("betsSport"), SCALE_SPORTS = fSportLoad("scaleSport
    page's own set; `unset` / `clear` reset the page's own filters (football's
    competitions). Functions are read late, so later declarations are fine. */
 const FVIEWS = {
-  list: {bandDefault: "70up", bands: ["60up", "70up", "80up", "90"], show: ["all", "prime", "upset", "lopsided", "edge"], order: ["strength", "time"],
+  list: {bandDefault: "70up", show: ["all", "prime", "upset", "lopsided", "edge"], order: ["strength", "time"],
          sport: {get: () => LIST_SPORTS, set: v => { LIST_SPORTS = v; listSportSave(); }}, redraw: () => renderList()},
   starred: {show: ["all", "list", "reserve", "other", "edge", "open"], order: ["strength", "time", "sport", "tag"],
             sport: {get: () => STAR.sports, set: v => { STAR.sports = v; saveStarView(); }}, redraw: () => renderStarred()},
@@ -2714,11 +2713,8 @@ const showTest = {
   reserve: g => !!g.reserve && !g.list,
   other: g => !g.list && !g.reserve,
 };
-// The bands a page offers: its own list (the Daily List's four cumulative bands, 27 Nov 2026), else BAND_KEYS.
-const BAND_KEYS = ["all", "70up", "90", "85", "80", "70", "60", "lo"];
-const bandKeys = scope => (FVIEWS[scope] || {}).bands || BAND_KEYS;
-// The band a page applies: the reader's choice when the page offers it, else the page's default (24 Nov 2026).
-const bandOf = scope => FILT.band !== "auto" && bandKeys(scope).includes(FILT.band) ? FILT.band : ((FVIEWS[scope] || {}).bandDefault || "all");
+// The band a page applies: the reader's choice, else the page's default (24 Nov 2026; the Daily List 70%+, every other page All).
+const bandOf = scope => FILT.band !== "auto" ? FILT.band : ((FVIEWS[scope] || {}).bandDefault || "all");
 function inBand(scope, conf){
   const k = bandOf(scope); if(k === "all") return true;
   const b = BANDS.find(x => x.k === k), v = Math.round((conf || 0) * 100);
@@ -2760,11 +2756,8 @@ function filterBar(view, o){
   if(o.confs){
     // a page's own default band (Daily List 70%+) is pressed but carries no chip: Clear returns to it
     const nowB = bandOf(view);
-    const keys = bandKeys(view), own = !!(FVIEWS[view] || {}).bands;
-    const offer = own ? keys.map(k => BANDS.find(b => b.k === k)).filter(Boolean) : BANDS.filter(b => keys.includes(b.k));
-    groups.push(fbarGroup("Confidence", offer.filter(b => own || b.k === "all" || b.k === nowB || bandN(b, o.confs))
-      .map(b => fbBtn("band", b.k, b.label, b.k === nowB, bandN(b, o.confs))).join("")));
-    if(FILT.band !== "auto" && nowB !== "all") chip("band", BANDS.find(b => b.k === nowB).label);
+    groups.push(fbarGroup("Confidence", BANDS.map(b => fbBtn("band", b.k, b.label, b.k === nowB, bandN(b, o.confs))).join("")));
+    if(FILT.band !== "auto" && (nowB !== "all" || (V.bandDefault || "all") !== "all")) chip("band", nowB === "all" ? "All confidences" : BANDS.find(b => b.k === nowB).label);
   }
   if(o.show){
     const opts = showOpts;
@@ -4411,20 +4404,13 @@ function dayRows(sec, rows, date, o){
     }
   });
 }
-// 23 Nov 2026 (Douglas: "I sometimes struggle with being drawn into the
-// reserves", then option 2): the Daily List's reserve fold shows only reserve
-// picks at RESERVE_SHOW_MIN or better, each marked Reserve. On the 14 Nov
-// review the reserve landed 952 of 1362 (70%) against the list's 88%; at 75%+
-// 244 of 288 (85%), under it about two in three. Display only: the reserve
+// The reserve's rows on the Daily List: every reserve pick but a college one tiered
+// Leave out (23 Nov 2026). It opened on 75%+ for a day (23 Nov 2026, Douglas: "I
+// sometimes struggle with being drawn into the reserves"); since then the Confidence
+// filter decides, 70%+ until the reader picks another. Display only: the reserve
 // flag, its grading and every other tab are unchanged.
-const RESERVE_SHOW_MIN = 0.75;
-// 23 Nov 2026: a college pick tiered Leave out stays off the reserve fold too.
-// 24 Nov 2026 (Douglas: "Can we get the 60-70 filter back in - I think we're
-// going to miss too many football games otherwise"): the fold still opens on
-// 75%+, but a Confidence band chosen in the filter bar shows every reserve pick
-// in it, so 60-69% (where most football reserve picks sit) is one tap away.
 const resAny = it => itemTier(it) !== "leave";
-const resShown = it => resAny(it) && ((it.g.confidence || 0) >= RESERVE_SHOW_MIN || bandOf("list") !== "all");
+const resShown = it => resAny(it);
 // 23 Nov 2026 (UX release 2): Order by (Douglas, 1 Oct 2026: strongest first, or by kick-off to
 // plan the day) and Show's At William Hill (10 Nov 2026: only the picks William Hill priced,
 // hillChip's marks; Douglas places there) are the shared filter bar's (FILT); renderList reads them.
@@ -4742,9 +4728,9 @@ function glancePast(){
       .map(g => ({kind: "pinned", past: true, ...(g.list ? {} : {reserve: true}), g: slim(g)}))}; });
   return [...far, ...near];
 }
-const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px"];
+const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px", "timed", "list", "reserve"];
 function glanceWidth(){
-  const el = document.getElementById("glance");
+  const el = glanceEl();
   const w = el ? el.clientWidth - 32 : (document.documentElement.clientWidth || 400) - 56;
   return Math.round(Math.min(1600, Math.max(280, w)));
 }
@@ -4753,20 +4739,32 @@ function glanceWidth(){
    bar hid. renderList sets GL_KEEP to its own Sport and Confidence test, so a
    dot is always a row on the page. */
 var GL_KEEP = () => true;   // var, not let: never in a temporal dead zone however early a redraw runs
-const glRes = it => !!it.reserve || (!!it.g.reserve && !it.g.list);   // 24 Dec 2026: the reserve's dots are the small ones
+// What a dot stands for. A past day's list item carries no flag of its own, so on the Daily List "not reserve" is the list.
+function glTag(it){
+  const g = it.g;
+  if(it.reserve || (g.reserve && !g.list)) return "Reserve";
+  return g.list || (it.past && !it.tab) ? "Daily List" : "Board";
+}
+// 24 Dec 2026: the reserve's dots are the small ones; on a sport's own tab so is every game off the list
+const glRes = it => glTag(it) !== "Daily List";
 const GL_TIER_KEY = `<span>Large dot: Daily List</span><span>Small dot: reserve</span>`;
-function glanceDay(date, i, W, given){
+function glanceDay(date, i, W, given, o){
   // 27 Nov 2026 (Douglas: "the at a glance infographic to match all of the fixtures at 70% upwards"):
   // list and reserve picks, the same rows the day shows
   const C = given ? null : listCollect();
-  const items = (given || [...(C.byDay[date] || []), ...(C.resDay[date] || []).filter(resShown),
+  const tab = o && o.tab;   // a sport's own tab hands its games over already filtered
+  const items = tab ? given : (given || [...(C.byDay[date] || []), ...(C.resDay[date] || []).filter(resShown),
     ...(fShow("list") === "edge" ? (C.edgeDay[date] || []) : [])]).filter(it => GL_KEEP(it) && (!it.reserve || resAny(it)));
   const day0 = new Date(date + "T00:00:00"), t0 = day0.getTime(), span = 864e5;
   // a past day's pick with no result yet reads "result due", never "in play"
-  const pts = items.map(it => { const s = glanceState(it); if(it.past && !["won", "lost", "void"].includes(s.st)) s.st = "due";
-    return {it, p: weekPick(it), ...s}; }).filter(x => !isNaN(x.t)).sort((a, b) => a.t - b.t);
-  if(!pts.length) return null;
-  const n = k => pts.filter(x => k.includes(x.st)).length;
+  const settled = ["won", "lost", "void"];
+  const all = items.map(it => { const s = glanceState(it);
+    // no start time on file (an untimed fixture, tennis with no order of play): counted in the day, never drawn at a made-up hour
+    const untimed = isNaN(s.t) || it.g.timed === false || !!it.g.timeTbc;
+    if(!settled.includes(s.st)){ if(i < 0) s.st = "due"; else if(untimed) s.st = "up"; else if(it.btts && s.st !== "up") s.st = "play"; }
+    return {it, p: weekPick(it), untimed, ...s, conf: it.btts ? it.g.btts : it.g.confidence}; });
+  const pts = all.filter(x => !x.untimed).sort((a, b) => a.t - b.t || b.conf - a.conf), noTime = all.length - pts.length;
+  const n = k => all.filter(x => k.includes(x.st)).length;
   const won = n(["won"]), lost = n(["lost"]), live = n(["play", "ahead", "behind", "level"]), fin = n(["fwon", "flost"]), up = n(["up"]), due = n(["due"]);
   const next = pts.find(x => x.st === "up");
   const until = next ? (() => { const m = Math.max(0, Math.round((next.t - Date.now()) / 6e4));
@@ -4775,31 +4773,46 @@ function glanceDay(date, i, W, given){
      80, 70, 60"): a dot sits at its start time across and its confidence up,
      on a 60-100% scale (anything under 60 rests on the 60 line). Dots that
      would overlap step sideways, never up, so height always reads as the band. */
-  const ML = 40, MR = 18, YT = 18, YB = 138, LO = 60, HI = 100;
+  // 24 Dec 2026: a sport's tab on All reaches the coin flips the list never holds, so its scale runs lower
+  // (o.lo) on a taller chart; with a band chosen every tab reads on the list's 60-100%.
+  const LO = (o && o.lo) || 60, HI = 100, ML = 40, MR = 18, YT = 18, YB = YT + Math.max(120, (HI - LO) * 2.6);
   const X = t => ML + Math.min(1, Math.max(0, (t - t0) / span)) * (W - ML - MR);
   const Y = c => { const v = Math.min(HI, Math.max(LO, (c || 0) * 100)); return YB - (v - LO) / (HI - LO) * (YB - YT); };
-  const taken = []; const placed = pts.map(x => {
-    const base = X(x.t), cy = +Y(x.p.conf).toFixed(1); let cx = base, k = 0;
-    while(taken.some(s => Math.abs(s.x - cx) < 11 && Math.abs(s.y - cy) < 11)){ k++; cx = base + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 11; }
-    taken.push({x: cx, y: cy}); return {...x, cx, cy};
-  });
-  const H = 162, y0 = 0;
+  // a crowded day (a football Saturday runs past 500 games) takes smaller, see-through dots that step
+  // aside only a little and then overlap, so each stays near its own start time
+  const many = pts.length > 60, crowd = pts.length > 150, STEP = crowd ? 4 : many ? 6 : 11, KMAX = crowd ? 6 : many ? 14 : 60;
+  const RL = crowd ? 4 : many ? 5 : 6, RS = crowd ? 2 : many ? 2.75 : 3.5;
+  const taken = {}, cell = (x, y) => Math.floor(x / STEP) + "|" + Math.floor(y / STEP);
+  const hit = (x, y) => { for(let a = -1; a < 2; a++) for(let b = -1; b < 2; b++)
+    if((taken[(Math.floor(x / STEP) + a) + "|" + (Math.floor(y / STEP) + b)] || []).some(s => Math.abs(s.x - x) < STEP && Math.abs(s.y - y) < STEP)) return true; return false; };
+  const inside = v => Math.min(W - MR + 6, Math.max(ML, v));
+  const placed = pts.map(x => {
+    const base = X(x.t), cy = +Y(x.conf).toFixed(1); let cx = base, k = 0;
+    while(k < KMAX && hit(cx, cy)){ k++; cx = inside(base + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * STEP); }
+    if(k >= KMAX) cx = base;
+    const c = cell(cx, cy); (taken[c] = taken[c] || []).push({x: cx, y: cy}); return {...x, cx, cy};
+  }).sort((a, b) => glRes(b.it) - glRes(a.it));   // the list's dots on top
+  const H = YB + 24, y0 = 0;
   const hours = W < 420 ? [0, 6, 12, 18, 24] : W < 700 ? [0, 4, 8, 12, 16, 20, 24] : [0, 3, 6, 9, 12, 15, 18, 21, 24];
-  const bands = [100, 90, 80, 70, 60].map(b => `<line x1="${ML}" x2="${W - MR}" y1="${Y(b / 100)}" y2="${Y(b / 100)}" class="${b === LO ? "gl-ax" : "gl-grid"}"/><text x="${ML - 8}" y="${Y(b / 100) + 4}" text-anchor="end" class="gl-tt">${b}%</text>`).join("");
+  const bands = [100, 90, 80, 70, 60, 50, 40, 30].filter(b => b >= LO).map(b => `<line x1="${ML}" x2="${W - MR}" y1="${Y(b / 100)}" y2="${Y(b / 100)}" class="${b === LO ? "gl-ax" : "gl-grid"}"/><text x="${ML - 8}" y="${Y(b / 100) + 4}" text-anchor="end" class="gl-tt">${b}%</text>`).join("");
   const ticks = hours.map(h => { const x = X(t0 + h * 36e5);
     return `<line x1="${x}" x2="${x}" y1="${YB}" y2="${YB + 5}" class="gl-tk"/><text x="${x}" y="${YB + 18}" text-anchor="${h === 0 ? "start" : h === 24 ? "end" : "middle"}" class="gl-tt">${String(h % 24).padStart(2, "0")}:00</text>`; }).join("");
   const now = Date.now(), nowX = X(now);
   const word = {won:"Won", lost:"Lost", void:"Void", up:"To come", due:"Result due", play:"In play", ahead:"In play, ahead", behind:"In play, behind", level:"In play, level", fwon:"Finished, won (not yet graded)", flost:"Finished, lost (not yet graded)"};
-  const dots = placed.map(d => `<g class="gl-hit"${i < 0 ? ` aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}"` : ` data-pk="${lbKey(d.p.sport, d.p.home, d.p.away).replace(/"/g, "&quot;")}" role="button" tabindex="0" aria-label="${d.p.pick} to beat ${d.p.opp}, ${word[d.st]}: go to the pick"`}><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="11" class="gl-tap"/><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="${glRes(d.it) ? 3.5 : 6}" class="gl-d ${d.st === "due" ? "up" : d.st}"><title>${glRes(d.it) ? "Reserve · " : "Daily List · "}${localTime(new Date(d.t).toISOString())} · ${d.p.pick} to beat ${d.p.opp} · ${d.p.label} · ${pct(d.p.conf)}% · ${word[d.st]}${d.score ? " " + d.score : ""}</title></circle></g>`).join("");
+  const say = d => d.it.btts ? `Both to score, ${d.p.home} v ${d.p.away}`
+    : d.p.pick === "Draw" || d.it.g.side === "d" || (d.it.kind === "football" && d.it.g.p.d > Math.max(d.it.g.p.h, d.it.g.p.a)) ? `Draw, ${d.p.home} v ${d.p.away}` : `${d.p.pick} to beat ${d.p.opp}`;
+  const dots = placed.map(d => { const what = fbEsc(say(d)), tag = glTag(d.it);
+    return `<g class="gl-hit" data-pk="${fbEsc(lbKey(d.p.sport, d.p.home, d.p.away))}" role="button" tabindex="${many ? -1 : 0}" aria-label="${what}, ${word[d.st]}: go to the pick"><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="${crowd ? 5 : many ? 7 : 11}" class="gl-tap"/><circle cx="${d.cx.toFixed(1)}" cy="${d.cy}" r="${glRes(d.it) ? RS : RL}" class="gl-d ${d.st === "due" ? "up" : d.st}"><title>${tag} · ${localTime(new Date(d.t).toISOString())} · ${what} · ${fbEsc(tab ? d.p.comp : d.p.label)} · ${pct(d.conf)}% · ${word[d.st]}${d.score ? " " + d.score : ""}</title></circle></g>`; }).join("");
   const parts = [won && `<b class="g-won">${won} won</b>`, lost && `<b class="g-lost">${lost} lost</b>`, live && `<b class="g-live">${live} in play</b>`,
-                 fin && `<b>${fin} finished, not yet graded</b>`, up && `<b>${up} to come</b>`, due && `<b>${due} result due</b>`].filter(Boolean).join(" · ");
+                 fin && `<b>${fin} finished, not yet graded</b>`, up && `<b>${up} to come</b>`, due && `<b>${due} ${dayOff(date) > -3 ? "result due" : "not graded"}</b>`].filter(Boolean).join(" · ");
+  const B = BANDS.find(b => b.k === ((o && o.band) || bandOf("list"))), noun = (o && o.noun) || "picks";
+  const none = !all.length ? `No ${noun}${B.k === "all" ? "" : ` at ${B.label}`} on this day${o && o.other ? " with these filters" : ""}.` : "";
   const dd = new Date(date + "T12:00:00");
   const name = i === 0 ? "Today" : i === 1 ? "Tomorrow" : i === -1 ? "Yesterday" : dd.toLocaleDateString("en-GB", {weekday: "long", day: "numeric", month: "short"});
-  const short = i === 0 ? "Today" : i === 1 ? "Tmrw" : i === -1 ? "Yday"
-    : i < 0 ? dd.toLocaleDateString("en-GB", {weekday: "short"}) + " " + dd.getDate() : dd.toLocaleDateString("en-GB", {weekday: "short"});
-  return {date, i, name, short, count: pts.length, won, lost, html: `<div class="gl-day${i < 0 ? " gl-past" : ""}" data-gld="${date}" role="group" aria-label="${name}, ${pts.length} pick${pts.length === 1 ? "" : "s"}">
-    <p class="gl-sum"><b class="gl-dn">${name}</b> ${parts}${next ? ` · ${i === 0 ? "next" : "first"} <b>${localTime(new Date(next.t).toISOString())}</b> ${next.p.label}${until ? `, in ${until}` : ""}` : ""}</p>
-    <svg viewBox="0 ${y0} ${W} ${H - y0}" width="${W}" role="img" aria-label="${name}'s picks by start time and confidence">
+  const nx = next ? (tab ? (next.it.btts || next.p.pick === "Draw" ? next.p.home : next.p.pick) : next.p.label) : "";
+  return {date, i, name, count: all.length, html: `<div class="gl-day${i < 0 ? " gl-past" : ""}${many ? " gl-many" : ""}" data-gld="${date}" role="group" aria-label="${name}, ${all.length} ${noun}">
+    <p class="gl-sum"><b class="gl-dn">${name}</b> ${none || parts}${next ? ` · ${i === 0 ? "next" : "first"} <b>${localTime(new Date(next.t).toISOString())}</b> ${fbEsc(nx)}${until ? `, in ${until}` : ""}` : ""}${noTime ? ` · ${noTime} with no start time, not drawn` : ""}</p>
+    <svg viewBox="0 ${y0} ${W} ${H - y0}" width="${W}" role="img" aria-label="${name}'s ${noun} by start time and confidence">
       ${bands}${ticks}
       ${now >= t0 && now <= t0 + span ? `<line x1="${nowX}" x2="${nowX}" y1="${YT - 6}" y2="${YB + 6}" class="gl-now"/><text x="${nowX}" y="${YT - 9}" text-anchor="${nowX > W * .9 ? "end" : "start"}" dx="${nowX > W * .9 ? -4 : 4}" class="gl-nt">now</text>` : ""}
       ${dots}</svg></div>`};
@@ -4819,35 +4832,70 @@ function glanceDate(sel){
 }
 function todayGlance(sel){
   const W = glanceWidth(), today = ukToday(), date = glanceDate(sel === undefined ? GL_DATE || "week" : sel);
-  const i = Math.round((Date.parse(date + "T12:00:00") - Date.parse(today + "T12:00:00")) / 864e5);
+  const i = dayOff(date);
   const past = date < today ? glancePast().find(p => p.date === date) : null;
-  const d = date < today ? (past && !past.wait ? glanceDay(date, i, W, past.items) : null) : glanceDay(date, i, W);
+  if(past && past.wait) return "";
+  // a day with nothing under the filters keeps its (empty) clock, so a swipe can go on through it
+  const d = glanceDay(date, i, W, date < today ? (past ? past.items : []) : null, {other: LIST_SPORTS.length > 0 || fShow("list") !== "all"});
   GL_DATE = sel === undefined ? GL_DATE : (sel === "week" ? "week" : date);
-  if(!d) return "";
-  return `<section class="glance" id="glance" aria-label="${d.name} at a glance">
-    <div class="gl-top"><h3>At a glance</h3></div>
+  return glanceBox("list", d, bandOf("list"), GL_TIER_KEY);
+}
+function glanceBox(view, d, band, tiers){
+  return `<section class="glance" data-gl="${view}" aria-label="${d.name} at a glance">
+    <div class="gl-top"><h3>At a glance</h3>${band === "all" ? "" : `<span class="gl-band">${BANDS.find(b => b.k === band).label} only</span>`}</div>
     <div class="gl-track" tabindex="-1">${d.html}</div>
-    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d ahead"></i>In play, ahead</span><span><i class="gl-d behind"></i>In play, behind</span><span><i class="gl-d play"></i>In play</span><span><i class="gl-d up"></i>To come</span>${GL_TIER_KEY}</div>
+    <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d ahead"></i>In play, ahead</span><span><i class="gl-d behind"></i>In play, behind</span><span><i class="gl-d play"></i>In play</span><span><i class="gl-d up"></i>To come</span>${tiers}</div>
   </section>`;
 }
+/* 24 Dec 2026 (Douglas: "I really like the at-a-glance visual graphic. I want
+   that for every sport tab ... in line with what filters are applied ... even
+   when you swipe back and forth between days"): the same clock on Football,
+   Tennis and every sport tab. The tab hands over the games it is showing, after
+   its own filters, so a dot is always a game the day's rows hold (a long day's
+   rows are folded; a tapped dot unfolds them). R3 is the tab's boardDays;
+   ahead(d) its games still to start on a day, as {kind, g} items; opts.open(d)
+   unfolds a day. On Week it draws today, or the first day after it with games. */
+var GL_TAB = {};   // var: a page can open on a sport's tab before this line runs
+function tabGlance(view, R3, dates, ahead, opts){
+  const o = opts || {}, scope = o.scope || view, band = bandOf(scope);
+  const items = d => {
+    const st = (d === R3.today ? R3.pt : d < R3.today && d === R3.sel ? R3.pd : [])
+      .map(g => ({kind: "pinned", tab: true, past: d < R3.today, g: {...g, status: pinStatus(g)[0]}}));
+    const seen = new Set(st.map(x => lbKey(x.g.sport, x.g.home, x.g.away)));
+    return [...st, ...ahead(d).filter(it => { const p = weekPick(it); return !seen.has(lbKey(p.sport, p.home, p.away)); })];
+  };
+  const days = [R3.today, ...dates.filter(d => d > R3.today)];
+  const date = R3.sel !== "week" ? R3.sel : days.find(d => items(d).length) || R3.today;
+  const draw = () => glanceBox(view, glanceDay(date, dayOff(date), glanceWidth(), items(date),
+    {tab: true, band, noun: o.noun, lo: band === "all" ? (o.lo || 50) : 60, other: fShow(scope) !== "all" || !!o.other}), band,
+    `<span>Large dot: Daily List</span><span>Small dot: every other ${o.one || "game"}</span>`);
+  GL_TAB[view] = {draw, open: o.open};
+  return draw();
+}
+// The clock on the open page: each tab keeps its own while hidden, so it is found by what shows, not by an id.
+function glanceEl(){ return [...document.querySelectorAll(".glance[data-gl]")].find(e => e.offsetParent !== null) || null; }
 // The first draw guesses the width; redraw once if it guessed wrong, so text stays true size.
 function glanceSync(jump){
-  const el = document.getElementById("glance"); if(!el || !jump) return;
+  const el = glanceEl(); if(!el || !jump) return;
   const sv = el.querySelector(".gl-track svg"), w = sv ? +sv.getAttribute("width") : 0;
   if(w && sv.clientWidth && Math.abs(sv.clientWidth - w) > 24 && !glanceSync.again){ glanceSync.again = true; glanceRefresh(); glanceSync.again = false; }
 }
 // a swipe across the clock turns to the day before or after, on the ribbon's days
 (() => { let x0 = null, y0 = 0;
-  document.addEventListener("touchstart", e => { const t = e.target.closest && e.target.closest("#glance .gl-track");
+  document.addEventListener("touchstart", e => { const t = e.target.closest && e.target.closest(".glance[data-gl] .gl-track");
     x0 = t && e.touches.length === 1 ? e.touches[0].clientX : null; y0 = x0 == null ? 0 : e.touches[0].clientY; }, {passive: true});
   document.addEventListener("touchend", e => {
     if(x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
     if(Math.abs(dx) < 50 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
-    const g = document.querySelector("#glance .gl-day"), rb = document.querySelector('#list .ribbon');
+    const el = glanceEl(), g = el && el.querySelector(".gl-day"), rb = [...document.querySelectorAll(".ribbon")].find(r => r.offsetParent !== null);
     if(!g || !rb) return;
-    const days = [...rb.querySelectorAll("[data-day]")].map(b => b.dataset.day).filter(d => d !== "week");
-    const to = days[days.indexOf(g.dataset.gld) + (dx < 0 ? 1 : -1)];
-    if(to) setDay(to);
+    const days = [...rb.querySelectorAll("[data-day]")].map(b => b.dataset.day).filter(d => d !== "week"), at = g.dataset.gld;
+    const to = dx < 0 ? days.find(d => d > at) : days.filter(d => d < at).pop();
+    if(!to) return;
+    // the page is redrawn on the new day: the clock stays where it was under the finger
+    const top = el.getBoundingClientRect().top;
+    setDay(to);
+    const now = glanceEl(); if(now) window.scrollBy(0, now.getBoundingClientRect().top - top);
   }, {passive: true});
 })();
 // a turn of the phone or a resize redraws at the new width
@@ -4863,8 +4911,13 @@ function scrollClear(el){
 }
 // a dot on Today at a glance goes to its pick on the list, which flashes once
 function glanceGo(t){
-  const g = t.closest("#glance [data-pk]"); if(!g) return;
-  const row = [...document.querySelectorAll("#list .row-line")].find(r => r.dataset.pk === g.dataset.pk);
+  const g = t.closest(".glance[data-gl] [data-pk]"); if(!g) return;
+  const find = () => [...document.querySelectorAll(".row-line")].find(r => r.dataset.pk === g.dataset.pk && (r.offsetParent !== null || r.closest("details")));
+  let row = find();
+  if(!row){   // a long day's rows are folded: unfold the day, then go
+    const box = g.closest(".glance"), T = GL_TAB[box.dataset.gl], d = box.querySelector(".gl-day").dataset.gld;
+    if(T && T.open){ T.open(d); row = find(); }
+  }
   if(!row) return;
   const fold = row.closest("details"); if(fold && !fold.open) fold.open = true;
   scrollClear(row);
@@ -4872,9 +4925,16 @@ function glanceGo(t){
   clearTimeout(glanceGo.t); glanceGo.t = setTimeout(() => row.classList.remove("jumped"), 1700);
 }
 document.addEventListener("click", e => glanceGo(e.target));
-document.addEventListener("keydown", e => { if((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("#glance [data-pk]")){ e.preventDefault(); glanceGo(e.target); } });
+document.addEventListener("keydown", e => { if((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest(".glance[data-gl] [data-pk]")){ e.preventDefault(); glanceGo(e.target); } });
 // 23 Nov 2026 (UX release 3): the floating "Days" button and the jump strip went; the ribbon turns the days.
-function glanceRefresh(){ const el = document.getElementById("glance"); if(el){ const h = todayGlance(); if(h){ el.outerHTML = h; glanceSync(true); } } }
+function glanceRefresh(){
+  const el = glanceEl(); if(!el) return;
+  const T = GL_TAB[el.dataset.gl], h = el.dataset.gl === "list" ? todayGlance() : T ? T.draw() : "";
+  if(h){ el.outerHTML = h; glanceSync(true); }
+}
+// each started row asks for a redraw as it lands; one a frame is enough
+var GL_RAF = 0;
+function glanceQueue(){ if(!GL_RAF) GL_RAF = requestAnimationFrame(() => { GL_RAF = 0; glanceRefresh(); }); }
 setInterval(() => { if(document.visibilityState === "visible") glanceRefresh(); }, 60e3);
 /* 23 Nov 2026 (UX release 3): a day behind on the Daily List, from daylist.py's
    past lists (each list as it stood before its games started, with its
@@ -4933,7 +4993,7 @@ function renderList(){
   host.innerHTML = `
     <div class="lede">
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
-      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both start at 70%, and the confidence filter takes them to 60%, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
+      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 10+ points lower. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
@@ -4984,7 +5044,6 @@ function renderList(){
   const edgeX = d => edgeOn ? (edgeDay[d] || []).filter(it => sportOk(it) && edgeOk(it)) : [];
   const keepIt = it => sportOk(it) && (lopOn ? lopsidedOk(it) : edgeOn ? edgeOk(it) : inBand("list", it.g.confidence) && (!primeOn || primeOk(it)) && (!upsetShow || upsetOk(it)));
   GL_KEEP = keepIt;   // the glance plots the same picks the list shows
-  // 70%+ keeps every list pick (the bar is 75%+), so it leaves Groups A and B labelled
   const filtered = LIST_SPORTS.length > 0 || !["all", "70up"].includes(bandOf("list")) || primeOn || upsetShow || lopOn || edgeOn;
   // 23 Nov 2026: the filter bar (drawn below the day strip); counted on every list and reserve pick shown
   // in the window, the count after every filter.
@@ -5014,9 +5073,8 @@ function renderList(){
     : [...(byDay[sel] || []), ...(resDay[sel] || []).filter(resShown), ...edgeX(sel)];
   const listBar = filterBar("list", {
     sports: {opts: spKeys.map(k => ({k, n: spCount[k]})), total: every.length},
-    // counted on every reserve pick, so a band under 75% is offered while the fold hides it
-    confs: [...Object.values(byDay), ...Object.values(resDay).map(xs => xs.filter(resAny))].flat()
-      .filter(sportOk).map(it => it.g.confidence),
+    // 24 Dec 2026: counted on the day in view (the whole week on Week), as every sport tab's are
+    confs: (one ? scope : every).filter(it => sportOk(it) && resAny(it)).map(it => it.g.confidence),
     // counted on the days still to come, whatever the other filters: what Prime holds this week
     showIn: "sport",
     show: [{k: "all"}, {k: "prime", keep: true, n: Object.values(byDay).flat().filter(primeOk).length,
@@ -5295,6 +5353,9 @@ function renderTennis(){
   const order = fOrder("tennis") === "time";
   let drawn = 0;
   if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "match")); return; }
+  host.insertAdjacentHTML("beforeend", tabGlance("tennis", R3, dates, d => (byDay[d] || []).map(m => ({kind: "sport", g: tennisAsGame(m)})),
+    {noun: "matches", one: "match", open: d => { PLAYED_ALL.add("matches|" + d); renderTennis(); }}));
+  glanceSync(true);
   if(R3.past) drawn += playedDaySec(host, "matches", R3.sel, R3.pd, 50, renderTennis, TENNIS_RULER);
   [...new Set([...Object.keys(byDay), ...(R3.pt.length ? [R3.today] : [])])].sort().filter(R3.show).forEach(date => {
     const games = (byDay[date] || []).slice().sort(order
@@ -5351,10 +5412,11 @@ function render(){
       <b id="compNow">${fbEsc(compLabel())}</b><span class="caret" aria-hidden="true">▾</span></button></div></div>`;
   // 23 Nov 2026 (UX release 3): the day ribbon above the bar. Started games (daylist.js "played")
   // follow the board's own filters; Both to score and Edge only have none (the archive keeps no flag).
-  const fbPlayOk = (s, it) => s === "football" && !btts0 && state.show !== "edge" && state.show !== "lopsided"
+  const fbPlayPre = (s, it) => s === "football" && !btts0 && state.show !== "edge" && state.show !== "lopsided"
     && (state.leagues.size === 0 || state.leagues.has(it.league))
     && (state.show !== "read" || (it.tier && it.tier !== "No read"))
-    && (state.show === "read" || (showTest[state.show] || showTest.all)(it)) && inBand("fixtures", it.confidence);
+    && (state.show === "read" || (showTest[state.show] || showTest.all)(it));
+  const fbPlayOk = (s, it) => fbPlayPre(s, it) && inBand("fixtures", it.confidence);
   const dayN = d => { const day = upcoming.find(x => x.date === d); return day ? preBand(day).filter(g => inBand("fixtures", fbConf(g))).length : 0; };
   const R3 = boardDays("fixtures", upcoming.map(d => d.date), dayN, s => s === "football", fbPlayOk);
   $("#fbDays").innerHTML = R3.html;
@@ -5364,7 +5426,9 @@ function render(){
     : {shown: dayN(R3.sel) + (R3.sel === R3.today ? R3.pt.length : 0),
        total: (selDay ? selDay.games.length : 0) + (R3.sel === R3.today ? R3.ptAll.length : 0)};
   $("#fbBar").innerHTML = upcoming.length || R3.sel !== "week" ? filterBar("fixtures", {
-    confs: pre.map(fbConf),
+    // 24 Dec 2026: counted on the day in view, started games included, as the tennis and sport tabs' are
+    confs: (R3.past ? [] : R3.sel === "week" ? pre : selDay ? preBand(selDay) : []).map(fbConf)
+      .concat((R3.past ? R3.pdAll : R3.show(R3.today) ? R3.ptAll : []).filter(it => fbPlayPre("football", it)).map(it => it.confidence)),
     show: [{k: "all", label: "Every fixture"}, {k: "read", n: showN("read"), title: "Firm, Strong and Lean reads only: the No read rows hidden"},
            {k: "list", n: showN("list")}, {k: "reserve", n: showN("reserve")},
            {k: "edge", n: showN("edge"), title: "Only fixtures with the green Edge flag: the favourite at 1.15 to 1.90, the other side priced 4/1 (5.0) or more"},
@@ -5379,6 +5443,11 @@ function render(){
     <div>#</div><div>UK time</div><div>Home</div><div class="r-bar"><span>Home win</span><span>Draw</span><span>Away win</span></div>
     <div style="text-align:center">Result</div><div style="text-align:right">Away</div><div style="text-align:right">Conf.</div></div>`;
   if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "fixture")); return; }
+  host.insertAdjacentHTML("beforeend", tabGlance("fixtures", R3, upcoming.map(d => d.date), d => { const day = upcoming.find(x => x.date === d);
+    return day ? preBand(day).filter(g => inBand("fixtures", fbConf(g))).map(g => ({kind: "football", g, day, btts: btts0})) : []; },
+    {noun: "fixtures", one: "fixture", lo: 30, other: state.leagues.size > 0,
+     open: d => { state.expanded.add(d); PLAYED_ALL.add("fixtures|" + d); render(); }}));
+  glanceSync(true);
   if(R3.past) shown += playedDaySec(host, "fixtures", R3.sel, R3.pd, D.topPerDay || 50, render, FB_RULER);
   if(R3.show(R3.today) && R3.pt.length && !upcoming.some(d => d.date === R3.today))
     shown += playedDaySec(host, "fixtures", R3.today, R3.pt, PLAYED_CAP, render, FB_RULER);
@@ -6252,7 +6321,7 @@ function livePaint(el, g){
   el.innerHTML = `<span class="pin-st live-sc ${r.lead}${r.final ? " fin" : ""}${g.sport === "tennis" ? " sets" : ""}" aria-label="${r.final ? "Final" : "Live"} ${r.score}, pick ${word.toLowerCase()}" title="Live score from ESPN, read ${LIVE.at ? new Date(LIVE.at).toLocaleTimeString("en-GB", {hour:"2-digit", minute:"2-digit"}) : ""}. Unofficial: the record grades it at the next build.">${r.score}</span><small><span class="lw">${word} · </span>${r.final ? "Final, unofficial" : r.detail}</small>`;
 }
 function liveTally(){
-  glanceRefresh();
+  glanceQueue();
   document.querySelectorAll("[data-livetally]").forEach(t => {
     const n = {ahead:0, behind:0, level:0, wonF:0, lostF:0};
     LIVE.watch.forEach(({g, date}) => {
@@ -6572,6 +6641,9 @@ function renderSport(key){
   const order = fOrder("sport") === "time";
   let drawn = 0;
   if(R3.wait){ host.insertAdjacentHTML("beforeend", dayWait(R3, "game")); return; }
+  host.insertAdjacentHTML("beforeend", tabGlance("sport", R3, Object.keys(byDay).sort(), d => (byDay[d] || []).map(g => ({kind: "sport", g})),
+    {noun: "games", open: d => { PLAYED_ALL.add("games|" + d); redraw(); }}));
+  glanceSync(true);
   if(R3.past) drawn += playedDaySec(host, "games", R3.sel, R3.pd, 50, redraw, sportRuler());
   [...new Set([...Object.keys(byDay), ...(R3.pt.length ? [R3.today] : [])])].sort().filter(R3.show).forEach(d => {
     const games = (byDay[d] || []).slice().sort(order ? (a,b) => String(a.when).localeCompare(String(b.when)) || b.confidence - a.confidence
@@ -6932,7 +7004,7 @@ function daysGlance(days, sel){
   // 27 Nov 2026 (Douglas: "amend the days at a glance ... to match this new format"): each day's list and
   // reserve picks in the Daily List's band (default 70%+), as the Daily List and its own glance show them
   const done = x => ["won", "lost", "void"].includes(x.status);
-  const ds = days.map(d => { const its = d.items.concat((d.reserve || []).filter(x => inBand("list", x.conf)));
+  const ds = days.map(d => { const its = d.items.concat(d.reserve || []).filter(x => inBand("list", x.conf));
     const won = its.filter(x => x.status === "won").length, lost = its.filter(x => x.status === "lost").length;
     return {...d, items: its, won, lost, open: its.filter(x => !done(x)).length}; }).filter(d => d.items.length);
   if(!ds.length) return "";
@@ -6982,7 +7054,7 @@ function daysGlance(days, sel){
   };
   const all = ds.reduce((a, d) => [a[0] + d.won, a[1] + d.won + d.lost], [0, 0]);
   return `<section class="glance dglance" aria-label="Days at a glance">
-    <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick at ${BANDS.find(b => b.k === bandOf("list")).label} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
+    <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick${bandOf("list") === "all" ? "" : ` at ${BANDS.find(b => b.k === bandOf("list")).label}`} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
     <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map(line).join("")}</div>
     <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span>${GL_TIER_KEY}<span>Times are your local time</span></div>
   </section>`;
@@ -9324,7 +9396,7 @@ function navParse(h){
 // The address's filters for view v become the shared choice, as a tap would make them.
 function navFilters(v, q){
   const k = navFKey(v), V = FVIEWS[k];
-  if(BANDS.some(b => b.k === q.band)) FILT.band = q.band;
+  if(bandKey(q.band)) FILT.band = bandKey(q.band);
   if(own(SHOW_LABEL, q.show)) FILT.show = q.show;
   if(own(ORDER_LABEL, q.order)) FILT.order = q.order;
   fSave();
