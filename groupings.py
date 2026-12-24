@@ -2889,6 +2889,13 @@ def first_kick(g):
     return min(ts) if ts else None
 CARD_STAKE = {"Card 2x": 2, "Card 3x": 1}
 CARD_DRIFT = 0.10   # a published group holds while its combined price stays within 10% of its band (30 Oct 2026)
+# 24 Dec 2026 (Douglas, asked "stop the Card, which is down 53%, take it out of
+# your email and retire the Slip?": "yes"): the build makes no new Card group. A
+# group already published stays as shown until it starts and is graded
+# (card_held), and the record stays. build_card and every replay are untouched,
+# so CARD_ON = True brings it back. claude/card-stopped-2026-12-24.md
+CARD_ON = False
+CARD_STOPPED = "2026-12-24"
 CARD_RULE = 14    # 2: sport rule; 3: one window, bookOdds, bench; 4: core leagues only (29 Oct 2026); 5: gap capped at 10 under (31 Oct 2026); 6: opposition priced 9+ (6 Nov 2026); 7: the model's own picks (11 Nov 2026); 8: Card 2x only (11 Nov 2026); 9: the context check vetoes (11 Nov 2026); 10: tennis at 85%+ (11 Nov 2026); 11: wider leagues on (11 Nov 2026); 12: football opposition priced 5.0+ (16 Nov 2026); 13: no bookmaker condition, the model alone (17 Nov 2026); 14: rule 8's constants (the model at or above the bookmakers, core leagues, tennis 75%+, 2x alone, no two-day groups), the best rule on the whole archive (19 Nov 2026)
 # 11 Nov 2026, Douglas: "I want the model to pick higher than the bookmakers
 # also - I need wins", and on the choice put to him (make the Model card the
@@ -3855,6 +3862,26 @@ def build_card(L, date, now, prev=None, log=None, archived=None, taken=None):
     order = {w: i for i, (w, _, _) in enumerate(CARD_WINDOWS)}
     for g in groups: g["stake"] = CARD_STAKE.get(g["name"], 1)
     return sorted(groups, key=lambda g: (order.get(g.get("window"), 9), int(g.get("seq") or 1), g["name"]))
+
+def card_held(date, now, prev=None, archived=None):
+    """The Card once it is stopped (CARD_ON False): the groups already in the
+    day's archive or published by the last build, exactly as they were shown.
+    None is re-checked, repriced, withdrawn or added; each locks at its first
+    kick-off, so it is archived and graded like any other."""
+    if archived is None: archived = archived_card(date)
+    out, filled = [], set()
+    for g in list(archived) + list(prev or []):
+        if not is_card(g.get("name")) or card_slot(g) in filled: continue
+        lock = first_kick(g) or lock_time(date, g["window"])
+        if g.get("locked") or now >= lock:
+            g = dict(g, locked=True, lockAt=g.get("lockAt") or iso(lock))
+            g["status"] = "underway" if underway(g, now) else ("late" if g.get("late") else "locked")
+        else:
+            g = dict(g, status="holding")
+        g["stake"] = CARD_STAKE.get(g["name"], 1)
+        out.append(g); filled.add(card_slot(g))
+    return sorted(out, key=lambda g: (int(g.get("seq") or 1), g["name"]))
+
 
 def build_model_card(L, date, now, prev=None, archived=None):
     """The Model card for one UK date (31 Oct 2026): one Model 2x and one
@@ -5317,7 +5344,7 @@ def main():
         for l in L + XL:
             s_ = uk_slot(l)
             if not s_ or s_[0] not in cdates: continue
-            card = not l.get("cxOnly") and card_fault(l) is None
+            card = CARD_ON and not l.get("cxOnly") and card_fault(l) is None
             # 12 Nov 2026 (Douglas): Daily List picks at 75%+ are read too,
             # within the daily cap, after the Card's (context_review.priority)
             # 6 Dec 2026: and every list or reserve pick a bookmaker prices (cx_wanted)
@@ -5343,12 +5370,14 @@ def main():
         # 25 Oct 2026: the Card replaces the older kinds as what is put forward.
         # Legs are placed by UK kick-off, so a day takes legs from every board date.
         span_taken_in = set(span_taken)
-        groups = build_card(L, d, now, prev=pd.get("groups"), log=log, taken=span_taken)
+        groups = (build_card(L, d, now, prev=pd.get("groups"), log=log, taken=span_taken) if CARD_ON
+                  else card_held(d, now, prev=pd.get("groups")))
         # 12 Nov 2026 (CARD_SPAN): the next day's picks a two-day group holds
         span_taken = {l["event"] for g in groups if g.get("span") for l in g["legs"]}
         # 25 Nov 2026: what the page saw of this Card day at this build (log_short)
-        short = None if any(is_card(g.get("name")) for g in groups) else card_short(L, d, now, used=span_taken_in)
-        try: short_log[d] = short_entry(L, d, now, groups, used=span_taken_in, short=short)
+        short = None if not CARD_ON or any(is_card(g.get("name")) for g in groups) else card_short(L, d, now, used=span_taken_in)
+        try:
+            if CARD_ON: short_log[d] = short_entry(L, d, now, groups, used=span_taken_in, short=short)
         except Exception as e: report.setdefault("errors", []).append(f"card-short: {type(e).__name__}: {str(e)[:120]}")
         # 11 Nov 2026: under CARD_RULE 7 the Card is the model's own picks, so the paper Model card stops
         if not CARD_MODEL_RULE: groups += build_model_card(L, d, now, prev=pd.get("groups"))
@@ -5365,7 +5394,7 @@ def main():
                      # 11 Nov 2026 (Douglas, on the context verdicts: "I can't see those"):
                      # every pick the Card's rule admits this day, with its context
                      # verdict, shown when they make no group (or more than the groups use)
-                     "cardPicks": card_picks(L, d, now),
+                     "cardPicks": card_picks(L, d, now) if CARD_ON else [],
                      # 13 Nov 2026: why a day has no group, said plainly on the page
                      "cardShort": short,
                      "review": {s: sum(1 for g in groups if g.get("status") == s)
@@ -5386,7 +5415,7 @@ def main():
                      "wideEstMin": WIDE_EST_MIN,
                      "mult": {"odds": list(MULT_ODDS), "fairMin": MULT_FAIR_MIN, "modelMin": MULT_MODEL_MIN,
                               "aboveBook": MULT_ABOVE_BOOK, "legs": list(MULT_LEGS), "perDay": MULT_PER_DAY},
-                     "card": {"odds": list(CARD_ODDS), "fairMin": CARD_FAIR_MIN, "modelMin": MULT_MODEL_MIN, "book": CARD_BOOK, "bench": CARD_BENCH,
+                     "card": {"on": CARD_ON, "stopped": None if CARD_ON else CARD_STOPPED, "odds": list(CARD_ODDS), "fairMin": CARD_FAIR_MIN, "modelMin": MULT_MODEL_MIN, "book": CARD_BOOK, "bench": CARD_BENCH,
                               "coreOnly": CARD_CORE_ONLY, "coreNudge": CARD_CORE_NUDGE, "underMarket": CARD_UNDER_MARKET, "underMax": CARD_UNDER_MAX, "oppMin": CARD_OPP_MIN, "legs": list(CARD_LEGS), "floorZ": CARD_FLOOR_Z, "floorN": CARD_FLOOR_N,
                               "maxGroups": CARD_MAX_GROUPS, "stake": CARD_STAKE, "rule": CARD_RULE, "modelRule": CARD_MODEL_RULE, "build": list(CARD_BUILD),
                               "modelEdge": CARD_MODEL_EDGE, "modelOppMin": CARD_MODEL_OPP_MIN,

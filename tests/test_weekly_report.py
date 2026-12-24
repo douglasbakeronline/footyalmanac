@@ -67,15 +67,17 @@ class WeeklyReport(unittest.TestCase):
         self.assertEqual(r["shipped"][1]["what"], "two more.")
         self.assertEqual(r["decisions"], ["Keep the 3x?"])
         md = WR.markdown(r)
-        self.assertIn("2 groups settled, 1 won against 0.69 expected", md)
-        self.assertIn("| tennis | 2 | 1 (50%) | 70% |", md)
-        self.assertIn("(+10%; at best prices +12%)", md)
+        # 24 Dec 2026: the Daily List leads; the stopped Card is one line
+        self.assertIn("3 of 5 landed (60%) against 81% quoted.", md)
+        self.assertLess(md.index("## The Daily List"), md.index("## Cards in play")); self.assertLess(md.index("## Cards in play"), md.index("## Stopped"))
+        self.assertIn("3 groups, 2 won against 1.09 expected", md); self.assertIn("2 of them settled this week, 1 won.", md)
         self.assertIn("## Decisions waiting on Douglas", md)
 
     def test_empty_week(self):
         r = WR.build("2026-09-20")
         self.assertEqual(r["card"]["week"]["groups"], 0); self.assertIsNone(r["card"]["week"]["return"])
-        self.assertIn("No Card group settled this week.", WR.markdown(r))
+        md = WR.markdown(r)
+        self.assertIn("No list pick settled this week.", md); self.assertNotIn("settled this week, ", md)
 
 
 if __name__ == "__main__":

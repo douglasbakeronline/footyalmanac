@@ -102,7 +102,7 @@ class SlipFlags(unittest.TestCase):
         out = self.flags(legs)
         self.assertEqual(len(out), 4)
         self.assertIn("8 legs.", out[0])
-        self.assertIn("stop at 5", out[0])
+        self.assertIn("stopped at 5", out[0])
         self.assertIn("Johor Darul Takzim (1.04), Virtus (1.07), Bursaspor (1.07)", out[1])
         self.assertIn("multiply the payout by 1.19", out[1])
         self.assertIn("3 more ways", out[1])

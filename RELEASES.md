@@ -3,6 +3,20 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-24-card-stopped: the Card is stopped and the slip retired (tag pending)
+
+**What changed:** the Bets tab no longer offers the Card or the slip, and neither is in the emails. Both records stay, in a Stopped section at the foot of Bets and on the Cards board. The one Card group already published, for 26 December, is kept as shown and will be graded.
+
+**Why:** Douglas's decision. Under its last rule the Card won 5 of 27 groups against 11.3 expected (-53%); the slip won 7 of 27 against 9.6 (-10%).
+
+**Also:** the weekly email says both were stopped, the phone briefings stop naming the Card, Analysis shows the Daily 2x where the Card stood, and the weekly report leads with the Daily List. No paid context check is spent on Card picks.
+
+**Not changed:** any prediction, the Daily List, the Daily 2x, the List card, Edge picks, Scale, the past records and the replays.
+
+**Files:** `groupings.py`, `slip.py`, `mailer.py`, `notify.py`, `index.html`, `analysis.html`, `tools/weekly_report.py`, `tools/weekly_report_pdf.mjs`, `tools/card_review_post.py`, tests, `claude/card-stopped-2026-12-24.md`.
+
+**Roll back:** `git revert` the merge, or `groupings.CARD_ON = True` and `slip.RETIRED = None`.
+
 ## 2026-12-24-nba-blend: NBA ratings take the bookies' line into account (tag pending)
 
 **What changed for a reader:** an NBA game with a money line is rated at a blend of the model and the bookmakers' fair chance (60% the line today), from the second build after the merge. The row shows "Model NN" when the two are 5+ points apart, and the open row says where the rating came from.
