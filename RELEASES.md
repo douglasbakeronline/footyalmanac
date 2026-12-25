@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-25-card-tennis-legs: Card tennis legs read, no change (tag pending)
+
+**What changed:** nothing a reader sees. A note records the read of the planner's "tennis 9 of 18 v 14 expected".
+
+**Evidence:** `cardLegsBySport.tennis`: 44 legs 24 landed v 31.56 (z -2.57); at the 75% floor 18 legs, 12 v 14.35 (z -1.38), tripwire not fired (50 legs). The Card is stopped (24 Dec, Douglas), so no Card constant, including `CARD_SPORTS_OFF`, is changed without asking him; 18 legs is too few to cut by competition or price.
+
+**Files:** `claude/card-tennis-legs-stopped-2026-12-25.md`, `RELEASES.md`.
+
+**Not changed:** every Card constant, the Daily List's tennis.
+
+**Roll back:** revert the commit.
+
 ## 2026-12-24-leg-property-ninth: leg properties, ninth look, no rule (tag pending)
 
 **What changed:** a dated note only.
