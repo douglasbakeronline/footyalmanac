@@ -1,0 +1,95 @@
+{
+ "football|al-jazira|al-dhafra": {
+  "at": "2026-12-25T06:43:35Z",
+  "away": "Al-Dhafra",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Al-Jazira",
+  "news": "Nothing significant: no current injuries or suspensions reported for Al Jazira.",
+  "numbers": "Al Jazira 1st, 24 points from 10, 7W 3D 0L, goals 19-7, last six five wins and a draw in all competitions. Al Dhafra 11th of 14, 9 points from 11, goals 13-20, last six two wins and four defeats.",
+  "pick": "Al-Jazira",
+  "reads": 1,
+  "reason": "Al Jazira top the table unbeaten under Cosmin Olaroiu and host eleventh-placed Al Dhafra, with no cup game within four days.",
+  "sources": [
+   {
+    "title": "Al Jazira vs Al Dhafra prediction, 25 Dec 2026",
+    "url": "https://www.soccervital.com/al-jazira-vs-al-dhafra-soccer-prediction-jggaaaj52.html"
+   },
+   {
+    "title": "Al Jazira team overview",
+    "url": "https://www.fotmob.com/teams/102101/overview/al-jazira"
+   },
+   {
+    "title": "Al Jazira injuries",
+    "url": "https://www.sportsdunia.com/football-teams/al-jazira-injuries"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-25T12:50:00Z"
+ },
+ "football|persepolis|chadormalu": {
+  "at": "2026-12-25T06:43:35Z",
+  "away": "Chadormalu",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Persepolis",
+  "news": "Nothing significant: no injuries or suspensions reported for either side.",
+  "numbers": "Persepolis 2nd, 33 points from 16, goals 28-9, last six W W D W L W. Chadormalu 10th, 20 points from 16, goals 17-24, last six D L D D D W.",
+  "pick": "Persepolis",
+  "reads": 1,
+  "reason": "Second-placed Persepolis, a point off Esteghlal, host tenth-placed Chadormalu, who have won once in six, with no midweek tie either side.",
+  "sources": [
+   {
+    "title": "Persepolis vs Chadormalu prediction",
+    "url": "https://www.soccervital.com/persepolis-fc-vs-chadormalu-sc-soccer-prediction-jggaaaaj7.html"
+   },
+   {
+    "title": "Persepolis vs Chadormalu SC, 25 Dec 2026",
+    "url": "https://www.apwin.com/streams/persepolis-vs-chadormalu-sc-25-12-2026/"
+   },
+   {
+    "title": "Persepolis team overview",
+    "url": "https://www.fotmob.com/teams/101610/overview/persepolis-fc"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-25T12:45:00Z"
+ },
+ "nfl|chicago bears|green bay packers": {
+  "at": "2026-12-25T06:43:35Z",
+  "away": "Green Bay Packers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Chicago Bears",
+  "news": "Bears without Gordon and Hicks and likely Thieneman in the secondary; Packers expect Micah Parsons back with Christian Watson and Josh Jacobs probable.",
+  "numbers": "Bears 11-3, tied for first in the NFC North, beaten 34-28 at Buffalo after eight straight wins. Packers 8-6, needing a win to stay in the playoff race, won 31-7 when the sides met in October.",
+  "pick": "Chicago Bears",
+  "reads": 1,
+  "reason": "Bears secondary is depleted, with Kyler Gordon and Elijah Hicks not expected to play and rookie safety Dillon Thieneman yet to clear concussion protocol.",
+  "sources": [
+   {
+    "title": "Bears getting healthier ahead of showdown with Packers",
+    "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
+   },
+   {
+    "title": "Packers-Bears injury report, Dec 22 2026",
+    "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+   },
+   {
+    "title": "Packers-Bears preview, Christmas Day",
+    "url": "https://spectrumlocalnews.com/milwaukee/news/2026/12/21/packers-bears-preview--christmas-day--caleb-williams"
+   },
+   {
+    "title": "NFL Christmas games injury report",
+    "url": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-25T18:00:00Z"
+ }
+}
