@@ -1,92 +1,87 @@
 {
  "Al-Jazira v Al-Dhafra|Al-Jazira": {
-  "at": "2026-12-25T05:51:14Z",
+  "at": "2026-12-25T06:43:35Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "nothing significant",
-  "numbers": "Al-Jazira are 1st with 24 points from 10 games (7 wins, 3 draws, 0 losses, goal difference +12) and have conceded 7 all season. Al-Dhafra are 10th with 9 points from 11 games (3 wins, 0 draws, 8 losses, goal difference -7); their last six read W L L L W L.",
-  "reads": 2,
-  "reason": "No flags found: Al-Jazira sit top on 24 points with a strong recent run, Al-Dhafra are 10th, and no injuries were reported.",
+  "model": "desk",
+  "news": "Nothing significant: no current injuries or suspensions reported for Al Jazira.",
+  "numbers": "Al Jazira 1st, 24 points from 10, 7W 3D 0L, goals 19-7, last six five wins and a draw in all competitions. Al Dhafra 11th of 14, 9 points from 11, goals 13-20, last six two wins and four defeats.",
+  "reads": 1,
+  "reason": "Al Jazira top the table unbeaten under Cosmin Olaroiu and host eleventh-placed Al Dhafra, with no cup game within four days.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al-Jazira fixtures, team info and top players",
+    "title": "Al Jazira vs Al Dhafra prediction, 25 Dec 2026",
+    "url": "https://www.soccervital.com/al-jazira-vs-al-dhafra-soccer-prediction-jggaaaj52.html"
+   },
+   {
+    "title": "Al Jazira team overview",
     "url": "https://www.fotmob.com/teams/102101/overview/al-jazira"
    },
    {
-    "title": "Friday's football tips: Al Jazira vs Al Dhafra",
-    "url": "https://footballgroundguide.com/mrfixitstips/fridays-football-tips-half-time-draw-looks-good-at-evens-in-algiers-derby-between-usm-and-mc.html"
-   },
-   {
-    "title": "Al Jazira vs AL Dhafra Prediction 25/12/2026",
-    "url": "https://scores24.live/en/soccer/m-25-12-2026-al-jazira-dhafra-prediction"
-   },
-   {
-    "title": "Al Jazira vs Al Dhafra Odds & Prediction, Dec 25",
-    "url": "https://kalshi.com/markets/kxuaeplgame/al-jazira-vs-al-dhafra/kxuaeplgame-26dec25jazald"
+    "title": "Al Jazira injuries",
+    "url": "https://www.sportsdunia.com/football-teams/al-jazira-injuries"
    }
   ],
   "verdict": "clear"
  },
  "Chicago Bears v Green Bay Packers|Chicago Bears": {
-  "at": "2026-12-25T05:51:14Z",
+  "at": "2026-12-25T06:43:35Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "absence"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Colston Loveland and Austin Booker were cleared to play, but Kyler Gordon, Elijah Hicks, Buddy Johnson and Clark Phillips III are ruled out, leaving the Bears' secondary badly depleted.",
-  "numbers": "Bears are 11-3, first in the NFC North, with 385 points scored and 298 conceded, and are 4-1 over their last five (last three: L, W, W). Packers are 8-6, fourth in the NFC North, with 337 scored and 314 conceded, and are 2-3 over their last five.",
+  "model": "desk",
+  "news": "Bears without Gordon and Hicks and likely Thieneman in the secondary; Packers expect Micah Parsons back with Christian Watson and Josh Jacobs probable.",
+  "numbers": "Bears 11-3, tied for first in the NFC North, beaten 34-28 at Buffalo after eight straight wins. Packers 8-6, needing a win to stay in the playoff race, won 31-7 when the sides met in October.",
   "reads": 1,
-  "reason": "Bears are missing three defensive backs, including Kyler Gordon, Elijah Hicks and Clark Phillips III, and Coby Bryant is only questionable, against a Packers side with a pass-heavy offense.",
+  "reason": "Bears secondary is depleted, with Kyler Gordon and Elijah Hicks not expected to play and rookie safety Dillon Thieneman yet to clear concussion protocol.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bears injury report: Loveland, Booker cleared to play in Christmas game vs. Packers",
-    "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/chicago-bears-injury-report-loveland-booker-cleared-to-play-in-christmas-game-vs-packers/4032779/"
+    "title": "Bears getting healthier ahead of showdown with Packers",
+    "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
    },
    {
-    "title": "Bears Week 16 Final Injury Report: Who's In, Who's Out on Christmas Day vs. Packers?",
-    "url": "https://athlonsports.com/nfl/bears-week-16-final-injury-report-whos-in-whos-out-on-christmas-day-vs-packers"
+    "title": "Packers-Bears injury report, Dec 22 2026",
+    "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
    },
    {
-    "title": "Bears Standings 2026: Chicago Bears Record & NFC North",
-    "url": "https://standingstoday.com/nfl/teams/chicago-bears/"
+    "title": "Packers-Bears preview, Christmas Day",
+    "url": "https://spectrumlocalnews.com/milwaukee/news/2026/12/21/packers-bears-preview--christmas-day--caleb-williams"
    },
    {
-    "title": "Chicago Bears Division Standings - NFL",
-    "url": "https://www.foxsports.com/nfl/chicago-bears-team-standings"
+    "title": "NFL Christmas games injury report",
+    "url": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
    }
   ],
   "verdict": "caution"
  },
  "Persepolis v Chadormalu|Persepolis": {
-  "at": "2026-12-25T05:51:14Z",
+  "at": "2026-12-25T06:43:35Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Hossein Kanani (meniscus tear) and Ali Alipour (meniscus injury, sidelined since September) are reported out, but Persepolis have won most of their recent games without them.",
-  "numbers": "Persepolis sit 2nd with 23 points from 12 games, 20 scored and 13 conceded, record 7W 2D 3L; latest table shows 33 points from 16 games with 28 scored and 9 conceded. Chadormalu are 7th on 17 points from 12 games (12 scored, 12 conceded), or 10th on 20 points from 16 games (17 scored, 24 conceded) in a later table. Reliable last-six results for both sides were not found.",
-  "reads": 2,
-  "reason": "Persepolis is the table leader's close rival with a 10-win record and no reported suspensions or rotation risk, against a mid-table Chadormalu side.",
+  "model": "desk",
+  "news": "Nothing significant: no injuries or suspensions reported for either side.",
+  "numbers": "Persepolis 2nd, 33 points from 16, goals 28-9, last six W W D W L W. Chadormalu 10th, 20 points from 16, goals 17-24, last six D L D D D W.",
+  "reads": 1,
+  "reason": "Second-placed Persepolis, a point off Esteghlal, host tenth-placed Chadormalu, who have won once in six, with no midweek tie either side.",
   "rule": 2,
   "sources": [
    {
-    "title": "Persepolis Live Score, 26-27 Fixtures, Results - AiScore",
-    "url": "https://www.aiscore.com/team-fc-persepolis/9gklzi06mxi17xd"
+    "title": "Persepolis vs Chadormalu prediction",
+    "url": "https://www.soccervital.com/persepolis-fc-vs-chadormalu-sc-soccer-prediction-jggaaaaj7.html"
    },
    {
-    "title": "Iranian Gulf Pro League standings - Betting-insider",
-    "url": "https://betting-insider.com/en/football/iran/iran-pro-league/standings/"
+    "title": "Persepolis vs Chadormalu SC, 25 Dec 2026",
+    "url": "https://www.apwin.com/streams/persepolis-vs-chadormalu-sc-25-12-2026/"
    },
    {
-    "title": "Persepolis vs Chadormalu: Kick-off Time and TV Channels - YSScores",
-    "url": "https://www.ysscores.com/en/match/47595115/Persepolis-FC-vs-Chadormalu-SC"
-   },
-   {
-    "title": "Iran Pro League Standings, 26/27 Tables - AiScore",
-    "url": "https://m.aiscore.com/tournament-iran-pro-league/0m2q15i2e0up76x/standings"
+    "title": "Persepolis team overview",
+    "url": "https://www.fotmob.com/teams/101610/overview/persepolis-fc"
    }
   ],
   "verdict": "clear"
