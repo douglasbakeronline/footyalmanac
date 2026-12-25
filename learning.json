@@ -240,9 +240,9 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0145,
-     "n": 147,
-     "pWorse": 0.028,
+     "gain": 0.0141,
+     "n": 148,
+     "pWorse": 0.032,
      "pass": false
     },
     "applied": true,
@@ -251,20 +251,20 @@
     "on": true,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 247,
+    "priced": 248,
     "top": {
-     "gain": 0.0088,
-     "n": 102,
-     "pWorse": 0.188,
+     "gain": 0.0083,
+     "n": 103,
+     "pWorse": 0.197,
      "pass": false
     },
     "w": 0.65
    },
    "offset": {
     "all": {
-     "gain": 0.0002,
-     "n": 347,
-     "pWorse": 0.397,
+     "gain": 0.0001,
+     "n": 348,
+     "pWorse": 0.42,
      "pass": false
     },
     "applied": false,
@@ -273,11 +273,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 454,
+    "picks": 455,
     "top": {
-     "gain": 0.0005,
-     "n": 245,
-     "pWorse": 0.323,
+     "gain": 0.0004,
+     "n": 246,
+     "pWorse": 0.346,
      "pass": false
     },
     "value": -0.0712
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-25T21:53:40Z",
+ "generated": "2026-12-25T23:29:58Z",
  "rule": 1,
  "tags": [
   {
@@ -596,18 +596,18 @@
    "z": 1.04
   },
   {
-   "landed": 0.6909,
-   "n": 3180,
+   "landed": 0.691,
+   "n": 3181,
    "quoted": 0.7113,
    "recent": {
-    "landed": 0.6801,
-    "n": 1019,
-    "quoted": 0.7127,
-    "z": -2.32
+    "landed": 0.6804,
+    "n": 1020,
+    "quoted": 0.7126,
+    "z": -2.3
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.57
+   "z": -2.56
   },
   {
    "landed": 0.7083,
@@ -1138,18 +1138,18 @@
    "z": 1.69
   },
   {
-   "landed": 0.6615,
-   "n": 384,
+   "landed": 0.6623,
+   "n": 385,
    "quoted": 0.687,
    "recent": {
-    "landed": 0.6104,
-    "n": 154,
+    "landed": 0.6129,
+    "n": 155,
     "quoted": 0.6925,
-    "z": -2.25
+    "z": -2.19
    },
    "state": "on quote",
    "tag": "nba: every pick at 55%+",
-   "z": -1.1
+   "z": -1.06
   },
   {
    "landed": 0.6,
@@ -1166,18 +1166,18 @@
    "z": -0.01
   },
   {
-   "landed": 0.622,
-   "n": 127,
-   "quoted": 0.696,
+   "landed": 0.625,
+   "n": 128,
+   "quoted": 0.6959,
    "recent": {
-    "landed": 0.4681,
-    "n": 47,
-    "quoted": 0.696,
-    "z": -3.4
+    "landed": 0.4792,
+    "n": 48,
+    "quoted": 0.6957,
+    "z": -3.27
    },
    "state": "on quote",
    "tag": "nba: 65-75%",
-   "z": -1.82
+   "z": -1.75
   },
   {
    "landed": 0.7901,
@@ -1222,18 +1222,18 @@
    "z": -0.12
   },
   {
-   "landed": 0.6726,
-   "n": 226,
-   "quoted": 0.7018,
+   "landed": 0.674,
+   "n": 227,
+   "quoted": 0.7017,
    "recent": {
-    "landed": 0.5955,
-    "n": 89,
-    "quoted": 0.703,
-    "z": -2.23
+    "landed": 0.6,
+    "n": 90,
+    "quoted": 0.7028,
+    "z": -2.15
    },
    "state": "on quote",
    "tag": "nba: in the reserve",
-   "z": -0.97
+   "z": -0.92
   },
   {
    "landed": 0.7807,
