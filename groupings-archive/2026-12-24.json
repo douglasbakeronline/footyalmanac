@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-24",
+ "published": "2026-12-25T01:19:10Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 1.34,
+   "p": 0.6269,
+   "pFair": 0.7155,
+   "implied": 0.7463,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "nfl",
+     "event": "Philadelphia Eagles v Houston Texans",
+     "home": "Philadelphia Eagles",
+     "away": "Houston Texans",
+     "pick": "Houston Texans",
+     "comp": "NFL",
+     "when": "2026-12-25T01:15Z",
+     "date": "2026-12-25",
+     "id": "401873140",
+     "pModel": 0.6269,
+     "p": 0.6269,
+     "hit": 0.695,
+     "n": 200,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401873140",
+      "sport": "nfl",
+      "label": "NFL",
+      "feed": "football/nfl",
+      "when": "2026-12-25T01:15Z",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "neutral": false,
+      "pHome": 0.3731,
+      "pick": "Houston Texans",
+      "confidence": 0.6269,
+      "tier": "Firm",
+      "eloH": 1362,
+      "eloA": 1502,
+      "gamesH": 71,
+      "gamesA": 71,
+      "hfa": 50,
+      "eloDiff": -90.1,
+      "line": {
+       "spread": 6.0,
+       "total": 35.5,
+       "mlH": 237.0,
+       "mlA": -291.0,
+       "by": "Draft Kings"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.6,
+       "to": 0.65,
+       "hit": 0.6537,
+       "n": 52,
+       "cumHit": 0.695,
+       "cumN": 200
+      },
+      "formH": [
+       {
+        "r": "L",
+        "score": "17-25",
+        "opp": "Seattle Seahawks",
+        "home": true,
+        "date": "2026-12-19"
+       },
+       {
+        "r": "L",
+        "score": "0-27",
+        "opp": "Indianapolis Colts",
+        "home": true,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "38-39",
+        "opp": "Arizona Cardinals",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "r": "W",
+        "score": "39-38",
+        "opp": "Dallas Cowboys",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "r": "W",
+        "score": "19-16",
+        "opp": "Pittsburgh Steelers",
+        "home": true,
+        "date": "2026-11-22"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "10-16",
+        "opp": "Jacksonville Jaguars",
+        "home": true,
+        "date": "2026-12-20"
+       },
+       {
+        "r": "L",
+        "score": "19-22",
+        "opp": "Washington Commanders",
+        "home": false,
+        "date": "2026-12-13"
+       },
+       {
+        "r": "L",
+        "score": "10-13",
+        "opp": "Pittsburgh Steelers",
+        "home": false,
+        "date": "2026-12-07"
+       },
+       {
+        "r": "W",
+        "score": "26-23",
+        "opp": "Baltimore Ravens",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "r": "W",
+        "score": "26-3",
+        "opp": "Indianapolis Colts",
+        "home": true,
+        "date": "2026-11-20"
+       }
+      ],
+      "recordH": {
+       "w": 4,
+       "l": 10,
+       "d": 0
+      },
+      "recordA": {
+       "w": 5,
+       "l": 9,
+       "d": 0
+      },
+      "h2h": [],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.34,
+     "margin": 1.043,
+     "opp": 3.37,
+     "src": "ESPN, Draft Kings moneyline",
+     "pricedAt": "2026-12-24T23:47:37Z",
+     "implied": 0.7463,
+     "pTested": 0.6269,
+     "fair": 0.7155,
+     "edge": -0.16,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.34
+    }
+   ],
+   "tested": 0.7027,
+   "short": true,
+   "tiers": [
+    "reserve"
+   ],
+   "bestOdds": 1.34,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-24T23:47:34Z",
+   "checked": "2026-12-24T23:47:34Z",
+   "lockAt": "2026-12-25T01:15:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": null,
+   "archivedAt": "2026-12-25T01:19:10Z"
+  }
+ ]
+}
