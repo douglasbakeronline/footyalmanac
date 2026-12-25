@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-25-grading-audit: Grading audit, 25 Dec (tag pending)
+
+**What changed:** a dated audit note in `claude/results-review-board.md`. No code, model or record change.
+
+**Evidence:** football 53 of 53 matched rows agree with ESPN on the full-time score; US and college 48 of 49 agree (the one is a neutral-site side swap, winner and margin agree); tennis 93 graded matches since 1 Dec all consistent, 2 retirements graded, 0 void; football `result` matches `actual` on all 20,800 rows.
+
+**Files:** `claude/results-review-board.md`, `RELEASES.md`.
+
+**Not changed:** graders, models, record files.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-25-weakest-sport: weakest other sport read, no change (tag pending)
 
 **What changed:** nothing for a reader. A dated note on which non-football sport sits furthest under its quote.
