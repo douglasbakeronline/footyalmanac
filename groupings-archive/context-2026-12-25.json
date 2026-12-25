@@ -1,12 +1,12 @@
 {
  "Al-Jazira v Al-Dhafra|Al-Jazira": {
-  "at": "2026-12-24T23:39:43Z",
+  "at": "2026-12-25T05:51:14Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "nothing significant",
-  "numbers": "Al-Jazira are 1st with 24 points from 10 league games (7W 3D 0L, GD +12); Al-Dhafra are 10th with 9 points from 11 (3W 8L, GD -7). Al-Jazira's last five is 4 wins per FotMob but 3W 2D per YSScores, while Al-Dhafra's last five is 1W 4L; goals for and against were not confirmed.",
-  "reads": 1,
+  "numbers": "Al-Jazira are 1st with 24 points from 10 games (7 wins, 3 draws, 0 losses, goal difference +12) and have conceded 7 all season. Al-Dhafra are 10th with 9 points from 11 games (3 wins, 0 draws, 8 losses, goal difference -7); their last six read W L L L W L.",
+  "reads": 2,
   "reason": "No flags found: Al-Jazira sit top on 24 points with a strong recent run, Al-Dhafra are 10th, and no injuries were reported.",
   "rule": 2,
   "sources": [
@@ -19,24 +19,56 @@
     "url": "https://footballgroundguide.com/mrfixitstips/fridays-football-tips-half-time-draw-looks-good-at-evens-in-algiers-derby-between-usm-and-mc.html"
    },
    {
-    "title": "Al-Jazira vs Al-Dhafra: Kick-off Time and TV Channels",
-    "url": "https://www.ysscores.com/en/match/6366078/Al-Jazira-Club-vs-Al-Dhafra-FC"
+    "title": "Al Jazira vs AL Dhafra Prediction 25/12/2026",
+    "url": "https://scores24.live/en/soccer/m-25-12-2026-al-jazira-dhafra-prediction"
    },
    {
-    "title": "Al-Jazira vs Al-Dhafra live score, H2H and lineups",
-    "url": "https://www.sofascore.com/football/match/al-dhafra-al-jazira/PldsfBH"
+    "title": "Al Jazira vs Al Dhafra Odds & Prediction, Dec 25",
+    "url": "https://kalshi.com/markets/kxuaeplgame/al-jazira-vs-al-dhafra/kxuaeplgame-26dec25jazald"
    }
   ],
   "verdict": "clear"
  },
+ "Chicago Bears v Green Bay Packers|Chicago Bears": {
+  "at": "2026-12-25T05:51:14Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Colston Loveland and Austin Booker were cleared to play, but Kyler Gordon, Elijah Hicks, Buddy Johnson and Clark Phillips III are ruled out, leaving the Bears' secondary badly depleted.",
+  "numbers": "Bears are 11-3, first in the NFC North, with 385 points scored and 298 conceded, and are 4-1 over their last five (last three: L, W, W). Packers are 8-6, fourth in the NFC North, with 337 scored and 314 conceded, and are 2-3 over their last five.",
+  "reads": 1,
+  "reason": "Bears are missing three defensive backs, including Kyler Gordon, Elijah Hicks and Clark Phillips III, and Coby Bryant is only questionable, against a Packers side with a pass-heavy offense.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bears injury report: Loveland, Booker cleared to play in Christmas game vs. Packers",
+    "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/chicago-bears-injury-report-loveland-booker-cleared-to-play-in-christmas-game-vs-packers/4032779/"
+   },
+   {
+    "title": "Bears Week 16 Final Injury Report: Who's In, Who's Out on Christmas Day vs. Packers?",
+    "url": "https://athlonsports.com/nfl/bears-week-16-final-injury-report-whos-in-whos-out-on-christmas-day-vs-packers"
+   },
+   {
+    "title": "Bears Standings 2026: Chicago Bears Record & NFC North",
+    "url": "https://standingstoday.com/nfl/teams/chicago-bears/"
+   },
+   {
+    "title": "Chicago Bears Division Standings - NFL",
+    "url": "https://www.foxsports.com/nfl/chicago-bears-team-standings"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Persepolis v Chadormalu|Persepolis": {
-  "at": "2026-12-24T23:39:43Z",
+  "at": "2026-12-25T05:51:14Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
   "news": "Hossein Kanani (meniscus tear) and Ali Alipour (meniscus injury, sidelined since September) are reported out, but Persepolis have won most of their recent games without them.",
   "numbers": "Persepolis sit 2nd with 23 points from 12 games, 20 scored and 13 conceded, record 7W 2D 3L; latest table shows 33 points from 16 games with 28 scored and 9 conceded. Chadormalu are 7th on 17 points from 12 games (12 scored, 12 conceded), or 10th on 20 points from 16 games (17 scored, 24 conceded) in a later table. Reliable last-six results for both sides were not found.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Persepolis is the table leader's close rival with a 10-win record and no reported suspensions or rotation risk, against a mid-table Chadormalu side.",
   "rule": 2,
   "sources": [
