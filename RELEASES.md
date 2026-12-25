@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-25-pool-replay-done-thrice: backlog #154 already shipped; note only (tag pending)
+
+**What changed:** nothing in code. Backlog #154 (replay every variant on the archived pool) was done on 9 Nov 2026 and re-confirmed on 25 Nov and 18 Dec; it was queued again.
+**Evidence:** `tools/card_replay.py` reads `pool_legs()` from `POOL_FROM` (30 Oct 2026), football-data rows before; variants paired by day with a bootstrap; `tests/test_card_pool_replay.py` (14 tests, synthetic pool file) passes. The Card is also stopped (24 Dec 2026), so no new Card replay work is wanted.
+**Files:** `RELEASES.md`.
+**Not changed:** the replay, any Card rule, the model, the page.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-25-grading-audit: Grading audit, 25 Dec (tag pending)
 
 **What changed:** a dated audit note in `claude/results-review-board.md`. No code, model or record change.
