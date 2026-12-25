@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-25-weakest-sport: weakest other sport read, no change (tag pending)
+
+**What changed:** nothing for a reader. A dated note on which non-football sport sits furthest under its quote.
+**Evidence:** 60%+ picks: tennis -0.4 pts (z -0.3), rugby +1.4, cfb -0.6 z, nfl -0.4 z, nba -1.2 z, ncaab -1.5 z. Segment shortfalls (ncaab neutral z -3.1, nfl home -1.2) are pre-fix; from 29 Nov ncaab neutral is 55 of 73 v 53.0 (z +0.54), nfl home 20 of 28 v 19.9. Only nba home remains (44 of 72 v 52.3 since 29 Nov, z -2.25), one day after the 24 Dec blend, so no test is fair yet.
+**Files:** `claude/weakest-sport-read-2026-12-25.md`, `RELEASES.md`.
+**Not changed:** every model constant.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-25-card-tennis-legs: Card tennis legs read, no change (tag pending)
 
 **What changed:** nothing a reader sees. A note records the read of the planner's "tennis 9 of 18 v 14 expected".
