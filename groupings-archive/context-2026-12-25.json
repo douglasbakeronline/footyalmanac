@@ -27,34 +27,33 @@
   "verdict": "clear"
  },
  "Chicago Bears v Green Bay Packers|Chicago Bears": {
-  "at": "2026-12-25T06:43:35Z",
-  "by": "desk",
+  "at": "2026-12-25T11:09:08Z",
   "call": "doubt",
   "flags": [
    "absence"
   ],
-  "model": "desk",
-  "news": "Bears without Gordon and Hicks and likely Thieneman in the secondary; Packers expect Micah Parsons back with Christian Watson and Josh Jacobs probable.",
-  "numbers": "Bears 11-3, tied for first in the NFC North, beaten 34-28 at Buffalo after eight straight wins. Packers 8-6, needing a win to stay in the playoff race, won 31-7 when the sides met in October.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Kyler Gordon and Elijah Hicks are out for the Bears, while Dillon Thieneman cleared concussion protocol and Colston Loveland is back.",
+  "numbers": "Bears 11-3, tied for first in the NFC North with Detroit; Packers 8-6, last in the NFC North. Bears lost 34-28 to Buffalo in Week 15 after an eight-game win streak, and Packers beat Miami 28-7; goals for and against and a full last-six record were not found.",
+  "reads": 2,
   "reason": "Bears secondary is depleted, with Kyler Gordon and Elijah Hicks not expected to play and rookie safety Dillon Thieneman yet to clear concussion protocol.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bears getting healthier ahead of showdown with Packers",
-    "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
+    "title": "Bears Final Injury Report vs. Packers: Loveland Clears; 4 Ruled Out",
+    "url": "https://www.bleachernation.com/bears/2026/12/24/bears-injury-report-122426/"
    },
    {
-    "title": "Packers-Bears injury report, Dec 22 2026",
-    "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+    "title": "Bears vs. Packers Injury Report: Colston Loveland and Austin Booker are back",
+    "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130655/bears-vs-packers-injury-report-colston-loveland-and-austin-booker-are-back"
    },
    {
-    "title": "Packers-Bears preview, Christmas Day",
-    "url": "https://spectrumlocalnews.com/milwaukee/news/2026/12/21/packers-bears-preview--christmas-day--caleb-williams"
+    "title": "Bears Week 16 Playoff Clinching Scenarios and Updated Super Bowl Odds",
+    "url": "https://www.bleachernation.com/bears/2026/12/24/bears-playoff-odds-wk-16-2/"
    },
    {
-    "title": "NFL Christmas games injury report",
-    "url": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
+    "title": "Packers vs. Bears prediction, odds, pick for Week 16 Christmas Day showdown",
+    "url": "https://clutchpoints.com/betting/packers-vs-bears-prediction-odds-pick-week-16-christmas-day-showdown"
    }
   ],
   "verdict": "caution"
