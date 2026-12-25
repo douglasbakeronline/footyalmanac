@@ -27,33 +27,34 @@
   "verdict": "clear"
  },
  "Chicago Bears v Green Bay Packers|Chicago Bears": {
-  "at": "2026-12-25T11:09:08Z",
+  "at": "2026-12-25T12:42:59Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "absence"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Kyler Gordon and Elijah Hicks are out for the Bears, while Dillon Thieneman cleared concussion protocol and Colston Loveland is back.",
-  "numbers": "Bears 11-3, tied for first in the NFC North with Detroit; Packers 8-6, last in the NFC North. Bears lost 34-28 to Buffalo in Week 15 after an eight-game win streak, and Packers beat Miami 28-7; goals for and against and a full last-six record were not found.",
+  "model": "desk",
+  "news": "Bears' final report has Gordon, Hicks, Phillips and Johnson out and Thieneman questionable; Packers list Micah Parsons, Josh Jacobs and Christian Watson with no game status.",
+  "numbers": "Bears are 11-3, their eight-game winning run ended 34-28 at Buffalo on 19 December. Packers are 8-6, chasing the last NFC wild card after beating Miami.",
   "reads": 2,
   "reason": "Bears secondary is depleted, with Kyler Gordon and Elijah Hicks not expected to play and rookie safety Dillon Thieneman yet to clear concussion protocol.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bears Final Injury Report vs. Packers: Loveland Clears; 4 Ruled Out",
-    "url": "https://www.bleachernation.com/bears/2026/12/24/bears-injury-report-122426/"
+    "title": "Packers rule out three, list one questionable vs. Bears: Week 16 injury report",
+    "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
    },
    {
-    "title": "Bears vs. Packers Injury Report: Colston Loveland and Austin Booker are back",
-    "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130655/bears-vs-packers-injury-report-colston-loveland-and-austin-booker-are-back"
+    "title": "Bears getting healthier ahead of showdown with Packers",
+    "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
    },
    {
-    "title": "Bears Week 16 Playoff Clinching Scenarios and Updated Super Bowl Odds",
-    "url": "https://www.bleachernation.com/bears/2026/12/24/bears-playoff-odds-wk-16-2/"
+    "title": "Packers vs Bears prediction, odds, spread, injuries, trends",
+    "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
    },
    {
-    "title": "Packers vs. Bears prediction, odds, pick for Week 16 Christmas Day showdown",
-    "url": "https://clutchpoints.com/betting/packers-vs-bears-prediction-odds-pick-week-16-christmas-day-showdown"
+    "title": "Chicago Bears injury report: Dillon Thieneman returns to practice",
+    "url": "https://www.shawlocal.com/bears/2026/12/23/chicago-bears-injury-report-dillon-thieneman-returns-to-practice/"
    }
   ],
   "verdict": "caution"
