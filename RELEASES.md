@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+
+## 2026-12-25-championship-prior2: Championship two-season prior, held (tag pending)
+
+**What changed:** nothing for readers. A dated note and the test harness for a
+Championship prior that mixes in the season before last.
+**Evidence:** fit 2025-26 -0.0009 (p(worse) 0.05) at weight 0.3, but the extra
+season 2024-25 gains 0.0003 (p 0.38) and the confirm season 2026-27 has 95
+fixtures against 250. Gates not met.
+**Files:** `tools/championship_prior2.py`, `claude/championship-prior2-2026-12-25.md`.
+**Not changed:** engine, build, calibration, every model number.
+**Roll back:** `git revert` the commit; nothing else depends on it.
+
 ## 2026-12-25-card-tennis-legs: Card tennis legs read, no change (tag pending)
 
 **What changed:** nothing a reader sees. A note records the read of the planner's "tennis 9 of 18 v 14 expected".
