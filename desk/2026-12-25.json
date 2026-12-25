@@ -58,7 +58,7 @@
   "start": "2026-12-25T12:45:00Z"
  },
  "nfl|chicago bears|green bay packers": {
-  "at": "2026-12-25T06:43:35Z",
+  "at": "2026-12-25T12:42:59Z",
   "away": "Green Bay Packers",
   "by": "desk",
   "call": "doubt",
@@ -66,27 +66,27 @@
    "absence"
   ],
   "home": "Chicago Bears",
-  "news": "Bears without Gordon and Hicks and likely Thieneman in the secondary; Packers expect Micah Parsons back with Christian Watson and Josh Jacobs probable.",
-  "numbers": "Bears 11-3, tied for first in the NFC North, beaten 34-28 at Buffalo after eight straight wins. Packers 8-6, needing a win to stay in the playoff race, won 31-7 when the sides met in October.",
+  "news": "Bears' final report has Gordon, Hicks, Phillips and Johnson out and Thieneman questionable; Packers list Micah Parsons, Josh Jacobs and Christian Watson with no game status.",
+  "numbers": "Bears are 11-3, their eight-game winning run ended 34-28 at Buffalo on 19 December. Packers are 8-6, chasing the last NFC wild card after beating Miami.",
   "pick": "Chicago Bears",
-  "reads": 1,
+  "reads": 2,
   "reason": "Bears secondary is depleted, with Kyler Gordon and Elijah Hicks not expected to play and rookie safety Dillon Thieneman yet to clear concussion protocol.",
   "sources": [
+   {
+    "title": "Packers rule out three, list one questionable vs. Bears: Week 16 injury report",
+    "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
+   },
    {
     "title": "Bears getting healthier ahead of showdown with Packers",
     "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
    },
    {
-    "title": "Packers-Bears injury report, Dec 22 2026",
-    "url": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+    "title": "Packers vs Bears prediction, odds, spread, injuries, trends",
+    "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
    },
    {
-    "title": "Packers-Bears preview, Christmas Day",
-    "url": "https://spectrumlocalnews.com/milwaukee/news/2026/12/21/packers-bears-preview--christmas-day--caleb-williams"
-   },
-   {
-    "title": "NFL Christmas games injury report",
-    "url": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
+    "title": "Chicago Bears injury report: Dillon Thieneman returns to practice",
+    "url": "https://www.shawlocal.com/bears/2026/12/23/chicago-bears-injury-report-dillon-thieneman-returns-to-practice/"
    }
   ],
   "sport": "nfl",
