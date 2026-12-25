@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-25-office-review: office review and next week's priorities (tag pending)
+
+**What changed:** a dated note, `claude/office-review-2026-12-25.md`. No code, model or record change.
+**Evidence:** rule 14 5 of 27 groups v 11.29 expected (z -2.47); football 20,838 graded, 68.1% v 66.6% quoted, log loss 1.0043; Daily List 82.3% v 82.4% quoted.
+**Files:** `claude/office-review-2026-12-25.md`, `RELEASES.md`.
+**Not changed:** every model constant, every rule.
+**Roll back:** delete the note and this entry.
+
+
 ## 2026-12-25-pool-replay-done-thrice: backlog #154 already shipped; note only (tag pending)
 
 **What changed:** nothing in code. Backlog #154 (replay every variant on the archived pool) was done on 9 Nov 2026 and re-confirmed on 25 Nov and 18 Dec; it was queued again.
