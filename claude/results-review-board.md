@@ -311,3 +311,18 @@ Whole-file consistency, every row: football 19,772 graded, `actual` matches `res
 Handling re-read (`sports.NOT_PLAYED`, ties void, tennis walkover by note, `played_by_both`): unchanged and pinned by `tests/test_grading_unplayed.py`. The 18 Nov first-set retirement policy question remains Douglas's.
 
 **Not changed:** any grader, model or record file.
+
+## Grading audit, 25 Dec 2026 (Susie, Results Auditor)
+
+**Outcome: report only. No grading bug found, no code change.** The evidence does not fail a gate; there was nothing to fix.
+
+Independent source: ESPN's public scoreboards (reachable). 
+
+- Football: graded rows dated 20 to 24 Dec matched by normalised club names to ESPN's `soccer/all` board (130 completed events that day set). **53 matched, 53 agree on the full-time score, 0 differ.**
+- US sports and college (19 to 25 Dec, matched by ESPN event id): 49 found and completed, **48 agree on both scores**. George Washington 78 Utah State 66 (neutral site) is listed by ESPN with the sides swapped; winner and margin agree, so grading is right (same pattern as VCU on 18 Dec). 321 more sit on another UTC day than the lookup used (not checked).
+- Tennis: 93 graded matches from 1 Dec, every `winner` is one of the pair, `ok == (pick == winner)` on all, and the winner is the first-named player in ESPN's note on all. 2 retirements graded (the result stands, by design), 0 void in the range. Total void 26 unchanged.
+- Football whole-file: 20,800 graded, `result` agrees with `actual` on all (0 bad). The record's `score` is the predicted scoreline, `result` the actual one; they differ by design.
+
+Handling re-read: `sports.NOT_PLAYED`, ties void, tennis walkover/cancel void, `played_by_both`: unchanged, pinned by `tests/test_grading_unplayed.py`. The 18 Nov first-set retirement policy question remains Douglas's.
+
+**Not changed:** any grader, model or record file.
