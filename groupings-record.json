@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-25T15:12:15Z",
+ "graded": "2026-12-25T16:09:11Z",
  "overall": {
   "groups": 158,
   "settled": 157,
@@ -7,8 +7,8 @@
   "z": -1.23,
   "lost": 103,
   "pending": 1,
-  "legs": 510,
-  "legsWon": 374,
+  "legs": 512,
+  "legsWon": 376,
   "returned": 132.68,
   "staked": 157,
   "returnedBest": 136.31,
@@ -785,7 +785,7 @@
    "ncaab|uconn huskies|georgetown hoyas|2026-12-23": 1.06,
    "ncaab|arizona state sun devils|idaho vandals|2026-12-24": 1.01,
    "football|partick thistle|queen's park|2026-12-26": 1.25,
-   "football|al faisaly|al buqa'a|2026-12-26": 0,
+   "football|al faisaly|al buqa'a|2026-12-26": 1.33,
    "rugby|bristol rugby|newcastle falcons|2026-12-26": -1,
    "nba|orlando magic|milwaukee bucks|2026-12-27": -1,
    "rugby|benetton treviso|zebre|2026-12-27": -1,
@@ -801,12 +801,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 233,
-   "landed": 196,
-   "rate": 0.8412,
-   "model": 0.8282,
-   "fair": 0.7973,
-   "zModel": 0.55
+   "legs": 235,
+   "landed": 198,
+   "rate": 0.8426,
+   "model": 0.8274,
+   "fair": 0.7968,
+   "zModel": 0.65
   },
   "caution": {
    "legs": 143,
@@ -826,12 +826,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 219,
-    "landed": 187,
-    "rate": 0.8539,
-    "model": 0.8349,
-    "fair": 0.8048,
-    "zModel": 0.79
+    "legs": 221,
+    "landed": 189,
+    "rate": 0.8552,
+    "model": 0.8339,
+    "fair": 0.8042,
+    "zModel": 0.89
    },
    "caution": {
     "legs": 102,
@@ -1262,8 +1262,8 @@
   "z": -1.05,
   "lost": 25,
   "pending": 1,
-  "legs": 135,
-  "legsWon": 103,
+  "legs": 137,
+  "legsWon": 105,
   "returned": 28.49,
   "staked": 38,
   "returnedBest": 29.24,
@@ -1634,9 +1634,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Persepolis",
@@ -1652,8 +1652,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7129,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "1-0",
        "opp": 15.44,
        "rule12Fault": null,
        "r12": false
@@ -1672,8 +1672,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7429,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "2-0",
        "opp": 10.31,
        "rule12Fault": null,
        "r12": false
