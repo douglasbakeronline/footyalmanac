@@ -119,6 +119,7 @@ def main():
         best = min(SHRINKS, key=lambda s: logloss(y25, s))
         # the live shrink (build_tennis.CONFIDENCE_SHRINK) unless --best
         import build_tennis as BT
+        # (the plain Elo; the live number since 26 Dec 2026 is tennis_dominance_eval.py's)
         shrink = best if a.best else BT.CONFIDENCE_SHRINK[tour]
         print(f"{tour}: constants {c}; shrink {shrink}, 2025 best {best} (2025 log loss "
               + ", ".join(f"{s}: {logloss(y25, s):.4f}" for s in SHRINKS) + ")")

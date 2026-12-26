@@ -686,7 +686,7 @@
    "pWorseVsHome": 0.0
   },
   "publish": true,
-  "listMin": 0.85,
+  "listMin": 0.9,
   "cal": {
    "a": -0.0567,
    "b": 1.0391

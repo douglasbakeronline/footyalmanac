@@ -204,8 +204,8 @@ class ListThreshold(unittest.TestCase):
         self.assertIsNone(S.list_threshold([]))
 
     def test_floor_raises_bar_never_grants_one(self):
-        self.assertEqual(S.list_bar("cfb", 0.70), 0.85)
-        self.assertEqual(S.list_bar("cfb", 0.85), 0.85)
+        self.assertEqual(S.list_bar("cfb", 0.70), 0.90)
+        self.assertEqual(S.list_bar("cfb", 0.85), 0.90)
         self.assertIsNone(S.list_bar("cfb", None))
         self.assertEqual(S.list_bar("rugby", 0.70), 0.90)
         self.assertEqual(S.list_bar("mlb", 0.70), 0.70)

@@ -58,7 +58,7 @@ def paired(a, b, reps=2000, seed=11):
 
 def run(tour):
     c = snap[tour]["constants"]
-    kb, sw, shrink = c["kBase"], c["surfaceWeight"], BT.CONFIDENCE_SHRINK[tour]
+    kb, sw = c["kBase"], c["surfaceWeight"]
     base = snap[tour]["ratings"]
     by_full, by_init = BT.build_index(base)
     # archive's last tournaments, to avoid applying their matches twice
@@ -89,7 +89,7 @@ def run(tour):
         by_day[r["date"]].append(r)
 
     def price(pool, r):
-        return BT.dampen(BT.price_match(pool[r["a"]], pool[r["b"]], r["surf"], sw), shrink)
+        return BT.live_number(BT.price_match(pool[r["a"]], pool[r["b"]], r["surf"], sw), tour, c)
 
     out = []
     poolB = copy.deepcopy(base)

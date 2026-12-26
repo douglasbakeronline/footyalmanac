@@ -37,6 +37,7 @@ Standard library only, like the rest of the project.
 """
 import argparse, json, os, re, sys, time, unicodedata, urllib.error, urllib.request
 import rankings as RK
+import tune_tennis as TT
 from datetime import date, datetime, timedelta, timezone
 try:
     from zoneinfo import ZoneInfo
@@ -275,7 +276,11 @@ ATP_RANK_LAYER = False
 # tours to 85%, the level that landed nine in ten in both archive years (ATP
 # 91.2% of 136 and 95.2% of 63, WTA 92.3% of 130 and 91.6% of 83).
 # claude/near-certain-2026-12-26.md.
-LIST_MIN = {"ATP": 0.85, "WTA": 0.85, "ATP_RANKED": 0.85}
+# 26 Dec 2026, with match dominance in the ratings (tune_tennis.DOMINANCE): the
+# men's bar to 88%. On 2023-25 the women's 85%+ calls landed 90% and the men's
+# 90%, but the men's best of three only 87%; at 88%+ the men land 92%. On 2026,
+# never used to choose it: men 88%+ 108 of 116, women 85%+ 393 of 432.
+LIST_MIN = {"ATP": 0.88, "WTA": 0.85, "ATP_RANKED": 0.88}
 # 15 Oct 2026, at Douglas's request: tennis is off the Daily List. Live List
 # picks won 39 of 51 against 42.1 expected from their quotes: WTA 18 of 27
 # (mean quote 83%, 22.3 expected), ATP 21 of 24 (19.8 expected). A higher bar
@@ -363,6 +368,15 @@ def list_reserve(conf, tour, round_name, matches_a, matches_b, ranked=False):
 def list_eligible(conf, tour, round_name, matches_a, matches_b, ranked=False):
     return (LIST_ON.get(tour.upper(), False) and conf >= LIST_MIN["ATP_RANKED" if ranked else tour.upper()] and "qualif" not in (round_name or "").lower()
             and matches_a >= LIST_MIN_MATCHES and matches_b >= LIST_MIN_MATCHES)
+
+
+def live_number(p, tour, constants):
+    """The raw Elo chance as the site quotes it. Ratings fitted with match
+    dominance (26 Dec 2026, tune_tennis.DOMINANCE) carry their own `slope`; an
+    older tennis.json without one keeps the pull towards a coin flip."""
+    if constants.get("slope"):
+        return TT.sloped(p, constants["slope"])
+    return dampen(p, CONFIDENCE_SHRINK[tour])
 
 
 def dampen(p, shrink):
@@ -677,8 +691,9 @@ def is_retirement(note):
 def results_to_apply(games, boundary, by_full, by_initial, since=None):
     """History results the fitted archive does not already hold, matched to
     the ratings pool, oldest first. Returns (rows, counts); each row is
-    (winner, loser, retired), retired as the archive marks it (" RET" in the
-    score) so apply_result can weight it as the fit did.
+    (winner, loser, retired, games), retired as the archive marks it (" RET" in
+    the score) and games as (the winner's, the loser's), so apply_result can
+    weight the match as the fit did.
 
     boundary is tennis.json's per-tour "archive" entry (tune_tennis.py):
     {"through": last archive tournament start, "pairs": players who met in a
@@ -713,7 +728,8 @@ def results_to_apply(games, boundary, by_full, by_initial, since=None):
             continue
         winner = a if r["winner"] == r["p0"] else b_
         retired = is_retirement(r.get("note"))
-        out.append((winner, b_ if winner == a else a, retired))
+        # ESPN's line puts the winner first: "... (KAZ) bt ... (POL) 6-4 7-6 (7-5)"
+        out.append((winner, b_ if winner == a else a, retired, TT.games_won(r.get("note"))))
         counts["applied"] += 1
         counts["retired"] += retired
     return out, counts
@@ -827,6 +843,8 @@ def main():
     feed_ok = True      # every tour's window answered without an error
     for tour in ("atp", "wta"):
         pool = ratings[tour]["ratings"]
+        consts = ratings[tour]["constants"]
+        dom = consts.get("dominance", 0.0)   # how much a clear win counts (26 Dec 2026)
         k_base = ratings[tour]["constants"]["kBase"]
         sw = ratings[tour]["constants"]["surfaceWeight"]
         # the fitted weight of a retirement (tune_tennis.run_elo); 1.0 if an
@@ -865,11 +883,12 @@ def main():
                        f"(run tune_tennis.py --boundary): only the last "
                        f"{args.catchup_days} days of results reach the ratings")
         todo, counts = results_to_apply(games, boundary, by_full, by_initial, since=catchup_start)
-        for winner, loser, retired in todo:
+        for winner, loser, retired, games_ in todo:
             # ESPN carries no surface; Hard, as before (a tournament lookup
             # was tested 8 Oct 2026 and did not help). A retirement moves the
             # ratings by the tour's fitted retirementWeight, as in the fit.
-            apply_result(pool, winner, loser, "Hard", k_base, ret_w if retired else 1.0)
+            apply_result(pool, winner, loser, "Hard", k_base,
+                         (ret_w if retired else 1.0) * TT.dominance(games_, dom, retired))
         log.append(f"{tour}: {counts['applied']} results since the archive applied to ratings "
                    f"({counts['retired']} retirements at weight {ret_w}; "
                    f"{len(games)} in history, walked through {walked}), "
@@ -889,7 +908,7 @@ def main():
             if not a or not b:
                 dropped += 1
                 continue   # no rating on at least one side — not published, same rule as football
-            p = dampen(price_match(pool[a], pool[b], r["surface"], sw), CONFIDENCE_SHRINK[tour])
+            p = live_number(price_match(pool[a], pool[b], r["surface"], sw), tour, consts)
             if best_of_five(tour, r["tournament"], r["round"]):
                 p = five_from_three(p)
             rank_a, rank_b = world.get(r["id0"]), world.get(r["id1"])

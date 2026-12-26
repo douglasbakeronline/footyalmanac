@@ -87,7 +87,7 @@ class Stamping(unittest.TestCase):
             self.assertFalse(B.list_reserve(0.6, "ATP", "Final", 20, 20))
         with mock.patch.object(B, "LIST_ON", {"ATP": True, "WTA": False}), \
                 mock.patch.object(B, "LIVE_BANDS", {}):
-            self.assertTrue(B.list_eligible(0.85, "ATP", "Final", 20, 20))
+            self.assertTrue(B.list_eligible(0.88, "ATP", "Final", 20, 20))
             self.assertFalse(B.list_eligible(0.8, "ATP", "Qualifying", 20, 20))
             self.assertFalse(B.list_eligible(0.8, "WTA", "Final", 20, 20))
 
