@@ -107,6 +107,34 @@ class TennisRanks(unittest.TestCase):
             self.assertEqual(R.tennis_ranks("wta"), {})
 
 
+class TennisRanksFallback(unittest.TestCase):
+    """A failing or empty ranks answer keeps the last good copy (Rule 9)."""
+
+    def test_empty_answer_uses_last_good_copy(self):
+        tmp = tempfile.mkdtemp()
+        json.dump({"111": 1}, open(os.path.join(tmp, "tennis-ranks-atp.json"), "w"))
+        idx = {"items": [{"$ref": "http://x/ref"}]}
+        fake = lambda url, timeout=20: idx if "rankings" in url and url.endswith("/rankings") else {"ranks": []}
+        with mock.patch.object(R, "RANKS_CACHE_DIR", tmp), mock.patch.object(R, "_get", fake):
+            self.assertEqual(R.tennis_ranks("atp"), {"111": 1})
+
+    def test_outage_uses_last_good_copy(self):
+        tmp = tempfile.mkdtemp()
+        json.dump({"222": 2}, open(os.path.join(tmp, "tennis-ranks-atp.json"), "w"))
+        with mock.patch.object(R, "RANKS_CACHE_DIR", tmp), \
+                mock.patch.object(R, "_get", side_effect=OSError("down")), \
+                mock.patch.object(R.time, "sleep"):
+            self.assertEqual(R.tennis_ranks("atp"), {"222": 2})
+
+    def test_empty_answer_without_copy_is_empty_and_keeps_nothing(self):
+        tmp = tempfile.mkdtemp()
+        idx = {"items": [{"$ref": "http://x/ref"}]}
+        fake = lambda url, timeout=20: idx if url.endswith("/rankings") else {"ranks": []}
+        with mock.patch.object(R, "RANKS_CACHE_DIR", tmp), mock.patch.object(R, "_get", fake):
+            self.assertEqual(R.tennis_ranks("wta"), {})
+        self.assertFalse(os.path.exists(os.path.join(tmp, "tennis-ranks-wta.json")))
+
+
 class Refresh(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
