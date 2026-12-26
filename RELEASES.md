@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-data-integrity: fixture check of 26 Dec (tag pending)
+
+**What changed:** a dated note only; no code or data change.
+**Evidence:** predictions/2026-12-26.json, 495 rows: no duplicates, 0 kick-off/date mismatches, nametest.py all clear. Open: Mufulira Wanderers has two fixtures at the same 13:00 UTC kick-off (af.400, 30 Dec); two repeat pairs in af.411 / af.542.
+**Files:** claude/data-integrity.md
+**Not changed:** no fixture dropped, as the feed cannot say which is real.
+**Roll back:** revert the commit.
+
 ## 2026-12-26-women-intl-tests: tests for tune_international_women.py (tag pending)
 
 **What changed:** 19 unittest tests for the women's international rating fit, the largest untested module outside the football pipeline (371 lines, no test imported it). No code change; no bug found.
