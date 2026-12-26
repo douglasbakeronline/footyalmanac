@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-women-intl-tests: tests for tune_international_women.py (tag pending)
+
+**What changed:** 19 unittest tests for the women's international rating fit, the largest untested module outside the football pipeline (371 lines, no test imported it). No code change; no bug found.
+**Evidence:** `python3 -m unittest discover -s tests` passes. Covers tournament tiers, row parsing, recency/tier weights, the fit's shared-shift identifiability fix, scoring against a baseline, outcome probabilities and the paired bootstrap.
+**Files:** `tests/test_tune_international_women.py`, `RELEASES.md`.
+**Not changed:** the module, ratings, every model number.
+**Roll back:** delete the test file.
+
 ## 2026-12-26-mlb-recheck: MLB above quote, seventh look (tag pending)
 
 **What changed:** a dated note only, no code or model change.
