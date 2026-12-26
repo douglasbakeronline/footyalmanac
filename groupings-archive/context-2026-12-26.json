@@ -142,6 +142,39 @@
   ],
   "verdict": "clear"
  },
+ "Ospreys v Scarlets|Ospreys": {
+  "at": "2026-12-26T05:44:26Z",
+  "call": "avoid",
+  "flags": [
+   "standing",
+   "form"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Ospreys' Reuben Morgan-Williams returns from injury and Scarlets' Joe Roberts and Sam Lousi return from hamstring injuries, with Scarlets making four changes.",
+  "numbers": "Ospreys: 14th, 7 played, 2 won, 5 lost, 133 scored, 242 conceded, 11 points; recent form strip reads L W L L W. Scarlets: 15th, 7 played, 1 won, 6 lost, 158 scored, 235 conceded, 10 points; form strip reads L L L L L. Last-six figures are not fully confirmed.",
+  "reads": 1,
+  "reason": "Ospreys sit 14th of 16 in the URC, have won only two of seven, and rested several frontline players for Belfast last week.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ospreys v Scarlets: Reuben Morgan-Williams returns for Boxing Day derby - Brit Brief",
+    "url": "https://britbrief.co.uk/sports/rugby/ospreys-v-scarlets-morgan-williams-returns-for-derby.html"
+   },
+   {
+    "title": "Ospreys v Scarlets LIVE 26/12/2026 - Flashscore",
+    "url": "https://www.flashscore.com/match/rugby-union/ospreys-K2bqpICe/scarlets-S0NnkKZR/"
+   },
+   {
+    "title": "Ospreys team news: Morgan-Williams starts Scarlets derby - Swansea Bay News",
+    "url": "https://swanseabaynews.com/ospreys-morgan-williams-starts-derby-as-jones-makes-12-changes/"
+   },
+   {
+    "title": "Scarlets team news: Four changes as Roberts and Lousi return - dave.sport",
+    "url": "https://dave.sport/news/scarlets-team-news-ospreys-boxing-day/"
+   }
+  ],
+  "verdict": "against"
+ },
  "Partick Thistle v Queen's Park|Partick Thistle": {
   "at": "2026-12-26T01:08:37Z",
   "call": "banker",
@@ -163,5 +196,37 @@
    }
   ],
   "verdict": "clear"
+ },
+ "Pittsburgh Panthers v James Madison Dukes|James Madison Dukes": {
+  "at": "2026-12-26T05:44:26Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Pettaway, JMU's top running back with 824 rushing yards, will not play after failing to recover from injury, while Pittsburgh's Heintschel is the key quarterback for the Panthers.",
+  "numbers": "James Madison finished 9-3 (2nd in Sun Belt East), averaging 41.2 points for and 20.8 against. Pittsburgh is 6-6, averaging 27.0 for and 23.1 against, and was outscored 162-94 over its final five games. Last-six results for both sides were not confirmed.",
+  "reads": 1,
+  "reason": "James Madison's leading rusher George Pettaway is out with injury, and the Dukes are only a short favourite, so keep this off the accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "James Madison vs. Pitt Prediction: Fenway Bowl December 26, 2026",
+    "url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026"
+   },
+   {
+    "title": "James Madison Dukes News - College Football",
+    "url": "https://www.foxsports.com/college-football/james-madison-dukes-team"
+   },
+   {
+    "title": "James Madison vs Pitt Prediction: Fenway Bowl Odds & Pick",
+    "url": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/"
+   },
+   {
+    "title": "Fenway Bowl Preview and Prediction",
+    "url": "https://capnpen.com/2026/12/25/fenway-bowl-preview-and-prediction/"
+   }
+  ],
+  "verdict": "caution"
  }
 }
