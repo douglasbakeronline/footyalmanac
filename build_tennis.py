@@ -201,6 +201,38 @@ def price_match(rating_a, rating_b, surface, surface_weight):
     return 1.0 / (1.0 + 10 ** ((bb - ba) / 400.0))
 
 
+# Men's Grand Slam main draws are best of five; every other singles match here
+# is best of three, which is what the ratings are fitted on. A longer match
+# gives the better player more room, so the favourite's chance goes up (26 Dec
+# 2026). No constant is fitted: the chance of a set is read back out of the
+# best-of-three number and played over five. On the archive, against the live
+# number (tools/tennis_best_of_five.py): 2023 -0.0102 log loss (522 matches),
+# 2024 -0.0152 (520), 2025 -0.0087 (516), 2026 -0.0075 (250), p(worse) 0.00,
+# 0.00, 0.00, 0.08. claude/near-certain-2026-12-26.md.
+BEST_OF_FIVE = ("australian open", "roland garros", "french open", "wimbledon", "us open")
+
+
+def best_of_five(tour, tournament, round_name):
+    """True for a men's singles main-draw match at a Grand Slam."""
+    return (tour.upper() == "ATP" and "qualif" not in (round_name or "").lower()
+            and (tournament or "").strip().lower() in BEST_OF_FIVE)
+
+
+def five_from_three(p):
+    """A best-of-three chance as the best-of-five chance of the same player."""
+    if not 0.0 < p < 1.0:
+        return p
+    lo, hi = 0.0, 1.0
+    for _ in range(50):
+        s = (lo + hi) / 2
+        if s * s * (3 - 2 * s) < p:
+            lo = s
+        else:
+            hi = s
+    s = (lo + hi) / 2
+    return s ** 3 * (1 + 3 * (1 - s) + 6 * (1 - s) ** 2)
+
+
 # How far each probability is pulled back toward a coin flip, per tour.
 # Was a flat 0.8 judgement call. Tested 27 Sep 2026 on the tour-level archive
 # (main draw, both players 10+ matches): shrink chosen on 2025, checked on 2026
@@ -239,7 +271,11 @@ ATP_RANK_LAYER = False
 # 75.5% (2025, 237) and 77.7% (2026, 112), under 80% in both walk-forward windows
 # (tools/tennis_bands.py); ATP at 80%+ landed 89.7% / 88.5%. WTA's own band
 # passes (81.8% / 88.4%), so it stays at 75%.
-LIST_MIN = {"ATP": 0.80, "WTA": 0.75, "ATP_RANKED": 0.80}
+# 26 Dec 2026, Douglas: "The daily list has to be near guaranteed winners": both
+# tours to 85%, the level that landed nine in ten in both archive years (ATP
+# 91.2% of 136 and 95.2% of 63, WTA 92.3% of 130 and 91.6% of 83).
+# claude/near-certain-2026-12-26.md.
+LIST_MIN = {"ATP": 0.85, "WTA": 0.85, "ATP_RANKED": 0.85}
 # 15 Oct 2026, at Douglas's request: tennis is off the Daily List. Live List
 # picks won 39 of 51 against 42.1 expected from their quotes: WTA 18 of 27
 # (mean quote 83%, 22.3 expected), ATP 21 of 24 (19.8 expected). A higher bar
@@ -854,6 +890,8 @@ def main():
                 dropped += 1
                 continue   # no rating on at least one side — not published, same rule as football
             p = dampen(price_match(pool[a], pool[b], r["surface"], sw), CONFIDENCE_SHRINK[tour])
+            if best_of_five(tour, r["tournament"], r["round"]):
+                p = five_from_three(p)
             rank_a, rank_b = world.get(r["id0"]), world.get(r["id1"])
             ranked = False
             # The ATP ranking layer (rankings.adjust_atp) was fitted on the old

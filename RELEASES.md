@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-near-certain: a stricter Daily List, best of five, college football scoring (tag pending)
+
+**What changed:** the Daily List takes 85%+ in every sport and 90%+ in rugby (football was 80%, internationals and the wider leagues 75%, ATP 80%, WTA 75%, NBA and NFL 80%, rugby 85%); picks under the bar move to the reserve. Men's Grand Slam main draws are priced as best of five. College football's rating adds each side's attack and defence in points.
+**Evidence:** new bars on the replays: tennis 91-95%, rugby 92% / 94%, college basketball 91% / 93%, NBA 89% / 88%; football's replay does not back its bar (29 of 42), the published record does (77 of 83). Best of five -0.0075 to -0.0152 log loss in four seasons. College football check -0.0078, this season -0.0082, p(worse) 0.00 both.
+**Files:** `build.py`, `build_tennis.py`, `sports.py`, `sports.json`, `daylist.py`, `index.html`, `analysis.html`, `tools/points_rating_eval.py`, `tools/tennis_best_of_five.py`, `tools/shots_rating_eval.py`, `.github/workflows/shots-rating-eval.yml`, `tests/test_near_certain.py`, `claude/near-certain-2026-12-26.md`, `CLAUDE.md`.
+**Not changed:** the football model and its calibration, the learning loop, the reserve's floor, any record.
+**Roll back:** `git revert` the merge.
+
+
 ## 2026-12-25-office-review: office review and next week's priorities (tag pending)
 
 **What changed:** a dated note, `claude/office-review-2026-12-25.md`. No code, model or record change.

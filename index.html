@@ -3172,7 +3172,7 @@ const metaCells = [
       <b>${pct(o.accuracy)}%</b> of the time, against ${pct(o.homeRate)}% for always backing the home side${o.readRate != null
         ? ` (<span class="thin">${pct(o.readRate)}% counting a predicted draw scoreline on a level game as a read</span>)` : ""}.${strong && strong.n
         ? ` Strong calls (70% or more) landed <b>${pct(strong.hit)}%</b> (${strong.n.toLocaleString("en-GB")} games).` : ""}
-      Picks whose level landed 80% or more in testing go on the Daily List${L && L.n ? `; so far <b>${pct(L.accuracy)}%</b> of them came in (${L.n} games)` : ""}.`
+      Picks rated ${pct((D.list || {}).min || 0.85)}% or more go on the Daily List${L && L.n ? `; so far <b>${pct(L.accuracy)}%</b> of them came in (${L.n} games)` : ""}.`
     : "The record starts with the first graded games."}</p>`;
 })();
 $("#meta").insertAdjacentHTML("afterbegin", metaCells.map(([k,v,sub,cls])=>
@@ -4923,7 +4923,7 @@ function listPastDay(host, date, items, byTime){
 function renderList(){
   const host = $("#list");
   if(!host) return;
-  const L = D.list || {min:0.75};
+  const L = D.list || {min:0.85};
   const Rx = R || {};
   const pc = x => Math.round(x*100) + "%";
 
@@ -4960,9 +4960,8 @@ function renderList(){
         <p><b>Lopsided</b>, the third, keeps ${lopsidedWhat()}. It is the Card's own rule with the opposition test, the best-tested rule on file as groups of three (73 of 150 won over five seasons, +17.5%), and it shows a pick whatever the Confidence filter says.</p>
         <p>Each row shows its own tested rate, for picks at its own level only: <b>"86% landed"</b> means calls at that level came off 86% of the time on games the model never saw.</p>
         ${coverageLine()}
-        <p>A pick qualifies only if calls at its level landed at least 80% of the time in testing, on
-        games the model was never tuned on. The level differs by sport because the numbers do:
-        ${thresholds.join(", ")}.${absent.length ? ` Not on the list: ${absent.join(", ")}, whose strongest calls do not land often enough.` : ""}</p>
+        <p>The bar is set high on purpose, sport by sport, where the strongest calls have landed about nine
+        times in ten: ${thresholds.join(", ")}. Some days few picks clear it, or none.${absent.length ? ` Not on the list: ${absent.join(", ")}, whose strongest calls do not land often enough.` : ""}</p>
         <p>Football leaves out anything the model is blind to (promoted sides, cross-division cup ties,
         clubs with no prior season) and never picks a draw. Tennis leaves out qualifying rounds.
         World rankings feed in where testing showed they help: FIFA for internationals, ATP for men's tennis.
@@ -4970,8 +4969,8 @@ function renderList(){
         <p>Every pick that clears the bar is shown, and below them, in a section of its own, the <b>reserve</b>: games just under
         their sport's bar but otherwise clean, each marked Reserve and numbered separately.
         The reserve is graded as its own group, so it never flatters the list's record.</p>
-        <p>Everything is the model's own read, with no bookmaker input. Roughly one pick in five or
-        six will still miss; that is sport, and no bar removes it.
+        <p>Everything is the model's own read, with no bookmaker input. Around one pick in ten
+        will still miss, more often in football; that is sport, and no bar removes it.
         ${liveN ? "" : "The list's live record starts from its first graded day."}</p>
       </details>
     </div>`;

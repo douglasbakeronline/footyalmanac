@@ -204,10 +204,11 @@ class ListThreshold(unittest.TestCase):
         self.assertIsNone(S.list_threshold([]))
 
     def test_floor_raises_bar_never_grants_one(self):
-        self.assertEqual(S.list_bar("cfb", 0.70), 0.80)
+        self.assertEqual(S.list_bar("cfb", 0.70), 0.85)
         self.assertEqual(S.list_bar("cfb", 0.85), 0.85)
         self.assertIsNone(S.list_bar("cfb", None))
-        self.assertEqual(S.list_bar("rugby", 0.70), 0.70)
+        self.assertEqual(S.list_bar("rugby", 0.70), 0.90)
+        self.assertEqual(S.list_bar("mlb", 0.70), 0.70)
 
     def test_accuracy_for_picks_highest_band_at_or_below(self):
         bs = [band(0.55, 100, 0.6), band(0.65, 50, 0.7), band(0.75, 20, 0.8)]

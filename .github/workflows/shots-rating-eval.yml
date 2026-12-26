@@ -1,0 +1,28 @@
+# Football ratings from shots as well as goals, tested on five past seasons
+# (tools/shots_rating_eval.py, claude/near-certain-2026-12-26.md). On a pull
+# request that changes the tool, and by hand. Reads football-data.co.uk, which
+# a cloud session cannot reach; writes nothing to the repo.
+name: Shots rating eval
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - tools/shots_rating_eval.py
+      - .github/workflows/shots-rating-eval.yml
+permissions:
+  contents: read
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - shell: bash
+        run: python3 tools/shots_rating_eval.py 2>&1 | tee shots-rating-eval.log
+        timeout-minutes: 60
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shots-rating-eval
+          path: shots-rating-eval.log
