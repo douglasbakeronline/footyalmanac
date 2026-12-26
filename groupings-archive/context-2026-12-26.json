@@ -1,103 +1,125 @@
 {
  "Al Faisaly v Al Buqa'a|Al Faisaly": {
-  "at": "2026-12-26T01:08:37Z",
-  "call": "doubt",
-  "flags": [
-   "form"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant was confirmed for either side; no injury, suspension or line-up report was found for this fixture.",
-  "numbers": "Current table figures conflict between sources: one shows Al Faisaly first on 21 points with 18 scored and 7 conceded, another shows second on 18 points. Al Buqa'a is listed eighth on 12 points with 8 scored and 13 conceded. Last six for Al Faisaly Amman, most recent first: L 3-2, W 2-1, L 0-2, L 0-1, W 3-1, D 0-0.",
-  "reads": 1,
-  "reason": "Al Faisaly Amman has won only two of its last six, and I found no reliable team news for this Jordan league game.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Faisaly Amman Standings, Matches and Scores - Futbol24",
-    "url": "https://www.futbol24.com/team/Jordan/Faisaly-Amman"
-   },
-   {
-    "title": "Al-Faisaly Amman Live Score, 26-27 Fixtures, Results - AiScore",
-    "url": "https://www.aiscore.com/team-maan/zrkn6imrm2cnqle"
-   },
-   {
-    "title": "Al Buqa'a - Streaming and TV Schedule, Fixtures, Results",
-    "url": "https://www.livesoccertv.com/teams/jordan/al-buqaa/"
-   },
-   {
-    "title": "Premier League 2026/2027 Table & Stats - Betexplorer",
-    "url": "https://www.betexplorer.com/football/jordan/premier-league/"
-   }
-  ],
-  "verdict": "caution"
- },
- "Boreham Wood v Wealdstone|Boreham Wood": {
-  "at": "2026-12-26T01:08:37Z",
+  "at": "2026-12-26T07:07:41Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found: I found no injury, suspension or line-up report for either side.",
-  "numbers": "Boreham Wood are 1st on 55 points from 22 matches (17W 4D 1L), with their last five results being wins over Aldershot, Gateshead and Salisbury, a draw with Sutton and a 0-1 defeat at Altrincham. Wealdstone are 19th on 27 points; I did not find their goals for and against or their last six results.",
-  "reads": 1,
-  "reason": "Boreham Wood top the table with a strong run, Wealdstone are 19th, and no injury, suspension or manager change was reported for either side.",
+  "news": "nothing significant; no injuries, suspensions or coaching changes reported.",
+  "numbers": "Al Faisaly: second, 18 points from 10 league games, 15 scored and 7 conceded. Al Buqa'a: eighth, 12 points from 11, 8 scored and 13 conceded, with form D L L L L.",
+  "reads": 2,
+  "reason": "League leaders Al Faisaly host eighth-placed Al Buqa'a, who have scored eight league goals all season and are winless in their last five.",
   "rule": 2,
   "sources": [
    {
-    "title": "Boreham Wood - fixtures, team info and top players",
-    "url": "https://www.fotmob.com/en-GB/teams/2488/overview/boreham-wood"
+    "title": "Al Buqa'a Stats and Livescore, LiveSoccerTV",
+    "url": "https://www.livesoccertv.com/teams/jordan/al-buqaa/"
    },
    {
-    "title": "Boreham Wood vs Wealdstone: National League stats & head-to-head",
-    "url": "https://www.beloud.com/news/154159983"
+    "title": "Al Faisaly Live Scores, Football Results & Fixtures, Footlive",
+    "url": "https://www.footlive.com/team/al-faisaly-amman/"
    },
    {
-    "title": "'They've got the right DNA' - National League winner has nothing but praise for record-breaking Boreham Wood",
-    "url": "https://www.dazn.com/en-GB/news/football/boreham-wood-national-league-graham-stack-gateshead/idjdvc6rw8xn1wzn3in3teguk"
+    "title": "Al Faisaly Amman live scores, results, fixtures, Flashscore",
+    "url": "https://www.flashscoreusa.com/team/al-faisaly-amman/xINjbBxe/"
+   },
+   {
+    "title": "Al-Faisaly vs Al-Baqaa: Kick-off Time and TV Channels, YSScores",
+    "url": "https://www.ysscores.com/en/match/58621862/Al-Faisaly-SC-vs-Al-Baqaa"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Boreham Wood v Wealdstone|Boreham Wood": {
+  "at": "2026-12-26T06:50:48Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; no injuries, suspensions or managerial changes reported for either side.",
+  "numbers": "Boreham Wood first, 55 points from 22, 58 scored and 26 conceded, four wins in their last six. Wealdstone 19th, 27 points from 23, 33 scored and 40 conceded.",
+  "reads": 1,
+  "reason": "Boreham Wood top the National League with one league defeat all season and host 19th-placed Wealdstone, who have won once in their last six.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boreham Wood vs Wealdstone",
+    "url": "https://www.sportsmole.co.uk/football/national-league/boreham-wood-vs-wealdstone_game_270394.html"
+   },
+   {
+    "title": "National League 2026-27 table",
+    "url": "https://www.sportsmole.co.uk/football/National-League/table.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Bristol Rugby v Newcastle Falcons|Bristol Rugby": {
+  "at": "2026-12-26T06:50:48Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant; Bristol name a full-strength side and no absentees are reported for either team.",
+  "numbers": "Bristol third on 25 points, two behind leaders Leicester, beat Harlequins 27-15 last time out. Newcastle bottom with one Premiership win from seven, five points adrift of ninth.",
+  "reads": 1,
+  "reason": "Third-placed Bristol, with Genge and MacGinty starting, host bottom side Newcastle, who have one league win in seven and just lost 77-17 at Bath.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bristol Bears vs Newcastle Red Bulls preview and line-ups",
+    "url": "https://readrugbyunion.com/2026/12/25/bristol-bears-vs-newcastle-red-bulls-prem-preview-lineups-and-predictions/"
+   },
+   {
+    "title": "Prem Rugby round 8 fixtures and previews",
+    "url": "https://readrugbyunion.com/2026/12/25/prem-rugby-round-8-fixtures-how-to-watch-and-previews/"
+   },
+   {
+    "title": "Bristol vs Newcastle Red Bulls form guide",
+    "url": "https://octafield.com/match/bristol-vs-newcastle-red-bulls-premiership-2026-12-26"
    }
   ],
   "verdict": "clear"
  },
  "Celtic v Motherwell|Celtic": {
-  "at": "2026-12-26T02:37:03Z",
+  "at": "2026-12-26T07:07:41Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Captain Callum McGregor is a doubt with a knee injury, while Mika Baur, Alistair Johnston and Callum Osmand are out; Motherwell's Joe Hodge is a doubt and Alex Paulsen returns from suspension.",
-  "numbers": "Celtic are second with 43 points from 18 games, 44 scored and 16 conceded, and have won four in a row across competitions. Motherwell are eighth with 20 points from 19, 22 scored and 28 conceded, and won their last game 2-0 at Dundee.",
-  "reads": 1,
-  "reason": "Celtic have won four straight and sit second; the captain's knee doubt and three long-term absences don't stop them.",
+  "news": "Captain Callum McGregor is a doubt with a knee problem, Johnston, Osmand and Baur are out, and Alex Paulsen is back from suspension for Motherwell.",
+  "numbers": "Celtic are second with 43 points, unbeaten in five (four wins, one draw), and have won eight of the last nine meetings. Motherwell are eighth, two points above the relegation zone, and have lost two of their last four. Goals for and against were not found in the sources for either side.",
+  "reads": 2,
+  "reason": "Celtic have won four straight in all competitions, including 3-0 at Aberdeen, and host eighth-placed Motherwell; captain McGregor is only a doubt.",
   "rule": 2,
   "sources": [
    {
-    "title": "PREVIEW | Celtic vs Motherwell: team news, lineups, predictions (Scottish Premiership 26/12)",
-    "url": "https://sports.yahoo.com/soccer/articles/preview-celtic-vs-motherwell-team-142000020.html"
+    "title": "Celtic v Motherwell: Team news - Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/celtic-v-motherwell-team-news-124838662.html"
    },
    {
-    "title": "Scottish Premiership Table",
-    "url": "https://www.skysports.com/scottish-premiership-table"
+    "title": "Celtic vs Motherwell \u2013 Match preview and team news (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/soccer/articles/celtic-vs-motherwell-match-preview-060300886.html"
    },
    {
-    "title": "Celtic v Motherwell: Team news",
-    "url": "https://1news.me/article/43e731d4-b442-440f-b23d-e34841b0e615"
+    "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html"
    },
    {
-    "title": "Celtic News Today: McGregor Doubt, O'Neill Charge, Motherwell Test (26 December)",
-    "url": "https://thefalse9.com/2026/12/celtic-news-today-26-december-2026.html"
+    "title": "Celtic vs Motherwell: Scottish Premiership preview, predictions, team news, TV channel & live stream - Livescore",
+    "url": "https://www.livescore.com/en/news/football/scottish-premiership/celtic-vs-motherwell-scottish-premiership-preview-predictions-team-news-tv-channel-live-stream-the-celtic-bhoys/"
    }
   ],
   "verdict": "clear"
  },
  "Huddersfield Town v Blackpool|Huddersfield Town": {
-  "at": "2026-12-26T01:08:37Z",
+  "at": "2026-12-26T07:07:41Z",
   "call": "doubt",
   "flags": [
    "manager"
   ],
   "model": "claude-haiku-5-5",
-  "news": "Huddersfield defender Radinio Balker is out for at least 12 weeks with a hamstring injury, and Blackpool's Dion Charles cannot face his parent club, while Blackpool's head coach Travis Binnion was appointed on 1 December.",
-  "numbers": "Huddersfield Town: 1st, 41 points from 19 games (12 wins, 5 draws, 2 defeats), 37 scored, 18 conceded, last six D L W W W W. Blackpool: 23rd, 14 points from 19 games (3 wins, 5 draws, 11 defeats), 20 scored, 31 conceded, last six L D D L L L.",
-  "reads": 1,
-  "reason": "Huddersfield are top and have won four straight, but Blackpool have a new head coach, Travis Binnion, so this is only a doubt for accumulators.",
+  "news": "Huddersfield are without defender Radinio Balker for at least 12 weeks, and Dion Charles cannot face his parent club for Blackpool.",
+  "numbers": "Huddersfield are top of League One after four straight wins, with goals for, goals against and last-six form not found in current sources. Blackpool have 14 points from 19 games, sit second bottom, and their goals and last-six form were not found in current sources.",
+  "reads": 2,
+  "reason": "Huddersfield top League One on four straight wins, but Blackpool appointed Travis Binnion this month after sacking Ian Evatt, so a new-manager reaction is possible.",
   "rule": 2,
   "sources": [
    {
@@ -105,128 +127,115 @@
     "url": "https://www.htafc.com/news/2026/december/23/preview--blackpool--h-"
    },
    {
-    "title": "Preview: Huddersfield Town vs Blackpool - prediction, team news, lineups - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
-   },
-   {
     "title": "Match Preview: Huddersfield Town (A) - Blackpool FC",
     "url": "https://www.blackpoolfc.co.uk/news/2026/december/24/match-preview--huddersfield-town--a-/"
    },
    {
-    "title": "Blackpool Tables & Standings - 2026/2027",
-    "url": "https://www.goal.com/en/team/blackpool/table/f1ni8k09kpdcwmkasi69rl0bz"
+    "title": "Preview: Huddersfield Town vs Blackpool - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
    }
   ],
   "verdict": "caution"
  },
  "National Defense v Svay Rieng|Svay Rieng": {
-  "at": "2026-12-25T20:41:54Z",
+  "at": "2026-12-26T06:42:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; no injuries, suspensions or coaching changes reported for either side.",
-  "numbers": "Svay Rieng 2nd of 11, played 10, won 7, drawn 3, lost 0, goals 27-7, 24 points, last six W D W W W D. National Defense (Royal Cambodian Armed Forces) 11th, played 11, won 1, lost 10, goals 11-45, 3 points.",
-  "reads": 1,
+  "news": "nothing significant; no late team news found for either side.",
+  "numbers": "Svay Rieng second, 24 points from 10, 27 scored and 7 conceded, last five WDWWW. National Defense bottom, 3 points from 11, 11 scored and 45 conceded, last five LLWLL.",
+  "reads": 2,
   "reason": "Svay Rieng are unbeaten in the league and second, while the Armed Forces side are bottom with one win in eleven and 45 conceded.",
   "rule": 2,
   "sources": [
    {
-    "title": "RSSSF Cambodia 2026/27",
-    "url": "https://rsssf.org/tablesc/cambod2027.html"
-   },
-   {
-    "title": "Svay Rieng team overview",
-    "url": "https://www.fotmob.com/teams/542025/overview/android-app:/com.mobilefootie.wc2010/http"
+    "title": "Visakha v National Defense, 20 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/visakha-vs-national-defense-predictions-tips-20-dec-2026/"
    }
   ],
   "verdict": "clear"
  },
  "Ospreys v Scarlets|Ospreys": {
-  "at": "2026-12-26T05:44:26Z",
-  "call": "avoid",
+  "at": "2026-12-26T06:50:48Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "standing",
-   "form"
+   "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Ospreys' Reuben Morgan-Williams returns from injury and Scarlets' Joe Roberts and Sam Lousi return from hamstring injuries, with Scarlets making four changes.",
-  "numbers": "Ospreys: 14th, 7 played, 2 won, 5 lost, 133 scored, 242 conceded, 11 points; recent form strip reads L W L L W. Scarlets: 15th, 7 played, 1 won, 6 lost, 158 scored, 235 conceded, 10 points; form strip reads L L L L L. Last-six figures are not fully confirmed.",
+  "model": "desk",
+  "news": "Scarlets welcome back Joe Roberts and Sam Lousi from hamstring injuries but lose Blair Murray; no Ospreys absentees reported.",
+  "numbers": "Ospreys 14th on 11 points, two wins from seven, 133 for and 242 against. Scarlets 15th on 10 points, one win from seven, 158 for and 235 against, lost 10-0 to Munster.",
   "reads": 1,
-  "reason": "Ospreys sit 14th of 16 in the URC, have won only two of seven, and rested several frontline players for Belfast last week.",
+  "reason": "Ospreys sit 14th of 16, a single point and one place above the Scarlets, and were thrashed 50-14 at Ulster last week.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ospreys v Scarlets: Reuben Morgan-Williams returns for Boxing Day derby - Brit Brief",
-    "url": "https://britbrief.co.uk/sports/rugby/ospreys-v-scarlets-morgan-williams-returns-for-derby.html"
+    "title": "Ospreys announce team for Boxing Day West Wales Derby",
+    "url": "https://www.ospreysrugby.com/news/ospreys-announce-team-boxing-day-west-wales-derby"
    },
    {
-    "title": "Ospreys v Scarlets LIVE 26/12/2026 - Flashscore",
-    "url": "https://www.flashscore.com/match/rugby-union/ospreys-K2bqpICe/scarlets-S0NnkKZR/"
+    "title": "Ospreys and Scarlets return to St Helen's",
+    "url": "https://herald.wales/national-news/sport/ospreys-scarlets-boxing-day-derby-st-helens-teams/"
    },
    {
-    "title": "Ospreys team news: Morgan-Williams starts Scarlets derby - Swansea Bay News",
-    "url": "https://swanseabaynews.com/ospreys-morgan-williams-starts-derby-as-jones-makes-12-changes/"
-   },
-   {
-    "title": "Scarlets team news: Four changes as Roberts and Lousi return - dave.sport",
-    "url": "https://dave.sport/news/scarlets-team-news-ospreys-boxing-day/"
+    "title": "Ospreys vs Scarlets URC table",
+    "url": "https://www.rugbypass.com/live/ospreys-vs-scarlets/table/?g=951314"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Partick Thistle v Queen's Park|Partick Thistle": {
-  "at": "2026-12-26T01:08:37Z",
+  "at": "2026-12-26T07:07:41Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant found: no injury, suspension or line-up news for this 2026 fixture was reported, and Partick's last game was a 2-1 home win over Ayr United on 19 December.",
-  "numbers": "Partick Thistle are 1st with 41 points from 19 games, 30 goals for and 12 against. Queen's Park are 10th with 8 points from 19, with 11 goals for, 36 against, and only 2 wins all season. Partick's last six and Queen's Park's last six were not found for 2026.",
-  "reads": 1,
-  "reason": "Leaders Partick Thistle host bottom-club Queen's Park with no reported absences, manager change or midweek fixture found; their 12-5-2 record backs the win.",
+  "news": "nothing significant; no injuries or suspensions reported for either side.",
+  "numbers": "Partick Thistle are 1st with 41 points from 19 games (12W 5D 2L); their goals and last-six run were not confirmed. Queen's Park have 8 points from 19 games (2W 2D 15L), with 11 scored and 36 conceded; the recent results shown were four defeats and a draw.",
+  "reads": 2,
+  "reason": "Partick Thistle top the Championship with seven wins in eight, at home to bottom side Queen's Park, who have two league wins all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Scottish Championship Table - Sky Sports",
-    "url": "https://www.skysports.com/scottish-championship-table"
+    "title": "Partick Thistle - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/teams/8426/overview/partick-thistle"
    },
    {
     "title": "Partick Thistle News, Forums & Firhill Stadium Away Guide",
     "url": "https://footballclubforums.com/partick-thistle-fc/"
+   },
+   {
+    "title": "Partick Thistle vs. Queen's Park Odds & Prediction, Dec 26",
+    "url": "https://kalshi.com/markets/kxscochampgame/partick-thistle-vs-queens-park/kxscochampgame-26dec26parque"
+   },
+   {
+    "title": "Form and head to head stats Partick vs Queen's Park",
+    "url": "https://www.skysports.com/football/partick-thistle-vs-queens-park/558630"
    }
   ],
   "verdict": "clear"
  },
  "Pittsburgh Panthers v James Madison Dukes|James Madison Dukes": {
-  "at": "2026-12-26T05:44:26Z",
-  "call": "doubt",
-  "flags": [
-   "absence"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Pettaway, JMU's top running back with 824 rushing yards, will not play after failing to recover from injury, while Pittsburgh's Heintschel is the key quarterback for the Panthers.",
-  "numbers": "James Madison finished 9-3 (2nd in Sun Belt East), averaging 41.2 points for and 20.8 against. Pittsburgh is 6-6, averaging 27.0 for and 23.1 against, and was outscored 162-94 over its final five games. Last-six results for both sides were not confirmed.",
+  "at": "2026-12-26T06:50:48Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Pitt are without Heintschel, two starting offensive linemen and receiver Bryce Yates; James Madison lose one unnamed contributor to the transfer portal.",
+  "numbers": "James Madison 9-3, 6-2 Sun Belt, scoring 41 a game and allowing 21. Pitt 6-6, 3-6 ACC, scored 17 or fewer in each of their last three defeats.",
   "reads": 1,
-  "reason": "James Madison's leading rusher George Pettaway is out with injury, and the Dukes are only a short favourite, so keep this off the accumulator.",
+  "reason": "James Madison are 9-3 and won their finale 66-10, while Pitt have lost six of seven since quarterback Mason Heintschel's injury and lose two starting linemen.",
   "rule": 2,
   "sources": [
    {
-    "title": "James Madison vs. Pitt Prediction: Fenway Bowl December 26, 2026",
-    "url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026"
+    "title": "Fenway Bowl preview: James Madison v Pittsburgh",
+    "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh"
    },
    {
-    "title": "James Madison Dukes News - College Football",
-    "url": "https://www.foxsports.com/college-football/james-madison-dukes-team"
-   },
-   {
-    "title": "James Madison vs Pitt Prediction: Fenway Bowl Odds & Pick",
-    "url": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/"
-   },
-   {
-    "title": "Fenway Bowl Preview and Prediction",
-    "url": "https://capnpen.com/2026/12/25/fenway-bowl-preview-and-prediction/"
+    "title": "JMU v Pitt prediction, 26 December 2026",
+    "url": "https://www.therx.com/college-football/jmu-pitt-prediction-december-26-2026/58252/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  }
 }
