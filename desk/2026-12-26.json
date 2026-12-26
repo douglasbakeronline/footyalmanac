@@ -1,4 +1,79 @@
 {
+ "cfb|pittsburgh panthers|james madison dukes": {
+  "at": "2026-12-26T06:50:48Z",
+  "away": "James Madison Dukes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Pittsburgh Panthers",
+  "news": "Pitt are without Heintschel, two starting offensive linemen and receiver Bryce Yates; James Madison lose one unnamed contributor to the transfer portal.",
+  "numbers": "James Madison 9-3, 6-2 Sun Belt, scoring 41 a game and allowing 21. Pitt 6-6, 3-6 ACC, scored 17 or fewer in each of their last three defeats.",
+  "pick": "James Madison Dukes",
+  "reads": 1,
+  "reason": "James Madison are 9-3 and won their finale 66-10, while Pitt have lost six of seven since quarterback Mason Heintschel's injury and lose two starting linemen.",
+  "sources": [
+   {
+    "title": "Fenway Bowl preview: James Madison v Pittsburgh",
+    "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh"
+   },
+   {
+    "title": "JMU v Pitt prediction, 26 December 2026",
+    "url": "https://www.therx.com/college-football/jmu-pitt-prediction-december-26-2026/58252/"
+   }
+  ],
+  "sport": "cfb",
+  "start": "2026-12-26T19:00:00Z"
+ },
+ "football|al faisaly|al buqa'a": {
+  "at": "2026-12-26T06:50:48Z",
+  "away": "Al Buqa'a",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Al Faisaly",
+  "news": "nothing significant; no injuries, suspensions or coaching changes reported.",
+  "numbers": "Al Faisaly first, 21 points from 11, 18 scored and 7 conceded, won 3-0 at Doqarah in their last league game. Al Buqa'a eighth, 12 points from 11, 8 scored and 13 conceded.",
+  "pick": "Al Faisaly",
+  "reads": 1,
+  "reason": "League leaders Al Faisaly host eighth-placed Al Buqa'a, who have scored eight league goals all season and are winless in their last five.",
+  "sources": [
+   {
+    "title": "Al Faisaly vs Al Buqaa, 26 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/al-faisaly-vs-al-buqaa-predictions-tips-26-dec-2026/"
+   },
+   {
+    "title": "Doqarah v Al Faisaly, 13 Dec 2026",
+    "url": "https://www.sportytrader.com/resultat-direct/doqarah-fc-al-faisaly-8975991/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-26T15:00:00Z"
+ },
+ "football|boreham wood|wealdstone": {
+  "at": "2026-12-26T06:50:48Z",
+  "away": "Wealdstone",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boreham Wood",
+  "news": "nothing significant; no injuries, suspensions or managerial changes reported for either side.",
+  "numbers": "Boreham Wood first, 55 points from 22, 58 scored and 26 conceded, four wins in their last six. Wealdstone 19th, 27 points from 23, 33 scored and 40 conceded.",
+  "pick": "Boreham Wood",
+  "reads": 1,
+  "reason": "Boreham Wood top the National League with one league defeat all season and host 19th-placed Wealdstone, who have won once in their last six.",
+  "sources": [
+   {
+    "title": "Boreham Wood vs Wealdstone",
+    "url": "https://www.sportsmole.co.uk/football/national-league/boreham-wood-vs-wealdstone_game_270394.html"
+   },
+   {
+    "title": "National League 2026-27 table",
+    "url": "https://www.sportsmole.co.uk/football/National-League/table.html"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-26T15:00:00Z"
+ },
  "football|celtic|motherwell": {
   "at": "2026-12-26T06:42:52Z",
   "away": "Motherwell",
@@ -96,5 +171,65 @@
   ],
   "sport": "football",
   "start": "2026-12-26T15:00:00Z"
+ },
+ "rugby|bristol rugby|newcastle falcons": {
+  "at": "2026-12-26T06:50:48Z",
+  "away": "Newcastle Falcons",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Bristol Rugby",
+  "news": "nothing significant; Bristol name a full-strength side and no absentees are reported for either team.",
+  "numbers": "Bristol third on 25 points, two behind leaders Leicester, beat Harlequins 27-15 last time out. Newcastle bottom with one Premiership win from seven, five points adrift of ninth.",
+  "pick": "Bristol Rugby",
+  "reads": 1,
+  "reason": "Third-placed Bristol, with Genge and MacGinty starting, host bottom side Newcastle, who have one league win in seven and just lost 77-17 at Bath.",
+  "sources": [
+   {
+    "title": "Bristol Bears vs Newcastle Red Bulls preview and line-ups",
+    "url": "https://readrugbyunion.com/2026/12/25/bristol-bears-vs-newcastle-red-bulls-prem-preview-lineups-and-predictions/"
+   },
+   {
+    "title": "Prem Rugby round 8 fixtures and previews",
+    "url": "https://readrugbyunion.com/2026/12/25/prem-rugby-round-8-fixtures-how-to-watch-and-previews/"
+   },
+   {
+    "title": "Bristol vs Newcastle Red Bulls form guide",
+    "url": "https://octafield.com/match/bristol-vs-newcastle-red-bulls-premiership-2026-12-26"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-26T15:05:00Z"
+ },
+ "rugby|ospreys|scarlets": {
+  "at": "2026-12-26T06:50:48Z",
+  "away": "Scarlets",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Ospreys",
+  "news": "Scarlets welcome back Joe Roberts and Sam Lousi from hamstring injuries but lose Blair Murray; no Ospreys absentees reported.",
+  "numbers": "Ospreys 14th on 11 points, two wins from seven, 133 for and 242 against. Scarlets 15th on 10 points, one win from seven, 158 for and 235 against, lost 10-0 to Munster.",
+  "pick": "Ospreys",
+  "reads": 1,
+  "reason": "Ospreys sit 14th of 16, a single point and one place above the Scarlets, and were thrashed 50-14 at Ulster last week.",
+  "sources": [
+   {
+    "title": "Ospreys announce team for Boxing Day West Wales Derby",
+    "url": "https://www.ospreysrugby.com/news/ospreys-announce-team-boxing-day-west-wales-derby"
+   },
+   {
+    "title": "Ospreys and Scarlets return to St Helen's",
+    "url": "https://herald.wales/national-news/sport/ospreys-scarlets-boxing-day-derby-st-helens-teams/"
+   },
+   {
+    "title": "Ospreys vs Scarlets URC table",
+    "url": "https://www.rugbypass.com/live/ospreys-vs-scarlets/table/?g=951314"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2026-12-26T17:30:00Z"
  }
 }
