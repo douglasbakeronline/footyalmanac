@@ -1,21 +1,21 @@
 {
- "graded": "2026-12-26T17:05:37Z",
+ "graded": "2026-12-26T20:09:58Z",
  "overall": {
   "groups": 158,
-  "settled": 156,
+  "settled": 158,
   "won": 55,
-  "z": -1.0,
-  "lost": 101,
-  "pending": 2,
-  "legs": 505,
+  "z": -1.16,
+  "lost": 103,
+  "pending": 0,
+  "legs": 507,
   "legsWon": 371,
   "returned": 134.98,
-  "staked": 156,
+  "staked": 158,
   "returnedBest": 138.67,
   "returnedLock": 16.44,
   "stakedLock": 19,
-  "expected": 61.0,
-  "unitsStaked": 209,
+  "expected": 61.98,
+  "unitsStaked": 212,
   "unitsReturned": 166.59,
   "unitsReturnedBest": 170.74,
   "clv": {
@@ -27,12 +27,12 @@
  },
  "cardLegsBySport": {
   "football": {
-   "legs": 80,
+   "legs": 81,
    "landed": 55,
-   "expected": 55.64,
-   "rate": 0.6875,
-   "quoted": 0.6955,
-   "z": -0.16,
+   "expected": 56.39,
+   "rate": 0.679,
+   "quoted": 0.6961,
+   "z": -0.34,
    "tripwire": false
   },
   "nba": {
@@ -76,20 +76,20 @@
  },
  "cardLive": {
   "groups": 28,
-  "settled": 27,
+  "settled": 28,
   "won": 5,
-  "z": -2.47,
-  "lost": 22,
-  "pending": 1,
-  "legs": 81,
+  "z": -2.6,
+  "lost": 23,
+  "pending": 0,
+  "legs": 82,
   "legsWon": 52,
   "returned": 12.8,
-  "staked": 27,
+  "staked": 28,
   "returnedBest": 13.13,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 11.29,
-  "unitsStaked": 54,
+  "expected": 11.73,
+  "unitsStaked": 56,
   "unitsReturned": 25.6,
   "unitsReturnedBest": 26.26,
   "clv": {
@@ -102,12 +102,12 @@
  "cardLiveRule": 14,
  "cardLiveLegsBySport": {
   "football": {
-   "legs": 40,
+   "legs": 41,
    "landed": 27,
-   "expected": 28.62,
-   "rate": 0.675,
-   "quoted": 0.7155,
-   "z": -0.57,
+   "expected": 29.36,
+   "rate": 0.6585,
+   "quoted": 0.7162,
+   "z": -0.82,
    "tripwire": false
   },
   "nba": {
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 281,
+   "n": 282,
    "won": 244,
-   "rate": 0.8683,
-   "quoted": 0.8849,
+   "rate": 0.8652,
+   "quoted": 0.8846,
    "returned": 267.59,
-   "ret": -0.0477
+   "ret": -0.0511
   },
   "notAtBook": {
-   "n": 554,
-   "won": 518,
-   "rate": 0.935,
-   "quoted": 0.9218
+   "n": 555,
+   "won": 519,
+   "rate": 0.9351,
+   "quoted": 0.9219
   },
   "unchecked": {
    "n": 62,
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 78,
+     "n": 79,
      "won": 66,
-     "rate": 0.8462,
-     "quoted": 0.8319,
+     "rate": 0.8354,
+     "quoted": 0.8315,
      "returned": 77.21,
-     "ret": -0.0101
+     "ret": -0.0227
     },
     "notAtBook": {
      "n": 15,
@@ -329,10 +329,10 @@
      "won": 0
     },
     "notAtBook": {
-     "n": 14,
-     "won": 11,
-     "rate": 0.7857,
-     "quoted": 0.8995
+     "n": 15,
+     "won": 12,
+     "rate": 0.8,
+     "quoted": 0.9037
     },
     "unchecked": {
      "n": 1,
@@ -813,20 +813,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 236,
-   "landed": 199,
-   "rate": 0.8432,
-   "model": 0.8277,
-   "fair": 0.7968,
-   "zModel": 0.66
+   "legs": 239,
+   "landed": 200,
+   "rate": 0.8368,
+   "model": 0.8278,
+   "fair": 0.7966,
+   "zModel": 0.39
   },
   "caution": {
-   "legs": 144,
-   "landed": 106,
-   "rate": 0.7361,
+   "legs": 145,
+   "landed": 107,
+   "rate": 0.7379,
    "model": 0.7769,
-   "fair": 0.7304,
-   "zModel": -1.22
+   "fair": 0.7298,
+   "zModel": -1.17
   },
   "against": {
    "legs": 33,
@@ -838,20 +838,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 222,
-    "landed": 190,
-    "rate": 0.8559,
+    "legs": 225,
+    "landed": 191,
+    "rate": 0.8489,
     "model": 0.8342,
-    "fair": 0.8042,
-    "zModel": 0.91
+    "fair": 0.8038,
+    "zModel": 0.62
    },
    "caution": {
-    "legs": 103,
-    "landed": 81,
-    "rate": 0.7864,
-    "model": 0.7901,
-    "fair": 0.7535,
-    "zModel": -0.1
+    "legs": 104,
+    "landed": 82,
+    "rate": 0.7885,
+    "model": 0.79,
+    "fair": 0.7523,
+    "zModel": -0.04
    },
    "against": {
     "legs": 33,
@@ -866,20 +866,20 @@
  "byBand": {
   "Card 2x": {
    "groups": 66,
-   "settled": 65,
+   "settled": 66,
    "won": 17,
-   "z": -2.22,
-   "lost": 48,
-   "pending": 1,
-   "legs": 193,
+   "z": -2.32,
+   "lost": 49,
+   "pending": 0,
+   "legs": 194,
    "legsWon": 130,
    "returned": 40.55,
-   "staked": 65,
+   "staked": 66,
    "returnedBest": 41.27,
    "returnedLock": 6.81,
    "stakedLock": 12,
-   "expected": 25.71,
-   "unitsStaked": 118,
+   "expected": 26.16,
+   "unitsStaked": 120,
    "unitsReturned": 72.16,
    "unitsReturnedBest": 73.34,
    "clv": {
@@ -1083,20 +1083,20 @@
  },
  "card": {
   "groups": 72,
-  "settled": 71,
+  "settled": 72,
   "won": 19,
-  "z": -1.82,
-  "lost": 52,
-  "pending": 1,
-  "legs": 213,
+  "z": -1.92,
+  "lost": 53,
+  "pending": 0,
+  "legs": 214,
   "legsWon": 140,
   "returned": 51.41,
-  "staked": 71,
+  "staked": 72,
   "returnedBest": 52.28,
   "returnedLock": 12.04,
   "stakedLock": 16,
-  "expected": 26.34,
-  "unitsStaked": 121,
+  "expected": 26.78,
+  "unitsStaked": 123,
   "unitsReturned": 80.93,
   "unitsReturnedBest": 82.26,
   "clv": {
@@ -1269,20 +1269,20 @@
  },
  "cardDaily": {
   "groups": 40,
-  "settled": 39,
+  "settled": 40,
   "won": 14,
-  "z": -0.83,
-  "lost": 25,
-  "pending": 1,
-  "legs": 138,
+  "z": -1.0,
+  "lost": 26,
+  "pending": 0,
+  "legs": 139,
   "legsWon": 106,
   "returned": 30.79,
-  "staked": 39,
+  "staked": 40,
   "returnedBest": 31.6,
   "returnedLock": 0,
   "stakedLock": 0,
-  "expected": 16.49,
-  "unitsStaked": 39,
+  "expected": 17.03,
+  "unitsStaked": 40,
   "unitsReturned": 30.79,
   "unitsReturnedBest": 31.6,
   "clv": {
@@ -1470,20 +1470,20 @@
   },
   "14": {
    "groups": 28,
-   "settled": 27,
+   "settled": 28,
    "won": 5,
-   "z": -2.47,
-   "lost": 22,
-   "pending": 1,
-   "legs": 81,
+   "z": -2.6,
+   "lost": 23,
+   "pending": 0,
+   "legs": 82,
    "legsWon": 52,
    "returned": 12.8,
-   "staked": 27,
+   "staked": 28,
    "returnedBest": 13.13,
    "returnedLock": 0,
    "stakedLock": 0,
-   "expected": 11.29,
-   "unitsStaked": 54,
+   "expected": 11.73,
+   "unitsStaked": 56,
    "unitsReturned": 25.6,
    "unitsReturnedBest": 26.26,
    "clv": {
@@ -1497,20 +1497,20 @@
  "cardByWindow": {
   "Day": {
    "groups": 56,
-   "settled": 55,
+   "settled": 56,
    "won": 15,
-   "z": -1.77,
-   "lost": 40,
-   "pending": 1,
-   "legs": 164,
+   "z": -1.87,
+   "lost": 41,
+   "pending": 0,
+   "legs": 165,
    "legsWon": 111,
    "returned": 39.19,
-   "staked": 55,
+   "staked": 56,
    "returnedBest": 39.84,
    "returnedLock": 0,
    "stakedLock": 1,
-   "expected": 21.31,
-   "unitsStaked": 105,
+   "expected": 21.76,
+   "unitsStaked": 107,
    "unitsReturned": 68.71,
    "unitsReturnedBest": 69.82,
    "clv": {
@@ -1635,7 +1635,7 @@
      "wideRule": null,
      "odds": 2.07,
      "p": 0.4436,
-     "status": "pending",
+     "status": "lost",
      "stake": 2,
      "wide": false,
      "late": false,
@@ -1647,8 +1647,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsLost": 1,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Partick Thistle",
@@ -1704,8 +1704,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7442,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "2-2",
        "opp": 7.42,
        "rule12Fault": null,
        "r12": false
@@ -1721,7 +1721,7 @@
      "wideRule": null,
      "odds": 2.16,
      "p": 0.5375,
-     "status": "pending",
+     "status": "lost",
      "stake": 1,
      "wide": false,
      "late": false,
@@ -1733,8 +1733,8 @@
      "paidBest": 0,
      "paidLock": null,
      "legsWon": 0,
-     "legsLost": 0,
-     "legsPending": 3,
+     "legsLost": 1,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Partick Thistle",
@@ -1770,8 +1770,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7956,
-       "status": "pending",
-       "result": null,
+       "status": "lost",
+       "result": "1-1",
        "opp": 7.11,
        "rule12Fault": null,
        "r12": false
