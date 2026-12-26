@@ -4930,6 +4930,7 @@ function renderList(){
   // Each sport's threshold, as its own testing set it.
   const TDL = window.__TENNIS_DATA__;
   const thresholds = [`football leagues ${pc(L.min)}`];
+  if(L.minShots) thresholds.push(`the big European football leagues ${pc(L.minShots)}`);
   if(L.minIntl) thresholds.push(`internationals ${pc(L.minIntl)}`);
   // min is per tour now; an older tennis file (kept when a day's fetch fails) has one number
   if(TDL && TDL.list && TDL.list.min) thresholds.push(`tennis ${pc(typeof TDL.list.min === "number"

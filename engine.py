@@ -886,7 +886,7 @@ def league_goal_rate(table):
     return gf / p
 
 
-def strength_from_table(table, k=None):
+def strength_from_table(table, k=None, shots=False):
     """Attack / defence multipliers relative to this competition's average.
 
     att > 1 means the side scores more than a league-average team.
@@ -894,6 +894,9 @@ def strength_from_table(table, k=None):
     team with few matches is not treated as though its record were settled.
     """
     k = SHRINK_FULL_SEASON if k is None else k
+    if shots:
+        # goals blended with shots (shots.add); the same sum on every row
+        table = {t: dict(r, GF=r["xGF"], GA=r["xGA"]) for t, r in table.items()}
     mu = league_goal_rate(table)
     out = {}
     for t, r in table.items():
@@ -962,7 +965,7 @@ def blend(prior, current, played, k=None):
             "def": w * current["def"] + (1 - w) * prior["def"]}
 
 
-def blend_prior_seasons(older_table, newer_table, k=None):
+def blend_prior_seasons(older_table, newer_table, k=None, shots=False):
     """Rating for a competition whose "last season" data is really two
     seasons stitched together: a complete older one plus a newer one
     openfootball has only partly backfilled (see build.pick_prior).
@@ -974,8 +977,8 @@ def blend_prior_seasons(older_table, newer_table, k=None):
     it reaches equal weight with the older season at BLEND_K matches played,
     and dominates well before the newer season is actually complete.
     """
-    older_rating = strength_from_table(older_table)
-    newer_rating = strength_from_table(newer_table)
+    older_rating = strength_from_table(older_table, shots=shots)
+    newer_rating = strength_from_table(newer_table, shots=shots)
     out = {}
     for team, base in older_rating.items():
         row = newer_table.get(team)
@@ -1036,7 +1039,7 @@ def _tau(x, y, lh, la, rho=RHO):
     return 1.0
 
 
-def temper(h, d, a, T=None):
+def temper(h, d, a, T=None, cal=None):
     """Flatten probabilities toward equal thirds by temperature T, then
     renormalise. T=1 leaves them untouched.
 
@@ -1044,9 +1047,10 @@ def temper(h, d, a, T=None):
     written, and the flat constant otherwise.
     """
     if T is None:
-        if CALIBRATION:
+        cal = cal or CALIBRATION      # a rating with a curve of its own passes it (shots.py)
+        if cal:
             c = max(h, d, a)
-            T = min(max(CALIBRATION["a"] + CALIBRATION["b"] * (c - 0.45), 0.6), 2.0)
+            T = min(max(cal["a"] + cal["b"] * (c - 0.45), 0.6), 2.0)
         else:
             T = TEMPERATURE
     if T == 1.0:
@@ -1080,14 +1084,14 @@ def expected_goals(att_h, def_h, att_a, def_a, mu, tier=1,
 
 
 def match_probabilities(att_h, def_h, att_a, def_a, mu, tier=1,
-                        form_h=1.0, form_a=1.0, adj_h=1.0, adj_a=1.0):
+                        form_h=1.0, form_a=1.0, adj_h=1.0, adj_a=1.0, cal=None):
     """Return probabilities, expected goals and the likeliest scoreline."""
     lh, la = expected_goals(att_h, def_h, att_a, def_a, mu, tier=tier,
                             form_h=form_h, form_a=form_a, adj_h=adj_h, adj_a=adj_a)
-    return probabilities_from_xg(lh, la)
+    return probabilities_from_xg(lh, la, cal=cal)
 
 
-def probabilities_from_xg(lh, la):
+def probabilities_from_xg(lh, la, cal=None):
     """The Dixon-Coles grid and calibration for given expected goals."""
     ph = [_pois(i, lh) for i in range(MAX_GOALS + 1)]
     pa = [_pois(i, la) for i in range(MAX_GOALS + 1)]
@@ -1116,7 +1120,7 @@ def probabilities_from_xg(lh, la):
                 over25 += p
 
     home, draw, away = home / total, draw / total, away / total
-    home, draw, away = temper(home, draw, away)
+    home, draw, away = temper(home, draw, away, cal=cal)
     # Two-way markets get their own, milder temperature: the over-confidence
     # measured on the 1X2 grid does not transfer directly to a binary question.
     btts = _shrink(btts / total)
