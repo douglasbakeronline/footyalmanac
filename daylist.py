@@ -271,11 +271,11 @@ def attach_results(items, record, trec, srec):
 
 PLAYED_KEEP = ("sport", "id", "league", "start", "timed", "date", "comp", "chip", "home", "away", "side", "pick", "p",
                "pHome", "confidence", "tier", "accuracy", "list", "reserve", "feed", "status", "result",
-               "model", "rated")
+               "model", "rated", "od")
 PLAYED_DAYS = 2     # today and the UK day before (21 Nov 2026: at midnight "today" empties)
 
 
-def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS):
+def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS, prices=None):
     """Every game of the UK day, and of the day before, that has started, every
     sport, list or not, at its last pre-start price and with its result once
     graded (20 Nov 2026, Douglas: "earlier games from this afternoon show
@@ -291,6 +291,7 @@ def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS):
             arch = archives if k == 0 else read_archives(dk, here)
             items = [i for i in pinned(dk, arch, now, every=True) if i["started"]]
             attach_results(items, *records)
+            attach_prices(items, prices or {})
         except Exception as e:      # an odd old archive never stops today's page
             print(f"day list: played {dk} skipped ({e})", file=sys.stderr); continue
         items.sort(key=lambda i: i["start"])
@@ -312,7 +313,7 @@ def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS):
 # only their last 14 days of rows. A read of the archive and the record:
 # nothing is priced or graded here.
 BACK_DAYS = 28
-BACK_KEEP = PLAYED_KEEP + ("px",)
+BACK_KEEP = PLAYED_KEEP + ("px",)     # `od` is in PLAYED_KEEP
 
 
 def full_records(here=HERE):
@@ -366,6 +367,27 @@ def back_index(back):
             if r.get("status") == "won": t[1] += 1
             elif r.get("status") == "lost": t[2] += 1
     return out
+
+
+# How it went lists every graded game of its last 14 days from the record files,
+# which carry no price: this is theirs, fetched with them (days/ because the
+# deploy publishes that folder whole).
+ODDS_DAYS = 18
+
+
+def write_odds(day, here=HERE, prices=None, n=ODDS_DAYS):
+    """days/odds.js: {sport|home|away: [[start, pick, odds]]} for the games of
+    the last n days."""
+    prices = ledger_prices(here) if prices is None else prices
+    lo = (datetime.fromisoformat(day).date() - timedelta(days=n)).isoformat()
+    out = {}
+    for (sport, home, away), xs in prices.items():
+        keep = [[s, p, od] for s, p, _, od in xs if lo <= s[:10] <= day]
+        if keep: out[f"{sport}|{home}|{away}"] = keep
+    os.makedirs(os.path.join(here, "days"), exist_ok=True)
+    with open(os.path.join(here, "days", "odds.js"), "w") as f:
+        f.write("window.__PAST_ODDS__=" + json.dumps(out, separators=(",", ":")) + ";")
+    return len(out)
 
 
 def write_back(back, here=HERE):
@@ -578,39 +600,58 @@ def ledger_prices(here=HERE):
     out = {}
     for r in rows:
         if r.get("duplicate") or r.get("movedTo"): continue
-        px = None
+        px = read = None
         for k in ("last", "first"):
             p = r.get(k)
             if isinstance(p, dict) and (p.get("h") or p.get("o")):
-                px = p.get("h") or p["o"]; break
+                px, read = p.get("h") or p["o"], p; break
         try: px = float(px)
         except (TypeError, ValueError): continue
         if px < 1: continue
         key = (r.get("sport"), str(r.get("home") or "").lower(), str(r.get("away") or "").lower())
-        out.setdefault(key, []).append((r.get("start") or "", r.get("pick"), px))
+        out.setdefault(key, []).append((r.get("start") or "", r.get("pick"), px, odds_of(r, read)))
     return out
 
 
-def price_of(item, prices):
+def odds_of(r, read):
+    """What a finished game's row shows of its price (26 Dec 2026, Douglas: "I
+    need to see the odds that were recorded for all fixtures that have
+    completed"): William Hill's and the average at the last read before the
+    start, the best and its book, when it was read, and the first average."""
+    out = {k: read[k] for k in ("h", "o", "b", "bb", "t") if read.get(k)}
+    first = r.get("first")
+    if isinstance(first, dict) and first is not read and first.get("o"): out["f"] = first["o"]
+    return out
+
+
+def _nearest(item, prices):
     """The ledger's price for this pick: the same sport, pair and picked side,
     the copy starting nearest the item's start and within PX_NEAR_DAYS (a
     rematch days later is another game). None when there is none."""
     xs = prices.get((item.get("sport"), str(item.get("home") or "").lower(), str(item.get("away") or "").lower()))
     if not xs: return None
     t, best = parse_utc(item.get("start")), None
-    for start, pick, px in xs:
+    for start, pick, px, *od in xs:
         if pick != item.get("pick"): continue
         s = parse_utc(start)
         if not (s and t): continue
         gap = abs((s - t).total_seconds())
-        if gap <= PX_NEAR_DAYS * 86400 and (best is None or gap < best[0]): best = (gap, px)
+        if gap <= PX_NEAR_DAYS * 86400 and (best is None or gap < best[0]): best = (gap, px, od[0] if od else None)
+    return best
+
+
+def price_of(item, prices):
+    """_nearest's price alone."""
+    best = _nearest(item, prices)
     return best[1] if best else None
 
 
 def attach_prices(items, prices):
     for i in items:
-        px = price_of(i, prices) if prices else None
-        if px: i["px"] = px
+        near = _nearest(i, prices) if prices else None
+        if near:
+            i["px"] = near[1]
+            if near[2]: i["od"] = near[2]
     return items
 
 
@@ -622,7 +663,7 @@ def past_days(now, here=HERE, records=None, n=PAST_DAYS, prices=None):
     records = records or tuple(_load(os.path.join(here, f), {}) for f in ("record.json", "tennis-record.json", "sports-record.json"))
     today = datetime.fromisoformat(uk_day(now)).date()
     keep = ("sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status")
-    slim = lambda i: {**{f: i.get(f) for f in keep}, **({"px": i["px"]} if i.get("px") else {})}
+    slim = lambda i: {**{f: i.get(f) for f in keep}, **{f: i[f] for f in ("px", "od", "league") if i.get(f)}}
     prices = ledger_prices(here) if prices is None else prices
     out = []
     for k in range(n, 0, -1):
@@ -684,6 +725,48 @@ def band_records(here=HERE):
     return out
 
 
+# 26 Dec 2026 (Douglas: "With the recent change, can you update all historic data
+# visualisation graphs"): the list's bars as the board files carry them today, so
+# the page and the Analysis page can draw past days under today's bar. A pick is
+# never regraded or given a new number: of the picks published on the list, these
+# are the ones whose published number would still clear it.
+def bar_now(here=HERE):
+    fb = (_load(os.path.join(here, "data.json"), {}) or {}).get("list") or {}
+    tn = (_load_js(os.path.join(here, "tennis-data.js")) or {}).get("list") or {}
+    sp = (_load_js(os.path.join(here, "sports-data.js")) or {}).get("sports") or {}
+    return {"from": "2026-12-26", "football": fb.get("min"), "footballShots": fb.get("minShots"), "shots": fb.get("shots") or [],
+            "tennis": tn.get("min") or {}, "sports": {k: None if v.get("listOff") else v.get("listMin") for k, v in sp.items()}}
+
+
+def bar_of(bars, sport, league=None, tour=None):
+    """Today's bar for one pick; None when it is not known or the sport is off the list."""
+    if sport == "football":
+        return bars.get("footballShots") if league in (bars.get("shots") or ()) and bars.get("footballShots") else bars.get("football")
+    if sport == "tennis": return (bars.get("tennis") or {}).get(str(tour or "").upper())
+    return (bars.get("sports") or {}).get(sport)
+
+
+def bar_record(bars, here=HERE):
+    """Every graded Daily List pick so far: {"was": as published, "now": the ones
+    that clear today's bar}, each {n, won, quoted}, whole and by sport."""
+    rows = [("football", g, g.get("won")) for g in (_load(os.path.join(here, "record-graded.json"), {}) or {}).get("graded") or []]
+    rows += [("tennis", g, g.get("ok")) for g in (_load(os.path.join(here, "tennis-record.json"), {}) or {}).get("graded") or []]
+    rows += [(g.get("sport"), g, g.get("ok")) for g in (_load(os.path.join(here, "sports-graded.json"), {}) or {}).get("graded") or []]
+    out = {"was": {}, "now": {}}
+    for sport, g, won in rows:
+        c = g.get("confidence")
+        if not g.get("list") or g.get("void") or not c: continue
+        bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
+        for k, ok in (("was", True), ("now", bar is not None and c >= bar)):
+            if not ok: continue
+            for key in ("all", sport):
+                t = out[k].setdefault(key, {"n": 0, "won": 0, "quoted": 0.0})
+                t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
+    for d in out.values():
+        for t in d.values(): t["quoted"] = round(t["quoted"] / t["n"], 4)
+    return out
+
+
 def build(now=None, here=HERE, fetch=True):
     now = now or datetime.now(timezone.utc)
     day = uk_day(now)
@@ -692,7 +775,7 @@ def build(now=None, here=HERE, fetch=True):
     attach_full(items, archives, _load(os.path.join(here, "data.json"), {}), previous_full(day, fetch))
     records = tuple(_load(os.path.join(here, f), {}) for f in ("record.json", "tennis-record.json", "sports-record.json"))
     attach_results(items, *records)
-    prices = ledger_prices(here)
+    prices, bars = ledger_prices(here), bar_now(here)
     attach_prices(items, prices)     # 28 Nov 2026: each pick's pre-start price (`px`), for the Prime filter
     items.sort(key=strength)
     for it in items: it.pop("published", None)
@@ -711,7 +794,8 @@ def build(now=None, here=HERE, fetch=True):
     return {"date": day, "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "summary": summary, "early": early,
             "coverage": coverage(day, archives, here, now), "list": lst, "reserve": res,
             "past": past_days(now, here, records, prices=prices), "bands": band_records(here),
-            "played": played_today(day, archives, now, records, here)}
+            "played": played_today(day, archives, now, records, here, prices=prices),
+            "barNow": bars, "barRecord": bar_record(bars, here)}
 
 
 def main():
@@ -722,6 +806,7 @@ def main():
         back = back_days(d["date"], datetime.now(timezone.utc))
         write_back(back)
         d["back"] = back_index(back)
+        print(f"day list: recorded odds for {write_odds(d['date'])} finished games in days/odds.js")
         print(f"day list: {len(back)} days behind written to days/ ({sum(len(v) for v in back.values())} games)")
     except Exception as e:
         print(f"::warning::day list: days behind not written ({e})", file=sys.stderr)

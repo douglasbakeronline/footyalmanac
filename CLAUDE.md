@@ -33,7 +33,7 @@ all sports: a pick qualifies only if calls at its level landed ≥80% in
 testing on games never tuned on (`sports.list_threshold`), plus football's
 blind-spot exclusions and no draws, no tennis qualifying rounds, and a
 ranked international must clear its bar before the FIFA ranking too. Raised
-from 75% on 29 Sep 2026 at Douglas's request (`claude/ranking-review.md`). Since 26 Dec 2026 the bars are 85% everywhere, rugby 90% and the shots-rated football leagues 88% (`claude/near-certain-2026-12-26.md`). Every
+from 75% on 29 Sep 2026 at Douglas's request (`claude/ranking-review.md`). Since 26 Dec 2026 the bars are 85%, rugby and college football 90%, men's tennis and the shots-rated football leagues 88% (`claude/near-certain-2026-12-26.md`). Every
 row shows its tested rate (tennis: the live own-band rate once a band has 30 graded picks, else no chip, 26 Oct 2026). See `claude/multi-sport.md`. It is the
 model's own independent read, with no bookmaker input, by Douglas's decision; since 9 Dec 2026, also his decision, an Elo-sport game's rating may be the learning loop's (`learn.py`: today a college basketball game with a money line is rated at the bookmakers' fair chance, and since 24 Dec 2026 an NBA game at a blend of the model and that chance, the model's own number kept beside it, `claude/learning-loop-2026-12-09.md`).
 The full board sits one tap behind it.
@@ -107,6 +107,8 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/tennis-dominance-2026-12-26.md` | Tennis ratings that read how clearly a match was won (`tune_tennis.DOMINANCE`, `SLOPE`, `live_number`, `--rerate`), men's bar 88%, college football back on the list at 90% (`sports.LIST_OFF` empty), the second round of football tests left out (Douglas, 26 Dec 2026). Read before touching a tennis rating, its slope or bar, or `LIST_OFF`. |
+| `claude/history-and-odds-2026-12-26.md` | Past days drawn under today's bar with As published one tap away (`daylist.bar_now`, `bar_record`, `underBar`, `HIST_BAR`), and the recorded odds on every finished game (`od`, `days/odds.js`, `pastOdds`; Douglas, 26 Dec 2026); the Analysis page's list-by-sport table and shots chart. Read before touching a past day, a history chart or a finished row's price. |
 | `claude/shots-rating-2026-12-26.md` | Football league ratings from shots as well as goals in 19 divisions (`shots.py`, `build.shot_ratings`, `LIST_MIN_SHOTS` 88%, `ACCURACY_BANDS_SHOTS`; Douglas, 26 Dec 2026): better in five seasons of five, check -0.0082 log loss, p(worse) 0.00; its own shrink and curve, whole-league pairing rule, what still replays goals alone, `shots.ON`. Read before touching a league rating, the shrink, or extending it to cups or API-Football leagues. |
 | `claude/near-certain-2026-12-26.md` | The Daily List's bars raised for near-certain picks (Douglas, 26 Dec 2026, no bookmaker input): 85% everywhere, rugby 90% (`build.LIST_MIN`, `LIST_MIN_AFX`, `RANK_OWN_MIN`, `build_tennis.LIST_MIN`, `sports.LIST_FLOOR`), football's the one the replay does not back; best of five for men's Grand Slams (`best_of_five`, `five_from_three`); college football's attack and defence rating in points (`sports.POINTS`); what failed (rest, back-to-backs, last five, points in four sports, a carried-over football Elo); the shots test. Read before touching a list bar, `POINTS` or proposing another rating input. |
 | `claude/card-stopped-2026-12-24.md` | The Card stopped and the slip retired at Douglas's call (24 Dec 2026: rule 14 5 of 27, -53%): `groupings.CARD_ON`, `card_held`, `slip.RETIRED`, the Stopped section on Bets, what left the emails, the weekly report's new order. Read before touching the Card, the slip or anything a Card tripwire asks for. |
@@ -900,7 +902,7 @@ far, on `groupings-record.json` at 9 Nov (41 full-rule groups) and
   pipeline as `reserve` and graded as its own group (`record.json` /
   `tennis-record.json` / `sports-record.json` "reserve"). "How it went" has
   the same fold under each list day.
-- College football is off the Daily List (`sports.LIST_OFF`, 19 Oct 2026: 80%+ landed 74% v 86% quoted, z -2.1); its Firm+ picks go to the reserve. Tennis was off from 15 Oct and back on from 28 Oct (`build_tennis.LIST_ON`): the removal rested on a 1.1 standard-error shortfall, and 75%+ landed 139 of 163 (85%) over the whole record. Rule for taking a sport off: under quote by two standard errors or more on 50+ picks at the bar. Review tennis at 300 graded list picks.
+- College football is back on the Daily List at 90% since 26 Dec 2026, on its points rating (`sports.LIST_OFF` empty; off from 19 Oct: 80%+ landed 74% v 86% quoted, z -2.1). Tennis was off from 15 Oct and back on from 28 Oct (`build_tennis.LIST_ON`): the removal rested on a 1.1 standard-error shortfall, and 75%+ landed 139 of 163 (85%) over the whole record. Rule for taking a sport off: under quote by two standard errors or more on 50+ picks at the bar. Review tennis at 300 graded list picks.
 - The Starred tab's **Run** button (`runSlip` in `index.html`) gives the
   chance all starred picks land, fair odds, and a Strong / Reserve / Wary
   verdict per leg. Site numbers only, never bookmaker prices. Since 6 Dec

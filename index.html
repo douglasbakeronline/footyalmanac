@@ -1688,6 +1688,24 @@ table.sheet td.rD{color:var(--mute);font-weight:700}
 .bkchip.est{color:var(--mute);border-style:dashed}   /* 14 Dec 2026: the build's estimate, no bookmaker price (estChip) */
 .conf .bkchip{display:table;margin-left:auto}
 /* 23 Nov 2026: every reserve row says so, so it never reads as a list pick. */
+/* 26 Dec 2026: the recorded odds on a finished row, and past days under today's bar */
+.odr{display:table;margin-top:5px;padding:1px 6px;border:1px solid var(--rule);border-radius:3px;font:600 12px/1.45 var(--f-ui);color:var(--ink-2);background:var(--surface);white-space:nowrap}
+.odr b{font-family:var(--f-num);font-weight:700;color:var(--ink);font-size:13px}
+.odr i{font-style:normal;font-size:11px;color:var(--mute);margin-left:4px}
+.xrow .tp .odr{display:table;font-size:12px;letter-spacing:0;text-transform:none;color:var(--ink-2);font-weight:600}
+.xrow .tp .odr.none{color:var(--mute);font-weight:500}
+.odr.none{border-style:dashed;background:transparent;color:var(--mute);font-weight:500;font-size:11.5px}
+.conf .odr{margin-left:auto}
+.row.pinned .pred .odr{width:max-content;margin-left:50%;transform:translateX(-50%)}
+.row.pinned .pred .odr b,.row.pinned .pred .odr i{display:inline}
+@media (min-width:861px){.row.pinned .pred .odr{border:0;background:none;padding:0}.row.pinned .pred .odr.none{font-size:10.5px}}
+.histbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:14px}
+.histbar p{margin:0;flex:1 1 320px;max-width:72ch;font-size:var(--t-sm);line-height:1.45;color:var(--ink-2)}
+.day > .histsw{margin:10px 0}
+.dg-mark{display:flex;align-items:center;gap:10px;margin:8px 0;font:600 12px/1.35 var(--f-ui);color:var(--ink-2)}
+.dg-mark::before,.dg-mark::after{content:"";flex:1 1 12px;border-top:1px dashed var(--ink-2)}
+.dg-mark span{flex:0 1 auto;text-align:center}
+@media (max-width:860px){.row.pinned .pred .odr{display:inline-block;margin:0 0 0 8px;vertical-align:middle;transform:none}}
 .resvtag{display:table;margin:3px 0 0 auto;padding:0 5px;border:1px dashed var(--ink-2);border-radius:3px;
   font-family:var(--f-ui);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   line-height:1.5;white-space:nowrap;color:var(--ink-2)}
@@ -3108,7 +3126,7 @@ const live  = upcoming.reduce((a,d)=>a+d.games.filter(g=>g.evidence!=="carryover
 const RS = window.__RECORD_SUMMARY__ || null;
 let R = window.__RECORD__ || RS;
 const RECORD_FILES = [["record-data.js", "__RECORD__"], ["tennis-record.js", "__TENNIS_RECORD__"],
-                      ["sports-record.js", "__SPORTS_RECORD__"]];
+                      ["sports-record.js", "__SPORTS_RECORD__"], ["days/odds.js", "__PAST_ODDS__"]];
 let recordsState = "idle";            // idle, loading, ready
 const recordsWaiting = [];
 function adoptRecords(){
@@ -4136,10 +4154,37 @@ function tieChip(g){
   }
   return `<span class="flagged wary tie" title="Second leg of a tie or play-off series: ${note}${blind}">${lab}</span>`;
 }
+/* 26 Dec 2026 (Douglas: "I need to see the odds that were recorded for all
+   fixtures that have completed"): a finished game's price for the pick at the
+   last read before the start, from the results ledger (daylist.py `od` on past
+   rows, days/odds.js on How it went). William Hill's when it was read, else the
+   bookmakers' average. A game nobody priced says so. Display only. */
+function pastOdds(od){
+  if(!od || !(od.h || od.o)) return `<span class="odr none" title="No bookmaker's price for this pick was read before the start.">No odds recorded</span>`;
+  const f = v => (+v).toFixed(2), px = od.h || od.o;
+  const more = [od.h && od.o ? `average ${f(od.o)}` : "", od.b ? `best ${f(od.b)}${od.bb ? ` at ${ogEsc(od.bb)}` : ""}` : "", od.f && f(od.f) !== f(od.o || 0) ? `first read at ${f(od.f)}` : ""].filter(Boolean).join(", ");
+  return `<span class="odr" title="${od.h ? LB_BOOK : "Bookmakers' average"}, last read before the start${od.t ? ` (${ogEsc(String(od.t).replace("T", " ").slice(0, 16))} UTC)` : ""}${more ? `: ${more}` : ""}. Display only: the model never sees a price.">Odds <b>${f(px)}</b>${od.h ? "<i>Hill</i>" : "<i>avg</i>"}</span>`;
+}
+// The same, in words, for an open row
+function pastOddsLine(g){
+  const od = g.od, f = v => (+v).toFixed(2);
+  if(!od || !(od.h || od.o)) return " No bookmaker's price was recorded for it before the start.";
+  return ` Recorded odds for ${g.pick}: ${[od.h ? `${LB_BOOK} ${f(od.h)}` : "", od.o ? `average ${f(od.o)}` : "", od.b ? `best ${f(od.b)}${od.bb ? ` (${ogEsc(od.bb)})` : ""}` : ""].filter(Boolean).join(", ")}${
+    od.f && f(od.f) !== f(od.o || 0) ? `; first read at ${f(od.f)}` : ""}${od.t ? `. Last read ${ogEsc(String(od.t).replace("T", " ").slice(0, 16))} UTC` : ""}.${(od.h || od.o) <= 1.004 ? " At 1.00 a bet returns the stake and nothing more." : ""}`;
+}
+// How it went: the record files hold no price, so days/odds.js is asked for the pair and pick nearest the day
+function oddsOf(sport, home, away, pick, day){
+  const xs = (window.__PAST_ODDS__ || {})[lbKey(sport, home, away)] || [], t = Date.parse(day + "T12:00:00Z");
+  let best = null, gap = 2.6 * 864e5;
+  xs.forEach(([start, p, od]) => { const d = Math.abs(Date.parse(start) - t); if(p === pick && d < gap){ best = od; gap = d; } });
+  return best;
+}
 function rowChips(g, sport){
+  // a finished row carries its recorded odds beside its result (pinnedRow), not a second time here
+  const done = g.result && ["won", "lost", "void"].includes(g.status);
   const fb = !!(g.home && typeof g.home === "object");
   const h = fb ? g.home.name : g.home, a = fb ? g.away.name : g.away;
-  return hillChip(sport, h, a) + bookGapChip(g, sport) + ratedChip(g)
+  return (done ? "" : hillChip(sport, h, a)) + bookGapChip(g, sport) + ratedChip(g)
     + (fb ? oppMark(g) + edgeFlag(g) + tieChip(g) : "") + collegeTierChip(g);
 }
 const STAR = (() => { const d = {sport: "all", sports: [], open: false};
@@ -4327,6 +4372,10 @@ function listTierRecord(k){
 }
 function tierHead(k, n){
   const [, name, what] = LTIER[k], rec = k === "board" ? {n: 0} : listTierRecord(k === "res" ? "reserve" : "list");
+  // 26 Dec 2026: the list's record at today's bar first, then the whole of it as published
+  const at = k === "list" && (((window.__DAY_LIST__ || {}).barRecord || {}).now || {}).all, nf = v => v.toLocaleString("en-GB");
+  if(at && at.n && rec.n) return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
+    <p>${what}. Past list picks that clear today's bar landed <b>${Math.round(at.won / at.n * 100)}%</b> (${nf(at.won)} of ${nf(at.n)}); every pick as published, ${Math.round(rec.correct / rec.n * 100)}% (${nf(rec.correct)} of ${nf(rec.n)}).</p></div>`;
   return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
     <p>${what}${rec.n ? `. <b>${Math.round(rec.correct / rec.n * 100)}%</b> landed so far (${rec.correct.toLocaleString("en-GB")} of ${rec.n.toLocaleString("en-GB")})` : ""}.</p></div>`;
 }
@@ -4670,7 +4719,52 @@ let GL_DATE = null;   // the day the glance draws ("week" or a date), kept acros
    back the last 7 days too". The days behind today come from daylist.py's
    `past` (each list as it stood before its games started, with results); the
    track opens on today and swipes left into the week behind. */
+/* 26 Dec 2026 (Douglas: "With the recent change, can you update all historic
+   data visualisation graphs"): past days drawn under today's bar. Nothing is
+   regraded and no number is changed: of the picks published on the list, those
+   whose published confidence would still clear today's bar stay on it, and the
+   rest sit in the reserve, marked "List then". "As published" is one tap away
+   and both totals are always shown. The bars are the build's own
+   (daylist.py bar_now); a day from the change on is drawn as it stands. */
+var HIST_BAR = null;    // var and lazy: glancePast runs while the page is still loading
+function histNow(){
+  if(HIST_BAR == null){ try { HIST_BAR = localStorage.getItem("almanacBar") === "was" ? "was" : "now"; } catch(e){ HIST_BAR = "now"; } }
+  return HIST_BAR === "now";
+}
+function barNow(sport, league, comp){
+  const B = (window.__DAY_LIST__ || {}).barNow; if(!B) return null;
+  if(sport === "football") return (B.shots || []).includes(league) && B.footballShots ? B.footballShots : B.football;
+  if(sport === "tennis") return (B.tennis || {})[String(comp || "").split(" · ")[0].toUpperCase()];
+  return (B.sports || {})[sport];
+}
+// true when a pick published on the list would not clear today's bar
+function underBar(date, sport, league, comp, conf){
+  const B = (window.__DAY_LIST__ || {}).barNow;
+  if(!B || !B.football || date >= B.from) return false;
+  const bar = barNow(sport, league, comp);
+  return bar == null || (conf || 0) < bar;
+}
+function histSwitch(){
+  if(!(window.__DAY_LIST__ || {}).barNow) return "";
+  return `<div class="seg seg--sm histsw" role="group" aria-label="Which bar past days are drawn under">${[["now", "Today's bar"], ["was", "As published"]].map(([k, l]) =>
+    `<button type="button" data-hist="${k}" aria-pressed="${(k === "now") === histNow()}">${l}</button>`).join("")}</div>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("button[data-hist]"); if(!b) return;
+  HIST_BAR = b.dataset.hist;
+  try { localStorage.setItem("almanacBar", HIST_BAR); } catch(err){}
+  const y = b.getBoundingClientRect().top, inRes = !!b.closest("#results");
+  if(inRes) renderResults(); else renderList();
+  const n = document.querySelector(`${inRes ? "#results" : "#list"} button[data-hist="${HIST_BAR}"]`);
+  if(n){ window.scrollBy(0, n.getBoundingClientRect().top - y); n.focus({preventScroll: true}); }
+});
 function glancePast(){
+  const out = glancePublished();
+  if(!histNow()) return out;
+  return out.map(p => ({...p, items: p.items.map(it =>
+    !it.reserve && underBar(p.date, it.g.sport, it.g.league, it.g.comp, it.g.confidence) ? {...it, reserve: true, was: true} : it)}));
+}
+function glancePublished(){
   const DL = window.__DAY_LIST__;
   // 27 Nov 2026: the reserve too (daylist.py keeps it apart from 27 Nov), marked; the page's band filter
   // (default 70%+) decides how far down a day reaches, as on today
@@ -4687,7 +4781,7 @@ function glancePast(){
       .map(g => ({kind: "pinned", past: true, ...(g.list ? {} : {reserve: true}), g: slim(g)}))}; });
   return [...far, ...near];
 }
-const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px", "timed", "list", "reserve"];
+const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px", "od", "league", "timed", "list", "reserve"];
 function glanceWidth(){
   const el = glanceEl();
   const w = el ? el.clientWidth - 32 : (document.documentElement.clientWidth || 400) - 56;
@@ -4907,14 +5001,16 @@ function pastAsPin(g, date){
 function listPastDay(host, date, items, byTime){
   const xs = items.slice();
   const won = xs.filter(it => it.g.status === "won").length, lost = xs.filter(it => it.g.status === "lost").length;
-  const open = xs.length - won - lost - xs.filter(it => it.g.status === "void").length;
+  const open = xs.length - won - lost - xs.filter(it => it.g.status === "void").length, moved = xs.filter(it => it.was).length;
   if(!xs.length) return;
   const sec = document.createElement("section");
   sec.className = "day";
   sec.id = "lday-" + date;
   const rows = xs.map(it => ({it, reserve: !!it.reserve}));
   sec.innerHTML = `<div class="day-head"><h2>${fmtDay(date)}</h2>
-    <div class="count">${xs.length} pick${xs.length === 1 ? "" : "s"} · ${won} won · ${lost} lost${open ? ` · ${open} not graded` : ""}<span class="sofar">The list as it stood before each game started</span></div></div>`;
+    <div class="count">${xs.length} pick${xs.length === 1 ? "" : "s"} · ${won} won · ${lost} lost${open ? ` · ${open} not graded` : ""}<span class="sofar">${date < ((window.__DAY_LIST__ || {}).barNow || {from: ""}).from && histNow()
+      ? `Numbers as published, today's bar${moved ? `: ${moved} list pick${moved === 1 ? "" : "s"} of the day now in the reserve` : ""}` : "The list as it stood before each game started"}</span></div></div>
+    ${date < ((window.__DAY_LIST__ || {}).barNow || {from: ""}).from ? histSwitch() : ""}`;
   const byT = (a, b) => String(a.g.start || "").localeCompare(String(b.g.start || "")) || listByStrength(a, b);
   dayTiers(sec, rows, date, {byStrength: listByStrength, byTime: byT, time: byTime,
     put: (fold, it, i, d) => fold.appendChild(pinnedRow(pastAsPin(it.g, d), i, d))});
@@ -4955,12 +5051,13 @@ function renderList(){
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
       <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
-        <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, no tennis under 80%, nothing the bookmakers rate 5+ points lower. <b>Bookies</b> and a number marks a pick the bookmakers rate 5+ points under the model, the one warning the record backs. In football, <b>Opp</b> is the other side's price: green at 9.0 or longer is a good sign, amber under 5.0 is not. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
+        <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, nothing the bookmakers rate 5+ points lower. <b>Bookies</b> and a number marks a pick the bookmakers rate 5+ points under the model, the one warning the record backs. In football, <b>Opp</b> is the other side's price: green at 9.0 or longer is a good sign, amber under 5.0 is not. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
         <p><b>Upset watch</b>, beside it, keeps the picks the bookmakers rate ${Math.round(UPSET.gap * 100)}+ points under the model. On the record those are the favourites most often beaten: at 70%+ they landed 64% where the rest landed 86% (73% against 83% with college basketball left out). It shows the gap; it does not change the model's number.</p>
         <p><b>Lopsided</b>, the third, keeps ${lopsidedWhat()}. It is the Card's own rule with the opposition test, the best-tested rule on file as groups of three (73 of 150 won over five seasons, +17.5%), and it shows a pick whatever the Confidence filter says.</p>
         <p>Each row shows its own tested rate, for picks at its own level only: <b>"86% landed"</b> means calls at that level came off 86% of the time on games the model never saw.</p>
         ${coverageLine()}
+        <p>Every finished game keeps the odds recorded for the pick before it started: William Hill's when it was read, else the bookmakers' average. Open the row for the best price and the first one read. About one game in six was never priced, and says so.</p>
         <p>The bar is set high on purpose, sport by sport, where the strongest calls have landed about nine
         times in ten: ${thresholds.join(", ")}. Some days few picks clear it, or none.${absent.length ? ` Not on the list: ${absent.join(", ")}, whose strongest calls do not land often enough.` : ""}</p>
         <p>Football leaves out anything the model is blind to (promoted sides, cross-division cup ties,
@@ -5552,7 +5649,7 @@ function resultRow(g, i){
     <div class="sc pred" title="predicted scoreline">${g.predScore[0]}–${g.predScore[1]}</div>
     <div class="sc act" title="final score">${g.result[0]}–${g.result[1]}</div>
     <div class="side away"><div class="club">${flag(L.iso,L.country)}<span>${g.away}</span></div></div>
-    <div class="conf">${pct(g.confidence)}<span class="tier t${g.k}">${g.tier}</span></div>
+    <div class="conf">${pct(g.confidence)}<span class="tier t${g.k}">${g.tier}</span>${pastOdds(oddsOf("football", g.home, g.away, g.pick === "h" ? g.home : g.pick === "a" ? g.away : "Draw", resState.day))}</div>
     ${mark(fbWon(g), g.drawRead)}
   </div>`;
 }
@@ -5605,7 +5702,7 @@ function tennisRow(g, i){
     <div class="lg">${g.tour}</div>
     <div class="tm"><b>${g.playerA}</b> v <b>${g.playerB}</b>
       <small>${[g.tournament, g.round].filter(Boolean).join(" · ")}</small></div>
-    <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em></div>
+    <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em>${pastOdds(oddsOf(g.sport || "tennis", g.home || g.playerA, g.away || g.playerB, g.pick, g.date || (g.start || "").slice(0, 10)))}</div>
     <div class="tw"><span>Won</span>${g.winner}
       <small>${tScore(g.note)}${g.retired ? ` · ${loser} retired` : ""}</small></div>
     <div class="conf"><span class="tier t${TK[g.tier] ?? 0}">${g.tier}</span></div>
@@ -6425,7 +6522,7 @@ function pinnedRow(g, i, date){
     <div class="side"><div class="club${g.side === "h" ? " pick" : ""}"><span>${g.home}</span></div>
       <div class="stat">Pick: ${g.pick}</div></div>
     <div class="barcell">${barHtml}${pastLine(g)}</div>
-    <div class="pred"><span class="pin-st ${cls}">${label}</span>${detail ? `<small>${detail}</small>` : ""}${g.sport === "tennis" && tennisSets(r.note) ? `<small class="sets">${tennisSets(r.note)}</small>` : ""}</div>
+    <div class="pred"><span class="pin-st ${cls}">${label}</span>${detail ? `<small>${detail}</small>` : ""}${g.sport === "tennis" && tennisSets(r.note) ? `<small class="sets">${tennisSets(r.note)}</small>` : ""}${["won", "lost", "void", "due"].includes(cls) ? pastOdds(g.od) : ""}</div>
     <div class="side away"><div class="club${g.side === "a" ? " pick" : ""}"><span>${g.away}</span></div>
       <div class="stat">${r.note || (cls === "live" || cls === "due" ? "Frozen at the pre-start price" : "")}</div></div>
     <div class="conf">${Math.round((g.confidence || 0)*100)}<span class="tier t${k}">${g.tier || ""}</span>${accChip(g.accuracy, g)}${rowChips(g, g.sport)}</div>${bookNote(g, g.sport)}</button>`;
@@ -6464,7 +6561,7 @@ function pinnedDetail(g){
   const acc = g.accuracy && (g.accuracy.cumHit || g.accuracy.hit);
   const read = `<b>${label}.</b> The model backed ${g.pick} at ${Math.round((g.confidence || 0) * 100)}%${g.tier ? ` (${g.tier})` : ""}${acc ? `; calls at that level have landed ${Math.round(acc * 100)}% in testing` : ""}.${
     r.note ? ` Result: ${r.note}.` : cls === "live" || cls === "due" ? " The numbers are frozen at the last price before the start; the result is graded at the next build." : ""}${
-    g.list ? " A Daily List pick." : g.reserve ? " A reserve pick." : ""}`;
+    g.list ? " A Daily List pick." : g.reserve ? " A reserve pick." : ""}${["won", "lost", "void", "due"].includes(cls) ? pastOddsLine(g) : ""}`;
   return `<div class="detail rdetail pdetail">${gLinks(links)}<div class="why">${read}</div></div>`;
 }
 // "rating 1947": an Elo strength score built from every result; "· only 15
@@ -6656,7 +6753,7 @@ function sportsResults(only){
     const row = (g, i) => `<div class="xrow${i%2?" alt":""}${g.ok?"":" miss"}"${rxAttr(resultDetailOther(g, (g.when || "").slice(0,10), "sport"))}>
       <div class="lg">${g.list ? "List" : g.reserve ? "Reserve" : ""}</div>
       <div class="tm"><b>${g.home}</b> v <b>${g.away}</b><small>${g.label}</small></div>
-      <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em></div>
+      <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em>${pastOdds(oddsOf(g.sport || "tennis", g.home || g.playerA, g.away || g.playerB, g.pick, day.date))}</div>
       <div class="tw"><span>Won</span>${g.winner || "Draw"}<small>${g.score[0]}–${g.score[1]}</small></div>
       <div class="conf"><span class="tier t${SPORT_K[g.tier] ?? 0}">${g.tier}</span></div>
       ${mark(g.ok)}</div>`;
@@ -6682,7 +6779,7 @@ function sportsResults(only){
   const row = (g, i) => `<div class="xrow${i%2?" alt":""}${g.ok?"":" miss"}"${rxAttr(resultDetailOther(g, (g.when || "").slice(0,10), "sport"))}>
       <div class="lg">${(SD && SD.sports[g.sport] || {name:g.sport}).name}</div>
       <div class="tm"><b>${g.home}</b> v <b>${g.away}</b><small>${g.label}</small></div>
-      <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em></div>
+      <div class="tp"><span>Picked</span>${g.pick} <em>${pct(g.confidence)}%</em>${pastOdds(oddsOf(g.sport || "tennis", g.home || g.playerA, g.away || g.playerB, g.pick, day.date))}</div>
       <div class="tw"><span>Won</span>${g.winner || "Draw"}<small>${g.score[0]}–${g.score[1]}</small></div>
       <div class="conf"><span class="tier t${SPORT_K[g.tier] ?? 0}">${g.tier}</span></div>
       ${mark(g.ok)}</div>`;
@@ -6700,14 +6797,14 @@ function sportsResults(only){
    day by day across all sports, from the three record files (graded only if
    published before the start) plus today's pinned list (daylist.js), which
    also shows picks still to play or in play. Nothing is regraded here. */
-function listReviewDays(){
+function listReviewDays(asPublished){
   const byDate = {};
   const put = (d, x) => (byDate[d] = byDate[d] || []).push(x);
   const lg = code => ((D && D.leagues) || []).find(l => l.code === code);
   const side = (g, k) => k === "h" ? g.home : k === "a" ? g.away : "Draw";
   // the list, and below it the reserve (graded as its own group, never in the list's record)
   const grp = g => g.list ? "list" : g.reserve ? "reserve" : null;
-  (R_DAYS || []).forEach(d => (d.games || []).filter(grp).forEach(g => put(d.date, {grp: grp(g), sk: "football",
+  (R_DAYS || []).forEach(d => (d.games || []).filter(grp).forEach(g => put(d.date, {grp: grp(g), sk: "football", lg: g.league,
     sport: "Football", comp: (lg(g.league) || {}).name || g.league, home: g.home, away: g.away,
     pick: side(g, g.pick), conf: g.confidence, tier: g.tier,
     res: `${side(g, g.actual)}`, small: `${g.result[0]}–${g.result[1]}`, status: fbWon(g) ? "won" : "lost", t: g.kickoff})));
@@ -6728,7 +6825,7 @@ function listReviewDays(){
       // list stores a score as text ("91-69"), so read either shape; tennis gives its set scores
       const sc = Array.isArray(r.score) ? `${r.score[0]}–${r.score[1]}` : r.score ? String(r.score).replace("-", "–")
         : it.sport === "tennis" ? tennisSets(r.note) : "";
-      return {grp, sk: it.sport, sport: it.sport === "football" ? "Football" : it.sport === "tennis" ? "Tennis" : (SD && SD.sports[it.sport] || {name:it.sport}).name,
+      return {grp, sk: it.sport, lg: it.league, od: it.od, sport: it.sport === "football" ? "Football" : it.sport === "tennis" ? "Tennis" : (SD && SD.sports[it.sport] || {name:it.sport}).name,
         comp: it.comp || "", home: it.home, away: it.away, pick: it.pick, conf: it.confidence, tier: it.tier,
         res: it.status === "won" || it.status === "lost" ? (r.winner || (r.ok ? it.pick : "")) : it.status === "void" ? "Void" : "",
         small: sc || r.note || (it.status === "started" ? `Started ${koFmt.format(new Date(it.start))}`
@@ -6742,8 +6839,10 @@ function listReviewDays(){
     const won = xs.filter(x => x.status === "won").length, lost = xs.filter(x => x.status === "lost").length;
     return {won, lost, open: xs.length - won - lost - xs.filter(x => x.status === "void").length};
   };
+  const now = !asPublished && histNow();
   return Object.keys(byDate).sort().reverse().map(date => {
-    const all = byDate[date].slice().sort((a,b) => b.conf - a.conf);
+    const all = byDate[date].map(x => now && x.grp === "list" && underBar(date, x.sk, x.lg, x.comp, x.conf) ? {...x, grp: "reserve", was: true} : x)
+      .sort((a,b) => b.conf - a.conf);
     const items = all.filter(x => x.grp === "list"), reserve = all.filter(x => x.grp === "reserve");
     const r = tally(reserve);
     return {date, items, ...tally(items), reserve, rWon: r.won, rLost: r.lost, rOpen: r.open};
@@ -6777,7 +6876,7 @@ function wilson(k, n, z = 1.645){
   const p = k / n, d = 1 + z*z/n, c = (p + z*z/(2*n)) / d, h = z * Math.sqrt(p*(1-p)/n + z*z/(4*n*n)) / d;
   return [Math.max(0, c - h), Math.min(1, c + h)];
 }
-function listHonesty(days){
+function listHonesty(days, which = ""){
   const picks = days.slice().reverse().flatMap(d => d.items.filter(x => (x.status === "won" || x.status === "lost") && x.conf)
     .map(x => ({date: d.date, p: x.conf, won: x.status === "won"})));
   if(picks.length < 20) return "";
@@ -6788,7 +6887,7 @@ function listHonesty(days){
   // chart 1: quoted v landed by band
   const W = 320, H = 196, L = 40, R = 10, T = 14, B = 36, lo = .70, hi = 1;
   const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
-  const bands = HON_BANDS.map(([a, b]) => {
+  const bands = HON_BANDS.filter(([a, b]) => a >= .85 || picks.some(x => x.p >= a && x.p < b)).map(([a, b]) => {
     const xs = picks.filter(x => x.p >= a && x.p < b), k = xs.filter(x => x.won).length;
     return {a, b, n: xs.length, k, q: xs.length ? xs.reduce((s, x) => s + x.p, 0) / xs.length : (a + Math.min(b, 1)) / 2,
             ci: wilson(k, xs.length)};
@@ -6827,7 +6926,7 @@ function listHonesty(days){
     <text x="${W - R}" y="${y2(last.d) + (last.d >= 0 ? -9 : 15)}" class="ht hv" text-anchor="end">${last.d >= 0 ? "+" : "−"}${Math.abs(last.d).toFixed(1)}</text></svg>`;
   return `<section class="honest" aria-labelledby="hon-h">
     <h3 id="hon-h">Is the list honest?</h3>
-    <p class="hon-lede"><b>${won} of ${n}</b> settled list picks landed (${pct(won / n)}%) against <b>${pct(exp / n)}%</b> quoted:
+    <p class="hon-lede"><b>${won} of ${n}</b> settled list picks${which} landed (${pct(won / n)}%) against <b>${pct(exp / n)}%</b> quoted:
       ${verdict} (${z >= 0 ? "+" : "−"}${Math.abs(z).toFixed(1)} standard errors).</p>
     <div class="hon-grid">
       <figure><figcaption><b>Quoted against landed</b>, by the confidence each pick was published at.
@@ -6909,7 +7008,7 @@ function bandTable(){
 function reviewRows(items, resItems, row, ruler){
   const run = (k, xs) => !xs.length ? "" : `<div class="ltier${LTIER[k][0]}">${tierHead(k, xs.length)}${ruler}${
     xs.slice().sort((p, q) => (q.conf || 0) - (p.conf || 0)).map((x, i) => { const h = row(x, i);
-      return k === "res" ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>') : h; }).join("")}</div>`;
+      return k === "res" ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>' + (x.was ? '<span class="resvtag" title="Published on the Daily List; its number would not clear today\'s bar">List then</span>' : "")) : h; }).join("")}</div>`;
   return run("list", items) + run("res", resItems);
 }
 function listReview(){
@@ -6923,16 +7022,24 @@ function listReview(){
   const tally = ds => ds.reduce((a, d) => [a[0] + d.won, a[1] + d.won + d.lost], [0, 0]);
   const ldays = days.filter(d => d.items.length);
   const [w7, n7] = tally(ldays.slice(0, 7)), [wa, na] = tally(ldays);
+  // the whole record both ways (daylist.py bar_record): always both, whichever is drawn
+  const BR = (window.__DAY_LIST__ || {}).barRecord || {}, was = (BR.was || {}).all, now = (BR.now || {}).all, nb = histNow();
+  const nf = v => v.toLocaleString("en-GB");
+  const histNote = was && now ? `<div class="histbar">${histSwitch()}<p>The list's bar went up on 26 December. ${nb
+      ? "Past days here are drawn under today's bar: the picks we published, at the numbers we published, that would still make the list. The others sit in the reserve, marked List then."
+      : "Past days here are drawn as they were published."}</p></div>` : "";
   const tile = (label, w, n, note) => n ? `<div class="${w / n >= .8 ? "good" : "bad"}"><span>${label}</span><b>${w} / ${n}</b>
       <small>${pct(w / n)}% landed${note ? " · " + note : ""}</small></div>` : "";
+  const whole = was && now ? [["As published, all time", was], ["Under today's bar, all time", now]].map(([l, t]) =>
+    tile(l, t.won, t.n, `quoted ${pct(t.quoted)}%`)).join("") : "";
   const st = x => x.status === "won" ? mark(true) : x.status === "lost" ? mark(false)
     : `<div class="mark wait">${x.status === "void" ? "void" : x.status === "started" ? (x.waiting ? "due" : "live") : "–"}</div>`;
   const row = (x, i) => `<div class="xrow lrow${i%2?" alt":""}${x.status === "lost" ? " miss" : ""}">
       <div class="lg">${x.sport}</div>
       <div class="tm"><b>${x.home}</b> v <b>${x.away}</b><small>${x.comp}</small></div>
-      <div class="tp"><span>Picked</span>${x.pick} <em>${pct(x.conf)}%</em></div>
+      <div class="tp"><span>Picked</span>${x.pick} <em>${pct(x.conf)}%</em>${x.status === "won" || x.status === "lost" || x.status === "void" ? pastOdds(x.od || oddsOf(x.sk, x.home, x.away, x.pick, day.date)) : ""}</div>
       <div class="tw"><span>${x.status === "won" || x.status === "lost" ? "Result" : x.status === "void" ? "Void" : x.status === "started" ? (x.waiting ? "Result due" : "In play") : "To play"}</span>${x.res}<small>${x.small}</small></div>
-      <div class="conf"><span class="tier t${TK[x.tier] ?? 0}">${x.tier || ""}</span>${x.grp === "list" ? hillPast(x.sk, x.home, x.away, day.date) : ""}</div>
+      <div class="conf"><span class="tier t${TK[x.tier] ?? 0}">${x.tier || ""}</span>${["won", "lost", "void"].includes(x.status) ? "" : hillPast(x.sk, x.home, x.away, day.date)}</div>
       ${st(x)}</div>`;
   const sports = [...new Set(day.items.map(x => x.sport))];
   // 23 Nov 2026 (UX release 2): the shared Confidence filter, on this day's rows only; the
@@ -6946,10 +7053,11 @@ function listReview(){
   return `<div class="lede" style="margin-top:22px"><h2>The Daily List, day by day</h2>
       <p>Every pick that made the Daily List, across all sports, with how it went. Only picks
       published before the start are graded; today's list stays as it stood before each game began.</p></div>
-    <div class="scoreline" style="margin-top:14px">${tile("Last 7 list days", w7, n7)}${tile("Every list day here", wa, na)}
+    ${histNote}
+    <div class="scoreline" style="margin-top:14px">${whole}${tile("Last 7 list days", w7, n7)}${tile("Every list day here", wa, na)}
       ${tile(fmtShort(day.date), day.won, day.won + day.lost, day.open ? `${day.open} still to finish` : "")}${bookTile()}</div>
     ${bandTable()}
-    ${listHonesty(days)}
+    ${listHonesty(days, histNote && nb ? " that clear today's bar" : "")}
     ${trustMap()}
     ${daysGlance(days, day.date)}
     ${dayRibbon("results", days.map(d => ({d: d.date, n: d.items.length ? `${d.won}/${d.won + d.lost}${d.open ? "+" + d.open : ""}` : "–", none: !d.items.length})), day.date)}
@@ -7022,7 +7130,9 @@ function daysGlance(days, sel){
   const all = ds.reduce((a, d) => [a[0] + d.won, a[1] + d.won + d.lost], [0, 0]);
   return `<section class="glance dglance" aria-label="Days at a glance">
     <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick${bandOf("list") === "all" ? "" : ` at ${BANDS.find(b => b.k === bandOf("list")).label}`} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
-    <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map(line).join("")}</div>
+    <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map((r, i) => {
+      const at = ((window.__DAY_LIST__ || {}).barNow || {}).from;    // the day the bar moved, between the days either side of it
+      return (at && r.d.date < at && (!i || rows[i - 1].d.date >= at) ? `<div class="dg-mark"><span>26 Dec: the bar went up and the ratings changed. ${histNow() ? "Days below are drawn under today's bar." : "Days below are as published."}</span></div>` : "") + line(r); }).join("")}</div>
     <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span>${GL_TIER_KEY}<span>Times are your local time</span></div>
   </section>`;
 }
@@ -7036,7 +7146,7 @@ function resBoardClick(e){
 // The board picker: the Daily List, then every sport, three to a row
 function resGrid(){
   const rec = x => x && x.n ? `${x.correct}/${x.n}` : "";
-  const ld = listReviewDays().reduce((a, d) => [a[0] + d.won, a[1] + d.won + d.lost], [0, 0]);
+  const ld = listReviewDays(true).reduce((a, d) => [a[0] + d.won, a[1] + d.won + d.lost], [0, 0]);
   const cells = [["list", "Daily List", ld[1] ? `${ld[0]}/${ld[1]}` : ""],
     ["football", "Football", rec(R && R.overall)], ["tennis", "Tennis", rec(TT && TT.overall)]];
   Object.entries((SD && SD.sports) || {}).forEach(([k, sp]) =>
@@ -9483,8 +9593,10 @@ $("#views").addEventListener("click", e=>{
 
 $("#footer").innerHTML = `
   <p><b>How the numbers are made.</b> Football: a Dixon-Coles adjusted Poisson model over attack and
-  defence ratings, with the FIFA ranking for internationals. Tennis: surface Elo, with the ATP ranking
-  for men's matches. NFL, baseball, basketball and rugby: Elo per sport. Every model is tested on games
+  defence ratings, from goals and, in 19 European divisions, shots, with the FIFA ranking for
+  internationals. Tennis: surface Elo that reads how clearly a match was won. NFL, baseball, basketball
+  and rugby: Elo per sport, with a points rating beside it in college football and the bookmakers' line
+  in college basketball and the NBA. Every model is tested on games
   it was never tuned on before anything is shown, and every row says how often calls at its level
   landed. Rows marked <b>flagged</b> are ones the model is partly blind to and drop a tier; flagged
   before kick-off, never after.</p>
@@ -9493,7 +9605,7 @@ $("#footer").innerHTML = `
   <a href="https://www.football-data.co.uk">football-data.co.uk</a>; bookmaker prices from football-data.co.uk
   and API-Football; world rankings from FIFA, ATP and
   WTA; tennis history from Jeff Sackmann's archive.</p>
-  <p>This is a model, not a tip sheet. It is the model's own independent read; the betting market
+  <p>This is a model, not a tip sheet. Outside basketball it is the model's own independent read; the betting market
   sees team news it does not, and on average prices matches better.</p>`;
 
 /* ---------- the emails on the Mailer tab (25 Nov 2026, Douglas) ----------
