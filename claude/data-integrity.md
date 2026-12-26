@@ -367,3 +367,14 @@ No matcher, `LIVE_NAMES` or `nametest.py` change: nothing real to fix. A note, n
 1,064 rows, dates 19-25 Dec. Checked: duplicates (same league, same pair), same team twice a day, dates, name matches. nametest.py all clear.
 - No same-date duplicates. Teams twice in a day are different clubs or women's v men's sides (Arsenal, Le Havre, PSG, Villa, Palermo), all in different leagues.
 - Six pairs repeat in one API-Football league on two dates 1-3 days apart (Cameroon af.813 x4, af.411, Suriname af.568 Voorwaarts v Leo Victor, which was single-dated on 18 Dec). All below the list, none on a card. The feed does not say which date is real, so none is dropped; `build.repeat_pairs` now logs them ("repeat pair:") so a later session can read the API-Football day file when the cache is present. If one date is proved a phantom, drop it in `af_rows_from` only on that evidence.
+
+
+## 26 Dec 2026 check of predictions/2026-12-26.json (Cory)
+
+495 rows, dates 26 Dec to 1 Jan. `nametest.py` all clear. Checked: duplicates, same team twice a day, kick-off UTC day against row date, repeat pairs.
+- No same-league same-date duplicates, no reversed pairs, 0 rows whose kick-off UTC day differs from the row date.
+- "Qatar" twice on 27 Dec is two different sides: Saudi Arabia v Qatar (friendly, national team) and Qatar v UMM Salal (afc.677, the club). Left alone.
+- **Mufulira Wanderers** (af.400, 30 Dec) has two fixtures at the same 13:00 UTC kick-off (v Chirundu Utd, v Red Arrows), in the file since 24 Dec. A club cannot play twice at once, so one is a feed error; API-Football gives no way to say which, so neither is dropped (Rule 6: no guessing).
+- Two repeat pairs in one league, 1-3 days apart (the `build.repeat_pairs` case from 19 Dec): Stade Renard v Aigle Royal de Moungo (af.411, 27 and 30 Dec), Al Talaba v Mosul (af.542, 28 and 29 Dec). Below the list, none on a card.
+
+No matcher, `LIVE_NAMES` or `nametest.py` change: nothing provable to fix. A note, not a change. If a later session can read the API-Football day file, a same-club same-kick-off double booking in `af_rows_from` is the one rule the evidence would support.
