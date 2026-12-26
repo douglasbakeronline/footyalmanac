@@ -57,6 +57,36 @@
   ],
   "verdict": "clear"
  },
+ "Celtic v Motherwell|Celtic": {
+  "at": "2026-12-26T02:37:03Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Captain Callum McGregor is a doubt with a knee injury, while Mika Baur, Alistair Johnston and Callum Osmand are out; Motherwell's Joe Hodge is a doubt and Alex Paulsen returns from suspension.",
+  "numbers": "Celtic are second with 43 points from 18 games, 44 scored and 16 conceded, and have won four in a row across competitions. Motherwell are eighth with 20 points from 19, 22 scored and 28 conceded, and won their last game 2-0 at Dundee.",
+  "reads": 1,
+  "reason": "Celtic have won four straight and sit second; the captain's knee doubt and three long-term absences don't stop them.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "PREVIEW | Celtic vs Motherwell: team news, lineups, predictions (Scottish Premiership 26/12)",
+    "url": "https://sports.yahoo.com/soccer/articles/preview-celtic-vs-motherwell-team-142000020.html"
+   },
+   {
+    "title": "Scottish Premiership Table",
+    "url": "https://www.skysports.com/scottish-premiership-table"
+   },
+   {
+    "title": "Celtic v Motherwell: Team news",
+    "url": "https://1news.me/article/43e731d4-b442-440f-b23d-e34841b0e615"
+   },
+   {
+    "title": "Celtic News Today: McGregor Doubt, O'Neill Charge, Motherwell Test (26 December)",
+    "url": "https://thefalse9.com/2026/12/celtic-news-today-26-december-2026.html"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Huddersfield Town v Blackpool|Huddersfield Town": {
   "at": "2026-12-26T01:08:37Z",
   "call": "doubt",
