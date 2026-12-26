@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-free-source-check: Free-source check for uncovered leagues, nothing added (tag pending)
+
+**What changed:** a dated line in `claude/data-expansion-plan.md` only.
+**Evidence:** openfootball 2026-27 `de.3.json` and `pt.2.json` return 404; ESPN `ger.3` and `uae.1` scoreboards return 400. Same as 12 Dec. No free, automatable source exists for the 3. Liga, Liga Portugal 2, UAE or Poland 2.
+**Files:** claude/data-expansion-plan.md, RELEASES.md
+**Not changed:** all code, sources, the Daily List rules.
+**Roll back:** `git revert` the commit.
+
+
 ## 2026-12-26-card-return-note: Card return task, not acted on (tag pending)
 
 **What changed:** a dated note only (`claude/card-return-task-stopped-2026-12-26.md`).
