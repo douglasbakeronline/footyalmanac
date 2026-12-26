@@ -28,7 +28,6 @@ import tune as T  # noqa: E402
 
 FIT = ("2022-23", "2023-24", "2024-25", "2025-26")
 CHECK = "2026-27"
-KINDS = {"all": ("HS", "AS"), "target": ("HST", "AST")}
 _table, _strength = E.build_table, E.strength_from_table
 
 
@@ -46,18 +45,11 @@ def walk(data, season, mix=None, **params):
             continue
         key = lambda r: (r["date"], r["home"], r["away"])
         if mix:
-            conv = {k: sum(r["hg"] + r["ag"] for r in prior) / max(sum(sum(r[k]) for r in prior), 1) for k in mix}
+            conv = X.conversion(prior)
             by = {key(r): r for r in prior + test}
 
             def build(matches):
-                t = _table(matches)
-                for row in t.values():
-                    row["xGF"] = row["xGA"] = 0.0
-                for d, h, a, hg, ag in matches:
-                    r, left = by[(d, h, a)], 1 - sum(mix.values())
-                    x = [left * g + sum(m * r[k][i] * conv[k] for k, m in mix.items()) for i, g in enumerate((hg, ag))]
-                    t[h]["xGF"] += x[0]; t[h]["xGA"] += x[1]; t[a]["xGF"] += x[1]; t[a]["xGA"] += x[0]
-                return t
+                return X.add(_table(matches), matches, {i: by[m[:3]] for i, m in enumerate(matches)}, conv, mix)
             E.build_table, E.strength_from_table = build, lambda t, k=None: _strength(t, k, shots=True)
         try:
             rows = [(lh, la, 0 if g[3] > g[4] else 1 if g[3] == g[4] else 2) for g, lh, la, _ in R.replay_league(
@@ -89,10 +81,7 @@ def strong(raw, cal, lo):
 
 def load(code, season):
     text = O._get(O.HIST_URL.format(yy=O._yy(season), div=X.CODES[code]))
-    a, b = (X.parse(text, code, c) for c in KINDS.values())
-    t = {(r["date"], r["home"], r["away"]): (r["sh"], r["sa"]) for r in b}
-    return sorted((dict(r, all=(r["sh"], r["sa"]), target=t[(r["date"], r["home"], r["away"])])
-                   for r in a if (r["date"], r["home"], r["away"]) in t), key=lambda r: r["date"])
+    return sorted(X.parse(text, code), key=lambda r: r["date"])
 
 
 def main():
@@ -117,7 +106,7 @@ def main():
     more = [trial(best[1], **p) for p in ({"shrink": 1.0}, {"shrink": 2.0}, {"blend_k": 3.0}, {"blend_k": 4.0}, {"blend_k": 9.0},
                                           {"form_cap": 0.0}, {"shrink": 2.0, "blend_k": 4.0}, {"shrink": 1.0, "blend_k": 9.0})]
     pick = min([best, *more], key=lambda x: x[0])
-    for name, (l, mix, params, cal) in {"LIVE CODE (shots.MIX, all shots)": trial({"all": X.MIX}), "best mix": best, "best of all": pick}.items():
+    for name, (l, mix, params, cal) in {"LIVE (shots.py)": (*trial(X.MIX, shrink=X.SHRINK)[:3], X.CALIBRATION), "best of all": pick}.items():
         print(f"\n3. {name}: {mix} {params} curve {cal}")
         raws = {s: walk(data, s, mix, **params) for s in (*FIT, CHECK)}
         for s in (*FIT, CHECK):
@@ -127,7 +116,7 @@ def main():
             print(f"  {s}: {g:+.4f}, p(worse) {pw:.3f}, picked {acc0:.2%} -> {acc1:.2%}; on the live curve "
                   f"{T.paired(T.score_raw(raws[s], cal=live)[0], old)[0]:+.4f}")
         every = {n: [x for s in (*FIT, CHECK) for x in r[s]] for n, r in (("goals", base), ("shots", raws))}
-        for lo in (0.65, 0.70, 0.75, 0.80, 0.85, 0.88, 0.90):
+        for lo in (0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.88, 0.90):
             print(f"    {lo:.0%}+ all five: goals {strong(every['goals'], live, lo)} | shots {strong(every['shots'], cal, lo)}"
                   f" | this season {strong(raws[CHECK], cal, lo)}")
         old, new = T.score_raw(base[CHECK], cal=live)[0], T.score_raw(raws[CHECK], cal=cal)[0]

@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      - shots.py
       - tools/shots_rating_eval.py
       - .github/workflows/shots-rating-eval.yml
 permissions:
@@ -22,6 +23,27 @@ jobs:
       - shell: bash
         run: python3 tools/shots_rating_eval.py 2>&1 | tee shots-rating-eval.log
         timeout-minutes: 60
+      # the same ratings through the real build: which leagues pair, and what moves
+      - shell: bash
+        env:
+          API_FOOTBALL_KEY: ""
+        run: |
+          python3 build.py --days 3 --no-odds 2>&1 | grep -i "shots\|error\|traceback" || true
+          python3 - <<'PY'
+          import json
+          D = json.load(open("data.json"))
+          print("LIST", D["list"]["minShots"], D["list"]["shots"])
+          def walk(x):
+              if isinstance(x, dict):
+                  if "confidence" in x and "home" in x: yield x
+                  else:
+                      for v in x.values(): yield from walk(v)
+              elif isinstance(x, list):
+                  for v in x: yield from walk(v)
+          for g in sorted(walk(D), key=lambda g: -g["confidence"]):
+              if g.get("shots") and g["confidence"] >= 0.55:
+                  print(g["league"], g["date"], g["home"]["name"], "v", g["away"]["name"], g["p"], g["confidence"], "LIST" if g.get("list") else "", "celtic" if g.get("celtic") else "")
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: shots-rating-eval

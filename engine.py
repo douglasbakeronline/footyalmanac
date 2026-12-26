@@ -1039,7 +1039,7 @@ def _tau(x, y, lh, la, rho=RHO):
     return 1.0
 
 
-def temper(h, d, a, T=None):
+def temper(h, d, a, T=None, cal=None):
     """Flatten probabilities toward equal thirds by temperature T, then
     renormalise. T=1 leaves them untouched.
 
@@ -1047,9 +1047,10 @@ def temper(h, d, a, T=None):
     written, and the flat constant otherwise.
     """
     if T is None:
-        if CALIBRATION:
+        cal = cal or CALIBRATION      # a rating with a curve of its own passes it (shots.py)
+        if cal:
             c = max(h, d, a)
-            T = min(max(CALIBRATION["a"] + CALIBRATION["b"] * (c - 0.45), 0.6), 2.0)
+            T = min(max(cal["a"] + cal["b"] * (c - 0.45), 0.6), 2.0)
         else:
             T = TEMPERATURE
     if T == 1.0:
@@ -1083,14 +1084,14 @@ def expected_goals(att_h, def_h, att_a, def_a, mu, tier=1,
 
 
 def match_probabilities(att_h, def_h, att_a, def_a, mu, tier=1,
-                        form_h=1.0, form_a=1.0, adj_h=1.0, adj_a=1.0):
+                        form_h=1.0, form_a=1.0, adj_h=1.0, adj_a=1.0, cal=None):
     """Return probabilities, expected goals and the likeliest scoreline."""
     lh, la = expected_goals(att_h, def_h, att_a, def_a, mu, tier=tier,
                             form_h=form_h, form_a=form_a, adj_h=adj_h, adj_a=adj_a)
-    return probabilities_from_xg(lh, la)
+    return probabilities_from_xg(lh, la, cal=cal)
 
 
-def probabilities_from_xg(lh, la):
+def probabilities_from_xg(lh, la, cal=None):
     """The Dixon-Coles grid and calibration for given expected goals."""
     ph = [_pois(i, lh) for i in range(MAX_GOALS + 1)]
     pa = [_pois(i, la) for i in range(MAX_GOALS + 1)]
@@ -1119,7 +1120,7 @@ def probabilities_from_xg(lh, la):
                 over25 += p
 
     home, draw, away = home / total, draw / total, away / total
-    home, draw, away = temper(home, draw, away)
+    home, draw, away = temper(home, draw, away, cal=cal)
     # Two-way markets get their own, milder temperature: the over-confidence
     # measured on the 1X2 grid does not transfer directly to a binary question.
     btts = _shrink(btts / total)

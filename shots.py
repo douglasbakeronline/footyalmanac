@@ -5,7 +5,9 @@ A goal is a rare, noisy event; a side's shots say sooner how good it is. For
 the divisions football-data.co.uk covers with shot counts, a side's goals for
 and against become
 
-    (1 - MIX) x goals + MIX x shots x the division's goals a shot last season
+    0.50 x goals + 0.35 x all shots + 0.15 x shots on target
+
+(MIX; each kind of shot at what the division scored from one last season)
 
 in last season's table and in this one's, for the ratings alone: results,
 points, form, the table a reader sees and every graded score stay as played.
@@ -23,24 +25,30 @@ import io
 import odds as O
 
 ON = True
-MIX = 0.5
-COLS = ("HS", "AS")
+# Chosen on four pooled past seasons (27,271 fixtures), the curve refitted beside
+# every candidate; judged on 2026-27: -0.0082 log loss, p(worse) 0.00, 3,022
+# fixtures, and better in each of the five seasons.
+KINDS = {"all": ("HS", "AS"), "target": ("HST", "AST")}
+MIX = {"all": 0.35, "target": 0.15}
+SHRINK = 1.0               # engine.SHRINK_FULL_SEASON is 4 on goals alone: shots settle sooner
+CALIBRATION = {"a": 1.0, "b": -0.35}    # this rating's own curve; calibration.json stays the goals model's
 PRIOR_SHARE = 0.90
 CURRENT_SHARE = 0.60       # the files are posted twice a week, so the last round may lag
 MIN_CURRENT = 10           # fewer results than this say nothing about the pairing
 CODES = {code: div for div, code in O.DIVS.items()}
+ACTIVE = set()             # leagues this build rates on shots (build.py)
 
 
-def parse(text, code, cols=COLS):
-    """[{"code", "date", "home", "away", "hg", "ag", "sh", "sa"}] for each
-    finished match with both shot counts."""
+def parse(text, code):
+    """[{"code", "date", "home", "away", "hg", "ag", "all", "target"}] for each
+    finished match with every shot count; a kind is (home, away)."""
     out = []
     for r in csv.DictReader(io.StringIO((text or "").lstrip("\ufeff"))):
         d = O._date(r.get("Date") or "")
         h, a = (r.get("HomeTeam") or "").strip(), (r.get("AwayTeam") or "").strip()
         try:
             row = {"code": code, "date": d, "home": h, "away": a, "hg": int(r["FTHG"]), "ag": int(r["FTAG"]),
-                   "sh": int(r[cols[0]]), "sa": int(r[cols[1]])}
+                   **{k: (int(r[c[0]]), int(r[c[1]])) for k, c in KINDS.items()}}
         except (KeyError, TypeError, ValueError):
             continue
         if d and h and a:
@@ -56,10 +64,10 @@ def fetch(code, season, log=None):
 
 
 def conversion(rows):
-    """Goals a shot over a season's rows, None without any."""
-    n = sum(r["sh"] + r["sa"] for r in rows)
+    """{kind: goals a shot} over a season's rows, None without any."""
     g = sum(r["hg"] + r["ag"] for r in rows)
-    return g / n if n and g else None
+    n = {k: sum(sum(r[k]) for r in rows) for k in KINDS}
+    return {k: g / v for k, v in n.items()} if g and all(n.values()) else None
 
 
 def paired(code, matches, rows):
@@ -69,16 +77,17 @@ def paired(code, matches, rows):
     return {i: r for i, r in got.items() if (r["hg"], r["ag"]) == (matches[i][3], matches[i][4])}
 
 
-def add(table, matches, pairs, conv, mix=MIX):
+def add(table, matches, pairs, conv, mix=None):
     """Put each side's blended goals on its table row ("xGF", "xGA"), which
     engine.strength_from_table(shots=True) reads. Everything else on the row
     is left alone."""
+    mix = MIX if mix is None else mix
     for row in table.values():
         row["xGF"] = row["xGA"] = 0.0
     for i, (_, h, a, hg, ag) in enumerate(matches):
         s = pairs.get(i)
-        xh = (1 - mix) * hg + mix * s["sh"] * conv if s else hg
-        xa = (1 - mix) * ag + mix * s["sa"] * conv if s else ag
+        xh, xa = (((1 - sum(mix.values())) * g + sum(m * s[k][side] * conv[k] for k, m in mix.items())) if s else g
+                  for side, g in enumerate((hg, ag)))
         table[h]["xGF"] += xh
         table[h]["xGA"] += xa
         table[a]["xGF"] += xa

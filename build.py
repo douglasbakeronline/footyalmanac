@@ -16,6 +16,7 @@ import engine as E
 import sources as S
 from bands import band_rate
 import rankings as RK
+import shots as X
 
 # The global split-year season, from today's date (engine.current_season;
 # 25 Oct 2026, bug 6). ALMANAC_SEASON still overrides it for a replay.
@@ -143,6 +144,11 @@ NEW_BOARD_ONLY = {"en.faq"} | set(S.AF_NEW)   # AF_NEW: Croatia, Hungary, Serbia
 # of 2,236 (2025) and 80.0% of 765 (2026 so far); 70%+ 79.1% / 75.8% fails.
 ACCURACY_BANDS_AFX = [{"from": 0.45, "hit": 0.5838, "n": 29687, "quoted": 0.5709}, {"from": 0.5, "hit": 0.6261, "n": 20677, "quoted": 0.6132}, {"from": 0.55, "hit": 0.6695, "n": 13872, "quoted": 0.657}, {"from": 0.6, "hit": 0.7121, "n": 9156, "quoted": 0.7003}, {"from": 0.65, "hit": 0.7483, "n": 5916, "quoted": 0.7425}, {"from": 0.7, "hit": 0.7908, "n": 3662, "quoted": 0.7849}, {"from": 0.75, "hit": 0.8229, "n": 2236, "quoted": 0.8239}, {"from": 0.8, "hit": 0.853, "n": 1272, "quoted": 0.8628}, {"from": 0.85, "hit": 0.8997, "n": 628, "quoted": 0.9036}]
 LIST_MIN_AFX = 0.85     # 0.75 until 26 Dec 2026, see LIST_MIN
+# A league rated on shots (shots.py): 88%, where five replayed seasons landed 169
+# of 189 (89%, quoted 91%); 85%+ landed 86%. claude/shots-rating-2026-12-26.md.
+LIST_MIN_SHOTS = 0.88
+# How those leagues' calls landed on the same five seasons (2022-23 to 2026-27).
+ACCURACY_BANDS_SHOTS = [{"from": 0.65, "hit": 0.7516, "n": 3342, "quoted": 0.741}, {"from": 0.7, "hit": 0.7916, "n": 2102, "quoted": 0.781}, {"from": 0.75, "hit": 0.8237, "n": 1282, "quoted": 0.818}, {"from": 0.8, "hit": 0.852, "n": 716, "quoted": 0.853}, {"from": 0.85, "hit": 0.8605, "n": 337, "quoted": 0.888}]
 
 
 def accuracy_for(conf, intl, ranked=False, league=None):
@@ -163,6 +169,8 @@ def accuracy_for(conf, intl, ranked=False, league=None):
         return None                      # new competitions, no replay yet (NEW_BOARD_ONLY)
     if league in S.AF_EXTRA:
         return tag(band_rate(conf, ACCURACY_BANDS_AFX), "2025, wider leagues")
+    if league in X.ACTIVE:
+        return tag(band_rate(conf, ACCURACY_BANDS_SHOTS), "2022-26, shots and goals")
     if league in NO_LIST:
         return tag(band_rate(conf, ACCURACY_BANDS_STEP3), "2025-26, step 3")
     if intl and ranked:
@@ -173,6 +181,41 @@ def accuracy_for(conf, intl, ranked=False, league=None):
     if c and c["n"] >= 30:
         return tag(c, "2026-27")
     return tag(band_rate(conf, ACCURACY_BANDS["league"]["fit"]), "2025-26")
+
+
+def shot_ratings(prior_used, played_rows, fetch=None):
+    """({league: last season's ratings}, {league: this season's}) from shots as
+    well as goals, and X.ACTIVE set to the leagues that have both. Each league
+    passes or fails whole (shots.league), and says which in the build log. A
+    fault here only ever puts a league back on goals."""
+    prior, cur = {}, {}
+    X.ACTIVE.clear()
+    if not X.ON:
+        return prior, cur
+    fetch = fetch or X.fetch
+    codes = [c for c in X.CODES if c in prior_used]
+    def read(c):
+        try:
+            return c, fetch(c, prior_used[c][0]), fetch(c, E.LEAGUES[c].get("season", SEASON)), None
+        except Exception as e:
+            return c, [], [], f"not read ({type(e).__name__})"
+    with cf.ThreadPoolExecutor(max_workers=4) as pool:
+        got = list(pool.map(read, codes))
+    off = []
+    for c, last_rows, now_rows, why in got:
+        last, now = prior_used[c][1], played_rows.get(c, [])
+        pp, cp, conv, no = X.league(c, last, now, last_rows, now_rows)
+        why = why or no
+        if why:
+            off.append(f"{c} ({why})")
+            continue
+        prior[c] = E.strength_from_table(X.add(E.build_table(last), last, pp, conv), k=X.SHRINK, shots=True)
+        cur[c] = E.strength_from_table(X.add(E.build_table(now), now, cp, conv), k=X.SHRINK, shots=True) if now else {}
+        X.ACTIVE.add(c)
+        print(f"  shots {c}: {len(pp)} of {len(last)} last season, {len(cp)} of {len(now)} this season", file=sys.stderr)
+    print(f"  shots: {len(X.ACTIVE)} league(s) rated on shots and goals"
+          + (f"; on goals alone: {', '.join(off)}" if off else ""), file=sys.stderr)
+    return prior, cur
 
 
 def list_eligible(g):
@@ -322,6 +365,8 @@ def list_reason(g):
     bar = LIST_MIN["intlRanked" if g.get("rankAdjusted") else ("intl" if intl else "league")]
     if g["league"] in S.AF_EXTRA:
         bar = LIST_MIN_AFX
+    if g.get("shots"):
+        bar = LIST_MIN_SHOTS
     if cup:
         bar = max(CUP_LIST["bar"], LIST_MIN["league"])
     if pick == "d":
@@ -2162,6 +2207,7 @@ def main():
     # ---- ratings -----------------------------------------------------------
     prior_ratings, prior_tables, league_mu = {}, {}, {}
     partial_prior, prior_log, prior_label = {}, [], {}
+    prior_used = {}                    # code -> (season, its matches) when the prior is one season (shots.py)
     prior_end = {}                     # last date in the prior a league is rated from (cup_replay)
     for code, seasons in history.items():
         season_used, ms, share, expected, newer_ms = pick_prior(code, seasons, log=prior_log)
@@ -2201,6 +2247,7 @@ def main():
         else:
             prior_tables[code] = tbl
             prior_ratings[code] = E.strength_from_table(tbl)
+            prior_used[code] = (season_used, ms)
             league_mu[code] = E.league_goal_rate(tbl)
     # Loud, because the whole cost of this fault was that it was silent.
     for line in prior_log:
@@ -2232,6 +2279,12 @@ def main():
         # Shrunk, not raw. A one-match sample must regress hard toward the
         # league average before it is allowed anywhere near a rating.
         cur_ratings[code] = E.strength_from_table(tbl) if played else {}
+
+    # Ratings from shots as well as goals, for league fixtures in the divisions
+    # football-data.co.uk counts shots for (shots.py, 26 Dec 2026). Kept apart
+    # from the goals ratings, which cups, Europe and every other league still
+    # use and were tested on. A league that cannot be paired keeps its goals.
+    prior_shots, cur_shots = shot_ratings(prior_used, played_rows)
 
     # A club stuck on zero games while the rest of its division has moved on
     # is the exact symptom a stale cached fixture file produces: openfootball
@@ -2334,7 +2387,7 @@ def main():
             _cup_div[(team, comp)] = now
         return _cup_div[(team, comp)], src
 
-    def rating_for(team, code):
+    def rating_for(team, code, on_shots=False):
         """Prior (carried across divisions if needed) blended with this season.
 
         There are two namespaces in play and they are not interchangeable. The
@@ -2346,7 +2399,8 @@ def main():
         """
         src, prior_name = domestic_of(team, code)
         if src and src in prior_ratings and prior_name in prior_ratings[src]:
-            prior = E.transfer_rating(prior_ratings[src][prior_name], src, code)
+            last = (prior_shots.get(src) or {}).get(prior_name) if on_shots else None
+            prior = E.transfer_rating(last or prior_ratings[src][prior_name], src, code)
             carried = (src != code)
         else:
             prior = {"att": 1.0, "def": 1.0}
@@ -2366,16 +2420,16 @@ def main():
             cur_name = S.match_team(team, set(ct))
         row = ct.get(cur_name) if cur_name else None
         played = row["P"] if row else 0
-        cur = cur_ratings.get(code, {}).get(cur_name) if cur_name else None
+        cur = (cur_shots if on_shots else cur_ratings).get(code, {}).get(cur_name) if cur_name else None
         return E.blend(prior, cur, played), carried, played, src, prior_name, cur_name
 
-    def team_block(team, code):
+    def team_block(team, code, on_shots=False):
         # prior_name is the club under openfootball's spelling, team is the
         # name the fixture list gave. Using the latter here was marking clubs
         # whose rating had just been resolved successfully as having no season
         # on file, which flagged the fixture, cost it a confidence tier and
         # threw away its form.
-        rating, carried, played, src, prior_name, cur_name = rating_for(team, code)
+        rating, carried, played, src, prior_name, cur_name = rating_for(team, code, on_shots)
         prow = prior_tables.get(src, {}).get(prior_name) if src else None
         if prow is None and played == 0:
             _unrated_why[(team, code)] = unrated_why(src, prior_name, cur_name, team)
@@ -2653,8 +2707,9 @@ def main():
                 hb, hr = international_block(r["home"], women=is_women)
                 ab, ar = international_block(r["away"], women=is_women)
             else:
-                hb, hr = team_block(r["home"], h_league)
-                ab, ar = team_block(r["away"], a_league)
+                on_shots = code in X.ACTIVE
+                hb, hr = team_block(r["home"], h_league, on_shots)
+                ab, ar = team_block(r["away"], a_league, on_shots)
             fh = E.form_factor(hb["form"])
             fa = E.form_factor(ab["form"])
             adj_h = hb["adj"] or {}
@@ -2729,7 +2784,8 @@ def main():
                 lh_s, la_s = E.league_home(code)     # home-advantage.json, 1.0 when absent
                 p = E.match_probabilities(rh["att"], rh["def"], ra["att"], ra["def"],
                                           mu, tier=meta["tier"], form_h=fh, form_a=fa,
-                                          adj_h=lh_s, adj_a=la_s)
+                                          adj_h=lh_s, adj_a=la_s,
+                                          cal=X.CALIBRATION if code in X.ACTIVE else None)
 
             if is_intl:
                 # "Evidence" and Celtic's Law both describe things specific to
@@ -2855,6 +2911,7 @@ def main():
                 "unrated": unrated,
                 "rankAdjusted": bool(p.get("rankAdjusted")),
                 "modelConfidence": (round(p["modelConfidence"], 4) if p.get("modelConfidence") else None),
+                **({"shots": True} if code in X.ACTIVE else {}),   # rated on shots as well as goals
                 "celtic": ({"reasons": reasons, "early": early} if reasons else None),
             })
 
@@ -2998,7 +3055,7 @@ def main():
         # 10 Nov 2026: the Edge flag's legs as accumulators on the football-data
         # seasons (tools/card_legs_history.py edgeAccas), for the Bets tab
         "edgeTested": edge_tested(),
-        "list": {"min": LIST_MIN["league"], "minIntl": LIST_MIN["intl"], "backtest": LIST_BACKTEST},
+        "list": {"min": LIST_MIN["league"], "minIntl": LIST_MIN["intl"], "minShots": LIST_MIN_SHOTS if X.ACTIVE else None, "shots": sorted(X.ACTIVE), "backtest": LIST_BACKTEST},
         "days": days,
         "model": {
             "blendK": E.BLEND_K, "formCap": E.FORM_MAX, "rho": E.RHO, "temperature": E.TEMPERATURE,
@@ -3035,7 +3092,7 @@ def main():
              "p": g["p"], "xg": g["xg"], "score": g["score"],
              "btts": g["btts"], "over25": g["over25"],
              "confidence": g["confidence"], "celtic": bool(g["celtic"]),
-             "unrated": g["unrated"],
+             "unrated": g["unrated"], **({"shots": True} if g.get("shots") else {}),
              # fixed at publication, so the list is graded on what it said
              "list": g["list"], "reserve": g["reserve"], "why": g.get("why"),
              # archived so the prices a reader saw can be graded later
