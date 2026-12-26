@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-card-gaps-note: Card empty days, no filler tested (tag pending)
+
+**What changed:** a dated note only (`claude/card-empty-days-stopped-2026-12-26.md`). No code, no number.
+**Evidence:** the planner's 22 of 53 empty days ran to 24 Dec, when Douglas stopped the Card (`CARD_ON` False) and retired the slip. CLAUDE.md bars any session from turning it back on, changing a Card constant or acting on a Card tripwire without asking him. The fillers named (`m7opp7`, `m7short`, Championship-tier leagues) were already read: `m7opp5` / `m7opp7` lead mostly by sitting out, `m7short` / `m7cap160` fail on both football-data seasons, the filler (`fillwide`) was switched off 11 Nov. Loosening a rule to fill days is the opposite of what those reads support.
+**Files:** `claude/card-empty-days-stopped-2026-12-26.md`, `RELEASES.md`.
+**Not changed:** every Card constant, replay and record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-26-history: tennis on how matches were won, past days under today's bar, recorded odds (tag pending)
 
 **For a reader.** Tennis ratings now move further on a 6-1 6-2 than on three tie-breaks. The men's bar is 88%. College football is back on the Daily List at 90%. How it went, At a glance and the Daily List's past days are drawn under today's bar, with "As published" one tap away and both totals always shown. Every finished game shows the odds recorded for the pick before it started, or says none were. The Analysis page, How the list works, the footer, the emails' key and the README describe the site as it is now.
