@@ -33,7 +33,7 @@ all sports: a pick qualifies only if calls at its level landed ≥80% in
 testing on games never tuned on (`sports.list_threshold`), plus football's
 blind-spot exclusions and no draws, no tennis qualifying rounds, and a
 ranked international must clear its bar before the FIFA ranking too. Raised
-from 75% on 29 Sep 2026 at Douglas's request (`claude/ranking-review.md`). Every
+from 75% on 29 Sep 2026 at Douglas's request (`claude/ranking-review.md`). Since 26 Dec 2026 the bars are 85% everywhere, rugby 90% and the shots-rated football leagues 88% (`claude/near-certain-2026-12-26.md`). Every
 row shows its tested rate (tennis: the live own-band rate once a band has 30 graded picks, else no chip, 26 Oct 2026). See `claude/multi-sport.md`. It is the
 model's own independent read, with no bookmaker input, by Douglas's decision; since 9 Dec 2026, also his decision, an Elo-sport game's rating may be the learning loop's (`learn.py`: today a college basketball game with a money line is rated at the bookmakers' fair chance, and since 24 Dec 2026 an NBA game at a blend of the model and that chance, the model's own number kept beside it, `claude/learning-loop-2026-12-09.md`).
 The full board sits one tap behind it.
@@ -891,7 +891,7 @@ far, on `groupings-record.json` at 9 Nov (41 full-rule groups) and
 - No dark theme. The flag sprite covers every country code in `engine.LEAGUES`
   (126 symbols since 21 Nov 2026: the API-Football-only countries through `engine.EXTRA_ISO` / `iso_of`, `FLAG_ONLY` keeping their clubs out of continental cups as before); a new country needs a symbol and an `EXTRA_ISO` entry, and `tests/test_flags.py` fails CI until it has both. Rows end their league or sport name with the sport's emoji (`sportEmoji`), and a football league with 50+ graded picks landing 1.5+ standard errors under the model carries a ⚠️ with its record on hover (`build.unpredictable_leagues`, `cautionMark`; Douglas chose 1.5 over 2, 21 Nov 2026; `claude/flags-emoji-caution-2026-11-21.md`).
 
-- 227 wider leagues from API-Football (`af-leagues.json`, `engine.AF_EXTRA`): tier 2, own bands, list bar 75% (`build.LIST_MIN_AFX`), out of the calibration fit. National League, North and South also come from `AF` now.
+- 227 wider leagues from API-Football (`af-leagues.json`, `engine.AF_EXTRA`): tier 2, own bands, list bar 85% since 26 Dec 2026 (`build.LIST_MIN_AFX`), out of the calibration fit. National League, North and South also come from `AF` now.
 - English step 3 (four leagues, `sources.AF`) is on the board and reserve, never the Daily List: replayed below the bar (`build.NO_LIST`).
 - The Daily List shows every pick that clears the bar (no cap since 8 Oct
   2026: the records grade every list-flagged pick, and 10 Oct had 36). The
