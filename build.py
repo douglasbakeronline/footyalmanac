@@ -64,14 +64,23 @@ if os.path.exists(_ABS_FILE):
 # not three in four. By the same rule on the same bands: leagues 80% (2025/26
 # 84.0% of 131; 2026/27 has 10, too few), internationals 75% (2026 81.6% of
 # 49), ranked internationals 75% (2026 84.3% of 89; 2022-24 82.6% of 483).
-LIST_MIN = {"league": 0.80, "intl": 0.75,
+# 26 Dec 2026, Douglas: "The daily list has to be near guaranteed winners from
+# all sports fixtures", with no bookmaker input: 85% for every football pick
+# (leagues were 80%, internationals 75%, the wider leagues 75%). The published
+# record to 25 Dec at 85%+: 77 of 83, against 72 of 85 at 80-85% and 83 of 110
+# at 75-80%. The core leagues' replay does not back it up: 85%+ landed 24 of 36
+# and 5 of 6 there, no better than 80%+, so football is the sport where a high
+# number is worth least and its picks are for reading, not trusting blind.
+# What drops out goes to the reserve. claude/near-certain-2026-12-26.md.
+LIST_MIN = {"league": 0.85, "intl": 0.85,
             # an international adjusted by the FIFA ranking (rankings.py): the
             # ranking model's own test, 60%+ landed 77.8% of 536 in 2025 and
             # 75.3% of 190 in 2026. An out-of-time check (29 Sep 2026, weights
             # frozen, Oct 2022 - Oct 2024, the years FIFA's public history
             # covers) landed 73.7% of 949 at 60%+ and 76.5% of 791 at 65%+,
             # so at the old 75% target the bar was 65%; at 80% it is 75%.
-            "intlRanked": 0.75}
+            "intlRanked": 0.85}
+RANK_OWN_MIN = 0.75      # what a ranked international needs on the model's own number
 # A ranked international must also clear the unranked bar on the model's own
 # number, before the FIFA ranking moved it. Where both reads agreed at 75%+,
 # 88.2% of 288 landed (ranktest.py, 2022-24); where only the ranking carried
@@ -133,7 +142,7 @@ NEW_BOARD_ONLY = {"en.faq"} | set(S.AF_NEW)   # AF_NEW: Croatia, Hungary, Serbia
 # 2025 replay, and their own list bar by the shared rule: 75%+ landed 82.3%
 # of 2,236 (2025) and 80.0% of 765 (2026 so far); 70%+ 79.1% / 75.8% fails.
 ACCURACY_BANDS_AFX = [{"from": 0.45, "hit": 0.5838, "n": 29687, "quoted": 0.5709}, {"from": 0.5, "hit": 0.6261, "n": 20677, "quoted": 0.6132}, {"from": 0.55, "hit": 0.6695, "n": 13872, "quoted": 0.657}, {"from": 0.6, "hit": 0.7121, "n": 9156, "quoted": 0.7003}, {"from": 0.65, "hit": 0.7483, "n": 5916, "quoted": 0.7425}, {"from": 0.7, "hit": 0.7908, "n": 3662, "quoted": 0.7849}, {"from": 0.75, "hit": 0.8229, "n": 2236, "quoted": 0.8239}, {"from": 0.8, "hit": 0.853, "n": 1272, "quoted": 0.8628}, {"from": 0.85, "hit": 0.8997, "n": 628, "quoted": 0.9036}]
-LIST_MIN_AFX = 0.75
+LIST_MIN_AFX = 0.85     # 0.75 until 26 Dec 2026, see LIST_MIN
 
 
 def accuracy_for(conf, intl, ranked=False, league=None):
@@ -314,7 +323,7 @@ def list_reason(g):
     if g["league"] in S.AF_EXTRA:
         bar = LIST_MIN_AFX
     if cup:
-        bar = CUP_LIST["bar"]
+        bar = max(CUP_LIST["bar"], LIST_MIN["league"])
     if pick == "d":
         return "draw"
     if p[pick] < bar:
@@ -324,11 +333,11 @@ def list_reason(g):
         # the replay passed those ties too, at their own bar.
         rs = g["celtic"].get("reasons") or []
         cross_only = cup and rs and all(r.startswith(CUP_CROSS) for r in rs)
-        if not (cross_only and CUP_LIST.get("cross") and p[pick] >= CUP_LIST["crossBar"]):
+        if not (cross_only and CUP_LIST.get("cross") and p[pick] >= max(CUP_LIST["crossBar"], LIST_MIN["league"])):
             return "celtic"
     if g["unrated"]:
         return "unrated"
-    if g.get("rankAdjusted") and (g.get("modelConfidence") or 0) < LIST_MIN["intl"]:
+    if g.get("rankAdjusted") and (g.get("modelConfidence") or 0) < RANK_OWN_MIN:
         return "rankOnly"
     for t in (g["home"], g["away"]):
         if t["played"] is not None and not t["last"]:

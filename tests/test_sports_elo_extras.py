@@ -103,7 +103,8 @@ class HomeAdvantageByPool(unittest.TestCase):
 class Registered(unittest.TestCase):
     def test_extras(self):
         self.assertEqual(sports.sport_extras("ncaab"), {"earlyK": 1.5, "earlyN": 6, "oppMix": 1.0})
-        self.assertEqual(sports.sport_extras("cfb"), {"earlyK": 1.5, "earlyN": 4, "oppMix": 1.0})
+        self.assertEqual(sports.sport_extras("cfb"),
+                         {"earlyK": 1.5, "earlyN": 4, "oppMix": 1.0, "points": sports.POINTS["cfb"]})
         self.assertEqual(sports.sport_extras("rugby"), {"earlyK": 2.0, "earlyN": 6, "hfaPool": {"club": 150}})
         for s in ("nfl", "nba", "mlb"):
             self.assertEqual(sports.sport_extras(s), {})

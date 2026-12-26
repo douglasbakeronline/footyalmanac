@@ -92,7 +92,13 @@ RESERVE_MIN = 0.62   # the list's reserve floor, Firm, as football and tennis
 # own bands do not: 70-75% landed 71.3% (fit, n=101) and 78.0% (check, n=168),
 # 75-80% landed 73.8% (n=84) and 76.9% (n=108); 80-85% landed 87.7% and
 # 87.4%. Live List 7-11 Oct: 70-80% won 11 of 17, 80%+ 10 of 12.
-LIST_FLOOR = {"cfb": 0.80}
+# 26 Dec 2026, Douglas: "The daily list has to be near guaranteed winners from
+# all sports fixtures", with no bookmaker input. The floor goes to the level
+# whose calls landed about nine in ten on both replayed seasons, sport by
+# sport (fit 2024-25 / check 2025-26): college basketball 85%+ 91% / 93%, NBA
+# 85%+ 89% / 88%, NFL 85%+ 9 of 11 / 12 of 12, rugby 90%+ 92% / 94% (its 85%+
+# 88% / 89%). claude/near-certain-2026-12-26.md.
+LIST_FLOOR = {"cfb": 0.85, "nba": 0.85, "nfl": 0.85, "ncaab": 0.85, "rugby": 0.90}
 # Sports kept off the Daily List on their live record (19 Oct 2026), as tennis
 # was on 15 Oct: their picks from RESERVE_MIN go to the reserve instead.
 # College football's List picks won 30 of 41 against 33.6 expected (27 Sep to
@@ -627,6 +633,27 @@ HFA_POOL = {"rugby": {"club": 150}}
 HFA_POOL_MIN_N = 250
 
 
+# An attack and a defence rating in points beside the Elo (26 Dec 2026, Douglas:
+# "work within the variables of each sport to determine an accurate rating").
+# The Elo knows who won and by how much; this knows how a side scores and what
+# it concedes, each against what the opponent's own numbers said to expect.
+# `lr` is how far one game moves it, `regress` the summer pull, `sd` the
+# sport's typical winning margin (an error past 2 x sd counts as 2 x sd) and
+# `elo` and `w` the weights of the Elo's log-odds and of the expected margin (in
+# sds). The two overlap, so the Elo's share comes down: added on top at full
+# weight, college football's 80%+ picks landed well under their quote.
+# Chosen on 2024-25, then judged on games never fitted on, the curve refitted:
+# college football check 2025-26 0.5253 -> 0.5175 log loss (p(worse) 0.00,
+# 1,032 games), this season to 25 Dec 0.5631 -> 0.5549 (0.00, 810), 80%+ picks
+# on or above their quote in both. Failed and left out: the NBA (check -0.0007,
+# p(worse) 0.39; this season +0.0041), rugby (check -0.0043, this season
+# +0.0030), the NFL and college basketball (under the gate). Rest days,
+# back-to-backs and last-five form failed in all five sports.
+# tools/points_rating_eval.py, claude/near-certain-2026-12-26.md.
+POINTS = {"cfb": {"lr": 0.15, "regress": 0.15, "sd": 23.7, "elo": 0.72, "w": 0.69}}
+POINTS_DRIFT = 0.01    # how fast the pool's scoring level and home edge follow the games
+
+
 def sport_extras(sport):
     """The per-sport additions to the Elo parameters, as sports.json carries
     them: the early K, the summer pull's target and a home advantage by pool."""
@@ -635,7 +662,55 @@ def sport_extras(sport):
         out["oppMix"] = OPP_MIX[sport]
     if sport in HFA_POOL:
         out["hfaPool"] = dict(HFA_POOL[sport])
+    if sport in POINTS:
+        out["points"] = dict(POINTS[sport])
     return out
+
+
+class Points:
+    """Attack and defence in points, walked one game at a time (POINTS)."""
+
+    def __init__(self, p):
+        self.p = p
+        self.t = {}       # (pool, team id) -> [attack, defence, last date]
+        self.level = {}   # pool -> [points a side a game, home edge]
+
+    def get(self, pool, team, when):
+        e = self.t.setdefault((pool, team), [0.0, 0.0, when])
+        if (datetime.fromisoformat(when[:10]) - datetime.fromisoformat(e[2][:10])).days > OFFSEASON_DAYS:
+            e[0] *= 1 - self.p["regress"]
+            e[1] *= 1 - self.p["regress"]
+            e[2] = when     # once per break, as Elo.get
+        return e
+
+    def expect(self, g):
+        """(home points, away points) the ratings expect. Defence is points
+        conceded above the level, so it adds to the other side's score."""
+        h, a = self.get(g["pool"], g["h"], g["when"]), self.get(g["pool"], g["a"], g["when"])
+        mu, edge = self.level.get(g["pool"], (0.0, 0.0))
+        half = 0.0 if g["neutral"] else edge / 2
+        return mu + half + h[0] + a[1], mu - half + a[0] + h[1]
+
+    def shift(self, g):
+        """What the expected margin adds to the Elo's log-odds of a home win."""
+        eh, ea = self.expect(g)
+        return self.p["w"] * (eh - ea) / self.p["sd"]
+
+    def update(self, g):
+        lv = self.level.setdefault(g["pool"], [(g["hs"] + g["as"]) / 2, 0.0])
+        eh, ea = self.expect(g)
+        cap, lr = 2 * self.p["sd"], self.p["lr"]
+        xh = max(-cap, min(cap, g["hs"] - eh))
+        xa = max(-cap, min(cap, g["as"] - ea))
+        h, a = self.t[(g["pool"], g["h"])], self.t[(g["pool"], g["a"])]
+        h[0] += lr * xh
+        a[1] += lr * xh
+        a[0] += lr * xa
+        h[1] += lr * xa
+        h[2] = a[2] = g["when"]
+        lv[0] += POINTS_DRIFT * ((g["hs"] + g["as"]) / 2 - lv[0])
+        if not g["neutral"]:
+            lv[1] += POINTS_DRIFT * ((g["hs"] - g["as"]) - (eh - ea))
 
 
 def hfa_of(p, pool):
@@ -649,6 +724,7 @@ class Elo:
         self.r = {}       # (pool, team id) -> [elo, last date, games]
         self.season = {}  # (pool, team id) -> games since the last summer break
         self.opp = {}     # (pool, team id) -> [sum of opponents' ratings, games] since the break (oppMix)
+        self.points = Points(p["points"]) if p.get("points") else None
 
     def get(self, pool, team, when):
         k = (pool, team)
@@ -669,13 +745,23 @@ class Elo:
             self.opp[k] = [0.0, 0]
         return e
 
-    def predict(self, g):
+    def elo_only(self, g):
         eh = self.get(g["pool"], g["h"], g["when"])
         ea = self.get(g["pool"], g["a"], g["when"])
         return p_home(eh[0], ea[0], hfa_of(self.p, g["pool"]), g["neutral"]), eh, ea
 
+    def predict(self, g):
+        """(chance of a home win, home entry, away entry): the Elo's number,
+        moved by the points rating where the sport carries one."""
+        ph, eh, ea = self.elo_only(g)
+        if self.points:
+            z = self.points.p["elo"] * _logit(ph) + self.points.shift(g)
+            ph = 1 / (1 + math.exp(-max(min(z, 30), -30)))
+        return ph, eh, ea
+
     def update(self, g):
-        ph, eh, ea = self.predict(g)
+        said = self.predict(g)[0]
+        ph, eh, ea = self.elo_only(g)     # the Elo learns from its own number
         if self.p.get("oppMix"):
             # each side's rating before the game, for the other's summer target
             for t, r in (((g["pool"], g["h"]), ea[0]), ((g["pool"], g["a"]), eh[0])):
@@ -700,7 +786,9 @@ class Elo:
             e[2] += 1
         for t in ((g["pool"], g["h"]), (g["pool"], g["a"])):
             self.season[t] = self.season.get(t, 0) + 1
-        return ph
+        if self.points:
+            self.points.update(g)
+        return said
 
 
 def replay(games, p):

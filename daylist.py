@@ -500,7 +500,7 @@ def coverage(day, archives, here=HERE, now=None):
             if k == "football":
                 why = it.get("why") or "older"
             elif k == "tennis":
-                why = "boardOnly" if t_off else "below" if (it.get("confidence") or 0) < 0.75 else "rule"
+                why = "boardOnly" if t_off else "below" if (it.get("confidence") or 0) < 0.85 else "rule"
             else:
                 bar = (sp_cfg.get(k) or {}).get("listMin")
                 why = "boardOnly" if bar is None else "below" if (it.get("confidence") or 0) < bar else "rule"
