@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-card-opp-fifth-read: Card legs with the opposition under 6, fifth read (tag pending)
+
+**What changed:** a dated note only (`claude/card-opp-under6-fifth-read-2026-12-26.md`). No code, no number.
+**Evidence:** live 59 of 90 v 66.7 expected (z -1.9) is the same gap read four times already; the football-data seasons show no deficit under 6 and a surplus from 7, `m7opp7` fails the gate (p(worse) 0.83). The Card is stopped (24 Dec, Douglas), so no Card constant changes without asking him.
+**Files:** `claude/card-opp-under6-fifth-read-2026-12-26.md`, `RELEASES.md`.
+**Not changed:** every Card constant, replay and record.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-26-card-gaps-note: Card empty days, no filler tested (tag pending)
 
 **What changed:** a dated note only (`claude/card-empty-days-stopped-2026-12-26.md`). No code, no number.
