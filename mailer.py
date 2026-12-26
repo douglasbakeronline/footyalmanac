@@ -688,7 +688,7 @@ def welcome_emails():
               label_bar("Short", f"a price under {SHORT_PRICE:.2f}") +
               _p("A short pick lands as often as quoted but pays so little it adds almost nothing to a slip.", 14, INK2, "padding-top:8px"))
     row_key = (key_row("90%", "The Sports Almanac model's chance the pick wins.") +
-               key_row("tested 84%", "How often picks at this level landed in testing, on games the Sports Almanac model was never tuned on. A pick only reaches the list when that figure is 80% or better.") +
+               key_row("tested 84%", "How often picks at this level landed in testing, on games the Sports Almanac model was never tuned on. A pick only reaches the list when that figure is about nine in ten.") +
                key_row("Hill 1.25", "William Hill's price, for reference. Avg means the average across UK books where Hill has none.") +
                key_row("⭐", "Likely winner: a list pick that also clears a short set of extra checks, such as no bookmakers' warning against it.") +
                key_row("Won / Lost", "Picks already played show their result, so nothing is hidden."))
@@ -730,7 +730,7 @@ def daily_email(day, src=None, with_scale=False, now=None):
         nailed = next((it for it in items if it.get("star")), None)
         if any(it.get("star") for it in items):
             inner.append(_p(f"⭐ marks a likely winner: a list pick that passes every check the record backs (football under {WIN_FB_MAX:.2f}, "
-                            "no college away, neutral or behind .500 pick, no tennis under 80%, nothing the bookmakers rate 5 or more points lower).", 12, MUTE, "padding-top:10px"))
+                            "no college away, neutral or behind .500 pick, nothing the bookmakers rate 5 or more points lower).", 12, MUTE, "padding-top:10px"))
             text.append(f"\n* likely winner. Most nailed on: {nailed['pick']} ({pct(nailed['confidence'])}).")
         checked = news_line(items)
         inner.append(_p(E(checked), 12, INK2, "padding-top:10px")); text.append("\n" + checked)

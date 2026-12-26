@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-history: tennis on how matches were won, past days under today's bar, recorded odds (tag pending)
+
+**For a reader.** Tennis ratings now move further on a 6-1 6-2 than on three tie-breaks. The men's bar is 88%. College football is back on the Daily List at 90%. How it went, At a glance and the Daily List's past days are drawn under today's bar, with "As published" one tap away and both totals always shown. Every finished game shows the odds recorded for the pick before it started, or says none were. The Analysis page, How the list works, the footer, the emails' key and the README describe the site as it is now.
+
+**Evidence.** Tennis on 2026, never used to choose anything: women -0.0039 log loss, p(worse) 0.02 on 3,797 matches, 85%+ calls 245 of 267 to 393 of 432; men -0.0015, 0.09 on 2,730, 88%+ 108 of 116. College football 90%+: 62 of 66, 90 of 94, and 56 of 60 this season. Record: 1,274 of 1,429 list picks as published, 928 of 997 that clear today's bar. Odds: 9,509 of 11,411 finished games since 10 Nov have one.
+
+**Files.** `tune_tennis.py`, `build_tennis.py`, `tennis.json`, `sports.py`, `sports.json`, `daylist.py`, `index.html`, `analysis.html`, `mailer.py`, `README.md`, `tools/tennis_dominance_eval.py`, `tools/shots_rating_eval.py`, tests.
+
+**Not changed.** No past pick, number or grade. No bookmaker input added. The second round of football tests found nothing worth shipping.
+
+**Roll back.** `git revert` the merge. For tennis alone, revert `tennis.json` with it: a file without `slope` prices as before.
+
 ## 2026-12-26-shots: football rated on shots as well as goals (tag pending)
 
 **What changed:** league games in 19 European divisions are rated on goals, shots and shots on target, not goals alone. Their Daily List bar is 88%.

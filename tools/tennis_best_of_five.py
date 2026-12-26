@@ -29,7 +29,7 @@ def matches(cache):
                 if not score or "W/O" in score or "Walkover" in score or not (r.get("best_of") or "").isdigit():
                     continue
                 out.append({"date": r["tourney_date"], "surface": r["surface"] or "Hard", "winner": r["winner_name"],
-                            "loser": r["loser_name"], "retired": " RET" in score, "below": below, "bo": int(r["best_of"])})
+                            "loser": r["loser_name"], "retired": " RET" in score, "below": below, "games": TT.games_won(score), "bo": int(r["best_of"])})
     out.sort(key=lambda x: (x["date"], not x["below"]))
     return out
 
@@ -37,8 +37,8 @@ def matches(cache):
 def main(cache):
     rows = matches(cache)
     c = json.load(open(os.path.join(ROOT, "tennis.json")))["atp"]["constants"]
-    lost = TT.run_elo(rows, c["surfaceWeight"], c["kBase"], c["retirementWeight"])[0]
-    p = [BT.dampen(math.exp(-x), BT.CONFIDENCE_SHRINK["atp"]) for x in lost]
+    lost = TT.run_elo(rows, c["surfaceWeight"], c["kBase"], c["retirementWeight"], dom=c.get("dominance", 0.0))[0]
+    p = [BT.live_number(math.exp(-x), "atp", c) for x in lost]
     for y in ("2023", "2024", "2025", "2026"):
         ix = [i for i, m in enumerate(rows) if m["date"].startswith(y) and not m["below"] and m["bo"] == 5]
         live, new = [-math.log(p[i]) for i in ix], [-math.log(BT.five_from_three(p[i])) for i in ix]

@@ -46,7 +46,7 @@ data the constant search never saw.
 
 Standard library only, like the rest of the project.
 """
-import argparse, csv, io, json, math, os, random, sys, urllib.request
+import argparse, csv, io, json, math, os, random, re, sys, urllib.request
 from datetime import date as _date, datetime as _dt, timedelta as _td
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -114,7 +114,7 @@ def load_tour(tour, cache_dir, extra=True):
                 "level": r["tourney_level"], "winner": r["winner_name"],
                 "loser": r["loser_name"], "retired": " RET" in score,
                 "w_rank": r.get("winner_rank"), "l_rank": r.get("loser_rank"),
-                "below": below,
+                "below": below, "games": games_won(score), "bestOf": int(r["best_of"]),
             })
     rows.sort(key=lambda x: (x["date"], not x["below"]))   # a week's qualifying before its main draw
     return rows
@@ -124,11 +124,45 @@ def load_tour(tour, cache_dir, extra=True):
 # Elo
 # ---------------------------------------------------------------------------
 
+# How clearly a match was won moves the ratings too (26 Dec 2026, Douglas: "work
+# within the variables of each sport"): 6-1 6-1 says more than 7-6 6-7 7-6. The
+# update is scaled by the winner's share of the games around the usual 58%,
+# DOMINANCE setting how strongly, between DOM_BOUNDS. The ratings then spread
+# further, so each tour carries the slope that brings its numbers back
+# (`slope`, on the log-odds, in place of the old pull towards a coin flip).
+# Chosen on 2023-25 (the women's 1.0 over 1.5, level there within 0.0002, as
+# the gentler of the two), then judged on 2026, the archive to June and ESPN's
+# results since: ATP -0.0015 log loss, p(worse) 0.09 (2,730 matches), WTA
+# -0.0039, 0.02 (3,797). tools/tennis_dominance_eval.py,
+# claude/tennis-dominance-2026-12-26.md.
+DOMINANCE = {"atp": 0.5, "wta": 1.0}
+SLOPE = {"atp": 0.85, "wta": 0.95}
+DOM_BOUNDS = (0.3, 2.0)
+USUAL_SHARE = 0.58
+
+
+def games_won(score):
+    """(the winner's games, the loser's) from a score with the winner first,
+    tie-break points left out; None when there is no score to read."""
+    sets = re.findall(r"(\d+)-(\d+)", re.sub(r"\([^)]*\)|\[[^\]]*\]", "", score or ""))
+    w, l = sum(int(a) for a, _ in sets), sum(int(b) for _, b in sets)
+    return (w, l) if w + l else None
+
+
+def dominance(games, strength, retired=False):
+    """What a result's rating update is multiplied by; 1.0 without a score or
+    for a match that was not finished."""
+    if not strength or not games or retired:
+        return 1.0
+    share = (games[0] + 3) / (games[0] + games[1] + 6)
+    return min(max(1 + strength * (share - USUAL_SHARE) / 0.1, DOM_BOUNDS[0]), DOM_BOUNDS[1])
+
+
 def dynamic_k(matches_played, k_base):
     return k_base / ((matches_played + 5) ** 0.4)
 
 
-def run_elo(matches, surface_weight, k_base, retirement_weight, start=1500.0):
+def run_elo(matches, surface_weight, k_base, retirement_weight, start=1500.0, dom=0.0):
     """Returns per-match pre-match log-loss (the winner's predicted
     probability, log-scored) plus the final overall/surface ratings."""
     overall, surf, n_matches = {}, {}, {}
@@ -145,7 +179,7 @@ def run_elo(matches, surface_weight, k_base, retirement_weight, start=1500.0):
 
         nw, nl = n_matches.get(w, 0), n_matches.get(l, 0)
         kw, kl = dynamic_k(nw, k_base), dynamic_k(nl, k_base)
-        wt = retirement_weight if m["retired"] else 1.0
+        wt = (retirement_weight if m["retired"] else 1.0) * dominance(m.get("games"), dom, m["retired"])
 
         e_ow = 1.0 / (1.0 + 10 ** ((ol - ow) / 400.0))
         overall[w] = ow + kw * wt * (1 - e_ow)
@@ -156,6 +190,12 @@ def run_elo(matches, surface_weight, k_base, retirement_weight, start=1500.0):
         n_matches[w], n_matches[l] = nw + 1, nl + 1
 
     return losses, overall, surf, n_matches
+
+
+def sloped(p, slope):
+    """A chance with its log-odds multiplied by `slope`."""
+    p = min(max(p, 1e-9), 1 - 1e-9)
+    return 1.0 / (1.0 + ((1 - p) / p) ** slope)
 
 
 def rank_baseline_loss(m, p_favorite=0.65):
@@ -192,7 +232,11 @@ def tune_and_validate(matches, verbose, label):
                     best = (loss, sw, kb, rw)
     _, sw, kb, rw = best
 
-    losses, overall, surf, n_matches = run_elo(matches, sw, kb, rw)
+    # the sweep above picks its constants on plain results, as it always has;
+    # the ratings that ship also read how clearly each match was won
+    dom, slope = DOMINANCE[label.lower()], SLOPE[label.lower()]
+    losses, overall, surf, n_matches = run_elo(matches, sw, kb, rw, dom=dom)
+    losses = [-math.log(max(sloped(math.exp(-x), slope), 1e-12)) for x in losses]
     check_losses = [losses[i] for i in final_idx]
     hit = sum(1 for i in final_idx if losses[i] < -math.log(0.5))
     base_losses = [rank_baseline_loss(matches[i]) for i in final_idx]
@@ -221,11 +265,35 @@ def tune_and_validate(matches, verbose, label):
         for k, v in verdict["gates"].items():
             print(f"    {'PASS' if v else 'FAIL'}  {k}")
 
-    ratings = {p: {"overall": round(e, 1),
-                    **{f"surface_{s}": round(v, 1) for (pl, s), v in surf.items() if pl == p},
-                    "matches": n_matches.get(p, 0)}
-               for p, e in overall.items()}
-    return verdict, ratings, {"surfaceWeight": sw, "kBase": kb, "retirementWeight": rw}
+    return verdict, ratings_of(overall, surf, n_matches), {"surfaceWeight": sw, "kBase": kb, "retirementWeight": rw, "dominance": dom, "slope": slope}
+
+
+def ratings_of(overall, surf, n_matches):
+    """run_elo's final ratings as tennis.json holds them."""
+    out = {p: {"overall": round(e, 1)} for p, e in overall.items()}
+    for (p, s), v in surf.items():
+        out[p][f"surface_{s}"] = round(v, 1)
+    for p in out:
+        out[p]["matches"] = n_matches.get(p, 0)
+    return out
+
+
+def rerate(cache_dir, path=os.path.join(HERE, "tennis.json")):
+    """tennis.json's ratings walked again with the fitted constants on file and
+    today's DOMINANCE and SLOPE. No constant is swept."""
+    with open(path) as f:
+        doc = json.load(f)
+    for t in ("atp", "wta"):
+        rows, c = load_tour(t, cache_dir), doc[t]["constants"]
+        c.update(dominance=DOMINANCE[t], slope=SLOPE[t])
+        _, overall, surf, n = run_elo(rows, c["surfaceWeight"], c["kBase"], c["retirementWeight"], dom=c["dominance"])
+        if archive_boundary(rows)["through"] != doc[t]["archive"]["through"] or set(overall) != set(doc[t]["ratings"]):
+            sys.exit(f"{t}: the archive is not the one tennis.json was fitted on; run --fit")
+        new = ratings_of(overall, surf, n)
+        doc[t]["ratings"] = {p: new[p] for p in doc[t]["ratings"]}
+        print(f"{t}: {len(new)} players rated again, constants {c}")
+    with open(path, "w") as f:
+        json.dump(doc, f, separators=(",", ":"))
 
 
 def run(cache_dir, verbose=True):
@@ -259,8 +327,13 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--boundary", action="store_true",
                     help="add the archive boundary to tennis.json without refitting")
+    ap.add_argument("--rerate", action="store_true",
+                    help="walk tennis.json's ratings again with the constants on file and today's DOMINANCE")
     ap.add_argument("--cache", default=os.path.join(HERE, ".tenniscache"))
     args = ap.parse_args()
+    if args.rerate:
+        rerate(args.cache)
+        return
     if not (args.report or args.fit or args.boundary):
         ap.error("nothing to do: pass --report, --fit or --boundary")
 

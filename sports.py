@@ -98,14 +98,20 @@ RESERVE_MIN = 0.62   # the list's reserve floor, Firm, as football and tennis
 # sport (fit 2024-25 / check 2025-26): college basketball 85%+ 91% / 93%, NBA
 # 85%+ 89% / 88%, NFL 85%+ 9 of 11 / 12 of 12, rugby 90%+ 92% / 94% (its 85%+
 # 88% / 89%). claude/near-certain-2026-12-26.md.
-LIST_FLOOR = {"cfb": 0.85, "nba": 0.85, "nfl": 0.85, "ncaab": 0.85, "rugby": 0.90}
+# College football back on the list the same day at 90%+, on its new rating
+# (POINTS, below): 90%+ landed 62 of 66 and 90 of 94 on the two replayed
+# seasons and 56 of 60 on this one, never used to choose anything; at 85%+ this
+# season it lands 119 of 135 (88%), short of the other sports.
+LIST_FLOOR = {"cfb": 0.90, "nba": 0.85, "nfl": 0.85, "ncaab": 0.85, "rugby": 0.90}
 # Sports kept off the Daily List on their live record (19 Oct 2026), as tennis
 # was on 15 Oct: their picks from RESERVE_MIN go to the reserve instead.
 # College football's List picks won 30 of 41 against 33.6 expected (27 Sep to
 # 18 Oct), and 9 of 12 at the 80% bar since 13 Oct against a mean quote of
 # 86.9%; in the Odds groups its legs landed 70.4% against 85.4% quoted.
-# Probabilities are unchanged. Remove a sport here to put it back.
-LIST_OFF = {"cfb"}
+# Probabilities are unchanged. Add a sport here to take it off.
+# 26 Dec 2026: college football is back on, at 90% (LIST_FLOOR): the calls that
+# took it off came from a rating it no longer uses.
+LIST_OFF = set()
 
 
 # A college pick away from home, or on a neutral court, is marked Away or

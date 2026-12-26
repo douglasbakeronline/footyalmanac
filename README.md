@@ -32,7 +32,7 @@ on it:
    board with an honest probability. A fixture the model can't rate is flagged,
    never guessed.
 2. **Reliability of the Daily List:** every List pick comes from a level whose
-   calls landed **at least 80%** in testing, on games the model was never
+   calls landed **about nine times in ten** in testing, on games the model was never
    tuned on. The live record must keep landing close to what it quotes.
 3. **Honesty:** a quoted 80% should land about 80% of the time, on the live
    record, in every band and every sport. A gap between quoted and landed is
@@ -80,29 +80,28 @@ not live.
 
 ## Sports and their Daily List bars
 
-One rule for every sport: the lowest confidence whose calls landed at least
-80% in every held-out window (at least 30 games each). The bar differs by sport
-because the evidence does.
+One aim for every sport: the bar sits where calls landed about nine times in
+ten on seasons the model was tested on (26 Dec 2026; four in five before). It
+differs by sport because the evidence does.
 
 | Sport | Model | List bar | Notes |
 |---|---|---|---|
-| Football leagues (main set) | Dixon-Coles Poisson + calibration curve | 80% | no draw picks; blind-spot fixtures (Celtic's Law) excluded |
-| Wider API-Football leagues (227) | same, own bands | 75% (`build.LIST_MIN_AFX`) | tier 2, kept out of the calibration fit |
-| Men's internationals | own ratings + FIFA ranking | 75%, and 75% before the ranking | |
+| Football leagues rated on shots (19 European divisions) | Dixon-Coles Poisson on goals and shots + calibration curve | 88% (`build.LIST_MIN_SHOTS`) | no draw picks; blind-spot fixtures (Celtic's Law) excluded |
+| Other football leagues, wider API-Football leagues, internationals | same, on goals; internationals with the FIFA ranking | 85% | the wider leagues stay out of the calibration fit |
 | English step 3, domestic cups, U21, new leagues | | not on the List | board and reserve only, until a replay passes |
-| Tennis (ATP, WTA) | surface-blended Elo + ATP ranking | **off the List** (`build_tennis.LIST_ON`) | since 15 Oct 2026; main-draw calls from 62% go to the reserve |
-| College football | Elo | 80% (`sports.LIST_FLOOR`) | backtest found 70%; own bands below 80% missed |
-| NFL, WNBA | Elo | 80% | |
-| NBA | Elo | 75% | |
-| Rugby union, college basketball | Elo | 70% | watch: their 70-75% bands are weaker in testing |
+| Men's tennis | surface-blended Elo with match dominance, best of five at Grand Slams | 88% | the ATP ranking is shown, never used |
+| Women's tennis | same | 85% | |
+| College football | Elo with an attack and defence rating in points | 90% | back on the List on 26 Dec 2026 |
+| NBA | Elo, blended with the bookmakers' line (`learn.py`) | 85% | |
+| College basketball | Elo; rated at the bookmakers' line once there is one (`learn.py`) | 85% | |
+| NFL, WNBA | Elo | 85% | |
+| Rugby union | Elo | 90% | |
 | Baseball (MLB), rugby league (NRL) | Elo | not on the List | strongest calls don't land often enough |
 | Ice hockey (NHL) | Elo | unpublished | doesn't beat backing the home side |
 
 The sport bars live in `sports.json` (written by `sports.py --tune`), raised by
 `sports.LIST_FLOOR`; football's are in `build.LIST_MIN`; tennis's are in
-`build_tennis.LIST_MIN`. Every List pick is shown, with no cap. Rows display a
-tested rate; note that it's the cumulative band (all calls at or above that
-level), which can read higher than the pick's own 5-point band.
+`build_tennis.LIST_MIN`. Every List pick is shown, with no cap.
 
 ## The Odds tab (`groupings.py`)
 
@@ -229,6 +228,8 @@ ships; none is a licence to skip the gates.
 
 ## Recent decisions (newest first; details in `RELEASES.md`)
 
+- 26 Dec 2026: List bars raised to 85-90% by sport; football leagues rated on shots, tennis on how clearly matches were won, college football on points and back on the List; past days drawn under today's bar, with the record as published beside it; recorded odds on every finished game.
+- 24 Dec 2026: the Card and the slip stopped.
 - 19 Oct 2026: Odds tab groups use honest chances and bookmaker-priced legs only (#47).
 - 19 Oct 2026: The Odds API prices tennis and rugby legs on the Odds tab (#44), with the key passed to the groupings step only (#45).
 - 15 Oct 2026: tennis off the Daily List on both tours (#43).
@@ -237,14 +238,8 @@ ships; none is a licence to skip the gates.
 
 ## Known stale notes
 
-- `CLAUDE.md` and some `claude/` notes still describe tennis on the List at 80%
-  or 75%; it is off (see `build_tennis.LIST_ON`).
-- `AGENTS.md` says "no new services or API keys"; The Odds API was added at the
-  owner's request on 19 Oct 2026, for the Odds tab only.
-- `CLAUDE.md` describes the Odds tab's estimate rule (at most two estimates);
-  estimates are now never grouped.
-- Only the owner edits `CLAUDE.md` and `AGENTS.md`. Agents report drift in
-  their PR instead.
+- The figures under "Where it stands" and the list under "Where the biggest
+  improvements are" date from October 2026. The Analysis page is live.
 
 ## Limitations
 

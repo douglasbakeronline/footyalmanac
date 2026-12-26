@@ -54,15 +54,15 @@ class ResultsToApply(unittest.TestCase):
             res(5, "2026-07-01", "Dee Dune", "Cat Clay", winner="Cat Clay"),
         ]
         todo, counts = self.apply(rows)
-        self.assertEqual(todo, [("Cat Clay", "Ann Able", False), ("Cat Clay", "Dee Dune", False),
-                                ("Bea Bold", "Ann Able", False)])
+        self.assertEqual(todo, [("Cat Clay", "Ann Able", False, None), ("Cat Clay", "Dee Dune", False, None),
+                                ("Bea Bold", "Ann Able", False, None)])
         self.assertEqual(counts, {"applied": 3, "unmatched": 0, "archive": 1, "walkover": 0, "retired": 0})
 
     def test_a_retirement_is_applied_and_marked(self):
         rows = [res(1, "2026-07-01", "Cat Clay", "Dee Dune", note="Clay (X) bt Dune (Y) 6-4 3-1 ret"),
                 res(2, "2026-07-02", "Cat Clay", "Dee Dune", note="Clay (X) bt Dune (Y) 6-4 6-3")]
         todo, counts = self.apply(rows)
-        self.assertEqual(todo, [("Cat Clay", "Dee Dune", True), ("Cat Clay", "Dee Dune", False)])
+        self.assertEqual(todo, [("Cat Clay", "Dee Dune", True, (9, 5)), ("Cat Clay", "Dee Dune", False, (12, 7))])
         self.assertEqual(counts["retired"], 1)
 
     def test_walkovers_and_unrated_players_are_left_out(self):
@@ -76,7 +76,7 @@ class ResultsToApply(unittest.TestCase):
         rows = [res(1, "2026-07-01", "Cat Clay", "Dee Dune"),
                 res(2, "2026-10-05", "Dee Dune", "Cat Clay")]
         todo, _ = self.apply(rows, boundary=None, since=date(2026, 10, 2))
-        self.assertEqual(todo, [("Dee Dune", "Cat Clay", False)])
+        self.assertEqual(todo, [("Dee Dune", "Cat Clay", False, None)])
 
     def test_a_result_fetched_twice_counts_once(self):
         games = {}
@@ -121,7 +121,7 @@ class Ratings(unittest.TestCase):
         for _ in range(2):                                    # two builds, same history
             pool = {k: dict(v) for k, v in POOL.items()}
             todo, _ = BT.results_to_apply(games, BOUNDARY, by_full, by_init)
-            for w, l, _ret in todo:
+            for w, l, _ret, _games in todo:
                 BT.apply_result(pool, w, l, "Hard", 250)
             ratings.append(pool["Cat Clay"]["overall"])
         self.assertEqual(ratings[0], ratings[1])
