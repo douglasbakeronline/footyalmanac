@@ -1,4 +1,94 @@
 {
+ "Al Faisaly v Al Buqa'a|Al Faisaly": {
+  "at": "2026-12-26T01:08:37Z",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant was confirmed for either side; no injury, suspension or line-up report was found for this fixture.",
+  "numbers": "Current table figures conflict between sources: one shows Al Faisaly first on 21 points with 18 scored and 7 conceded, another shows second on 18 points. Al Buqa'a is listed eighth on 12 points with 8 scored and 13 conceded. Last six for Al Faisaly Amman, most recent first: L 3-2, W 2-1, L 0-2, L 0-1, W 3-1, D 0-0.",
+  "reads": 1,
+  "reason": "Al Faisaly Amman has won only two of its last six, and I found no reliable team news for this Jordan league game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Faisaly Amman Standings, Matches and Scores - Futbol24",
+    "url": "https://www.futbol24.com/team/Jordan/Faisaly-Amman"
+   },
+   {
+    "title": "Al-Faisaly Amman Live Score, 26-27 Fixtures, Results - AiScore",
+    "url": "https://www.aiscore.com/team-maan/zrkn6imrm2cnqle"
+   },
+   {
+    "title": "Al Buqa'a - Streaming and TV Schedule, Fixtures, Results",
+    "url": "https://www.livesoccertv.com/teams/jordan/al-buqaa/"
+   },
+   {
+    "title": "Premier League 2026/2027 Table & Stats - Betexplorer",
+    "url": "https://www.betexplorer.com/football/jordan/premier-league/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Boreham Wood v Wealdstone|Boreham Wood": {
+  "at": "2026-12-26T01:08:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found: I found no injury, suspension or line-up report for either side.",
+  "numbers": "Boreham Wood are 1st on 55 points from 22 matches (17W 4D 1L), with their last five results being wins over Aldershot, Gateshead and Salisbury, a draw with Sutton and a 0-1 defeat at Altrincham. Wealdstone are 19th on 27 points; I did not find their goals for and against or their last six results.",
+  "reads": 1,
+  "reason": "Boreham Wood top the table with a strong run, Wealdstone are 19th, and no injury, suspension or manager change was reported for either side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boreham Wood - fixtures, team info and top players",
+    "url": "https://www.fotmob.com/en-GB/teams/2488/overview/boreham-wood"
+   },
+   {
+    "title": "Boreham Wood vs Wealdstone: National League stats & head-to-head",
+    "url": "https://www.beloud.com/news/154159983"
+   },
+   {
+    "title": "'They've got the right DNA' - National League winner has nothing but praise for record-breaking Boreham Wood",
+    "url": "https://www.dazn.com/en-GB/news/football/boreham-wood-national-league-graham-stack-gateshead/idjdvc6rw8xn1wzn3in3teguk"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Huddersfield Town v Blackpool|Huddersfield Town": {
+  "at": "2026-12-26T01:08:37Z",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Huddersfield defender Radinio Balker is out for at least 12 weeks with a hamstring injury, and Blackpool's Dion Charles cannot face his parent club, while Blackpool's head coach Travis Binnion was appointed on 1 December.",
+  "numbers": "Huddersfield Town: 1st, 41 points from 19 games (12 wins, 5 draws, 2 defeats), 37 scored, 18 conceded, last six D L W W W W. Blackpool: 23rd, 14 points from 19 games (3 wins, 5 draws, 11 defeats), 20 scored, 31 conceded, last six L D D L L L.",
+  "reads": 1,
+  "reason": "Huddersfield are top and have won four straight, but Blackpool have a new head coach, Travis Binnion, so this is only a doubt for accumulators.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "PREVIEW: BLACKPOOL (H) - Huddersfield Town FC",
+    "url": "https://www.htafc.com/news/2026/december/23/preview--blackpool--h-"
+   },
+   {
+    "title": "Preview: Huddersfield Town vs Blackpool - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
+   },
+   {
+    "title": "Match Preview: Huddersfield Town (A) - Blackpool FC",
+    "url": "https://www.blackpoolfc.co.uk/news/2026/december/24/match-preview--huddersfield-town--a-/"
+   },
+   {
+    "title": "Blackpool Tables & Standings - 2026/2027",
+    "url": "https://www.goal.com/en/team/blackpool/table/f1ni8k09kpdcwmkasi69rl0bz"
+   }
+  ],
+  "verdict": "caution"
+ },
  "National Defense v Svay Rieng|Svay Rieng": {
   "at": "2026-12-25T20:41:54Z",
   "by": "desk",
@@ -18,6 +108,28 @@
    {
     "title": "Svay Rieng team overview",
     "url": "https://www.fotmob.com/teams/542025/overview/android-app:/com.mobilefootie.wc2010/http"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Partick Thistle v Queen's Park|Partick Thistle": {
+  "at": "2026-12-26T01:08:37Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found: no injury, suspension or line-up news for this 2026 fixture was reported, and Partick's last game was a 2-1 home win over Ayr United on 19 December.",
+  "numbers": "Partick Thistle are 1st with 41 points from 19 games, 30 goals for and 12 against. Queen's Park are 10th with 8 points from 19, with 11 goals for, 36 against, and only 2 wins all season. Partick's last six and Queen's Park's last six were not found for 2026.",
+  "reads": 1,
+  "reason": "Leaders Partick Thistle host bottom-club Queen's Park with no reported absences, manager change or midweek fixture found; their 12-5-2 record backs the win.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Scottish Championship Table - Sky Sports",
+    "url": "https://www.skysports.com/scottish-championship-table"
+   },
+   {
+    "title": "Partick Thistle News, Forums & Firhill Stadium Away Guide",
+    "url": "https://footballclubforums.com/partick-thistle-fc/"
    }
   ],
   "verdict": "clear"
