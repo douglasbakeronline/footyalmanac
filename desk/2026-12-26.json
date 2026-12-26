@@ -1,27 +1,100 @@
 {
+ "football|celtic|motherwell": {
+  "at": "2026-12-26T06:42:52Z",
+  "away": "Motherwell",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Celtic",
+  "news": "Callum McGregor is a doubt with a knee problem, and Osmand and Baur are out; Motherwell are without Connelly but have Paulsen back.",
+  "numbers": "Celtic second, 43 points from 18, 44 scored and 16 conceded, five wins in their last six. Motherwell eighth, 20 points from 19, 22 scored and 28 conceded, two wins in their last six league games.",
+  "pick": "Celtic",
+  "reads": 1,
+  "reason": "Celtic have won four straight in all competitions, including 3-0 at Aberdeen, and host eighth-placed Motherwell; captain McGregor is only a doubt.",
+  "sources": [
+   {
+    "title": "Celtic vs Motherwell prediction, team news, lineups",
+    "url": "https://sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html"
+   },
+   {
+    "title": "Celtic vs Motherwell prediction, lineups and odds",
+    "url": "https://www.sportsgambler.com/betting-tips/football/celtic-vs-motherwell-prediction-lineups-odds-2026-12-26/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-26T15:00:00Z"
+ },
+ "football|huddersfield town|blackpool": {
+  "at": "2026-12-26T06:42:52Z",
+  "away": "Blackpool",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "home": "Huddersfield Town",
+  "news": "Huddersfield are without Radinio Balker for at least twelve weeks; Blackpool have only thirteen fit players and Dion Charles cannot face his parent club.",
+  "numbers": "Huddersfield first, 41 points from 19, 37 scored and 18 conceded, four league wins in a row. Blackpool 23rd, 14 points from 19, 20 scored and 31 conceded, no league win in their last six.",
+  "pick": "Huddersfield Town",
+  "reads": 1,
+  "reason": "Huddersfield top League One on four straight wins, but Blackpool appointed Travis Binnion this month after sacking Ian Evatt, so a new-manager reaction is possible.",
+  "sources": [
+   {
+    "title": "Huddersfield vs Blackpool prediction, team news, lineups",
+    "url": "https://sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
+   },
+   {
+    "title": "Huddersfield vs Blackpool prediction, lineups and odds",
+    "url": "https://www.sportsgambler.com/betting-tips/football/huddersfield-vs-blackpool-prediction-lineups-odds-2026-12-26/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-26T15:00:00Z"
+ },
  "football|national defense|svay rieng": {
-  "at": "2026-12-25T20:41:54Z",
+  "at": "2026-12-26T06:42:52Z",
   "away": "Svay Rieng",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "National Defense",
-  "news": "nothing significant; no injuries, suspensions or coaching changes reported for either side.",
-  "numbers": "Svay Rieng 2nd of 11, played 10, won 7, drawn 3, lost 0, goals 27-7, 24 points, last six W D W W W D. National Defense (Royal Cambodian Armed Forces) 11th, played 11, won 1, lost 10, goals 11-45, 3 points.",
+  "news": "nothing significant; no late team news found for either side.",
+  "numbers": "Svay Rieng second, 24 points from 10, 27 scored and 7 conceded, last five WDWWW. National Defense bottom, 3 points from 11, 11 scored and 45 conceded, last five LLWLL.",
   "pick": "Svay Rieng",
-  "reads": 1,
+  "reads": 2,
   "reason": "Svay Rieng are unbeaten in the league and second, while the Armed Forces side are bottom with one win in eleven and 45 conceded.",
   "sources": [
    {
-    "title": "RSSSF Cambodia 2026/27",
-    "url": "https://rsssf.org/tablesc/cambod2027.html"
-   },
-   {
-    "title": "Svay Rieng team overview",
-    "url": "https://www.fotmob.com/teams/542025/overview/android-app:/com.mobilefootie.wc2010/http"
+    "title": "Visakha v National Defense, 20 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/visakha-vs-national-defense-predictions-tips-20-dec-2026/"
    }
   ],
   "sport": "football",
   "start": "2026-12-26T11:00:00Z"
+ },
+ "football|partick thistle|queen's park": {
+  "at": "2026-12-26T06:42:52Z",
+  "away": "Queen's Park",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Partick Thistle",
+  "news": "nothing significant; no injuries or suspensions reported for either side.",
+  "numbers": "Partick Thistle first, 41 points from 19, 30 scored and 12 conceded, last five WWDWW. Queen's Park tenth, 8 points from 19, 11 scored and 36 conceded, last five DLLWL.",
+  "pick": "Partick Thistle",
+  "reads": 1,
+  "reason": "Partick Thistle top the Championship with seven wins in eight, at home to bottom side Queen's Park, who have two league wins all season.",
+  "sources": [
+   {
+    "title": "Partick Thistle v Queen's Park team history",
+    "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/scotland-championship-partick-thistle-vs-queens-park/2026-12-26/3285371/teamhistory"
+   },
+   {
+    "title": "Partick Thistle v Queen's Park line-ups",
+    "url": "https://www.forzafootball.com/match/partick-thistle-queens-park-1218685639/lineups"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-26T15:00:00Z"
  }
 }
