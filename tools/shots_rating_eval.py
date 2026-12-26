@@ -8,9 +8,10 @@ answer scored is the real result. Chosen on four pooled fit seasons, the
 curve refitted beside every candidate, then read on the season being played
 with rule 3's gates. No bookmaker column is read.
 
-Three questions: which shots and how much of them; whether the shrink, the
-prior's hold and form should move now the evidence is less noisy (rule 4); and
-the chosen set against the live model, season by season.
+The mix and the shrink were chosen on 26 Dec 2026 (the note's table). This asks
+what else moves beside them, one change at a time: the season before last in
+the prior (`older`), the home edge, form, the draw term and the prior's hold;
+then the best of those against the live shots rating, and against goals.
 
 Needs www.football-data.co.uk, so it runs in CI (shots-rating-eval.yml).
 
@@ -36,7 +37,7 @@ def before(season):
     return f"{y}-{str(y + 1)[2:]}"
 
 
-def walk(data, season, mix=None, **params):
+def walk(data, season, mix=None, older=0.0, rho=None, **params):
     """mix {"all": m, "target": m}: the share each kind of shot takes."""
     raw = []
     for code in X.CODES:
@@ -47,9 +48,23 @@ def walk(data, season, mix=None, **params):
         if mix:
             conv = X.conversion(prior)
             by = {key(r): r for r in prior + test}
+            old = data.get((code, before(before(season)))) if older else None
+            last = {key(r) for r in prior}
 
             def build(matches):
-                return X.add(_table(matches), matches, {i: by[m[:3]] for i, m in enumerate(matches)}, conv, mix)
+                t = X.add(_table(matches), matches, {i: by[m[:3]] for i, m in enumerate(matches)}, conv, mix)
+                if old and matches and matches[0][:3] in last:
+                    # the season before last, each game counting `older` of one
+                    om = [(*key(r), r["hg"], r["ag"]) for r in old]
+                    ot = X.add(_table(om), om, dict(enumerate(old)), X.conversion(old), mix)
+                    f = E.league_goal_rate(t) / E.league_goal_rate(ot)
+                    for k, row in t.items():
+                        o = ot.get(k)
+                        if o:
+                            row["P"] += older * o["P"]
+                            for g in ("GF", "GA", "xGF", "xGA"):
+                                row[g] += older * f * o[g]
+                return t
             E.build_table, E.strength_from_table = build, lambda t, k=None: _strength(t, k, shots=True)
         try:
             rows = [(lh, la, 0 if g[3] > g[4] else 1 if g[3] == g[4] else 2) for g, lh, la, _ in R.replay_league(
@@ -57,7 +72,7 @@ def walk(data, season, mix=None, **params):
                 E.LEAGUES[code]["tier"], params={"home_s": E.league_home(code)[0], **params})]
         finally:
             E.build_table, E.strength_from_table = _table, _strength
-        raw += T.raw_probs(rows)
+        raw += T.raw_probs(rows, rho)
     return raw
 
 
@@ -85,7 +100,7 @@ def load(code, season):
 
 
 def main():
-    data = {(c, s): load(c, s) for c in X.CODES for s in sorted({*FIT, CHECK, before(FIT[0])})}
+    data = {(c, s): load(c, s) for c in X.CODES for s in sorted({*FIT, CHECK, before(FIT[0]), before(before(FIT[0]))})}
     live = {"a": E.CALIBRATION["a"], "b": E.CALIBRATION["b"]}
     print("leagues with shots:", " ".join(c for c in X.CODES if len(data[(c, "2025-26")]) >= 90))
     base = {s: walk(data, s) for s in (*FIT, CHECK)}
@@ -99,14 +114,19 @@ def main():
         print(f"  {mix} {params or ''}: {l:.5f} ({l - zero[0]:+.5f}) curve {a}, {b}", flush=True)
         return l, mix, params, {"a": a, "b": b}
 
-    print("\n1. which shots, how much")
-    mixes = [{"all": m} for m in (0.35, 0.5, 0.65)] + [{"all": m, "target": t} for m in (0.2, 0.35, 0.5) for t in (0.15, 0.3)]
-    best = min((trial(m) for m in mixes), key=lambda x: x[0])
-    print("2. the other constants beside it (rule 4)")
-    more = [trial(best[1], **p) for p in ({"shrink": 1.0}, {"shrink": 2.0}, {"blend_k": 3.0}, {"blend_k": 4.0}, {"blend_k": 9.0},
-                                          {"form_cap": 0.0}, {"shrink": 2.0, "blend_k": 4.0}, {"shrink": 1.0, "blend_k": 9.0})]
-    pick = min([best, *more], key=lambda x: x[0])
-    for name, (l, mix, params, cal) in {"LIVE (shots.py)": (*trial(X.MIX, shrink=X.SHRINK)[:3], X.CALIBRATION), "best of all": pick}.items():
+    print("\nthe live shots rating, and one change at a time (rule 4)")
+    now = trial(X.MIX, shrink=X.SHRINK)
+    more = [trial(X.MIX, **{"shrink": X.SHRINK, **p}) for p in (
+        {"shrink": 0.5}, {"older": 0.15}, {"older": 0.3}, {"older": 0.5}, {"ha_scale": 0.9}, {"ha_scale": 0.95}, {"ha_scale": 1.05},
+        {"form_cap": 0.0}, {"form_cap": 0.1}, {"rho": 0.0}, {"rho": -0.1}, {"blend_k": 8.0},
+        {"older": 0.3, "ha_scale": 0.95}, {"older": 0.3, "blend_k": 8.0}, {"older": 0.5, "blend_k": 8.0})]
+    pick = min([now, *more], key=lambda x: x[0])
+    was = {s: walk(data, s, X.MIX, shrink=X.SHRINK) for s in (*FIT, CHECK)}
+    for s in (*FIT, CHECK):
+        new = T.score_raw(walk(data, s, pick[1], **pick[2]), cal=pick[3])[0]
+        g, _, pw = T.paired(new, T.score_raw(was[s], cal=X.CALIBRATION)[0])
+        print(f"  best {pick[2]} v the live shots rating, {s}: {g:+.4f}, p(worse) {pw:.3f}")
+    for name, (l, mix, params, cal) in {"LIVE (shots.py)": (*now[:3], X.CALIBRATION), "best of all": pick}.items():
         print(f"\n3. {name}: {mix} {params} curve {cal}")
         raws = {s: walk(data, s, mix, **params) for s in (*FIT, CHECK)}
         for s in (*FIT, CHECK):
