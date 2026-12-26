@@ -1,0 +1,56 @@
+{
+ "nba|la clippers|memphis grizzlies": {
+  "at": "2026-12-26T12:44:30Z",
+  "away": "Memphis Grizzlies",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "LA Clippers",
+  "news": "Ty Jerome is out with a hamstring strain until around 31 December, but Memphis were 5-1 without him by 10 December; Post, Lopez and Jackson also out.",
+  "numbers": "Memphis 21-11, scoring 115.5 and conceding 108.8, last ten 6-4. Clippers 6-23, 5-9 at home, scoring 108.3 and conceding 115.8, last ten 2-8.",
+  "pick": "Memphis Grizzlies",
+  "reads": 1,
+  "reason": "Memphis are 21-11 and 12-3 on the road against a 6-23 Clippers side that is 2-8 in its last ten; they have won without Ty Jerome.",
+  "sources": [
+   {
+    "title": "SportBusy: Grizzlies at Clippers",
+    "url": "https://www.sportbusy.com/games/nba/14330464-memphis-grizzlies-at-los-angeles-clippers-2026-12-26/"
+   },
+   {
+    "title": "TSN: Jerome hamstring to be re-evaluated in three weeks",
+    "url": "https://www.tsn.ca/nba/article/grizzlies-jerome-hamstring-to-be-reevaluated-in-three-weeks-n1-50744140/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-27T03:30:00Z"
+ },
+ "nfl|minnesota vikings|washington commanders": {
+  "at": "2026-12-26T12:44:30Z",
+  "away": "Washington Commanders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Minnesota Vikings",
+  "news": "Vikings rule out Kyle Van Noy and Josh Oliver, James Pierre questionable; Jayden Daniels practised fully, while Burks, Quan Martin and Omenihu missed practice.",
+  "numbers": "Minnesota 10-4, 4-2 in their last six, beaten 27-24 by Detroit last week. Washington 6-7-1, 4-2 in their last six, beaten 22-21 by Atlanta.",
+  "pick": "Minnesota Vikings",
+  "reads": 1,
+  "reason": "The 10-4 Vikings, with Kirk Cousins starting and the No. 2 defence, clinch a playoff place by beating the 6-7-1 Commanders at home.",
+  "sources": [
+   {
+    "title": "Vikings.com: Commanders game preview",
+    "url": "https://www.vikings.com/news/commanders-game-preview-nfl-week-16-2026"
+   },
+   {
+    "title": "Field Level Media: Vikings can clinch playoff berth",
+    "url": "https://fieldlevelmedia.com/nfl/vikings-can-clinch-playoff-berth-with-win-over-commanders/"
+   },
+   {
+    "title": "Commanders.com: Week 16 injury report",
+    "url": "https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-27T01:00:00Z"
+ }
+}
