@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-card-return-note: Card return task, not acted on (tag pending)
+
+**What changed:** a dated note only (`claude/card-return-task-stopped-2026-12-26.md`).
+**Evidence:** the Card is stopped (Douglas, 24 Dec 2026): no session changes a Card constant or acts on a Card tripwire without asking him. The 15 of 58 (-36%) is the loss the stop answered; sport, price, opposition and market-gap cuts were already replayed and failed the gate.
+**Files:** claude/card-return-task-stopped-2026-12-26.md, RELEASES.md
+**Not changed:** every Card rule, constant and replay variant.
+**Roll back:** revert the commit.
+
 ## 2026-12-26-data-integrity: fixture check of 26 Dec (tag pending)
 
 **What changed:** a dated note only; no code or data change.
