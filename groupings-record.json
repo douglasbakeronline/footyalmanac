@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-26T11:42:51Z",
+ "graded": "2026-12-26T14:07:26Z",
  "overall": {
   "groups": 158,
   "settled": 158,
@@ -233,10 +233,10 @@
    "quoted": 0.9218
   },
   "unchecked": {
-   "n": 61,
-   "won": 51,
-   "rate": 0.8361,
-   "quoted": 0.8394
+   "n": 62,
+   "won": 52,
+   "rate": 0.8387,
+   "quoted": 0.8404
   },
   "bySport": {
    "football": {
@@ -255,10 +255,10 @@
      "quoted": 0.8523
     },
     "unchecked": {
-     "n": 37,
-     "won": 29,
-     "rate": 0.7838,
-     "quoted": 0.8119
+     "n": 38,
+     "won": 30,
+     "rate": 0.7895,
+     "quoted": 0.8143
     }
    },
    "nba": {
@@ -813,12 +813,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 235,
-   "landed": 198,
-   "rate": 0.8426,
-   "model": 0.8274,
+   "legs": 236,
+   "landed": 199,
+   "rate": 0.8432,
+   "model": 0.8277,
    "fair": 0.7968,
-   "zModel": 0.65
+   "zModel": 0.66
   },
   "caution": {
    "legs": 144,
@@ -838,12 +838,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 221,
-    "landed": 189,
-    "rate": 0.8552,
-    "model": 0.8339,
+    "legs": 222,
+    "landed": 190,
+    "rate": 0.8559,
+    "model": 0.8342,
     "fair": 0.8042,
-    "zModel": 0.89
+    "zModel": 0.91
    },
    "caution": {
     "legs": 103,

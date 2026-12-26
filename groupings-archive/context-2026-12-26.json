@@ -30,24 +30,20 @@
   "verdict": "clear"
  },
  "Boreham Wood v Wealdstone|Boreham Wood": {
-  "at": "2026-12-26T06:50:48Z",
+  "at": "2026-12-26T12:44:30Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant; no injuries, suspensions or managerial changes reported for either side.",
-  "numbers": "Boreham Wood first, 55 points from 22, 58 scored and 26 conceded, four wins in their last six. Wealdstone 19th, 27 points from 23, 33 scored and 40 conceded.",
-  "reads": 1,
+  "news": "nothing significant; no new injuries or suspensions reported for either side.",
+  "numbers": "Boreham Wood last six L W D W W W, 29 goals scored. Wealdstone last six D L D W L L, 19 goals scored.",
+  "reads": 2,
   "reason": "Boreham Wood top the National League with one league defeat all season and host 19th-placed Wealdstone, who have won once in their last six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Boreham Wood vs Wealdstone",
+    "title": "Sports Mole: Boreham Wood vs Wealdstone",
     "url": "https://www.sportsmole.co.uk/football/national-league/boreham-wood-vs-wealdstone_game_270394.html"
-   },
-   {
-    "title": "National League 2026-27 table",
-    "url": "https://www.sportsmole.co.uk/football/National-League/table.html"
    }
   ],
   "verdict": "clear"
@@ -80,62 +76,98 @@
   "verdict": "clear"
  },
  "Celtic v Motherwell|Celtic": {
-  "at": "2026-12-26T07:07:41Z",
+  "at": "2026-12-26T12:44:30Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Captain Callum McGregor is a doubt with a knee problem, Johnston, Osmand and Baur are out, and Alex Paulsen is back from suspension for Motherwell.",
-  "numbers": "Celtic are second with 43 points, unbeaten in five (four wins, one draw), and have won eight of the last nine meetings. Motherwell are eighth, two points above the relegation zone, and have lost two of their last four. Goals for and against were not found in the sources for either side.",
+  "model": "desk",
+  "news": "Captain Callum McGregor remains a doubt with a knee problem after a scan found no major damage; Osmand and Baur are out, Motherwell miss Connelly.",
+  "numbers": "Celtic are second on 43 points from 18, two behind Rangers, last six W W L W W W. Motherwell have lost nine of 19, last six L W D L L W.",
   "reads": 2,
   "reason": "Celtic have won four straight in all competitions, including 3-0 at Aberdeen, and host eighth-placed Motherwell; captain McGregor is only a doubt.",
   "rule": 2,
   "sources": [
    {
-    "title": "Celtic v Motherwell: Team news - Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/articles/celtic-v-motherwell-team-news-124838662.html"
+    "title": "Sports Mole: Celtic vs Motherwell preview",
+    "url": "https://sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html"
    },
    {
-    "title": "Celtic vs Motherwell \u2013 Match preview and team news (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/soccer/articles/celtic-vs-motherwell-match-preview-060300886.html"
-   },
-   {
-    "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html"
-   },
-   {
-    "title": "Celtic vs Motherwell: Scottish Premiership preview, predictions, team news, TV channel & live stream - Livescore",
-    "url": "https://www.livescore.com/en/news/football/scottish-premiership/celtic-vs-motherwell-scottish-premiership-preview-predictions-team-news-tv-channel-live-stream-the-celtic-bhoys/"
+    "title": "The Celtic Star via LiveScore: McGregor knee scan",
+    "url": "https://www.livescore.com/en/news/football/scottish-premiership/mcgregor-knee-scan-finds-no-major-damage-as-celtic-eye-boxing-day-return-the-celtic-star/"
    }
   ],
   "verdict": "clear"
  },
  "Huddersfield Town v Blackpool|Huddersfield Town": {
-  "at": "2026-12-26T07:07:41Z",
+  "at": "2026-12-26T12:44:30Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "manager"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Huddersfield are without defender Radinio Balker for at least 12 weeks, and Dion Charles cannot face his parent club for Blackpool.",
-  "numbers": "Huddersfield are top of League One after four straight wins, with goals for, goals against and last-six form not found in current sources. Blackpool have 14 points from 19 games, sit second bottom, and their goals and last-six form were not found in current sources.",
+  "model": "desk",
+  "news": "Huddersfield lose Radinio Balker for at least twelve weeks; Blackpool have thirteen fit players and Dion Charles cannot face his parent club.",
+  "numbers": "Huddersfield are top, a point clear, last six league D L W W W W. Blackpool are second-bottom, six points from safety, last six league L D D L L L.",
   "reads": 2,
   "reason": "Huddersfield top League One on four straight wins, but Blackpool appointed Travis Binnion this month after sacking Ian Evatt, so a new-manager reaction is possible.",
   "rule": 2,
   "sources": [
    {
-    "title": "PREVIEW: BLACKPOOL (H) - Huddersfield Town FC",
-    "url": "https://www.htafc.com/news/2026/december/23/preview--blackpool--h-"
-   },
-   {
-    "title": "Match Preview: Huddersfield Town (A) - Blackpool FC",
-    "url": "https://www.blackpoolfc.co.uk/news/2026/december/24/match-preview--huddersfield-town--a-/"
-   },
-   {
-    "title": "Preview: Huddersfield Town vs Blackpool - prediction, team news, lineups - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
+    "title": "Sports Mole: Huddersfield vs Blackpool preview",
+    "url": "https://sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
    }
   ],
   "verdict": "caution"
+ },
+ "LA Clippers v Memphis Grizzlies|Memphis Grizzlies": {
+  "at": "2026-12-26T12:44:30Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Ty Jerome is out with a hamstring strain until around 31 December, but Memphis were 5-1 without him by 10 December; Post, Lopez and Jackson also out.",
+  "numbers": "Memphis 21-11, scoring 115.5 and conceding 108.8, last ten 6-4. Clippers 6-23, 5-9 at home, scoring 108.3 and conceding 115.8, last ten 2-8.",
+  "reads": 1,
+  "reason": "Memphis are 21-11 and 12-3 on the road against a 6-23 Clippers side that is 2-8 in its last ten; they have won without Ty Jerome.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SportBusy: Grizzlies at Clippers",
+    "url": "https://www.sportbusy.com/games/nba/14330464-memphis-grizzlies-at-los-angeles-clippers-2026-12-26/"
+   },
+   {
+    "title": "TSN: Jerome hamstring to be re-evaluated in three weeks",
+    "url": "https://www.tsn.ca/nba/article/grizzlies-jerome-hamstring-to-be-reevaluated-in-three-weeks-n1-50744140/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Minnesota Vikings v Washington Commanders|Minnesota Vikings": {
+  "at": "2026-12-26T12:44:30Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Vikings rule out Kyle Van Noy and Josh Oliver, James Pierre questionable; Jayden Daniels practised fully, while Burks, Quan Martin and Omenihu missed practice.",
+  "numbers": "Minnesota 10-4, 4-2 in their last six, beaten 27-24 by Detroit last week. Washington 6-7-1, 4-2 in their last six, beaten 22-21 by Atlanta.",
+  "reads": 1,
+  "reason": "The 10-4 Vikings, with Kirk Cousins starting and the No. 2 defence, clinch a playoff place by beating the 6-7-1 Commanders at home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Vikings.com: Commanders game preview",
+    "url": "https://www.vikings.com/news/commanders-game-preview-nfl-week-16-2026"
+   },
+   {
+    "title": "Field Level Media: Vikings can clinch playoff berth",
+    "url": "https://fieldlevelmedia.com/nfl/vikings-can-clinch-playoff-berth-with-win-over-commanders/"
+   },
+   {
+    "title": "Commanders.com: Week 16 injury report",
+    "url": "https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026"
+   }
+  ],
+  "verdict": "clear"
  },
  "National Defense v Svay Rieng|Svay Rieng": {
   "at": "2026-12-26T06:42:52Z",
@@ -216,24 +248,20 @@
   "verdict": "clear"
  },
  "Pittsburgh Panthers v James Madison Dukes|James Madison Dukes": {
-  "at": "2026-12-26T06:50:48Z",
+  "at": "2026-12-26T12:44:30Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Pitt are without Heintschel, two starting offensive linemen and receiver Bryce Yates; James Madison lose one unnamed contributor to the transfer portal.",
-  "numbers": "James Madison 9-3, 6-2 Sun Belt, scoring 41 a game and allowing 21. Pitt 6-6, 3-6 ACC, scored 17 or fewer in each of their last three defeats.",
-  "reads": 1,
+  "news": "Pitt are without two starting offensive linemen and receiver Bryce Yates to the portal; James Madison are without one unnamed key contributor.",
+  "numbers": "Pitt 6-6, started 5-0 then lost six of seven and failed to score more than 17 in each of the last three. James Madison 9-3, started 7-0.",
+  "reads": 2,
   "reason": "James Madison are 9-3 and won their finale 66-10, while Pitt have lost six of seven since quarterback Mason Heintschel's injury and lose two starting linemen.",
   "rule": 2,
   "sources": [
    {
-    "title": "Fenway Bowl preview: James Madison v Pittsburgh",
-    "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh"
-   },
-   {
-    "title": "JMU v Pitt prediction, 26 December 2026",
-    "url": "https://www.therx.com/college-football/jmu-pitt-prediction-december-26-2026/58252/"
+    "title": "Boston Globe: Fenway Bowl preview",
+    "url": "https://www.bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh"
    }
   ],
   "verdict": "clear"
