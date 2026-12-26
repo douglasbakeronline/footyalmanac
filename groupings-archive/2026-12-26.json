@@ -1,0 +1,1453 @@
+{
+ "date": "2026-12-26",
+ "published": "2026-12-26T16:09:13Z",
+ "groups": [
+  {
+   "name": "Card 2x",
+   "risk": "Pays 2x+",
+   "band": [
+    2.0,
+    3.0
+   ],
+   "minChance": 0.3,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 14,
+   "wide": false,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-23T00:08:13Z",
+   "lockAt": "2026-12-26T15:00:00Z",
+   "locked": true,
+   "late": false,
+   "bench": [
+    {
+     "pick": "Tonbridge Angels",
+     "event": "Tonbridge Angels v AFC Totton",
+     "sport": "football",
+     "comp": "National League South",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "odds": 1.69,
+     "best": 1.7,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.7,
+      "Betfair": 1.67,
+      "BetVictor": 1.7
+     },
+     "p": 0.6299,
+     "pModel": 0.6299,
+     "fair": 0.5364,
+     "hit": 0.7459,
+     "src": "API-Football, average of 6 bookmakers",
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "id": null,
+     "home": "Tonbridge Angels",
+     "away": "AFC Totton",
+     "players": null,
+     "opp": 4.15,
+     "draw": 3.68
+    },
+    {
+     "pick": "Hereford",
+     "event": "Hereford v Merthyr Town",
+     "sport": "football",
+     "comp": "National League North",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "odds": 1.56,
+     "best": 1.57,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.57,
+      "Betfair": 1.53
+     },
+     "p": 0.6189,
+     "pModel": 0.6189,
+     "fair": 0.5789,
+     "hit": 0.7459,
+     "src": "API-Football, average of 5 bookmakers",
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "id": null,
+     "home": "Hereford",
+     "away": "Merthyr Town",
+     "players": null,
+     "opp": 4.36,
+     "draw": 4.2
+    },
+    {
+     "pick": "Ebbsfleet United",
+     "event": "Ebbsfleet United v Dagenham & Redbridge",
+     "sport": "football",
+     "comp": "National League South",
+     "when": "2026-12-26T13:00:00Z",
+     "date": "2026-12-26",
+     "odds": 1.58,
+     "best": 1.57,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "Bet365": 1.57,
+      "Betfair": 1.55
+     },
+     "p": 0.6142,
+     "pModel": 0.6142,
+     "fair": 0.5714,
+     "hit": 0.7459,
+     "src": "API-Football, average of 5 bookmakers",
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "id": null,
+     "home": "Ebbsfleet United",
+     "away": "Dagenham & Redbridge",
+     "players": null,
+     "opp": 4.83,
+     "draw": 3.76
+    }
+   ],
+   "bookOdds": 2.14,
+   "book": "William Hill",
+   "stake": 2,
+   "odds": 2.07,
+   "p": 0.4436,
+   "implied": 0.4819,
+   "bestOdds": 2.19,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Partick Thistle v Queen's Park",
+     "home": "Partick Thistle",
+     "away": "Queen's Park",
+     "side": "h",
+     "pick": "Partick Thistle",
+     "code": "sco.2",
+     "comp": "Championship",
+     "country": "Scotland",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.817,
+     "p": 0.817,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.2",
+      "leagueName": "Championship",
+      "short": "SC2",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 2,
+      "order": 105,
+      "round": "2026-27-scottish-championship",
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Partick Thistle",
+       "att": 1.252,
+       "def": 0.668,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WWDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 17,
+        "D": 15,
+        "L": 4,
+        "GF": 53,
+        "GA": 36,
+        "GD": 17,
+        "Pts": 66,
+        "PPG": 1.833
+       },
+       "now": {
+        "P": 19,
+        "W": 12,
+        "D": 5,
+        "L": 2,
+        "GF": 30,
+        "GA": 12,
+        "GD": 18,
+        "Pts": 41,
+        "PPG": 2.158
+       }
+      },
+      "away": {
+       "name": "Queen's Park",
+       "att": 0.635,
+       "def": 1.395,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "LLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 9,
+        "D": 14,
+        "L": 13,
+        "GF": 35,
+        "GA": 48,
+        "GD": -13,
+        "Pts": 41,
+        "PPG": 1.139
+       },
+       "now": {
+        "P": 19,
+        "W": 2,
+        "D": 2,
+        "L": 15,
+        "GF": 11,
+        "GA": 36,
+        "GD": -25,
+        "Pts": 8,
+        "PPG": 0.421
+       }
+      },
+      "p": {
+       "h": 0.817,
+       "d": 0.1381,
+       "a": 0.0449
+      },
+      "xg": [
+       2.5,
+       0.44
+      ],
+      "btts": 0.4561,
+      "over25": 0.5378,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.817,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.761,
+        0.1561,
+        0.0829
+       ],
+       "best": [
+        1.22,
+        6.5,
+        12.0
+       ],
+       "avg": [
+        1.2,
+        5.86,
+        11.02
+       ],
+       "ev": [
+        -0.0033,
+        -0.1023,
+        -0.4612
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 3,
+      "list": true,
+      "why": null,
+      "reserve": false,
+      "accuracy": {
+       "from": 0.8,
+       "to": null,
+       "hit": 0.8397,
+       "n": 131,
+       "cumHit": 0.8397,
+       "cumN": 131,
+       "season": "2025-26"
+      },
+      "edge": null
+     },
+     "hit": 0.8397,
+     "n": 131,
+     "list": true,
+     "reserve": false,
+     "pDraw": 0.1381,
+     "multOnly": false,
+     "odds": 1.2,
+     "best": 1.22,
+     "books": 8,
+     "opp": 11.02,
+     "draw": 5.86,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.22,
+      "Bet365": 1.2,
+      "Betfair": 1.2,
+      "BetVictor": 1.18
+     },
+     "margin": 1.0941,
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.8333,
+     "pTested": 0.817,
+     "fair": 0.7616,
+     "edge": -0.0861,
+     "basis": "model",
+     "firstOdds": 1.21
+    },
+    {
+     "sport": "football",
+     "event": "Huddersfield Town v Blackpool",
+     "home": "Huddersfield Town",
+     "away": "Blackpool",
+     "side": "h",
+     "pick": "Huddersfield Town",
+     "code": "en.3",
+     "comp": "League One",
+     "country": "England",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.7296,
+     "p": 0.7296,
+     "fx": {
+      "u21Side": false,
+      "league": "en.3",
+      "leagueName": "League One",
+      "short": "LG1",
+      "country": "England",
+      "iso": "eng",
+      "tier": 3,
+      "order": 3,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Huddersfield Town",
+       "att": 1.315,
+       "def": 0.82,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League One",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "LWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 18,
+        "D": 13,
+        "L": 15,
+        "GF": 74,
+        "GA": 64,
+        "GD": 10,
+        "Pts": 67,
+        "PPG": 1.457
+       },
+       "now": {
+        "P": 19,
+        "W": 12,
+        "D": 5,
+        "L": 2,
+        "GF": 37,
+        "GA": 18,
+        "GD": 19,
+        "Pts": 41,
+        "PPG": 2.158
+       }
+      },
+      "away": {
+       "name": "Blackpool",
+       "att": 0.831,
+       "def": 1.137,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League One",
+       "form": {
+        "pts": 2,
+        "max": 15,
+        "seq": "DDLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 17,
+        "D": 9,
+        "L": 20,
+        "GF": 54,
+        "GA": 65,
+        "GD": -11,
+        "Pts": 60,
+        "PPG": 1.304
+       },
+       "now": {
+        "P": 19,
+        "W": 3,
+        "D": 5,
+        "L": 11,
+        "GF": 20,
+        "GA": 31,
+        "GD": -11,
+        "Pts": 14,
+        "PPG": 0.737
+       }
+      },
+      "p": {
+       "h": 0.7296,
+       "d": 0.1751,
+       "a": 0.0953
+      },
+      "xg": [
+       2.41,
+       0.74
+      ],
+      "btts": 0.5156,
+      "over25": 0.5556,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7296,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6966,
+        0.1809,
+        0.1225
+       ],
+       "best": [
+        1.35,
+        5.5,
+        8.0
+       ],
+       "avg": [
+        1.33,
+        5.11,
+        7.54
+       ],
+       "ev": [
+        -0.015,
+        -0.0369,
+        -0.2376
+       ],
+       "src": "API-Football",
+       "books": 9
+      },
+      "rank": 7,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.33,
+       "best": 1.35,
+       "opp": 7.54,
+       "fair": 0.6966,
+       "model": 0.7296,
+       "rule": 2
+      }
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1751,
+     "multOnly": false,
+     "odds": 1.33,
+     "best": 1.35,
+     "books": 9,
+     "opp": 7.54,
+     "draw": 5.11,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.35,
+      "Bet365": 1.33,
+      "Betfair": 1.3,
+      "BetVictor": 1.3
+     },
+     "margin": 1.0826,
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7519,
+     "pTested": 0.718,
+     "fair": 0.6945,
+     "edge": -0.0763,
+     "basis": "model",
+     "firstOdds": 1.33
+    },
+    {
+     "sport": "football",
+     "event": "Boreham Wood v Wealdstone",
+     "home": "Boreham Wood",
+     "away": "Wealdstone",
+     "side": "h",
+     "pick": "Boreham Wood",
+     "code": "en.5",
+     "comp": "National League",
+     "country": "England",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.7442,
+     "p": 0.7442,
+     "fx": {
+      "u21Side": false,
+      "league": "en.5",
+      "leagueName": "National League",
+      "short": "NLG",
+      "country": "England",
+      "iso": "eng",
+      "tier": 5,
+      "order": 4.5,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Boreham Wood",
+       "att": 1.518,
+       "def": 0.803,
+       "played": 22,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League",
+       "form": {
+        "pts": 10,
+        "max": 15,
+        "seq": "WWWDL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 49,
+        "W": 27,
+        "D": 12,
+        "L": 10,
+        "GF": 98,
+        "GA": 61,
+        "GD": 37,
+        "Pts": 93,
+        "PPG": 1.898
+       },
+       "now": {
+        "P": 22,
+        "W": 17,
+        "D": 4,
+        "L": 1,
+        "GF": 58,
+        "GA": 26,
+        "GD": 32,
+        "Pts": 55,
+        "PPG": 2.5
+       }
+      },
+      "away": {
+       "name": "Wealdstone",
+       "att": 0.942,
+       "def": 1.092,
+       "played": 23,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "National League",
+       "form": {
+        "pts": 5,
+        "max": 15,
+        "seq": "LLWDD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 45,
+        "W": 15,
+        "D": 11,
+        "L": 19,
+        "GF": 67,
+        "GA": 74,
+        "GD": -7,
+        "Pts": 56,
+        "PPG": 1.244
+       },
+       "now": {
+        "P": 23,
+        "W": 7,
+        "D": 6,
+        "L": 10,
+        "GF": 33,
+        "GA": 40,
+        "GD": -7,
+        "Pts": 27,
+        "PPG": 1.174
+       }
+      },
+      "p": {
+       "h": 0.7442,
+       "d": 0.1542,
+       "a": 0.1016
+      },
+      "xg": [
+       2.81,
+       0.96
+      ],
+      "btts": 0.5572,
+      "over25": 0.6024,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7442,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7079,
+        0.1682,
+        0.1239
+       ],
+       "best": [
+        1.33,
+        6.0,
+        7.5
+       ],
+       "avg": [
+        1.3,
+        5.47,
+        7.42
+       ],
+       "ev": [
+        -0.0102,
+        -0.0748,
+        -0.238
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.7,
+       "to": 0.8,
+       "hit": 0.718,
+       "n": 39,
+       "cumHit": 0.7347,
+       "cumN": 49,
+       "season": "2026-27"
+      },
+      "edge": {
+       "side": "h",
+       "odds": 1.3,
+       "best": 1.33,
+       "opp": 7.42,
+       "fair": 0.7079,
+       "model": 0.7442,
+       "rule": 2
+      }
+     },
+     "hit": 0.7347,
+     "n": 49,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1542,
+     "multOnly": false,
+     "odds": 1.3,
+     "best": 1.33,
+     "books": 8,
+     "opp": 7.42,
+     "draw": 5.47,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.33,
+      "Betfair": 1.3,
+      "BetVictor": 1.29
+     },
+     "margin": 1.0874,
+     "pricedAt": "2026-12-24T01:25:31Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.7692,
+     "pTested": 0.718,
+     "fair": 0.7074,
+     "edge": -0.0804,
+     "basis": "model",
+     "firstOdds": 1.29
+    }
+   ],
+   "status": "underway",
+   "checked": "2026-12-24T03:21:57Z",
+   "archivedAt": "2026-12-26T16:09:13Z"
+  },
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.16,
+   "p": 0.5375,
+   "pFair": 0.3524,
+   "implied": 0.4636,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Partick Thistle v Queen's Park",
+     "home": "Partick Thistle",
+     "away": "Queen's Park",
+     "side": "h",
+     "pick": "Partick Thistle",
+     "code": "sco.2",
+     "comp": "Championship",
+     "country": "Scotland",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.8659,
+     "p": 0.8659,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.2",
+      "leagueName": "Championship",
+      "short": "SC2",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 2,
+      "order": 105,
+      "round": "2026-27-scottish-championship",
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Partick Thistle",
+       "att": 1.278,
+       "def": 0.687,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 13,
+        "max": 15,
+        "seq": "WWDWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 17,
+        "D": 15,
+        "L": 4,
+        "GF": 53,
+        "GA": 36,
+        "GD": 17,
+        "Pts": 66,
+        "PPG": 1.833
+       },
+       "now": {
+        "P": 19,
+        "W": 12,
+        "D": 5,
+        "L": 2,
+        "GF": 30,
+        "GA": 12,
+        "GD": 18,
+        "Pts": 41,
+        "PPG": 2.158
+       }
+      },
+      "away": {
+       "name": "Queen's Park",
+       "att": 0.642,
+       "def": 1.403,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Championship",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "LLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 36,
+        "W": 9,
+        "D": 14,
+        "L": 13,
+        "GF": 35,
+        "GA": 48,
+        "GD": -13,
+        "Pts": 41,
+        "PPG": 1.139
+       },
+       "now": {
+        "P": 19,
+        "W": 2,
+        "D": 2,
+        "L": 15,
+        "GF": 11,
+        "GA": 36,
+        "GD": -25,
+        "Pts": 8,
+        "PPG": 0.421
+       }
+      },
+      "p": {
+       "h": 0.8659,
+       "d": 0.1048,
+       "a": 0.0293
+      },
+      "xg": [
+       2.57,
+       0.46
+      ],
+      "btts": 0.4611,
+      "over25": 0.5453,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8659,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "shots": true,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.7335,
+        0.1678,
+        0.0987
+       ],
+       "best": [
+        1.25,
+        5.75,
+        9.22
+       ],
+       "avg": [
+        1.24,
+        5.42,
+        9.22
+       ],
+       "ev": [
+        0.0824,
+        -0.3974,
+        -0.7299
+       ]
+      },
+      "rank": 2,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.85,
+       "to": null,
+       "hit": 0.8605,
+       "n": 337,
+       "cumHit": 0.8605,
+       "cumN": 337,
+       "season": "2022-26, shots and goals"
+      },
+      "edge": null
+     },
+     "hit": 0.8605,
+     "n": 337,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1048,
+     "multOnly": false,
+     "odds": 1.23,
+     "best": 1.25,
+     "books": 9,
+     "opp": 9.55,
+     "draw": 5.36,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Bet365": 1.25,
+      "Betfair": 1.22,
+      "BetVictor": 1.22
+     },
+     "margin": 1.1028,
+     "pricedAt": "2026-12-26T05:43:50Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.813,
+     "pTested": 0.8605,
+     "fair": 0.7372,
+     "edge": -0.0932,
+     "context": {
+      "at": "2026-12-26T01:08:37Z",
+      "call": "banker",
+      "flags": [],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant found: no injury, suspension or line-up news for this 2026 fixture was reported, and Partick's last game was a 2-1 home win over Ayr United on 19 December.",
+      "numbers": "Partick Thistle are 1st with 41 points from 19 games, 30 goals for and 12 against. Queen's Park are 10th with 8 points from 19, with 11 goals for, 36 against, and only 2 wins all season. Partick's last six and Queen's Park's last six were not found for 2026.",
+      "reads": 1,
+      "reason": "Leaders Partick Thistle host bottom-club Queen's Park with no reported absences, manager change or midweek fixture found; their 12-5-2 record backs the win.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Scottish Championship Table - Sky Sports",
+        "url": "https://www.skysports.com/scottish-championship-table"
+       },
+       {
+        "title": "Partick Thistle News, Forums & Firhill Stadium Away Guide",
+        "url": "https://footballclubforums.com/partick-thistle-fc/"
+       }
+      ],
+      "verdict": "clear"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.23
+    },
+    {
+     "sport": "football",
+     "event": "Al Faisaly v Al Buqa'a",
+     "home": "Al Faisaly",
+     "away": "Al Buqa'a",
+     "side": "h",
+     "pick": "Al Faisaly",
+     "code": "af.387",
+     "comp": "League",
+     "country": "Jordan",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.7956,
+     "p": 0.7956,
+     "fx": {
+      "u21Side": false,
+      "league": "af.387",
+      "leagueName": "League",
+      "short": "LEA",
+      "country": "Jordan",
+      "iso": "jor",
+      "tier": 2,
+      "order": 519,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Al Faisaly",
+       "att": 1.347,
+       "def": 0.697,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "LDLWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 27,
+        "W": 17,
+        "D": 5,
+        "L": 5,
+        "GF": 52,
+        "GA": 25,
+        "GD": 27,
+        "Pts": 56,
+        "PPG": 2.074
+       },
+       "now": {
+        "P": 11,
+        "W": 6,
+        "D": 3,
+        "L": 2,
+        "GF": 18,
+        "GA": 7,
+        "GD": 11,
+        "Pts": 21,
+        "PPG": 1.909
+       }
+      },
+      "away": {
+       "name": "Al Buqa'a",
+       "att": 0.868,
+       "def": 1.269,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League",
+       "form": {
+        "pts": 1,
+        "max": 15,
+        "seq": "LLLLD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025",
+       "last": {
+        "P": 27,
+        "W": 7,
+        "D": 7,
+        "L": 13,
+        "GF": 41,
+        "GA": 66,
+        "GD": -25,
+        "Pts": 28,
+        "PPG": 1.037
+       },
+       "now": {
+        "P": 11,
+        "W": 3,
+        "D": 3,
+        "L": 5,
+        "GF": 8,
+        "GA": 13,
+        "GD": -5,
+        "Pts": 12,
+        "PPG": 1.091
+       }
+      },
+      "p": {
+       "h": 0.7956,
+       "d": 0.1382,
+       "a": 0.0662
+      },
+      "xg": [
+       2.76,
+       0.69
+      ],
+      "btts": 0.5121,
+      "over25": 0.5801,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7956,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6608,
+        0.2118,
+        0.1274
+       ],
+       "best": [
+        1.38,
+        4.4,
+        7.5
+       ],
+       "avg": [
+        1.37,
+        4.28,
+        7.11
+       ],
+       "ev": [
+        0.0979,
+        -0.3919,
+        -0.5035
+       ],
+       "src": "API-Football",
+       "books": 8
+      },
+      "rank": 4,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1382,
+     "multOnly": false,
+     "odds": 1.37,
+     "best": 1.38,
+     "books": 8,
+     "opp": 7.11,
+     "draw": 4.28,
+     "bestBook": "Bet365",
+     "bookOdds": {
+      "William Hill": 1.35,
+      "Bet365": 1.38,
+      "Betfair": 1.36,
+      "BetVictor": 1.36
+     },
+     "margin": 1.1039,
+     "pricedAt": "2026-12-26T05:43:50Z",
+     "src": "API-Football, average of 8 bookmakers",
+     "implied": 0.7299,
+     "pTested": 0.7832,
+     "fair": 0.6612,
+     "edge": -0.0942,
+     "context": {
+      "at": "2026-12-26T01:08:37Z",
+      "call": "doubt",
+      "flags": [
+       "form"
+      ],
+      "model": "claude-haiku-5-5",
+      "news": "Nothing significant was confirmed for either side; no injury, suspension or line-up report was found for this fixture.",
+      "numbers": "Current table figures conflict between sources: one shows Al Faisaly first on 21 points with 18 scored and 7 conceded, another shows second on 18 points. Al Buqa'a is listed eighth on 12 points with 8 scored and 13 conceded. Last six for Al Faisaly Amman, most recent first: L 3-2, W 2-1, L 0-2, L 0-1, W 3-1, D 0-0.",
+      "reads": 1,
+      "reason": "Al Faisaly Amman has won only two of its last six, and I found no reliable team news for this Jordan league game.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "Faisaly Amman Standings, Matches and Scores - Futbol24",
+        "url": "https://www.futbol24.com/team/Jordan/Faisaly-Amman"
+       },
+       {
+        "title": "Al-Faisaly Amman Live Score, 26-27 Fixtures, Results - AiScore",
+        "url": "https://www.aiscore.com/team-maan/zrkn6imrm2cnqle"
+       },
+       {
+        "title": "Al Buqa'a - Streaming and TV Schedule, Fixtures, Results",
+        "url": "https://www.livesoccertv.com/teams/jordan/al-buqaa/"
+       },
+       {
+        "title": "Premier League 2026/2027 Table & Stats - Betexplorer",
+        "url": "https://www.betexplorer.com/football/jordan/premier-league/"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.37
+    },
+    {
+     "sport": "football",
+     "event": "Huddersfield Town v Blackpool",
+     "home": "Huddersfield Town",
+     "away": "Blackpool",
+     "side": "h",
+     "pick": "Huddersfield Town",
+     "code": "en.3",
+     "comp": "League One",
+     "country": "England",
+     "when": "2026-12-26T15:00:00Z",
+     "date": "2026-12-26",
+     "pModel": 0.7802,
+     "p": 0.7802,
+     "fx": {
+      "u21Side": false,
+      "league": "en.3",
+      "leagueName": "League One",
+      "short": "LG1",
+      "country": "England",
+      "iso": "eng",
+      "tier": 3,
+      "order": 3,
+      "round": "regular-season",
+      "cup": false,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": {
+       "name": "Huddersfield Town",
+       "att": 1.263,
+       "def": 0.806,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League One",
+       "form": {
+        "pts": 12,
+        "max": 15,
+        "seq": "LWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 18,
+        "D": 13,
+        "L": 15,
+        "GF": 74,
+        "GA": 64,
+        "GD": 10,
+        "Pts": 67,
+        "PPG": 1.457
+       },
+       "now": {
+        "P": 19,
+        "W": 12,
+        "D": 5,
+        "L": 2,
+        "GF": 37,
+        "GA": 18,
+        "GD": 19,
+        "Pts": 41,
+        "PPG": 2.158
+       }
+      },
+      "away": {
+       "name": "Blackpool",
+       "att": 0.865,
+       "def": 1.215,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "League One",
+       "form": {
+        "pts": 2,
+        "max": 15,
+        "seq": "DDLLL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 46,
+        "W": 17,
+        "D": 9,
+        "L": 20,
+        "GF": 54,
+        "GA": 65,
+        "GD": -11,
+        "Pts": 60,
+        "PPG": 1.304
+       },
+       "now": {
+        "P": 19,
+        "W": 3,
+        "D": 5,
+        "L": 11,
+        "GF": 20,
+        "GA": 31,
+        "GD": -11,
+        "Pts": 14,
+        "PPG": 0.737
+       }
+      },
+      "p": {
+       "h": 0.7802,
+       "d": 0.146,
+       "a": 0.0738
+      },
+      "xg": [
+       2.47,
+       0.76
+      ],
+      "btts": 0.5197,
+      "over25": 0.5623,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7802,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "shots": true,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6913,
+        0.182,
+        0.1267
+       ],
+       "best": [
+        1.38,
+        5.4,
+        8.2
+       ],
+       "avg": [
+        1.34,
+        5.09,
+        7.31
+       ],
+       "ev": [
+        0.0767,
+        -0.2116,
+        -0.3948
+       ]
+      },
+      "rank": 6,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7879,
+       "n": 566,
+       "cumHit": 0.8237,
+       "cumN": 1282,
+       "season": "2022-26, shots and goals"
+      },
+      "edge": null
+     },
+     "hit": 0.8237,
+     "n": 1282,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.146,
+     "multOnly": false,
+     "odds": 1.28,
+     "best": 1.3,
+     "books": 9,
+     "opp": 8.95,
+     "draw": 5.33,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.3,
+      "Bet365": 1.3,
+      "Betfair": 1.25,
+      "BetVictor": 1.25
+     },
+     "margin": 1.0805,
+     "pricedAt": "2026-12-26T05:43:50Z",
+     "src": "API-Football, average of 9 bookmakers",
+     "implied": 0.7812,
+     "pTested": 0.7802,
+     "fair": 0.723,
+     "edge": -0.0746,
+     "context": {
+      "at": "2026-12-26T01:08:37Z",
+      "call": "doubt",
+      "flags": [
+       "manager"
+      ],
+      "model": "claude-haiku-5-5",
+      "news": "Huddersfield defender Radinio Balker is out for at least 12 weeks with a hamstring injury, and Blackpool's Dion Charles cannot face his parent club, while Blackpool's head coach Travis Binnion was appointed on 1 December.",
+      "numbers": "Huddersfield Town: 1st, 41 points from 19 games (12 wins, 5 draws, 2 defeats), 37 scored, 18 conceded, last six D L W W W W. Blackpool: 23rd, 14 points from 19 games (3 wins, 5 draws, 11 defeats), 20 scored, 31 conceded, last six L D D L L L.",
+      "reads": 1,
+      "reason": "Huddersfield are top and have won four straight, but Blackpool have a new head coach, Travis Binnion, so this is only a doubt for accumulators.",
+      "rule": 2,
+      "sources": [
+       {
+        "title": "PREVIEW: BLACKPOOL (H) - Huddersfield Town FC",
+        "url": "https://www.htafc.com/news/2026/december/23/preview--blackpool--h-"
+       },
+       {
+        "title": "Preview: Huddersfield Town vs Blackpool - prediction, team news, lineups - Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html"
+       },
+       {
+        "title": "Match Preview: Huddersfield Town (A) - Blackpool FC",
+        "url": "https://www.blackpoolfc.co.uk/news/2026/december/24/match-preview--huddersfield-town--a-/"
+       },
+       {
+        "title": "Blackpool Tables & Standings - 2026/2027",
+        "url": "https://www.goal.com/en/team/blackpool/table/f1ni8k09kpdcwmkasi69rl0bz"
+       }
+      ],
+      "verdict": "caution"
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.28
+    }
+   ],
+   "tested": 0.4764,
+   "short": false,
+   "tiers": [
+    "reserve"
+   ],
+   "bestOdds": 2.24,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-26T05:44:26Z",
+   "checked": "2026-12-26T05:44:26Z",
+   "lockAt": "2026-12-26T15:00:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": 2.19,
+   "archivedAt": "2026-12-26T16:09:13Z"
+  }
+ ]
+}
