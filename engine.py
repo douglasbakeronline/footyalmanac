@@ -886,7 +886,7 @@ def league_goal_rate(table):
     return gf / p
 
 
-def strength_from_table(table, k=None):
+def strength_from_table(table, k=None, shots=False):
     """Attack / defence multipliers relative to this competition's average.
 
     att > 1 means the side scores more than a league-average team.
@@ -894,6 +894,9 @@ def strength_from_table(table, k=None):
     team with few matches is not treated as though its record were settled.
     """
     k = SHRINK_FULL_SEASON if k is None else k
+    if shots:
+        # goals blended with shots (shots.add); the same sum on every row
+        table = {t: dict(r, GF=r["xGF"], GA=r["xGA"]) for t, r in table.items()}
     mu = league_goal_rate(table)
     out = {}
     for t, r in table.items():
@@ -962,7 +965,7 @@ def blend(prior, current, played, k=None):
             "def": w * current["def"] + (1 - w) * prior["def"]}
 
 
-def blend_prior_seasons(older_table, newer_table, k=None):
+def blend_prior_seasons(older_table, newer_table, k=None, shots=False):
     """Rating for a competition whose "last season" data is really two
     seasons stitched together: a complete older one plus a newer one
     openfootball has only partly backfilled (see build.pick_prior).
@@ -974,8 +977,8 @@ def blend_prior_seasons(older_table, newer_table, k=None):
     it reaches equal weight with the older season at BLEND_K matches played,
     and dominates well before the newer season is actually complete.
     """
-    older_rating = strength_from_table(older_table)
-    newer_rating = strength_from_table(newer_table)
+    older_rating = strength_from_table(older_table, shots=shots)
+    newer_rating = strength_from_table(newer_table, shots=shots)
     out = {}
     for team, base in older_rating.items():
         row = newer_table.get(team)
