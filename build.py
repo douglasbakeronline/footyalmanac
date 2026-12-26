@@ -148,7 +148,7 @@ LIST_MIN_AFX = 0.85     # 0.75 until 26 Dec 2026, see LIST_MIN
 # of 189 (89%, quoted 91%); 85%+ landed 86%. claude/shots-rating-2026-12-26.md.
 LIST_MIN_SHOTS = 0.88
 # How those leagues' calls landed on the same five seasons (2022-23 to 2026-27).
-ACCURACY_BANDS_SHOTS = [{"from": 0.65, "hit": 0.7516, "n": 3342, "quoted": 0.741}, {"from": 0.7, "hit": 0.7916, "n": 2102, "quoted": 0.781}, {"from": 0.75, "hit": 0.8237, "n": 1282, "quoted": 0.818}, {"from": 0.8, "hit": 0.852, "n": 716, "quoted": 0.853}, {"from": 0.85, "hit": 0.8605, "n": 337, "quoted": 0.888}]
+ACCURACY_BANDS_SHOTS = [{"from": 0.45, "hit": 0.5737, "n": 16966, "quoted": 0.57}, {"from": 0.5, "hit": 0.6184, "n": 11676, "quoted": 0.613}, {"from": 0.55, "hit": 0.6627, "n": 7886, "quoted": 0.656}, {"from": 0.6, "hit": 0.7056, "n": 5153, "quoted": 0.7}, {"from": 0.65, "hit": 0.7516, "n": 3342, "quoted": 0.741}, {"from": 0.7, "hit": 0.7916, "n": 2102, "quoted": 0.781}, {"from": 0.75, "hit": 0.8237, "n": 1282, "quoted": 0.818}, {"from": 0.8, "hit": 0.852, "n": 716, "quoted": 0.853}, {"from": 0.85, "hit": 0.8605, "n": 337, "quoted": 0.888}]
 
 
 def accuracy_for(conf, intl, ranked=False, league=None):

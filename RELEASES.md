@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-26-shots: football rated on shots as well as goals (tag pending)
+
+**What changed:** league games in 19 European divisions are rated on goals, shots and shots on target, not goals alone. Their Daily List bar is 88%.
+**Evidence:** better than the live model in five seasons of five (30,293 fixtures); 2026-27, never fitted on, -0.0082 log loss, p(worse) 0.00. 88%+ picks landed 169 of 189 against 81 of 96 on goals.
+**Files:** `shots.py`, `engine.py`, `build.py`, `index.html`, `tools/shots_rating_eval.py`, `.github/workflows/shots-rating-eval.yml`, `tests/test_shots.py`, `claude/shots-rating-2026-12-26.md`, `CLAUDE.md`.
+**Not changed:** cups, internationals, every other football league, `calibration.json`, any record. No bookmaker number is read.
+**Roll back:** `shots.ON = False`, or `git revert` the merge.
+
+
 ## 2026-12-26-near-certain: a stricter Daily List, best of five, college football scoring (tag pending)
 
 **What changed:** the Daily List takes 85%+ in every sport and 90%+ in rugby (football was 80%, internationals and the wider leagues 75%, ATP 80%, WTA 75%, NBA and NFL 80%, rugby 85%); picks under the bar move to the reserve. Men's Grand Slam main draws are priced as best of five. College football's rating adds each side's attack and defence in points.

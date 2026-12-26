@@ -62,17 +62,16 @@ season), so the Elo's share comes down to 0.72. Still off the list (`LIST_OFF`).
 | Football: a goal-margin Elo carried over seasons, as a second opinion on expected goals | fit -0.0002 (0.18), check -0.0009 (0.01): more 80%+ picks (94 to 115, 25 to 30) landing at the same rate, so nothing for the list |
 | The same on the win / away split with its own curve | fit -0.0005 (0.07), check -0.0011 (0.03): passes narrowly, same verdict at the top |
 
-## Being tested
+## Then shipped the same night
 
-Football ratings from shots and shots on target as well as goals, on
-football-data.co.uk's season files, four fit seasons and this one
-(`tools/shots_rating_eval.py`, `shots-rating-eval.yml`; CI only).
+Football ratings from shots as well as goals, and an 88% bar for the leagues
+that have them: `claude/shots-rating-2026-12-26.md`.
 
 ## Not changed
 
 The learning loop still rates college basketball and the NBA with the
 bookmakers' line (Douglas's calls of 9 and 24 Dec). `learn.MARKET = False`
-turns both off. The football model, its calibration, Celtic's Law, every
+turns both off. The goals model, its calibration, Celtic's Law, every
 published record, the reserve's floor.
 
 ## Roll back
