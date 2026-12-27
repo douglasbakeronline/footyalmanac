@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-27T17:35:22Z",
+ "graded": "2026-12-27T20:41:52Z",
  "overall": {
   "groups": 157,
   "settled": 156,
@@ -7,8 +7,8 @@
   "z": -1.04,
   "lost": 101,
   "pending": 1,
-  "legs": 504,
-  "legsWon": 368,
+  "legs": 505,
+  "legsWon": 369,
   "returned": 134.98,
   "staked": 156,
   "returnedBest": 138.67,
@@ -22,7 +22,7 @@
    "n": 298,
    "shortened": 111,
    "drifted": 115,
-   "mean": -0.0016
+   "mean": -0.0017
   }
  },
  "cardLegsBySport": {
@@ -752,21 +752,22 @@
    "rugby|stade toulousain|toulon|2026-12-27": -1,
    "ncaab|duquesne dukes|cleary university cougars|2026-12-27": -1,
    "football|fc porto|cd nacional|2026-12-28": 1.1,
+   "football|al jandal|al ula|2026-12-28": 1.22,
    "ncaab|south carolina upstate spartans|virginia lynchburg dragons|2026-12-28": -1,
    "ncaab|grambling tigers|college of biblical studies ambassadors|2026-12-28": -1,
    "ncaab|southern jaguars|southern new orleans knights|2026-12-28": -1,
-   "ncaab|old dominion monarchs|charleston southern buccaneers|2026-12-28": 1.06,
-   "ncaab|ole miss rebels|jackson state tigers|2026-12-29": -1,
+   "ncaab|old dominion monarchs|charleston southern buccaneers|2026-12-28": 1.07,
+   "ncaab|ole miss rebels|jackson state tigers|2026-12-29": 0,
    "ncaab|kentucky wildcats|gardner-webb runnin' bulldogs|2026-12-29": -1,
    "ncaab|james madison dukes|notre dame (md) gators|2026-12-29": -1,
    "ncaab|presbyterian blue hose|columbia international rams|2026-12-29": -1,
-   "ncaab|texas tech red raiders|mississippi valley state delta devils|2026-12-29": -1,
+   "ncaab|texas tech red raiders|mississippi valley state delta devils|2026-12-29": 0,
    "ncaab|central arkansas bears|stetson hatters|2026-12-29": 1.1,
    "ncaab|lsu tigers|washington state cougars|2026-12-29": 1.02,
    "ncaab|southern indiana screaming eagles|brescia bearcats|2026-12-29": -1,
    "ncaab|tarleton state texans|west florida argonauts|2026-12-29": 0,
    "ncaab|oklahoma sooners|ul monroe warhawks|2026-12-29": 1.0,
-   "ncaab|arizona wildcats|incarnate word cardinals|2026-12-29": -1,
+   "ncaab|arizona wildcats|incarnate word cardinals|2026-12-29": 0,
    "ncaab|idaho state bengals|northwest indian redhawks|2026-12-29": -1,
    "ncaab|houston cougars|texas a&m-corpus christi islanders|2026-12-29": -1,
    "ncaab|oklahoma state cowboys|houston christian huskies|2026-12-29": -1,
@@ -822,12 +823,12 @@
    "zModel": 0.29
   },
   "caution": {
-   "legs": 148,
-   "landed": 109,
-   "rate": 0.7365,
-   "model": 0.7782,
-   "fair": 0.7305,
-   "zModel": -1.27
+   "legs": 149,
+   "landed": 110,
+   "rate": 0.7383,
+   "model": 0.778,
+   "fair": 0.7304,
+   "zModel": -1.21
   },
   "against": {
    "legs": 33,
@@ -847,12 +848,12 @@
     "zModel": 0.52
    },
    "caution": {
-    "legs": 107,
-    "landed": 84,
-    "rate": 0.785,
-    "model": 0.7915,
-    "fair": 0.7529,
-    "zModel": -0.17
+    "legs": 108,
+    "landed": 85,
+    "rate": 0.787,
+    "model": 0.791,
+    "fair": 0.7525,
+    "zModel": -0.11
    },
    "against": {
     "legs": 33,
@@ -1275,8 +1276,8 @@
   "z": -1.0,
   "lost": 26,
   "pending": 1,
-  "legs": 141,
-  "legsWon": 107,
+  "legs": 142,
+  "legsWon": 108,
   "returned": 30.79,
   "staked": 40,
   "returnedBest": 31.6,
@@ -1290,7 +1291,7 @@
    "n": 94,
    "shortened": 38,
    "drifted": 40,
-   "mean": -0.0023
+   "mean": -0.0029
   }
  },
  "cardListLong": {
@@ -1647,9 +1648,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 0,
-     "legsPending": 3,
+     "legsPending": 2,
      "legs": [
       {
        "pick": "Ulster",
@@ -1665,8 +1666,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7383,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "34-12",
        "opp": 3.69,
        "rule12Fault": null,
        "r12": false
@@ -1699,7 +1700,7 @@
        "when": "2026-12-28T00:00Z",
        "odds": 1.42,
        "best": 1.42,
-       "lastOdds": 1.44,
+       "lastOdds": 1.52,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,

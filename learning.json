@@ -99,8 +99,8 @@
    "hooked": false,
    "market": {
     "all": {
-     "gain": 0.0928,
-     "n": 836,
+     "gain": 0.0931,
+     "n": 837,
      "pWorse": 0.0,
      "pass": true
     },
@@ -110,7 +110,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "priced": 1012,
+    "priced": 1013,
     "top": {
      "gain": 0.0343,
      "n": 155,
@@ -121,9 +121,9 @@
    },
    "offset": {
     "all": {
-     "gain": 0.0024,
-     "n": 1509,
-     "pWorse": 0.031,
+     "gain": 0.0023,
+     "n": 1511,
+     "pWorse": 0.036,
      "pass": true
     },
     "applied": false,
@@ -132,7 +132,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 1609,
+    "picks": 1611,
     "top": {
      "gain": 0.0028,
      "n": 241,
@@ -147,7 +147,7 @@
    "market": {
     "all": {
      "gain": 0.0205,
-     "n": 5574,
+     "n": 5578,
      "pWorse": 0.0,
      "pass": true
     },
@@ -157,7 +157,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 5912,
+    "priced": 5916,
     "top": {
      "gain": 0.0131,
      "n": 777,
@@ -169,7 +169,7 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11868,
+     "n": 11873,
      "pWorse": 0.011,
      "pass": true
     },
@@ -179,7 +179,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 12262,
+    "picks": 12267,
     "top": {
      "gain": 0.0003,
      "n": 1775,
@@ -403,9 +403,9 @@
    },
    "offset": {
     "all": {
-     "gain": -0.0071,
-     "n": 53,
-     "pWorse": 0.976,
+     "gain": -0.0066,
+     "n": 56,
+     "pWorse": 0.973,
      "pass": false
     },
     "applied": false,
@@ -414,11 +414,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 164,
+    "picks": 167,
     "top": {
-     "gain": -0.0068,
-     "n": 38,
-     "pWorse": 0.952,
+     "gain": -0.0062,
+     "n": 41,
+     "pWorse": 0.939,
      "pass": false
     },
     "value": -0.0065
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-27T17:35:37Z",
+ "generated": "2026-12-27T20:42:01Z",
  "rule": 1,
  "tags": [
   {
@@ -596,18 +596,18 @@
    "z": 1.06
   },
   {
-   "landed": 0.6902,
-   "n": 3212,
+   "landed": 0.6899,
+   "n": 3215,
    "quoted": 0.7112,
    "recent": {
-    "landed": 0.6704,
-    "n": 901,
-    "quoted": 0.7099,
-    "z": -2.64
+    "landed": 0.6692,
+    "n": 904,
+    "quoted": 0.7098,
+    "z": -2.71
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.65
+   "z": -2.69
   },
   {
    "landed": 0.7074,
@@ -1432,18 +1432,18 @@
    "z": -1.47
   },
   {
-   "landed": 0.7444,
-   "n": 133,
-   "quoted": 0.7413,
+   "landed": 0.7353,
+   "n": 136,
+   "quoted": 0.7402,
    "recent": {
-    "landed": 0.661,
-    "n": 59,
-    "quoted": 0.7547,
-    "z": -1.75
+    "landed": 0.6452,
+    "n": 62,
+    "quoted": 0.7516,
+    "z": -2.02
    },
    "state": "on quote",
    "tag": "rugby: every pick at 55%+",
-   "z": 0.08
+   "z": -0.14
   },
   {
    "landed": 0.5641,
@@ -1460,18 +1460,18 @@
    "z": -0.47
   },
   {
-   "landed": 0.7692,
-   "n": 26,
-   "quoted": 0.6953,
+   "landed": 0.7241,
+   "n": 29,
+   "quoted": 0.6949,
    "recent": {
-    "landed": 0.6667,
-    "n": 12,
-    "quoted": 0.7019,
-    "z": -0.27
+    "landed": 0.6,
+    "n": 15,
+    "quoted": 0.6998,
+    "z": -0.85
    },
    "state": "thin",
    "tag": "rugby: 65-75%",
-   "z": 0.82
+   "z": 0.34
   },
   {
    "landed": 0.8049,
@@ -1516,18 +1516,18 @@
    "z": 1.27
   },
   {
-   "landed": 0.6721,
-   "n": 61,
-   "quoted": 0.7111,
+   "landed": 0.6562,
+   "n": 64,
+   "quoted": 0.7102,
    "recent": {
-    "landed": 0.6452,
-    "n": 31,
-    "quoted": 0.7463,
-    "z": -1.31
+    "landed": 0.6176,
+    "n": 34,
+    "quoted": 0.7415,
+    "z": -1.67
    },
    "state": "on quote",
    "tag": "rugby: in the reserve",
-   "z": -0.68
+   "z": -0.96
   },
   {
    "landed": 0.6752,
@@ -1766,12 +1766,12 @@
    "z": 0.52
   },
   {
-   "landed": 0.785,
-   "n": 107,
-   "quoted": 0.7915,
+   "landed": 0.787,
+   "n": 108,
+   "quoted": 0.791,
    "state": "on quote",
    "tag": "Context check: doubt",
-   "z": -0.17
+   "z": -0.11
   },
   {
    "landed": 0.7576,
