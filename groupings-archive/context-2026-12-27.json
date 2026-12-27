@@ -21,84 +21,68 @@
   "verdict": "caution"
  },
  "Cleveland Cavaliers v Washington Wizards|Cleveland Cavaliers": {
-  "at": "2026-12-27T16:08:16Z",
-  "call": "banker",
-  "cleared": [
+  "at": "2026-12-27T20:42:55Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
    "standing"
   ],
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Tomlin (back) and Tyson (ankle) are out for Cleveland; Anthony Davis is questionable for Washington, which plays the second night of a back-to-back.",
-  "numbers": "Cleveland are 14-17, eighth in the East, with 115.3 points scored and 116.8 conceded per game, and won four of their last six. Washington were 11-19 before the Dec 23 meeting, 13th in the East; I found no current points or last-six data for them.",
+  "model": "desk",
+  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; Washington without Vukcevic, Champagnie and Watkins, Anthony Davis and Kyshawn George day to day.",
+  "numbers": "Cleveland 14-17, 9-8 at home, 5-5 in their last ten, won three straight. Washington 12-20, 5-11 away, 5-5 in their last ten.",
   "reads": 2,
-  "reason": "Cavaliers sit eighth in the East, above Washington, and have won three straight; the Tyson and Tomlin absences haven't stopped them.",
+  "reason": "Cleveland have won three straight but are 14-17 and eighth in the East, the bottom half, though Washington sit 14th.",
   "rule": 2,
   "sources": [
    {
-    "title": "Cleveland Cavaliers Conference Standings - NBA",
-    "url": "https://www.foxsports.com/nba/cleveland-cavaliers-team-standings"
+    "title": "Washington Wizards at Cleveland Cavaliers, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330466-washington-wizards-at-cleveland-cavaliers-2026-12-27/"
    },
    {
-    "title": "Cleveland Cavaliers standings 2026/27: 14-17, 8th in the East",
-    "url": "https://teamkeys.net/teams/cleveland-cavaliers/"
-   },
-   {
-    "title": "NBA Team Standings & Stats",
-    "url": "https://www.nba.com/standings"
-   },
-   {
-    "title": "Wizards at Cavaliers preview: Washington heads to Cleveland on Sunday",
-    "url": "https://www.bulletsforever.com/washington-wizards-preview/75058/washington-wizards-cleveland-cavaliers-nba-game-preview"
+    "title": "Wizards Anthony Davis injury status for Cavaliers matchup",
+    "url": "https://heavy.com/sports/nba/washington-wizards/wizards-anthony-davis-injury-status-for-cavaliers-matchup/"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Dallas Cowboys v Jacksonville Jaguars|Jacksonville Jaguars": {
-  "at": "2026-12-27T12:53:22Z",
+  "at": "2026-12-27T20:42:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Lawrence reported cleared from concussion protocol, Ewers listed with a hip injury; Dallas wide receiver C. Brown out with a collarbone injury.",
-  "numbers": "Jaguars 10-4, AFC South champions, four wins in their last six; Cowboys 5-9, third in the NFC East, two wins in their last six.",
-  "reads": 2,
+  "news": "Lawrence expected to start; Jacksonville without LeQuint Allen Jr. and Zach Durfee, Travis Hunter questionable; Dallas without Camden Brown.",
+  "numbers": "Jacksonville 10-4, AFC South champions, six wins in their last eight. Dallas 5-9, eliminated, three straight defeats and 30-plus points allowed in five straight.",
+  "reads": 3,
   "reason": "Jacksonville have clinched the AFC South and play for seeding, while eliminated Dallas have lost three straight; Lawrence is reported cleared to start.",
   "rule": 2,
   "sources": [
    {
-    "title": "Jaguars v Cowboys matchup",
-    "url": "https://www.covers.com/sport/football/nfl/matchup/380147"
+    "title": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys",
+    "url": "https://spectrumlocalnews.com/tx/austin/news/2026/12/25/trevor-lawrence-is-set-to-return-as-jaguars-play-rare-sunday-night-road-game-at-cowboys"
    },
    {
-    "title": "Jaguars v Cowboys injuries and odds",
-    "url": "https://sports.yahoo.com/nfl/articles/jaguars-vs-cowboys-injuries-odds-001132188.html"
-   },
-   {
-    "title": "Jaguars at Cowboys prediction",
-    "url": "https://og.com/learn/jaguars-at-cowboys-12-27-26-prediction"
+    "title": "Cowboys looking for answers as hobbled Jaguars visit",
+    "url": "https://fieldlevelmedia.com/nfl/cowboys-looking-for-answers-as-hobbled-jaguars-visit/"
    }
   ],
   "verdict": "clear"
  },
  "Denver Nuggets v Indiana Pacers|Denver Nuggets": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T20:42:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "Denver without DeMar DeRozan, Spencer Jones and Trevon Brazile, Hachimura day to day; Indiana without Haliburton, Quenton Jackson and Ben Sheppard.",
-  "numbers": "Nuggets 17-12, 6-4 in their last ten, 5-6 at home; Pacers 13-17, 10th East, 7-3 in their last ten, 7-9 away.",
-  "reads": 1,
+  "numbers": "Denver 17-12, 6-4 in their last ten, won three straight. Indiana 14-17, 7-3 in their last ten, won two straight.",
+  "reads": 2,
   "reason": "Denver come home on three straight wins while Indiana, without Haliburton, play the second night of a back-to-back at altitude.",
   "rule": 2,
   "sources": [
    {
-    "title": "Pacers at Nuggets, 27 Dec 2026",
+    "title": "Indiana Pacers at Denver Nuggets, 27 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330473-indiana-pacers-at-denver-nuggets-2026-12-27/"
-   },
-   {
-    "title": "NBA picks today, Sunday 27 December",
-    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
    }
   ],
   "verdict": "clear"
@@ -154,54 +138,43 @@
   "verdict": "clear"
  },
  "LA Clippers v Philadelphia 76ers|Philadelphia 76ers": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T20:42:55Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Joel Embiid questionable for Philadelphia; the Clippers played Memphis the night before.",
-  "numbers": "76ers 20-11, 2nd East, scoring 110.8 and conceding 112.1; Clippers 6-23, 14th West, scoring 108.3 and conceding 115.8.",
-  "reads": 1,
+  "news": "No newer report on Embiid, earlier listed questionable; the Clippers without Brandon Ingram, Bradley Beal and Jordan Miller.",
+  "numbers": "Philadelphia among the East's leaders; the Clippers near the foot of the West.",
+  "reads": 2,
   "reason": "Philadelphia are second in the East and beat the Lakers on Christmas Day; the 6-23 Clippers lost by 22 on Saturday.",
   "rule": 2,
   "sources": [
    {
-    "title": "76ers v Clippers prediction",
-    "url": "https://www.legz.com.au/nba/matches/5740/philadelphia-76ers-v-la-clippers"
-   },
-   {
-    "title": "NBA picks today, Sunday 27 December",
-    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+    "title": "76ers vs Clippers, 27 Dec 2026",
+    "url": "https://surprisesports.com/scores/nba/76ers-vs-clippers-401910205"
    }
   ],
   "verdict": "clear"
  },
  "Miami Heat v Charlotte Hornets|Miami Heat": {
-  "at": "2026-12-27T16:08:16Z",
+  "at": "2026-12-27T20:42:55Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "The Heat have no listed injuries, while the Hornets are without Kon Knueppel and Coby White, with Moussa Diabate and Grayson Allen listed as out or day to day.",
-  "numbers": "Miami are 20-11, third in the East, and have lost their last two games. Charlotte are 12-18, 11th in the East, and have won seven of their last eight. Goals for and against were not found for either side, and Miami's exact last-six record was not found.",
+  "model": "desk",
+  "news": "Charlotte without Coby White and Kon Knueppel, Moussa Diabate and Grayson Allen day to day; no Miami absences listed.",
+  "numbers": "Miami 20-11, 13-4 at home, 6-4 in their last ten, lost two straight. Charlotte 12-18, 4-9 away, won three straight.",
   "reads": 2,
   "reason": "Miami are third in the East and 13-4 at home, and Charlotte arrive on a back-to-back without Coby White and Knueppel.",
   "rule": 2,
   "sources": [
    {
-    "title": "Hornets vs. Heat Injury Report - Dec. 27",
-    "url": "https://1230thegambler.iheart.com/content/2026-12-27-hornets-vs-heat-injury-report-dec-27/"
+    "title": "Charlotte Hornets at Miami Heat, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330467-charlotte-hornets-at-miami-heat-2026-12-27/"
    },
    {
-    "title": "Hornets visit Heat on Sunday as Miami looks to end a two-game skid",
-    "url": "https://hoopsnightly.com/games/2026-12-27-cha-at-mia"
-   },
-   {
-    "title": "Hornets vs. Heat: How to watch, projected lineups and more - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/hornets-vs-heat-watch-projected-120302834.html"
-   },
-   {
-    "title": "Charlotte Hornets Injury Report Today: Who Is Out vs Heat",
-    "url": "https://statz.ai/nba/teams/charlotte-hornets/injuries"
+    "title": "Hornets v Heat prediction, 27 Dec 2026",
+    "url": "https://www.legz.com.au/nba/matches/5732/charlotte-hornets-v-miami-heat"
    }
   ],
   "verdict": "clear"
@@ -232,33 +205,22 @@
   "verdict": "caution"
  },
  "New York Knicks v Brooklyn Nets|New York Knicks": {
-  "at": "2026-12-27T16:08:16Z",
+  "at": "2026-12-27T20:42:55Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "form"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Miles McBride and Mohamed Diawara are out for the Knicks, Landry Shamet is questionable with a calf strain, and Nolan Traore is out for the Nets.",
-  "numbers": "Knicks 15-16, seventh in the East; Nets 12-19, 13th. Knicks' last four games are losses, so at most two of their last six are wins; Nets' last six and points for and against were not in the sources found.",
+  "model": "desk",
+  "news": "Knicks without Miles McBride, Landry Shamet and Mohamed Diawara; Brooklyn without Nolan Traore.",
+  "numbers": "New York 15-16, 7-8 at home, 3-7 in their last ten, lost four straight. Brooklyn 12-19, 7-8 away, 6-4 in their last ten.",
   "reads": 2,
   "reason": "The Knicks have lost four straight, the latest 93-91 to San Antonio, and are 3-7 in their last ten.",
   "rule": 2,
   "sources": [
    {
-    "title": "Latest Knicks injury report: Two players out, another questionable vs. Nets",
-    "url": "https://basketnews.com/news-261954-latest-knicks-injury-report-two-players-out-another-questionable-vs-nets.html"
-   },
-   {
-    "title": "Knicks' Landry Shamet gets injury update for Nets game",
-    "url": "https://clutchpoints.com/nba/new-york-knicks/knicks-news-landry-shamet-injury-update-nets-game"
-   },
-   {
-    "title": "Nets vs. Knicks Injury Report \u2013 Dec. 27",
-    "url": "https://www.newsbreak.com/iheartsports-399562707/5093104718011-nets-vs-knicks-injury-report-dec-27"
-   },
-   {
-    "title": "Knicks' Landry Shamet gets injury update for Nets game",
-    "url": "https://gigantum.net/article/sports/basketball/58635a4a025ff2"
+    "title": "Brooklyn Nets at New York Knicks, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330468-brooklyn-nets-at-new-york-knicks-2026-12-27/"
    }
   ],
   "verdict": "caution"
