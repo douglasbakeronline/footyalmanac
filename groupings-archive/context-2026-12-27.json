@@ -20,6 +20,66 @@
   ],
   "verdict": "caution"
  },
+ "Cleveland Cavaliers v Washington Wizards|Cleveland Cavaliers": {
+  "at": "2026-12-27T11:10:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Cleveland is without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back), neither a starter; Washington's Anthony Davis and Kyshawn George are day-to-day.",
+  "numbers": "Cleveland is 14-17, eighth in the East, with a 4-2 record over its last six per one tracker; Washington is 12-20. Points scored and conceded per game for both sides were not found.",
+  "reads": 1,
+  "reason": "Cavaliers' only injured players, Jaylon Tyson and Nae'Qwan Tomlin, are non-starters, and Cleveland beat Washington 125-112 three days earlier.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Wizards vs. Cavaliers Injury Report - Dec. 27",
+    "url": "https://wncoam.iheart.com/content/2026-12-27-wizards-vs-cavaliers-injury-report-dec-27/"
+   },
+   {
+    "title": "Wizards at Cavaliers NBA Prediction, Odds & Pick, Dec. 27",
+    "url": "https://www.predictem.com/nba/wizards-at-cavaliers-nba-prediction-odds-pick-dec-27/"
+   },
+   {
+    "title": "Ranking the Cavaliers' 5 Most Important Players for the Rest of the 2026-27 Season",
+    "url": "https://sports.yahoo.com/nba/articles/ranking-cavaliers-5-most-important-140004823.html"
+   },
+   {
+    "title": "Main Takeaways From Cavaliers 125-112 Win Over Wizards",
+    "url": "https://sports.yahoo.com/nba/articles/main-takeaways-cavaliers-125-112-174403344.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Denver Nuggets v Indiana Pacers|Denver Nuggets": {
+  "at": "2026-12-27T11:10:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Haliburton, Ben Sheppard and Quenton Jackson are out for Indiana; for Denver, DeMar DeRozan is out for personal reasons, and Rui Hachimura (illness) and Trevon Brazile are doubtful.",
+  "numbers": "Denver is 14-10 (5-4 at home) and seventh in the West, scoring 115.5 and conceding 115.9 per game; Indiana is 11-15 (5-8 away) and ninth in the East, scoring 113.9 and conceding 113.8. Over the last five, both sides are 3-2, though sources disagree on the exact records.",
+  "reads": 1,
+  "reason": "Nuggets have no flagged absence, rotation, form, travel or motive problem; Jokic and Murray are available, and Haliburton's absence is the Pacers' problem.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pacers vs. Nuggets Injury Report \u2013 Dec. 27",
+    "url": "https://790louisville.iheart.com/content/2026-12-27-pacers-vs-nuggets-injury-report-dec-27/"
+   },
+   {
+    "title": "Pacers vs Nuggets Preview, Injuries & Stats",
+    "url": "https://statchasers.com/nba/denver-nuggets-vs-indiana-pacers/2026-12-27/"
+   },
+   {
+    "title": "Pacers vs Nuggets Prediction, Pick & Odds",
+    "url": "https://bangthebook.com/indiana-pacers-vs-denver-nuggets-prediction-2026-12-27/"
+   },
+   {
+    "title": "Indiana Pacers vs Denver Nuggets: Scores, Results Lineups, H2H & Odds",
+    "url": "https://www.365scores.com/en-us/basketball/match/nba-103/denver-nuggets-indiana-pacers-1309-1323-103"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Duquesne Dukes v Cleary University Cougars|Duquesne Dukes": {
   "at": "2026-12-27T06:49:12Z",
   "by": "desk",
@@ -66,6 +126,36 @@
   ],
   "verdict": "clear"
  },
+ "Miami Heat v Charlotte Hornets|Miami Heat": {
+  "at": "2026-12-27T11:10:43Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Heat have no listed injuries, with Andrew Wiggins questionable for personal reasons; Hornets are without Kon Knueppel, Moussa Diabate, Coby White and Grayson Allen.",
+  "numbers": "Heat are 20-11 and third in the Eastern Conference, 13-4 at home, and allow 117.2 points per game. Charlotte are 12-18 and 11th in the East, have won three straight on the road, and beat Orlando 129-114 last time out. I could not verify either side's last six results or full season goals scored.",
+  "reads": 1,
+  "reason": "Heat, third in the East and 20-11, host a Hornets side missing Knueppel, Diabate, White and Allen, with no Heat injuries listed.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hornets face the Heat, look for 4th straight victory - ESPN",
+    "url": "https://africa.espn.com/nba/preview/_/gameId/401910197"
+   },
+   {
+    "title": "Hornets vs. Heat Injury Report - Dec. 27",
+    "url": "https://1230thegambler.iheart.com/content/2026-12-27-hornets-vs-heat-injury-report-dec-27/"
+   },
+   {
+    "title": "Hornets vs. Heat: Odds, Injury Report and Tip Time (Dec 27)",
+    "url": "https://legionreport.com/hornets-vs-heat/"
+   },
+   {
+    "title": "Heat vs. Hornets Predictions, Best Bets and Odds - Sunday, December 27, 2026",
+    "url": "https://www.bleachernation.com/picks/2026/12/27/heat-vs-hornets-predictions-best-bets-and-odds-sunday-december-27-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Montpellier Herault v Bayonne|Montpellier Herault": {
   "at": "2026-12-27T06:49:12Z",
   "by": "desk",
@@ -94,6 +184,72 @@
    }
   ],
   "verdict": "caution"
+ },
+ "New York Knicks v Brooklyn Nets|New York Knicks": {
+  "at": "2026-12-27T11:10:43Z",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Miles McBride and Mohamed Diawara are out for the Knicks, Landry Shamet is questionable, and Nolan Traore is out for the Nets.",
+  "numbers": "Knicks 15-16 and Nets 12-19, though ESPN lists the Knicks at 15-15. Knicks average 108.6 points for and 106.8 against; Nets average 109.9 for and 114.0 against. Knicks have lost their last four, so they have won at most two of their last six.",
+  "reads": 1,
+  "reason": "Knicks have lost four straight, including five straight at home, and played Christmas, so only one day's rest before facing the Nets.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Nets vs. Knicks (Dec 27, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910198/nets-knicks"
+   },
+   {
+    "title": "Nets visit Knicks at Garden as New York looks to end a four-game skid",
+    "url": "https://hoopsnightly.com/games/2026-12-27-bkn-at-nyk"
+   },
+   {
+    "title": "Knicks news: Landry Shamet gets injury update for Nets game",
+    "url": "https://clutchpoints.com/nba/new-york-knicks/knicks-news-landry-shamet-injury-update-nets-game"
+   },
+   {
+    "title": "Knicks vs. Nets Prediction: Expert Picks, Odds, Stats and Best Bets - Sunday, December 27, 2026",
+    "url": "https://www.bleachernation.com/picks/2026/12/27/knicks-vs-nets-prediction-expert-picks-odds-stats-and-best-bets-sunday-december-27-2026/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Orlando Magic v Milwaukee Bucks|Orlando Magic": {
+  "at": "2026-12-27T11:10:43Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Orlando is without Banchero, Wagner, Isaac, Penda and Bitadze; Milwaukee is without Kuzma, Jaquez and Turner, with Kel'el Ware questionable.",
+  "numbers": "Orlando is 16-14, sixth in the East, allowing 108.5 points a game; Milwaukee is 5-27, 15th in the East, allowing 120.4. Milwaukee has reportedly lost its last six, and I found no verified goals-scored or last-six figures for Orlando.",
+  "reads": 1,
+  "reason": "Banchero and Wagner are out for Orlando, and the Magic are on the second night of a back-to-back, so the pick lacks depth.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Milwaukee Bucks vs Orlando Magic Free Picks, Odds & Props (Dec 27, 2026)",
+    "url": "https://www.bettingnews.com/nba/matchup/2026-12-27-milwaukee_bucks-orlando_magic-n-1/"
+   },
+   {
+    "title": "Bucks vs. Magic Injury Report \u2013 Dec. 27",
+    "url": "https://957wdae.iheart.com/content/2026-12-27-bucks-vs-magic-injury-report-dec-27/"
+   },
+   {
+    "title": "How to Watch Magic vs Bucks, Injury Reports and More",
+    "url": "https://roundtable.io/sports/nba/magic/news/how-to-watch-magic-vs-bucks-injury-reports-and-more"
+   },
+   {
+    "title": "Bucks vs Magic Prediction 12/27/2026 NBA Picks Today",
+    "url": "https://pickdawgz.com/nba-picks/bucks-vs-magic-prediction-12-27-2026-nba-picks-today/"
+   }
+  ],
+  "verdict": "against"
  },
  "Pau v Clermont Auvergne|Pau": {
   "at": "2026-12-27T06:49:12Z",
@@ -150,22 +306,33 @@
   "verdict": "clear"
  },
  "Ulster v Connacht|Ulster": {
-  "at": "2026-12-27T06:49:12Z",
-  "by": "desk",
+  "at": "2026-12-27T11:10:43Z",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "desk",
-  "news": "Squads not yet named; no reported absentees.",
-  "numbers": "URC round 8: Connacht 8th, Ulster 11th. Connacht the better side over their last five; Ulster lead the last five meetings four to one.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Iain Henderson returns on the Ulster bench after hip surgery, Rob Baloucoune is out with a hand injury, and Connacht rested Bundee Aki after eight changes.",
+  "numbers": "Ulster are 10th with 19 points from 7 games (2 wins, 2 draws, 3 losses, points difference +7). Connacht are 8th with 20 points from 7 games (4 wins, 3 losses, points difference -39). Ulster have won their last three games in all competitions. Goals for and against were not found for either side.",
+  "reads": 2,
   "reason": "Ulster sit 11th, three places below Connacht, who come in on the better run of form and won the last meeting.",
   "rule": 2,
   "sources": [
    {
-    "title": "Ulster v Connacht match centre",
-    "url": "https://www.rugbypass.com/live/connacht-vs-ulster/?g=292644"
+    "title": "Ulster rugby team news: Henderson on the bench as McCann reaches 100 caps against Connacht",
+    "url": "https://dave.sport/news/ulster-rugby-team-news-connacht-henderson-mccann/"
+   },
+   {
+    "title": "Connacht make eight changes for interpro clash as Henderson set for Ulster comeback",
+    "url": "https://www.the42.ie/ulster-connacht-team-news-2-7268219-Dec2026/"
+   },
+   {
+    "title": "Rich provincial form tees up intriguing interpro slate",
+    "url": "https://www.rte.ie/sport/rugby/2026/1226/1604070-rich-provincial-form-tees-up-intriguing-interpro-slate/"
+   },
+   {
+    "title": "URC Preview | Connacht (H)",
+    "url": "https://ulster.rugby/news/urc-preview-connacht-h"
    }
   ],
   "verdict": "caution"
