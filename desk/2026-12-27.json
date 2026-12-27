@@ -1,24 +1,28 @@
 {
  "nba|houston rockets|oklahoma city thunder": {
-  "at": "2026-12-27T06:49:12Z",
+  "at": "2026-12-27T12:44:45Z",
   "away": "Oklahoma City Thunder",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Houston Rockets",
-  "news": "Thunder without Jalen Williams, Chet Holmgren, Cason Wallace, Ajay Mitchell, Jaylin Williams and Thomas Sorber; Jabari Smith Jr day to day for Houston.",
-  "numbers": "Rockets 22-8, third in the West, 7-3 in their last ten; Thunder 17-14, ninth, 6-4 in their last ten and 9-9 on the road.",
+  "news": "Thunder without Gilgeous-Alexander, Jalen Williams, Holmgren, Hartenstein, Caruso, Wallace, Mitchell and Sorber; Jabari Smith Jr day to day for Houston.",
+  "numbers": "Rockets 22-8, 14-2 at home, three days' rest; Thunder 17-14, not on a back-to-back.",
   "pick": "Houston Rockets",
-  "reads": 1,
+  "reads": 2,
   "reason": "Houston are 22-8 and 14-2 at home, while Oklahoma City list Jalen Williams, Holmgren, Wallace, Mitchell and two others out.",
   "sources": [
    {
-    "title": "Thunder at Rockets, 27 Dec 2026",
-    "url": "https://www.sportbusy.com/games/nba/14330465-oklahoma-city-thunder-at-houston-rockets-2026-12-27/"
+    "title": "Thunder sit SGA and eight players for road game v Rockets",
+    "url": "https://news-usa.today/thunder-sga-eight-players-road-game-rockets/"
    },
    {
-    "title": "Thunder v Rockets preview",
-    "url": "https://www.legz.com.au/nba/matches/5730/oklahoma-city-thunder-v-houston-rockets"
+    "title": "Thunder v Rockets time, TV and stream",
+    "url": "https://sportstalk790.iheart.com/content/2026-12-26-thunder-vs-rockets-time-tv-stream-dec-27/"
+   },
+   {
+    "title": "NBA picks today, Sunday 27 December",
+    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
    }
   ],
   "sport": "nba",
@@ -54,16 +58,16 @@
   "start": "2026-12-27T03:30:00Z"
  },
  "ncaab|duquesne dukes|cleary university cougars": {
-  "at": "2026-12-27T06:49:12Z",
+  "at": "2026-12-27T12:44:45Z",
   "away": "Cleary University Cougars",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Duquesne Dukes",
   "news": "nothing significant",
-  "numbers": "Duquesne 8-5, last six W L W W L L, beat Canisius 85-67 at home before losing to Delaware and Niagara. Cleary are not a Division I side.",
+  "numbers": "Duquesne 8-5, last six W L W W L L. Cleary are not a Division I side.",
   "pick": "Duquesne Dukes",
-  "reads": 1,
+  "reads": 2,
   "reason": "Duquesne are 8-5 and host Cleary, a small non-Division I college, with no reported injuries; two straight losses do not trip the form test.",
   "sources": [
    {
@@ -72,7 +76,7 @@
    },
    {
     "title": "Duquesne Dukes team page",
-    "url": "https://www.teamrankings.com/ncaa-basketball/team/duquesne-dukes"
+    "url": "https://africa.espn.com/mens-college-basketball/team/_/id/2184/duquesne-dukes"
    }
   ],
   "sport": "ncaab",
@@ -127,7 +131,7 @@
   "start": "2026-12-27T13:30:00Z"
  },
  "rugby|montpellier herault|bayonne": {
-  "at": "2026-12-27T06:49:12Z",
+  "at": "2026-12-27T12:44:45Z",
   "away": "Bayonne",
   "by": "desk",
   "call": "doubt",
@@ -135,23 +139,19 @@
    "standing"
   ],
   "home": "Montpellier Herault",
-  "news": "Montpellier without Billy Vunipola, knee, and Yacouba Camara, biceps; Bayonne's Tom Spring reported a probable absentee.",
-  "numbers": "Montpellier 4th on 33 points, 7-5, plus 91; Bayonne 7th on 30, 6-6, plus 17. Montpellier lost 20-16 at Clermont, Bayonne beat Perpignan 68-27.",
+  "news": "Vunipola not in the Montpellier 23, Hogg on the bench; Bayonne reported to make wholesale changes.",
+  "numbers": "Montpellier 4th on 33 points, 7-5; Bayonne 7th on 30, 6-6. Montpellier lost 20-16 at Clermont, Bayonne beat Perpignan 68-27.",
   "pick": "Montpellier Herault",
-  "reads": 1,
+  "reads": 2,
   "reason": "Montpellier are fourth, only three places above seventh-placed Bayonne, and lost Billy Vunipola for six weeks in defeat at Clermont.",
   "sources": [
    {
-    "title": "Top 14 classement",
-    "url": "https://lerugby.com/competition/top-14/classement"
+    "title": "Top 14 J13 compos, 27 December 2026",
+    "url": "https://www.allrugby.com/news/top-14-2027-j13-compos-3960.html"
    },
    {
     "title": "Le MHR perd Vunipola",
     "url": "https://www.xvovalie.com/le-mhr-perd-vunipola-et-un-nouveau-cadre-pour-plusieurs-semaines/"
-   },
-   {
-    "title": "Top 14 J12 2026-2027",
-    "url": "https://www.xvovalie.com/top14-j12-2026-2027/"
    }
   ],
   "sport": "rugby",
@@ -187,36 +187,36 @@
   "start": "2026-12-27T13:00:00Z"
  },
  "rugby|stade toulousain|toulon": {
-  "at": "2026-12-27T06:49:12Z",
+  "at": "2026-12-27T12:44:45Z",
   "away": "Toulon",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Stade Toulousain",
-  "news": "nothing significant",
-  "numbers": "Toulouse 2nd on 38 points, 8-4, plus 68, lost 32-28 at Stade Francais; Toulon 6th on 31, 6-6, plus 17, lost 28-15 at Lyon.",
+  "news": "Barassi, Graou and Teddy Thomas newly out for Toulouse beside long-term absentees Romain Ntamack, Flament, Meafou and Menoncello.",
+  "numbers": "Toulouse 2nd on 38 points, 8-4, lost 32-28 at Stade Francais; Toulon 6th on 31, 6-6, lost 28-15 at Lyon.",
   "pick": "Stade Toulousain",
-  "reads": 1,
+  "reads": 2,
   "reason": "Toulouse are second, four places above sixth-placed Toulon, who lost at Lyon last time out; no Toulouse absences have been reported.",
   "sources": [
    {
-    "title": "Top 14 classement",
-    "url": "https://lerugby.com/competition/top-14/classement"
+    "title": "Dupont associe a Ramos face a Toulon",
+    "url": "https://www.lerugbynistere.fr/news/antoine-dupont-associe-a-thomas-ramos-face-a-toulon-la-composition-du-stade-toulousain-pour-le-boxing-day/"
    },
    {
-    "title": "Résultats 12e journée Top 14",
-    "url": "https://www.rugbypass.com/fr/news/resultats-12e-journee-top-14-2026/"
+    "title": "La composition de Toulouse face au RCT",
+    "url": "https://www.blog-rct.com/la-composition-de-toulouse-ugo-mola-ne-fait-pas-de-cadeau-au-rct/"
    },
    {
-    "title": "Top 14 J12 2026-2027",
-    "url": "https://www.xvovalie.com/top14-j12-2026-2027/"
+    "title": "Top 14 J13 compos",
+    "url": "https://www.allrugby.com/news/top-14-2027-j13-compos-3960.html"
    }
   ],
   "sport": "rugby",
   "start": "2026-12-27T20:05:00Z"
  },
  "rugby|ulster|connacht": {
-  "at": "2026-12-27T06:49:12Z",
+  "at": "2026-12-27T12:44:45Z",
   "away": "Connacht",
   "by": "desk",
   "call": "doubt",
@@ -224,12 +224,16 @@
    "standing"
   ],
   "home": "Ulster",
-  "news": "Squads not yet named; no reported absentees.",
-  "numbers": "URC round 8: Connacht 8th, Ulster 11th. Connacht the better side over their last five; Ulster lead the last five meetings four to one.",
+  "news": "Hume returns at 13 and McIlroy replaces Baloucoune; Henderson on the bench after hip surgery; no new absentees named.",
+  "numbers": "URC round 8: Connacht 8th, Ulster 11th. Connacht the better side over their last five.",
   "pick": "Ulster",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ulster sit 11th, three places below Connacht, who come in on the better run of form and won the last meeting.",
   "sources": [
+   {
+    "title": "Ulster side named for festive interpro derby against Connacht",
+    "url": "https://ulster.rugby/news/ulster-side-named-festive-interpro-derby-against-connacht"
+   },
    {
     "title": "Ulster v Connacht match centre",
     "url": "https://www.rugbypass.com/live/connacht-vs-ulster/?g=292644"
