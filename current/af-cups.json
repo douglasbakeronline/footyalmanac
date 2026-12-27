@@ -1,6 +1,6 @@
 {
 "note": "Domestic cups found on API-Football by sources.af_refresh_cups; written by the build.",
-"checked": 1798069716,
+"checked": 1798331920,
 "cups": [
 {
 "code": "afc.707",
@@ -35,7 +35,7 @@
 "id": 130,
 "name": "Copa Argentina",
 "country": "Argentina",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.483",
@@ -322,7 +322,7 @@
 "id": 713,
 "name": "Superliga",
 "country": "Colombia",
-"season": 2026
+"season": 2027
 },
 {
 "code": "afc.958",
@@ -749,7 +749,7 @@
 "id": 967,
 "name": "Cup",
 "country": "Lebanon",
-"season": 2025
+"season": 2026
 },
 {
 "code": "afc.1018",
