@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-27-unpriced-pool-read: Unpriced pool legs read, nothing to add (tag pending)
+
+**What changed:** a dated note only (`claude/odds-unpriced-pool-read-2026-12-27.md`).
+**Evidence:** pool of 27 Dec, 55 legs: 36 flagged `est`, but 18 of 21 non-football ones hold a real later price in `priced`; truly unpriced 18 (15 football in Tunisia, Cameroon, Jamaica, Cambodia, Malaysia, Trinidad, Zambia, Costa Rica, which no UK book lists, plus 3 others). No free source prices them.
+**Files:** claude/odds-unpriced-pool-read-2026-12-27.md, RELEASES.md
+**Not changed:** all code, price sources, model, Card.
+**Roll back:** `git revert` the commit.
+
+
 ## 2026-12-26-free-source-check: Free-source check for uncovered leagues, nothing added (tag pending)
 
 **What changed:** a dated line in `claude/data-expansion-plan.md` only.
