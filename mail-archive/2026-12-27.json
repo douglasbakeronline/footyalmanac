@@ -1,0 +1,169 @@
+{
+ "day": "2026-12-27",
+ "sentAt": "2026-12-27T07:14:16Z",
+ "subject": "The Daily List, Sun 27 Dec: 1 pick",
+ "list": [
+  {
+   "sport": "rugby",
+   "home": "Benetton Treviso",
+   "away": "Zebre",
+   "pick": "Benetton Treviso",
+   "comp": "URC",
+   "start": "2026-12-27T13:30:00Z",
+   "timed": true,
+   "conf": 0.9317,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.08,
+    "not_hill": true
+   },
+   "star": false,
+   "A": true,
+   "read": true
+  }
+ ],
+ "daily": {
+  "name": "Daily 2x",
+  "seq": 1,
+  "odds": 2.42,
+  "hill": null,
+  "stake": 1,
+  "p": 0.4272,
+  "short": false,
+  "legs": [
+   {
+    "pick": "Ulster",
+    "event": "Ulster v Connacht",
+    "sport": "rugby",
+    "comp": "URC",
+    "when": "2026-12-27T17:30Z",
+    "p": 0.7383,
+    "odds": 1.29,
+    "hill": null,
+    "est": false
+   },
+   {
+    "pick": "Orlando Magic",
+    "event": "Orlando Magic v Milwaukee Bucks",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-27T23:00Z",
+    "p": 0.8043,
+    "odds": 1.32,
+    "hill": 1.3,
+    "est": false
+   },
+   {
+    "pick": "San Antonio Spurs",
+    "event": "San Antonio Spurs v Atlanta Hawks",
+    "sport": "nba",
+    "comp": "NBA",
+    "when": "2026-12-28T00:00Z",
+    "p": 0.7194,
+    "odds": 1.42,
+    "hill": 1.4,
+    "est": false
+   }
+  ]
+ },
+ "cards": [],
+ "edge": [
+  {
+   "pick": "Mantova",
+   "opp": "Padova",
+   "oppOdds": 5.67,
+   "comp": "Serie B",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "odds": 1.47,
+   "best": 1.5
+  },
+  {
+   "pick": "KRC Genk",
+   "opp": "Lommel",
+   "oppOdds": 6.82,
+   "comp": "Pro League",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "odds": 1.35,
+   "best": 1.4
+  },
+  {
+   "pick": "Arsenal",
+   "opp": "Crystal Palace",
+   "oppOdds": 6.69,
+   "comp": "Premier League",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "odds": 1.41,
+   "best": 1.44
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "s|604090|Benetton Treviso|Zebre",
+    "sport": "rugby",
+    "pick": "Benetton Treviso",
+    "home": "Benetton Treviso",
+    "away": "Zebre",
+    "start": "2026-12-27T13:30:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.9317,
+    "chance": 0.7333,
+    "price": null,
+    "est": 1.26
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "s|604090|Benetton Treviso|Zebre",
+     "f|af.278|2026-12-27|Kuching FA|Imigresen"
+    ],
+    "chance": 0.3703,
+    "price": null,
+    "est": 2.31
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "s|604090|Benetton Treviso|Zebre",
+     "f|af.278|2026-12-27|Kuching FA|Imigresen",
+     "f|af.410|2026-12-27|Visakha|Kompong Dewa"
+    ],
+    "chance": 0.1795,
+    "price": null,
+    "est": 4.13
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "s|604090|Benetton Treviso|Zebre",
+     "f|af.278|2026-12-27|Kuching FA|Imigresen",
+     "f|af.410|2026-12-27|Visakha|Kompong Dewa",
+     "f|sco.1|2026-12-27|Heart of Midlothian|Hibernian"
+    ],
+    "chance": 0.0867,
+    "price": null,
+    "est": 9.29
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "s|604090|Benetton Treviso|Zebre",
+     "f|af.278|2026-12-27|Kuching FA|Imigresen",
+     "f|af.410|2026-12-27|Visakha|Kompong Dewa",
+     "f|sco.1|2026-12-27|Heart of Midlothian|Hibernian",
+     "f|af.303|2026-12-27|Gulf United|Dubai City"
+    ],
+    "chance": 0.0382,
+    "price": null,
+    "est": 18.29
+   }
+  ]
+ }
+}
