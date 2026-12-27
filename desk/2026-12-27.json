@@ -21,7 +21,7 @@
   "start": "2026-12-27T20:00:00Z"
  },
  "nba|cleveland cavaliers|washington wizards": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T20:42:55Z",
   "away": "Washington Wizards",
   "by": "desk",
   "call": "doubt",
@@ -29,19 +29,19 @@
    "standing"
   ],
   "home": "Cleveland Cavaliers",
-  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; Anthony Davis and Kyshawn George day to day for Washington.",
-  "numbers": "Cavaliers 14-17, 8th East, 5-5 in their last ten, 9-8 at home; Wizards 11-20, 14th East, 4-6 in their last ten, 5-11 away.",
+  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; Washington without Vukcevic, Champagnie and Watkins, Anthony Davis and Kyshawn George day to day.",
+  "numbers": "Cleveland 14-17, 9-8 at home, 5-5 in their last ten, won three straight. Washington 12-20, 5-11 away, 5-5 in their last ten.",
   "pick": "Cleveland Cavaliers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Cleveland have won three straight but are 14-17 and eighth in the East, the bottom half, though Washington sit 14th.",
   "sources": [
    {
-    "title": "Wizards at Cavaliers, 27 Dec 2026",
+    "title": "Washington Wizards at Cleveland Cavaliers, 27 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330466-washington-wizards-at-cleveland-cavaliers-2026-12-27/"
    },
    {
-    "title": "Wizards v Cavaliers prediction",
-    "url": "https://www.legz.com.au/nba/matches/5731/washington-wizards-v-cleveland-cavaliers"
+    "title": "Wizards Anthony Davis injury status for Cavaliers matchup",
+    "url": "https://heavy.com/sports/nba/washington-wizards/wizards-anthony-davis-injury-status-for-cavaliers-matchup/"
    }
   ],
   "sport": "nba",
@@ -106,32 +106,32 @@
   "start": "2026-12-27T03:30:00Z"
  },
  "nba|miami heat|charlotte hornets": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T20:42:55Z",
   "away": "Charlotte Hornets",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Miami Heat",
-  "news": "Charlotte without Coby White, Kon Knueppel and Moussa Diabate, Grayson Allen day to day; no Miami absences listed.",
-  "numbers": "Heat 20-11, 3rd East, 6-4 in their last ten but two heavy defeats in a row; Hornets 11-18, 12th East, 3-9 away.",
+  "news": "Charlotte without Coby White and Kon Knueppel, Moussa Diabate and Grayson Allen day to day; no Miami absences listed.",
+  "numbers": "Miami 20-11, 13-4 at home, 6-4 in their last ten, lost two straight. Charlotte 12-18, 4-9 away, won three straight.",
   "pick": "Miami Heat",
-  "reads": 1,
+  "reads": 2,
   "reason": "Miami are third in the East and 13-4 at home, and Charlotte arrive on a back-to-back without Coby White and Knueppel.",
   "sources": [
    {
-    "title": "Hornets at Heat, 27 Dec 2026",
+    "title": "Charlotte Hornets at Miami Heat, 27 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330467-charlotte-hornets-at-miami-heat-2026-12-27/"
    },
    {
-    "title": "NBA picks today, Sunday 27 December",
-    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+    "title": "Hornets v Heat prediction, 27 Dec 2026",
+    "url": "https://www.legz.com.au/nba/matches/5732/charlotte-hornets-v-miami-heat"
    }
   ],
   "sport": "nba",
   "start": "2026-12-27T23:00:00Z"
  },
  "nba|new york knicks|brooklyn nets": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T20:42:55Z",
   "away": "Brooklyn Nets",
   "by": "desk",
   "call": "doubt",
@@ -139,19 +139,15 @@
    "form"
   ],
   "home": "New York Knicks",
-  "news": "Knicks without Miles McBride, Landry Shamet and Mohamed Diawara; Brooklyn without Nolan Traore and played New Orleans the night before.",
-  "numbers": "Knicks 15-16, 7th East, 3-7 in their last ten, 7-8 at home; Nets 11-19, 13th East, 6-4 in their last ten, 7-8 away.",
+  "news": "Knicks without Miles McBride, Landry Shamet and Mohamed Diawara; Brooklyn without Nolan Traore.",
+  "numbers": "New York 15-16, 7-8 at home, 3-7 in their last ten, lost four straight. Brooklyn 12-19, 7-8 away, 6-4 in their last ten.",
   "pick": "New York Knicks",
-  "reads": 1,
+  "reads": 2,
   "reason": "The Knicks have lost four straight, the latest 93-91 to San Antonio, and are 3-7 in their last ten.",
   "sources": [
    {
-    "title": "Nets at Knicks, 27 Dec 2026",
+    "title": "Brooklyn Nets at New York Knicks, 27 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330468-brooklyn-nets-at-new-york-knicks-2026-12-27/"
-   },
-   {
-    "title": "NBA picks today, Sunday 27 December",
-    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
    }
   ],
   "sport": "nba",
