@@ -50,16 +50,16 @@
   "start": "2026-12-28T02:00:00Z"
  },
  "nfl|dallas cowboys|jacksonville jaguars": {
-  "at": "2026-12-27T12:53:11Z",
+  "at": "2026-12-27T12:53:22Z",
   "away": "Jacksonville Jaguars",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Dallas Cowboys",
-  "news": "Lawrence reported cleared from concussion protocol, Ewers listed with a hip injury; Dallas without CeeDee Brown, collarbone.",
+  "news": "Lawrence reported cleared from concussion protocol, Ewers listed with a hip injury; Dallas wide receiver C. Brown out with a collarbone injury.",
   "numbers": "Jaguars 10-4, AFC South champions, four wins in their last six; Cowboys 5-9, third in the NFC East, two wins in their last six.",
   "pick": "Jacksonville Jaguars",
-  "reads": 1,
+  "reads": 2,
   "reason": "Jacksonville have clinched the AFC South and play for seeding, while eliminated Dallas have lost three straight; Lawrence is reported cleared to start.",
   "sources": [
    {
