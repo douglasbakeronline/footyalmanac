@@ -50,6 +50,36 @@
   ],
   "verdict": "clear"
  },
+ "Dallas Cowboys v Jacksonville Jaguars|Jacksonville Jaguars": {
+  "at": "2026-12-27T11:49:44Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Cowboys WR Camden Brown is out, with RB Tyler Goodson and DT Otito Ogbonnia questionable; Jaguars RB LeQuint Allen Jr. and DE Zach Durfee are out, WR Travis Hunter is questionable, and QB Trevor Lawrence is cleared.",
+  "numbers": "Jaguars are 10-4, first in the AFC South, with 376 points scored and 233 allowed over 14 games, and 4 wins in their last six. Cowboys are 5-9 with a 1-4 record over their last five; I did not find their goals or points figures.",
+  "reads": 1,
+  "reason": "No flag applies: Jaguars 10-4 and AFC South leaders, Cowboys eliminated at 5-9; Lawrence cleared, only RB Allen and DE Durfee out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cowboys Rule Out WR Camden Brown as Goodson and Ogbonnia Are Questionable vs. Jaguars",
+    "url": "https://particle.news/story/cowboys-rule-out-wr-camden-brown-as-goodson-and-ogbonnia-are-questionable-vs-jaguars"
+   },
+   {
+    "title": "Jaguars Standings 2026: Jacksonville Jaguars Record",
+    "url": "https://standingstoday.com/nfl/teams/jacksonville-jaguars/"
+   },
+   {
+    "title": "Jacksonville Jaguars vs Dallas Cowboys Preview & Start Time, December 27, 2026",
+    "url": "https://www.si.com/nfl/scoreboard/jaguars-vs-cowboys-12-27-2026-618"
+   },
+   {
+    "title": "Jaguars vs. Cowboys (Dec 27, 2026) Live Score",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Denver Nuggets v Indiana Pacers|Denver Nuggets": {
   "at": "2026-12-27T11:10:43Z",
   "call": "banker",
