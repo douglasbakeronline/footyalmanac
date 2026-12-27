@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-27T05:38:43Z",
+ "graded": "2026-12-27T07:10:47Z",
  "overall": {
   "groups": 158,
   "settled": 158,
@@ -814,12 +814,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 243,
-   "landed": 202,
-   "rate": 0.8313,
-   "model": 0.8264,
-   "fair": 0.7953,
-   "zModel": 0.21
+   "legs": 244,
+   "landed": 203,
+   "rate": 0.832,
+   "model": 0.8258,
+   "fair": 0.7951,
+   "zModel": 0.26
   },
   "caution": {
    "legs": 146,
@@ -839,12 +839,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 229,
-    "landed": 193,
-    "rate": 0.8428,
-    "model": 0.8326,
-    "fair": 0.8023,
-    "zModel": 0.43
+    "legs": 230,
+    "landed": 194,
+    "rate": 0.8435,
+    "model": 0.832,
+    "fair": 0.8021,
+    "zModel": 0.49
    },
    "caution": {
     "legs": 105,

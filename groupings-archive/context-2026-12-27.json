@@ -1,32 +1,171 @@
 {
- "Ulster v Connacht|Ulster": {
-  "at": "2026-12-27T05:35:23Z",
+ "Benetton Treviso v Zebre|Benetton Treviso": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Iain Henderson returns from hip surgery for Ulster on the bench, and Connacht have made eight changes to their starting XV; Rob Baloucoune is listed as an Ulster injury concern.",
-  "numbers": "Connacht are 8th with 20 points from 7 games (4 wins, 3 losses, 174 scored, 213 conceded). Ulster are 11th with 19 points from 7 games (2 wins, 2 draws, 3 losses, 202 scored, 195 conceded). I could not confirm either side's last six results.",
+  "model": "desk",
+  "news": "Squads not yet named; no reported absentees.",
+  "numbers": "URC round 8: Benetton 16th, Zebre 12th. Benetton the better of the two over their last five, and five wins from five in the head to head.",
   "reads": 1,
-  "reason": "Ulster sit 11th in the table, below Connacht, and Connacht have made eight changes; Ulster's pick is not a bankers' choice.",
+  "reason": "Benetton sit 16th in the URC table, below 12th-placed Zebre, though they are in better recent form and won the last five meetings.",
   "rule": 2,
   "sources": [
    {
-    "title": "Connacht make eight changes for interpro clash as Henderson set for Ulster comeback",
-    "url": "https://www.the42.ie/ulster-connacht-team-news-2-7268219-Dec2026/"
+    "title": "Benetton v Zebre match centre",
+    "url": "https://www.rugbypass.com/live/benetton-vs-zebre/?g=292642"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Duquesne Dukes v Cleary University Cougars|Duquesne Dukes": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Duquesne 8-5, last six W L W W L L, beat Canisius 85-67 at home before losing to Delaware and Niagara. Cleary are not a Division I side.",
+  "reads": 1,
+  "reason": "Duquesne are 8-5 and host Cleary, a small non-Division I college, with no reported injuries; two straight losses do not trip the form test.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Duquesne Dukes 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/duquesne-dukes-schedule"
    },
    {
-    "title": "URC, Round Eight: Predictions, teams, kick-off times",
-    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2"
+    "title": "Duquesne Dukes team page",
+    "url": "https://www.teamrankings.com/ncaa-basketball/team/duquesne-dukes"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Houston Rockets v Oklahoma City Thunder|Houston Rockets": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Thunder without Jalen Williams, Chet Holmgren, Cason Wallace, Ajay Mitchell, Jaylin Williams and Thomas Sorber; Jabari Smith Jr day to day for Houston.",
+  "numbers": "Rockets 22-8, third in the West, 7-3 in their last ten; Thunder 17-14, ninth, 6-4 in their last ten and 9-9 on the road.",
+  "reads": 1,
+  "reason": "Houston are 22-8 and 14-2 at home, while Oklahoma City list Jalen Williams, Holmgren, Wallace, Mitchell and two others out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Thunder at Rockets, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330465-oklahoma-city-thunder-at-houston-rockets-2026-12-27/"
    },
    {
-    "title": "URC League Table 2026/27",
-    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+    "title": "Thunder v Rockets preview",
+    "url": "https://www.legz.com.au/nba/matches/5730/oklahoma-city-thunder-v-houston-rockets"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Montpellier Herault v Bayonne|Montpellier Herault": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Montpellier without Billy Vunipola, knee, and Yacouba Camara, biceps; Bayonne's Tom Spring reported a probable absentee.",
+  "numbers": "Montpellier 4th on 33 points, 7-5, plus 91; Bayonne 7th on 30, 6-6, plus 17. Montpellier lost 20-16 at Clermont, Bayonne beat Perpignan 68-27.",
+  "reads": 1,
+  "reason": "Montpellier are fourth, only three places above seventh-placed Bayonne, and lost Billy Vunipola for six weeks in defeat at Clermont.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Top 14 classement",
+    "url": "https://lerugby.com/competition/top-14/classement"
    },
    {
-    "title": "United Rugby Championship Standings 2026",
-    "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+    "title": "Le MHR perd Vunipola",
+    "url": "https://www.xvovalie.com/le-mhr-perd-vunipola-et-un-nouveau-cadre-pour-plusieurs-semaines/"
+   },
+   {
+    "title": "Top 14 J12 2026-2027",
+    "url": "https://www.xvovalie.com/top14-j12-2026-2027/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Pau v Clermont Auvergne|Pau": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Pau rest Emilien Gailleton; Clermont fly-half Harry Plummer missed the last round.",
+  "numbers": "Pau 1st on 42 points, 9-3, plus 151; Clermont 8th on 28, 6-6, minus 2, beat Montpellier 20-16 at home.",
+  "reads": 1,
+  "reason": "Pau top the Top 14 after winning 30-7 at Bordeaux and host eighth-placed Clermont; Gailleton is rested, a single absence.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Top 14 classement",
+    "url": "https://lerugby.com/competition/top-14/classement"
+   },
+   {
+    "title": "Top 14 calendrier",
+    "url": "https://lerugby.com/competition/top-14"
+   },
+   {
+    "title": "R\u00e9sultats 12e journ\u00e9e Top 14",
+    "url": "https://www.rugbypass.com/fr/news/resultats-12e-journee-top-14-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Stade Toulousain v Toulon|Stade Toulousain": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Toulouse 2nd on 38 points, 8-4, plus 68, lost 32-28 at Stade Francais; Toulon 6th on 31, 6-6, plus 17, lost 28-15 at Lyon.",
+  "reads": 1,
+  "reason": "Toulouse are second, four places above sixth-placed Toulon, who lost at Lyon last time out; no Toulouse absences have been reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Top 14 classement",
+    "url": "https://lerugby.com/competition/top-14/classement"
+   },
+   {
+    "title": "R\u00e9sultats 12e journ\u00e9e Top 14",
+    "url": "https://www.rugbypass.com/fr/news/resultats-12e-journee-top-14-2026/"
+   },
+   {
+    "title": "Top 14 J12 2026-2027",
+    "url": "https://www.xvovalie.com/top14-j12-2026-2027/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ulster v Connacht|Ulster": {
+  "at": "2026-12-27T06:49:12Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Squads not yet named; no reported absentees.",
+  "numbers": "URC round 8: Connacht 8th, Ulster 11th. Connacht the better side over their last five; Ulster lead the last five meetings four to one.",
+  "reads": 1,
+  "reason": "Ulster sit 11th, three places below Connacht, who come in on the better run of form and won the last meeting.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ulster v Connacht match centre",
+    "url": "https://www.rugbypass.com/live/connacht-vs-ulster/?g=292644"
    }
   ],
   "verdict": "caution"
