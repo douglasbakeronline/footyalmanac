@@ -1,4 +1,52 @@
 {
+ "football|treasure beach|waterhouse": {
+  "at": "2026-12-27T12:53:11Z",
+  "away": "Waterhouse",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Treasure Beach",
+  "news": "nothing significant",
+  "numbers": "Waterhouse 3rd, 26 points from 13, 28 scored and 5 conceded; Treasure Beach 13th, 6 points from 14, 13 scored and 45 conceded.",
+  "pick": "Waterhouse",
+  "reads": 1,
+  "reason": "Third-placed Waterhouse have lost once all season; bottom-two Treasure Beach have lost four of their last five, conceding 23.",
+  "sources": [
+   {
+    "title": "Treasure Beach v Waterhouse head to head",
+    "url": "https://www.soccerpunter.com/h2h/Treasure-Beach-vs-Waterhouse/268154/15379/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-27T20:00:00Z"
+ },
+ "nba|cleveland cavaliers|washington wizards": {
+  "at": "2026-12-27T12:53:11Z",
+  "away": "Washington Wizards",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Cleveland Cavaliers",
+  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; Anthony Davis and Kyshawn George day to day for Washington.",
+  "numbers": "Cavaliers 14-17, 8th East, 5-5 in their last ten, 9-8 at home; Wizards 11-20, 14th East, 4-6 in their last ten, 5-11 away.",
+  "pick": "Cleveland Cavaliers",
+  "reads": 1,
+  "reason": "Cleveland have won three straight but are 14-17 and eighth in the East, the bottom half, though Washington sit 14th.",
+  "sources": [
+   {
+    "title": "Wizards at Cavaliers, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330466-washington-wizards-at-cleveland-cavaliers-2026-12-27/"
+   },
+   {
+    "title": "Wizards v Cavaliers prediction",
+    "url": "https://www.legz.com.au/nba/matches/5731/washington-wizards-v-cleveland-cavaliers"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-27T23:00:00Z"
+ },
  "nba|houston rockets|oklahoma city thunder": {
   "at": "2026-12-27T12:44:45Z",
   "away": "Oklahoma City Thunder",
@@ -56,6 +104,90 @@
   ],
   "sport": "nba",
   "start": "2026-12-27T03:30:00Z"
+ },
+ "nba|miami heat|charlotte hornets": {
+  "at": "2026-12-27T12:53:11Z",
+  "away": "Charlotte Hornets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Miami Heat",
+  "news": "Charlotte without Coby White, Kon Knueppel and Moussa Diabate, Grayson Allen day to day; no Miami absences listed.",
+  "numbers": "Heat 20-11, 3rd East, 6-4 in their last ten but two heavy defeats in a row; Hornets 11-18, 12th East, 3-9 away.",
+  "pick": "Miami Heat",
+  "reads": 1,
+  "reason": "Miami are third in the East and 13-4 at home, and Charlotte arrive on a back-to-back without Coby White and Knueppel.",
+  "sources": [
+   {
+    "title": "Hornets at Heat, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330467-charlotte-hornets-at-miami-heat-2026-12-27/"
+   },
+   {
+    "title": "NBA picks today, Sunday 27 December",
+    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-27T23:00:00Z"
+ },
+ "nba|new york knicks|brooklyn nets": {
+  "at": "2026-12-27T12:53:11Z",
+  "away": "Brooklyn Nets",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "New York Knicks",
+  "news": "Knicks without Miles McBride, Landry Shamet and Mohamed Diawara; Brooklyn without Nolan Traore and played New Orleans the night before.",
+  "numbers": "Knicks 15-16, 7th East, 3-7 in their last ten, 7-8 at home; Nets 11-19, 13th East, 6-4 in their last ten, 7-8 away.",
+  "pick": "New York Knicks",
+  "reads": 1,
+  "reason": "The Knicks have lost four straight, the latest 93-91 to San Antonio, and are 3-7 in their last ten.",
+  "sources": [
+   {
+    "title": "Nets at Knicks, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330468-brooklyn-nets-at-new-york-knicks-2026-12-27/"
+   },
+   {
+    "title": "NBA picks today, Sunday 27 December",
+    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-27T23:00:00Z"
+ },
+ "nba|orlando magic|milwaukee bucks": {
+  "at": "2026-12-27T12:53:11Z",
+  "away": "Milwaukee Bucks",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "rotation"
+  ],
+  "home": "Orlando Magic",
+  "news": "Magic without Franz Wagner, Paolo Banchero, Bitadze, Penda, Isaac and Nelson; Bucks without Herro, LeVert, Jaquez and Turner.",
+  "numbers": "Magic 15-14, 6th East, 6-4 in their last ten, 3-9 at home; Bucks 5-27, 15th East, nine straight defeats, 1-14 away.",
+  "pick": "Orlando Magic",
+  "reads": 1,
+  "reason": "Orlando are without Banchero and Franz Wagner, are 3-9 at home and hosted Toronto the night before.",
+  "sources": [
+   {
+    "title": "Bucks at Magic, 27 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330469-milwaukee-bucks-at-orlando-magic-2026-12-27/"
+   },
+   {
+    "title": "NBA picks today, Sunday 27 December",
+    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+   },
+   {
+    "title": "76ers at Clippers matchup, with 26 December games",
+    "url": "https://www.teamrankings.com/nba/matchup/76ers-clippers-2026-12-27/simulation"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-27T23:00:00Z"
  },
  "ncaab|duquesne dukes|cleary university cougars": {
   "at": "2026-12-27T12:44:45Z",
