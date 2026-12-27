@@ -1,0 +1,34 @@
+{
+ "Ulster v Connacht|Ulster": {
+  "at": "2026-12-27T05:35:23Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Iain Henderson returns from hip surgery for Ulster on the bench, and Connacht have made eight changes to their starting XV; Rob Baloucoune is listed as an Ulster injury concern.",
+  "numbers": "Connacht are 8th with 20 points from 7 games (4 wins, 3 losses, 174 scored, 213 conceded). Ulster are 11th with 19 points from 7 games (2 wins, 2 draws, 3 losses, 202 scored, 195 conceded). I could not confirm either side's last six results.",
+  "reads": 1,
+  "reason": "Ulster sit 11th in the table, below Connacht, and Connacht have made eight changes; Ulster's pick is not a bankers' choice.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Connacht make eight changes for interpro clash as Henderson set for Ulster comeback",
+    "url": "https://www.the42.ie/ulster-connacht-team-news-2-7268219-Dec2026/"
+   },
+   {
+    "title": "URC, Round Eight: Predictions, teams, kick-off times",
+    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2"
+   },
+   {
+    "title": "URC League Table 2026/27",
+    "url": "https://stats.unitedrugby.com/match-centre/table/2026-27"
+   },
+   {
+    "title": "United Rugby Championship Standings 2026",
+    "url": "https://www.rugbypass.com/united-rugby-championship/standings/"
+   }
+  ],
+  "verdict": "caution"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-27T01:33:05Z",
+ "graded": "2026-12-27T05:38:43Z",
  "overall": {
   "groups": 158,
   "settled": 158,
@@ -746,7 +746,7 @@
    "football|partick thistle|queen's park|2026-12-26": 1.25,
    "football|al faisaly|al buqa'a|2026-12-26": 1.4,
    "rugby|bristol rugby|newcastle falcons|2026-12-26": -1,
-   "nba|orlando magic|milwaukee bucks|2026-12-27": -1,
+   "nba|orlando magic|milwaukee bucks|2026-12-27": 1.3,
    "rugby|benetton treviso|zebre|2026-12-27": 0,
    "rugby|montpellier herault|bayonne|2026-12-27": -1,
    "rugby|stade toulousain|toulon|2026-12-27": -1,
@@ -814,12 +814,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 242,
+   "legs": 243,
    "landed": 202,
-   "rate": 0.8347,
-   "model": 0.8266,
-   "fair": 0.7956,
-   "zModel": 0.35
+   "rate": 0.8313,
+   "model": 0.8264,
+   "fair": 0.7953,
+   "zModel": 0.21
   },
   "caution": {
    "legs": 146,
@@ -839,12 +839,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 228,
+    "legs": 229,
     "landed": 193,
-    "rate": 0.8465,
-    "model": 0.8329,
-    "fair": 0.8026,
-    "zModel": 0.58
+    "rate": 0.8428,
+    "model": 0.8326,
+    "fair": 0.8023,
+    "zModel": 0.43
    },
    "caution": {
     "legs": 105,
