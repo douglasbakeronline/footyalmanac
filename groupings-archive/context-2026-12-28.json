@@ -340,33 +340,37 @@
   "verdict": "clear"
  },
  "Phoenix Suns v Golden State Warriors|Phoenix Suns": {
-  "at": "2026-12-28T12:54:13Z",
-  "by": "desk",
-  "call": "doubt",
+  "at": "2026-12-28T18:12:41Z",
+  "call": "avoid",
   "flags": [
-   "standing"
+   "standing",
+   "absence"
   ],
-  "model": "desk",
-  "news": "Golden State are without Stephen Curry, knee, and Jimmy Butler; Phoenix are without Dillon Brooks, Koa Peat and Mark Williams.",
-  "numbers": "Phoenix 15-16, tied tenth in the West with Golden State at 15-16; Phoenix have won four of their last six but lost the last two.",
-  "reads": 1,
-  "reason": "Phoenix are 15-16 and level with Golden State in the West, though the Warriors are without Curry and Butler on a back-to-back.",
+  "model": "claude-haiku-5-5",
+  "news": "Phoenix are without Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder surgery), while Golden State are without Stephen Curry, Jimmy Butler, Moses Moody, De'Anthony Melton and Kristaps Porzingis.",
+  "numbers": "Phoenix are 15-16 and Golden State 16-16, tied for the West's 10th seed; points for and against and last-six records were not in the pages found. Phoenix have lost their last two games.",
+  "reads": 2,
+  "reason": "Dillon Brooks and Mark Williams are both out for Phoenix, and the Suns sit level with Golden State at 15-16.",
   "rule": 2,
   "sources": [
    {
-    "title": "Phoenix Suns record, schedule and injuries",
-    "url": "https://statchasers.com/nba/teams/phoenix-suns/"
+    "title": "Warriors vs. Suns Injury Report \u2013 Dec. 28",
+    "url": "https://foxsportsabq.iheart.com/content/2026-12-28-warriors-vs-suns-injury-report-dec-28/"
    },
    {
-    "title": "Warriors get bad Stephen Curry injury news after dramatic win",
-    "url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-stephen-curry-knee-injury-mri/"
+    "title": "Warriors Head Into Crucial Suns Clash With Availability Suddenly In Focus",
+    "url": "https://fanrecap.com/phoenix-suns/warriors-head-into-crucial-suns-clash-with-availability-suddenly-in-focus--nOnU6"
    },
    {
-    "title": "Cooper Flagg drops 41 and the Mavericks hand the Suns a 117-109 defeat",
-    "url": "https://www.newsbreak.com/seattle-on-tap-288860667/5094369021035-cooper-flagg-drops-41-and-the-mavericks-hand-the-suns-a-brutal-117-109-collapse"
+    "title": "Suns' Brooks, Peat and Williams Out vs Warriors, Both Teams 15-16",
+    "url": "https://www.memesita.com/suns-brooks-peat-williams-warriors-both-teams-15-16/"
+   },
+   {
+    "title": "Suns vs Warriors Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-29-12-2026-phoenix-suns-golden-state-warriors-prediction"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  },
  "Presbyterian Blue Hose v Columbia International Rams|Presbyterian Blue Hose": {
   "at": "2026-12-28T12:51:21Z",
