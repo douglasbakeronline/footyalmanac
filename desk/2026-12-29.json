@@ -24,6 +24,75 @@
   "sport": "ncaab",
   "start": "2026-12-29T02:00:00Z"
  },
+ "ncaab|central arkansas bears|stetson hatters": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Stetson Hatters",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Central Arkansas Bears",
+  "news": "nothing significant",
+  "numbers": "Central Arkansas have won five of their last six and every home game listed this season; Stetson lost 83-76 to Tarleton State on 20 December.",
+  "pick": "Central Arkansas Bears",
+  "reads": 1,
+  "reason": "Central Arkansas have won six straight, including at Colorado and Oral Roberts; Stetson lost at home to Tarleton State last time out.",
+  "sources": [
+   {
+    "title": "Central Arkansas Bears 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/central-arkansas-bears-schedule"
+   },
+   {
+    "title": "Tarleton State Men's Basketball Beats Stetson 83-76 on Road",
+    "url": "https://bvmsports.com/2026/12/21/tarleton-state-mens-basketball-beats-stetson-83-76-on-road/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T00:30:00Z"
+ },
+ "ncaab|idaho state bengals|northwest indian redhawks": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Northwest Indian RedHawks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Idaho State Bengals",
+  "news": "nothing significant",
+  "numbers": "Idaho State are 4-9, beaten 83-58 at UC Davis and 89-68 at North Dakota State; their home wins came against Azusa Pacific and Justice College.",
+  "pick": "Idaho State Bengals",
+  "reads": 1,
+  "reason": "Idaho State have won two of their last six and lost the last two heavily, though Northwest Indian are not a Division I side.",
+  "sources": [
+   {
+    "title": "Idaho State Bengals 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/idaho-state-bengals-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T02:00:00Z"
+ },
+ "ncaab|james madison dukes|notre dame (md) gators": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Notre Dame (MD) Gators",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "James Madison Dukes",
+  "news": "nothing significant",
+  "numbers": "James Madison have won four of their last six, most recently 70-57 over Coppin State at home; the visitors are not a Division I side.",
+  "pick": "James Madison Dukes",
+  "reads": 1,
+  "reason": "James Madison have won their last four, beat Virginia Lynchburg 136-45 at home, and host Notre Dame of Maryland, a non-Division I college.",
+  "sources": [
+   {
+    "title": "James Madison Dukes 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/james-madison-dukes-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T00:00:00Z"
+ },
  "ncaab|kentucky wildcats|gardner-webb runnin' bulldogs": {
   "at": "2026-12-28T12:44:43Z",
   "away": "Gardner-Webb Runnin' Bulldogs",
@@ -49,6 +118,69 @@
   "sport": "ncaab",
   "start": "2026-12-29T00:00:00Z"
  },
+ "ncaab|lsu tigers|washington state cougars": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Washington State Cougars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "LSU Tigers",
+  "news": "nothing significant",
+  "numbers": "LSU 12-0, led by Donovan Dent and Mo Dioubate; Washington State 6-9, 0-5 away. LSU favoured by about 20.",
+  "pick": "LSU Tigers",
+  "reads": 1,
+  "reason": "LSU are unbeaten at 12-0 and 8-0 at home; Washington State are 6-9 and have lost all five away games.",
+  "sources": [
+   {
+    "title": "Washington State at LSU",
+    "url": "https://www.sportbusy.com/games/ncaam/14522625-washington-state-cougars-at-lsu-tigers-2026-12-28/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T01:00:00Z"
+ },
+ "ncaab|mississippi state bulldogs|campbell fighting camels": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Campbell Fighting Camels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Mississippi State Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Mississippi State 9-4, 6-0 at home, led by Josh Hubbard; Campbell 6-7, 4-7 away. Mississippi State favoured by about 18.",
+  "pick": "Mississippi State Bulldogs",
+  "reads": 1,
+  "reason": "Mississippi State are 6-0 at home and host Campbell, a 6-7 side with a losing road record.",
+  "sources": [
+   {
+    "title": "Campbell at Mississippi State",
+    "url": "https://www.sportbusy.com/games/ncaam/14522633-campbell-fighting-camels-at-mississippi-state-bulldogs-2026-12-28/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T00:30:00Z"
+ },
+ "ncaab|oklahoma sooners|ul monroe warhawks": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "UL Monroe Warhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oklahoma Sooners",
+  "news": "nothing significant",
+  "numbers": "Oklahoma 8-5, 6-2 at home, led by Xzayvier Brown; UL Monroe 3-11, 1-7 away.",
+  "pick": "Oklahoma Sooners",
+  "reads": 1,
+  "reason": "Oklahoma are 6-2 at home and host UL Monroe, who are 3-11 and have won once in eight away games.",
+  "sources": [
+   {
+    "title": "Louisiana Monroe at Oklahoma",
+    "url": "https://www.sportbusy.com/games/ncaam/14522632-louisiana-monroe-warhawks-at-oklahoma-sooners-2026-12-28/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T01:00:00Z"
+ },
  "ncaab|ole miss rebels|jackson state tigers": {
   "at": "2026-12-28T12:44:43Z",
   "away": "Jackson State Tigers",
@@ -69,6 +201,48 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-29T00:00:00Z"
+ },
+ "ncaab|presbyterian blue hose|columbia international rams": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Columbia International Rams",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Presbyterian Blue Hose",
+  "news": "nothing significant",
+  "numbers": "Presbyterian won three straight before the Wake Forest trip, including Samford and at Navy; Columbia International are not a Division I side.",
+  "pick": "Presbyterian Blue Hose",
+  "reads": 1,
+  "reason": "Presbyterian have won their last three at home, beat Carolina Christian 123-46, and host Columbia International, a non-Division I college.",
+  "sources": [
+   {
+    "title": "Presbyterian Blue Hose 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/presbyterian-blue-hose-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T00:00:00Z"
+ },
+ "ncaab|southern indiana screaming eagles|brescia bearcats": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Brescia Bearcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Southern Indiana Screaming Eagles",
+  "news": "nothing significant",
+  "numbers": "Southern Indiana are 5-9 with three wins in their last six, two of their last three at home; Brescia are not a Division I side.",
+  "pick": "Southern Indiana Screaming Eagles",
+  "reads": 1,
+  "reason": "Southern Indiana host Brescia, a non-Division I college, having beaten St Mary of the Woods 112-42 and Wright State-Lake 107-62 at home.",
+  "sources": [
+   {
+    "title": "Southern Indiana Screaming Eagles 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/southern-indiana-screaming-eagles-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T01:00:00Z"
  },
  "ncaab|tarleton state texans|west florida argonauts": {
   "at": "2026-12-28T12:44:43Z",
@@ -127,5 +301,32 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-29T00:30:00Z"
+ },
+ "ncaab|washington huskies|cornell big red": {
+  "at": "2026-12-28T12:51:21Z",
+  "away": "Cornell Big Red",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Washington Huskies",
+  "news": "Wesley Yates III is back from a calf injury; Ryan Beasley turned an ankle against Baylor but returned.",
+  "numbers": "Washington 7-6, 6-2 at home, 0-2 in conference; Cornell 8-5, 2-5 away. The line has moved from 12.5 to 14.5 for Washington.",
+  "pick": "Washington Huskies",
+  "reads": 1,
+  "reason": "Washington have lost two straight, to UCLA and Baylor, and sit 0-2 in the Big Ten; Cornell arrive 8-5.",
+  "sources": [
+   {
+    "title": "Washington Huskies stumble in late stretch against Baylor",
+    "url": "https://roundtable.io/sports/ncaa/washington/mbb/uw-mbb-washington-huskies-stumble-in-late-stretch-against-baylor-bears"
+   },
+   {
+    "title": "Cornell at Washington",
+    "url": "https://www.sportbusy.com/games/ncaam/14522634-cornell-big-red-at-washington-huskies-2026-12-28/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T03:00:00Z"
  }
 }
