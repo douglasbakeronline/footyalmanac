@@ -60,16 +60,16 @@
   "start": "2026-12-29T02:00:00Z"
  },
  "ncaab|arizona wildcats|incarnate word cardinals": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Incarnate Word Cardinals",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Arizona Wildcats",
   "news": "nothing significant",
-  "numbers": "Arizona 11-2, 6-0 at home, led by Krivas, Holt and Kharchenkov; Incarnate Word 2-12, 0-10 away. Arizona favoured by about 36.",
+  "numbers": "Arizona 11-2, unbeaten at home; Incarnate Word winless away.",
   "pick": "Arizona Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Arizona are 11-2 and unbeaten at home; Incarnate Word have lost all ten away games, including 79-35 at Texas Tech.",
   "sources": [
    {
@@ -133,16 +133,16 @@
   "start": "2026-12-29T02:00:00Z"
  },
  "ncaab|james madison dukes|notre dame (md) gators": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Notre Dame (MD) Gators",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "James Madison Dukes",
   "news": "nothing significant",
-  "numbers": "James Madison have won four of their last six, most recently 70-57 over Coppin State at home; the visitors are not a Division I side.",
+  "numbers": "James Madison on a four-game winning run; the visitors are not a Division I side.",
   "pick": "James Madison Dukes",
-  "reads": 1,
+  "reads": 2,
   "reason": "James Madison have won their last four, beat Virginia Lynchburg 136-45 at home, and host Notre Dame of Maryland, a non-Division I college.",
   "sources": [
    {
@@ -154,16 +154,16 @@
   "start": "2026-12-29T00:00:00Z"
  },
  "ncaab|kentucky wildcats|gardner-webb runnin' bulldogs": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Gardner-Webb Runnin' Bulldogs",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Kentucky Wildcats",
   "news": "nothing significant",
-  "numbers": "Kentucky 10-3, 8-1 at home, led by Moreno and Momcilovic; Gardner-Webb 4-10, 0-7 away. Kentucky favoured by about 30.",
+  "numbers": "Kentucky 8-1 at home; Gardner-Webb 4-10, 0-7 away.",
   "pick": "Kentucky Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Kentucky are 8-1 at Rupp Arena and beat Grambling 88-59 there; Gardner-Webb are 4-10 and have lost all seven away games.",
   "sources": [
    {
@@ -179,20 +179,20 @@
   "start": "2026-12-29T00:00:00Z"
  },
  "ncaab|lsu tigers|washington state cougars": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Washington State Cougars",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "LSU Tigers",
   "news": "nothing significant",
-  "numbers": "LSU 12-0, led by Donovan Dent and Mo Dioubate; Washington State 6-9, 0-5 away. LSU favoured by about 20.",
+  "numbers": "LSU 12-0, 8-0 at home; Washington State 6-9, 0-5 away.",
   "pick": "LSU Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "LSU are unbeaten at 12-0 and 8-0 at home; Washington State are 6-9 and have lost all five away games.",
   "sources": [
    {
-    "title": "Washington State at LSU",
+    "title": "Washington State at LSU, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522625-washington-state-cougars-at-lsu-tigers-2026-12-28/"
    }
   ],
@@ -221,16 +221,16 @@
   "start": "2026-12-29T00:30:00Z"
  },
  "ncaab|oklahoma sooners|ul monroe warhawks": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "UL Monroe Warhawks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Oklahoma Sooners",
   "news": "nothing significant",
-  "numbers": "Oklahoma 8-5, 6-2 at home, led by Xzayvier Brown; UL Monroe 3-11, 1-7 away.",
+  "numbers": "Oklahoma 6-2 at home; UL Monroe 3-11.",
   "pick": "Oklahoma Sooners",
-  "reads": 1,
+  "reads": 2,
   "reason": "Oklahoma are 6-2 at home and host UL Monroe, who are 3-11 and have won once in eight away games.",
   "sources": [
    {
@@ -242,20 +242,20 @@
   "start": "2026-12-29T01:00:00Z"
  },
  "ncaab|ole miss rebels|jackson state tigers": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Jackson State Tigers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Ole Miss Rebels",
   "news": "nothing significant",
-  "numbers": "Ole Miss 12-1, 6-0 at home; Jackson State 2-11, all away.",
+  "numbers": "Ole Miss 12-1; Jackson State 2-11, every game on the road.",
   "pick": "Ole Miss Rebels",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ole Miss are 12-1 and unbeaten at home; Jackson State are 2-11 and have played every game on the road.",
   "sources": [
    {
-    "title": "Jackson State at Ole Miss",
+    "title": "Jackson State at Ole Miss, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522627-jackson-state-tigers-at-mississippi-rebels-2026-12-28/"
    }
   ],
@@ -338,16 +338,16 @@
   "start": "2026-12-29T01:00:00Z"
  },
  "ncaab|texas tech red raiders|mississippi valley state delta devils": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Mississippi Valley State Delta Devils",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Texas Tech Red Raiders",
   "news": "nothing significant",
-  "numbers": "Texas Tech 9-3, 7-0 at home; Mississippi Valley State 0-12, all on the road. Texas Tech favoured by about 37.",
+  "numbers": "Texas Tech unbeaten at home; Mississippi Valley State 0-12.",
   "pick": "Texas Tech Red Raiders",
-  "reads": 1,
+  "reads": 2,
   "reason": "Texas Tech are 7-0 at home and beat Incarnate Word 79-35 there this month; Mississippi Valley State have lost all twelve games.",
   "sources": [
    {

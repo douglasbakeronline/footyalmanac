@@ -113,24 +113,24 @@
   "start": "2026-12-28T20:00:00Z"
  },
  "ncaab|old dominion monarchs|charleston southern buccaneers": {
-  "at": "2026-12-28T06:45:04Z",
+  "at": "2026-12-28T20:44:52Z",
   "away": "Charleston Southern Buccaneers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Old Dominion Monarchs",
   "news": "nothing significant",
-  "numbers": "Old Dominion 10-4, last six four wins and two defeats, the latest 78-66 over Newport News Apprentice on 22 December; the market has them 13.5 points better.",
+  "numbers": "Old Dominion 10-4, won their last two; Charleston Southern 7-8.",
   "pick": "Old Dominion Monarchs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Old Dominion are 10-4, have won four of their last six and host Charleston Southern in Norfolk after five days' rest.",
   "sources": [
    {
-    "title": "Old Dominion Monarchs 2026-27 Schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/old-dominion-monarchs-schedule"
+    "title": "Charleston Southern at Old Dominion, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14522629-charleston-southern-buccaneers-at-old-dominion-monarchs-2026-12-28/"
    },
    {
-    "title": "Charleston So at Old Dominion: Box Score Simulation",
+    "title": "Charleston So at Old Dominion, TeamRankings",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/buccaneers-monarchs-2026-12-28/simulation"
    }
   ],
