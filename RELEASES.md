@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-28-calibration-rerun: calibration by band and sport, rerun, no change (tag pending)
+
+**What changed:** a dated note only (`claude/calibration-rerun-2026-12-28.md`).
+**Evidence:** football check 2026-27 (3,074 calls) 55%+ +4.7 [+1.8,+7.5], span 60-70% +5.0 [+0.8,+9.4], but the fit season's span is +0.1, so Rule 3 gives no refit; 85%+ over-confident on 47 pooled but 7 check calls. Hockey (-8.3 span) and college basketball (-3.1 span) over at 55-70% on the check window only; college football under-confident (+3.3 to +5.9). All as 21 Dec to within 0.4 points.
+**Files:** claude/calibration-rerun-2026-12-28.md, RELEASES.md
+**Not changed:** `calibration.json`, `sports.json`, all code, any record.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-28-serie-d-c-sixth-look: Serie D Girone C, not testable, nothing changed (tag pending)
 
 **What changed:** a dated note only (`claude/serie-d-girone-c-6th-look-2026-12-28.md`).
