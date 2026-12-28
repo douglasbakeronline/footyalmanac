@@ -345,3 +345,18 @@ Same read, `groupings-record.json` `byBand` (published chance summed as `expecte
 Changes since 26 Nov: the Card 2x grew from 41 to 63 settled and its shortfall widened from z -0.86 to -2.56 (15 won v 24.9 stated, 24% v 39%). Retired bands cannot move and none of them nor any other has 100 settled groups, the gate for a rule change. The 65% / 30 tested-rate and spread rules are retired kinds: replaying them on past days needs prices from before 30 Oct 2026 or the scoreboard itself (rule 1), so a clean replay is still not possible.
 
 The Card 2x shortfall is not a new finding about a rule: it is the live record of rule 14 plus the earlier rules, and the nightly review's decisions table already reads every pre-registered variant against it (`claude/card-builder-price-2026-12-18.md`, `claude/card-held-as-published-2026-12-18.md`: the chosen legs land under both the model and the price, inside every cut, so not a leg-choice feature). No rule change clearly improves the hit rate at the same odds. Verdict: write-up only.
+
+## Group bands against their stated chance, third read (28 Dec 2026, Jade)
+
+`groupings-record.json` `byBand`, published chance summed as `expected`. Nothing refitted, no code touched. The Card was stopped on 24 Dec 2026 (`claude/card-stopped-2026-12-24.md`), so these records are now final unless Douglas restarts it.
+
+| Band | Settled | Won | Expected | z | Return (average price, 1 unit a group) |
+|---|---|---|---|---|---|
+| Card 2x | 64 | 16 | 25.37 | -2.41 | 38.36 on 64 |
+| Card 3x | 14 | 6 | 3.68 | +1.41 | 19.54 on 14 |
+| Card, both | 72 settled in `card` | 19 | 26.78 | -1.92 | 51.41 on 72 |
+| Rule 14 alone (`cardLive`) | 28 | 5 | 11.73 | -2.60 | 12.80 on 28 |
+
+(`byBand` keys on the live rule version, so the 2x / 3x counts differ from the 19 Dec table; the `card` block is the whole record.)
+
+Neither band has 100 settled groups, the gate for a rule change. The retired 65% / 30 tested-rate and spread rules still cannot be replayed cleanly: prices before 30 Oct 2026 are mostly estimates, and the scoreboard may not be fitted on (rule 1). Rule 14 is 5 of 28 against 11.73 stated; the nightly decisions table has read every pre-registered variant against it and none passes. Verdict: no rule change clearly improves the hit rate at the same odds; write-up only, no code touched.
