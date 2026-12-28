@@ -22,6 +22,36 @@
   ],
   "verdict": "clear"
  },
+ "Boston Celtics v Cleveland Cavaliers|Boston Celtics": {
+  "at": "2026-12-28T11:09:21Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Boston's injury report is clean apart from Amari Williams listed day-to-day; Cleveland are without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back).",
+  "numbers": "Boston are 23-8, first in the East, scoring 114.2 and conceding 103.9 per game, and have won their last six. Cleveland are 15-17, scoring 115.6 and conceding 116.4 per game, and have won five of their last six.",
+  "reads": 1,
+  "reason": "Celtics are fully healthy, rested after two days off, 13-2 at home and riding an 11-game win streak, while Cavaliers lack Jaylon Tyson and Nae'Qwan Tomlin.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cavaliers at Celtics NBA Prediction, Odds & Pick for Dec. 28",
+    "url": "https://predictem.com/nba/cavaliers-at-celtics-nba-prediction-odds-pick-for-dec-28"
+   },
+   {
+    "title": "Cavaliers vs. Celtics Time, TV & Stream \u2013 Dec. 28",
+    "url": "https://wone.iheart.com/content/2026-12-28-cavaliers-vs-celtics-time-tv-stream-dec-28/"
+   },
+   {
+    "title": "Cleveland Cavaliers vs Boston Celtics Prediction, Picks & Odds",
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/cleveland-cavaliers-vs-boston-celtics-prediction-odds-6020028/"
+   },
+   {
+    "title": "Cavaliers vs Celtics Prediction 12/28/2026 NBA Picks Today",
+    "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-celtics-prediction-12-28-2026-nba-picks-today/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "FC Porto v CD Nacional|FC Porto": {
   "at": "2026-12-28T06:45:04Z",
   "by": "desk",
@@ -138,5 +168,35 @@
    }
   ],
   "verdict": "caution"
+ },
+ "Tarleton State Texans v West Florida Argonauts|Tarleton State Texans": {
+  "at": "2026-12-28T11:09:21Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: I found no reported injury, suspension or rotation news for either side.",
+  "numbers": "Tarleton State is 8-4 with no conference games yet, and its recent wins include 93-49 over Randall and 66-58 over Missouri State; I could not find its scoring averages or full last-six list. West Florida is 4-11, averaging 79.1 points scored and 71.6 allowed, and ranks 339th of 365 on the SRS rating.",
+  "reads": 1,
+  "reason": "Home side Tarleton State is 8-4 against a West Florida team at 4-11 with no reported injuries, suspensions or coaching change found; the price is short.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026\u201327 Tarleton State Texans men's basketball team",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Tarleton_State_Texans_men's_basketball_team"
+   },
+   {
+    "title": "Tarleton State Texans Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/2627/tarleton-state-texans"
+   },
+   {
+    "title": "Tarleton State Men's Basketball cruises to victory over Randall",
+    "url": "https://tarletonsports.com/news/2026/12/2/mens-basketball-tarleton-state-mens-basketball-cruises-to-victory-over-randall.aspx"
+   },
+   {
+    "title": "2026-27 West Florida Argonauts Men's Roster and Stats",
+    "url": "https://www.sports-reference.com/cbb/schools/west-florida/men/2027.html"
+   }
+  ],
+  "verdict": "clear"
  }
 }
