@@ -100,16 +100,16 @@
   "start": "2026-12-28T02:00:00Z"
  },
  "ncaab|grambling tigers|college of biblical studies ambassadors": {
-  "at": "2026-12-28T06:45:04Z",
+  "at": "2026-12-28T12:44:43Z",
   "away": "College of Biblical Studies Ambassadors",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Grambling Tigers",
   "news": "nothing significant",
-  "numbers": "Grambling 7-6, last six three wins and three defeats, the latest a 68-62 win over Appalachian State on 21 December. College of Biblical Studies are not a Division I programme.",
+  "numbers": "Grambling are 7-6 with three wins in their last six, the last a 68-62 home win over Appalachian State; the visitors are not a Division I side.",
   "pick": "Grambling Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Grambling host the College of Biblical Studies, a small non-Division I college they beat 100-55 at home two seasons ago, after a week's rest.",
   "sources": [
    {
@@ -117,8 +117,8 @@
     "url": "https://fantasydata.com/ncaa-basketball/grambling-state-tigers-schedule"
    },
    {
-    "title": "Grambling State claims strong win at Hobdy Center 100-55",
-    "url": "https://gsutigers.com/news/2024/12/30/mens-basketball-grambling-state-claims-strong-win-at-hobdy-center-100-55.aspx"
+    "title": "Grambling Tigers schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2755"
    }
   ],
   "sport": "ncaab",
@@ -150,28 +150,32 @@
   "start": "2026-12-28T22:00:00Z"
  },
  "ncaab|south carolina upstate spartans|virginia lynchburg dragons": {
-  "at": "2026-12-28T06:45:04Z",
+  "at": "2026-12-28T12:44:43Z",
   "away": "Virginia Lynchburg Dragons",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "South Carolina Upstate Spartans",
   "news": "nothing significant",
-  "numbers": "USC Upstate 5-10, last six three wins and three defeats, the losses at Miami, Butler and Davidson. Virginia Lynchburg are not a Division I programme.",
+  "numbers": "USC Upstate are 5-10, three wins in their last six, unbeaten in their last three home games; Lynchburg are not a Division I side.",
   "pick": "South Carolina Upstate Spartans",
-  "reads": 1,
+  "reads": 2,
   "reason": "USC Upstate host Virginia University of Lynchburg, a non-Division I side, after six days' rest; their three recent defeats were all away at Division I sides.",
   "sources": [
    {
     "title": "USC Upstate Spartans 2026-27 Schedule",
     "url": "https://fantasydata.com/ncaa-basketball/usc-upstate-spartans-schedule"
+   },
+   {
+    "title": "South Carolina Upstate Spartans",
+    "url": "https://espn.com/mens-college-basketball/team/_/id/2908"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-28T19:00:00Z"
  },
  "ncaab|southern jaguars|southern new orleans knights": {
-  "at": "2026-12-28T06:45:04Z",
+  "at": "2026-12-28T12:44:43Z",
   "away": "Southern New Orleans Knights",
   "by": "desk",
   "call": "doubt",
@@ -180,14 +184,14 @@
   ],
   "home": "Southern Jaguars",
   "news": "nothing significant",
-  "numbers": "Southern 2-11, last six one win and five defeats, the win 109-57 over Champion Christian on 1 December. Southern-New Orleans are not a Division I programme.",
+  "numbers": "Southern were 2-11 at the morning read, with losses at SMU, TCU, Drake, Iowa State and Minnesota early on.",
   "pick": "Southern Jaguars",
-  "reads": 1,
+  "reads": 2,
   "reason": "Southern are 2-11 and have won one of their last six, losing at California, Pacific and Oregon, though Southern-New Orleans are not a Division I side.",
   "sources": [
    {
-    "title": "Southern Jaguars 2026-27 Schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/southern-jaguars-schedule"
+    "title": "Southern Jaguars schedule",
+    "url": "https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2582/jaguars"
    }
   ],
   "sport": "ncaab",
