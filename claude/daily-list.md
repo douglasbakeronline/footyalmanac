@@ -268,3 +268,13 @@ Verdict: 80% stays, no per-league bars. Fails the gates, so a write-up, not a ch
 Check season (2026/27, 1,337 results from the ESPN cache): 3,012 win picks; n=125/57/37/22/15/7, hit 80.0/82.5/86.5/81.8/73.3/71.4%. Intervals: 70% -1.9 (-14.0 to +11.2), 75% +0.8 (-10.3 to +11.5), 77.5% +4.5 (-2.6 to +12.3), 82.5% -7.5 (-17.3 to -2.0). 77.5% is positive on both seasons (+0.4, +4.5) but neither interval excludes zero, so it fails the gate. Per league at 80%: fit pt.1 17/23, de.1 12/15, es.1 8/8, fr.1 6/7, tr.1 6/7, sco.1 6/6; check nl.1 5/6, pt.1 6/6, es.1 3/3. No league has the 30 calls a per-league bar needs. Reopen condition (100 calls at 80% on 2026/27): 22 calls, not met.
 
 Verdict: 80% stays, no per-league bars. Fails the gates, so a write-up, not a change.
+
+## Replay of the league bar rerun, 28 Dec 2026 (Nina): no change
+
+`tools/list_bar_replay.py` rerun unchanged (check season filled with 1,383 results from the ESPN cache). Fit season (2025/26): 8,951 win picks; n=426/221/164/111/67/40 at 70/75/77.5/80/82.5/85%, hit 77.5/80.5/82.3/82.0/82.1/70.0%. Paired bootstrap against the 80% list (5th to 95th percentile): 70% -4.5 (-9.9 to +1.0), 75% -1.5 (-5.9 to +2.9), 77.5% +0.4 (-3.0 to +3.6), 82.5% +0.1 (-4.5 to +5.0), 85% -11.7 (-21.1 to -3.4).
+
+Check season (2026/27): 3,071 win picks; n=128/60/40/23/16/7, hit 80.5/83.3/87.5/82.6/75.0/71.4%. Intervals: 70% -2.2 (-13.9 to +10.7), 75% +0.7 (-9.6 to +11.8), 77.5% +4.7 (-2.4 to +12.8), 82.5% -6.8 (-15.9 to -1.9). Per league at 80%: fit pt.1 17/23, de.1 12/15, es.1 8/8, fr.1 6/7, tr.1 6/7, sco.1 6/6; check pt.1 7/7, nl.1 5/6, es.1 3/3. No league has the 30 calls a per-league bar needs. Reopen condition (100 calls at 80% on 2026/27): 23, not met.
+
+Note: the replay's rows labelled 80% are no longer the live football bar. Douglas raised it to 85% on 26 Dec (`claude/near-certain-2026-12-26.md`) as a demand for a stricter list, not a replay gain; this rerun repeats that the replay does not back it: 85% landed 70.0% of 40 (fit, -11.7 against 80%, interval excludes zero) and 71.4% of 7 (check). It is his standing decision and the 50-graded-football-pick review from 26 Dec is the check; nothing is changed here. If that review finds football 85%+ landing under 80-85%, the replay's 77.5-80% rows are the evidence to put to him.
+
+Verdict: no per-league bars, no change to the rule. Fails the gates, so a write-up, not a change.
