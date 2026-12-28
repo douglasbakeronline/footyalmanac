@@ -291,31 +291,24 @@
   "verdict": "clear"
  },
  "Old Dominion Monarchs v Charleston Southern Buccaneers|Old Dominion Monarchs": {
-  "at": "2026-12-28T14:18:07Z",
+  "at": "2026-12-28T20:44:52Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Old Dominion guard Noah Eddy and forward Zamoku Weluche-Ume are listed as questionable, not out, and no other significant team news was found.",
-  "numbers": "Old Dominion: 10-4, 9th in the Sun Belt, 72.9 points scored and 64.9 allowed per game, four wins in their last six. Charleston Southern: 7-8, 3rd in the Big South, 79.4 scored and 76.3 allowed per game, 1-7 away from home, three-game road losing streak.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Old Dominion 10-4, won their last two; Charleston Southern 7-8.",
   "reads": 2,
   "reason": "Old Dominion are 10-4, have won four of their last six and host Charleston Southern in Norfolk after five days' rest.",
   "rule": 2,
   "sources": [
    {
-    "title": "Charleston Southern Buccaneers vs Old Dominion Monarchs Game Overview, Stats, Injuries, Records",
-    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/384323"
+    "title": "Charleston Southern at Old Dominion, SportBusy",
+    "url": "https://www.sportbusy.com/games/ncaam/14522629-charleston-southern-buccaneers-at-old-dominion-monarchs-2026-12-28/"
    },
    {
-    "title": "Charleston Southern vs Old Dominion Basketball Prediction",
-    "url": "https://bangthebook.com/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-2026-12-28/"
-   },
-   {
-    "title": "Charleston Southern Buccaneers at Old Dominion Monarchs AI Computer Pick & NCAA Basketball Prediction 12/28/26",
-    "url": "https://www.capperspicks.com/free-picks/ai/charleston-southern-buccaneers-at-old-dominion-monarchs-pick-ncaa-basketball-prediction-preview-odds-12-28-2026/"
-   },
-   {
-    "title": "Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28",
-    "url": "https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28"
+    "title": "Charleston So at Old Dominion, TeamRankings",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/buccaneers-monarchs-2026-12-28/simulation"
    }
   ],
   "verdict": "clear"
