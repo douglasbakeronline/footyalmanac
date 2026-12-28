@@ -1,32 +1,142 @@
 {
  "Al Jandal v Al Ula|Al Ula": {
-  "at": "2026-12-28T06:07:16Z",
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
+  "model": "desk",
   "news": "nothing significant",
-  "numbers": "Al Ula: 1st, 46 points from 16 matches, 45 scored and 7 conceded, last five all wins. Al Jandal: 15th, 11 points from 14 matches, 13 scored and 19 conceded, last five WLDLD.",
+  "numbers": "Al Ula 1st, 46 points from 16, goals 45 to 7, last six all won. Al Jandal 16th, 11 points from 15, goals 14 to 21, last six one win, two draws, three defeats.",
   "reads": 2,
   "reason": "Al Ula top the table unbeaten with six straight wins and visit Al Jandal, 16th with two wins all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Jandal SC - Fixtures, Results, Table (LiveSoccerTV)",
-    "url": "https://www.livesoccertv.com/teams/saudi-arabia/al-jandal/"
+    "title": "Al-Jandal vs Al Ula",
+    "url": "https://www.soccerstats.com/en-gb/leagues/saudi arabia/division-1/saudiarabia2/matches/al-jandal-vs-al-ula/104655"
    },
    {
-    "title": "Al Ula 2026/27 Stats (FootyWow)",
-    "url": "https://footywow.com/saudi-arabia/division-1/2026/teams/al-ula/"
-   },
-   {
-    "title": "Division 1 Standings (Bookiesmasters)",
-    "url": "https://www.bookiesmasters.com/league/308"
-   },
-   {
-    "title": "AL Jandal vs AL Ula Preview and Betting Tips (football.com)",
-    "url": "https://www.football.com/gh/news/188847"
+    "title": "AL Jandal - AL Ula",
+    "url": "https://oddspedia.com/football/al-jndal-al-ula-1533364"
    }
   ],
   "verdict": "clear"
+ },
+ "FC Porto v CD Nacional|FC Porto": {
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Santiago Gimenez and Vasco Sousa still under medical care; Martim Fernandes fit again; no Nacional news reported.",
+  "numbers": "Porto 1st, 43 points from 15, goals 38 to 12, four wins and a draw in their last five. Nacional 11th, 17 points from 15, goals 15 to 25, three wins in their last five.",
+  "reads": 1,
+  "reason": "Porto top the league unbeaten, 26 points clear of 11th-placed Nacional, and won at Famalicao without Santiago Gimenez; this is their last game of 2026.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "FC Porto: uma boa noticia para Farioli",
+    "url": "https://www.abola.pt/noticias/fc-porto-uma-boa-noticia-para-farioli-2026122313283580382"
+   },
+   {
+    "title": "FC Porto vs Nacional Prediction",
+    "url": "https://sportiko.ai/matches/109101-fc-porto-vs-nacional"
+   },
+   {
+    "title": "FC Porto vs Nacional (Primeira Liga)",
+    "url": "https://ontourfootball.com/fixtures/fc-porto-vs-nacional-2026-12-28"
+   },
+   {
+    "title": "Regresso do Pendulo a vista: o onze provavel do FC Porto em Famalicao",
+    "url": "https://www.noticiasaominuto.com/desporto/3102850/regresso-do-pendulo-a-vista-o-onze-provavel-do-fc-porto-em-famalicao"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Grambling Tigers v College of Biblical Studies Ambassadors|Grambling Tigers": {
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Grambling 7-6, last six three wins and three defeats, the latest a 68-62 win over Appalachian State on 21 December. College of Biblical Studies are not a Division I programme.",
+  "reads": 1,
+  "reason": "Grambling host the College of Biblical Studies, a small non-Division I college they beat 100-55 at home two seasons ago, after a week's rest.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Grambling State Tigers 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/grambling-state-tigers-schedule"
+   },
+   {
+    "title": "Grambling State claims strong win at Hobdy Center 100-55",
+    "url": "https://gsutigers.com/news/2024/12/30/mens-basketball-grambling-state-claims-strong-win-at-hobdy-center-100-55.aspx"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Old Dominion Monarchs v Charleston Southern Buccaneers|Old Dominion Monarchs": {
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Old Dominion 10-4, last six four wins and two defeats, the latest 78-66 over Newport News Apprentice on 22 December; the market has them 13.5 points better.",
+  "reads": 1,
+  "reason": "Old Dominion are 10-4, have won four of their last six and host Charleston Southern in Norfolk after five days' rest.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Old Dominion Monarchs 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/old-dominion-monarchs-schedule"
+   },
+   {
+    "title": "Charleston So at Old Dominion: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/buccaneers-monarchs-2026-12-28/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "South Carolina Upstate Spartans v Virginia Lynchburg Dragons|South Carolina Upstate Spartans": {
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "USC Upstate 5-10, last six three wins and three defeats, the losses at Miami, Butler and Davidson. Virginia Lynchburg are not a Division I programme.",
+  "reads": 1,
+  "reason": "USC Upstate host Virginia University of Lynchburg, a non-Division I side, after six days' rest; their three recent defeats were all away at Division I sides.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "USC Upstate Spartans 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/usc-upstate-spartans-schedule"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Southern Jaguars v Southern New Orleans Knights|Southern Jaguars": {
+  "at": "2026-12-28T06:45:04Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Southern 2-11, last six one win and five defeats, the win 109-57 over Champion Christian on 1 December. Southern-New Orleans are not a Division I programme.",
+  "reads": 1,
+  "reason": "Southern are 2-11 and have won one of their last six, losing at California, Pacific and Oregon, though Southern-New Orleans are not a Division I side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Jaguars 2026-27 Schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/southern-jaguars-schedule"
+   }
+  ],
+  "verdict": "caution"
  }
 }
