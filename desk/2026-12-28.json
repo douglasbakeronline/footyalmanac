@@ -25,33 +25,21 @@
   "start": "2026-12-28T12:30:00Z"
  },
  "football|fc porto|cd nacional": {
-  "at": "2026-12-28T06:45:04Z",
+  "at": "2026-12-28T12:55:05Z",
   "away": "CD Nacional",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "FC Porto",
-  "news": "Santiago Gimenez and Vasco Sousa still under medical care; Martim Fernandes fit again; no Nacional news reported.",
-  "numbers": "Porto 1st, 43 points from 15, goals 38 to 12, four wins and a draw in their last five. Nacional 11th, 17 points from 15, goals 15 to 25, three wins in their last five.",
+  "news": "Santiago Gimenez is out with an ankle injury until early January and Vasco Sousa is still listed injured; Nacional are without Leo Santos.",
+  "numbers": "Porto top the league unbeaten and won 4-3 at Famalicao and 2-0 at Uniao de Leiria; Nacional lost 4-0 at home to Benfica but are unbeaten in two since.",
   "pick": "FC Porto",
-  "reads": 1,
+  "reads": 2,
   "reason": "Porto top the league unbeaten, 26 points clear of 11th-placed Nacional, and won at Famalicao without Santiago Gimenez; this is their last game of 2026.",
   "sources": [
    {
-    "title": "FC Porto: uma boa noticia para Farioli",
-    "url": "https://www.abola.pt/noticias/fc-porto-uma-boa-noticia-para-farioli-2026122313283580382"
-   },
-   {
-    "title": "FC Porto vs Nacional Prediction",
-    "url": "https://sportiko.ai/matches/109101-fc-porto-vs-nacional"
-   },
-   {
-    "title": "FC Porto vs Nacional (Primeira Liga)",
-    "url": "https://ontourfootball.com/fixtures/fc-porto-vs-nacional-2026-12-28"
-   },
-   {
-    "title": "Regresso do Pendulo a vista: o onze provavel do FC Porto em Famalicao",
-    "url": "https://www.noticiasaominuto.com/desporto/3102850/regresso-do-pendulo-a-vista-o-onze-provavel-do-fc-porto-em-famalicao"
+    "title": "FC Porto vs Nacional predicted line-ups",
+    "url": "https://www.fotmob.com/matches/fc-porto-vs-nacional/3axjor"
    }
   ],
   "sport": "football",
