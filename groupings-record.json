@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-28T01:01:46Z",
+ "graded": "2026-12-28T02:09:48Z",
  "overall": {
   "groups": 157,
   "settled": 156,
@@ -7,8 +7,8 @@
   "z": -1.04,
   "lost": 101,
   "pending": 1,
-  "legs": 505,
-  "legsWon": 369,
+  "legs": 506,
+  "legsWon": 370,
   "returned": 134.98,
   "staked": 156,
   "returnedBest": 138.67,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 283,
-   "won": 245,
-   "rate": 0.8657,
-   "quoted": 0.8843,
-   "returned": 268.84,
-   "ret": -0.05
+   "n": 284,
+   "won": 246,
+   "rate": 0.8662,
+   "quoted": 0.8841,
+   "returned": 270.14,
+   "ret": -0.0488
   },
   "notAtBook": {
    "n": 559,
@@ -263,12 +263,12 @@
    },
    "nba": {
     "atBook": {
-     "n": 41,
-     "won": 31,
-     "rate": 0.7561,
-     "quoted": 0.8428,
-     "returned": 36.26,
-     "ret": -0.1156
+     "n": 42,
+     "won": 32,
+     "rate": 0.7619,
+     "quoted": 0.842,
+     "returned": 37.56,
+     "ret": -0.1057
     },
     "notAtBook": {
      "n": 1,
@@ -803,53 +803,53 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 249,
+   "legs": 250,
    "landed": 207,
-   "rate": 0.8313,
-   "model": 0.8256,
-   "fair": 0.7948,
-   "zModel": 0.25
+   "rate": 0.828,
+   "model": 0.8251,
+   "fair": 0.7947,
+   "zModel": 0.13
   },
   "caution": {
-   "legs": 149,
-   "landed": 110,
-   "rate": 0.7383,
-   "model": 0.778,
-   "fair": 0.7304,
-   "zModel": -1.21
+   "legs": 151,
+   "landed": 112,
+   "rate": 0.7417,
+   "model": 0.7769,
+   "fair": 0.7314,
+   "zModel": -1.07
   },
   "against": {
-   "legs": 33,
-   "landed": 25,
-   "rate": 0.7576,
-   "model": 0.7275,
-   "fair": 0.7,
-   "zModel": 0.4
+   "legs": 34,
+   "landed": 26,
+   "rate": 0.7647,
+   "model": 0.73,
+   "fair": 0.7008,
+   "zModel": 0.47
   },
   "rule2": {
    "clear": {
-    "legs": 235,
+    "legs": 236,
     "landed": 198,
-    "rate": 0.8426,
-    "model": 0.8316,
-    "fair": 0.8017,
-    "zModel": 0.47
+    "rate": 0.839,
+    "model": 0.8311,
+    "fair": 0.8016,
+    "zModel": 0.34
    },
    "caution": {
-    "legs": 108,
-    "landed": 85,
-    "rate": 0.787,
-    "model": 0.791,
-    "fair": 0.7525,
-    "zModel": -0.11
+    "legs": 110,
+    "landed": 87,
+    "rate": 0.7909,
+    "model": 0.7893,
+    "fair": 0.7534,
+    "zModel": 0.04
    },
    "against": {
-    "legs": 33,
-    "landed": 25,
-    "rate": 0.7576,
-    "model": 0.7275,
-    "fair": 0.7,
-    "zModel": 0.4
+    "legs": 34,
+    "landed": 26,
+    "rate": 0.7647,
+    "model": 0.73,
+    "fair": 0.7008,
+    "zModel": 0.47
    }
   }
  },
@@ -1264,8 +1264,8 @@
   "z": -1.0,
   "lost": 26,
   "pending": 1,
-  "legs": 142,
-  "legsWon": 108,
+  "legs": 143,
+  "legsWon": 109,
   "returned": 30.79,
   "staked": 40,
   "returnedBest": 31.6,
@@ -1636,9 +1636,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Ulster",
@@ -1674,8 +1674,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8043,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "113-92",
        "opp": 3.5,
        "rule12Fault": null,
        "r12": false
