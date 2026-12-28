@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-28-odds-groupings-backtest: Odds tab group bands re-read (tag pending)
+
+**What changed:** nothing for readers. A dated read of the group bands against their stated chance was added to `claude/odds-groupings.md`.
+
+**Evidence:** Card 2x 16 of 64 won v 25.37 stated (z -2.41); Card 3x 6 of 14 v 3.68; rule 14 alone 5 of 28 v 11.73 (z -2.60). No band has 100 settled groups, and a clean replay of the retired 65% / 30 and spread rules needs pre-30 Oct prices or the scoreboard (rule 1).
+
+**Files:** `claude/odds-groupings.md`, `RELEASES.md`.
+
+**Not changed:** every rule and constant; the Card stays stopped.
+
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-28-list-bar-replay: Daily List bar replay rerun (tag pending)
 
 **What changed:** nothing for readers. The football league bar replay was rerun and written up in `claude/daily-list.md`.
