@@ -1,23 +1,30 @@
 {
  "Al Jandal v Al Ula|Al Ula": {
-  "at": "2026-12-27T20:42:55Z",
-  "by": "desk",
+  "at": "2026-12-28T06:07:16Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "nothing significant",
-  "numbers": "Al Ula first, 46 points from 16 games, 45 scored and 7 conceded, unbeaten away, won last six. Al Jandal 16th, 11 points, 14 scored and 21 conceded, one win in last six.",
-  "reads": 1,
+  "numbers": "Al Ula: 1st, 46 points from 16 matches, 45 scored and 7 conceded, last five all wins. Al Jandal: 15th, 11 points from 14 matches, 13 scored and 19 conceded, last five WLDLD.",
+  "reads": 2,
   "reason": "Al Ula top the table unbeaten with six straight wins and visit Al Jandal, 16th with two wins all season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al-Jandal vs Al Ula",
-    "url": "https://www.soccerstats.com/en-gb/leagues/saudi%20arabia/division-1/saudiarabia2/matches/al-jandal-vs-al-ula/104655"
+    "title": "Al Jandal SC - Fixtures, Results, Table (LiveSoccerTV)",
+    "url": "https://www.livesoccertv.com/teams/saudi-arabia/al-jandal/"
    },
    {
-    "title": "AL Jandal - AL Ula",
-    "url": "https://oddspedia.com/football/al-jndal-al-ula-1533364"
+    "title": "Al Ula 2026/27 Stats (FootyWow)",
+    "url": "https://footywow.com/saudi-arabia/division-1/2026/teams/al-ula/"
+   },
+   {
+    "title": "Division 1 Standings (Bookiesmasters)",
+    "url": "https://www.bookiesmasters.com/league/308"
+   },
+   {
+    "title": "AL Jandal vs AL Ula Preview and Betting Tips (football.com)",
+    "url": "https://www.football.com/gh/news/188847"
    }
   ],
   "verdict": "clear"
