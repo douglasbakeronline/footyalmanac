@@ -1,4 +1,64 @@
 {
+ "nba|boston celtics|cleveland cavaliers": {
+  "at": "2026-12-28T12:54:13Z",
+  "away": "Cleveland Cavaliers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boston Celtics",
+  "news": "Cleveland are without Jaylon Tyson and Nae'Qwan Tomlin; Boston list no one out.",
+  "numbers": "Boston 23-8, first in the East, beat Miami 131-85 on Christmas Day; Cleveland 15-17, eighth, though four wins in their last five.",
+  "pick": "Boston Celtics",
+  "reads": 1,
+  "reason": "Boston top the East and have won ten straight with no one injured; Cleveland, on the second night of a back-to-back, are without Jaylon Tyson.",
+  "sources": [
+   {
+    "title": "Cavaliers vs Celtics Preview, Injuries and Stats",
+    "url": "https://statchasers.com/nba/boston-celtics-vs-cleveland-cavaliers/2026-12-28/"
+   },
+   {
+    "title": "Cavaliers vs Celtics Game Overview",
+    "url": "https://www.covers.com/sport/basketball/nba/matchup/388945"
+   },
+   {
+    "title": "Celtics vs Cavaliers odds: Boston favoured by 10.5",
+    "url": "https://bytewire.news/celtics-cavaliers-odds-boston-favored-10-5-points-dec/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-29T01:00:00Z"
+ },
+ "nba|phoenix suns|golden state warriors": {
+  "at": "2026-12-28T12:54:13Z",
+  "away": "Golden State Warriors",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Phoenix Suns",
+  "news": "Golden State are without Stephen Curry, knee, and Jimmy Butler; Phoenix are without Dillon Brooks, Koa Peat and Mark Williams.",
+  "numbers": "Phoenix 15-16, tied tenth in the West with Golden State at 15-16; Phoenix have won four of their last six but lost the last two.",
+  "pick": "Phoenix Suns",
+  "reads": 1,
+  "reason": "Phoenix are 15-16 and level with Golden State in the West, though the Warriors are without Curry and Butler on a back-to-back.",
+  "sources": [
+   {
+    "title": "Phoenix Suns record, schedule and injuries",
+    "url": "https://statchasers.com/nba/teams/phoenix-suns/"
+   },
+   {
+    "title": "Warriors get bad Stephen Curry injury news after dramatic win",
+    "url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-stephen-curry-knee-injury-mri/"
+   },
+   {
+    "title": "Cooper Flagg drops 41 and the Mavericks hand the Suns a 117-109 defeat",
+    "url": "https://www.newsbreak.com/seattle-on-tap-288860667/5094369021035-cooper-flagg-drops-41-and-the-mavericks-hand-the-suns-a-brutal-117-109-collapse"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-29T02:00:00Z"
+ },
  "ncaab|arizona wildcats|incarnate word cardinals": {
   "at": "2026-12-28T12:44:43Z",
   "away": "Incarnate Word Cardinals",
@@ -328,5 +388,34 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-29T03:00:00Z"
+ },
+ "nfl|detroit lions|new york giants": {
+  "at": "2026-12-28T12:54:13Z",
+  "away": "New York Giants",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Detroit Lions",
+  "news": "Penei Sewell and Blake Miller are out for Detroit and St. Brown is a game-day call; the Giants are missing cornerbacks Paulson Adebo and Deonte Banks.",
+  "numbers": "Lions 11-3, tied first in the NFC North; Giants 8-5-1, two games clear in the NFC East. Lions favoured by 6.5.",
+  "pick": "Detroit Lions",
+  "reads": 1,
+  "reason": "Detroit have won nine of their last ten and are at home; Amon-Ra St. Brown plans to play through a rib injury.",
+  "sources": [
+   {
+    "title": "Lions, Giants meet on Monday night in Motown",
+    "url": "https://abc7ny.com/post/lions-giants-meet-monday-night-motown-both-hoping-take-step-winning-division-title/20193921/"
+   },
+   {
+    "title": "Giants-Lions injury report: Amon-Ra St. Brown ribs",
+    "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
+   },
+   {
+    "title": "Detroit Lions dealing with another injury issue while preparing to face Giants",
+    "url": "https://www.foxsports.com/articles/nfl/detroit-lions-dealing-with-another-injury-issue-while-preparing-to-face-giants"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2026-12-29T01:15:00Z"
  }
 }
