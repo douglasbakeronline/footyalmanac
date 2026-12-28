@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-28-list-bar-replay: Daily List bar replay rerun (tag pending)
+
+**What changed:** nothing for readers. The football league bar replay was rerun and written up in `claude/daily-list.md`.
+
+**Evidence:** fit season 8,951 win picks, hit 77.5/80.5/82.3/82.0/82.1/70.0% at 70/75/77.5/80/82.5/85% (n 426/221/164/111/67/40); only 85% differs from 80% (-11.7, -21.1 to -3.4). Check season 3,071 picks, every useful interval spans zero. No league has 30 calls for a per-league bar.
+
+**Files:** `claude/daily-list.md`, `RELEASES.md`.
+
+**Not changed:** every bar, including Douglas's 26 Dec rise to 85% (his call, noted as not backed by the replay).
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-28-calibration-rerun: calibration by band and sport, rerun, no change (tag pending)
 
 **What changed:** a dated note only (`claude/calibration-rerun-2026-12-28.md`).
