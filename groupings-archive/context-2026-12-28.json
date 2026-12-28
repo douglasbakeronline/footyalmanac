@@ -23,14 +23,14 @@
   "verdict": "clear"
  },
  "Arizona Wildcats v Incarnate Word Cardinals|Arizona Wildcats": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Arizona 11-2, 6-0 at home, led by Krivas, Holt and Kharchenkov; Incarnate Word 2-12, 0-10 away. Arizona favoured by about 36.",
-  "reads": 1,
+  "numbers": "Arizona 11-2, unbeaten at home; Incarnate Word winless away.",
+  "reads": 2,
   "reason": "Arizona are 11-2 and unbeaten at home; Incarnate Word have lost all ten away games, including 79-35 at Texas Tech.",
   "rule": 2,
   "sources": [
@@ -46,44 +46,33 @@
   "verdict": "clear"
  },
  "Boston Celtics v Cleveland Cavaliers|Boston Celtics": {
-  "at": "2026-12-28T17:34:49Z",
+  "at": "2026-12-28T20:46:01Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Boston have no injuries to report, while Cleveland are without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back).",
-  "numbers": "Boston 23-8, first in the East, 114.2 points for and 103.9 against per game, won last six (11 straight). Cleveland 15-17, around play-in territory, 115.6 for and 116.4 against per game, won last four, lost last two before that streak.",
+  "model": "desk",
+  "news": "Cleveland are without Jaylon Tyson and Nae'Qwan Tomlin; Boston list only Amari Williams as day-to-day.",
+  "numbers": "Boston 23-8, 13-2 at home, ten of the last ten won; Cleveland 14-17, 5-9 away, won three straight.",
   "reads": 2,
   "reason": "Boston top the East and have won ten straight with no one injured; Cleveland, on the second night of a back-to-back, are without Jaylon Tyson.",
   "rule": 2,
   "sources": [
    {
-    "title": "Cavs at Celtics: preview, odds, injury report, TV - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/cavs-celtics-preview-odds-injury-100543224.html"
-   },
-   {
-    "title": "Celtics, Cavs both get good injury news ahead of match-up - Celtics Blog",
-    "url": "https://www.celticsblog.com/boston-celtics-news/153296/celtics-cavaliers-schedule"
-   },
-   {
-    "title": "Boston Celtics vs. Cleveland Cavaliers: Stream, lineups, injury reports, broadcast (12/28) - Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-vs-cleveland-cavaliers-171841892.html"
-   },
-   {
-    "title": "Cavaliers vs. Celtics Time, TV & Stream - iHeart",
-    "url": "https://1390thegambler.iheart.com/content/2026-12-28-cavaliers-vs-celtics-time-tv-stream-dec-28/"
+    "title": "Cavaliers at Celtics, SportBusy",
+    "url": "https://www.sportbusy.com/games/nba/14330478-cleveland-cavaliers-at-boston-celtics-2026-12-28/"
    }
   ],
   "verdict": "clear"
  },
  "Central Arkansas Bears v Stetson Hatters|Central Arkansas Bears": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Central Arkansas have won five of their last six and every home game listed this season; Stetson lost 83-76 to Tarleton State on 20 December.",
-  "reads": 1,
+  "numbers": "Central Arkansas on a six-game winning run; Stetson beaten at home last time out.",
+  "reads": 2,
   "reason": "Central Arkansas have won six straight, including at Colorado and Oral Roberts; Stetson lost at home to Tarleton State last time out.",
   "rule": 2,
   "sources": [
@@ -99,31 +88,28 @@
   "verdict": "clear"
  },
  "Detroit Lions v New York Giants|Detroit Lions": {
-  "at": "2026-12-28T17:34:49Z",
+  "at": "2026-12-28T20:46:01Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Lions RT Blake Miller and OL Penei Sewell are out, WR Amon-Ra St. Brown is questionable, and Giants CBs Paulson Adebo and Deonte Banks are out.",
-  "numbers": "Lions: 11-3, second in NFC North, 401 points scored and 319 conceded, last six W W L W W W. Giants: 8-5-1, first in NFC East, 314 scored and 328 conceded, last six L W W L L W.",
+  "model": "desk",
+  "news": "St. Brown is questionable with a broken rib; Sewell and Blake Miller are out; the Giants start J.J. McCarthy without cornerbacks Adebo and Banks.",
+  "numbers": "Detroit won their last three, over Atlanta, Tennessee and Minnesota; New York 8-5-1.",
   "reads": 2,
   "reason": "Detroit have won nine of their last ten and are at home; Amon-Ra St. Brown plans to play through a rib injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Week 16 Tracker: Latest news, notes & roster moves",
-    "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
+    "title": "Schefty: St. Brown (ribs) planning to play, NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play"
    },
    {
-    "title": "Lions vs. Giants Injury Report, Inactives",
-    "url": "https://www.bleachernation.com/stats-and-news/2026/12/27/lions-vs-giants-injury-report-inactives-week-16/"
+    "title": "Giants vs Lions preview, Respect My Region",
+    "url": "https://respectmyregion.com/giants-vs-lions-preview-december-28-2026/"
    },
    {
-    "title": "Lions, Giants Week 16 injury designations: Amon-Ra St. Brown Questionable",
-    "url": "https://www.prideofdetroit.com/detroit-lions-injuries/186730/lions-giants-week-16-injury-designations-amon-ra-st-brown-questionable"
-   },
-   {
-    "title": "New York Giants vs. Detroit Lions injury report and game designations: Saturday, Dec. 26",
-    "url": "https://www.detroitlions.com/news/lions-vs-giants-injury-report-dec-26-stbrown-miller-cochran"
+    "title": "Lions announce mixed injury news, Heavy",
+    "url": "https://heavy.com/sports/nfl/detroit-lions/mixed-bag-injury-news-monday-clash/"
    }
   ],
   "verdict": "clear"
@@ -171,7 +157,7 @@
   "verdict": "clear"
  },
  "Idaho State Bengals v Northwest Indian RedHawks|Idaho State Bengals": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -179,8 +165,8 @@
   ],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Idaho State are 4-9, beaten 83-58 at UC Davis and 89-68 at North Dakota State; their home wins came against Azusa Pacific and Justice College.",
-  "reads": 1,
+  "numbers": "Idaho State two wins in six; Northwest Indian are a non-Division I college.",
+  "reads": 2,
   "reason": "Idaho State have won two of their last six and lost the last two heavily, though Northwest Indian are not a Division I side.",
   "rule": 2,
   "sources": [
@@ -192,14 +178,14 @@
   "verdict": "caution"
  },
  "James Madison Dukes v Notre Dame (MD) Gators|James Madison Dukes": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "James Madison have won four of their last six, most recently 70-57 over Coppin State at home; the visitors are not a Division I side.",
-  "reads": 1,
+  "numbers": "James Madison on a four-game winning run; the visitors are not a Division I side.",
+  "reads": 2,
   "reason": "James Madison have won their last four, beat Virginia Lynchburg 136-45 at home, and host Notre Dame of Maryland, a non-Division I college.",
   "rule": 2,
   "sources": [
@@ -211,14 +197,14 @@
   "verdict": "clear"
  },
  "Kentucky Wildcats v Gardner-Webb Runnin' Bulldogs|Kentucky Wildcats": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Kentucky 10-3, 8-1 at home, led by Moreno and Momcilovic; Gardner-Webb 4-10, 0-7 away. Kentucky favoured by about 30.",
-  "reads": 1,
+  "numbers": "Kentucky 8-1 at home; Gardner-Webb 4-10, 0-7 away.",
+  "reads": 2,
   "reason": "Kentucky are 8-1 at Rupp Arena and beat Grambling 88-59 there; Gardner-Webb are 4-10 and have lost all seven away games.",
   "rule": 2,
   "sources": [
@@ -234,52 +220,52 @@
   "verdict": "clear"
  },
  "LSU Tigers v Washington State Cougars|LSU Tigers": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "LSU 12-0, led by Donovan Dent and Mo Dioubate; Washington State 6-9, 0-5 away. LSU favoured by about 20.",
-  "reads": 1,
+  "numbers": "LSU 12-0, 8-0 at home; Washington State 6-9, 0-5 away.",
+  "reads": 2,
   "reason": "LSU are unbeaten at 12-0 and 8-0 at home; Washington State are 6-9 and have lost all five away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Washington State at LSU",
+    "title": "Washington State at LSU, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522625-washington-state-cougars-at-lsu-tigers-2026-12-28/"
    }
   ],
   "verdict": "clear"
  },
  "Mississippi State Bulldogs v Campbell Fighting Camels|Mississippi State Bulldogs": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Mississippi State 9-4, 6-0 at home, led by Josh Hubbard; Campbell 6-7, 4-7 away. Mississippi State favoured by about 18.",
-  "reads": 1,
+  "numbers": "Mississippi State 9-4, 6-0 at home; Campbell 6-7, 4-7 away.",
+  "reads": 2,
   "reason": "Mississippi State are 6-0 at home and host Campbell, a 6-7 side with a losing road record.",
   "rule": 2,
   "sources": [
    {
-    "title": "Campbell at Mississippi State",
+    "title": "Campbell at Mississippi State, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522633-campbell-fighting-camels-at-mississippi-state-bulldogs-2026-12-28/"
    }
   ],
   "verdict": "clear"
  },
  "Oklahoma Sooners v UL Monroe Warhawks|Oklahoma Sooners": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Oklahoma 8-5, 6-2 at home, led by Xzayvier Brown; UL Monroe 3-11, 1-7 away.",
-  "reads": 1,
+  "numbers": "Oklahoma 6-2 at home; UL Monroe 3-11.",
+  "reads": 2,
   "reason": "Oklahoma are 6-2 at home and host UL Monroe, who are 3-11 and have won once in eight away games.",
   "rule": 2,
   "sources": [
@@ -314,66 +300,58 @@
   "verdict": "clear"
  },
  "Ole Miss Rebels v Jackson State Tigers|Ole Miss Rebels": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:44:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Ole Miss 12-1, 6-0 at home; Jackson State 2-11, all away.",
-  "reads": 1,
+  "numbers": "Ole Miss 12-1; Jackson State 2-11, every game on the road.",
+  "reads": 2,
   "reason": "Ole Miss are 12-1 and unbeaten at home; Jackson State are 2-11 and have played every game on the road.",
   "rule": 2,
   "sources": [
    {
-    "title": "Jackson State at Ole Miss",
+    "title": "Jackson State at Ole Miss, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522627-jackson-state-tigers-at-mississippi-rebels-2026-12-28/"
    }
   ],
   "verdict": "clear"
  },
  "Phoenix Suns v Golden State Warriors|Phoenix Suns": {
-  "at": "2026-12-28T18:12:41Z",
-  "call": "avoid",
+  "at": "2026-12-28T20:46:01Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
-   "standing",
-   "absence"
+   "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Phoenix are without Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder surgery), while Golden State are without Stephen Curry, Jimmy Butler, Moses Moody, De'Anthony Melton and Kristaps Porzingis.",
-  "numbers": "Phoenix are 15-16 and Golden State 16-16, tied for the West's 10th seed; points for and against and last-six records were not in the pages found. Phoenix have lost their last two games.",
+  "model": "desk",
+  "news": "Golden State are without Stephen Curry, knee, and De'Anthony Melton; Phoenix are without Dillon Brooks, Koa Peat and Mark Williams.",
+  "numbers": "Phoenix 15-16; Golden State 16-16, tenth in the West, beat Minnesota 105-104 on Sunday.",
   "reads": 2,
-  "reason": "Dillon Brooks and Mark Williams are both out for Phoenix, and the Suns sit level with Golden State at 15-16.",
+  "reason": "Phoenix are 15-16 and level with Golden State in the West, though the Warriors are without Curry and Butler on a back-to-back.",
   "rule": 2,
   "sources": [
    {
-    "title": "Warriors vs. Suns Injury Report \u2013 Dec. 28",
-    "url": "https://foxsportsabq.iheart.com/content/2026-12-28-warriors-vs-suns-injury-report-dec-28/"
+    "title": "Steph Curry ruled out for Suns-Warriors, Arizona Sports",
+    "url": "https://arizonasports.com/nba/phoenix-suns/steph-curry-out-warriors-dillon-brooks"
    },
    {
-    "title": "Warriors Head Into Crucial Suns Clash With Availability Suddenly In Focus",
-    "url": "https://fanrecap.com/phoenix-suns/warriors-head-into-crucial-suns-clash-with-availability-suddenly-in-focus--nOnU6"
-   },
-   {
-    "title": "Suns' Brooks, Peat and Williams Out vs Warriors, Both Teams 15-16",
-    "url": "https://www.memesita.com/suns-brooks-peat-williams-warriors-both-teams-15-16/"
-   },
-   {
-    "title": "Suns vs Warriors Prediction Today",
-    "url": "https://scores24.live/en/basketball/m-29-12-2026-phoenix-suns-golden-state-warriors-prediction"
+    "title": "Warriors rule De'Anthony Melton out Monday vs. Suns",
+    "url": "https://wire.report/article/warriors-rule-deanthony-melton-out-monday-vs-suns-2026-12-28"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "Presbyterian Blue Hose v Columbia International Rams|Presbyterian Blue Hose": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Presbyterian won three straight before the Wake Forest trip, including Samford and at Navy; Columbia International are not a Division I side.",
-  "reads": 1,
+  "numbers": "Presbyterian beat Carolina Christian 123-46 at home; the visitors are not a Division I side.",
+  "reads": 2,
   "reason": "Presbyterian have won their last three at home, beat Carolina Christian 123-46, and host Columbia International, a non-Division I college.",
   "rule": 2,
   "sources": [
@@ -408,14 +386,14 @@
   "verdict": "clear"
  },
  "Southern Indiana Screaming Eagles v Brescia Bearcats|Southern Indiana Screaming Eagles": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Southern Indiana are 5-9 with three wins in their last six, two of their last three at home; Brescia are not a Division I side.",
-  "reads": 1,
+  "numbers": "Southern Indiana beat St Mary of the Woods 112-42 and Wright State-Lake 107-62 at home.",
+  "reads": 2,
   "reason": "Southern Indiana host Brescia, a non-Division I college, having beaten St Mary of the Woods 112-42 and Wright State-Lake 107-62 at home.",
   "rule": 2,
   "sources": [
@@ -448,44 +426,45 @@
   "verdict": "caution"
  },
  "Tarleton State Texans v West Florida Argonauts|Tarleton State Texans": {
-  "at": "2026-12-28T17:34:49Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Caleb Blackwell is back from a lower-body injury and has averaged 14.5 points in his first two games back; no late absences reported.",
-  "numbers": "Tarleton State 9-5 and 6-0 at home; points scored and conceded and last-six form not found. West Florida 4-11 and 0-7 on the road; points scored and conceded and last-six form not found. League table positions not found.",
-  "reads": 2,
-  "reason": "Tarleton State are unbeaten at home and come off wins over Texas A&M and at Stetson; West Florida have lost all seven away games.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Shine leads West Florida against Tarleton State after 32-point showing",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/shine-leads-west-florida-against-092525725.html"
-   },
-   {
-    "title": "Tarleton State Men's Basketball returns home to host West Florida",
-    "url": "https://tarletonsports.com/news/2026/12/27/tarleton-state-mens-basketball-returns-home-to-host-west-florida.aspx"
-   },
-   {
-    "title": "West Florida takes on Tarleton State after Shine's 32-point game",
-    "url": "https://www.bakersfield.com/ap/sports/west-florida-takes-on-tarleton-state-after-shines-32-point-game/article_55c77a0a-b12b-535c-a84c-5102f172f473.html"
-   },
-   {
-    "title": "West Florida vs. Tarleton State Time, TV & Stream",
-    "url": "https://am1300thezone.iheart.com/content/2026-12-28-west-florida-vs-tarleton-state-time-tv-stream-dec-28/"
-   }
-  ],
-  "verdict": "clear"
- },
- "Texas Tech Red Raiders v Mississippi Valley State Delta Devils|Texas Tech Red Raiders": {
-  "at": "2026-12-28T12:44:43Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Texas Tech 9-3, 7-0 at home; Mississippi Valley State 0-12, all on the road. Texas Tech favoured by about 37.",
-  "reads": 1,
+  "numbers": "Tarleton State unbeaten at home; West Florida 0-7 away.",
+  "reads": 2,
+  "reason": "Tarleton State are unbeaten at home and come off wins over Texas A&M and at Stetson; West Florida have lost all seven away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "West Florida at Tarleton State",
+    "url": "https://www.sportbusy.com/games/ncaam/14522624-west-florida-argonauts-at-tarleton-state-texans-2026-12-28/"
+   },
+   {
+    "title": "Aggies stunned by Tarleton State 56-49",
+    "url": "https://www.kbtx.com/2026/12/16/aggies-stunned-by-tarleton-state-56-49/?outputType=amp"
+   },
+   {
+    "title": "Tarleton State Men's Basketball Beats Stetson 83-76 on Road",
+    "url": "https://bvmsports.com/2026/12/21/tarleton-state-mens-basketball-beats-stetson-83-76-on-road/"
+   },
+   {
+    "title": "W Florida at Tarleton St simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/argonauts-texans-2026-12-28/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas Tech Red Raiders v Mississippi Valley State Delta Devils|Texas Tech Red Raiders": {
+  "at": "2026-12-28T20:44:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Texas Tech unbeaten at home; Mississippi Valley State 0-12.",
+  "reads": 2,
   "reason": "Texas Tech are 7-0 at home and beat Incarnate Word 79-35 there this month; Mississippi Valley State have lost all twelve games.",
   "rule": 2,
   "sources": [
@@ -501,25 +480,21 @@
   "verdict": "clear"
  },
  "Washington Huskies v Cornell Big Red|Washington Huskies": {
-  "at": "2026-12-28T12:51:21Z",
+  "at": "2026-12-28T20:46:01Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "Wesley Yates III is back from a calf injury; Ryan Beasley turned an ankle against Baylor but returned.",
-  "numbers": "Washington 7-6, 6-2 at home, 0-2 in conference; Cornell 8-5, 2-5 away. The line has moved from 12.5 to 14.5 for Washington.",
-  "reads": 1,
+  "news": "No new absences reported; Wesley Yates III is back from a calf injury.",
+  "numbers": "Washington 7-6, lost the last two; Cornell 8-5, 2-5 away.",
+  "reads": 2,
   "reason": "Washington have lost two straight, to UCLA and Baylor, and sit 0-2 in the Big Ten; Cornell arrive 8-5.",
   "rule": 2,
   "sources": [
    {
-    "title": "Washington Huskies stumble in late stretch against Baylor",
-    "url": "https://roundtable.io/sports/ncaa/washington/mbb/uw-mbb-washington-huskies-stumble-in-late-stretch-against-baylor-bears"
-   },
-   {
-    "title": "Cornell at Washington",
+    "title": "Cornell at Washington, SportBusy",
     "url": "https://www.sportbusy.com/games/ncaam/14522634-cornell-big-red-at-washington-huskies-2026-12-28/"
    }
   ],
