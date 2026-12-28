@@ -4,6 +4,15 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-28-serie-d-c-sixth-look: Serie D Girone C, not testable, nothing changed (tag pending)
+
+**What changed:** a dated note only (`claude/serie-d-girone-c-6th-look-2026-12-28.md`).
+**Evidence:** af.428 at 33% over 107 games, but `history/` holds no `af.*` file, `cache/` and `current/` hold no per-game af.428 results and `API_FOOTBALL_KEY` is unset, so no paired, bootstrapped fit/check exists and Rule 3's gates cannot be met. The scoreboard is not fitted on (Rule 1). Not rejected, untested.
+**Files:** claude/serie-d-girone-c-6th-look-2026-12-28.md, RELEASES.md
+**Not changed:** all code, `home-advantage.json`, `HOME_MULT`, any draw handling.
+**Roll back:** `git revert` the commit.
+
+
 ## 2026-12-27-unpriced-pool-read: Unpriced pool legs read, nothing to add (tag pending)
 
 **What changed:** a dated note only (`claude/odds-unpriced-pool-read-2026-12-27.md`).
