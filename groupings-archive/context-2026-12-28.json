@@ -46,28 +46,31 @@
   "verdict": "clear"
  },
  "Boston Celtics v Cleveland Cavaliers|Boston Celtics": {
-  "at": "2026-12-28T12:54:13Z",
-  "by": "desk",
+  "at": "2026-12-28T17:34:49Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Cleveland are without Jaylon Tyson and Nae'Qwan Tomlin; Boston list no one out.",
-  "numbers": "Boston 23-8, first in the East, beat Miami 131-85 on Christmas Day; Cleveland 15-17, eighth, though four wins in their last five.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Boston have no injuries to report, while Cleveland are without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back).",
+  "numbers": "Boston 23-8, first in the East, 114.2 points for and 103.9 against per game, won last six (11 straight). Cleveland 15-17, around play-in territory, 115.6 for and 116.4 against per game, won last four, lost last two before that streak.",
+  "reads": 2,
   "reason": "Boston top the East and have won ten straight with no one injured; Cleveland, on the second night of a back-to-back, are without Jaylon Tyson.",
   "rule": 2,
   "sources": [
    {
-    "title": "Cavaliers vs Celtics Preview, Injuries and Stats",
-    "url": "https://statchasers.com/nba/boston-celtics-vs-cleveland-cavaliers/2026-12-28/"
+    "title": "Cavs at Celtics: preview, odds, injury report, TV - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/cavs-celtics-preview-odds-injury-100543224.html"
    },
    {
-    "title": "Cavaliers vs Celtics Game Overview",
-    "url": "https://www.covers.com/sport/basketball/nba/matchup/388945"
+    "title": "Celtics, Cavs both get good injury news ahead of match-up - Celtics Blog",
+    "url": "https://www.celticsblog.com/boston-celtics-news/153296/celtics-cavaliers-schedule"
    },
    {
-    "title": "Celtics vs Cavaliers odds: Boston favoured by 10.5",
-    "url": "https://bytewire.news/celtics-cavaliers-odds-boston-favored-10-5-points-dec/"
+    "title": "Boston Celtics vs. Cleveland Cavaliers: Stream, lineups, injury reports, broadcast (12/28) - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-vs-cleveland-cavaliers-171841892.html"
+   },
+   {
+    "title": "Cavaliers vs. Celtics Time, TV & Stream - iHeart",
+    "url": "https://1390thegambler.iheart.com/content/2026-12-28-cavaliers-vs-celtics-time-tv-stream-dec-28/"
    }
   ],
   "verdict": "clear"
@@ -96,28 +99,31 @@
   "verdict": "clear"
  },
  "Detroit Lions v New York Giants|Detroit Lions": {
-  "at": "2026-12-28T12:54:13Z",
-  "by": "desk",
+  "at": "2026-12-28T17:34:49Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Penei Sewell and Blake Miller are out for Detroit and St. Brown is a game-day call; the Giants are missing cornerbacks Paulson Adebo and Deonte Banks.",
-  "numbers": "Lions 11-3, tied first in the NFC North; Giants 8-5-1, two games clear in the NFC East. Lions favoured by 6.5.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Lions RT Blake Miller and OL Penei Sewell are out, WR Amon-Ra St. Brown is questionable, and Giants CBs Paulson Adebo and Deonte Banks are out.",
+  "numbers": "Lions: 11-3, second in NFC North, 401 points scored and 319 conceded, last six W W L W W W. Giants: 8-5-1, first in NFC East, 314 scored and 328 conceded, last six L W W L L W.",
+  "reads": 2,
   "reason": "Detroit have won nine of their last ten and are at home; Amon-Ra St. Brown plans to play through a rib injury.",
   "rule": 2,
   "sources": [
    {
-    "title": "Lions, Giants meet on Monday night in Motown",
-    "url": "https://abc7ny.com/post/lions-giants-meet-monday-night-motown-both-hoping-take-step-winning-division-title/20193921/"
+    "title": "Week 16 Tracker: Latest news, notes & roster moves",
+    "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
    },
    {
-    "title": "Giants-Lions injury report: Amon-Ra St. Brown ribs",
-    "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
+    "title": "Lions vs. Giants Injury Report, Inactives",
+    "url": "https://www.bleachernation.com/stats-and-news/2026/12/27/lions-vs-giants-injury-report-inactives-week-16/"
    },
    {
-    "title": "Detroit Lions dealing with another injury issue while preparing to face Giants",
-    "url": "https://www.foxsports.com/articles/nfl/detroit-lions-dealing-with-another-injury-issue-while-preparing-to-face-giants"
+    "title": "Lions, Giants Week 16 injury designations: Amon-Ra St. Brown Questionable",
+    "url": "https://www.prideofdetroit.com/detroit-lions-injuries/186730/lions-giants-week-16-injury-designations-amon-ra-st-brown-questionable"
+   },
+   {
+    "title": "New York Giants vs. Detroit Lions injury report and game designations: Saturday, Dec. 26",
+    "url": "https://www.detroitlions.com/news/lions-vs-giants-injury-report-dec-26-stbrown-miller-cochran"
    }
   ],
   "verdict": "clear"
@@ -445,32 +451,31 @@
   "verdict": "caution"
  },
  "Tarleton State Texans v West Florida Argonauts|Tarleton State Texans": {
-  "at": "2026-12-28T12:44:43Z",
-  "by": "desk",
+  "at": "2026-12-28T17:34:49Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Tarleton State 9-5, 6-0 at home; West Florida 4-11, 0-7 away. Tarleton favoured by 7.5.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Caleb Blackwell is back from a lower-body injury and has averaged 14.5 points in his first two games back; no late absences reported.",
+  "numbers": "Tarleton State 9-5 and 6-0 at home; points scored and conceded and last-six form not found. West Florida 4-11 and 0-7 on the road; points scored and conceded and last-six form not found. League table positions not found.",
+  "reads": 2,
   "reason": "Tarleton State are unbeaten at home and come off wins over Texas A&M and at Stetson; West Florida have lost all seven away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "West Florida at Tarleton State",
-    "url": "https://www.sportbusy.com/games/ncaam/14522624-west-florida-argonauts-at-tarleton-state-texans-2026-12-28/"
+    "title": "Shine leads West Florida against Tarleton State after 32-point showing",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/shine-leads-west-florida-against-092525725.html"
    },
    {
-    "title": "Aggies stunned by Tarleton State 56-49",
-    "url": "https://www.kbtx.com/2026/12/16/aggies-stunned-by-tarleton-state-56-49/?outputType=amp"
+    "title": "Tarleton State Men's Basketball returns home to host West Florida",
+    "url": "https://tarletonsports.com/news/2026/12/27/tarleton-state-mens-basketball-returns-home-to-host-west-florida.aspx"
    },
    {
-    "title": "Tarleton State Men's Basketball Beats Stetson 83-76 on Road",
-    "url": "https://bvmsports.com/2026/12/21/tarleton-state-mens-basketball-beats-stetson-83-76-on-road/"
+    "title": "West Florida takes on Tarleton State after Shine's 32-point game",
+    "url": "https://www.bakersfield.com/ap/sports/west-florida-takes-on-tarleton-state-after-shines-32-point-game/article_55c77a0a-b12b-535c-a84c-5102f172f473.html"
    },
    {
-    "title": "W Florida at Tarleton St simulation",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/argonauts-texans-2026-12-28/simulation"
+    "title": "West Florida vs. Tarleton State Time, TV & Stream",
+    "url": "https://am1300thezone.iheart.com/content/2026-12-28-west-florida-vs-tarleton-state-time-tv-stream-dec-28/"
    }
   ],
   "verdict": "clear"
