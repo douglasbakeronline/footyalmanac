@@ -230,6 +230,27 @@
   "sport": "ncaab",
   "start": "2026-12-30T01:00:00Z"
  },
+ "ncaab|kansas state wildcats|omaha mavericks": {
+  "at": "2026-12-29T12:48:33Z",
+  "away": "Omaha Mavericks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Kansas State Wildcats",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Kansas State 7-6, 6-2 at home. Omaha 6-9, 1-3 away.",
+  "pick": "Kansas State Wildcats",
+  "reads": 1,
+  "reason": "Kansas State are 7-6 but 6-2 at home; Omaha are 6-9 and 1-3 away.",
+  "sources": [
+   {
+    "title": "Omaha at Kansas State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522630-nebraska-omaha-mavericks-at-kansas-state-wildcats-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
  "ncaab|michigan state spartans|pennsylvania quakers": {
   "at": "2026-12-29T12:47:03Z",
   "away": "Pennsylvania Quakers",
@@ -359,6 +380,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|texas a&m aggies|prairie view a&m panthers": {
+  "at": "2026-12-29T12:48:33Z",
+  "away": "Prairie View A&M Panthers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Texas A&M Aggies",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Texas A&M 12-1, 9-0 at home. Prairie View A&M 4-9, 4-0 at home, 0-9 away. Texas A&M favoured by 36.5.",
+  "pick": "Texas A&M Aggies",
+  "reads": 1,
+  "reason": "Texas A&M are 12-1 and unbeaten at Reed Arena; Prairie View have lost all nine away, and the line is Texas A&M by 36.",
+  "sources": [
+   {
+    "title": "Prairie View A&M at Texas A&M, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522653-prairie-view-a-m-panthers-at-texas-a-m-aggies-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|texas longhorns|east texas a&m lions": {
   "at": "2026-12-29T12:44:39Z",
