@@ -1,0 +1,28 @@
+{
+ "Al Ain v Ajman|Al Ain": {
+  "at": "2026-12-29T02:12:46Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No confirmed line-ups or injury reports for this fixture were found; Al Ain's top scorer Kodjo Laba left for Sharjah over the summer.",
+  "numbers": "Footballstreams lists Al Ain 4th and Ajman 11th in the league, but I found no verified points totals, goals, or last-six results for this season. The only recent meeting found was Ajman's 3-2 win at Hazza bin Zayed in the ADIB Cup.",
+  "reads": 1,
+  "reason": "I could not find reliable current team news or a verified last-six run for either side, so this pick cannot be called on the evidence found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Ain FC vs Ajman Live Stream",
+    "url": "https://www.footballstreams.com/matches/al-ain-fc-vs-ajman-20261029/"
+   },
+   {
+    "title": "UAE Pro League season preview: Al Ain on top, Sharjah grab Laba, Cosmin to Jazira and Pirlo adds stardust",
+    "url": "https://www.thenationalnews.com/sport/football/2026/08/13/uae-pro-league-season-preview-al-ain-on-top-sharjah-grab-laba-cosmin-to-jazira-and-pirlo-adds-stardust/"
+   },
+   {
+    "title": "Ajman edges Al Ain 3-2 in ADIB Cup thriller",
+    "url": "https://sharjah24.ae/en/Articles/2026/10/02/Ajman-edges-Al-Ain-3-2-in-ADIB-Cup-thriller"
+   }
+  ],
+  "verdict": "unread"
+ }
+}

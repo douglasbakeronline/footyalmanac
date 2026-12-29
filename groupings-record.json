@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-29T00:56:02Z",
+ "graded": "2026-12-29T02:13:15Z",
  "overall": {
   "groups": 148,
   "settled": 147,
@@ -227,10 +227,10 @@
    "ret": -0.0468
   },
   "notAtBook": {
-   "n": 561,
-   "won": 525,
-   "rate": 0.9358,
-   "quoted": 0.9217
+   "n": 565,
+   "won": 529,
+   "rate": 0.9363,
+   "quoted": 0.9221
   },
   "unchecked": {
    "n": 62,
@@ -293,10 +293,10 @@
      "ret": -0.0556
     },
     "notAtBook": {
-     "n": 527,
-     "won": 494,
-     "rate": 0.9374,
-     "quoted": 0.9246
+     "n": 531,
+     "won": 498,
+     "rate": 0.9379,
+     "quoted": 0.9249
     },
     "unchecked": {
      "n": 13,
@@ -739,28 +739,28 @@
    "ncaab|arizona wildcats|incarnate word cardinals|2026-12-29": 1.0,
    "ncaab|idaho state bengals|northwest indian redhawks|2026-12-29": -1,
    "ncaab|houston cougars|texas a&m-corpus christi islanders|2026-12-29": -1,
-   "ncaab|oklahoma state cowboys|houston christian huskies|2026-12-29": -1,
-   "ncaab|cincinnati bearcats|bethune-cookman wildcats|2026-12-29": -1,
+   "ncaab|oklahoma state cowboys|houston christian huskies|2026-12-29": 1.01,
+   "ncaab|cincinnati bearcats|bethune-cookman wildcats|2026-12-29": 1.01,
    "ncaab|florida gators|long island university sharks|2026-12-29": -1,
-   "ncaab|rutgers scarlet knights|delaware state hornets|2026-12-29": -1,
-   "ncaab|south carolina gamecocks|south carolina state bulldogs|2026-12-29": -1,
+   "ncaab|rutgers scarlet knights|delaware state hornets|2026-12-29": 1.0,
+   "ncaab|south carolina gamecocks|south carolina state bulldogs|2026-12-29": 0,
    "ncaab|umbc retrievers|coppin state eagles|2026-12-29": -1,
-   "ncaab|brown bears|maine black bears|2026-12-29": -1,
+   "ncaab|brown bears|maine black bears|2026-12-29": 1.15,
    "ncaab|nicholls colonels|college of biblical studies ambassadors|2026-12-29": -1,
    "ncaab|illinois fighting illini|seattle u redhawks|2026-12-30": 0,
-   "ncaab|tennessee volunteers|norfolk state spartans|2026-12-30": -1,
+   "ncaab|tennessee volunteers|norfolk state spartans|2026-12-30": 0,
    "ncaab|villanova wildcats|fairleigh dickinson knights|2026-12-30": -1,
    "ncaab|belmont bruins|northern iowa panthers|2026-12-30": -1,
    "ncaab|ball state cardinals|east west phantoms|2026-12-30": -1,
    "ncaab|baylor bears|mississippi valley state delta devils|2026-12-30": -1,
-   "ncaab|georgia bulldogs|north florida ospreys|2026-12-30": -1,
+   "ncaab|georgia bulldogs|north florida ospreys|2026-12-30": 0,
    "ncaab|san josé state spartans|lincoln (ca) oaklanders|2026-12-30": -1,
    "ncaab|texas longhorns|east texas a&m lions|2026-12-30": -1,
    "ncaab|michigan state spartans|pennsylvania quakers|2026-12-30": 0,
    "ncaab|vanderbilt commodores|alcorn state braves|2026-12-30": -1,
-   "ncaab|kansas jayhawks|lsu new orleans privateers|2026-12-30": -1,
-   "ncaab|texas a&m aggies|prairie view a&m panthers|2026-12-30": -1,
-   "ncaab|arkansas razorbacks|ut rio grande valley vaqueros|2026-12-30": -1,
+   "ncaab|kansas jayhawks|lsu new orleans privateers|2026-12-30": 0,
+   "ncaab|texas a&m aggies|prairie view a&m panthers|2026-12-30": 0,
+   "ncaab|arkansas razorbacks|ut rio grande valley vaqueros|2026-12-30": 0,
    "ncaab|murray state racers|uic flames|2026-12-30": 0,
    "ncaab|tcu horned frogs|oral roberts golden eagles|2026-12-30": 0,
    "ncaab|minnesota golden gophers|utsa roadrunners|2026-12-30": 0,
@@ -802,12 +802,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 257,
-   "landed": 214,
-   "rate": 0.8327,
-   "model": 0.8236,
-   "fair": 0.7943,
-   "zModel": 0.4
+   "legs": 261,
+   "landed": 218,
+   "rate": 0.8352,
+   "model": 0.8259,
+   "fair": 0.7956,
+   "zModel": 0.42
   },
   "caution": {
    "legs": 152,
@@ -827,12 +827,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 243,
-    "landed": 205,
-    "rate": 0.8436,
-    "model": 0.8293,
-    "fair": 0.801,
-    "zModel": 0.62
+    "legs": 247,
+    "landed": 209,
+    "rate": 0.8462,
+    "model": 0.8316,
+    "fair": 0.8023,
+    "zModel": 0.64
    },
    "caution": {
     "legs": 111,
