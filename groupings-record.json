@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-29T02:36:46Z",
+ "graded": "2026-12-29T03:41:19Z",
  "overall": {
   "groups": 148,
   "settled": 147,
@@ -7,8 +7,8 @@
   "z": -1.43,
   "lost": 97,
   "pending": 1,
-  "legs": 478,
-  "legsWon": 347,
+  "legs": 479,
+  "legsWon": 348,
   "returned": 123.05,
   "staked": 147,
   "returnedBest": 125.67,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 287,
-   "won": 249,
-   "rate": 0.8676,
-   "quoted": 0.8834,
-   "returned": 273.58,
-   "ret": -0.0468
+   "n": 290,
+   "won": 252,
+   "rate": 0.869,
+   "quoted": 0.8842,
+   "returned": 276.66,
+   "ret": -0.046
   },
   "notAtBook": {
-   "n": 566,
-   "won": 530,
-   "rate": 0.9364,
-   "quoted": 0.9222
+   "n": 568,
+   "won": 532,
+   "rate": 0.9366,
+   "quoted": 0.9221
   },
   "unchecked": {
    "n": 62,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 156,
-     "won": 141,
-     "rate": 0.9038,
-     "quoted": 0.9249,
-     "returned": 147.32,
-     "ret": -0.0556
+     "n": 159,
+     "won": 144,
+     "rate": 0.9057,
+     "quoted": 0.9256,
+     "returned": 150.4,
+     "ret": -0.0541
     },
     "notAtBook": {
-     "n": 532,
-     "won": 499,
-     "rate": 0.938,
-     "quoted": 0.9251
+     "n": 534,
+     "won": 501,
+     "rate": 0.9382,
+     "quoted": 0.9249
     },
     "unchecked": {
      "n": 13,
@@ -802,12 +802,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 263,
-   "landed": 220,
-   "rate": 0.8365,
-   "model": 0.8266,
-   "fair": 0.7967,
-   "zModel": 0.45
+   "legs": 269,
+   "landed": 226,
+   "rate": 0.8401,
+   "model": 0.8284,
+   "fair": 0.7979,
+   "zModel": 0.53
   },
   "caution": {
    "legs": 152,
@@ -827,12 +827,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 249,
-    "landed": 211,
-    "rate": 0.8474,
-    "model": 0.8323,
-    "fair": 0.8034,
-    "zModel": 0.67
+    "legs": 255,
+    "landed": 217,
+    "rate": 0.851,
+    "model": 0.8341,
+    "fair": 0.8045,
+    "zModel": 0.76
    },
    "caution": {
     "legs": 111,
@@ -1188,8 +1188,8 @@
   "z": -0.8,
   "lost": 26,
   "pending": 1,
-  "legs": 145,
-  "legsWon": 111,
+  "legs": 146,
+  "legsWon": 112,
   "returned": 33.21,
   "staked": 41,
   "returnedBest": 34.04,
@@ -1560,9 +1560,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Al Ula",
@@ -1598,8 +1598,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.7897,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "134-120",
        "opp": 4.26,
        "rule12Fault": null,
        "r12": false

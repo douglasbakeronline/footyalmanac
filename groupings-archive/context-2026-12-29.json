@@ -24,5 +24,35 @@
    }
   ],
   "verdict": "unread"
+ },
+ "Clemson Tigers v Virginia Cavaliers|Virginia Cavaliers": {
+  "at": "2026-12-29T03:40:55Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Chance Mallory returned from an ankle injury after missing one game, while Clemson are without Zac Foster and Carter Welling, with Dillon Hunter's availability uncertain.",
+  "numbers": "Virginia are 12-1 and ranked No. 7; Clemson are 7-7, and both sides are 0-0 in ACC play. I could not confirm either side's last six results or goals for and against from the pages I found.",
+  "reads": 1,
+  "reason": "Virginia (12-1, ranked seventh) hosts nothing new: Clemson are missing Zac Foster and Carter Welling, and no Virginia absence, form, or rest flag was found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Three things to watch as No. 7 Virginia opens ACC play against Clemson - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/three-things-watch-no-7-184402224.html"
+   },
+   {
+    "title": "How to Watch Clemson Basketball vs. No. 7 Virginia, TV, Betting",
+    "url": "https://www.si.com/college/clemson/basketball/how-to-watch-clemson-basketball-vs-no-7-virginia-tv-betting"
+   },
+   {
+    "title": "Four takeaways from Virginia basketball's 92-54 win over Western Carolina",
+    "url": "https://www.streakingthelawn.com/virginia-cavaliers-basketball/55506/four-takeaways-from-virginia-basketballs-92-54-win-over-western-carolina"
+   },
+   {
+    "title": "Clemson Tigers Injuries 2026-2027 - Updated NCAAB Injury Report",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/clemson-tigers/injuries"
+   }
+  ],
+  "verdict": "clear"
  }
 }
