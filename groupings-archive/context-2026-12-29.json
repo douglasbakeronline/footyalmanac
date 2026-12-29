@@ -1,23 +1,50 @@
 {
  "Al Ain v Ajman|Al Ain": {
-  "at": "2026-12-29T06:44:49Z",
-  "by": "desk",
-  "call": "banker",
-  "flags": [],
-  "model": "desk",
-  "news": "No injuries, suspensions or squad news reported for either side.",
-  "numbers": "Al Ain 3rd, 23 points from 11, 21 scored and 11 conceded, last six W3 D1 L2, home 4W 1D. Ajman 7th, 15 points, 22 scored and 26 conceded, last six W1 D3 L2.",
-  "reads": 1,
-  "reason": "Al Ain sit third, unbeaten at home and won at Sharjah last time; Ajman are seventh with one win in six.",
+  "at": "2026-12-29T11:08:59Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Line-ups are not yet published, and no injuries, suspensions or illness were reported for either side.",
+  "numbers": "Earlier check: Al Ain third, unbeaten at home, won at Sharjah last time; Ajman seventh with one win in six. Goals for, goals against and last-six records were not confirmed on pages I found.",
+  "reads": 2,
+  "reason": "Al Ain have a League Cup tie against United FC on 2 January, four days after this game, so rotation is likely and the pick should stay off accumulators.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Ain v Ajman, UAE Pro League",
-    "url": "https://soccerstats.com/en-gb/leagues/united%20arab%20emirates/pro-league/uae/matches/al-ain-vs-ajman/33491"
+    "title": "Al Ain live scores, results, fixtures (Flashscore)",
+    "url": "https://www.flashscore.com/team/al-ain/UX1exRBg/"
    },
    {
-    "title": "Al Ain v Ajman match page",
-    "url": "https://www.fotmob.com/da/matches/al-ain-vs-ajman/ell5536"
+    "title": "Al Ain - Ajman lineups, stats, timeline (Tribuna.com)",
+    "url": "https://tribuna.com/en/match/ajman-vs-al-ain-scc/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Brown Bears v Maine Black Bears|Brown Bears": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: the AP preview names no Brown absences, and the Brown injury page found was out of date.",
+  "numbers": "Brown are 6-8 overall and 3-3 at home; Maine are 5-10 overall and 3-4 away. Brown's recent form shows W W L W L, and Maine's shows L L L W L, but full six-game runs and points for and against were not found.",
+  "reads": 1,
+  "reason": "Brown (6-8) host Maine (5-10) with no injury, suspension or schedule flag found in current previews; the price is short and the team-news checks are thin.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Maine visits Bollin and Brown - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/maine-visits-bollin-brown-092300428.html"
+   },
+   {
+    "title": "Brown Bears vs Maine Black Bears prediction & H2H - Matchstat",
+    "url": "https://matchstat.com/predictions-tips/basketball/brown-bears/maine-black-bears/87208/101907/"
+   },
+   {
+    "title": "Maine Black Bears vs Brown Bears Prediction, 12/29/2026 - Doc's Sports",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/maine-black-bears-vs-brown-bears-prediction-12-29-2026-college-basketball-picks-best-bets-odds.html"
    }
   ],
   "verdict": "clear"
@@ -42,24 +69,31 @@
   "verdict": "clear"
  },
  "Clemson Tigers v Virginia Cavaliers|Virginia Cavaliers": {
-  "at": "2026-12-29T06:44:49Z",
-  "by": "desk",
+  "at": "2026-12-29T11:08:59Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "No injuries or absences reported for either side.",
-  "numbers": "Virginia 12-1, 4-1 in their last five, latest a 70-59 win over Connecticut. Clemson 7-7, 3-2 in their last five, 6-2 at home.",
-  "reads": 1,
+  "model": "claude-haiku-5-5",
+  "news": "Clemson are without Zac Foster and Carter Welling, with Harris Reynolds unavailable since November 23; Virginia's Christian Harmon, Desmond Roberts and Owen Odom are only listed questionable.",
+  "numbers": "Virginia are 12-1, ranked No. 7 in the AP poll, allow 63.9 points per game and average 84.2 scored. Clemson are 7-7 in the ACC cellar, won four of five then lost four straight, and rank 337th in rebounding.",
+  "reads": 2,
   "reason": "Virginia are 12-1 with one of the country's best defences and won four of five; Clemson are 7-7 and the line is Virginia by ten.",
   "rule": 2,
   "sources": [
    {
-    "title": "Virginia v Clemson prediction, 29 Dec 2026",
-    "url": "https://ats.io/matchup/college-basketball/virginia-cavaliers-vs-clemson-tigers-prediction-29-12-2026/"
+    "title": "Virginia vs Clemson Prediction December 29 - TheSpread.com",
+    "url": "https://www.thespread.com/ncaab-articles/virginia-vs-clemson-prediction-december-29-2026/"
    },
    {
-    "title": "Virginia at Clemson, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522661-virginia-cavaliers-at-clemson-tigers-2026-12-29/"
+    "title": "Virginia at Clemson College Basketball Odds, Dec. 29",
+    "url": "https://www.predictem.com/college-basketball/virginia-at-clemson-college-basketball-odds-dec-29/"
+   },
+   {
+    "title": "BattleGrounds: Virginia and Clemson Set To Open ACC Play",
+    "url": "https://www.si.com/college/virginia/battlegrounds-virginia-and-clemson-set-to-open-acc-play-01mapwryy993"
+   },
+   {
+    "title": "ACC Men's Basketball Injury Report - SCACCHoops.com",
+    "url": "https://www.scacchoops.com/acc-mens-basketball-injury-report"
    }
   ],
   "verdict": "clear"
@@ -106,6 +140,128 @@
   ],
   "verdict": "clear"
  },
+ "Indiana Pacers v LA Clippers|Indiana Pacers": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Haliburton (hamstring) and Quenton Jackson are out, Ben Sheppard is out, Siakam (personal) and Walker (illness) are expected to play, and Garland (ankle) and Isaiah Jackson (illness) are listed as game-time decisions for the Clippers.",
+  "numbers": "Pacers 14-18, ninth in the East, 6-7 at home, 8-4 in December, averaging 118 points a game that month. Clippers 6-25, 14th in the West, 1-14 on the road, and have dropped six straight; their full goals-for and goals-against and last-six sequence weren't confirmed.",
+  "reads": 1,
+  "reason": "Pacers are home favourites against a Clippers side on a six-game losing streak; Haliburton's absence is one Indiana has already won without.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pacers vs Clippers Game Preview - Tuesday, December 29",
+    "url": "https://www.nba.com/pacers/news/preview-pacers-clippers-261229"
+   },
+   {
+    "title": "Clippers vs. Pacers (Dec 29, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910213/clippers-pacers"
+   },
+   {
+    "title": "Pacers Get Important Pascal Siakam Update Before Clippers Game - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/pacers-important-pascal-siakam-clippers-033702959.html"
+   },
+   {
+    "title": "Pacers injury report improves ahead of game against Clippers",
+    "url": "https://sportsnewsreport.com/stories/pacers-injury-report-improves-ahead-of-game-against-clippers-my7w5clk-ddus"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Miami Hurricanes v NC State Wolfpack|Miami Hurricanes": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Backup centre Robert Miller III has been out since before the Alcorn State game with an upper-body injury, and Miami won its two games since, including 119-56 over Alcorn State; NC State's Kyle Evans is back.",
+  "numbers": "Miami is 11-3 and ranked 18th, with 92.0 points per game scored and a 9-0 home record before this game; I could not find its goals conceded or a full last-six list. NC State is 10-4 (0-1 ACC), scores 82.1 per game, has a +14.2 scoring margin, and lost 84-66 at Ole Miss last time out.",
+  "reads": 1,
+  "reason": "Miami is at home, ranked 18th, and has won its last games without backup centre Robert Miller III, so no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "NC State vs Miami preview - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/mcneil-leads-nc-state-against-092638145.html"
+   },
+   {
+    "title": "Know Your Enemy: Deep-Dive Scouting Report on Miami - Pack Insider",
+    "url": "https://packinsider.com/2026/12/28/know-your-enemy-a-deep-dive-scouting-report-on-miami/"
+   },
+   {
+    "title": "No. 19 Miami Without Impactful Role Player - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-19-miami-hurricanes-mens-130006592.html"
+   },
+   {
+    "title": "No. 19 Miami to take its next shot against South Carolina Upstate - The Sports Leader",
+    "url": "https://www.thesportsleader.com/2026/12/20/no-19-miami-to-take-its-next-shot-against-south-carolina-upstate/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Murray State Racers v UIC Flames|Murray State Racers": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No player statuses were returned in the latest check, and Murray State's team-news pages list no injuries, so final availability is unconfirmed.",
+  "numbers": "Murray State is 13-1 overall and UIC is 10-4, per a Dec 29 preview. The Racers are on an eight-game winning streak, and their Missouri Valley table position and exact last-six record were not confirmed in the pages I found.",
+  "reads": 1,
+  "reason": "Murray State, 13-1 and on an eight-game winning streak, is at home to UIC, 10-4, with no injury or motive flag found in reports.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UIC Flames vs Murray State Racers Prediction, 12/29/2026",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/uic-flames-vs-murray-state-racers-prediction-12-29-2026-college-basketball-picks-best-bets-odds.html"
+   },
+   {
+    "title": "UIC vs Murray State Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/uic-flames-vs-murray-state-racers-prediction-2026-12-29/"
+   },
+   {
+    "title": "Murray State Racers Injuries 2026-2027",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers/injuries"
+   },
+   {
+    "title": "Racer men have had it with being bullied in Missouri Valley play",
+    "url": "https://www.murrayledger.com/sports/murray_state/racer-men-have-had-it-with-being-bullied-in-missouri-valley-play/article_e5e0e2ed-b112-4194-b74d-d9af02caf898.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Oklahoma City Thunder v Milwaukee Bucks|Oklahoma City Thunder": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Holmgren, Ajay Mitchell, Cason Wallace, Jalen Williams, Thomas Sorber are out for Oklahoma City, Shai Gilgeous-Alexander is day-to-day; Milwaukee is without Myles Turner, Jaime Jaquez Jr. and Kyle Kuzma.",
+  "numbers": "Thunder are 18-14, third in the Northwest and ninth in the West, averaging 113.4 points and conceding 110.4, and went 4-2 in a six-game stretch to December 23. Bucks are 5-28, fifth in the Central, averaging 110.1 and conceding 120.6, and have lost their last six.",
+  "reads": 1,
+  "reason": "Thunder play Milwaukee on one day's rest after a Houston game; Bucks have lost six straight, but Thunder are missing Holmgren and Jalen Williams.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bucks vs Thunder Time, TV & Stream - Dec. 29",
+    "url": "https://fsr920.iheart.com/content/2026-12-29-bucks-vs-thunder-time-tv-stream-dec-29/"
+   },
+   {
+    "title": "Oklahoma City Thunder vs Milwaukee Bucks prediction, NBA",
+    "url": "https://theplayoffs.news/en/oklahoma-city-thunder-vs-milwaukee-bucks-prediction-nba"
+   },
+   {
+    "title": "Oklahoma City Thunder Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+   },
+   {
+    "title": "Milwaukee Bucks Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Oklahoma State Cowboys v Houston Christian Huskies|Oklahoma State Cowboys": {
   "at": "2026-12-29T06:44:49Z",
   "by": "desk",
@@ -148,6 +304,36 @@
    {
     "title": "Darlington FC news",
     "url": "https://darlingtonfc.co.uk/news/darlington-v-south-shields"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UAlbany Great Danes v Columbia Lions|Columbia Lions": {
+  "at": "2026-12-29T11:08:59Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: Columbia's injury report lists no current injuries, and UAlbany's leading scorer, Tyler Jones, is healthy.",
+  "numbers": "Columbia has won nine games this season and seven of its last ten, with a three-game winning streak; it averages about 78.8 points and allows about 69.3. UAlbany averages about 69.3 points and allows about 79.3, and its last six are all losses by one count; a source reports nine straight losses, so sources conflict. I could not confirm current league positions for either side.",
+  "reads": 1,
+  "reason": "Columbia's form, depth and shooting edge look sound, with no reported absences. UAlbany has lost its last nine, so the pick is backed on the rules.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Dec. 29 College Basketball Pick: Columbia at UAlbany",
+    "url": "https://www.predictem.com/college-basketball/dec-29-college-basketball-pick-columbia-at-ualbany/"
+   },
+   {
+    "title": "UAlbany vs Columbia Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-29-12-2026-albany-great-danes-columbia-lions-prediction"
+   },
+   {
+    "title": "Columbia vs UAlbany Basketball Prediction & Pick",
+    "url": "https://bangthebook.com/columbia-lions-vs-ualbany-great-danes-prediction-2026-12-29/"
+   },
+   {
+    "title": "This Week in UAlbany Athletics: December 28",
+    "url": "https://bvmsports.com/2026/12/28/this-week-in-ualbany-athletics-december-28/"
    }
   ],
   "verdict": "clear"
