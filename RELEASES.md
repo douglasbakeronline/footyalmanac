@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-jordan-gap: Jordan League gap located, no fix (tag pending)
+
+**What changed:** A note only. Jordan League (af.387) lands 18 of 45 strict v 31.1 expected; the gap is the home-side pick (11 of 35 v 24.2) and draws (12 of 45, none landed). No model change.
+**Evidence:** `claude/jordan-league-gap-2026-12-29.md`. No Jordan history is on disk and this session has no API-Football key, so no paired test could run; one league also cannot reach 250 check games.
+**Files:** `claude/jordan-league-gap-2026-12-29.md`, `RELEASES.md`.
+**Not changed:** any model, constant or record.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-tennis-list-shortfall-reread: Tennis Daily List 20 of 26, read (tag pending)
 
 **What changed:** nothing a reader sees. A note records that the shortfall (z -1.0) sits in picks under the 26 Dec bars (5 of 6 misses), which no longer qualify.
