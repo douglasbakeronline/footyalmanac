@@ -83,6 +83,27 @@
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
  },
+ "ncaab|georgia bulldogs|north florida ospreys": {
+  "at": "2026-12-29T12:47:03Z",
+  "away": "North Florida Ospreys",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgia Bulldogs",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Georgia 10-3, 8-0 at home. North Florida 9-6, 4-3 away. Georgia favoured by 25.5.",
+  "pick": "Georgia Bulldogs",
+  "reads": 1,
+  "reason": "Georgia are 10-3 and unbeaten in eight at home; North Florida are 9-6 and 4-3 away, with Georgia favoured by 25.",
+  "sources": [
+   {
+    "title": "North Florida at Georgia, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522676-north-florida-ospreys-at-georgia-bulldogs-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
+ },
  "ncaab|illinois fighting illini|seattle u redhawks": {
   "at": "2026-12-29T12:46:04Z",
   "away": "Seattle U Redhawks",
@@ -103,6 +124,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|iowa hawkeyes|south dakota coyotes": {
+  "at": "2026-12-29T12:47:03Z",
+  "away": "South Dakota Coyotes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Iowa Hawkeyes",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Iowa 9-4, 6-2 at home, three straight wins. South Dakota 8-8, 2-3 away. Iowa favoured by 22.5.",
+  "pick": "Iowa Hawkeyes",
+  "reads": 1,
+  "reason": "Iowa are 9-4 on three straight wins; South Dakota are 8-8 and 2-3 away, and the line is Iowa by 22.",
+  "sources": [
+   {
+    "title": "South Dakota at Iowa, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522655-south-dakota-coyotes-at-iowa-hawkeyes-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:30:00Z"
  },
  "ncaab|iowa state cyclones|new hampshire wildcats": {
   "at": "2026-12-29T12:44:39Z",
@@ -141,6 +183,48 @@
    {
     "title": "New Orleans at Kansas, 29 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14522670-new-orleans-privateers-at-kansas-jayhawks-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|michigan state spartans|pennsylvania quakers": {
+  "at": "2026-12-29T12:47:03Z",
+  "away": "Pennsylvania Quakers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Michigan State Spartans",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Michigan State 12-1, 8-0 at home, eight straight wins. Penn 10-4, 7-1 at home, 2-3 away. Michigan State favoured by 24.5.",
+  "pick": "Michigan State Spartans",
+  "reads": 1,
+  "reason": "Michigan State are 12-1, unbeaten at home and on eight straight wins; Penn are 10-4 but 2-3 away.",
+  "sources": [
+   {
+    "title": "Penn at Michigan State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522650-pennsylvania-quakers-at-michigan-state-spartans-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|minnesota golden gophers|utsa roadrunners": {
+  "at": "2026-12-29T12:47:03Z",
+  "away": "UTSA Roadrunners",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Minnesota Golden Gophers",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Minnesota 9-4, 6-1 at home, two straight wins. UTSA 6-7, 1-4 away.",
+  "pick": "Minnesota Golden Gophers",
+  "reads": 1,
+  "reason": "Minnesota are 9-4 and 6-1 at Williams Arena on two straight wins; UTSA are 6-7 and 1-4 away.",
+  "sources": [
+   {
+    "title": "UTSA at Minnesota, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522665-texas-san-antonio-roadrunners-at-minnesota-golden-gophers-2026-12-29/"
    }
   ],
   "sport": "ncaab",
