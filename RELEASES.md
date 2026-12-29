@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-price-band-fifth-read: Card legs 1.30-1.60, fifth read (tag pending)
+
+**What changed:** nothing a reader sees. A note records that the 1.30-1.60 band is within one standard error of the model on the ledger (124 of 181 v 128.91, z -0.81) and that no variant is new.
+**Evidence:** `price_band_tally()` 29 Dec; 1.60-1.90 is the real gap (52 of 106 v 67.73, z -3.19), already rejected as `m7cap160`. Card stopped 24 Dec.
+**Files:** `claude/card-price-band-reread-2026-12-29.md`.
+**Not changed:** `CARD_ODDS`, any Card constant.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-opp-6to9-third-read: Card opposition 6 to 9, third live read (tag pending)
 
 **What changed:** nothing a reader sees. A note records that live Card legs with the opposition priced 6 to 9 (13 of 22, z -1.3) still disagree with the seasons (73.3% v 67.5% on 322 football legs), and that the Card is stopped.
