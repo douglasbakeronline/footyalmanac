@@ -63,21 +63,25 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|auburn tigers|morgan state bears": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "Morgan State Bears",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Auburn Tigers",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Auburn 9-4, 6-1 at home. Morgan State 4-10, 1-6 away. Auburn favoured by 39.5.",
+  "numbers": "Auburn 9-4 and 6-1 at home; Morgan State 4-10, 1-6 away.",
   "pick": "Auburn Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Auburn are 9-4 and 6-1 at home; Morgan State are 4-10 and 1-6 away, with Auburn favoured by 39.",
   "sources": [
    {
-    "title": "Morgan State at Auburn, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522654-morgan-state-bears-at-auburn-tigers-2026-12-29/"
+    "title": "Auburn basketball defeats Lehigh in return to Neville Arena",
+    "url": "https://roundtable.io/sports/ncaa/auburn/mbb/auburn-basketball-defeats-lehigh-in-return-to-neville-arena"
+   },
+   {
+    "title": "Auburn Basketball Has Two Games to Find Answers Before SEC Play",
+    "url": "https://roundtable.io/sports/ncaa/auburn/mbb/auburn-basketball-has-two-games-to-find-answers-before-sec-play"
    }
   ],
   "sport": "ncaab",
@@ -107,21 +111,21 @@
   "start": "2026-12-30T00:00:00Z"
  },
  "ncaab|baylor bears|mississippi valley state delta devils": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "Mississippi Valley State Delta Devils",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Baylor Bears",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Baylor 9-3, 7-0 at home. Mississippi Valley State 0-12, all away. Baylor favoured by 38.5.",
+  "numbers": "Baylor 9-3 and unbeaten at home; Mississippi Valley State 0-12, all on the road.",
   "pick": "Baylor Bears",
-  "reads": 1,
+  "reads": 2,
   "reason": "Baylor are 9-3 and unbeaten at home; Mississippi Valley State have lost all twelve, all on the road, and trail by 38 on the line.",
   "sources": [
    {
-    "title": "Mississippi Valley State at Baylor, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522673-mississippi-valley-state-delta-devils-at-baylor-bears-2026-12-29/"
+    "title": "Miss Valley St at Baylor: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/delta-devils-bears-2026-12-29/simulation"
    }
   ],
   "sport": "ncaab",
@@ -191,25 +195,21 @@
   "start": "2026-12-30T00:00:00Z"
  },
  "ncaab|grand canyon lopes|justice lions": {
-  "at": "2026-12-29T12:50:27Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "Justice Lions",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Grand Canyon Lopes",
   "news": "No injuries or absences reported.",
-  "numbers": "Grand Canyon 11-2, last six W4 L2, the defeats at Oklahoma State and to Florida on a neutral floor.",
+  "numbers": "Grand Canyon 11-2, beat UMBC by 40 last time out.",
   "pick": "Grand Canyon Lopes",
-  "reads": 1,
+  "reads": 2,
   "reason": "Grand Canyon are 11-2, won at Memphis and beat UMBC by 40 last time, and host Justice College at home.",
   "sources": [
    {
-    "title": "Grand Canyon 2026-27 schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/grand-canyon-antelopes-schedule"
-   },
-   {
-    "title": "Grand Canyon schedule and results",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/grand-canyon-antelopes"
+    "title": "Grand Canyon Lopes schedule and results",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/400990669"
    }
   ],
   "sport": "ncaab",
@@ -258,20 +258,20 @@
   "start": "2026-12-30T01:30:00Z"
  },
  "ncaab|iowa state cyclones|new hampshire wildcats": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "New Hampshire Wildcats",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Iowa State Cyclones",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Iowa State 10-3, 7-0 at home. New Hampshire 6-9, 4-5 away. Iowa State favoured by 36.5.",
+  "numbers": "Iowa State 10-3; New Hampshire 6-9.",
   "pick": "Iowa State Cyclones",
-  "reads": 1,
+  "reads": 2,
   "reason": "Iowa State are 10-3 and unbeaten in seven at home; New Hampshire are 6-9, and the line is Iowa State by 36.",
   "sources": [
    {
-    "title": "New Hampshire at Iowa State, 29 Dec 2026",
+    "title": "New Hampshire Wildcats at Iowa State Cyclones 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14522671-new-hampshire-wildcats-at-iowa-state-cyclones-2026-12-29/"
    }
   ],
@@ -279,21 +279,25 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|kansas jayhawks|lsu new orleans privateers": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "LSU New Orleans Privateers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Kansas Jayhawks",
-  "news": "No injuries or absences reported for either side.",
-  "numbers": "Kansas 11-2, 6-0 at home. New Orleans 3-10, 1-6 away, eight straight defeats. Kansas favoured by 38.5.",
+  "news": "Tyran Stokes has missed three games with knee soreness, Kansas winning without him; Dennis Parker Jr. is out for the season.",
+  "numbers": "Kansas 11-2 and unbeaten at Allen Fieldhouse; New Orleans 3-10 on eight straight defeats.",
   "pick": "Kansas Jayhawks",
-  "reads": 1,
+  "reads": 2,
   "reason": "Kansas are 11-2 and unbeaten at Allen Fieldhouse; New Orleans are 3-10 on eight straight defeats, and Kansas are 38-point favourites.",
   "sources": [
    {
-    "title": "New Orleans at Kansas, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522670-new-orleans-privateers-at-kansas-jayhawks-2026-12-29/"
+    "title": "KU to hold Tyran Stokes out against Indiana State due to knee soreness",
+    "url": "https://www.kctv5.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/?outputType=amp"
+   },
+   {
+    "title": "Kansas guard Dennis Parker Jr. out for season",
+    "url": "https://www.kctv5.com/2026/12/05/kansas-guard-dennis-parker-jr-is-out-season-after-tearing-knee-ligament-practice/?outputType=amp"
    }
   ],
   "sport": "ncaab",
@@ -363,25 +367,21 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|murray state racers|uic flames": {
-  "at": "2026-12-29T12:46:04Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "UIC Flames",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Murray State Racers",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Murray State 13-1, 2-0 in the Missouri Valley. UIC 10-4, 2-0. Murray State favoured by 11.5.",
+  "numbers": "Murray State 13-1, UIC 10-4 in this season's standings.",
   "pick": "Murray State Racers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Murray State are 13-1 and host UIC in Murray as 11-point favourites, with no absences reported.",
   "sources": [
    {
-    "title": "UIC at Murray State overview, 29 Dec 2026",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/flames-racers-2026-12-29"
-   },
-   {
-    "title": "Murray State v UIC, with Missouri Valley standings",
-    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401851489"
+    "title": "UIC Flames @ Murray State Racers",
+    "url": "https://www.espn.com.au/mens-college-basketball/game/_/gameId/401830288/uic-murray-st"
    }
   ],
   "sport": "ncaab",
@@ -480,21 +480,21 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|tennessee volunteers|norfolk state spartans": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "Norfolk State Spartans",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Tennessee Volunteers",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Tennessee 10-3, 8-0 at home. Norfolk State 5-12, 0-10 away. Tennessee favoured by 30.5.",
+  "numbers": "Tennessee 10-3, unbeaten in eight at home; Norfolk State 5-12, 0-10 away.",
   "pick": "Tennessee Volunteers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Tennessee are 10-3 and unbeaten in eight at home; Norfolk State are 5-12 and have lost all ten away, with Tennessee favoured by 30.",
   "sources": [
    {
-    "title": "Norfolk State at Tennessee, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522675-norfolk-state-spartans-at-tennessee-volunteers-2026-12-29/"
+    "title": "Tennessee Volunteers basketball injury news",
+    "url": "https://on3.com/teams/tennessee-volunteers/news/tennessee-vols-basketball-jonas-aidoo-injury-rick-barnes-update"
    }
   ],
   "sport": "ncaab",
@@ -522,21 +522,21 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|texas longhorns|east texas a&m lions": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "East Texas A&M Lions",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Texas Longhorns",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Texas 13-0, 8-0 at home. East Texas A&M 4-9, 3-6 away, six straight defeats.",
+  "numbers": "Texas 13-0; East Texas A&M 4-9 on six straight defeats.",
   "pick": "Texas Longhorns",
-  "reads": 1,
+  "reads": 2,
   "reason": "Texas are 13-0 and unbeaten at home; East Texas A&M are 4-9 and have lost six in a row.",
   "sources": [
    {
-    "title": "East Texas A&M at Texas, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522674-east-texas-a-m-lions-at-texas-longhorns-2026-12-29/"
+    "title": "East Texas A&M Lions @ Texas Longhorns",
+    "url": "https://africa.espn.com/mens-college-basketball/matchup/_/gameId/401483318"
    }
   ],
   "sport": "ncaab",
@@ -601,20 +601,20 @@
   "start": "2026-12-30T03:00:00Z"
  },
  "ncaab|vanderbilt commodores|alcorn state braves": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:42:53Z",
   "away": "Alcorn State Braves",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Vanderbilt Commodores",
   "news": "No injuries or absences named for either side.",
-  "numbers": "Records not found on the page read. Vanderbilt favoured by about 49.5, total 166.5.",
+  "numbers": "Vanderbilt favoured by 49.5 at home; no records shown on the preview.",
   "pick": "Vanderbilt Commodores",
-  "reads": 1,
+  "reads": 2,
   "reason": "Vanderbilt host Alcorn State in Nashville as roughly 49-point favourites, with nothing reported against them.",
   "sources": [
    {
-    "title": "Alcorn State at Vanderbilt overview, 29 Dec 2026",
+    "title": "Alcorn St at Vanderbilt: Overview",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/braves-commodores-2026-12-29"
    }
   ],
