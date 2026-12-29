@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-opp-6to9-third-read: Card opposition 6 to 9, third live read (tag pending)
+
+**What changed:** nothing a reader sees. A note records that live Card legs with the opposition priced 6 to 9 (13 of 22, z -1.3) still disagree with the seasons (73.3% v 67.5% on 322 football legs), and that the Card is stopped.
+**Evidence:** `claude/card-opp-6to9-live-2026-12-10.md`, `card-m7opp7-2026-12-12.md`; 22 live legs is under every gate.
+**Files:** `claude/card-opp-6to9-live-third-2026-12-29.md`.
+**Not changed:** `CARD_OPP_MIN`, `CARD_MODEL_OPP_MIN`, any Card constant (Card stopped 24 Dec 2026).
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-ecuador-recheck: Ecuador Liga Pro re-checked, still no change (tag pending)
 
 **What changed:** nothing for a reader. A dated note records that the 20 Dec rejection stands: its reopen condition (a 2024 ec.1 season on file) is not met.
