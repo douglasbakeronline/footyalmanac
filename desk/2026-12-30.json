@@ -174,21 +174,21 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|georgia bulldogs|north florida ospreys": {
-  "at": "2026-12-29T12:47:03Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "North Florida Ospreys",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Georgia Bulldogs",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Georgia 10-3, 8-0 at home. North Florida 9-6, 4-3 away. Georgia favoured by 25.5.",
+  "numbers": "Georgia 10-3; North Florida 9-6, 4-3 away.",
   "pick": "Georgia Bulldogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Georgia are 10-3 and unbeaten in eight at home; North Florida are 9-6 and 4-3 away, with Georgia favoured by 25.",
   "sources": [
    {
-    "title": "North Florida at Georgia, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522676-north-florida-ospreys-at-georgia-bulldogs-2026-12-29/"
+    "title": "North Florida Ospreys @ Georgia Bulldogs",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401584347"
    }
   ],
   "sport": "ncaab",
@@ -216,21 +216,29 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|illinois fighting illini|seattle u redhawks": {
-  "at": "2026-12-29T12:46:04Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Seattle U Redhawks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Illinois Fighting Illini",
-  "news": "No injuries or absences reported for either side.",
-  "numbers": "Illinois 11-1, 7-0 at home, nine straight wins. Seattle U 11-3, 6-2 at home, 2-1 away.",
+  "news": "No injuries named for this game; Andrej Stojakovic missed Penn State on 12 December and Illinois kept winning.",
+  "numbers": "Illinois 11-1, unbeaten at home; Seattle U 11-3, eight wins from nine.",
   "pick": "Illinois Fighting Illini",
-  "reads": 1,
+  "reads": 2,
   "reason": "Illinois are 11-1, unbeaten at home and on nine straight wins; Seattle U are 11-3 but 2-1 away.",
   "sources": [
    {
-    "title": "Seattle U at Illinois, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14605204-seattle-redhawks-at-illinois-fighting-illini-2026-12-29/"
+    "title": "How to Watch No. 1 Illinois Basketball vs. Seattle",
+    "url": "https://www.si.com/college/illinois/basketball/how-to-watch-no-1-illinois-basketball-vs-seattle"
+   },
+   {
+    "title": "First Look at Illinois Basketball's Game 13 Opponent: Seattle Redhawks",
+    "url": "https://www.si.com/college/illinois/basketball/first-look-at-illinois-basketball-game-13-opponent-seattle-redhawks"
+   },
+   {
+    "title": "Illinois Basketball Gets Unfortunate Injury News for Breakout Star",
+    "url": "https://heavy.com/sports/illinois-basketball-gets-unfortunate-injury-news-for-breakout-star/"
    }
   ],
   "sport": "ncaab",
@@ -325,21 +333,25 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|michigan state spartans|pennsylvania quakers": {
-  "at": "2026-12-29T12:47:03Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Pennsylvania Quakers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Michigan State Spartans",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Michigan State 12-1, 8-0 at home, eight straight wins. Penn 10-4, 7-1 at home, 2-3 away. Michigan State favoured by 24.5.",
+  "numbers": "Michigan State 12-1; Penn 10-4, 2-3 away.",
   "pick": "Michigan State Spartans",
-  "reads": 1,
+  "reads": 2,
   "reason": "Michigan State are 12-1, unbeaten at home and on eight straight wins; Penn are 10-4 but 2-3 away.",
   "sources": [
    {
-    "title": "Penn at Michigan State, 29 Dec 2026",
+    "title": "Pennsylvania Quakers at Michigan State Spartans 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14522650-pennsylvania-quakers-at-michigan-state-spartans-2026-12-29/"
+   },
+   {
+    "title": "Spartans: why Penn game is an interesting test",
+    "url": "https://www.si.com/college/michiganstate/spartans-why-penn-game-interesting-test-hoops-tom-izzo"
    }
   ],
   "sport": "ncaab",
@@ -409,49 +421,41 @@
   "start": "2026-12-30T03:00:00Z"
  },
  "ncaab|new mexico lobos|northern new mexico eagles": {
-  "at": "2026-12-29T12:50:27Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Northern New Mexico Eagles",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "New Mexico Lobos",
-  "news": "Hudson Mayes returned from a knee injury on 21 December; nothing else reported.",
-  "numbers": "New Mexico 10-3, last six W5 L1, latest a 73-61 win at Boise State.",
+  "news": "Hudson Mayes back from his knee injury; nothing newer reported.",
+  "numbers": "New Mexico 10-3, five wins from their last six.",
   "pick": "New Mexico Lobos",
-  "reads": 1,
+  "reads": 2,
   "reason": "New Mexico are 10-3 and have won five of their last six, and Hudson Mayes is back from his knee injury.",
   "sources": [
    {
-    "title": "New Mexico 2026-27 schedule",
-    "url": "https://fantasydata.com/ncaa-basketball/new-mexico-lobos-schedule"
-   },
-   {
-    "title": "Hudson Mayes returns to the Lobos",
-    "url": "https://www.abqjournal.com/sports/emptying-the-notebook-jake-halls-jserra-redemption-hudson-mayes-return-to-the-lobos/3185287"
+    "title": "Northern New Mexico Eagles @ New Mexico Lobos",
+    "url": "https://www.espn.in/mens-college-basketball/matchup/_/gameId/401414070"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-30T02:00:00Z"
  },
  "ncaab|san josé state spartans|lincoln (ca) oaklanders": {
-  "at": "2026-12-29T12:50:27Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Lincoln (CA) Oaklanders",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "San José State Spartans",
   "news": "No injuries or absences reported.",
-  "numbers": "San José State 8-5, ninth in the Mountain West.",
+  "numbers": "San José State 8-5.",
   "pick": "San José State Spartans",
-  "reads": 1,
+  "reads": 2,
   "reason": "San José State are 8-5 and host Lincoln, a non-Division I side they beat 117-80 two seasons ago.",
   "sources": [
    {
-    "title": "San José State 2026-27 schedule",
-    "url": "https://seatgeek.com/san-jose-state-spartans-mens-basketball-tickets/schedule"
-   },
-   {
-    "title": "San José State past Lincoln 117-80",
+    "title": "Josh Uduje, Robert Vaihola lead San Jose State past Lincoln University (CA) 117-80",
     "url": "https://www.foxsports.com/articles/cbk/josh-uduje-robert-vaihola-lead-san-jose-state-past-lincoln-university-ca-11780"
    }
   ],
@@ -501,21 +505,21 @@
   "start": "2026-12-30T00:00:00Z"
  },
  "ncaab|texas a&m aggies|prairie view a&m panthers": {
-  "at": "2026-12-29T12:48:33Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Prairie View A&M Panthers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Texas A&M Aggies",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Texas A&M 12-1, 9-0 at home. Prairie View A&M 4-9, 4-0 at home, 0-9 away. Texas A&M favoured by 36.5.",
+  "numbers": "Texas A&M 12-1; Prairie View 0-9 away.",
   "pick": "Texas A&M Aggies",
-  "reads": 1,
+  "reads": 2,
   "reason": "Texas A&M are 12-1 and unbeaten at Reed Arena; Prairie View have lost all nine away, and the line is Texas A&M by 36.",
   "sources": [
    {
-    "title": "Prairie View A&M at Texas A&M, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522653-prairie-view-a-m-panthers-at-texas-a-m-aggies-2026-12-29/"
+    "title": "An Early Look At Texas A&M vs. Prairie View A&M",
+    "url": "https://www.si.com/college/tamu/basketball/an-early-look-at-texas-a-m-vs-prairie-view-am"
    }
   ],
   "sport": "ncaab",
@@ -622,20 +626,20 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|villanova wildcats|fairleigh dickinson knights": {
-  "at": "2026-12-29T12:46:04Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Fairleigh Dickinson Knights",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Villanova Wildcats",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Villanova 9-4, 6-0 at home. Fairleigh Dickinson 9-6, 6-0 at home, 3-6 away. Villanova favoured by 26.",
+  "numbers": "Villanova 9-4, unbeaten at home; Fairleigh Dickinson 3-6 away.",
   "pick": "Villanova Wildcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Villanova are 9-4 and unbeaten at home; Fairleigh Dickinson are 3-6 away, and Villanova are 26-point favourites.",
   "sources": [
    {
-    "title": "Fairleigh Dickinson at Villanova, 29 Dec 2026",
+    "title": "Fairleigh Dickinson Knights at Villanova Wildcats 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14605205-fairleigh-dickinson-knights-at-villanova-wildcats-2026-12-29/"
    }
   ],

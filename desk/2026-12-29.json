@@ -152,21 +152,25 @@
   "start": "2026-12-29T00:30:00Z"
  },
  "ncaab|cincinnati bearcats|bethune-cookman wildcats": {
-  "at": "2026-12-29T06:44:49Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Bethune-Cookman Wildcats",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Cincinnati Bearcats",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Cincinnati 12-1, 8-1 at home. Bethune-Cookman 2-11, 1-10 away.",
+  "numbers": "Cincinnati 12-1; Bethune-Cookman 2-11, 1-10 away.",
   "pick": "Cincinnati Bearcats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Cincinnati are 12-1 and 8-1 at home, Bethune-Cookman are 2-11 and 1-10 away, and the line is Cincinnati by 24.",
   "sources": [
    {
-    "title": "Bethune-Cookman at Cincinnati, 29 Dec 2026",
+    "title": "Bethune-Cookman Wildcats at Cincinnati Bearcats 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14522648-bethune-cookman-wildcats-at-cincinnati-bearcats-2026-12-29/"
+   },
+   {
+    "title": "Cincinnati cruises past Stetson 89-64 for eighth straight win",
+    "url": "https://www.cbssports.com/college-basketball/gametracker/NCAAB_20261214_STETSON@CINCY/"
    }
   ],
   "sport": "ncaab",
@@ -502,42 +506,42 @@
   "start": "2026-12-29T00:00:00Z"
  },
  "ncaab|rutgers scarlet knights|delaware state hornets": {
-  "at": "2026-12-29T12:47:52Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "Delaware State Hornets",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Rutgers Scarlet Knights",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Rutgers 8-4, 7-1 at home, two straight wins. Delaware State 6-8, 6-2 at home, 0-6 away. Rutgers favoured by 28.5.",
+  "numbers": "Rutgers 8-4, 7-1 at home; Delaware State 0-6 away.",
   "pick": "Rutgers Scarlet Knights",
-  "reads": 1,
+  "reads": 2,
   "reason": "Rutgers are 8-4 and 7-1 at home on two straight wins; Delaware State have lost all six away, and Rutgers are 28-point favourites.",
   "sources": [
    {
-    "title": "Delaware State at Rutgers, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522637-delaware-state-hornets-at-rutgers-scarlet-knights-2026-12-29/"
+    "title": "Delaware State Hornets @ Rutgers Scarlet Knights",
+    "url": "https://africa.espn.com/mens-college-basketball/game/_/gameId/401827436/delaware-st-rutgers"
    }
   ],
   "sport": "ncaab",
   "start": "2026-12-29T23:00:00Z"
  },
  "ncaab|south carolina gamecocks|south carolina state bulldogs": {
-  "at": "2026-12-29T12:44:39Z",
+  "at": "2026-12-29T20:44:04Z",
   "away": "South Carolina State Bulldogs",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "South Carolina Gamecocks",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "South Carolina 11-2, 8-1 at home. South Carolina State 4-10, 2-8 away. South Carolina favoured by 24.5.",
+  "numbers": "South Carolina 11-2, 8-1 at home; South Carolina State 4-10, 2-8 away.",
   "pick": "South Carolina Gamecocks",
-  "reads": 1,
+  "reads": 2,
   "reason": "South Carolina are 11-2 and 8-1 at home; South Carolina State are 4-10 and 2-8 away, and the line is South Carolina by 24.",
   "sources": [
    {
-    "title": "South Carolina State at South Carolina, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522647-south-carolina-state-bulldogs-at-south-carolina-gamecocks-2026-12-29/"
+    "title": "South Carolina State Bulldogs @ South Carolina Gamecocks",
+    "url": "https://africa.espn.com/mens-college-basketball/game/_/gameId/401829282/sc-state-south-carolina"
    }
   ],
   "sport": "ncaab",
