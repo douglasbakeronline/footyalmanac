@@ -1,0 +1,191 @@
+{
+ "ncaab|auburn tigers|morgan state bears": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Morgan State Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Auburn Tigers",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Auburn 9-4, 6-1 at home. Morgan State 4-10, 1-6 away. Auburn favoured by 39.5.",
+  "pick": "Auburn Tigers",
+  "reads": 1,
+  "reason": "Auburn are 9-4 and 6-1 at home; Morgan State are 4-10 and 1-6 away, with Auburn favoured by 39.",
+  "sources": [
+   {
+    "title": "Morgan State at Auburn, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522654-morgan-state-bears-at-auburn-tigers-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:30:00Z"
+ },
+ "ncaab|baylor bears|mississippi valley state delta devils": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Mississippi Valley State Delta Devils",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Baylor Bears",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Baylor 9-3, 7-0 at home. Mississippi Valley State 0-12, all away. Baylor favoured by 38.5.",
+  "pick": "Baylor Bears",
+  "reads": 1,
+  "reason": "Baylor are 9-3 and unbeaten at home; Mississippi Valley State have lost all twelve, all on the road, and trail by 38 on the line.",
+  "sources": [
+   {
+    "title": "Mississippi Valley State at Baylor, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522673-mississippi-valley-state-delta-devils-at-baylor-bears-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|iowa state cyclones|new hampshire wildcats": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "New Hampshire Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Iowa State Cyclones",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Iowa State 10-3, 7-0 at home. New Hampshire 6-9, 4-5 away. Iowa State favoured by 36.5.",
+  "pick": "Iowa State Cyclones",
+  "reads": 1,
+  "reason": "Iowa State are 10-3 and unbeaten in seven at home; New Hampshire are 6-9, and the line is Iowa State by 36.",
+  "sources": [
+   {
+    "title": "New Hampshire at Iowa State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522671-new-hampshire-wildcats-at-iowa-state-cyclones-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|kansas jayhawks|lsu new orleans privateers": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "LSU New Orleans Privateers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Kansas Jayhawks",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Kansas 11-2, 6-0 at home. New Orleans 3-10, 1-6 away, eight straight defeats. Kansas favoured by 38.5.",
+  "pick": "Kansas Jayhawks",
+  "reads": 1,
+  "reason": "Kansas are 11-2 and unbeaten at Allen Fieldhouse; New Orleans are 3-10 on eight straight defeats, and Kansas are 38-point favourites.",
+  "sources": [
+   {
+    "title": "New Orleans at Kansas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522670-new-orleans-privateers-at-kansas-jayhawks-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|tennessee volunteers|norfolk state spartans": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Norfolk State Spartans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Tennessee Volunteers",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Tennessee 10-3, 8-0 at home. Norfolk State 5-12, 0-10 away. Tennessee favoured by 30.5.",
+  "pick": "Tennessee Volunteers",
+  "reads": 1,
+  "reason": "Tennessee are 10-3 and unbeaten in eight at home; Norfolk State are 5-12 and have lost all ten away, with Tennessee favoured by 30.",
+  "sources": [
+   {
+    "title": "Norfolk State at Tennessee, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522675-norfolk-state-spartans-at-tennessee-volunteers-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|texas longhorns|east texas a&m lions": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "East Texas A&M Lions",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Texas Longhorns",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Texas 13-0, 8-0 at home. East Texas A&M 4-9, 3-6 away, six straight defeats.",
+  "pick": "Texas Longhorns",
+  "reads": 1,
+  "reason": "Texas are 13-0 and unbeaten at home; East Texas A&M are 4-9 and have lost six in a row.",
+  "sources": [
+   {
+    "title": "East Texas A&M at Texas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522674-east-texas-a-m-lions-at-texas-longhorns-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|uc irvine anteaters|fresno state bulldogs": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Fresno State Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UC Irvine Anteaters",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "UC Irvine 9-3, 7-0 at home, 2-1 away, won six in a row. Fresno State 9-5, 7-2 at home, 0-3 away.",
+  "pick": "UC Irvine Anteaters",
+  "reads": 1,
+  "reason": "UC Irvine are 9-3, unbeaten in seven at home and on six straight wins; Fresno State are 9-5 and winless in three away.",
+  "sources": [
+   {
+    "title": "Fresno State at UC Irvine, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605206-fresno-state-bulldogs-at-cal-irvine-anteaters-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T02:00:00Z"
+ },
+ "ncaab|utah utes|air force falcons": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Air Force Falcons",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Utah Utes",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Utah 7-6. Air Force 8-5. Utah favoured by 12.5, opened at 10.5.",
+  "pick": "Utah Utes",
+  "reads": 1,
+  "reason": "Utah are 7-6 but at home in the Huntsman Center against an 8-5 Air Force side, and the line has Utah by twelve.",
+  "sources": [
+   {
+    "title": "Air Force at Utah, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522669-air-force-falcons-at-utah-utes-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T03:00:00Z"
+ },
+ "ncaab|vanderbilt commodores|alcorn state braves": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Alcorn State Braves",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Vanderbilt Commodores",
+  "news": "No injuries or absences named for either side.",
+  "numbers": "Records not found on the page read. Vanderbilt favoured by about 49.5, total 166.5.",
+  "pick": "Vanderbilt Commodores",
+  "reads": 1,
+  "reason": "Vanderbilt host Alcorn State in Nashville as roughly 49-point favourites, with nothing reported against them.",
+  "sources": [
+   {
+    "title": "Alcorn State at Vanderbilt overview, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/braves-commodores-2026-12-29"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ }
+}

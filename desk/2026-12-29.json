@@ -218,6 +218,27 @@
   "sport": "ncaab",
   "start": "2026-12-29T19:00:00Z"
  },
+ "ncaab|florida gators|long island university sharks": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "Long Island University Sharks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Florida Gators",
+  "news": "No injuries or absences named for either side.",
+  "numbers": "Records not found on the page read. Florida favoured by about 38.5, total 148.5.",
+  "pick": "Florida Gators",
+  "reads": 1,
+  "reason": "Florida host LIU in Gainesville as roughly 38-point favourites, with no absences reported.",
+  "sources": [
+   {
+    "title": "LIU at Florida simulation, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/sharks-gators-2026-12-29/simulation"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T23:00:00Z"
+ },
  "ncaab|houston cougars|texas a&m-corpus christi islanders": {
   "at": "2026-12-29T12:44:08Z",
   "away": "Texas A&M-Corpus Christi Islanders",
@@ -437,6 +458,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-29T00:00:00Z"
+ },
+ "ncaab|south carolina gamecocks|south carolina state bulldogs": {
+  "at": "2026-12-29T12:44:39Z",
+  "away": "South Carolina State Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "South Carolina Gamecocks",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "South Carolina 11-2, 8-1 at home. South Carolina State 4-10, 2-8 away. South Carolina favoured by 24.5.",
+  "pick": "South Carolina Gamecocks",
+  "reads": 1,
+  "reason": "South Carolina are 11-2 and 8-1 at home; South Carolina State are 4-10 and 2-8 away, and the line is South Carolina by 24.",
+  "sources": [
+   {
+    "title": "South Carolina State at South Carolina, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522647-south-carolina-state-bulldogs-at-south-carolina-gamecocks-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T23:00:00Z"
  },
  "ncaab|southern indiana screaming eagles|brescia bearcats": {
   "at": "2026-12-28T20:46:01Z",
