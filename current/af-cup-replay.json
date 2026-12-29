@@ -15,15 +15,15 @@
  "crossBar": null,
  "note": "Domestic cups (API-Football) replayed by build.cup_replay: each played tie priced as of its own morning, prior season finished before the tie. Nothing fitted.",
  "version": 7,
- "day": "2026-12-28",
- "ties": 7976,
- "priced": 2833,
+ "day": "2026-12-29",
+ "ties": 7964,
+ "priced": 2831,
  "skipped": {
-  "womenYouth": 648,
-  "unrated": 3900,
-  "priorAfter": 595
+  "priorAfter": 591,
+  "unrated": 3895,
+  "womenYouth": 647
  },
- "cups": 121,
+ "cups": 120,
  "bands": [
   {
    "from": 0.55,
@@ -50,7 +50,7 @@
    "quoted": 0.7125
   }
  ],
- "from": "2026-02-01",
+ "from": "2026-02-04",
  "to": "2026-12-27",
  "confident": [
   {
@@ -79,26 +79,6 @@
   }
  ],
  "rows": [
-  [
-   "2026-02-01",
-   "afc.168",
-   0.5178,
-   0.2517,
-   0.2305,
-   "h",
-   0,
-   0
-  ],
-  [
-   "2026-02-01",
-   "afc.842",
-   0.5192,
-   0.273,
-   0.2078,
-   "d",
-   0,
-   0
-  ],
   [
    "2026-02-04",
    "afc.321",
@@ -28836,10 +28816,6 @@
    0
   ],
   "afc.822": [
-   0,
-   0
-  ],
-  "afc.842": [
    0,
    0
   ],

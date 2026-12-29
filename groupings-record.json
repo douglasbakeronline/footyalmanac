@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-28T21:48:08Z",
+ "graded": "2026-12-29T00:40:43Z",
  "overall": {
   "groups": 148,
   "settled": 147,
@@ -219,17 +219,17 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 285,
-   "won": 247,
-   "rate": 0.8667,
-   "quoted": 0.8836,
-   "returned": 271.39,
-   "ret": -0.0478
+   "n": 287,
+   "won": 249,
+   "rate": 0.8676,
+   "quoted": 0.8834,
+   "returned": 273.58,
+   "ret": -0.0468
   },
   "notAtBook": {
-   "n": 559,
-   "won": 523,
-   "rate": 0.9356,
+   "n": 561,
+   "won": 525,
+   "rate": 0.9358,
    "quoted": 0.9217
   },
   "unchecked": {
@@ -241,12 +241,12 @@
   "bySport": {
    "football": {
     "atBook": {
-     "n": 81,
-     "won": 68,
-     "rate": 0.8395,
-     "quoted": 0.8304,
-     "returned": 79.71,
-     "ret": -0.0159
+     "n": 82,
+     "won": 69,
+     "rate": 0.8415,
+     "quoted": 0.8302,
+     "returned": 80.79,
+     "ret": -0.0148
     },
     "notAtBook": {
      "n": 15,
@@ -285,17 +285,17 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 155,
-     "won": 140,
-     "rate": 0.9032,
-     "quoted": 0.9252,
-     "returned": 146.21,
-     "ret": -0.0567
+     "n": 156,
+     "won": 141,
+     "rate": 0.9038,
+     "quoted": 0.9249,
+     "returned": 147.32,
+     "ret": -0.0556
     },
     "notAtBook": {
-     "n": 525,
-     "won": 492,
-     "rate": 0.9371,
+     "n": 527,
+     "won": 494,
+     "rate": 0.9374,
      "quoted": 0.9246
     },
     "unchecked": {
@@ -359,9 +359,6 @@
    }
   },
   "picks": {
-   "nba|minnesota timberwolves|la clippers|2026-12-07": 1.33,
-   "nba|denver nuggets|sacramento kings|2026-12-07": 1.1,
-   "football|cska sofia ii|pirin blagoevgrad|2026-12-07": 1.08,
    "football|ebbsfleet united|slough town|2026-12-08": 1.22,
    "ncaab|lamar cardinals|east texas a&m lions|2026-12-08": 1.12,
    "ncaab|seton hall pirates|njit highlanders|2026-12-08": 1.0,
@@ -798,25 +795,27 @@
    "ncaab|sam houston bearkats|missouri state bears|2026-12-31": -1,
    "ncaab|san diego state aztecs|life pacific warriors|2026-12-31": -1,
    "ncaab|cal state fullerton titans|uc san diego tritons|2026-12-31": -1,
-   "ncaab|eastern washington eagles|southern utah thunderbirds|2026-12-31": -1
+   "ncaab|eastern washington eagles|southern utah thunderbirds|2026-12-31": -1,
+   "ncaab|gonzaga bulldogs|cornell big red|2027-01-01": -1,
+   "ncaab|murray state racers|drake bulldogs|2027-01-01": -1
   }
  },
  "cardContext": {
   "clear": {
-   "legs": 254,
-   "landed": 211,
-   "rate": 0.8307,
-   "model": 0.8229,
-   "fair": 0.7935,
-   "zModel": 0.34
+   "legs": 257,
+   "landed": 214,
+   "rate": 0.8327,
+   "model": 0.8236,
+   "fair": 0.7943,
+   "zModel": 0.4
   },
   "caution": {
-   "legs": 151,
-   "landed": 112,
-   "rate": 0.7417,
-   "model": 0.7769,
+   "legs": 152,
+   "landed": 113,
+   "rate": 0.7434,
+   "model": 0.7775,
    "fair": 0.7314,
-   "zModel": -1.07
+   "zModel": -1.05
   },
   "against": {
    "legs": 34,
@@ -828,20 +827,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 240,
-    "landed": 202,
-    "rate": 0.8417,
-    "model": 0.8286,
-    "fair": 0.8002,
-    "zModel": 0.56
+    "legs": 243,
+    "landed": 205,
+    "rate": 0.8436,
+    "model": 0.8293,
+    "fair": 0.801,
+    "zModel": 0.62
    },
    "caution": {
-    "legs": 110,
-    "landed": 87,
-    "rate": 0.7909,
-    "model": 0.7893,
+    "legs": 111,
+    "landed": 88,
+    "rate": 0.7928,
+    "model": 0.79,
     "fair": 0.7534,
-    "zModel": 0.04
+    "zModel": 0.07
    },
    "against": {
     "legs": 34,
