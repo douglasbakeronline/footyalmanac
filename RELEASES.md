@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-tennis-list-shortfall-reread: Tennis Daily List 20 of 26, read (tag pending)
+
+**What changed:** nothing a reader sees. A note records that the shortfall (z -1.0) sits in picks under the 26 Dec bars (5 of 6 misses), which no longer qualify.
+**Evidence:** since 30 Nov 22 of 28 landed; under today's bars 8 of 10 (mean quote 91.5%). Too few for a Rule 3 test.
+**Files:** `claude/tennis-list-shortfall-reread-2026-12-29.md`.
+**Not changed:** tennis bars, ratings, any model number.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-price-band-fifth-read: Card legs 1.30-1.60, fifth read (tag pending)
 
 **What changed:** nothing a reader sees. A note records that the 1.30-1.60 band is within one standard error of the model on the ledger (124 of 181 v 128.91, z -0.81) and that no variant is new.
