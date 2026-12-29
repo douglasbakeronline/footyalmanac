@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-29T15:49:02Z",
+ "graded": "2026-12-29T16:00:02Z",
  "overall": {
   "groups": 144,
   "settled": 143,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 150.59,
   "clv": {
    "n": 266,
-   "shortened": 95,
+   "shortened": 96,
    "drifted": 104,
-   "mean": -0.0024
+   "mean": -0.0023
   }
  },
  "cardLegsBySport": {
@@ -1201,9 +1201,9 @@
   "unitsReturnedBest": 36.1,
   "clv": {
    "n": 99,
-   "shortened": 39,
+   "shortened": 40,
    "drifted": 41,
-   "mean": -0.0029
+   "mean": -0.0027
   }
  },
  "cardListLong": {
@@ -1592,7 +1592,7 @@
        "when": "2026-12-30T00:00Z",
        "odds": 1.36,
        "best": 1.36,
-       "lastOdds": 1.36,
+       "lastOdds": 1.33,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
