@@ -1,4 +1,46 @@
 {
+ "ncaab|alabama crimson tide|samford bulldogs": {
+  "at": "2026-12-29T12:46:04Z",
+  "away": "Samford Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Alabama Crimson Tide",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Alabama 8-5, 5-0 at home. Samford 8-5, 4-3 away, won their last game. Alabama favoured by 25.5.",
+  "pick": "Alabama Crimson Tide",
+  "reads": 1,
+  "reason": "Alabama are 8-5 but unbeaten in five at Coleman Coliseum; Samford are 8-5 and 4-3 away, with Alabama favoured by 25.",
+  "sources": [
+   {
+    "title": "Samford at Alabama, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522678-samford-bulldogs-at-alabama-crimson-tide-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T03:00:00Z"
+ },
+ "ncaab|arkansas razorbacks|ut rio grande valley vaqueros": {
+  "at": "2026-12-29T12:46:04Z",
+  "away": "UT Rio Grande Valley Vaqueros",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Arkansas Razorbacks",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Arkansas 9-4, 7-0 at home. UT Rio Grande Valley 7-6, 3-4 away, lost their last game. Arkansas favoured by 23.5.",
+  "pick": "Arkansas Razorbacks",
+  "reads": 1,
+  "reason": "Arkansas are 9-4 and unbeaten in seven at Bud Walton Arena; UTRGV are 7-6 and 3-4 away, with Arkansas favoured by 23.",
+  "sources": [
+   {
+    "title": "UT Rio Grande Valley at Arkansas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522638-ut-rio-grande-valley-vaqueros-at-arkansas-razorbacks-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
  "ncaab|auburn tigers|morgan state bears": {
   "at": "2026-12-29T12:44:39Z",
   "away": "Morgan State Bears",
@@ -41,6 +83,27 @@
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
  },
+ "ncaab|illinois fighting illini|seattle u redhawks": {
+  "at": "2026-12-29T12:46:04Z",
+  "away": "Seattle U Redhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Illinois Fighting Illini",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Illinois 11-1, 7-0 at home, nine straight wins. Seattle U 11-3, 6-2 at home, 2-1 away.",
+  "pick": "Illinois Fighting Illini",
+  "reads": 1,
+  "reason": "Illinois are 11-1, unbeaten at home and on nine straight wins; Seattle U are 11-3 but 2-1 away.",
+  "sources": [
+   {
+    "title": "Seattle U at Illinois, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605204-seattle-redhawks-at-illinois-fighting-illini-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
+ },
  "ncaab|iowa state cyclones|new hampshire wildcats": {
   "at": "2026-12-29T12:44:39Z",
   "away": "New Hampshire Wildcats",
@@ -78,6 +141,31 @@
    {
     "title": "New Orleans at Kansas, 29 Dec 2026",
     "url": "https://www.sportbusy.com/games/ncaam/14522670-new-orleans-privateers-at-kansas-jayhawks-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|murray state racers|uic flames": {
+  "at": "2026-12-29T12:46:04Z",
+  "away": "UIC Flames",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Murray State Racers",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Murray State 13-1, 2-0 in the Missouri Valley. UIC 10-4, 2-0. Murray State favoured by 11.5.",
+  "pick": "Murray State Racers",
+  "reads": 1,
+  "reason": "Murray State are 13-1 and host UIC in Murray as 11-point favourites, with no absences reported.",
+  "sources": [
+   {
+    "title": "UIC at Murray State overview, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/flames-racers-2026-12-29"
+   },
+   {
+    "title": "Murray State v UIC, with Missouri Valley standings",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401851489"
    }
   ],
   "sport": "ncaab",
@@ -187,5 +275,26 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T01:00:00Z"
+ },
+ "ncaab|villanova wildcats|fairleigh dickinson knights": {
+  "at": "2026-12-29T12:46:04Z",
+  "away": "Fairleigh Dickinson Knights",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Villanova Wildcats",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Villanova 9-4, 6-0 at home. Fairleigh Dickinson 9-6, 6-0 at home, 3-6 away. Villanova favoured by 26.",
+  "pick": "Villanova Wildcats",
+  "reads": 1,
+  "reason": "Villanova are 9-4 and unbeaten at home; Fairleigh Dickinson are 3-6 away, and Villanova are 26-point favourites.",
+  "sources": [
+   {
+    "title": "Fairleigh Dickinson at Villanova, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605205-fairleigh-dickinson-knights-at-villanova-wildcats-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
  }
 }
