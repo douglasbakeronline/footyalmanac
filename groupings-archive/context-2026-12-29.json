@@ -1,27 +1,161 @@
 {
  "Al Ain v Ajman|Al Ain": {
-  "at": "2026-12-29T11:08:59Z",
-  "call": "doubt",
-  "flags": [
-   "rotation"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Line-ups are not yet published, and no injuries, suspensions or illness were reported for either side.",
-  "numbers": "Earlier check: Al Ain third, unbeaten at home, won at Sharjah last time; Ajman seventh with one win in six. Goals for, goals against and last-six records were not confirmed on pages I found.",
-  "reads": 2,
-  "reason": "Al Ain have a League Cup tie against United FC on 2 January, four days after this game, so rotation is likely and the pick should stay off accumulators.",
+  "at": "2026-12-29T12:44:08Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing newer found since the morning read; no injuries, suspensions or squad news reported for either side.",
+  "numbers": "Al Ain 3rd, 23 points from 11, 21 scored and 11 conceded, last six W3 D1 L2, home 4W 1D. Ajman 7th, 15 points, 22 scored and 26 conceded, last six W1 D3 L2.",
+  "reads": 3,
+  "reason": "Al Ain sit third, unbeaten at home and won at Sharjah last time; Ajman are seventh with one win in six.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Ain live scores, results, fixtures (Flashscore)",
-    "url": "https://www.flashscore.com/team/al-ain/UX1exRBg/"
+    "title": "Al Ain v Ajman, UAE Pro League",
+    "url": "https://soccerstats.com/en-gb/leagues/united%20arab%20emirates/pro-league/uae/matches/al-ain-vs-ajman/33491"
    },
    {
-    "title": "Al Ain - Ajman lineups, stats, timeline (Tribuna.com)",
-    "url": "https://tribuna.com/en/match/ajman-vs-al-ain-scc/"
+    "title": "Al Ain v Ajman match page",
+    "url": "https://www.fotmob.com/da/matches/al-ain-vs-ajman/ell5536"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Alabama Crimson Tide v Samford Bulldogs|Alabama Crimson Tide": {
+  "at": "2026-12-29T12:46:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Alabama 8-5, 5-0 at home. Samford 8-5, 4-3 away, won their last game. Alabama favoured by 25.5.",
+  "reads": 1,
+  "reason": "Alabama are 8-5 but unbeaten in five at Coleman Coliseum; Samford are 8-5 and 4-3 away, with Alabama favoured by 25.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Samford at Alabama, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522678-samford-bulldogs-at-alabama-crimson-tide-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Arizona State Sun Devils v Southern Illinois Salukis|Arizona State Sun Devils": {
+  "at": "2026-12-29T12:47:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Arizona State 10-3, 9-0 at home. Southern Illinois 7-6, 5-1 at home, 1-2 away. Arizona State favoured by 16.5.",
+  "reads": 1,
+  "reason": "Arizona State are 10-3 and unbeaten in nine at home; Southern Illinois are 7-6, 1-2 away, and lost their last game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Illinois at Arizona State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522652-southern-illinois-salukis-at-arizona-state-sun-devils-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Arkansas Razorbacks v UT Rio Grande Valley Vaqueros|Arkansas Razorbacks": {
+  "at": "2026-12-29T12:46:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Arkansas 9-4, 7-0 at home. UT Rio Grande Valley 7-6, 3-4 away, lost their last game. Arkansas favoured by 23.5.",
+  "reads": 1,
+  "reason": "Arkansas are 9-4 and unbeaten in seven at Bud Walton Arena; UTRGV are 7-6 and 3-4 away, with Arkansas favoured by 23.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UT Rio Grande Valley at Arkansas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522638-ut-rio-grande-valley-vaqueros-at-arkansas-razorbacks-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Auburn Tigers v Morgan State Bears|Auburn Tigers": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Auburn 9-4, 6-1 at home. Morgan State 4-10, 1-6 away. Auburn favoured by 39.5.",
+  "reads": 1,
+  "reason": "Auburn are 9-4 and 6-1 at home; Morgan State are 4-10 and 1-6 away, with Auburn favoured by 39.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Morgan State at Auburn, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522654-morgan-state-bears-at-auburn-tigers-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ball State Cardinals v East West Phantoms|Ball State Cardinals": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "No injuries or absences reported.",
+  "numbers": "Ball State 4-8, last six W2 L4, latest a 31-point defeat at Miami.",
+  "reads": 1,
+  "reason": "Ball State are 4-8 and have won only two of their last six, losing three in a row before this home game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ball State 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/ball-state-cardinals-schedule"
    }
   ],
   "verdict": "caution"
+ },
+ "Baylor Bears v Mississippi Valley State Delta Devils|Baylor Bears": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Baylor 9-3, 7-0 at home. Mississippi Valley State 0-12, all away. Baylor favoured by 38.5.",
+  "reads": 1,
+  "reason": "Baylor are 9-3 and unbeaten at home; Mississippi Valley State have lost all twelve, all on the road, and trail by 38 on the line.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mississippi Valley State at Baylor, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522673-mississippi-valley-state-delta-devils-at-baylor-bears-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Boise State Broncos v Lamar Cardinals|Boise State Broncos": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported.",
+  "numbers": "Boise State 9-5 from fourteen results, the last two defeats at Santa Clara and to New Mexico.",
+  "reads": 1,
+  "reason": "Boise State are 9-5 and at home to Lamar, though they lost their last two, at Santa Clara and to New Mexico.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boise State 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/boise-state-broncos-schedule"
+   }
+  ],
+  "verdict": "clear"
  },
  "Brown Bears v Maine Black Bears|Brown Bears": {
   "at": "2026-12-29T11:08:59Z",
@@ -69,63 +203,147 @@
   "verdict": "clear"
  },
  "Clemson Tigers v Virginia Cavaliers|Virginia Cavaliers": {
-  "at": "2026-12-29T11:08:59Z",
+  "at": "2026-12-29T12:44:08Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Clemson are without Zac Foster and Carter Welling, with Harris Reynolds unavailable since November 23; Virginia's Christian Harmon, Desmond Roberts and Owen Odom are only listed questionable.",
-  "numbers": "Virginia are 12-1, ranked No. 7 in the AP poll, allow 63.9 points per game and average 84.2 scored. Clemson are 7-7 in the ACC cellar, won four of five then lost four straight, and rank 337th in rebounding.",
-  "reads": 2,
+  "model": "desk",
+  "news": "Nothing newer found since the morning read; no injuries or absences reported for either side.",
+  "numbers": "Virginia 12-1, 4-1 in their last five, latest a 70-59 win over Connecticut. Clemson 7-7, 3-2 in their last five, 6-2 at home.",
+  "reads": 3,
   "reason": "Virginia are 12-1 with one of the country's best defences and won four of five; Clemson are 7-7 and the line is Virginia by ten.",
   "rule": 2,
   "sources": [
    {
-    "title": "Virginia vs Clemson Prediction December 29 - TheSpread.com",
-    "url": "https://www.thespread.com/ncaab-articles/virginia-vs-clemson-prediction-december-29-2026/"
+    "title": "Virginia v Clemson prediction, 29 Dec 2026",
+    "url": "https://ats.io/matchup/college-basketball/virginia-cavaliers-vs-clemson-tigers-prediction-29-12-2026/"
    },
    {
-    "title": "Virginia at Clemson College Basketball Odds, Dec. 29",
-    "url": "https://www.predictem.com/college-basketball/virginia-at-clemson-college-basketball-odds-dec-29/"
-   },
+    "title": "Virginia at Clemson, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522661-virginia-cavaliers-at-clemson-tigers-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Colorado Buffaloes v Denver Pioneers|Colorado Buffaloes": {
+  "at": "2026-12-29T12:47:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Colorado 7-6, 6-2 at home. Denver 6-9, 3-7 away. Colorado favoured by 15.5, opened at 17.",
+  "reads": 1,
+  "reason": "Colorado are only 7-6 but 6-2 at home; Denver are 6-9 and 3-7 away, and Colorado are 15-point favourites.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "BattleGrounds: Virginia and Clemson Set To Open ACC Play",
-    "url": "https://www.si.com/college/virginia/battlegrounds-virginia-and-clemson-set-to-open-acc-play-01mapwryy993"
-   },
-   {
-    "title": "ACC Men's Basketball Injury Report - SCACCHoops.com",
-    "url": "https://www.scacchoops.com/acc-mens-basketball-injury-report"
+    "title": "Denver at Colorado, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522672-denver-pioneers-at-colorado-buffaloes-2026-12-29/"
    }
   ],
   "verdict": "clear"
  },
  "Dartmouth Big Green v Stonehill Skyhawks|Dartmouth Big Green": {
-  "at": "2026-12-29T06:44:49Z",
+  "at": "2026-12-29T13:33:26Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Dartmouth are 7-6 and Stonehill 6-8, and both are 0-0 in conference play (Dartmouth Ivy League, Stonehill NEC). Dartmouth's last game was an 89-63 win, and Stonehill average 69.5 points per game. Standings and last-six records were not confirmed.",
+  "reads": 2,
+  "reason": "Dartmouth are 7-6 and 4-2 at home, Stonehill are 6-8 and 1-7 on the road, and the line is Dartmouth by seven.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Men's Basketball to Wrap up Non-Conference Play Against Stonehill - Dartmouth College Athletics",
+    "url": "https://dartmouthsports.com/news/2026/12/27/mens-basketball-to-wrap-up-non-conference-play-against-stonehill"
+   },
+   {
+    "title": "Men's Hoops Closes Calendar Year and Non-Conference Slate at Dartmouth on Tuesday on NESN and ESPN+ - Stonehill College",
+    "url": "https://stonehillskyhawks.com/news/2026/12/27/mens-basketball-mens-hoops-closes-calendar-year-and-non-conference-slate-at-dartmouth-on-tuesday-on-espn.aspx"
+   },
+   {
+    "title": "Men's Basketball vs Stonehill on 12/29/2026 - Game Center - Dartmouth College Athletics",
+    "url": "https://dartmouthsports.com/game-center/31754"
+   },
+   {
+    "title": "Stonehill vs. Dartmouth prediction favors Big Green on Dec. 29, 2026",
+    "url": "https://www.dimers.com/cbb/news/stonehill-vs-dartmouth-prediction-12-29-2026-ac"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Florida Gators v Long Island University Sharks|Florida Gators": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences named for either side.",
+  "numbers": "Records not found on the page read. Florida favoured by about 38.5, total 148.5.",
+  "reads": 1,
+  "reason": "Florida host LIU in Gainesville as roughly 38-point favourites, with no absences reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "LIU at Florida simulation, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/sharks-gators-2026-12-29/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Georgia Bulldogs v North Florida Ospreys|Georgia Bulldogs": {
+  "at": "2026-12-29T12:47:03Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Dartmouth 7-6, 4-2 at home. Stonehill 6-8, 1-7 away.",
+  "numbers": "Georgia 10-3, 8-0 at home. North Florida 9-6, 4-3 away. Georgia favoured by 25.5.",
   "reads": 1,
-  "reason": "Dartmouth are 7-6 and 4-2 at home, Stonehill are 6-8 and 1-7 on the road, and the line is Dartmouth by seven.",
+  "reason": "Georgia are 10-3 and unbeaten in eight at home; North Florida are 9-6 and 4-3 away, with Georgia favoured by 25.",
   "rule": 2,
   "sources": [
    {
-    "title": "Stonehill at Dartmouth, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522657-stonehill-skyhawks-at-dartmouth-big-green-2026-12-29/"
+    "title": "North Florida at Georgia, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522676-north-florida-ospreys-at-georgia-bulldogs-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Grand Canyon Lopes v Justice Lions|Grand Canyon Lopes": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported.",
+  "numbers": "Grand Canyon 11-2, last six W4 L2, the defeats at Oklahoma State and to Florida on a neutral floor.",
+  "reads": 1,
+  "reason": "Grand Canyon are 11-2, won at Memphis and beat UMBC by 40 last time, and host Justice College at home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Grand Canyon 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/grand-canyon-antelopes-schedule"
+   },
+   {
+    "title": "Grand Canyon schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/grand-canyon-antelopes"
    }
   ],
   "verdict": "clear"
  },
  "Houston Cougars v Texas A&M-Corpus Christi Islanders|Houston Cougars": {
-  "at": "2026-12-29T06:44:49Z",
+  "at": "2026-12-29T12:44:08Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries or absences reported for either side.",
+  "news": "Nothing newer found since the morning read; no injuries or absences reported for either side.",
   "numbers": "Houston 12-1, 6-0 at home. Texas A&M-Corpus Christi 7-6, 3-6 away, on two straight wins.",
-  "reads": 1,
+  "reads": 3,
   "reason": "Houston are 12-1 and unbeaten at home, Corpus Christi are 7-6 and 3-6 away, and the line has Houston by 35.",
   "rule": 2,
   "sources": [
@@ -136,6 +354,25 @@
    {
     "title": "Texas A&M-CC at Houston simulation",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/islanders-cougars-2026-12-29/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Illinois Fighting Illini v Seattle U Redhawks|Illinois Fighting Illini": {
+  "at": "2026-12-29T12:46:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Illinois 11-1, 7-0 at home, nine straight wins. Seattle U 11-3, 6-2 at home, 2-1 away.",
+  "reads": 1,
+  "reason": "Illinois are 11-1, unbeaten at home and on nine straight wins; Seattle U are 11-3 but 2-1 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Seattle U at Illinois, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605204-seattle-redhawks-at-illinois-fighting-illini-2026-12-29/"
    }
   ],
   "verdict": "clear"
@@ -170,6 +407,101 @@
   ],
   "verdict": "clear"
  },
+ "Iowa Hawkeyes v South Dakota Coyotes|Iowa Hawkeyes": {
+  "at": "2026-12-29T12:47:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Iowa 9-4, 6-2 at home, three straight wins. South Dakota 8-8, 2-3 away. Iowa favoured by 22.5.",
+  "reads": 1,
+  "reason": "Iowa are 9-4 on three straight wins; South Dakota are 8-8 and 2-3 away, and the line is Iowa by 22.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Dakota at Iowa, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522655-south-dakota-coyotes-at-iowa-hawkeyes-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Iowa State Cyclones v New Hampshire Wildcats|Iowa State Cyclones": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Iowa State 10-3, 7-0 at home. New Hampshire 6-9, 4-5 away. Iowa State favoured by 36.5.",
+  "reads": 1,
+  "reason": "Iowa State are 10-3 and unbeaten in seven at home; New Hampshire are 6-9, and the line is Iowa State by 36.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "New Hampshire at Iowa State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522671-new-hampshire-wildcats-at-iowa-state-cyclones-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kansas Jayhawks v LSU New Orleans Privateers|Kansas Jayhawks": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Kansas 11-2, 6-0 at home. New Orleans 3-10, 1-6 away, eight straight defeats. Kansas favoured by 38.5.",
+  "reads": 1,
+  "reason": "Kansas are 11-2 and unbeaten at Allen Fieldhouse; New Orleans are 3-10 on eight straight defeats, and Kansas are 38-point favourites.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "New Orleans at Kansas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522670-new-orleans-privateers-at-kansas-jayhawks-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kansas State Wildcats v Omaha Mavericks|Kansas State Wildcats": {
+  "at": "2026-12-29T12:48:33Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Kansas State 7-6, 6-2 at home. Omaha 6-9, 1-3 away.",
+  "reads": 1,
+  "reason": "Kansas State are 7-6 but 6-2 at home; Omaha are 6-9 and 1-3 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Omaha at Kansas State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522630-nebraska-omaha-mavericks-at-kansas-state-wildcats-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Maryland Terrapins v Radford Highlanders|Maryland Terrapins": {
+  "at": "2026-12-29T12:47:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Maryland 6-7, 5-2 at home, lost their last game. Radford 7-8, 4-1 at home, 1-7 away. Maryland favoured by 21.5.",
+  "reads": 1,
+  "reason": "Maryland are only 6-7 but 5-2 at home; Radford are 1-7 away, and Maryland are 21-point favourites.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Radford at Maryland, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522666-radford-highlanders-at-maryland-terrapins-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Miami Hurricanes v NC State Wolfpack|Miami Hurricanes": {
   "at": "2026-12-29T11:08:59Z",
   "call": "banker",
@@ -200,32 +532,124 @@
   ],
   "verdict": "clear"
  },
- "Murray State Racers v UIC Flames|Murray State Racers": {
-  "at": "2026-12-29T11:08:59Z",
+ "Michigan State Spartans v Pennsylvania Quakers|Michigan State Spartans": {
+  "at": "2026-12-29T12:47:03Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No player statuses were returned in the latest check, and Murray State's team-news pages list no injuries, so final availability is unconfirmed.",
-  "numbers": "Murray State is 13-1 overall and UIC is 10-4, per a Dec 29 preview. The Racers are on an eight-game winning streak, and their Missouri Valley table position and exact last-six record were not confirmed in the pages I found.",
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Michigan State 12-1, 8-0 at home, eight straight wins. Penn 10-4, 7-1 at home, 2-3 away. Michigan State favoured by 24.5.",
   "reads": 1,
-  "reason": "Murray State, 13-1 and on an eight-game winning streak, is at home to UIC, 10-4, with no injury or motive flag found in reports.",
+  "reason": "Michigan State are 12-1, unbeaten at home and on eight straight wins; Penn are 10-4 but 2-3 away.",
   "rule": 2,
   "sources": [
    {
-    "title": "UIC Flames vs Murray State Racers Prediction, 12/29/2026",
-    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/uic-flames-vs-murray-state-racers-prediction-12-29-2026-college-basketball-picks-best-bets-odds.html"
+    "title": "Penn at Michigan State, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522650-pennsylvania-quakers-at-michigan-state-spartans-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Minnesota Golden Gophers v UTSA Roadrunners|Minnesota Golden Gophers": {
+  "at": "2026-12-29T12:47:03Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Minnesota 9-4, 6-1 at home, two straight wins. UTSA 6-7, 1-4 away.",
+  "reads": 1,
+  "reason": "Minnesota are 9-4 and 6-1 at Williams Arena on two straight wins; UTSA are 6-7 and 1-4 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UTSA at Minnesota, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522665-texas-san-antonio-roadrunners-at-minnesota-golden-gophers-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Murray State Racers v UIC Flames|Murray State Racers": {
+  "at": "2026-12-29T12:46:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Murray State 13-1, 2-0 in the Missouri Valley. UIC 10-4, 2-0. Murray State favoured by 11.5.",
+  "reads": 1,
+  "reason": "Murray State are 13-1 and host UIC in Murray as 11-point favourites, with no absences reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UIC at Murray State overview, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/flames-racers-2026-12-29"
    },
    {
-    "title": "UIC vs Murray State Basketball Prediction & Pick",
-    "url": "https://bangthebook.com/uic-flames-vs-murray-state-racers-prediction-2026-12-29/"
+    "title": "Murray State v UIC, with Missouri Valley standings",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401851489"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Nevada Wolf Pack v South Dakota State Jackrabbits|Nevada Wolf Pack": {
+  "at": "2026-12-29T12:47:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Nevada 11-2, 6-1 at home. South Dakota State 11-4, 7-1 at home, 3-1 away.",
+  "reads": 1,
+  "reason": "Nevada are 11-2 and 6-1 at home, but South Dakota State are a strong 11-4 side, 3-1 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Dakota State at Nevada, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522668-south-dakota-state-jackrabbits-at-nevada-reno-wolfpack-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "New Mexico Lobos v Northern New Mexico Eagles|New Mexico Lobos": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Hudson Mayes returned from a knee injury on 21 December; nothing else reported.",
+  "numbers": "New Mexico 10-3, last six W5 L1, latest a 73-61 win at Boise State.",
+  "reads": 1,
+  "reason": "New Mexico are 10-3 and have won five of their last six, and Hudson Mayes is back from his knee injury.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "New Mexico 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/new-mexico-lobos-schedule"
    },
    {
-    "title": "Murray State Racers Injuries 2026-2027",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers/injuries"
-   },
+    "title": "Hudson Mayes returns to the Lobos",
+    "url": "https://www.abqjournal.com/sports/emptying-the-notebook-jake-halls-jserra-redemption-hudson-mayes-return-to-the-lobos/3185287"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Nicholls Colonels v College of Biblical Studies Ambassadors|Nicholls Colonels": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported.",
+  "numbers": "Nicholls 3-10, 1-3 in the Southland. Last season they beat College of Biblical Studies 117-49.",
+  "reads": 1,
+  "reason": "Nicholls are only 3-10 but host a non-Division I side, College of Biblical Studies, whom they beat by 68 last season.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "Racer men have had it with being bullied in Missouri Valley play",
-    "url": "https://www.murrayledger.com/sports/murray_state/racer-men-have-had-it-with-being-bullied-in-missouri-valley-play/article_e5e0e2ed-b112-4194-b74d-d9af02caf898.html"
+    "title": "College of Biblical Studies at Nicholls, with standings",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401826749"
    }
   ],
   "verdict": "clear"
@@ -263,14 +687,14 @@
   "verdict": "caution"
  },
  "Oklahoma State Cowboys v Houston Christian Huskies|Oklahoma State Cowboys": {
-  "at": "2026-12-29T06:44:49Z",
+  "at": "2026-12-29T12:44:08Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "No injuries or absences reported for either side.",
+  "news": "Nothing newer found since the morning read; no injuries or absences reported for either side.",
   "numbers": "Oklahoma State 10-3, 8-0 at home. Houston Christian 9-4, 3-3 away, lost their last game.",
-  "reads": 1,
+  "reads": 3,
   "reason": "Oklahoma State are 10-3 and unbeaten at home against a 9-4 Houston Christian side, with a 23-point line.",
   "rule": 2,
   "sources": [
@@ -281,15 +705,76 @@
   ],
   "verdict": "clear"
  },
- "South Shields v Darlington 1883|South Shields": {
-  "at": "2026-12-29T06:44:49Z",
+ "Rutgers Scarlet Knights v Delaware State Hornets|Rutgers Scarlet Knights": {
+  "at": "2026-12-29T12:47:52Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "South Shields report Jordan Marshall out for weeks; nothing reported for Darlington.",
-  "numbers": "South Shields 1st, 48 points from 22, 45 scored and 28 conceded. Darlington 22nd, 22 points from 23, 32 scored and 42 conceded.",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Rutgers 8-4, 7-1 at home, two straight wins. Delaware State 6-8, 6-2 at home, 0-6 away. Rutgers favoured by 28.5.",
   "reads": 1,
+  "reason": "Rutgers are 8-4 and 7-1 at home on two straight wins; Delaware State have lost all six away, and Rutgers are 28-point favourites.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Delaware State at Rutgers, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522637-delaware-state-hornets-at-rutgers-scarlet-knights-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "San Jos\u00e9 State Spartans v Lincoln (CA) Oaklanders|San Jos\u00e9 State Spartans": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported.",
+  "numbers": "San Jos\u00e9 State 8-5, ninth in the Mountain West.",
+  "reads": 1,
+  "reason": "San Jos\u00e9 State are 8-5 and host Lincoln, a non-Division I side they beat 117-80 two seasons ago.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "San Jos\u00e9 State 2026-27 schedule",
+    "url": "https://seatgeek.com/san-jose-state-spartans-mens-basketball-tickets/schedule"
+   },
+   {
+    "title": "San Jos\u00e9 State past Lincoln 117-80",
+    "url": "https://www.foxsports.com/articles/cbk/josh-uduje-robert-vaihola-lead-san-jose-state-past-lincoln-university-ca-11780"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "South Carolina Gamecocks v South Carolina State Bulldogs|South Carolina Gamecocks": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "South Carolina 11-2, 8-1 at home. South Carolina State 4-10, 2-8 away. South Carolina favoured by 24.5.",
+  "reads": 1,
+  "reason": "South Carolina are 11-2 and 8-1 at home; South Carolina State are 4-10 and 2-8 away, and the line is South Carolina by 24.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Carolina State at South Carolina, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522647-south-carolina-state-bulldogs-at-south-carolina-gamecocks-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "South Shields v Darlington 1883|South Shields": {
+  "at": "2026-12-29T12:44:08Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Nothing newer found since the morning read; south Shields report Jordan Marshall out for weeks; nothing reported for Darlington.",
+  "numbers": "South Shields 1st, 48 points from 22, 45 scored and 28 conceded. Darlington 22nd, 22 points from 23, 32 scored and 42 conceded.",
+  "reads": 3,
   "reason": "League leaders South Shields won at Hebburn on Boxing Day; Darlington are 22nd and lost at home to Scarborough the same day.",
   "rule": 2,
   "sources": [
@@ -304,6 +789,82 @@
    {
     "title": "Darlington FC news",
     "url": "https://darlingtonfc.co.uk/news/darlington-v-south-shields"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "TCU Horned Frogs v Oral Roberts Golden Eagles|TCU Horned Frogs": {
+  "at": "2026-12-29T12:47:52Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "TCU 11-2, 8-1 at home. Oral Roberts 7-6, 6-1 at home, 1-4 away.",
+  "reads": 1,
+  "reason": "TCU are 11-2 and 8-1 at home; Oral Roberts are 7-6 and 1-4 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oral Roberts at TCU, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522659-oral-roberts-golden-eagles-at-texas-christian-horned-frogs-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Tennessee Volunteers v Norfolk State Spartans|Tennessee Volunteers": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Tennessee 10-3, 8-0 at home. Norfolk State 5-12, 0-10 away. Tennessee favoured by 30.5.",
+  "reads": 1,
+  "reason": "Tennessee are 10-3 and unbeaten in eight at home; Norfolk State are 5-12 and have lost all ten away, with Tennessee favoured by 30.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Norfolk State at Tennessee, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522675-norfolk-state-spartans-at-tennessee-volunteers-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas A&M Aggies v Prairie View A&M Panthers|Texas A&M Aggies": {
+  "at": "2026-12-29T12:48:33Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Texas A&M 12-1, 9-0 at home. Prairie View A&M 4-9, 4-0 at home, 0-9 away. Texas A&M favoured by 36.5.",
+  "reads": 1,
+  "reason": "Texas A&M are 12-1 and unbeaten at Reed Arena; Prairie View have lost all nine away, and the line is Texas A&M by 36.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Prairie View A&M at Texas A&M, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522653-prairie-view-a-m-panthers-at-texas-a-m-aggies-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Texas Longhorns v East Texas A&M Lions|Texas Longhorns": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Texas 13-0, 8-0 at home. East Texas A&M 4-9, 3-6 away, six straight defeats.",
+  "reads": 1,
+  "reason": "Texas are 13-0 and unbeaten at home; East Texas A&M are 4-9 and have lost six in a row.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "East Texas A&M at Texas, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522674-east-texas-a-m-lions-at-texas-longhorns-2026-12-29/"
    }
   ],
   "verdict": "clear"
@@ -334,6 +895,96 @@
    {
     "title": "This Week in UAlbany Athletics: December 28",
     "url": "https://bvmsports.com/2026/12/28/this-week-in-ualbany-athletics-december-28/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UC Irvine Anteaters v Fresno State Bulldogs|UC Irvine Anteaters": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "UC Irvine 9-3, 7-0 at home, 2-1 away, won six in a row. Fresno State 9-5, 7-2 at home, 0-3 away.",
+  "reads": 1,
+  "reason": "UC Irvine are 9-3, unbeaten in seven at home and on six straight wins; Fresno State are 9-5 and winless in three away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Fresno State at UC Irvine, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605206-fresno-state-bulldogs-at-cal-irvine-anteaters-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Utah State Aggies v Pacific Tigers|Utah State Aggies": {
+  "at": "2026-12-29T12:50:27Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "Not found.",
+  "numbers": "Not found.",
+  "reads": 1,
+  "reason": "No current page for this fixture or either side's season could be found.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Utah Utes v Air Force Falcons|Utah Utes": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Utah 7-6. Air Force 8-5. Utah favoured by 12.5, opened at 10.5.",
+  "reads": 1,
+  "reason": "Utah are 7-6 but at home in the Huntsman Center against an 8-5 Air Force side, and the line has Utah by twelve.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Air Force at Utah, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522669-air-force-falcons-at-utah-utes-2026-12-29/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Vanderbilt Commodores v Alcorn State Braves|Vanderbilt Commodores": {
+  "at": "2026-12-29T12:44:39Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences named for either side.",
+  "numbers": "Records not found on the page read. Vanderbilt favoured by about 49.5, total 166.5.",
+  "reads": 1,
+  "reason": "Vanderbilt host Alcorn State in Nashville as roughly 49-point favourites, with nothing reported against them.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Alcorn State at Vanderbilt overview, 29 Dec 2026",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/braves-commodores-2026-12-29"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Villanova Wildcats v Fairleigh Dickinson Knights|Villanova Wildcats": {
+  "at": "2026-12-29T12:46:04Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Villanova 9-4, 6-0 at home. Fairleigh Dickinson 9-6, 6-0 at home, 3-6 away. Villanova favoured by 26.",
+  "reads": 1,
+  "reason": "Villanova are 9-4 and unbeaten at home; Fairleigh Dickinson are 3-6 away, and Villanova are 26-point favourites.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Fairleigh Dickinson at Villanova, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14605205-fairleigh-dickinson-knights-at-villanova-wildcats-2026-12-29/"
    }
   ],
   "verdict": "clear"
