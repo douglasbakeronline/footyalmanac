@@ -53,7 +53,7 @@
    "market": {
     "all": {
      "gain": 0.0269,
-     "n": 4491,
+     "n": 4495,
      "pWorse": 0.0,
      "pass": true
     },
@@ -63,10 +63,10 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 4640,
+    "priced": 4644,
     "top": {
      "gain": 0.0311,
-     "n": 675,
+     "n": 676,
      "pWorse": 0.0,
      "pass": true
     },
@@ -75,8 +75,8 @@
    "offset": {
     "all": {
      "gain": 0.0008,
-     "n": 5543,
-     "pWorse": 0.177,
+     "n": 5547,
+     "pWorse": 0.172,
      "pass": true
     },
     "applied": false,
@@ -85,11 +85,11 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "picks": 5668,
+    "picks": 5672,
     "top": {
      "gain": 0.0023,
-     "n": 819,
-     "pWorse": 0.143,
+     "n": 820,
+     "pWorse": 0.14,
      "pass": true
     },
     "value": 0.099
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-29T21:09:54Z",
+ "generated": "2026-12-29T22:15:16Z",
  "rule": 1,
  "tags": [
   {
@@ -596,18 +596,18 @@
    "z": 1.14
   },
   {
-   "landed": 0.6911,
-   "n": 3250,
+   "landed": 0.6912,
+   "n": 3251,
    "quoted": 0.7112,
    "recent": {
-    "landed": 0.676,
-    "n": 861,
+    "landed": 0.6763,
+    "n": 862,
     "quoted": 0.71,
-    "z": -2.22
+    "z": -2.2
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.56
+   "z": -2.55
   },
   {
    "landed": 0.7087,
@@ -702,46 +702,46 @@
    "z": -0.56
   },
   {
-   "landed": 0.6628,
-   "n": 1376,
+   "landed": 0.6633,
+   "n": 1378,
    "quoted": 0.6371,
    "recent": {
-    "landed": 0.6107,
-    "n": 411,
+    "landed": 0.6126,
+    "n": 413,
     "quoted": 0.643,
-    "z": -1.38
+    "z": -1.31
    },
    "state": "over",
    "tag": "football-core: every pick at 55%+",
-   "z": 2.01
+   "z": 2.04
   },
   {
-   "landed": 0.6206,
-   "n": 912,
+   "landed": 0.621,
+   "n": 913,
    "quoted": 0.5931,
    "recent": {
-    "landed": 0.5455,
-    "n": 264,
+    "landed": 0.5472,
+    "n": 265,
     "quoted": 0.5938,
-    "z": -1.6
+    "z": -1.55
    },
    "state": "on quote",
    "tag": "football-core: 55-65%",
-   "z": 1.69
+   "z": 1.72
   },
   {
-   "landed": 0.7147,
-   "n": 333,
+   "landed": 0.7156,
+   "n": 334,
    "quoted": 0.6935,
    "recent": {
-    "landed": 0.6701,
-    "n": 97,
-    "quoted": 0.6937,
-    "z": -0.51
+    "landed": 0.6735,
+    "n": 98,
+    "quoted": 0.6938,
+    "z": -0.44
    },
    "state": "on quote",
    "tag": "football-core: 65-75%",
-   "z": 0.84
+   "z": 0.88
   },
   {
    "landed": 0.8151,
@@ -786,32 +786,32 @@
    "z": 1.02
   },
   {
-   "landed": 0.6969,
-   "n": 320,
+   "landed": 0.6978,
+   "n": 321,
    "quoted": 0.6852,
    "recent": {
-    "landed": 0.6729,
-    "n": 107,
-    "quoted": 0.6855,
-    "z": -0.28
+    "landed": 0.6759,
+    "n": 108,
+    "quoted": 0.6857,
+    "z": -0.22
    },
    "state": "on quote",
    "tag": "football-core: in the reserve",
-   "z": 0.45
+   "z": 0.49
   },
   {
-   "landed": 0.6567,
-   "n": 1209,
+   "landed": 0.6573,
+   "n": 1211,
    "quoted": 0.6392,
    "recent": {
-    "landed": 0.596,
-    "n": 349,
+    "landed": 0.5983,
+    "n": 351,
     "quoted": 0.6454,
-    "z": -1.96
+    "z": -1.87
    },
    "state": "on quote",
    "tag": "football-core: home picks",
-   "z": 1.28
+   "z": 1.33
   },
   {
    "landed": 0.7066,
@@ -828,18 +828,18 @@
    "z": 2.28
   },
   {
-   "landed": 0.6849,
-   "n": 384,
-   "quoted": 0.6293,
+   "landed": 0.6857,
+   "n": 385,
+   "quoted": 0.6292,
    "recent": {
-    "landed": 0.6321,
-    "n": 106,
-    "quoted": 0.6365,
-    "z": -0.1
+    "landed": 0.6355,
+    "n": 107,
+    "quoted": 0.636,
+    "z": -0.01
    },
    "state": "over",
    "tag": "football-core: blind-spot flag",
-   "z": 2.28
+   "z": 2.32
   },
   {
    "landed": 0.6975,
@@ -1758,12 +1758,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.8511,
-   "n": 262,
-   "quoted": 0.8347,
+   "landed": 0.8517,
+   "n": 263,
+   "quoted": 0.8341,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": 0.75
+   "z": 0.81
   },
   {
    "landed": 0.7982,
