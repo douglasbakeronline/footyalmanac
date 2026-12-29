@@ -1,19 +1,19 @@
 {
  "ncaab|alabama crimson tide|samford bulldogs": {
-  "at": "2026-12-29T12:46:04Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "Samford Bulldogs",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Alabama Crimson Tide",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Alabama 8-5, 5-0 at home. Samford 8-5, 4-3 away, won their last game. Alabama favoured by 25.5.",
+  "numbers": "Alabama 8-5; Samford 8-5, 4-3 away.",
   "pick": "Alabama Crimson Tide",
-  "reads": 1,
+  "reads": 2,
   "reason": "Alabama are 8-5 but unbeaten in five at Coleman Coliseum; Samford are 8-5 and 4-3 away, with Alabama favoured by 25.",
   "sources": [
    {
-    "title": "Samford at Alabama, 29 Dec 2026",
+    "title": "Samford Bulldogs at Alabama Crimson Tide 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14522678-samford-bulldogs-at-alabama-crimson-tide-2026-12-29/"
    }
   ],
@@ -42,21 +42,21 @@
   "start": "2026-12-30T02:00:00Z"
  },
  "ncaab|arkansas razorbacks|ut rio grande valley vaqueros": {
-  "at": "2026-12-29T12:46:04Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "UT Rio Grande Valley Vaqueros",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Arkansas Razorbacks",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Arkansas 9-4, 7-0 at home. UT Rio Grande Valley 7-6, 3-4 away, lost their last game. Arkansas favoured by 23.5.",
+  "numbers": "Arkansas 9-4; UTRGV 7-6, 3-4 away.",
   "pick": "Arkansas Razorbacks",
-  "reads": 1,
+  "reads": 2,
   "reason": "Arkansas are 9-4 and unbeaten in seven at Bud Walton Arena; UTRGV are 7-6 and 3-4 away, with Arkansas favoured by 23.",
   "sources": [
    {
-    "title": "UT Rio Grande Valley at Arkansas, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522638-ut-rio-grande-valley-vaqueros-at-arkansas-razorbacks-2026-12-29/"
+    "title": "2026-27 Arkansas MBB Prospectus",
+    "url": "https://arkansasrazorbacks.com/stats/mbb/2026-27/2026-27_Arkansas_MBB_Prospectus.pdf"
    }
   ],
   "sport": "ncaab",
@@ -88,7 +88,7 @@
   "start": "2026-12-30T01:30:00Z"
  },
  "ncaab|ball state cardinals|east west phantoms": {
-  "at": "2026-12-29T12:50:27Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "East West Phantoms",
   "by": "desk",
   "call": "doubt",
@@ -96,14 +96,14 @@
    "form"
   ],
   "home": "Ball State Cardinals",
-  "news": "No injuries or absences reported.",
-  "numbers": "Ball State 4-8, last six W2 L4, latest a 31-point defeat at Miami.",
+  "news": "No injuries reported.",
+  "numbers": "Ball State 4-8; last six L Miami, L Ohio, L Evansville, W Eastern Michigan, L Akron, W Southern Indiana.",
   "pick": "Ball State Cardinals",
-  "reads": 1,
+  "reads": 2,
   "reason": "Ball State are 4-8 and have won only two of their last six, losing three in a row before this home game.",
   "sources": [
    {
-    "title": "Ball State 2026-27 schedule",
+    "title": "Ball State Cardinals 2026-27 Schedule",
     "url": "https://fantasydata.com/ncaa-basketball/ball-state-cardinals-schedule"
    }
   ],
@@ -245,21 +245,21 @@
   "start": "2026-12-30T00:00:00Z"
  },
  "ncaab|iowa hawkeyes|south dakota coyotes": {
-  "at": "2026-12-29T12:47:03Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "South Dakota Coyotes",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Iowa Hawkeyes",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Iowa 9-4, 6-2 at home, three straight wins. South Dakota 8-8, 2-3 away. Iowa favoured by 22.5.",
+  "numbers": "Iowa 9-4, Big Ten's best defence at 63.8 conceded; South Dakota 8-8, split their last six.",
   "pick": "Iowa Hawkeyes",
-  "reads": 1,
+  "reads": 2,
   "reason": "Iowa are 9-4 on three straight wins; South Dakota are 8-8 and 2-3 away, and the line is Iowa by 22.",
   "sources": [
    {
-    "title": "South Dakota at Iowa, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522655-south-dakota-coyotes-at-iowa-hawkeyes-2026-12-29/"
+    "title": "Iowa Hosts South Dakota in Final Nonconference Game Tuesday",
+    "url": "https://bvmsports.com/2026/12/26/iowa-hosts-south-dakota-in-final-nonconference-game-tuesday/"
    }
   ],
   "sport": "ncaab",
@@ -358,21 +358,21 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|minnesota golden gophers|utsa roadrunners": {
-  "at": "2026-12-29T12:47:03Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "UTSA Roadrunners",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Minnesota Golden Gophers",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Minnesota 9-4, 6-1 at home, two straight wins. UTSA 6-7, 1-4 away.",
+  "numbers": "Minnesota 9-4; UTSA 6-7, 1-4 away.",
   "pick": "Minnesota Golden Gophers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Minnesota are 9-4 and 6-1 at Williams Arena on two straight wins; UTSA are 6-7 and 1-4 away.",
   "sources": [
    {
-    "title": "UTSA at Minnesota, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522665-texas-san-antonio-roadrunners-at-minnesota-golden-gophers-2026-12-29/"
+    "title": "UTSA Roadrunners @ Minnesota Golden Gophers",
+    "url": "https://www.espn.ph/mens-college-basketball/game/_/gameId/401592092/utsa-minnesota"
    }
   ],
   "sport": "ncaab",
@@ -441,6 +441,27 @@
   "sport": "ncaab",
   "start": "2026-12-30T02:00:00Z"
  },
+ "ncaab|saint mary's gaels|princeton tigers": {
+  "at": "2026-12-29T20:45:47Z",
+  "away": "Princeton Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Mary's Gaels",
+  "news": "nothing significant",
+  "numbers": "Saint Mary's 11-4, 10-0 at home; Princeton 8-6, 1-5 away.",
+  "pick": "Saint Mary's Gaels",
+  "reads": 1,
+  "reason": "Saint Mary's are 10-0 at home and favoured by 14.5, while Princeton are 1-5 away; no injuries noted.",
+  "sources": [
+   {
+    "title": "Princeton Tigers at Saint Mary's Gaels 2026-12-29",
+    "url": "https://www.sportbusy.com/games/ncaam/14522664-princeton-tigers-at-saint-mary-s-gaels-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T03:00:00Z"
+ },
  "ncaab|san josé state spartans|lincoln (ca) oaklanders": {
   "at": "2026-12-29T20:44:04Z",
   "away": "Lincoln (CA) Oaklanders",
@@ -463,21 +484,21 @@
   "start": "2026-12-30T00:30:00Z"
  },
  "ncaab|tcu horned frogs|oral roberts golden eagles": {
-  "at": "2026-12-29T12:47:52Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "Oral Roberts Golden Eagles",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "TCU Horned Frogs",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "TCU 11-2, 8-1 at home. Oral Roberts 7-6, 6-1 at home, 1-4 away.",
+  "numbers": "TCU 11-2, 8-1 at home; Oral Roberts 7-6, 1-4 away.",
   "pick": "TCU Horned Frogs",
-  "reads": 1,
+  "reads": 2,
   "reason": "TCU are 11-2 and 8-1 at home; Oral Roberts are 7-6 and 1-4 away.",
   "sources": [
    {
-    "title": "Oral Roberts at TCU, 29 Dec 2026",
-    "url": "https://www.sportbusy.com/games/ncaam/14522659-oral-roberts-golden-eagles-at-texas-christian-horned-frogs-2026-12-29/"
+    "title": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
+    "url": "https://www.espn.co.uk/mens-college-basketball/boxscore/_/gameId/401812257"
    }
   ],
   "sport": "ncaab",
@@ -568,7 +589,7 @@
   "start": "2026-12-30T02:00:00Z"
  },
  "ncaab|utah state aggies|pacific tigers": {
-  "at": "2026-12-29T12:50:27Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "Pacific Tigers",
   "by": "desk",
   "call": "unread",
@@ -577,7 +598,7 @@
   "news": "Not found.",
   "numbers": "Not found.",
   "pick": "Utah State Aggies",
-  "reads": 1,
+  "reads": 2,
   "reason": "No current page for this fixture or either side's season could be found.",
   "sources": [],
   "sport": "ncaab",

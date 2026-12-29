@@ -359,20 +359,20 @@
   "start": "2026-12-29T01:00:00Z"
  },
  "ncaab|maryland terrapins|radford highlanders": {
-  "at": "2026-12-29T12:47:03Z",
+  "at": "2026-12-29T20:45:47Z",
   "away": "Radford Highlanders",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Maryland Terrapins",
   "news": "No injuries or absences reported for either side.",
-  "numbers": "Maryland 6-7, 5-2 at home, lost their last game. Radford 7-8, 4-1 at home, 1-7 away. Maryland favoured by 21.5.",
+  "numbers": "Maryland 6-7, 5-2 at home; Radford 1-7 away.",
   "pick": "Maryland Terrapins",
-  "reads": 1,
+  "reads": 2,
   "reason": "Maryland are only 6-7 but 5-2 at home; Radford are 1-7 away, and Maryland are 21-point favourites.",
   "sources": [
    {
-    "title": "Radford at Maryland, 29 Dec 2026",
+    "title": "Radford Highlanders at Maryland Terrapins 2026-12-29",
     "url": "https://www.sportbusy.com/games/ncaam/14522666-radford-highlanders-at-maryland-terrapins-2026-12-29/"
    }
   ],
