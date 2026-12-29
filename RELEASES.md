@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-calibration-65-70: football 65-70% band, fourth read (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** 3897 of 5628 landed v 3802.9 expected, z +2.7; unchanged from the 22 Dec read (5614, z +2.8). Check-season-only bump, absent in the fit season, so Rule 3 fails.
+**Files:** claude/calibration-65-70-band-2026-12-29.md, RELEASES.md.
+**Not changed:** calibration.json, any model constant.
+**Roll back:** revert the commit.
+
 ## 2026-12-29-jordan-gap: Jordan League gap located, no fix (tag pending)
 
 **What changed:** A note only. Jordan League (af.387) lands 18 of 45 strict v 31.1 expected; the gap is the home-side pick (11 of 35 v 24.2) and draws (12 of 45, none landed). No model change.
