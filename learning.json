@@ -288,7 +288,7 @@
    "market": {
     "all": {
      "gain": 0.0564,
-     "n": 1309,
+     "n": 1310,
      "pWorse": 0.0,
      "pass": true
     },
@@ -298,10 +298,10 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 1433,
+    "priced": 1434,
     "top": {
      "gain": 0.0613,
-     "n": 1050,
+     "n": 1051,
      "pWorse": 0.0,
      "pass": true
     },
@@ -310,8 +310,8 @@
    "offset": {
     "all": {
      "gain": -0.0005,
-     "n": 2225,
-     "pWorse": 0.756,
+     "n": 2226,
+     "pWorse": 0.757,
      "pass": false
     },
     "applied": false,
@@ -320,11 +320,11 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 2354,
+    "picks": 2355,
     "top": {
      "gain": -0.0004,
-     "n": 1857,
-     "pWorse": 0.684,
+     "n": 1858,
+     "pWorse": 0.687,
      "pass": false
     },
     "value": -0.0605
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-29T18:50:40Z",
+ "generated": "2026-12-29T19:19:21Z",
  "rule": 1,
  "tags": [
   {
@@ -596,14 +596,14 @@
    "z": 1.13
   },
   {
-   "landed": 0.6911,
-   "n": 3247,
+   "landed": 0.6912,
+   "n": 3248,
    "quoted": 0.7112,
    "recent": {
-    "landed": 0.676,
-    "n": 858,
-    "quoted": 0.71,
-    "z": -2.22
+    "landed": 0.6764,
+    "n": 859,
+    "quoted": 0.7101,
+    "z": -2.2
    },
    "state": "under",
    "tag": "Reserve picks",
@@ -1236,18 +1236,18 @@
    "z": -0.96
   },
   {
-   "landed": 0.7825,
-   "n": 2129,
+   "landed": 0.7826,
+   "n": 2130,
    "quoted": 0.7916,
    "recent": {
-    "landed": 0.7987,
-    "n": 899,
+    "landed": 0.7989,
+    "n": 900,
     "quoted": 0.8063,
-    "z": -0.62
+    "z": -0.6
    },
    "state": "on quote",
    "tag": "ncaab: every pick at 55%+",
-   "z": -1.09
+   "z": -1.08
   },
   {
    "landed": 0.613,
@@ -1278,18 +1278,18 @@
    "z": -1.71
   },
   {
-   "landed": 0.7597,
-   "n": 437,
-   "quoted": 0.8007,
+   "landed": 0.7603,
+   "n": 438,
+   "quoted": 0.8008,
    "recent": {
-    "landed": 0.74,
-    "n": 150,
-    "quoted": 0.8021,
-    "z": -1.91
+    "landed": 0.7417,
+    "n": 151,
+    "quoted": 0.8022,
+    "z": -1.87
    },
    "state": "under",
    "tag": "ncaab: 75-85%",
-   "z": -2.15
+   "z": -2.13
   },
   {
    "landed": 0.9391,
@@ -1320,18 +1320,18 @@
    "z": 1.45
   },
   {
-   "landed": 0.6964,
-   "n": 1041,
-   "quoted": 0.7344,
+   "landed": 0.6967,
+   "n": 1042,
+   "quoted": 0.7345,
    "recent": {
-    "landed": 0.6832,
-    "n": 382,
-    "quoted": 0.731,
-    "z": -2.13
+    "landed": 0.6841,
+    "n": 383,
+    "quoted": 0.7312,
+    "z": -2.11
    },
    "state": "under",
    "tag": "ncaab: in the reserve",
-   "z": -2.81
+   "z": -2.79
   },
   {
    "landed": 0.6625,
@@ -1758,12 +1758,12 @@
    "z": 0.3
   },
   {
-   "landed": 0.8527,
-   "n": 258,
-   "quoted": 0.8341,
+   "landed": 0.8533,
+   "n": 259,
+   "quoted": 0.8339,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": 0.84
+   "z": 0.88
   },
   {
    "landed": 0.7982,
