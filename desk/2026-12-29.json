@@ -480,6 +480,27 @@
   "sport": "ncaab",
   "start": "2026-12-29T00:00:00Z"
  },
+ "ncaab|rutgers scarlet knights|delaware state hornets": {
+  "at": "2026-12-29T12:47:52Z",
+  "away": "Delaware State Hornets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Rutgers Scarlet Knights",
+  "news": "No injuries or absences reported for either side.",
+  "numbers": "Rutgers 8-4, 7-1 at home, two straight wins. Delaware State 6-8, 6-2 at home, 0-6 away. Rutgers favoured by 28.5.",
+  "pick": "Rutgers Scarlet Knights",
+  "reads": 1,
+  "reason": "Rutgers are 8-4 and 7-1 at home on two straight wins; Delaware State have lost all six away, and Rutgers are 28-point favourites.",
+  "sources": [
+   {
+    "title": "Delaware State at Rutgers, 29 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14522637-delaware-state-hornets-at-rutgers-scarlet-knights-2026-12-29/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T23:00:00Z"
+ },
  "ncaab|south carolina gamecocks|south carolina state bulldogs": {
   "at": "2026-12-29T12:44:39Z",
   "away": "South Carolina State Bulldogs",
