@@ -4,6 +4,18 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-ecuador-recheck: Ecuador Liga Pro re-checked, still no change (tag pending)
+
+**What changed:** nothing for a reader. A dated note records that the 20 Dec rejection stands: its reopen condition (a 2024 ec.1 season on file) is not met.
+
+**Evidence:** `history/` has `ec.1-2025.json` only, `current/` has `ec.1-2026.json`; `home-advantage.json` still 0.9791 for ec.1. No fit-season replay is possible, so no Rule 3 test can run. The 20 Dec candidates were check-season only and missed p(worse) 0.30.
+
+**Files:** claude/ecuador-liga-pro-recheck-2026-12-29.md, RELEASES.md.
+
+**Not changed:** engine, home-advantage.json, calibration, pages.
+
+**Roll back:** `git revert` the commit; nothing else depends on it.
+
 ## 2026-12-28-odds-groupings-backtest: Odds tab group bands re-read (tag pending)
 
 **What changed:** nothing for readers. A dated read of the group bands against their stated chance was added to `claude/odds-groupings.md`.
