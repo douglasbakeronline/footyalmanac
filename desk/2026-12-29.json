@@ -396,6 +396,27 @@
   "sport": "ncaab",
   "start": "2026-12-29T00:30:00Z"
  },
+ "ncaab|nicholls colonels|college of biblical studies ambassadors": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "College of Biblical Studies Ambassadors",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Nicholls Colonels",
+  "news": "No injuries or absences reported.",
+  "numbers": "Nicholls 3-10, 1-3 in the Southland. Last season they beat College of Biblical Studies 117-49.",
+  "pick": "Nicholls Colonels",
+  "reads": 1,
+  "reason": "Nicholls are only 3-10 but host a non-Division I side, College of Biblical Studies, whom they beat by 68 last season.",
+  "sources": [
+   {
+    "title": "College of Biblical Studies at Nicholls, with standings",
+    "url": "https://www.espn.co.uk/mens-college-basketball/matchup/_/gameId/401826749"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-29T23:30:00Z"
+ },
  "ncaab|oklahoma sooners|ul monroe warhawks": {
   "at": "2026-12-28T20:44:52Z",
   "away": "UL Monroe Warhawks",

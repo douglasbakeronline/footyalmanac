@@ -83,6 +83,29 @@
   "sport": "ncaab",
   "start": "2026-12-30T01:30:00Z"
  },
+ "ncaab|ball state cardinals|east west phantoms": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "East West Phantoms",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Ball State Cardinals",
+  "news": "No injuries or absences reported.",
+  "numbers": "Ball State 4-8, last six W2 L4, latest a 31-point defeat at Miami.",
+  "pick": "Ball State Cardinals",
+  "reads": 1,
+  "reason": "Ball State are 4-8 and have won only two of their last six, losing three in a row before this home game.",
+  "sources": [
+   {
+    "title": "Ball State 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/ball-state-cardinals-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:00:00Z"
+ },
  "ncaab|baylor bears|mississippi valley state delta devils": {
   "at": "2026-12-29T12:44:39Z",
   "away": "Mississippi Valley State Delta Devils",
@@ -103,6 +126,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|boise state broncos|lamar cardinals": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "Lamar Cardinals",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Boise State Broncos",
+  "news": "No injuries or absences reported.",
+  "numbers": "Boise State 9-5 from fourteen results, the last two defeats at Santa Clara and to New Mexico.",
+  "pick": "Boise State Broncos",
+  "reads": 1,
+  "reason": "Boise State are 9-5 and at home to Lamar, though they lost their last two, at Santa Clara and to New Mexico.",
+  "sources": [
+   {
+    "title": "Boise State 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/boise-state-broncos-schedule"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T02:00:00Z"
  },
  "ncaab|colorado buffaloes|denver pioneers": {
   "at": "2026-12-29T12:47:52Z",
@@ -145,6 +189,31 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|grand canyon lopes|justice lions": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "Justice Lions",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Grand Canyon Lopes",
+  "news": "No injuries or absences reported.",
+  "numbers": "Grand Canyon 11-2, last six W4 L2, the defeats at Oklahoma State and to Florida on a neutral floor.",
+  "pick": "Grand Canyon Lopes",
+  "reads": 1,
+  "reason": "Grand Canyon are 11-2, won at Memphis and beat UMBC by 40 last time, and host Justice College at home.",
+  "sources": [
+   {
+    "title": "Grand Canyon 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/grand-canyon-antelopes-schedule"
+   },
+   {
+    "title": "Grand Canyon schedule and results",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/grand-canyon-antelopes"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|illinois fighting illini|seattle u redhawks": {
   "at": "2026-12-29T12:46:04Z",
@@ -339,6 +408,56 @@
   "sport": "ncaab",
   "start": "2026-12-30T03:00:00Z"
  },
+ "ncaab|new mexico lobos|northern new mexico eagles": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "Northern New Mexico Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "New Mexico Lobos",
+  "news": "Hudson Mayes returned from a knee injury on 21 December; nothing else reported.",
+  "numbers": "New Mexico 10-3, last six W5 L1, latest a 73-61 win at Boise State.",
+  "pick": "New Mexico Lobos",
+  "reads": 1,
+  "reason": "New Mexico are 10-3 and have won five of their last six, and Hudson Mayes is back from his knee injury.",
+  "sources": [
+   {
+    "title": "New Mexico 2026-27 schedule",
+    "url": "https://fantasydata.com/ncaa-basketball/new-mexico-lobos-schedule"
+   },
+   {
+    "title": "Hudson Mayes returns to the Lobos",
+    "url": "https://www.abqjournal.com/sports/emptying-the-notebook-jake-halls-jserra-redemption-hudson-mayes-return-to-the-lobos/3185287"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T02:00:00Z"
+ },
+ "ncaab|san josé state spartans|lincoln (ca) oaklanders": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "Lincoln (CA) Oaklanders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "San José State Spartans",
+  "news": "No injuries or absences reported.",
+  "numbers": "San José State 8-5, ninth in the Mountain West.",
+  "pick": "San José State Spartans",
+  "reads": 1,
+  "reason": "San José State are 8-5 and host Lincoln, a non-Division I side they beat 117-80 two seasons ago.",
+  "sources": [
+   {
+    "title": "San José State 2026-27 schedule",
+    "url": "https://seatgeek.com/san-jose-state-spartans-mens-basketball-tickets/schedule"
+   },
+   {
+    "title": "San José State past Lincoln 117-80",
+    "url": "https://www.foxsports.com/articles/cbk/josh-uduje-robert-vaihola-lead-san-jose-state-past-lincoln-university-ca-11780"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T00:30:00Z"
+ },
  "ncaab|tcu horned frogs|oral roberts golden eagles": {
   "at": "2026-12-29T12:47:52Z",
   "away": "Oral Roberts Golden Eagles",
@@ -441,6 +560,22 @@
     "url": "https://www.sportbusy.com/games/ncaam/14605206-fresno-state-bulldogs-at-cal-irvine-anteaters-2026-12-29/"
    }
   ],
+  "sport": "ncaab",
+  "start": "2026-12-30T02:00:00Z"
+ },
+ "ncaab|utah state aggies|pacific tigers": {
+  "at": "2026-12-29T12:50:27Z",
+  "away": "Pacific Tigers",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Utah State Aggies",
+  "news": "Not found.",
+  "numbers": "Not found.",
+  "pick": "Utah State Aggies",
+  "reads": 1,
+  "reason": "No current page for this fixture or either side's season could be found.",
+  "sources": [],
   "sport": "ncaab",
   "start": "2026-12-30T02:00:00Z"
  },
