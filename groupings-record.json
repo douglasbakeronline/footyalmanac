@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-29T19:19:09Z",
+ "graded": "2026-12-29T21:09:39Z",
  "overall": {
   "groups": 144,
   "settled": 143,
@@ -22,7 +22,7 @@
    "n": 266,
    "shortened": 96,
    "drifted": 104,
-   "mean": -0.002
+   "mean": -0.0022
   }
  },
  "cardLegsBySport": {
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 291,
-   "won": 253,
-   "rate": 0.8694,
-   "quoted": 0.8846,
-   "returned": 277.66,
-   "ret": -0.0458
+   "n": 292,
+   "won": 254,
+   "rate": 0.8699,
+   "quoted": 0.8848,
+   "returned": 278.67,
+   "ret": -0.0457
   },
   "notAtBook": {
-   "n": 569,
-   "won": 533,
-   "rate": 0.9367,
-   "quoted": 0.922
+   "n": 570,
+   "won": 534,
+   "rate": 0.9368,
+   "quoted": 0.9221
   },
   "unchecked": {
    "n": 62,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 160,
-     "won": 145,
-     "rate": 0.9062,
-     "quoted": 0.926,
-     "returned": 151.4,
-     "ret": -0.0537
+     "n": 161,
+     "won": 146,
+     "rate": 0.9068,
+     "quoted": 0.9262,
+     "returned": 152.41,
+     "ret": -0.0534
     },
     "notAtBook": {
-     "n": 535,
-     "won": 502,
-     "rate": 0.9383,
-     "quoted": 0.9248
+     "n": 536,
+     "won": 503,
+     "rate": 0.9384,
+     "quoted": 0.9249
     },
     "unchecked": {
      "n": 13,
@@ -743,12 +743,12 @@
    "ncaab|cincinnati bearcats|bethune-cookman wildcats|2026-12-29": 1.01,
    "ncaab|florida gators|long island university sharks|2026-12-29": -1,
    "ncaab|rutgers scarlet knights|delaware state hornets|2026-12-29": 1.0,
-   "ncaab|south carolina gamecocks|south carolina state bulldogs|2026-12-29": 1.01,
+   "ncaab|south carolina gamecocks|south carolina state bulldogs|2026-12-29": 1.0,
    "ncaab|umbc retrievers|coppin state eagles|2026-12-29": -1,
    "ncaab|brown bears|maine black bears|2026-12-29": 1.15,
    "ncaab|nicholls colonels|college of biblical studies ambassadors|2026-12-29": -1,
    "ncaab|illinois fighting illini|seattle u redhawks|2026-12-30": 0,
-   "ncaab|tennessee volunteers|norfolk state spartans|2026-12-30": 0,
+   "ncaab|tennessee volunteers|norfolk state spartans|2026-12-30": 1.0,
    "ncaab|villanova wildcats|fairleigh dickinson knights|2026-12-30": 1.0,
    "ncaab|belmont bruins|northern iowa panthers|2026-12-30": -1,
    "ncaab|ball state cardinals|east west phantoms|2026-12-30": -1,
@@ -778,11 +778,11 @@
    "ncaab|saint mary's gaels|princeton tigers|2026-12-30": 0,
    "ncaab|nevada wolf pack|south dakota state jackrabbits|2026-12-30": 0,
    "ncaab|alabama crimson tide|samford bulldogs|2026-12-30": 0,
-   "ncaab|michigan wolverines|toledo rockets|2026-12-30": -1,
-   "ncaab|nebraska cornhuskers|new haven chargers|2026-12-30": -1,
+   "ncaab|michigan wolverines|toledo rockets|2026-12-30": 0,
+   "ncaab|nebraska cornhuskers|new haven chargers|2026-12-30": 0,
    "ncaab|george mason patriots|richmond spiders|2026-12-31": -1,
    "ncaab|purdue fort wayne mastodons|robert morris colonials|2026-12-31": -1,
-   "ncaab|georgia tech yellow jackets|duke blue devils|2026-12-31": -1,
+   "ncaab|georgia tech yellow jackets|duke blue devils|2026-12-31": 0,
    "ncaab|memphis tigers|east carolina pirates|2026-12-31": -1,
    "ncaab|app state mountaineers|troy trojans|2026-12-31": -1,
    "ncaab|stony brook seawolves|monmouth hawks|2026-12-31": -1,
@@ -802,12 +802,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 273,
-   "landed": 230,
-   "rate": 0.8425,
-   "model": 0.8283,
-   "fair": 0.7979,
-   "zModel": 0.65
+   "legs": 276,
+   "landed": 232,
+   "rate": 0.8406,
+   "model": 0.8291,
+   "fair": 0.7983,
+   "zModel": 0.53
   },
   "caution": {
    "legs": 155,
@@ -827,12 +827,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 259,
-    "landed": 221,
-    "rate": 0.8533,
-    "model": 0.8339,
-    "fair": 0.8044,
-    "zModel": 0.88
+    "legs": 262,
+    "landed": 223,
+    "rate": 0.8511,
+    "model": 0.8347,
+    "fair": 0.8048,
+    "zModel": 0.75
    },
    "caution": {
     "legs": 114,
@@ -1203,7 +1203,7 @@
    "n": 99,
    "shortened": 40,
    "drifted": 41,
-   "mean": -0.002
+   "mean": -0.0025
   }
  },
  "cardListLong": {
@@ -1592,7 +1592,7 @@
        "when": "2026-12-30T00:00Z",
        "odds": 1.36,
        "best": 1.36,
-       "lastOdds": 1.25,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
@@ -1632,7 +1632,7 @@
        "when": "2026-12-30T03:00Z",
        "odds": 1.3,
        "best": 1.3,
-       "lastOdds": 1.25,
+       "lastOdds": 1.28,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,

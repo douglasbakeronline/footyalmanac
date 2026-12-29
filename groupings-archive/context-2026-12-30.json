@@ -1,0 +1,54 @@
+{
+ "Kuching FA v Penang|Kuching FA": {
+  "at": "2026-12-29T20:48:17Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Kuching fourth, 18 points from 10, 24 scored and 14 conceded; Penang eleventh, 7 points from 10, 6 scored and 16 conceded, three straight defeats.",
+  "reads": 1,
+  "reason": "Kuching have won only two of their last six, losing to Terengganu and Selangor, though Penang are eleventh.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Malaysia Super League",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Malaysia_Super_League"
+   },
+   {
+    "title": "Kuching City FC vs Penang FC Live - AiScore",
+    "url": "https://www.aiscore.com/live/football-kuching-fa-vs-penang"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
+  "at": "2026-12-29T20:48:17Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Svay Rieng first, 27 points from 11, goal difference plus 23, last five W W D D D; Phnom Penh Crown seventh, three wins, five draws, three defeats.",
+  "reads": 1,
+  "reason": "Svay Rieng top the table unbeaten in eleven league games, while Phnom Penh Crown sit seventh; no team news reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cambodian Premier League",
+    "url": "https://cpl-cambodia.com/"
+   },
+   {
+    "title": "Preah Khan Reach Svay Rieng FC vs Phnom Penh Crown FC",
+    "url": "https://cpl-cambodia.com/match/962"
+   },
+   {
+    "title": "Svay Rieng vs Phnom Penh Prediction 30/12/2026",
+    "url": "https://scores24.live/en/soccer/m-29-11-2026-svay-rieng-phnom-penh-crown-prediction"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
