@@ -43,5 +43,31 @@ class LeftOff(unittest.TestCase):
         self.assertIn("!leftOff(d, x.sk,", HTML)
 
 
+class ShownRecord(unittest.TestCase):
+    """30 Dec 2026 (Douglas: "always be true"): the quoted records count what was shown."""
+    G = {"sport": "ncaab", "when": "2026-12-01T19:00Z", "home": "Duke", "away": "Elon", "pick": "Duke", "list": True, "confidence": .95}
+
+    def px(self, v): return {("ncaab", "duke", "elon"): [("2026-12-01T19:00:00Z", "Duke", v, {})]}
+
+    def test_by_the_rule_of_the_day(self):
+        self.assertTrue(daylist.was_left_off(self.G, self.px(1.01)))
+        self.assertTrue(daylist.was_left_off(self.G, {}))
+        self.assertFalse(daylist.was_left_off(self.G, self.px(1.05)))
+        self.assertFalse(daylist.was_left_off(dict(self.G, when="2026-11-10T19:00Z"), {}))   # before the floor
+        self.assertFalse(daylist.was_left_off(dict(self.G, sport="nba"), {}))
+        away = dict(self.G, pick="Elon")
+        self.assertTrue(daylist.was_left_off(away, {}))
+        self.assertFalse(daylist.was_left_off(dict(away, list=False, when="2026-11-20T19:00Z"), {}))
+
+    def test_recent_results_leave_them_out(self):
+        import build
+        sp = {"days": [{"date": "2026-12-01", "games": [dict(self.G, ok=True, score=[90, 50])]}]}
+        self.assertEqual(len(build.list_recent_all(None, sp)), 1)
+        self.assertEqual(build.list_recent_all(None, sp, off=lambda g: daylist.was_left_off(g, {})), [])
+
+    def test_the_page_quotes_it(self):
+        self.assertEqual(HTML.count('shownRecord("list")'), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

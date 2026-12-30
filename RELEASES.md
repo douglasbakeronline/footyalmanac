@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-shown-record: The list's record counts only the picks shown (tag pending)
+
+**What changed:** the masthead, the Daily List's headings, How it went's all-time tiles, Recent list results and the Analysis page's list table leave out picks the page itself had left off. The headline moves from 90% to 85% (811 of 956).
+**Evidence:** `claude/shown-record-2026-12-30.md`; an independent count of the graded files gave the same 811 of 956.
+**Files:** daylist.py, build.py, index.html, analysis.html, tools/prime_seasons.py (advisory cuts and daily slips), tests, CLAUDE.md, the note.
+**Not changed:** any pick, flag, grade or list rule.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-30: Past days show what the Daily List showed (tag pending)
 
 **What changed:** At a glance, a past day's rows and counts, How it went and the Analysis page's list strip leave off the college basketball picks the list itself left off that day (under 1.05, unpriced or tiered Leave out). Past days open As shown; Today's bar is a tap away.
