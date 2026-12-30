@@ -37,6 +37,11 @@ class EarlyListCount(unittest.TestCase):
         # if this ever flips, the guard above can be relaxed
         self.assertLess(HTML.index("listShown(g)).length + _tennis"), HTML.index("const lbKey ="))
 
+    def test_the_list_corrects_the_mastheads_count(self):
+        # the early count runs before the tier constants exist, so it cannot drop Leave out picks
+        self.assertIn('id="mhCount"', HTML)
+        self.assertIn('getElementById("mhCount")', body("renderList"))
+
 
 if __name__ == "__main__":
     unittest.main()

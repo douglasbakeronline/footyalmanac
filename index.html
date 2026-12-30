@@ -3178,7 +3178,7 @@ const _shown = shownRecord("list");
 const _ln = _shown ? _shown.n : _recs.reduce((a,r) => a + r.n, 0), _lc = _shown ? _shown.correct : _recs.reduce((a,r) => a + r.correct, 0);
 const metaCells = [
   ["This week", rangeText, ""],
-  ["Daily List", listCount + " picks", "across the week, strongest first"],
+  ["Daily List", `<span id="mhCount">${listCount} picks</span>`, "across the week, strongest first"],
   ["Games priced", pricedAll, sportsOn + " sports in play"],
   _ln ? ["List record", pct(_lc/_ln) + "%", _lc + " of " + _ln + " landed", _lc/_ln >= 0.80 ? "good" : ""]
       : ["List record", "Starts now", "graded from its first day"],
@@ -5057,6 +5057,8 @@ function renderList(){
   upcoming.forEach(day => _n += day.games.filter(g => g.list).length);
   if(SD && SD.sports) Object.values(SD.sports).forEach(sp => _n += (sp.games || []).filter(g => g.list && listShown(g)).length);
   if(TDL && TDL.matches) _n += TDL.matches.filter(m => m.list).length;
+  // 30 Dec 2026: the masthead counted before the college tiers existed, so it held the Leave out picks the list drops
+  const mh = document.getElementById("mhCount"); if(mh) mh.textContent = `${_n} pick${_n === 1 ? "" : "s"}`;
   const LIST_ORDER = fOrder("list");
   host.innerHTML = `
     <div class="lede">
