@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-southern-central: Southern League Premier Central v its quotes, third look, no test possible (tag pending)
+
+**What changed:** nothing in the model or the page. A dated note.
+
+**Evidence:** planner 102 of 167 (z -2.4) counts draw reads as landed; strictly the gap is about z -1.3 as on 23 Dec. No en.7sc history and no API-Football key in the sandbox, so no paired replay; fitting on live rows would break Rule 1.
+
+**Files:** `claude/southern-central-gap-2026-12-30.md`.
+
+**Not changed:** model, home advantage, calibration, grading.
+
+**Roll back:** delete the note and this entry.
+
 ## 2026-12-30-card-rugby-note: Card rugby legs read, no change (tag pending)
 
 **What changed:** a note only. Rugby Card legs 12 of 18 v 13.9 expected, z -1.08.
