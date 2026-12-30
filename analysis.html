@@ -755,14 +755,12 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
     el.innerHTML = days.map(d => tile(d, count(byDay[d] || []))).join("");
   };
   try {
-    const DL = window.__DAY_LIST__, m = {}, B = DL && DL.barNow, C = DL && DL.barRecord && DL.barRecord.now && DL.barRecord.now.all;
-    // 26 Dec 2026: past days under today's bar, as the Almanac draws them (index.html underBar)
-    const bar = g => !B ? 0 : g.sport === "football" ? ((B.shots || []).includes(g.league) && B.footballShots || B.football)
-      : g.sport === "tennis" ? (B.tennis || {})[String(g.comp || "").split(" · ")[0].toUpperCase()] : (B.sports || {})[g.sport];
-    const clears = (d, g) => !B || !B.football || d >= B.from || (bar(g) != null && g.confidence >= bar(g));
+    const DL = window.__DAY_LIST__, m = {}, C = DL && DL.barRecord && DL.barRecord.now && DL.barRecord.now.all;
+    // 30 Dec 2026: past days as the Daily List showed them (index.html leftOff)
+    const off = d => new Set((DL && DL.offList || {})[d] || []);
+    const shown = (d, xs) => { const o = off(d); return (xs || []).filter(g => !o.has(`${g.sport}|${g.home}|${g.away}`.toLowerCase())); };
     if(C && C.n) document.getElementById("ab-listrec").innerHTML = `Of every past list pick that clears today's bar, <b>${C.won.toLocaleString("en-GB")} of ${C.n.toLocaleString("en-GB")}</b> landed (${(100 * C.won / C.n).toFixed(0)}%), so expect about one in ${Math.max(2, Math.round(C.n / Math.max(1, C.n - C.won)))} to miss.`;
-    if(B && B.football && days[0] < B.from) document.getElementById("ab-listnote").textContent = "Days before 26 December are drawn under today's bar: the picks published then that would still make the list.";
-    if(DL) { (DL.past || []).forEach(p => m[p.date] = (p.list || []).filter(g => clears(p.date, g)).map(g => g.status)); if(DL.date) m[DL.date] = (DL.list || []).map(g => g.status); }
+    if(DL) { (DL.past || []).forEach(p => m[p.date] = shown(p.date, p.list).map(g => g.status)); if(DL.date) m[DL.date] = shown(DL.date, DL.list).map(g => g.status); }
     draw("ab-list", DL ? m : null);
   } catch(e) { draw("ab-list", null); }
   try {

@@ -4417,7 +4417,7 @@ function dayRows(sec, rows, date, o){
 // sometimes struggle with being drawn into the reserves"); since then the Confidence
 // filter decides, 70%+ until the reader picks another. Display only: the reserve
 // flag, its grading and every other tab are unchanged.
-const resAny = it => itemTier(it) !== "leave";
+const resAny = it => !!it.past || itemTier(it) !== "leave";   // a past day's are judged by the build (leftOff)
 const resShown = it => resAny(it);
 // 23 Nov 2026 (UX release 2): Order by (Douglas, 1 Oct 2026: strongest first, or by kick-off to
 // plan the day) and Show's At William Hill (10 Nov 2026: only the picks William Hill priced,
@@ -4723,12 +4723,22 @@ let GL_DATE = null;   // the day the glance draws ("week" or a date), kept acros
    data visualisation graphs"): past days drawn under today's bar. Nothing is
    regraded and no number is changed: of the picks published on the list, those
    whose published confidence would still clear today's bar stay on it, and the
-   rest sit in the reserve, marked "List then". "As published" is one tap away
+   rest sit in the reserve, marked "List then". "As shown" is the other view
    and both totals are always shown. The bars are the build's own
-   (daylist.py bar_now); a day from the change on is drawn as it stands. */
+   (daylist.py bar_now); a day from the change on is drawn as it stands.
+   30 Dec 2026 (Douglas: "I need the graph to mirror exactly what was shown on
+   the day"): past days open As shown, today's bar is the one a tap away, and a
+   pick the day's page left off (daylist.py off_list: college basketball under
+   1.05, unpriced or tiered Leave out) is on neither the glance nor the rows. */
+var OFF_LIST = {};
+function leftOff(date, sport, home, away){
+  const xs = ((window.__DAY_LIST__ || {}).offList || {})[date]; if(!xs) return false;
+  const s = OFF_LIST[date] || (OFF_LIST[date] = new Set(xs));
+  return s.has(`${sport}|${home}|${away}`.toLowerCase());
+}
 var HIST_BAR = null;    // var and lazy: glancePast runs while the page is still loading
 function histNow(){
-  if(HIST_BAR == null){ try { HIST_BAR = localStorage.getItem("almanacBar") === "was" ? "was" : "now"; } catch(e){ HIST_BAR = "now"; } }
+  if(HIST_BAR == null){ try { HIST_BAR = localStorage.getItem("almanacBar2") === "now" ? "now" : "was"; } catch(e){ HIST_BAR = "was"; } }
   return HIST_BAR === "now";
 }
 function barNow(sport, league, comp){
@@ -4746,13 +4756,13 @@ function underBar(date, sport, league, comp, conf){
 }
 function histSwitch(){
   if(!(window.__DAY_LIST__ || {}).barNow) return "";
-  return `<div class="seg seg--sm histsw" role="group" aria-label="Which bar past days are drawn under">${[["now", "Today's bar"], ["was", "As published"]].map(([k, l]) =>
+  return `<div class="seg seg--sm histsw" role="group" aria-label="Which bar past days are drawn under">${[["was", "As shown"], ["now", "Today's bar"]].map(([k, l]) =>
     `<button type="button" data-hist="${k}" aria-pressed="${(k === "now") === histNow()}">${l}</button>`).join("")}</div>`;
 }
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest("button[data-hist]"); if(!b) return;
   HIST_BAR = b.dataset.hist;
-  try { localStorage.setItem("almanacBar", HIST_BAR); } catch(err){}
+  try { localStorage.setItem("almanacBar2", HIST_BAR); } catch(err){}
   const y = b.getBoundingClientRect().top, inRes = !!b.closest("#results");
   if(inRes) renderResults(); else renderList();
   const n = document.querySelector(`${inRes ? "#results" : "#list"} button[data-hist="${HIST_BAR}"]`);
@@ -4779,7 +4789,7 @@ function glancePublished(){
   const far = Object.keys(backIndex()).filter(d => d < today && !have.has(d)).sort().map(d => { const rows = dayFile(d);
     return {date: d, wait: !rows, items: (rows || []).filter(g => g.list || g.reserve).sort((a, b) => (b.confidence || 0) - (a.confidence || 0))
       .map(g => ({kind: "pinned", past: true, ...(g.list ? {} : {reserve: true}), g: slim(g)}))}; });
-  return [...far, ...near];
+  return [...far, ...near].map(p => ({...p, items: p.items.filter(it => !leftOff(p.date, it.g.sport, it.g.home, it.g.away))}));
 }
 const PAST_KEEP = ["sport", "start", "date", "comp", "chip", "home", "away", "pick", "confidence", "tier", "status", "px", "od", "league", "timed", "list", "reserve"];
 function glanceWidth(){
@@ -6834,7 +6844,16 @@ function listReviewDays(asPublished){
         status: it.status, waiting: it.status === "started" && Date.now() - Date.parse(it.start) > 3.5 * 3600e3, t: it.start};
     };
     byDate[DLX.date] = [...(DLX.list || []).map(pin("list")), ...(DLX.reserve || []).map(pin("reserve"))];
+    // 30 Dec 2026: today as the Daily List shows it now
+    if(DLX.date === ukToday()){
+      const C = listCollect(), nm = x => String(x && x.name || x || "");
+      const off = new Set([...(C.offDay[DLX.date] || []), ...(C.resDay[DLX.date] || []).filter(it => !resAny(it))]
+        .map(it => lbKey(itemSport(it), nm(it.g.home), nm(it.g.away))));
+      byDate[DLX.date] = byDate[DLX.date].filter(x => !off.has(lbKey(x.sk, x.home, x.away)));
+    }
   }
+  // 30 Dec 2026: and each day behind as its page showed it
+  Object.keys(byDate).forEach(d => { if(DLX && d === DLX.date) return; byDate[d] = byDate[d].filter(x => !leftOff(d, x.sk, x.home, x.away)); if(!byDate[d].length) delete byDate[d]; });
   const tally = xs => {
     const won = xs.filter(x => x.status === "won").length, lost = xs.filter(x => x.status === "lost").length;
     return {won, lost, open: xs.length - won - lost - xs.filter(x => x.status === "void").length};
@@ -7027,7 +7046,7 @@ function listReview(){
   const nf = v => v.toLocaleString("en-GB");
   const histNote = was && now ? `<div class="histbar">${histSwitch()}<p>The list's bar went up on 26 December. ${nb
       ? "Past days here are drawn under today's bar: the picks we published, at the numbers we published, that would still make the list. The others sit in the reserve, marked List then."
-      : "Past days here are drawn as they were published."}</p></div>` : "";
+      : "Past days here are drawn as the Daily List showed them on the day."}</p></div>` : "";
   const tile = (label, w, n, note) => n ? `<div class="${w / n >= .8 ? "good" : "bad"}"><span>${label}</span><b>${w} / ${n}</b>
       <small>${pct(w / n)}% landed${note ? " · " + note : ""}</small></div>` : "";
   const whole = was && now ? [["As published, all time", was], ["Under today's bar, all time", now]].map(([l, t]) =>
@@ -7051,7 +7070,7 @@ function listReview(){
   const ruler = `<div class="xruler lrow"><div>Sport</div><div>Game</div><div>Prediction</div><div>Result</div>
       <div style="text-align:right">Tier</div><div></div></div>`;
   return `<div class="lede" style="margin-top:22px"><h2>The Daily List, day by day</h2>
-      <p>Every pick that made the Daily List, across all sports, with how it went. Only picks
+      <p>Every pick the Daily List showed, across all sports, with how it went. Only picks
       published before the start are graded; today's list stays as it stood before each game began.</p></div>
     ${histNote}
     <div class="scoreline" style="margin-top:14px">${whole}${tile("Last 7 list days", w7, n7)}${tile("Every list day here", wa, na)}
@@ -7132,7 +7151,7 @@ function daysGlance(days, sel){
     <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick${bandOf("list") === "all" ? "" : ` at ${BANDS.find(b => b.k === bandOf("list")).label}`} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
     <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map((r, i) => {
       const at = ((window.__DAY_LIST__ || {}).barNow || {}).from;    // the day the bar moved, between the days either side of it
-      return (at && r.d.date < at && (!i || rows[i - 1].d.date >= at) ? `<div class="dg-mark"><span>26 Dec: the bar went up and the ratings changed. ${histNow() ? "Days below are drawn under today's bar." : "Days below are as published."}</span></div>` : "") + line(r); }).join("")}</div>
+      return (at && r.d.date < at && (!i || rows[i - 1].d.date >= at) ? `<div class="dg-mark"><span>26 Dec: the bar went up and the ratings changed. ${histNow() ? "Days below are drawn under today's bar." : "Days below are as the list showed them."}</span></div>` : "") + line(r); }).join("")}</div>
     <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span>${GL_TIER_KEY}<span>Times are your local time</span></div>
   </section>`;
 }

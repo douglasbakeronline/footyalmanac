@@ -21,6 +21,7 @@ Writes daylist.json and daylist.js (window.__DAY_LIST__). Standard library.
 import glob, json, os, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+from sports import college_tier
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UK = ZoneInfo("Europe/London")
@@ -156,6 +157,8 @@ def sport_item(g):
             **{k: g[k] for k in ("model", "rated") if g.get(k)},
             # 10 Nov 2026: the ESPN feed, so the page can read a started pick's live score
             "feed": g.get("feed"),
+            # 30 Dec 2026: read from the full row, as the slim copy a past day keeps has no line or venue
+            **({"ctier": college_tier(g)} if college_tier(g) else {}),
             "published": g.get("published")}
 
 
@@ -313,7 +316,7 @@ def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS, price
 # only their last 14 days of rows. A read of the archive and the record:
 # nothing is priced or graded here.
 BACK_DAYS = 28
-BACK_KEEP = PLAYED_KEEP + ("px",)     # `od` is in PLAYED_KEEP
+BACK_KEEP = PLAYED_KEEP + ("px", "ctier")     # `od` is in PLAYED_KEEP
 
 
 def full_records(here=HERE):
@@ -352,6 +355,32 @@ def back_days(day, now, here=HERE, n=BACK_DAYS, records=None, prices=None):
         if not items: continue
         items.sort(key=lambda i: i["start"])
         out[dk] = [dict({f: i[f] for f in BACK_KEEP if i.get(f) is not None}, day=dk) for i in items]
+    return out
+
+
+# 30 Dec 2026 (Douglas, on At a glance: "I need the graph to mirror exactly what
+# was shown on the day"): on its day the Daily List leaves off a college
+# basketball pick priced under 1.05 or with no price, and one tiered Leave out,
+# list or reserve (index.html listCollect, resAny). A past day carried the flags
+# alone, so 29 Dec drew 21 list picks where the page had shown 2. These are the
+# picks left off, by the same rule at the last price before the start. The
+# flags, the grades and every record are unchanged.
+LIST_PRICE_MIN = {"ncaab": 1.05}      # index.html listPriceMin, mailer.LIST_PRICE_MIN
+
+
+def left_off(it):
+    if it.get("ctier") == "leave": return True
+    floor = LIST_PRICE_MIN.get(it.get("sport"))
+    return bool(it.get("list") and floor and (it.get("px") or 0) < floor)
+
+
+def off_list(days):
+    """{UK day: ["sport|home|away"]}: list and reserve picks the day's page left off."""
+    out = {}
+    for day, rows in days.items():
+        ks = sorted(f"{i['sport']}|{i['home']}|{i['away']}".lower() for i in rows
+                    if (i.get("list") or i.get("reserve")) and left_off(i))
+        if ks: out[day] = ks
     return out
 
 
@@ -806,6 +835,7 @@ def main():
         back = back_days(d["date"], datetime.now(timezone.utc))
         write_back(back)
         d["back"] = back_index(back)
+        if ledger_prices(): d["offList"] = off_list({**back, d["date"]: d["list"] + d["reserve"]})   # no ledger read: no price to judge by
         print(f"day list: recorded odds for {write_odds(d['date'])} finished games in days/odds.js")
         print(f"day list: {len(back)} days behind written to days/ ({sum(len(v) for v in back.values())} games)")
     except Exception as e:
