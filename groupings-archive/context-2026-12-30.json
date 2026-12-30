@@ -24,6 +24,38 @@
   ],
   "verdict": "caution"
  },
+ "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
+  "at": "2026-12-30T00:22:56Z",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Shabab Al Ahli are missing Guilherme and Yuri C\u00e9sar (both out for the season with cruciate ligament injuries) and Juan Alvina (injured), while Kalba have no unavailable players listed.",
+  "numbers": "Shabab Al Ahli are 3rd with 22 points after 10 league games, with 52 scored and 11 conceded and a last five of L W W W D in Goal.com's table. Kalba are 12th with 8 points after 9 games and a last five of D D D L D, with 26 scored and 39 conceded.",
+  "reads": 1,
+  "reason": "Shabab Al Ahli are without Guilherme and Yuri C\u00e9sar, both out for the season with cruciate injuries, plus Juan Alvina, so the favourite is weakened.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Shabab Al-Ahli Dubai FC vs Kalba FC - live score, predicted lineups and H2H stats (FotMob)",
+    "url": "https://fotmob.com/matches/al-ahli-vs-al-ittihad-kalba/m9e1xfl"
+   },
+   {
+    "title": "Shabab Al Ahli fixtures, results & Pro League table",
+    "url": "https://football-live-score.com/en/team/364"
+   },
+   {
+    "title": "Kalba fixtures, results & Pro League table",
+    "url": "https://football-live-score.com/en/team/7829"
+   },
+   {
+    "title": "Al Ittihad Kalba Tables & Standings - 2025/2026 (Goal.com)",
+    "url": "https://www.goal.com/en-ae/team/kalba/table/djdso06gmsozbzspxyc1jes3n"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
   "at": "2026-12-29T20:48:17Z",
   "by": "desk",
