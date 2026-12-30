@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-tennis-reserve-read: Tennis reserve shortfall read, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** reserve 309 of 446 v 311.4 expected all time (z -0.25); ATP 121 of 169 v 118.8, WTA 188 of 277 v 192.6. Window from 2 Dec 16 of 26 v 17.9 (z -0.8). Only soft cells: the 62-65% band all time (64 of 113 v 71.9) and one clay event (Quito Open 2 of 8). Too few rows for a Rule 3 gate.
+**Files:** `claude/tennis-reserve-shortfall-2026-12-30.md`, `RELEASES.md`.
+**Not changed:** the reserve floor, any list bar, any rating.
+**Roll back:** `git revert` the commit.
+
 
 ## 2026-12-30-nba-legs-fourth-read: Card NBA legs fourth read, no change (tag pending)
 
