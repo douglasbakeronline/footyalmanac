@@ -900,5 +900,51 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-30T00:00:00Z"
+ },
+ "ncaab|vmi keydets|furman paladins": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Furman Paladins",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "VMI Keydets",
+  "news": "nothing significant",
+  "numbers": "Furman 12-3, 2-1 in the SoCon, Marcus Kell 14.4 points a game; VMI 8-6, 1-1; Furman favoured by about seven.",
+  "pick": "Furman Paladins",
+  "reads": 1,
+  "reason": "Furman are 12-3 and 2-1 in the Southern Conference, visiting an 8-6 VMI side; no injuries reported.",
+  "sources": [
+   {
+    "title": "Furman vs. VMI Predictions, Dec. 30",
+    "url": "https://1049foxsports.iheart.com/content/2026-12-30-furman-vs-vmi-predictions-dec-30/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T23:00:00Z"
+ },
+ "ncaab|wofford terriers|tennessee tech golden eagles": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Tennessee Tech Golden Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wofford Terriers",
+  "news": "nothing significant",
+  "numbers": "Tennessee Tech 12-3, 3-0 in the SoCon, five wins in their last six with the only loss at Arizona; Wofford's record not found.",
+  "pick": "Tennessee Tech Golden Eagles",
+  "reads": 1,
+  "reason": "Tennessee Tech are 12-3 and unbeaten in the Southern Conference after beating Mercer and The Citadel, and are favoured by about ten at Wofford.",
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule, Tennessee Tech",
+    "url": "https://ttusports.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "SoCon Basketball Predictions, December 30",
+    "url": "https://www.bleachernation.com/picks/2026/12/30/socon-basketball-predictions-computer-picks-and-best-bets-december-30/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-30T23:00:00Z"
  }
 }

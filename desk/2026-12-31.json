@@ -1,4 +1,25 @@
 {
+ "football|waterhouse|chapelton": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Chapelton",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Waterhouse",
+  "news": "nothing found",
+  "numbers": "Waterhouse third, 26 points, 28 scored and 5 conceded; Chapelton eleventh, 16 points, 10 scored and 23 conceded.",
+  "pick": "Waterhouse",
+  "reads": 1,
+  "reason": "Waterhouse sit third with one defeat in thirteen and five goals conceded, against eleventh-placed Chapelton with six defeats.",
+  "sources": [
+   {
+    "title": "2026-27 Jamaica Premier League",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Jamaica_Premier_League"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-31T00:00:00Z"
+ },
  "nba|chicago bulls|boston celtics": {
   "at": "2026-12-30T12:45:05Z",
   "away": "Boston Celtics",
@@ -82,6 +103,83 @@
   "sport": "nba",
   "start": "2026-12-31T03:00:00Z"
  },
+ "ncaab|cleveland state vikings|wright state raiders": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Wright State Raiders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Cleveland State Vikings",
+  "news": "nothing significant",
+  "numbers": "Wright State 9-5, 1-1 in the Horizon League, lost at Miami Ohio and to Temple last; Cleveland State 6-7, 1-1, lost at Pittsburgh and Oregon State.",
+  "pick": "Wright State Raiders",
+  "reads": 1,
+  "reason": "Wright State are 9-5 against a 6-7 Cleveland State side beaten 92-49 at Pittsburgh in their last game; no injuries reported.",
+  "sources": [
+   {
+    "title": "MBB Preview: Raiders End 2026 At Cleveland State",
+    "url": "https://wsuraiders.com/news/2026/12/28/mens-basketball-mbb-preview-raiders-end-2026-at-cleveland-state"
+   },
+   {
+    "title": "Cleveland State Men's Basketball Returns to League Play With Wright State",
+    "url": "https://csuvikings.com/news/2026/12/29/cleveland-state-mens-basketball-returns-to-league-play-with-wright-state.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T00:00:00Z"
+ },
+ "ncaab|dayton flyers|la salle explorers": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "La Salle Explorers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Dayton Flyers",
+  "news": "nothing significant",
+  "numbers": "Dayton 7-7, La Salle 8-6, both 0-0 in the Atlantic 10; La Salle lost 78-49 at BYU last time out; Dayton favoured by 10.5.",
+  "pick": "Dayton Flyers",
+  "reads": 1,
+  "reason": "Dayton are only 7-7 this season, a worse record than La Salle at 8-6, who won at UD Arena last season.",
+  "sources": [
+   {
+    "title": "Explorers Begin Atlantic 10 Play Wednesday Night At Dayton",
+    "url": "https://goexplorers.com/news/2026/12/29/mens-basketball-explorers-begin-atlantic-10-play-wednesday-night-at-dayton.aspx"
+   },
+   {
+    "title": "La Salle vs. Dayton Predictions, Dec. 30",
+    "url": "https://foxphlgambler.iheart.com/content/2026-12-30-la-salle-vs-dayton-predictions-dec-30/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T00:00:00Z"
+ },
+ "ncaab|george mason patriots|richmond spiders": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Richmond Spiders",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "George Mason Patriots",
+  "news": "nothing significant",
+  "numbers": "George Mason 12-2, last out 93-33 over McDaniel; Richmond 9-5, six wins in their last eight.",
+  "pick": "George Mason Patriots",
+  "reads": 1,
+  "reason": "George Mason are 12-2 on five straight wins and host Richmond at EagleBank Arena; no injuries reported.",
+  "sources": [
+   {
+    "title": "Preview: Men's Basketball Opens A10 Play at George Mason",
+    "url": "https://richmondspiders.com/news/2026/12/29/preview-mens-basketball-opens-a10-play-at-george-mason"
+   },
+   {
+    "title": "Richmond vs. George Mason, Dec 30",
+    "url": "https://kalshi.com/markets/kxncaambgame/richmond-vs-george-mason/kxncaambgame-26dec30richgmu"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T00:00:00Z"
+ },
  "ncaab|georgia tech yellow jackets|duke blue devils": {
   "at": "2026-12-30T12:45:05Z",
   "away": "Duke Blue Devils",
@@ -113,6 +211,34 @@
   "sport": "ncaab",
   "start": "2026-12-31T00:30:00Z"
  },
+ "ncaab|little rock trojans|stetson hatters": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Stetson Hatters",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "home": "Little Rock Trojans",
+  "news": "nothing significant",
+  "numbers": "Little Rock 5-9, lost to Memphis, Kansas State, Southern Illinois and Arkansas State in their last five; Stetson 4-11, lost four of their last five.",
+  "pick": "Little Rock Trojans",
+  "reads": 1,
+  "reason": "Little Rock are 5-9, ninth in the WAC, and have won one of their last five, though Stetson are 4-11.",
+  "sources": [
+   {
+    "title": "Stetson vs. Little Rock Predictions, Dec. 30",
+    "url": "https://1230thegambler.iheart.com/content/2026-12-30-stetson-vs-little-rock-predictions-dec-30/"
+   },
+   {
+    "title": "Stetson vs. Little Rock, December 30, 2026",
+    "url": "https://www.foxsports.com/college-basketball/stetson-hatters-vs-little-rock-trojans-dec-30-2026-game-boxscore-266908"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T01:00:00Z"
+ },
  "ncaab|memphis tigers|east carolina pirates": {
   "at": "2026-12-30T12:45:05Z",
   "away": "East Carolina Pirates",
@@ -133,5 +259,99 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-31T02:30:00Z"
+ },
+ "ncaab|saint joseph's hawks|rhode island rams": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Rhode Island Rams",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Saint Joseph's Hawks",
+  "news": "nothing found",
+  "numbers": "Not found.",
+  "pick": "Saint Joseph's Hawks",
+  "reads": 1,
+  "reason": "No current records, form or team news found for Saint Joseph's or Rhode Island beyond a market price.",
+  "sources": [
+   {
+    "title": "Rhode Island vs. Saint Joseph's, Dec 30",
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec30urijoes"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T00:00:00Z"
+ },
+ "ncaab|st. bonaventure bonnies|vcu rams": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "VCU Rams",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "St. Bonaventure Bonnies",
+  "news": "Benjamin Bill returned for St. Bonaventure after missing two games; no absences listed for VCU.",
+  "numbers": "VCU 10-3, seven wins in their last eight, Blake Harper 19.2 points a game; St. Bonaventure 10-4, beat Roberts Wesleyan 88-41 on Monday.",
+  "pick": "VCU Rams",
+  "reads": 1,
+  "reason": "VCU's 10-3 record is barely better than St. Bonaventure's 10-4, and the Bonnies have Benjamin Bill back for the home conference opener.",
+  "sources": [
+   {
+    "title": "Men's Basketball Opens Atlantic 10 Play Against Preseason Favorite VCU Wednesday",
+    "url": "https://gobonnies.com/news/2026/12/29/mens-basketball-mens-basketball-opens-atlantic-10-play-against-preseason-favorite-vcu-wednesday.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T01:00:00Z"
+ },
+ "ncaab|ut martin skyhawks|morehead state eagles": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Morehead State Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UT Martin Skyhawks",
+  "news": "nothing significant",
+  "numbers": "UT Martin 9-7, lost 98-79 at Davidson last time; Morehead State 7-8, four wins in their last five, Clayton Parker leads the conference in scoring.",
+  "pick": "UT Martin Skyhawks",
+  "reads": 1,
+  "reason": "UT Martin open conference play at home at 9-7 against a 7-8 Morehead State side; no injuries reported for either.",
+  "sources": [
+   {
+    "title": "Skyhawks Open Ohio Valley Conference Slate With Home Matchup Against Morehead State",
+    "url": "https://utmsports.com/news/2026/12/29/mens-basketball-skyhawks-open-ohio-valley-conference-slate-tomorrow-with-home-matchup-against-morehead-state"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T02:00:00Z"
+ },
+ "ncaab|wisconsin badgers|colorado state rams": {
+  "at": "2026-12-30T12:48:05Z",
+  "away": "Colorado State Rams",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wisconsin Badgers",
+  "news": "Josh Manchester, Jackson Ball and Jack Janicki out for the season; Braeden Carrington's knock in mid-December expected to cost little time.",
+  "numbers": "Wisconsin 8-5, 1-1 in the Big Ten, beat Auburn and Purdue Fort Wayne last; Colorado State three wins in their last five, losses to Nevada and at Colorado.",
+  "pick": "Wisconsin Badgers",
+  "reads": 1,
+  "reason": "Wisconsin are 6-1 at the Kohl Center and won their last two, against a Colorado State side that has split its recent games.",
+  "sources": [
+   {
+    "title": "2026-27 Wisconsin Badgers men's basketball team",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Wisconsin_Badgers_men%27s_basketball_team"
+   },
+   {
+    "title": "Greg Gard has positive injury update on Braeden Carrington",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/greg-gard-positive-injury-wisconsin-135758586.html"
+   },
+   {
+    "title": "Rams, Badgers Battle in Madison",
+    "url": "https://csurams.com/news/2026/12/29/mens-basketball-rams-badgers-battle-in-madison"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T01:00:00Z"
  }
 }
