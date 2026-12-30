@@ -43,7 +43,7 @@ class Cuts(unittest.TestCase):
     def test_cuts(self):
         L = [leg(0.82, 0.78, opp=10.0), leg(0.80, 0.70, opp=6.0), leg(0.77, 0.76, opp=12.0), leg(0.60, 0.72, opp=7.0)]
         n = {k: v["n"] for k, v in P.cuts_of(L).items()}
-        self.assertEqual(n, {"band": 4, "prime": 2, "primeOpp9": 1, "primeNear": 1, "opp9": 2, "model75": 1})
+        self.assertEqual(n, {"band": 4, "prime": 2, "primeOpp9": 1, "primeNear": 1, "opp9": 2, "model75": 1, "agree80": 0, "doubt80": 2, "agree75": 2})
 
     def test_return_at_average_and_best(self):
         L = [leg(price=1.20, best=1.25, won=True), leg(price=1.30, best=1.30, won=False), leg(price=1.40, best=1.50, won=True, date="2025-09-02")]
@@ -93,6 +93,18 @@ class History(unittest.TestCase):
         self.assertEqual({s: len(L) for s, L in got.items()}, {"2025-26": 2, "2026-27": 1})
         rep = P.report_of(got, partial=True)
         self.assertTrue(rep["partial"]); self.assertEqual(rep["pooled"]["band"]["n"], 3)
+
+
+class Slips(unittest.TestCase):
+    """30 Dec 2026: one slip a day from a cut's picks."""
+    L = lambda self, m, px, won=True, d="2026-01-01": {"date": d, "model": m, "fair": m, "price": px, "best": px, "won": won}
+
+    def test_strongest_first_and_none_when_short(self):
+        day = [self.L(.8, 1.2), self.L(.9, 1.1), self.L(.85, 1.3, False)]
+        got = P.slips(day, 2, None)
+        self.assertEqual([(round(x["price"], 2), x["won"]) for x in got], [(1.43, False)])
+        self.assertEqual(P.slips(day, None, 1.4)[0]["price"], P.slips(day, 2, None)[0]["price"])
+        self.assertEqual(P.slips(day, None, 3.0), [])
 
 
 if __name__ == "__main__":

@@ -57,6 +57,7 @@ import engine as E, odds as O, tune
 PRICE = (1.10, 1.40)        # PRIME.lo, PRIME.hi in index.html, both ends in
 MODEL_MIN = 0.795           # PRIME.conf 80 as the row reads (rounded)
 OPP_MIN = 9.0               # the Edge flag's opposition line before 11 Nov 2026
+AGREE_MIN = 0.80            # the bookmakers' fair chance, 30 Dec 2026
 ABOVE_MAX = 0.05            # the 5-point line (MAX_ABOVE_BOOK, UPSET.gap)
 
 # Pre-registered on 1 Dec 2026, before the three past seasons were read (the
@@ -74,7 +75,54 @@ CUTS = {
     "primeNear": lambda l: l["model"] >= MODEL_MIN and l["model"] < l["fair"] + ABOVE_MAX,
     "opp9": lambda l: (l.get("opp") or 0) >= OPP_MIN,
     "model75": lambda l: 0.745 <= l["model"] < MODEL_MIN,
+    # 30 Dec 2026 (claude/shown-record-2026-12-30.md): do picks land more often when the
+    # bookmakers' chance agrees with the model's? Written before the seasons were read.
+    "agree80": lambda l: l["model"] >= MODEL_MIN and l["fair"] >= AGREE_MIN,
+    "doubt80": lambda l: l["model"] >= MODEL_MIN and l["fair"] < AGREE_MIN,
+    "agree75": lambda l: l["model"] >= 0.745 and l["fair"] >= 0.745,
 }
+
+# One slip a day from a cut's picks, strongest first by the average of the two chances:
+# the first two, the first three, and as many as reach 1.5 or 2.0 in SLIP_MAX. A day that
+# cannot build the shape has none.
+SLIP_MAX = 6
+SLIP_CUTS = ("opp9", "agree80", "agree75", "band")
+SLIP_SHAPES = {"double": (2, None), "treble": (3, None), "to1.5": (None, 1.5), "to2": (None, 2.0)}
+
+
+def slip_of(day, n, target):
+    xs, out, odds = sorted(day, key=lambda l: -(l["model"] + l["fair"])), [], 1.0
+    if n: return xs[:n] if len(xs) >= n else None
+    for l in xs[:SLIP_MAX]:
+        out.append(l); odds *= l["price"]
+        if odds >= target: return out
+    return None
+
+
+def slips(L, n, target):
+    """The daily slips as legs of their own, so summary() and p_loss() read them."""
+    days = defaultdict(list)
+    for l in L: days[l["date"]].append(l)
+    out = []
+    for d, xs in sorted(days.items()):
+        s = slip_of(xs, n, target)
+        if not s: continue
+        x = {"date": d, "won": all(l["won"] for l in s), "model": 1.0, "fair": 1.0, "price": 1.0, "best": 1.0}
+        for l in s:
+            for k in ("model", "fair", "price"): x[k] *= l[k]
+            x["best"] *= l.get("best") or l["price"]
+        out.append(x)
+    return out
+
+
+def slip_report(by_season):
+    out = {}
+    for cut in SLIP_CUTS:
+        for shape, (n, target) in SLIP_SHAPES.items():
+            per = {s: slips([l for l in L if CUTS[cut](l)], n, target) for s, L in by_season.items()}
+            out[f"{cut} {shape}"] = {"pooled": summary([x for xs in per.values() for x in xs]),
+                                     "seasons": {s: summary(xs) for s, xs in per.items()}}
+    return out
 
 
 def in_band(price):
@@ -198,7 +246,7 @@ def report_of(by_season, partial=False):
     return {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "source": "football-data.co.uk",
             "rule": {"price": list(PRICE), "modelMin": MODEL_MIN, "oppMin": OPP_MIN, "aboveMax": ABOVE_MAX},
             "gate": {"n": GATE_N, "pLossBest": GATE_P, "seasonsAhead": GATE_SEASONS, "seasonMinN": SEASON_MIN_N},
-            "partial": partial, "seasons": per, "pooled": pooled, "verdict": verdict(per, pooled)}
+            "partial": partial, "seasons": per, "pooled": pooled, "slips": slip_report(by_season), "verdict": verdict(per, pooled)}
 
 
 def main(argv=None):
@@ -228,6 +276,14 @@ def main(argv=None):
     for name, v in rep["verdict"].items():
         print(f"  {name:10s} {'HOLDS' if v['holds'] else 'does not hold'}: {v['n']} legs, at best "
               f"{'n/a' if v['roiBest'] is None else format(v['roiBest'] * 100, '+.1f') + '%'}, p(loss) {v['pLossBest']}, ahead in {v['seasonsAhead']} of {v['seasonsRead']} seasons")
+    print("\none slip a day (won of slips, at the bookmakers' chance, return at the average and best price, seasons ahead at best)")
+    for name, v in rep["slips"].items():
+        c = v["pooled"]
+        if not c.get("n"): print(f"  {name:16s} none"); continue
+        ss = [x for x in v["seasons"].values() if x.get("n")]
+        print(f"  {name:16s} {c['won']:4d} of {c['n']:4d} ({c['landed'] * 100:.1f}% v {c['fair'] * 100:.1f}%)  odds {c['price']:.2f}  {c['roi'] * 100:+.1f}% / {c['roiBest'] * 100:+.1f}%"
+              f" (p(loss) {c['pLoss']} / {c['pLossBest']})  {sum(x['roiBest'] > 0 for x in ss)} of {len(ss)}  by season at best "
+              + " ".join(f"{x['roiBest'] * 100:+.0f}" for x in ss))
     rep["log"] = log[-20:]
     if arg("--out"):
         with open(arg("--out"), "w") as f: json.dump(rep, f, indent=1)

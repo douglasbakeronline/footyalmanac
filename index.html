@@ -3173,7 +3173,9 @@ const pricedAll = total + _sportGames.length + _tennis.length;
 const _recs = [R && R.list,
   window.__TENNIS_RECORD__ ? window.__TENNIS_RECORD__.list : RS && RS.tennis && RS.tennis.list,
   window.__SPORTS_RECORD__ ? window.__SPORTS_RECORD__.list : RS && RS.sports && RS.sports.list].filter(Boolean);
-const _ln = _recs.reduce((a,r) => a + r.n, 0), _lc = _recs.reduce((a,r) => a + r.correct, 0);
+// 30 Dec 2026 (Douglas: "always be true"): the picks the list showed (daylist.py bar_record), not every flagged one
+const _shown = shownRecord("list");
+const _ln = _shown ? _shown.n : _recs.reduce((a,r) => a + r.n, 0), _lc = _shown ? _shown.correct : _recs.reduce((a,r) => a + r.correct, 0);
 const metaCells = [
   ["This week", rangeText, ""],
   ["Daily List", listCount + " picks", "across the week, strongest first"],
@@ -4366,7 +4368,12 @@ const LTIER = {list: ["", "Daily List", "Highest confidence: cleared the bar in 
   res: [" res", "Reserve", "Second tier: under the bar, a riskier pick"],
   board: [" board", "From the board", "Edge games on neither the list nor the reserve"]};
 // the live record of a tier over every sport: {n, correct}
+function shownRecord(k){   // hoisted: the masthead reads it while the page loads
+  const B = (window.__DAY_LIST__ || {}).barRecord, t = B && B.shown && B[k === "list" ? "was" : k], a = t && t.all;
+  return a ? {n: a.n, correct: a.won} : null;
+}
 function listTierRecord(k){
+  const S = shownRecord(k); if(S) return S;
   const Rx = R || {}, tn = TT || (RS && RS.tennis) || {}, sp = SR || (RS && RS.sports) || {};
   return [Rx[k], tn[k], sp[k]].filter(Boolean).reduce((a, r) => ({n: a.n + (r.n || 0), correct: a.correct + (r.correct || 0)}), {n: 0, correct: 0});
 }
@@ -4375,7 +4382,7 @@ function tierHead(k, n){
   // 26 Dec 2026: the list's record at today's bar first, then the whole of it as published
   const at = k === "list" && (((window.__DAY_LIST__ || {}).barRecord || {}).now || {}).all, nf = v => v.toLocaleString("en-GB");
   if(at && at.n && rec.n) return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
-    <p>${what}. Past list picks that clear today's bar landed <b>${Math.round(at.won / at.n * 100)}%</b> (${nf(at.won)} of ${nf(at.n)}); every pick as published, ${Math.round(rec.correct / rec.n * 100)}% (${nf(rec.correct)} of ${nf(rec.n)}).</p></div>`;
+    <p>${what}. Past list picks that clear today's bar landed <b>${Math.round(at.won / at.n * 100)}%</b> (${nf(at.won)} of ${nf(at.n)}); every pick shown, ${Math.round(rec.correct / rec.n * 100)}% (${nf(rec.correct)} of ${nf(rec.n)}).</p></div>`;
   return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
     <p>${what}${rec.n ? `. <b>${Math.round(rec.correct / rec.n * 100)}%</b> landed so far (${rec.correct.toLocaleString("en-GB")} of ${rec.n.toLocaleString("en-GB")})` : ""}.</p></div>`;
 }
@@ -5048,7 +5055,8 @@ function renderList(){
 
   // One live record for the list, across every sport that has graded picks.
   const recs = [Rx.list, TT ? TT.list : RS && RS.tennis && RS.tennis.list, SR ? SR.list : RS && RS.sports && RS.sports.list].filter(Boolean);
-  const liveN = recs.reduce((a,r) => a + r.n, 0), liveC = recs.reduce((a,r) => a + r.correct, 0);
+  const shownR = shownRecord("list");
+  const liveN = shownR ? shownR.n : recs.reduce((a,r) => a + r.n, 0), liveC = shownR ? shownR.correct : recs.reduce((a,r) => a + r.correct, 0);
 
   // counted up front so the headline can say how many
   let _n = 0;
@@ -7049,7 +7057,7 @@ function listReview(){
       : "Past days here are drawn as the Daily List showed them on the day."}</p></div>` : "";
   const tile = (label, w, n, note) => n ? `<div class="${w / n >= .8 ? "good" : "bad"}"><span>${label}</span><b>${w} / ${n}</b>
       <small>${pct(w / n)}% landed${note ? " · " + note : ""}</small></div>` : "";
-  const whole = was && now ? [["As published, all time", was], ["Under today's bar, all time", now]].map(([l, t]) =>
+  const whole = was && now ? [["As shown, all time", was], ["Under today's bar, all time", now]].map(([l, t]) =>
     tile(l, t.won, t.n, `quoted ${pct(t.quoted)}%`)).join("") : "";
   const st = x => x.status === "won" ? mark(true) : x.status === "lost" ? mark(false)
     : `<div class="mark wait">${x.status === "void" ? "void" : x.status === "started" ? (x.waiting ? "due" : "live") : "–"}</div>`;

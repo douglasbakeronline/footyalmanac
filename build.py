@@ -614,12 +614,13 @@ def unpredictable_leagues(by_league, min_n=CAUTION_MIN_N, z_max=CAUTION_Z):
     return out
 
 
-def list_recent_all(record, sports=None, tennis=None, n=LIST_RECENT):
+def list_recent_all(record, sports=None, tennis=None, n=LIST_RECENT, off=None):
     """The Daily List's last results across every sport, newest first (24 Nov
     2026, Douglas: "Why is this just football games shown?": Recent list
     results read football's record alone). One compact row a graded list pick:
     d (UK day), s (sport), pick, opp, c (confidence), w (won), sc (the score
-    from the pick's side; tennis its sets). Voids are left out."""
+    from the pick's side; tennis its sets). Voids are left out, and since 30 Dec
+    2026 the picks the page left off (`off`, daylist.was_left_off)."""
     import re
     rows = []
     for day in (record or {}).get("listDays") or []:
@@ -633,7 +634,7 @@ def list_recent_all(record, sports=None, tennis=None, n=LIST_RECENT):
                 "sc": f"{res[0 if h else 1]}–{res[1 if h else 0]}" if None not in res else ""}))
     for day in (sports or {}).get("days") or []:
         for g in day.get("games") or []:
-            if not g.get("list") or g.get("void") or g.get("ok") is None:
+            if not g.get("list") or g.get("void") or g.get("ok") is None or (off and off(g)):
                 continue
             h = g.get("pick") == g.get("home")
             sc = g.get("score") or []
@@ -657,7 +658,18 @@ def list_recent_all(record, sports=None, tennis=None, n=LIST_RECENT):
     return [r[2] for r in rows[:n]]
 
 
-def record_summary(record, sports=None, tennis=None):
+def left_off_page(here):
+    """daylist.was_left_off on this build's ledger; None without one."""
+    try:
+        import daylist
+        prices = daylist.ledger_prices(here)
+        return (lambda g: daylist.was_left_off(g, prices)) if prices else None
+    except Exception as e:
+        print(f"::warning::recent list results: left-off picks not read ({e})", file=sys.stderr)
+        return None
+
+
+def record_summary(record, sports=None, tennis=None, off=None):
     """The inlined slice of record.json (plus the list records of the sports
     and tennis files) that index.html reads on first paint."""
     if not record and not sports and not tennis:
@@ -679,7 +691,7 @@ def record_summary(record, sports=None, tennis=None):
                 break
         out["listRecent"] = recent
         out["caution"] = unpredictable_leagues(record.get("byLeague"))
-    rows = list_recent_all(record, sports, tennis)
+    rows = list_recent_all(record, sports, tennis, off=off)
     if rows:
         out["listRecentAll"] = rows
     if sports:
@@ -3118,7 +3130,7 @@ def main():
     record = load_json_or_none(os.path.join(here, "record.json"))
     summary = record_summary(record,
                              load_json_or_none(os.path.join(here, "sports-record.json")),
-                             load_json_or_none(os.path.join(here, "tennis-record.json")))
+                             load_json_or_none(os.path.join(here, "tennis-record.json")), off=left_off_page(here))
 
     blob = json.dumps(payload, separators=(",", ":"))
     sum_blob = json.dumps(summary, separators=(",", ":")) if summary else "null"

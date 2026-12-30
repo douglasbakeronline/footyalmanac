@@ -107,6 +107,7 @@ How they fit this repo:
 
 | File | Covers |
 |---|---|
+| `claude/shown-record-2026-12-30.md` | The list and reserve records quoted count only the picks shown (Douglas, 30 Dec 2026: "always be true"): `daylist.was_left_off`, `bar_record`, `shownRecord`, `build.left_off_page`; the first read of picks where the bookmakers agree. Read before quoting a list record or proposing a bookmaker agreement rule. |
 | `claude/glance-as-shown-2026-12-30.md` | Past days drawn as the Daily List showed them (Douglas, 30 Dec 2026): `daylist.left_off`, `offList`, `leftOff`, `ctier`, As shown the default over Today's bar. Read before touching a past day, either glance or the 1.05 floor. |
 | `claude/tennis-dominance-2026-12-26.md` | Tennis ratings that read how clearly a match was won (`tune_tennis.DOMINANCE`, `SLOPE`, `live_number`, `--rerate`), men's bar 88%, college football back on the list at 90% (`sports.LIST_OFF` empty), the second round of football tests left out (Douglas, 26 Dec 2026). Read before touching a tennis rating, its slope or bar, or `LIST_OFF`. |
 | `claude/history-and-odds-2026-12-26.md` | Past days drawn under today's bar with As published one tap away (`daylist.bar_now`, `bar_record`, `underBar`, `HIST_BAR`), and the recorded odds on every finished game (`od`, `days/odds.js`, `pastOdds`; Douglas, 26 Dec 2026); the Analysis page's list-by-sport table and shots chart. Read before touching a past day, a history chart or a finished row's price. |

@@ -374,6 +374,25 @@ def left_off(it):
     return bool(it.get("list") and floor and (it.get("px") or 0) < floor)
 
 
+# 30 Dec 2026 (Douglas, shown that the headline counted 527 list picks the page
+# had left off, 518 of them won: "Yes always be true"): every list and reserve
+# record the page quotes counts only what it showed, by the rule of the day.
+OFF_FROM = "2026-11-11"         # the price floor's first day on the page
+LEAVE_FROM = "2026-11-23"       # Leave out's
+
+
+def was_left_off(g, prices):
+    """True when a graded sports row was left off the page on its own day."""
+    floor, start = LIST_PRICE_MIN.get(g.get("sport")), parse_utc(g.get("when") or g.get("start"))
+    if not floor or not start: return False
+    day = uk_day(start)
+    if day >= LEAVE_FROM and college_tier(g) == "leave": return True
+    if day < OFF_FROM or not g.get("list"): return False
+    px = price_of({"sport": g["sport"], "home": g.get("home"), "away": g.get("away"), "pick": g.get("pick"),
+                   "start": start.strftime("%Y-%m-%dT%H:%M:%SZ")}, prices)
+    return (px or 0) < floor
+
+
 def off_list(days):
     """{UK day: ["sport|home|away"]}: list and reserve picks the day's page left off."""
     out = {}
@@ -775,16 +794,24 @@ def bar_of(bars, sport, league=None, tour=None):
     return (bars.get("sports") or {}).get(sport)
 
 
-def bar_record(bars, here=HERE):
-    """Every graded Daily List pick so far: {"was": as published, "now": the ones
-    that clear today's bar}, each {n, won, quoted}, whole and by sport."""
+def bar_record(bars, here=HERE, prices=None):
+    """Every graded Daily List pick the page showed: {"was": all of them, "now":
+    the ones that clear today's bar}, each {n, won, quoted}, whole and by sport;
+    "reserve" the reserve's own {"all": ...}. With no ledger read there is no
+    price to judge by, so nothing is left out for its price (`shown` False)."""
+    prices = ledger_prices(here) if prices is None else prices
     rows = [("football", g, g.get("won")) for g in (_load(os.path.join(here, "record-graded.json"), {}) or {}).get("graded") or []]
     rows += [("tennis", g, g.get("ok")) for g in (_load(os.path.join(here, "tennis-record.json"), {}) or {}).get("graded") or []]
     rows += [(g.get("sport"), g, g.get("ok")) for g in (_load(os.path.join(here, "sports-graded.json"), {}) or {}).get("graded") or []]
-    out = {"was": {}, "now": {}}
+    out = {"was": {}, "now": {}, "reserve": {}}
     for sport, g, won in rows:
         c = g.get("confidence")
-        if not g.get("list") or g.get("void") or not c: continue
+        if not (g.get("list") or g.get("reserve")) or g.get("void") or not c: continue
+        if prices and was_left_off(g, prices): continue
+        if not g.get("list"):
+            t = out["reserve"].setdefault("all", {"n": 0, "won": 0, "quoted": 0.0})
+            t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
+            continue
         bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
         for k, ok in (("was", True), ("now", bar is not None and c >= bar)):
             if not ok: continue
@@ -793,6 +820,7 @@ def bar_record(bars, here=HERE):
                 t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
     for d in out.values():
         for t in d.values(): t["quoted"] = round(t["quoted"] / t["n"], 4)
+    out["shown"] = bool(prices)
     return out
 
 
@@ -824,7 +852,7 @@ def build(now=None, here=HERE, fetch=True):
             "coverage": coverage(day, archives, here, now), "list": lst, "reserve": res,
             "past": past_days(now, here, records, prices=prices), "bands": band_records(here),
             "played": played_today(day, archives, now, records, here, prices=prices),
-            "barNow": bars, "barRecord": bar_record(bars, here)}
+            "barNow": bars, "barRecord": bar_record(bars, here, prices)}
 
 
 def main():
