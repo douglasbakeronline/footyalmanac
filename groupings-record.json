@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-30T16:45:58Z",
+ "graded": "2026-12-30T18:28:37Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -20,9 +20,9 @@
   "unitsReturnedBest": 145.6,
   "clv": {
    "n": 250,
-   "shortened": 91,
+   "shortened": 92,
    "drifted": 98,
-   "mean": -0.0023
+   "mean": -0.0022
   }
  },
  "cardLegsBySport": {
@@ -801,12 +801,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 318,
-   "landed": 271,
-   "rate": 0.8522,
-   "model": 0.8391,
-   "fair": 0.8082,
-   "zModel": 0.67
+   "legs": 319,
+   "landed": 272,
+   "rate": 0.8527,
+   "model": 0.8387,
+   "fair": 0.8076,
+   "zModel": 0.71
   },
   "caution": {
    "legs": 159,
@@ -826,12 +826,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 304,
-    "landed": 262,
-    "rate": 0.8618,
-    "model": 0.8444,
-    "fair": 0.8143,
-    "zModel": 0.88
+    "legs": 305,
+    "landed": 263,
+    "rate": 0.8623,
+    "model": 0.844,
+    "fair": 0.8137,
+    "zModel": 0.93
    },
    "caution": {
     "legs": 118,
@@ -1225,9 +1225,9 @@
   "unitsReturnedBest": 38.77,
   "clv": {
    "n": 101,
-   "shortened": 41,
+   "shortened": 42,
    "drifted": 41,
-   "mean": -0.0019
+   "mean": -0.0018
   }
  },
  "dailyRule": 2,
@@ -1637,7 +1637,7 @@
        "when": "2026-12-31T00:00Z",
        "odds": 1.27,
        "best": 1.27,
-       "lastOdds": 1.27,
+       "lastOdds": 1.25,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
