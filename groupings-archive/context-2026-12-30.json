@@ -1,4 +1,30 @@
 {
+ "Al-Jazira v Baniyas|Al-Jazira": {
+  "at": "2026-12-30T01:55:14Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No injury, suspension or line-up reports were found for either side; line-ups are not yet published.",
+  "numbers": "Al Jazira: 27 points from 11 games (8 wins, 3 draws, 21 scored, 7 conceded), unbeaten, with five straight wins including 2-0 over Al-Dhafra on 25 December. Baniyas: 13th with 9 points from the same games per one source, though another table lists them 11th on 9 points (11 scored, 18 conceded); last six include a 1-1 draw with Al-Ittihad Kalba on 23 December and five home defeats in six.",
+  "reads": 1,
+  "reason": "Unbeaten leaders Al Jazira have won five straight and host a Baniyas side that has lost five of six home games; no absences or rotation risk reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Jazira vs Baniyas: unbeaten leaders back at home",
+    "url": "https://jadwallive.com/en/news/22798"
+   },
+   {
+    "title": "UAE Pro League 2026/2027: Results & Table",
+    "url": "https://www.worldfootball.net/competition/co1183/ua-emirates-uae-pro-league/results-and-standings/"
+   },
+   {
+    "title": "Al-Jazira vs Baniyas: Kick-off Time and TV Channels",
+    "url": "https://www.ysscores.com/en/match/6366045/Al-Jazira-Club-vs-FC-Baniyas"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Kuching FA v Penang|Kuching FA": {
   "at": "2026-12-29T20:48:17Z",
   "by": "desk",

@@ -287,8 +287,8 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.0568,
-     "n": 1316,
+     "gain": 0.057,
+     "n": 1321,
      "pWorse": 0.0,
      "pass": true
     },
@@ -298,10 +298,10 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 1440,
+    "priced": 1445,
     "top": {
-     "gain": 0.0618,
-     "n": 1057,
+     "gain": 0.0621,
+     "n": 1062,
      "pWorse": 0.0,
      "pass": true
     },
@@ -310,8 +310,8 @@
    "offset": {
     "all": {
      "gain": -0.0005,
-     "n": 2233,
-     "pWorse": 0.749,
+     "n": 2241,
+     "pWorse": 0.743,
      "pass": false
     },
     "applied": false,
@@ -320,10 +320,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 2362,
+    "picks": 2370,
     "top": {
      "gain": -0.0003,
-     "n": 1865,
+     "n": 1873,
      "pWorse": 0.669,
      "pass": false
     },
@@ -578,36 +578,36 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-30T00:57:39Z",
+ "generated": "2026-12-30T01:56:10Z",
  "rule": 1,
  "tags": [
   {
-   "landed": 0.8964,
-   "n": 1429,
-   "quoted": 0.8871,
+   "landed": 0.8968,
+   "n": 1434,
+   "quoted": 0.8873,
    "recent": {
-    "landed": 0.9251,
-    "n": 521,
-    "quoted": 0.9162,
-    "z": 0.75
+    "landed": 0.9259,
+    "n": 526,
+    "quoted": 0.9165,
+    "z": 0.79
    },
    "state": "on quote",
    "tag": "Daily List picks",
-   "z": 1.14
+   "z": 1.16
   },
   {
-   "landed": 0.691,
-   "n": 3256,
+   "landed": 0.6909,
+   "n": 3258,
    "quoted": 0.7112,
    "recent": {
-    "landed": 0.6757,
-    "n": 851,
+    "landed": 0.6753,
+    "n": 853,
     "quoted": 0.71,
-    "z": -2.23
+    "z": -2.26
    },
    "state": "under",
    "tag": "Reserve picks",
-   "z": -2.56
+   "z": -2.58
   },
   {
    "landed": 0.7093,
@@ -1236,18 +1236,18 @@
    "z": -0.96
   },
   {
-   "landed": 0.7828,
-   "n": 2136,
-   "quoted": 0.7919,
+   "landed": 0.783,
+   "n": 2143,
+   "quoted": 0.7922,
    "recent": {
-    "landed": 0.7966,
-    "n": 890,
-    "quoted": 0.8062,
-    "z": -0.77
+    "landed": 0.7971,
+    "n": 897,
+    "quoted": 0.8068,
+    "z": -0.78
    },
    "state": "on quote",
    "tag": "ncaab: every pick at 55%+",
-   "z": -1.1
+   "z": -1.11
   },
   {
    "landed": 0.613,
@@ -1264,18 +1264,18 @@
    "z": 0.45
   },
   {
-   "landed": 0.6624,
-   "n": 471,
-   "quoted": 0.7,
+   "landed": 0.6617,
+   "n": 473,
+   "quoted": 0.7001,
    "recent": {
-    "landed": 0.6782,
-    "n": 174,
-    "quoted": 0.7002,
-    "z": -0.64
+    "landed": 0.6761,
+    "n": 176,
+    "quoted": 0.7005,
+    "z": -0.71
    },
    "state": "on quote",
    "tag": "ncaab: 65-75%",
-   "z": -1.78
+   "z": -1.82
   },
   {
    "landed": 0.7608,
@@ -1292,46 +1292,46 @@
    "z": -2.1
   },
   {
-   "landed": 0.9394,
-   "n": 841,
-   "quoted": 0.9259,
+   "landed": 0.9397,
+   "n": 846,
+   "quoted": 0.9261,
    "recent": {
-    "landed": 0.9553,
-    "n": 403,
-    "quoted": 0.9362,
-    "z": 1.59
+    "landed": 0.9559,
+    "n": 408,
+    "quoted": 0.9364,
+    "z": 1.64
    },
    "state": "on quote",
    "tag": "ncaab: 85-100%",
-   "z": 1.51
+   "z": 1.54
   },
   {
-   "landed": 0.9392,
-   "n": 839,
-   "quoted": 0.9261,
+   "landed": 0.9396,
+   "n": 844,
+   "quoted": 0.9262,
    "recent": {
-    "landed": 0.9552,
-    "n": 402,
-    "quoted": 0.9364,
-    "z": 1.57
+    "landed": 0.9558,
+    "n": 407,
+    "quoted": 0.9366,
+    "z": 1.61
    },
    "state": "on quote",
    "tag": "ncaab: on the Daily List",
-   "z": 1.47
+   "z": 1.5
   },
   {
-   "landed": 0.6964,
-   "n": 1044,
+   "landed": 0.696,
+   "n": 1046,
    "quoted": 0.7345,
    "recent": {
-    "landed": 0.6798,
-    "n": 381,
-    "quoted": 0.731,
-    "z": -2.28
+    "landed": 0.6789,
+    "n": 383,
+    "quoted": 0.7309,
+    "z": -2.33
    },
    "state": "under",
    "tag": "ncaab: in the reserve",
-   "z": -2.83
+   "z": -2.85
   },
   {
    "landed": 0.6625,
@@ -1758,20 +1758,20 @@
    "z": 0.3
   },
   {
-   "landed": 0.8534,
-   "n": 266,
-   "quoted": 0.8352,
+   "landed": 0.8561,
+   "n": 271,
+   "quoted": 0.836,
    "state": "on quote",
    "tag": "Context check: banker",
-   "z": 0.84
+   "z": 0.93
   },
   {
-   "landed": 0.7982,
-   "n": 114,
-   "quoted": 0.7891,
+   "landed": 0.8,
+   "n": 115,
+   "quoted": 0.7904,
    "state": "on quote",
    "tag": "Context check: doubt",
-   "z": 0.25
+   "z": 0.26
   },
   {
    "landed": 0.7647,
