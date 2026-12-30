@@ -40,7 +40,7 @@ class EarlyListCount(unittest.TestCase):
     def test_the_list_corrects_the_mastheads_count(self):
         # the early count runs before the tier constants exist, so it cannot drop Leave out picks
         self.assertIn('id="mhCount"', HTML)
-        self.assertIn('getElementById("mhCount")', body("renderList"))
+        self.assertIn('setTimeout(() => { const n = countList()', HTML)
 
 
 if __name__ == "__main__":
