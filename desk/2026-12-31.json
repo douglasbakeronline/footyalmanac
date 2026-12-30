@@ -21,32 +21,36 @@
   "start": "2026-12-31T00:00:00Z"
  },
  "nba|chicago bulls|boston celtics": {
-  "at": "2026-12-30T12:45:05Z",
+  "at": "2026-12-30T20:44:06Z",
   "away": "Boston Celtics",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Chicago Bulls",
-  "news": "Bulls without Jalen Smith; Nic Claxton day to day; Celtics report no injuries.",
-  "numbers": "Celtics 24-8, first in the East, ten of ten in their last ten; Bulls 13-18, lost at Atlanta on 29 December, five of their last ten won.",
+  "news": "Celtics without Devin Carter; Bulls without Jalen Smith, Nic Claxton probable, Zach Collins ill.",
+  "numbers": "Celtics 24-8, first in the East, beat Chicago twice this season; Bulls 13-19, twelfth in the East, two straight defeats.",
   "pick": "Boston Celtics",
-  "reads": 1,
+  "reads": 2,
   "reason": "Boston have won twelve straight with a clean injury report and a day's rest, while Chicago are on the second night of a back-to-back.",
   "sources": [
    {
-    "title": "Celtics at Bulls, Wed Dec 30",
-    "url": "https://hoopsnightly.com/games/2026-12-30-bos-at-chi"
+    "title": "NBA injury report, 30 December",
+    "url": "https://www.talkbasket.net/237285-nba-injury-report-curry-cunningham-listed-on-wednesday-december-30"
    },
    {
-    "title": "Celtics vs Bulls prediction and odds, December 30",
-    "url": "https://statz.ai/nba/news/boston-celtics-vs-chicago-bulls-prediction-picks-odds-december-30-2026"
+    "title": "Bulls vs Celtics preview, 30 December 2026",
+    "url": "https://ontapsportsnet.com/nba/chicago-bulls/bulls-vs-celtics-preview-december-30-2026/"
+   },
+   {
+    "title": "Celtics vs Bulls lineups and injury reports",
+    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-vs-chicago-bulls-175410263.html"
    }
   ],
   "sport": "nba",
   "start": "2026-12-31T01:00:00Z"
  },
  "nba|detroit pistons|new orleans pelicans": {
-  "at": "2026-12-30T12:45:05Z",
+  "at": "2026-12-30T20:44:06Z",
   "away": "New Orleans Pelicans",
   "by": "desk",
   "call": "doubt",
@@ -54,19 +58,19 @@
    "absence"
   ],
   "home": "Detroit Pistons",
-  "news": "Cade Cunningham out with right knee tendinopathy, John Collins and Taurean Prince out, Jalen Duren questionable; Saddiq Bey questionable for New Orleans.",
-  "numbers": "Pistons 19-13, three wins in their last five; Pelicans 8-26, thirteenth in the West, lost eight in a row.",
+  "news": "Pistons: Cunningham, Collins, Prince out, Duren and Tolu Smith questionable; Pelicans: Saddiq Bey out, Michael Porter Jr. questionable with illness.",
+  "numbers": "No current records found on the pages read; New Orleans had lost eight straight at the earlier read.",
   "pick": "Detroit Pistons",
-  "reads": 1,
+  "reads": 2,
   "reason": "Detroit are without Cade Cunningham, John Collins and Taurean Prince, with Jalen Duren questionable, though New Orleans have lost eight straight.",
   "sources": [
    {
-    "title": "Pelicans vs. Pistons: Injury Report, Game Preview",
-    "url": "https://www.nba.com/pelicans/news/pelicans-vs-pistons-injury-report-game-preview-12-30-2026"
+    "title": "NBA injury report, 30 December",
+    "url": "https://www.talkbasket.net/237285-nba-injury-report-curry-cunningham-listed-on-wednesday-december-30"
    },
    {
-    "title": "Pelicans try to snap an eight-game skid at Pistons without Cunningham",
-    "url": "https://hoopsnightly.com/games/2026-12-30-nop-at-det"
+    "title": "Pistons release lengthy injury report ahead of Pelicans",
+    "url": "https://detroitsportsnation.com/detroit-pistons-injury-report-pelicans-jalen-duren-tolu-smith/ddrysdale/detroit-pistons/12/30/2026/520056/"
    }
   ],
   "sport": "nba",
