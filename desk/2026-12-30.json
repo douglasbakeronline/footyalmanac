@@ -1,24 +1,20 @@
 {
  "football|al-jazira|baniyas": {
-  "at": "2026-12-30T06:44:32Z",
+  "at": "2026-12-30T12:45:05Z",
   "away": "Baniyas",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Al-Jazira",
   "news": "nothing significant",
-  "numbers": "Al Jazira first on 27 points from 11, 21 scored and 7 conceded. Baniyas thirteenth on 9 points, 11 scored and 18 conceded.",
+  "numbers": "Al Jazira won their last five, Vinicius Mello seven goals; Baniyas D L W W L in their last five.",
   "pick": "Al-Jazira",
-  "reads": 1,
+  "reads": 2,
   "reason": "Al Jazira top the league unbeaten and have won six in a row, while Baniyas sit thirteenth with two league wins.",
   "sources": [
    {
-    "title": "Al Jazira vs Baniyas SC prediction",
-    "url": "https://www.soccervital.com/al-jazira-vs-baniyas-sc-soccer-prediction-jggaaa726.html"
-   },
-   {
-    "title": "Al Jazira - Baniyas",
-    "url": "https://oddspedia.com/football/al-jazira-baniyas-sc-141388"
+    "title": "Al Jazira v Baniyas match facts",
+    "url": "https://www.fotmob.com/livescores/3404829/matchfacts/baniyas-vs-al-jazira"
    }
   ],
   "sport": "football",
@@ -492,22 +488,18 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|michigan wolverines|toledo rockets": {
-  "at": "2026-12-30T06:44:32Z",
+  "at": "2026-12-30T12:45:05Z",
   "away": "Toledo Rockets",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Michigan Wolverines",
   "news": "nothing significant",
-  "numbers": "Michigan 8-5, home 6-0. Toledo 6-6, away 3-4.",
+  "numbers": "Michigan 8-5 and unbeaten at home per the earlier read; Toledo 6-6; the line is Michigan by 23.5.",
   "pick": "Michigan Wolverines",
-  "reads": 1,
+  "reads": 2,
   "reason": "Michigan are 8-5 and unbeaten at home against a 6-6 Toledo side, favoured by about 24 points at Crisler; no injuries reported.",
   "sources": [
-   {
-    "title": "Toledo Rockets at Michigan Wolverines 2026-12-30",
-    "url": "https://www.sportbusy.com/games/ncaam/14605207-toledo-rockets-at-michigan-wolverines-2026-12-30/"
-   },
    {
     "title": "Toledo at Michigan: Box Score Simulation",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/rockets-wolverines-2026-12-30/simulation"
@@ -559,25 +551,25 @@
   "start": "2026-12-30T01:00:00Z"
  },
  "ncaab|nebraska cornhuskers|new haven chargers": {
-  "at": "2026-12-30T06:44:32Z",
+  "at": "2026-12-30T12:45:05Z",
   "away": "New Haven Chargers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Nebraska Cornhuskers",
-  "news": "Jacob Lanier out with a knee sprain since 25 November; Nebraska have won every game since.",
-  "numbers": "Nebraska 11-1, ranked 21st, wins over Creighton, Penn State and Missouri in December. New Haven's record not found.",
+  "news": "Jacob Lanier still out with a knee sprain since late November; nothing new from the last day.",
+  "numbers": "Nebraska 12-1, five straight wins including 99-57 v FDU; New Haven 6-8, lost last three including 46-82 at Boston College.",
   "pick": "Nebraska Cornhuskers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Nebraska are ranked 21st at 11-1 with four straight wins, already winning without injured freshman Jacob Lanier.",
   "sources": [
    {
-    "title": "No. 21 Huskers battle Knights Sunday afternoon",
-    "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon"
+    "title": "No. 20 Huskers Host New Haven Wednesday Afternoon",
+    "url": "https://huskers.com/news/2026/12/29/no-20-huskers-host-new-haven-wednesday-afternoon"
    },
    {
-    "title": "No. 21 Huskers return home to face Mount St. Mary's",
-    "url": "https://huskers.com/news/2026/12/15/no-21-huskers-return-home-to-face-mount-st-marys"
+    "title": "New Haven v Nebraska matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/384433"
    }
   ],
   "sport": "ncaab",
