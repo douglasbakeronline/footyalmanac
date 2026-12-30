@@ -65,7 +65,7 @@ def fixtures(archive_days, graded):
             pub, ko = x.get("published") or "", x.get("kickoff") or g.get("kickoff") or ""
             if ko and pub and pub >= ko: continue
             if key in seen and seen[key]["pub"] >= pub: continue
-            p = _p3(x.get("p"))
+            p = _p3((x.get("model") or {}).get("p") or x.get("p"))      # the model's own number, not the re-rated one
             if len(p) != 3 or any(v is None for v in p): continue
             seen[key] = {"day": x["date"], "league": x["league"], "p": p, "fair": _p3(m.get("p")) or None,
                          "best": list(m["best"]), "avg": list(m["avg"]), "pub": pub,

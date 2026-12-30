@@ -129,6 +129,7 @@ def model_conf(row):
     m = row.get("model") or {}
     if m.get("p"):
         p = row.get("p") or {}
+        if not isinstance(p, dict): p = dict(zip("hda", p))      # a graded row keeps [h, d, a]
         return m["p"].get(max("hda", key=lambda k: p.get(k) or 0)) if p else row.get("confidence")
     if m.get("pHome") is not None: return m["pHome"] if row.get("pick") == row.get("home") else 1 - m["pHome"]
     return row.get("confidence")

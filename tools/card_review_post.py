@@ -1911,7 +1911,9 @@ def _ledger_rows(path="results-ledger.json.gz"):
     """The results ledger's rows (ledger.py), or [] when it is not on disk."""
     import gzip
     try:
-        with gzip.open(path, "rt") as f: return json.load(f).get("rows") or []
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from market_gap import own_row      # 30 Dec 2026: a re-rated football row read at the model's own number
+        with gzip.open(path, "rt") as f: return [own_row(r) for r in json.load(f).get("rows") or []]
     except Exception:
         return []
 

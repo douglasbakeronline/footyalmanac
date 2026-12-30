@@ -828,7 +828,8 @@ def bar_record(bars, here=HERE, prices=None):
         if not (g.get("list") or g.get("reserve")) or g.get("void") or not c: continue
         if prices and was_left_off(g, prices): continue
         if AG.ON:       # the picks shown, list or reserve, that meet today's rule
-            on = (AG.model_conf(g) or c) >= AG.MODEL_MIN and AG.now_list(sport, c, average_of(sport, g, prices))
+            own = (AG.model_conf(g) or c) if sport == "football" else c      # the list rule's own half, as each pipeline sets it
+            on = own >= AG.MODEL_MIN and AG.now_list(sport, c, average_of(sport, g, prices))
         else:
             bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
             on = bool(g.get("list")) and bar is not None and c >= bar

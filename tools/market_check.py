@@ -54,7 +54,7 @@ def rows():
     out = []
     for k, x in keep.items():
         h, a = res[k]["result"]
-        out.append(dict(x, actual="h" if h > a else "a" if a > h else "d"))
+        out.append(dict(x, p=(x.get("model") or {}).get("p") or x["p"], actual="h" if h > a else "a" if a > h else "d"))
     return out
 
 

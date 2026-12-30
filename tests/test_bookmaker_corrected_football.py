@@ -96,5 +96,32 @@ class ScaleLimit(unittest.TestCase):
         self.assertGreater(len({k for g in S.build_groups(ps, self.NOW) for k in g["legs"]}), 2)      # the rule before
 
 
+class AfterTheGame(unittest.TestCase):
+    """The faults the review before the merge found."""
+    def test_the_list_record_reads_a_graded_re_rated_row(self):
+        import json, tempfile, daylist
+        m = {"p": {"h": 0.86, "d": 0.09, "a": 0.05}, "pick": "h", "confidence": 0.86}
+        self.assertAlmostEqual(A.model_conf({"p": [0.82, 0.11, 0.07], "confidence": 0.82, "model": m}), 0.86)
+        with tempfile.TemporaryDirectory() as d:
+            row = {"league": "en.1", "date": "2027-01-02", "home": "H", "away": "A", "p": [0.82, 0.11, 0.07], "confidence": 0.82, "pick": "h",
+                   "list": True, "reserve": False, "won": True, "model": m}
+            json.dump({"graded": [row]}, open(os.path.join(d, "record-graded.json"), "w"))
+            self.assertEqual(daylist.bar_record({}, d, prices={})["was"]["all"]["n"], 1)
+
+    def test_the_ledger_drops_a_model_number_the_newer_copy_no_longer_has(self):
+        import ledger
+        base = {"key": "k", "sport": "football", "home": "H", "away": "A", "start": NEW, "conf": 0.6}
+        out = ledger.merge([dict(base, model=0.3, modelSide="a", modelConf=0.5)], [base], datetime(2027, 1, 1, tzinfo=timezone.utc))[0]
+        self.assertNotIn("model", out); self.assertNotIn("modelSide", out)
+        self.assertEqual(ledger.merge([dict(base, sport="ncaab", model=0.3)], [dict(base, sport="ncaab")], datetime(2027, 1, 1, tzinfo=timezone.utc))[0]["model"], 0.3)
+
+    def test_the_gap_tools_read_the_models_own_number(self):
+        sys.path.insert(0, os.path.join(HERE, "tools"))
+        import market_gap
+        r = {"sport": "football", "conf": 0.62, "model": 0.76, "first": {"o": 1.5}, "result": "lost"}
+        self.assertEqual([x["conf"] for x, _, _ in market_gap.settled([r])], [0.76])
+        self.assertEqual(market_gap.own_row(dict(r, sport="ncaab"))["conf"], 0.62)
+
+
 if __name__ == "__main__":
     unittest.main()

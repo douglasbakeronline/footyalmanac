@@ -478,6 +478,8 @@ def merge(old_rows, new_rows, now=None):
             rows[n["key"]] = n; continue
         m = {**o, **{k: v for k, v in n.items() if v is not None}}
         if "droppedOn" not in n: m.pop("droppedOn", None)   # back on the board, or played
+        if n.get("sport") == "football" and n.get("model") is None:      # the newer copy is the model's own number again: the re-rated one's must not stay
+            for k in ("model", "modelSide", "modelConf"): m.pop(k, None)
         start = parse_utc(n.get("start") or o.get("start"))
         if n.get("result") is None and o.get("result") is not None and not (start and start > now):
             m["result"], m["score"] = o["result"], o.get("score")
