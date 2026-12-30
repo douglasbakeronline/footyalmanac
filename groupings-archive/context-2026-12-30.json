@@ -26,29 +26,37 @@
   "verdict": "clear"
  },
  "Kuching FA v Penang|Kuching FA": {
-  "at": "2026-12-29T20:48:17Z",
-  "by": "desk",
-  "call": "doubt",
+  "at": "2026-12-30T04:54:45Z",
+  "call": "avoid",
   "flags": [
-   "form"
+   "form",
+   "travel"
   ],
-  "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Kuching fourth, 18 points from 10, 24 scored and 14 conceded; Penang eleventh, 7 points from 10, 6 scored and 16 conceded, three straight defeats.",
-  "reads": 1,
-  "reason": "Kuching have won only two of their last six, losing to Terengganu and Selangor, though Penang are eleventh.",
+  "model": "claude-haiku-5-5",
+  "news": "Kuching coach Aidil Sharin Sahak says some players are struggling physically after a packed schedule, and no suspensions or injuries were reported.",
+  "numbers": "Kuching are 4th on 18 points from 10 matches, goal difference +10. Penang are 10th on 7 points, goal difference -10. Kuching's last six include two wins; Penang's last six are L L L W L L.",
+  "reads": 2,
+  "reason": "Kuching have won two of their last six and had only one day to recover, while Penang sit 10th.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026-27 Malaysia Super League",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Malaysia_Super_League"
+    "title": "Busy run tests Kuching City against Penang",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1608468/busy-run-tests-kuching-city-against-penang"
    },
    {
-    "title": "Kuching City FC vs Penang FC Live - AiScore",
-    "url": "https://www.aiscore.com/live/football-kuching-fa-vs-penang"
+    "title": "Aidil Banks On Dressing-room Morale Ahead Of Penang Test",
+    "url": "https://www.sarawaktribune.com/aidil-banks-on-dressing-room-morale-ahead-of-penang-test/"
+   },
+   {
+    "title": "Kuching City Meet Penang On Tired Legs With Third Place In Sight",
+    "url": "https://penangtoday.my/news/11297/kuching-city-meet-penang-on-tired-legs-with-third-place-in-sight/"
+   },
+   {
+    "title": "Kuching City FC fight back to stun Star City in thriller",
+    "url": "https://theborneopost.com/2026/12/28/kuching-city-fc-fight-back-to-stun-star-city-in-thriller"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  },
  "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
   "at": "2026-12-30T00:22:56Z",
@@ -83,14 +91,14 @@
   "verdict": "caution"
  },
  "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
-  "at": "2026-12-29T20:48:17Z",
+  "at": "2026-12-30T04:54:45Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
   "numbers": "Svay Rieng first, 27 points from 11, goal difference plus 23, last five W W D D D; Phnom Penh Crown seventh, three wins, five draws, three defeats.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Svay Rieng top the table unbeaten in eleven league games, while Phnom Penh Crown sit seventh; no team news reported.",
   "rule": 2,
   "sources": [

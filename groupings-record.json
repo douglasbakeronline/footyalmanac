@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-30T02:43:31Z",
+ "graded": "2026-12-30T04:56:37Z",
  "overall": {
   "groups": 144,
   "settled": 143,
@@ -7,8 +7,8 @@
   "z": -1.6,
   "lost": 95,
   "pending": 1,
-  "legs": 467,
-  "legsWon": 339,
+  "legs": 468,
+  "legsWon": 340,
   "returned": 116.04,
   "staked": 143,
   "returnedBest": 118.52,
@@ -227,10 +227,10 @@
    "ret": -0.0442
   },
   "notAtBook": {
-   "n": 579,
-   "won": 541,
-   "rate": 0.9344,
-   "quoted": 0.9222
+   "n": 600,
+   "won": 562,
+   "rate": 0.9367,
+   "quoted": 0.9229
   },
   "unchecked": {
    "n": 62,
@@ -293,10 +293,10 @@
      "ret": -0.0505
     },
     "notAtBook": {
-     "n": 545,
-     "won": 510,
-     "rate": 0.9358,
-     "quoted": 0.925
+     "n": 566,
+     "won": 531,
+     "rate": 0.9382,
+     "quoted": 0.9256
     },
     "unchecked": {
      "n": 13,
@@ -801,20 +801,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 292,
-   "landed": 248,
-   "rate": 0.8493,
-   "model": 0.8328,
-   "fair": 0.8006,
-   "zModel": 0.79
+   "legs": 314,
+   "landed": 270,
+   "rate": 0.8599,
+   "model": 0.8398,
+   "fair": 0.8091,
+   "zModel": 1.02
   },
   "caution": {
-   "legs": 156,
-   "landed": 117,
-   "rate": 0.75,
-   "model": 0.7781,
-   "fair": 0.7326,
-   "zModel": -0.87
+   "legs": 158,
+   "landed": 119,
+   "rate": 0.7532,
+   "model": 0.7788,
+   "fair": 0.7343,
+   "zModel": -0.8
   },
   "against": {
    "legs": 34,
@@ -826,20 +826,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 278,
-    "landed": 239,
-    "rate": 0.8597,
-    "model": 0.8382,
-    "fair": 0.8069,
-    "zModel": 1.02
+    "legs": 300,
+    "landed": 261,
+    "rate": 0.87,
+    "model": 0.8451,
+    "fair": 0.8154,
+    "zModel": 1.25
    },
    "caution": {
-    "legs": 115,
-    "landed": 92,
-    "rate": 0.8,
-    "model": 0.7904,
-    "fair": 0.7547,
-    "zModel": 0.26
+    "legs": 117,
+    "landed": 94,
+    "rate": 0.8034,
+    "model": 0.7912,
+    "fair": 0.7565,
+    "zModel": 0.34
    },
    "against": {
     "legs": 34,
@@ -1187,8 +1187,8 @@
   "z": -0.61,
   "lost": 26,
   "pending": 1,
-  "legs": 149,
-  "legsWon": 115,
+  "legs": 150,
+  "legsWon": 116,
   "returned": 35.22,
   "staked": 42,
   "returnedBest": 36.1,
@@ -1559,9 +1559,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 2,
+     "legsWon": 3,
      "legsLost": 0,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Al Ain",
@@ -1617,8 +1617,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8517,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "116-104",
        "opp": 5.68,
        "rule12Fault": null,
        "r12": false
