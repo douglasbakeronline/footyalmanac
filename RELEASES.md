@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-masthead-count: The header counts the list as shown (tag pending)
+
+**What changed:** the header's Daily List count matches the list below it. It had counted college basketball picks tiered Leave out, which the list drops (8 against 6 on 30 Dec).
+**Evidence:** read on the live site and in a local browser; a test in `tests/test_early_list_count.py`.
+**Files:** index.html, the test.
+**Not changed:** any pick or record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-30-list-agreement: The Daily List needs the bookmakers to agree (tag pending)
 
 **What changed:** a pick is on the Daily List only when the model and the bookmakers' average price both make it 80% or better; the other clean picks are the reserve, marked when the bookmakers doubt them or no price is in yet. The Daily 2x is now football favourites at 1.10 to 1.40 against a side at 9.0 or longer, with no slip on days without one and a record that starts again.
