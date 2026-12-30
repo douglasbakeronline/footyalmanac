@@ -1,141 +1,195 @@
 {
  "Al-Jazira v Baniyas|Al-Jazira": {
-  "at": "2026-12-30T01:55:14Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No injury, suspension or line-up reports were found for either side; line-ups are not yet published.",
-  "numbers": "Al Jazira: 27 points from 11 games (8 wins, 3 draws, 21 scored, 7 conceded), unbeaten, with five straight wins including 2-0 over Al-Dhafra on 25 December. Baniyas: 13th with 9 points from the same games per one source, though another table lists them 11th on 9 points (11 scored, 18 conceded); last six include a 1-1 draw with Al-Ittihad Kalba on 23 December and five home defeats in six.",
-  "reads": 1,
-  "reason": "Unbeaten leaders Al Jazira have won five straight and host a Baniyas side that has lost five of six home games; no absences or rotation risk reported.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Al Jazira vs Baniyas: unbeaten leaders back at home",
-    "url": "https://jadwallive.com/en/news/22798"
-   },
-   {
-    "title": "UAE Pro League 2026/2027: Results & Table",
-    "url": "https://www.worldfootball.net/competition/co1183/ua-emirates-uae-pro-league/results-and-standings/"
-   },
-   {
-    "title": "Al-Jazira vs Baniyas: Kick-off Time and TV Channels",
-    "url": "https://www.ysscores.com/en/match/6366045/Al-Jazira-Club-vs-FC-Baniyas"
-   }
-  ],
-  "verdict": "clear"
- },
- "Kuching FA v Penang|Kuching FA": {
-  "at": "2026-12-30T04:54:45Z",
-  "call": "avoid",
-  "flags": [
-   "form",
-   "travel"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Kuching coach Aidil Sharin Sahak says some players are struggling physically after a packed schedule, and no suspensions or injuries were reported.",
-  "numbers": "Kuching are 4th on 18 points from 10 matches, goal difference +10. Penang are 10th on 7 points, goal difference -10. Kuching's last six include two wins; Penang's last six are L L L W L L.",
-  "reads": 2,
-  "reason": "Kuching have won two of their last six and had only one day to recover, while Penang sit 10th.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Busy run tests Kuching City against Penang",
-    "url": "https://www.nst.com.my/sports/football/2026/12/1608468/busy-run-tests-kuching-city-against-penang"
-   },
-   {
-    "title": "Aidil Banks On Dressing-room Morale Ahead Of Penang Test",
-    "url": "https://www.sarawaktribune.com/aidil-banks-on-dressing-room-morale-ahead-of-penang-test/"
-   },
-   {
-    "title": "Kuching City Meet Penang On Tired Legs With Third Place In Sight",
-    "url": "https://penangtoday.my/news/11297/kuching-city-meet-penang-on-tired-legs-with-third-place-in-sight/"
-   },
-   {
-    "title": "Kuching City FC fight back to stun Star City in thriller",
-    "url": "https://theborneopost.com/2026/12/28/kuching-city-fc-fight-back-to-stun-star-city-in-thriller"
-   }
-  ],
-  "verdict": "against"
- },
- "Rangers v Dundee|Rangers": {
-  "at": "2026-12-30T06:06:30Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Rangers are without Dan Neil and Youssef Chermiti long-term and Daisuke Yokota is still recovering; Dundee are without Simon Murray and Finlay Robertson, with Brad Halliday also injured.",
-  "numbers": "Rangers are 1st with 48 points from 19 games, 41 scored and 16 conceded, and their last five league results are all wins. Dundee are 6th with 23 points from 20 games, 25 scored and 37 conceded, with last five results W L L W L.",
-  "reads": 1,
-  "reason": "Rangers, on 11 straight wins and four points clear at the top, host a Dundee side under interim boss David Longwell with several injured players missing.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Read Rangers: How to watch Rangers vs Dundee, team news",
-    "url": "https://readrangers.com/2026/12/29/how-to-watch-rangers-vs-dundee-tv-channel-kickoff-time-team-news"
-   },
-   {
-    "title": "Dave Sport: Rangers v Dundee injury news",
-    "url": "https://dave.sport/news/rangers-v-dundee-news/"
-   },
-   {
-    "title": "Sky Sports: Scottish Premiership Table",
-    "url": "https://www.skysports.com/scottish-premiership-table"
-   },
-   {
-    "title": "Goal: Rangers Tables & Standings 2026/2027",
-    "url": "https://www.goal.com/en-gb/team/rangers/table/cnnku8uihko7u4th0fms4pvg6"
-   }
-  ],
-  "verdict": "clear"
- },
- "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
-  "at": "2026-12-30T06:06:30Z",
-  "call": "banker",
-  "cleared": [
-   "absence"
-  ],
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Guilherme, Yuri C\u00e9sar and Juan Alvina are out, but Shabab have won most recent games without them, and no new line-up or late-injury report was found.",
-  "numbers": "Shabab Al Ahli: 4th, 22 points from 11 games (7W 1D 3L), 20 scored, 11 conceded, last five WLWWW. Kalba: 9th, 12 points from 11 games (3W 3D 5L), 15 scored, 22 conceded, last five WLLWD.",
-  "reads": 2,
-  "reason": "Shabab Al Ahli are fourth in the table and have won four of their last five without the injured trio, so no flag applies.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "Shabab Al Ahly: Table & Standings - 365Scores",
-    "url": "https://www.365scores.com/football/team/shabab-al-ahly-8347/standings"
-   },
-   {
-    "title": "Shabab AlAhli vs Ittihad Kalba FC Live Stream - Stats and Predictions",
-    "url": "https://www.footballstreams.com/matches/shabab-alahli-vs-ittihad-kalba-fc-20261030/"
-   }
-  ],
-  "verdict": "clear"
- },
- "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
-  "at": "2026-12-30T04:54:45Z",
+  "at": "2026-12-30T06:44:32Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Svay Rieng first, 27 points from 11, goal difference plus 23, last five W W D D D; Phnom Penh Crown seventh, three wins, five draws, three defeats.",
+  "numbers": "Al Jazira first on 27 points from 11, 21 scored and 7 conceded. Baniyas thirteenth on 9 points, 11 scored and 18 conceded.",
+  "reads": 1,
+  "reason": "Al Jazira top the league unbeaten and have won six in a row, while Baniyas sit thirteenth with two league wins.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Jazira vs Baniyas SC prediction",
+    "url": "https://www.soccervital.com/al-jazira-vs-baniyas-sc-soccer-prediction-jggaaa726.html"
+   },
+   {
+    "title": "Al Jazira - Baniyas",
+    "url": "https://oddspedia.com/football/al-jazira-baniyas-sc-141388"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kuching FA v Penang|Kuching FA": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "Line-ups not yet published; no injuries reported for either side.",
+  "numbers": "Kuching fourth on 18 points from 10, 24 scored and 14 conceded, last five WLLWL. Penang tenth on 7 points, 6 scored and 16 conceded.",
+  "reads": 2,
+  "reason": "Kuching have won only two of their last six, losing to Terengganu and Selangor, though Penang are eleventh.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kuching City v Penang preview",
+    "url": "https://www.voetbalwedden.net/wedstrijden/kuching-city-fc-penang-fc/voorbeschouwing"
+   },
+   {
+    "title": "Kuching FA vs Pulau Pinang prediction",
+    "url": "https://www.apwin.com/predictions/kuching-fa-vs-pulau-pinang-prediction-super-league-30-12-2026/"
+   },
+   {
+    "title": "Kuching FA vs Penang",
+    "url": "https://starting11.com/fixtures/kuching-fa-vs-penang"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Michigan Wolverines v Toledo Rockets|Michigan Wolverines": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Michigan 8-5, home 6-0. Toledo 6-6, away 3-4.",
+  "reads": 1,
+  "reason": "Michigan are 8-5 and unbeaten at home against a 6-6 Toledo side, favoured by about 24 points at Crisler; no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Toledo Rockets at Michigan Wolverines 2026-12-30",
+    "url": "https://www.sportbusy.com/games/ncaam/14605207-toledo-rockets-at-michigan-wolverines-2026-12-30/"
+   },
+   {
+    "title": "Toledo at Michigan: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/rockets-wolverines-2026-12-30/simulation"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Nebraska Cornhuskers v New Haven Chargers|Nebraska Cornhuskers": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Jacob Lanier out with a knee sprain since 25 November; Nebraska have won every game since.",
+  "numbers": "Nebraska 11-1, ranked 21st, wins over Creighton, Penn State and Missouri in December. New Haven's record not found.",
+  "reads": 1,
+  "reason": "Nebraska are ranked 21st at 11-1 with four straight wins, already winning without injured freshman Jacob Lanier.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 21 Huskers battle Knights Sunday afternoon",
+    "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon"
+   },
+   {
+    "title": "No. 21 Huskers return home to face Mount St. Mary's",
+    "url": "https://huskers.com/news/2026/12/15/no-21-huskers-return-home-to-face-mount-st-marys"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ohio State Buckeyes v Oregon Ducks|Ohio State Buckeyes": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "No injuries reported for either side.",
+  "numbers": "Ohio State 8-6, 7-2 at home, 1-1 in the Big Ten, four straight wins. Oregon 8-5, 0-2 in the Big Ten.",
+  "reads": 1,
+  "reason": "Ohio State are 8-6 against an 8-5 Oregon, so the records do not separate them despite the Buckeyes' four-game winning run.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oregon Ducks at Ohio State Buckeyes 2026-12-30",
+    "url": "https://www.sportbusy.com/games/ncaam/14525235-oregon-ducks-at-ohio-state-buckeyes-2026-12-30/"
+   },
+   {
+    "title": "Oregon at Ohio St: Box Score Simulation",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/ducks-buckeyes-2026-12-30/simulation"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Rangers v Dundee|Rangers": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "rotation",
+   "manager"
+  ],
+  "model": "desk",
+  "news": "Rangers without Chermiti, Neil and Yokota, all out during the winning run; Dundee missing Halliday, Robertson and Murray, Astley a doubt.",
+  "numbers": "Rangers top on 48 points from 19, 41 scored and 16 conceded, ten straight wins. Dundee sixth on 23 points from 20, won two of their last six.",
+  "reads": 1,
+  "reason": "Rangers face Celtic on Sunday, and Dundee are under interim boss David Longwell after Steven Pressley resigned two games ago.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rangers vs Dundee prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/rangers/preview/rangers-vs-dundee-prediction-team-news-lineups_611968.html"
+   },
+   {
+    "title": "Rangers vs Dundee prediction and betting tips",
+    "url": "https://footballgroundguide.com/mrfixitstips/football/previews/rangers-vs-dundee-prediction-and-betting-tips-30-12-26.html"
+   },
+   {
+    "title": "Rangers vs Dundee FC prediction",
+    "url": "https://footballpredictions.com/footballpredictions/scottish-premiership-predictions/rangers-vs-dundee-fc-prediction-30-12-2026/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Shabab Al Ahli fifth on 22 points from 11, 20 scored and 11 conceded, lost 2-1 to Al Wahda last time. Kalba ninth on 12 points, 15 scored and 22 conceded.",
+  "reads": 1,
+  "reason": "Shabab Al Ahli have won four of their last six and sit ten points clear of ninth-placed Kalba; no team news reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Al Ittihad Kalba v Shabab Al Ahli Dubai",
+    "url": "https://www.voetbalwedden.net/wedstrijden/al-ittihad-kalba-shabab-al-ahli-dubai-fc"
+   },
+   {
+    "title": "Predictz UAE Pro League pick",
+    "url": "https://www.predictz.com/us/picks/uae/pro-league/1224103/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
+  "at": "2026-12-30T06:44:32Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Svay Rieng first, 27 points from 11, 31 scored and 8 conceded, home 6 wins 2 draws. Phnom Penh Crown seventh on 14 points, 13 scored and 14 conceded.",
   "reads": 2,
   "reason": "Svay Rieng top the table unbeaten in eleven league games, while Phnom Penh Crown sit seventh; no team news reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "Cambodian Premier League",
-    "url": "https://cpl-cambodia.com/"
-   },
-   {
-    "title": "Preah Khan Reach Svay Rieng FC vs Phnom Penh Crown FC",
-    "url": "https://cpl-cambodia.com/match/962"
-   },
-   {
-    "title": "Svay Rieng vs Phnom Penh Prediction 30/12/2026",
-    "url": "https://scores24.live/en/soccer/m-29-11-2026-svay-rieng-phnom-penh-crown-prediction"
+    "title": "Svay Rieng vs Phnom Penh Crown prediction 30 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/svay-rieng-vs-phnom-penh-crown-predictions-tips-30-dec-2026/"
    }
   ],
   "verdict": "clear"
