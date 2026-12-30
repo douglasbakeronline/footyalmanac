@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-30T00:24:47Z",
+ "graded": "2026-12-30T00:57:24Z",
  "overall": {
   "groups": 144,
   "settled": 143,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 293,
-   "won": 255,
-   "rate": 0.8703,
-   "quoted": 0.8852,
-   "returned": 279.68,
-   "ret": -0.0455
+   "n": 295,
+   "won": 257,
+   "rate": 0.8712,
+   "quoted": 0.8854,
+   "returned": 281.83,
+   "ret": -0.0446
   },
   "notAtBook": {
    "n": 570,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 162,
-     "won": 147,
-     "rate": 0.9074,
-     "quoted": 0.9265,
-     "returned": 153.42,
-     "ret": -0.053
+     "n": 164,
+     "won": 149,
+     "rate": 0.9085,
+     "quoted": 0.9264,
+     "returned": 155.57,
+     "ret": -0.0514
     },
     "notAtBook": {
      "n": 536,
@@ -801,12 +801,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 278,
-   "landed": 234,
-   "rate": 0.8417,
-   "model": 0.8291,
-   "fair": 0.7984,
-   "zModel": 0.59
+   "legs": 280,
+   "landed": 236,
+   "rate": 0.8429,
+   "model": 0.8297,
+   "fair": 0.799,
+   "zModel": 0.61
   },
   "caution": {
    "legs": 155,
@@ -826,12 +826,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 264,
-    "landed": 225,
-    "rate": 0.8523,
-    "model": 0.8346,
-    "fair": 0.8048,
-    "zModel": 0.81
+    "legs": 266,
+    "landed": 227,
+    "rate": 0.8534,
+    "model": 0.8352,
+    "fair": 0.8054,
+    "zModel": 0.84
    },
    "caution": {
     "legs": 114,
