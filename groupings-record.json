@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-30T18:50:25Z",
+ "graded": "2026-12-30T21:11:14Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 299,
-   "won": 261,
-   "rate": 0.8729,
+   "n": 300,
+   "won": 262,
+   "rate": 0.8733,
    "quoted": 0.886,
-   "returned": 285.98,
-   "ret": -0.0435
+   "returned": 286.99,
+   "ret": -0.0434
   },
   "notAtBook": {
-   "n": 601,
-   "won": 563,
-   "rate": 0.9368,
-   "quoted": 0.9229
+   "n": 602,
+   "won": 564,
+   "rate": 0.9369,
+   "quoted": 0.923
   },
   "unchecked": {
    "n": 62,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 168,
-     "won": 153,
-     "rate": 0.9107,
-     "quoted": 0.9265,
-     "returned": 159.72,
-     "ret": -0.0493
+     "n": 169,
+     "won": 154,
+     "rate": 0.9112,
+     "quoted": 0.9264,
+     "returned": 160.73,
+     "ret": -0.0489
     },
     "notAtBook": {
-     "n": 567,
-     "won": 532,
-     "rate": 0.9383,
-     "quoted": 0.9256
+     "n": 568,
+     "won": 533,
+     "rate": 0.9384,
+     "quoted": 0.9257
     },
     "unchecked": {
      "n": 13,
@@ -777,15 +777,15 @@
    "ncaab|stony brook seawolves|monmouth hawks|2026-12-31": -1,
    "ncaab|queens university royals|austin peay governors|2026-12-31": -1,
    "ncaab|central arkansas bears|florida gulf coast eagles|2026-12-31": -1,
-   "ncaab|old dominion monarchs|ul monroe warhawks|2026-12-31": -1,
-   "ncaab|unc wilmington seahawks|campbell fighting camels|2026-12-31": -1,
+   "ncaab|old dominion monarchs|ul monroe warhawks|2026-12-31": 0,
+   "ncaab|unc wilmington seahawks|campbell fighting camels|2026-12-31": 0,
    "ncaab|william & mary tribe|drexel dragons|2026-12-31": -1,
    "ncaab|ut arlington mavericks|jacksonville dolphins|2026-12-31": -1,
-   "ncaab|sam houston bearkats|missouri state bears|2026-12-31": -1,
+   "ncaab|sam houston bearkats|missouri state bears|2026-12-31": 0,
    "ncaab|san diego state aztecs|life pacific warriors|2026-12-31": -1,
    "ncaab|cal state fullerton titans|uc san diego tritons|2026-12-31": -1,
    "ncaab|eastern washington eagles|southern utah thunderbirds|2026-12-31": -1,
-   "ncaab|gonzaga bulldogs|cornell big red|2027-01-01": -1,
+   "ncaab|gonzaga bulldogs|cornell big red|2027-01-01": 0,
    "ncaab|murray state racers|drake bulldogs|2027-01-01": -1,
    "rugby|zebre|glasgow warriors|2027-01-02": -1,
    "rugby|bordeaux begles|perpignan|2027-01-02": -1,
@@ -801,12 +801,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 319,
-   "landed": 272,
-   "rate": 0.8527,
-   "model": 0.8387,
-   "fair": 0.8076,
-   "zModel": 0.71
+   "legs": 321,
+   "landed": 274,
+   "rate": 0.8536,
+   "model": 0.8394,
+   "fair": 0.8086,
+   "zModel": 0.73
   },
   "caution": {
    "legs": 159,
@@ -826,12 +826,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 305,
-    "landed": 263,
-    "rate": 0.8623,
-    "model": 0.844,
-    "fair": 0.8137,
-    "zModel": 0.93
+    "legs": 307,
+    "landed": 265,
+    "rate": 0.8632,
+    "model": 0.8446,
+    "fair": 0.8147,
+    "zModel": 0.94
    },
    "caution": {
     "legs": 118,
