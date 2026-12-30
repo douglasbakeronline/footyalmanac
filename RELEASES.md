@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-office-key-branch-safe: Jade's lost office runs fixed (tag pending)
+
+**What changed:** nothing a reader sees. The HQ planner named a task `hq-band-groups-card 2x`, with a space. Git refuses a space in a branch name, so each time Jade (accas) finished that task the push failed, the work was lost and the sprint was marked failed. With no pull request the task never started its seven days' rest, so it was picked again. `pick_task.safe_key` now turns such a key into `hq-band-groups-card-2x` when the backlog is read.
+**Evidence:** all nine failed office sprints from 22 to 30 Dec 2026 stopped on this one branch name ("is not a valid branch name"); no other agent failed in them. Every key in HQ's 29 Dec backlog now gives a valid branch; two new tests in `tests/test_pick_task.py`, failing before the change.
+**Files:** `agents/pick_task.py`, `tests/test_pick_task.py`, `RELEASES.md`.
+**Not changed:** which tasks are picked or their order, the merge gate, the workflows, any model number, the Card (still stopped).
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-30-tennis-reserve-read: Tennis reserve shortfall read, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.

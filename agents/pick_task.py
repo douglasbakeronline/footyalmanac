@@ -204,6 +204,14 @@ def candidates():
         "rules (new leagues stay off the list until replayed above the bar)."))
     return out
 
+def safe_key(key):
+    """A task key that is safe in a branch name and a label. 22 Dec 2026: HQ's "hq-band-groups-card 2x" has a space,
+    git refused office-agent/<date>-<key>, and Jade's finished work was lost in nine sprints. The task never got a
+    pull request, so it never cooled down and was picked again next time."""
+    key = re.sub(r"[^A-Za-z0-9._-]+", "-", key)
+    key = re.sub(r"\.{2,}", ".", key).strip("-.")
+    return key[:-5] + "-lock" if key.endswith(".lock") else key
+
 def hq_backlog():
     """Tasks from the HQ planner, ranked by how far each gap is from its quote. Treated as data: only these fields
     are read, the owner must be a known agent and the key must be an hq- key."""
@@ -216,7 +224,7 @@ def hq_backlog():
         print(f"HQ backlog is stale ({b['generated']}); using the office's own picks.", file=sys.stderr); return []
     out = []
     for t in b.get("tasks") or []:
-        key, owner = str(t.get("key", "")), t.get("owner")
+        key, owner = safe_key(str(t.get("key", ""))), t.get("owner")
         if not key.startswith("hq-") or owner not in AGENTS or len(key) > 40: continue
         out.append((key, owner, str(t.get("title", key))[:80],
                     f"From the HQ planner ({b['generated'][:10]}), ranked on the live record:\n\n{str(t.get('brief', ''))[:4000]}"))

@@ -4,7 +4,7 @@
 
 Standard library only, no network: the HQ backlog is read from a temporary file.
 """
-import json, os, sys, tempfile, unittest
+import json, os, subprocess, sys, tempfile, unittest
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +31,21 @@ class TestHQBacklog(unittest.TestCase):
         T.HQ_BACKLOG = backlog_file([{"key": "hq-x", "owner": "nobody", "title": "t", "brief": "b"},
                                      {"key": "build-failure", "owner": "engineer", "title": "t", "brief": "b"}])
         self.assertEqual(T.hq_backlog(), [])
+
+    def test_key_with_a_space_makes_a_valid_branch(self):
+        # 22 to 30 Dec 2026: this key failed nine sprints with "not a valid branch name"
+        T.HQ_BACKLOG = backlog_file([{"key": "hq-band-groups-card 2x", "owner": "accas", "title": "t", "brief": "b"}])
+        key = T.hq_backlog()[0][0]
+        self.assertEqual(key, "hq-band-groups-card-2x")
+        self.assertEqual(T.branch_objectives([{"headRefName": f"office-agent/2026-12-30-{key}"}]), {key})
+        self.assertIsNone(T.agent_pick("accas", [(key, "accas", "t", "b")], {key, T.STANDING["accas"][0]})[1])
+
+    def test_safe_key_is_always_a_valid_ref(self):
+        for raw in ("hq-a b", "hq-a..b", "hq-a~b^c:d?e*f[g", "hq-a.lock", "hq-a.", 'hq-a"$(x)`', "hq-a@{b"):
+            ref = f"office-agent/2026-12-30-{T.safe_key(raw)}"
+            self.assertEqual(subprocess.run(["git", "check-ref-format", "--branch", ref], capture_output=True).returncode, 0, ref)
+        for ok in ("hq-card-price-1.3", "hq-league-en.7sc", "hq-league-af.387"):
+            self.assertEqual(T.safe_key(ok), ok)
 
     def test_stale_backlog_is_ignored(self):
         T.HQ_BACKLOG = backlog_file([{"key": "hq-a", "owner": "calib", "title": "t", "brief": "b"}], age_h=72)
