@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30: Past days show what the Daily List showed (tag pending)
+
+**What changed:** At a glance, a past day's rows and counts, How it went and the Analysis page's list strip leave off the college basketball picks the list itself left off that day (under 1.05, unpriced or tiered Leave out). Past days open As shown; Today's bar is a tap away.
+**Evidence:** 288 day, band and view combinations with dots and rows identical; the rule gives the live list exactly on 30 Dec and keeps 238 of 241 emailed picks. `claude/glance-as-shown-2026-12-30.md`.
+**Files:** daylist.py, index.html, analysis.html, tests/test_glance_as_shown.py, CLAUDE.md, the note.
+**Not changed:** any pick, flag, grade or all-time record.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-30-office-key-branch-safe: Jade's lost office runs fixed (tag pending)
 
 **What changed:** nothing a reader sees. The HQ planner named a task `hq-band-groups-card 2x`, with a space. Git refuses a space in a branch name, so each time Jade (accas) finished that task the push failed, the work was lost and the sprint was marked failed. With no pull request the task never started its seven days' rest, so it was picked again. `pick_task.safe_key` now turns such a key into `hq-band-groups-card-2x` when the backlog is read.
