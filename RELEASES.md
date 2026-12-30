@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-card-tennis-legs-read: Tennis group legs 31 of 49 v 37 read, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** `cardLegsBySport.tennis` 26 legs 12 v 19.52 (z -3.45); at the 75% floor 16 legs, 10 v 12.72 (z -1.69), tripwire not fired. Cells by tier, band, side or price hold 2 to 6 legs; no priced tennis history exists to run Rule 3's gates.
+**Files:** `claude/card-tennis-legs-stopped-2026-12-30.md`, `RELEASES.md`.
+**Not changed:** every Card constant (the Card is stopped, Douglas, 24 Dec), the Daily List's tennis.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-30-bookmaker-corrected-football: Shorter reserve, football rated from the bookmakers, no Strong where they disagree, Scale's 1.30 limit (tag pending)
 
 **What changed:** from games on 31 December. (1) The reserve shows only picks priced 1.30 or shorter, or rated 85%+ while unpriced. (2) A football league game's rating follows the bookmakers' chances once they are up, with the model's own number beside it; cups stay on the model. (3) A pick the bookmakers rate 10+ points under the model is never Strong, never a Banker, never starred and never a leg of a slip the site builds. (4) On trial, every Scale group leg must be priced 1.30 or shorter to win its match.
