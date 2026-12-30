@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-card-2x-gap-read: Card 2x gap read, no change (tag pending)
+
+**What changed:** a note only. The Card 2x shortfall (15 of 63 v 24.0, z -2.36) is the small leg-level shortfall (121 of 189 legs) compounded, spread over every sport, not a correlated cluster.
+**Evidence:** `groupings-record.json` legs by sport; earlier replays of price caps, maximin, fair-chance choice and the competition cap, none passing the gates.
+**Files:** claude/card-2x-gap-read-2026-12-30.md, RELEASES.md.
+**Not changed:** any Card constant or the stopped Card (Douglas, 24 Dec 2026).
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-30-masthead-count: The header counts the list as shown (tag pending)
 
 **What changed:** the header's Daily List count matches the list below it. It had counted college basketball picks tiered Leave out, which the list drops (8 against 6 on 30 Dec).
