@@ -1,149 +1,199 @@
 {
  "Al-Jazira v Baniyas|Al-Jazira": {
-  "at": "2026-12-30T11:10:20Z",
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
+  "model": "desk",
   "news": "nothing significant",
-  "numbers": "Al Jazira: top of the table, 27 points from 11 games (8 wins, 3 draws), 21 scored, 7 conceded, five straight wins in all competitions. Baniyas: 13th with 9 points from the same games, last six D L W W L D, and five home defeats in six.",
+  "numbers": "Al Jazira won their last five, Vinicius Mello seven goals; Baniyas D L W W L in their last five.",
   "reads": 2,
   "reason": "Al Jazira top the league unbeaten and have won six in a row, while Baniyas sit thirteenth with two league wins.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Jazira vs Baniyas: unbeaten leaders back at home",
-    "url": "https://jadwallive.com/en/news/22798"
-   },
-   {
-    "title": "Al Jazira Club vs Baniyas Club Prediction",
-    "url": "https://predict.7msport.com/en/data/5187313.shtml"
-   },
-   {
-    "title": "Al Jazira vs Baniyas Prediction 30/12/2026",
-    "url": "https://scores24.live/en/soccer/m-01-11-2026-al-jazira-baniyas-prediction"
+    "title": "Al Jazira v Baniyas match facts",
+    "url": "https://www.fotmob.com/livescores/3404829/matchfacts/baniyas-vs-al-jazira"
    }
   ],
   "verdict": "clear"
  },
  "Chicago Bulls v Boston Celtics|Boston Celtics": {
-  "at": "2026-12-30T11:10:20Z",
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Devin Carter (Boston) is a game-time decision with a wrist issue, and Nic Claxton (Chicago) is out with a hamstring injury; Jalen Smith is also out for Chicago.",
-  "numbers": "Celtics: 24-8, first in the East, 10-0 in their last 10, scoring 114.8 and allowing 104.4 per game. Bulls: 13-18, ninth in the East, scoring about 115.5 and allowing 118.7 per game; their last six were roughly 3-3 in a results log that is about a week old.",
+  "model": "desk",
+  "news": "Bulls without Jalen Smith; Nic Claxton day to day; Celtics report no injuries.",
+  "numbers": "Celtics 24-8, first in the East, ten of ten in their last ten; Bulls 13-18, lost at Atlanta on 29 December, five of their last ten won.",
   "reads": 1,
-  "reason": "Celtics sit 24-8 on a 12-game streak; Bulls missing Nic Claxton; no flag applies to Boston.",
+  "reason": "Boston have won twelve straight with a clean injury report and a day's rest, while Chicago are on the second night of a back-to-back.",
   "rule": 2,
   "sources": [
    {
-    "title": "Boston Celtics vs. Chicago Bulls (Dec 30, 2026) Live Score - ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
+    "title": "Celtics at Bulls, Wed Dec 30",
+    "url": "https://hoopsnightly.com/games/2026-12-30-bos-at-chi"
    },
    {
-    "title": "NBA Team Standings & Stats",
-    "url": "https://www.nba.com/standings"
+    "title": "Celtics vs Bulls prediction and odds, December 30",
+    "url": "https://statz.ai/nba/news/boston-celtics-vs-chicago-bulls-prediction-picks-odds-december-30-2026"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Cleveland State Vikings v Wright State Raiders|Wright State Raiders": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Wright State 9-5, 1-1 in the Horizon League, lost at Miami Ohio and to Temple last; Cleveland State 6-7, 1-1, lost at Pittsburgh and Oregon State.",
+  "reads": 1,
+  "reason": "Wright State are 9-5 against a 6-7 Cleveland State side beaten 92-49 at Pittsburgh in their last game; no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "MBB Preview: Raiders End 2026 At Cleveland State",
+    "url": "https://wsuraiders.com/news/2026/12/28/mens-basketball-mbb-preview-raiders-end-2026-at-cleveland-state"
    },
    {
-    "title": "Boston Celtics Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
-   },
-   {
-    "title": "Chicago Bulls vs Atlanta Hawks Prediction, Picks & Odds",
-    "url": "https://sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-atlanta-hawks-prediction-odds-6020024"
+    "title": "Cleveland State Men's Basketball Returns to League Play With Wright State",
+    "url": "https://csuvikings.com/news/2026/12/29/cleveland-state-mens-basketball-returns-to-league-play-with-wright-state.aspx"
    }
   ],
   "verdict": "clear"
  },
  "Dayton Flyers v La Salle Explorers|Dayton Flyers": {
-  "at": "2026-12-30T11:10:20Z",
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Malcolm Thomas and Cody Peck were out with injuries in the latest report I found (Dec 19), and I found no confirmed line-up for this game.",
-  "numbers": "Dayton is 7-7 with 21 table points and La Salle is 8-6 with 22. Over their last 10, Dayton has allowed 67.1 points a game and La Salle has scored 76.9; I could not confirm either side's exact last six.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Dayton 7-7, La Salle 8-6, both 0-0 in the Atlantic 10; La Salle lost 78-49 at BYU last time out; Dayton favoured by 10.5.",
   "reads": 1,
-  "reason": "Dayton (7-7) sits behind La Salle (8-6) in the table, and Malcolm Thomas and Cody Peck were recently sidelined; one flag, not for an accumulator.",
+  "reason": "Dayton are only 7-7 this season, a worse record than La Salle at 8-6, who won at UD Arena last season.",
   "rule": 2,
   "sources": [
    {
-    "title": "La Salle Explorers vs Dayton Flyers Prediction & Odds \u2013 December 30, 2026",
-    "url": "https://bangthebook.com/la-salle-explorers-vs-dayton-flyers-prediction-2026-12-30/"
+    "title": "Explorers Begin Atlantic 10 Play Wednesday Night At Dayton",
+    "url": "https://goexplorers.com/news/2026/12/29/mens-basketball-explorers-begin-atlantic-10-play-wednesday-night-at-dayton.aspx"
    },
    {
-    "title": "Dayton vs La Salle Prediction Today",
-    "url": "https://scores24.live/en/basketball/m-31-12-2026-dayton-flyers-la-salle-explorers-prediction"
-   },
-   {
-    "title": "Dayton basketball: Joseph hot again, but Flyers trail Liberty at halftime",
-    "url": "https://www.daytondailynews.com/sports/dayton-basketball-joseph-hot-again-but-flyers-trail-liberty-at-halftime/article_05af8e25-234d-5109-92b4-a878f18b537e.html"
+    "title": "La Salle vs. Dayton Predictions, Dec. 30",
+    "url": "https://foxphlgambler.iheart.com/content/2026-12-30-la-salle-vs-dayton-predictions-dec-30/"
    }
   ],
   "verdict": "caution"
  },
  "Detroit Pistons v New Orleans Pelicans|Detroit Pistons": {
-  "at": "2026-12-30T11:10:20Z",
-  "call": "avoid",
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
+  "call": "doubt",
   "flags": [
    "absence"
   ],
-  "model": "claude-haiku-5-5",
-  "news": "Cunningham (knee), Collins (ankle) and Prince (knee) are ruled out for Detroit, with Jalen Duren and Tolu Smith listed questionable.",
-  "numbers": "Detroit are 19-13 and first in the Central Division, scoring about 111 and conceding about 108 per game on a 17-13 snapshot. New Orleans are 8-26, and I could not confirm either side's last six results.",
+  "model": "desk",
+  "news": "Cade Cunningham out with right knee tendinopathy, John Collins and Taurean Prince out, Jalen Duren questionable; Saddiq Bey questionable for New Orleans.",
+  "numbers": "Pistons 19-13, three wins in their last five; Pelicans 8-26, thirteenth in the West, lost eight in a row.",
   "reads": 1,
-  "reason": "Cade Cunningham, John Collins and Taurean Prince are all out for Detroit, and Pelicans' Bennedict Mathurin is also out.",
+  "reason": "Detroit are without Cade Cunningham, John Collins and Taurean Prince, with Jalen Duren questionable, though New Orleans have lost eight straight.",
   "rule": 2,
   "sources": [
    {
-    "title": "Pelicans vs. Pistons: Injury Report, Game Preview 12/30/2026",
+    "title": "Pelicans vs. Pistons: Injury Report, Game Preview",
     "url": "https://www.nba.com/pelicans/news/pelicans-vs-pistons-injury-report-game-preview-12-30-2026"
    },
    {
-    "title": "Preview: New Orleans Pelicans vs. Detroit Pistons: Player props, injury report and prediction",
-    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/new-orleans-pelicans-vs-detroit-pistons-player-props-injury-report-and-prediction--nba_612016.html"
-   },
-   {
-    "title": "Detroit Pistons Scores, Stats and Highlights - ESPN",
-    "url": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
-   },
-   {
-    "title": "Pelicans vs. Pistons Injury Report - Dec. 30",
-    "url": "https://www.newsbreak.com/iheartsports-399562707/5098061623085-pelicans-vs-pistons-injury-report-dec-30"
+    "title": "Pelicans try to snap an eight-game skid at Pistons without Cunningham",
+    "url": "https://hoopsnightly.com/games/2026-12-30-nop-at-det"
    }
   ],
-  "verdict": "against"
+  "verdict": "caution"
  },
  "George Mason Patriots v Richmond Spiders|George Mason Patriots": {
-  "at": "2026-12-30T11:10:20Z",
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Emmanuel Kanga (knee) is out for the rest of the season, but George Mason has won since he was sidelined; Richmond has had nine days' rest, George Mason three.",
-  "numbers": "George Mason is 12-2 overall, 10-0 at home, with five straight wins. Richmond is 9-5 overall and 1-3 away; their last game was a 100-76 win over Lafayette. Points for and against, league table positions and each side's last six results were not confirmed in the pages I found.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "George Mason 12-2, last out 93-33 over McDaniel; Richmond 9-5, six wins in their last eight.",
   "reads": 1,
-  "reason": "No flags: George Mason is 12-2 and 10-0 at home, and it has won recent games without Emmanuel Kanga, who is out for the season.",
+  "reason": "George Mason are 12-2 on five straight wins and host Richmond at EagleBank Arena; no injuries reported.",
   "rule": 2,
   "sources": [
    {
-    "title": "Richmond vs. George Mason Odds & Prediction, Dec 30",
+    "title": "Preview: Men's Basketball Opens A10 Play at George Mason",
+    "url": "https://richmondspiders.com/news/2026/12/29/preview-mens-basketball-opens-a10-play-at-george-mason"
+   },
+   {
+    "title": "Richmond vs. George Mason, Dec 30",
     "url": "https://kalshi.com/markets/kxncaambgame/richmond-vs-george-mason/kxncaambgame-26dec30richgmu"
-   },
-   {
-    "title": "Richmond vs George Mason Basketball Prediction",
-    "url": "https://bangthebook.com/richmond-spiders-vs-george-mason-patriots-prediction-2026-12-30/"
-   },
-   {
-    "title": "Emmanuel Kanga to Miss Remainder of 2026-27 Season - George Mason University Athletics",
-    "url": "https://gomason.com/news/2026/12/19/mens-basketball-emmanuel-kanga-to-miss-remainder-of-2026-27-season.aspx"
-   },
-   {
-    "title": "George Mason vs. Bryant: Tuesday Tipoff, TV, Game Preview",
-    "url": "https://bvmsports.com/2026/12/21/george-mason-vs-bryant-tuesday-tipoff-tv-game-preview/"
    }
   ],
   "verdict": "clear"
+ },
+ "Georgia Tech Yellow Jackets v Duke Blue Devils|Duke Blue Devils": {
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "desk",
+  "news": "Patrick Ngongba out with a high ankle sprain since 15 December; Maxime Meyer out after hip surgery.",
+  "numbers": "Duke have won eight straight, averaging 82 points and conceding 63; Georgia Tech score 81 and concede 79 a game; Duke favoured by about 19.",
+  "reads": 1,
+  "reason": "Leading scorer Patrick Ngongba misses a third straight game for Duke's road ACC opener at Georgia Tech, and Maxime Meyer is out for the season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Major Injury Update Revealed for Duke's Patrick Ngongba Before ACC Opener",
+    "url": "https://www.si.com/college/duke/blue-devils-major-injury-update-revealed-patrick-ngongba-before-opener"
+   },
+   {
+    "title": "Patrick Ngongba II out for Duke basketball vs Georgia Tech",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/patrick-ngongba-ii-duke-basketball-010806143.html"
+   },
+   {
+    "title": "Duke at Georgia Tech: Matchup Stats",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/blue-devils-yellow-jackets-2026-12-30/stats"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Golden State Warriors v Houston Rockets|Houston Rockets": {
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "desk",
+  "news": "Warriors list Curry, Butler, Moody, Porzingis and others out; Houston have no injuries.",
+  "numbers": "Rockets 22-9, third in the West, lost their last two; Warriors 16-17, eleventh, won three of their last ten.",
+  "reads": 1,
+  "reason": "Houston play the second night of a back-to-back after an 18-point loss at the Lakers, though Golden State are without Stephen Curry and several others.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rockets at Warriors, Wed Dec 30",
+    "url": "https://hoopsnightly.com/games/2026-12-30-hou-at-gsw"
+   },
+   {
+    "title": "Rockets vs Warriors prediction and odds, December 30",
+    "url": "https://statz.ai/nba/news/houston-rockets-vs-golden-state-warriors-prediction-picks-odds-december-30-2026"
+   },
+   {
+    "title": "Stephen Curry final injury report for Warriors vs Rockets",
+    "url": "https://basketnews.com/news-262116-stephen-curry-unfortunate-final-injury-report-for-warriors-vs-rockets.html"
+   }
+  ],
+  "verdict": "caution"
  },
  "Kuching FA v Penang|Kuching FA": {
   "at": "2026-12-30T06:44:32Z",
@@ -174,22 +224,63 @@
   ],
   "verdict": "caution"
  },
+ "Little Rock Trojans v Stetson Hatters|Little Rock Trojans": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Little Rock 5-9, lost to Memphis, Kansas State, Southern Illinois and Arkansas State in their last five; Stetson 4-11, lost four of their last five.",
+  "reads": 1,
+  "reason": "Little Rock are 5-9, ninth in the WAC, and have won one of their last five, though Stetson are 4-11.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Stetson vs. Little Rock Predictions, Dec. 30",
+    "url": "https://1230thegambler.iheart.com/content/2026-12-30-stetson-vs-little-rock-predictions-dec-30/"
+   },
+   {
+    "title": "Stetson vs. Little Rock, December 30, 2026",
+    "url": "https://www.foxsports.com/college-basketball/stetson-hatters-vs-little-rock-trojans-dec-30-2026-game-boxscore-266908"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Memphis Tigers v East Carolina Pirates|Memphis Tigers": {
+  "at": "2026-12-30T12:45:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Starting centre Nemanja Popovic has missed three games injured; no other confirmed absences.",
+  "numbers": "Memphis 8-5 with wins over Iowa State and Louisville; East Carolina 5-8, beaten at Appalachian State and by Campbell in overtime.",
+  "reads": 1,
+  "reason": "Memphis host East Carolina at FedExForum after beating Little Rock by 35, while East Carolina have lost two straight and not played for twelve days.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Memphis Opens Conference with 8:30 p.m. Tip Wednesday against ECU",
+    "url": "https://gotigersgo.com/news/2026/12/29/mens-basketball-memphis-opens-conference-with-8-30-pm-tip-wednesday-against-ecu"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Michigan Wolverines v Toledo Rockets|Michigan Wolverines": {
-  "at": "2026-12-30T06:44:32Z",
+  "at": "2026-12-30T12:45:05Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Michigan 8-5, home 6-0. Toledo 6-6, away 3-4.",
-  "reads": 1,
+  "numbers": "Michigan 8-5 and unbeaten at home per the earlier read; Toledo 6-6; the line is Michigan by 23.5.",
+  "reads": 2,
   "reason": "Michigan are 8-5 and unbeaten at home against a 6-6 Toledo side, favoured by about 24 points at Crisler; no injuries reported.",
   "rule": 2,
   "sources": [
-   {
-    "title": "Toledo Rockets at Michigan Wolverines 2026-12-30",
-    "url": "https://www.sportbusy.com/games/ncaam/14605207-toledo-rockets-at-michigan-wolverines-2026-12-30/"
-   },
    {
     "title": "Toledo at Michigan: Box Score Simulation",
     "url": "https://www.teamrankings.com/ncaa-basketball/matchup/rockets-wolverines-2026-12-30/simulation"
@@ -198,24 +289,24 @@
   "verdict": "clear"
  },
  "Nebraska Cornhuskers v New Haven Chargers|Nebraska Cornhuskers": {
-  "at": "2026-12-30T06:44:32Z",
+  "at": "2026-12-30T12:45:05Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Jacob Lanier out with a knee sprain since 25 November; Nebraska have won every game since.",
-  "numbers": "Nebraska 11-1, ranked 21st, wins over Creighton, Penn State and Missouri in December. New Haven's record not found.",
-  "reads": 1,
+  "news": "Jacob Lanier still out with a knee sprain since late November; nothing new from the last day.",
+  "numbers": "Nebraska 12-1, five straight wins including 99-57 v FDU; New Haven 6-8, lost last three including 46-82 at Boston College.",
+  "reads": 2,
   "reason": "Nebraska are ranked 21st at 11-1 with four straight wins, already winning without injured freshman Jacob Lanier.",
   "rule": 2,
   "sources": [
    {
-    "title": "No. 21 Huskers battle Knights Sunday afternoon",
-    "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon"
+    "title": "No. 20 Huskers Host New Haven Wednesday Afternoon",
+    "url": "https://huskers.com/news/2026/12/29/no-20-huskers-host-new-haven-wednesday-afternoon"
    },
    {
-    "title": "No. 21 Huskers return home to face Mount St. Mary's",
-    "url": "https://huskers.com/news/2026/12/15/no-21-huskers-return-home-to-face-mount-st-marys"
+    "title": "New Haven v Nebraska matchup",
+    "url": "https://www.covers.com/sport/basketball/ncaab/matchup/384433"
    }
   ],
   "verdict": "clear"
@@ -275,6 +366,25 @@
   ],
   "verdict": "against"
  },
+ "Saint Joseph's Hawks v Rhode Island Rams|Saint Joseph's Hawks": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "nothing found",
+  "numbers": "Not found.",
+  "reads": 1,
+  "reason": "No current records, form or team news found for Saint Joseph's or Rhode Island beyond a market price.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Rhode Island vs. Saint Joseph's, Dec 30",
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec30urijoes"
+   }
+  ],
+  "verdict": "unread"
+ },
  "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
   "at": "2026-12-30T06:44:32Z",
   "by": "desk",
@@ -298,6 +408,27 @@
   ],
   "verdict": "clear"
  },
+ "St. Bonaventure Bonnies v VCU Rams|VCU Rams": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Benjamin Bill returned for St. Bonaventure after missing two games; no absences listed for VCU.",
+  "numbers": "VCU 10-3, seven wins in their last eight, Blake Harper 19.2 points a game; St. Bonaventure 10-4, beat Roberts Wesleyan 88-41 on Monday.",
+  "reads": 1,
+  "reason": "VCU's 10-3 record is barely better than St. Bonaventure's 10-4, and the Bonnies have Benjamin Bill back for the home conference opener.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Men's Basketball Opens Atlantic 10 Play Against Preseason Favorite VCU Wednesday",
+    "url": "https://gobonnies.com/news/2026/12/29/mens-basketball-mens-basketball-opens-atlantic-10-play-against-preseason-favorite-vcu-wednesday.aspx"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
   "at": "2026-12-30T06:44:32Z",
   "by": "desk",
@@ -313,6 +444,113 @@
    {
     "title": "Svay Rieng vs Phnom Penh Crown prediction 30 Dec 2026",
     "url": "https://footballpredictions.ai/football-predictions/svay-rieng-vs-phnom-penh-crown-predictions-tips-30-dec-2026/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UT Martin Skyhawks v Morehead State Eagles|UT Martin Skyhawks": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UT Martin 9-7, lost 98-79 at Davidson last time; Morehead State 7-8, four wins in their last five, Clayton Parker leads the conference in scoring.",
+  "reads": 1,
+  "reason": "UT Martin open conference play at home at 9-7 against a 7-8 Morehead State side; no injuries reported for either.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Skyhawks Open Ohio Valley Conference Slate With Home Matchup Against Morehead State",
+    "url": "https://utmsports.com/news/2026/12/29/mens-basketball-skyhawks-open-ohio-valley-conference-slate-tomorrow-with-home-matchup-against-morehead-state"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "VMI Keydets v Furman Paladins|Furman Paladins": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Furman 12-3, 2-1 in the SoCon, Marcus Kell 14.4 points a game; VMI 8-6, 1-1; Furman favoured by about seven.",
+  "reads": 1,
+  "reason": "Furman are 12-3 and 2-1 in the Southern Conference, visiting an 8-6 VMI side; no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Furman vs. VMI Predictions, Dec. 30",
+    "url": "https://1049foxsports.iheart.com/content/2026-12-30-furman-vs-vmi-predictions-dec-30/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Waterhouse v Chapelton|Waterhouse": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing found",
+  "numbers": "Waterhouse third, 26 points, 28 scored and 5 conceded; Chapelton eleventh, 16 points, 10 scored and 23 conceded.",
+  "reads": 1,
+  "reason": "Waterhouse sit third with one defeat in thirteen and five goals conceded, against eleventh-placed Chapelton with six defeats.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Jamaica Premier League",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Jamaica_Premier_League"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Wisconsin Badgers v Colorado State Rams|Wisconsin Badgers": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Josh Manchester, Jackson Ball and Jack Janicki out for the season; Braeden Carrington's knock in mid-December expected to cost little time.",
+  "numbers": "Wisconsin 8-5, 1-1 in the Big Ten, beat Auburn and Purdue Fort Wayne last; Colorado State three wins in their last five, losses to Nevada and at Colorado.",
+  "reads": 1,
+  "reason": "Wisconsin are 6-1 at the Kohl Center and won their last two, against a Colorado State side that has split its recent games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Wisconsin Badgers men's basketball team",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Wisconsin_Badgers_men%27s_basketball_team"
+   },
+   {
+    "title": "Greg Gard has positive injury update on Braeden Carrington",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/greg-gard-positive-injury-wisconsin-135758586.html"
+   },
+   {
+    "title": "Rams, Badgers Battle in Madison",
+    "url": "https://csurams.com/news/2026/12/29/mens-basketball-rams-badgers-battle-in-madison"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Wofford Terriers v Tennessee Tech Golden Eagles|Tennessee Tech Golden Eagles": {
+  "at": "2026-12-30T12:48:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Tennessee Tech 12-3, 3-0 in the SoCon, five wins in their last six with the only loss at Arizona; Wofford's record not found.",
+  "reads": 1,
+  "reason": "Tennessee Tech are 12-3 and unbeaten in the Southern Conference after beating Mercer and The Citadel, and are favoured by about ten at Wofford.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "2026-27 Men's Basketball Schedule, Tennessee Tech",
+    "url": "https://ttusports.com/sports/mens-basketball/schedule"
+   },
+   {
+    "title": "SoCon Basketball Predictions, December 30",
+    "url": "https://www.bleachernation.com/picks/2026/12/30/socon-basketball-predictions-computer-picks-and-best-bets-december-30/"
    }
   ],
   "verdict": "clear"
