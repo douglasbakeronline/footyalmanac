@@ -1,23 +1,146 @@
 {
  "Al-Jazira v Baniyas|Al-Jazira": {
-  "at": "2026-12-30T06:44:32Z",
-  "by": "desk",
+  "at": "2026-12-30T11:10:20Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
+  "model": "claude-haiku-5-5",
   "news": "nothing significant",
-  "numbers": "Al Jazira first on 27 points from 11, 21 scored and 7 conceded. Baniyas thirteenth on 9 points, 11 scored and 18 conceded.",
-  "reads": 1,
+  "numbers": "Al Jazira: top of the table, 27 points from 11 games (8 wins, 3 draws), 21 scored, 7 conceded, five straight wins in all competitions. Baniyas: 13th with 9 points from the same games, last six D L W W L D, and five home defeats in six.",
+  "reads": 2,
   "reason": "Al Jazira top the league unbeaten and have won six in a row, while Baniyas sit thirteenth with two league wins.",
   "rule": 2,
   "sources": [
    {
-    "title": "Al Jazira vs Baniyas SC prediction",
-    "url": "https://www.soccervital.com/al-jazira-vs-baniyas-sc-soccer-prediction-jggaaa726.html"
+    "title": "Al Jazira vs Baniyas: unbeaten leaders back at home",
+    "url": "https://jadwallive.com/en/news/22798"
    },
    {
-    "title": "Al Jazira - Baniyas",
-    "url": "https://oddspedia.com/football/al-jazira-baniyas-sc-141388"
+    "title": "Al Jazira Club vs Baniyas Club Prediction",
+    "url": "https://predict.7msport.com/en/data/5187313.shtml"
+   },
+   {
+    "title": "Al Jazira vs Baniyas Prediction 30/12/2026",
+    "url": "https://scores24.live/en/soccer/m-01-11-2026-al-jazira-baniyas-prediction"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Chicago Bulls v Boston Celtics|Boston Celtics": {
+  "at": "2026-12-30T11:10:20Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Devin Carter (Boston) is a game-time decision with a wrist issue, and Nic Claxton (Chicago) is out with a hamstring injury; Jalen Smith is also out for Chicago.",
+  "numbers": "Celtics: 24-8, first in the East, 10-0 in their last 10, scoring 114.8 and allowing 104.4 per game. Bulls: 13-18, ninth in the East, scoring about 115.5 and allowing 118.7 per game; their last six were roughly 3-3 in a results log that is about a week old.",
+  "reads": 1,
+  "reason": "Celtics sit 24-8 on a 12-game streak; Bulls missing Nic Claxton; no flag applies to Boston.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Boston Celtics vs. Chicago Bulls (Dec 30, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
+   },
+   {
+    "title": "NBA Team Standings & Stats",
+    "url": "https://www.nba.com/standings"
+   },
+   {
+    "title": "Boston Celtics Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
+   },
+   {
+    "title": "Chicago Bulls vs Atlanta Hawks Prediction, Picks & Odds",
+    "url": "https://sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-atlanta-hawks-prediction-odds-6020024"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Dayton Flyers v La Salle Explorers|Dayton Flyers": {
+  "at": "2026-12-30T11:10:20Z",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Malcolm Thomas and Cody Peck were out with injuries in the latest report I found (Dec 19), and I found no confirmed line-up for this game.",
+  "numbers": "Dayton is 7-7 with 21 table points and La Salle is 8-6 with 22. Over their last 10, Dayton has allowed 67.1 points a game and La Salle has scored 76.9; I could not confirm either side's exact last six.",
+  "reads": 1,
+  "reason": "Dayton (7-7) sits behind La Salle (8-6) in the table, and Malcolm Thomas and Cody Peck were recently sidelined; one flag, not for an accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "La Salle Explorers vs Dayton Flyers Prediction & Odds \u2013 December 30, 2026",
+    "url": "https://bangthebook.com/la-salle-explorers-vs-dayton-flyers-prediction-2026-12-30/"
+   },
+   {
+    "title": "Dayton vs La Salle Prediction Today",
+    "url": "https://scores24.live/en/basketball/m-31-12-2026-dayton-flyers-la-salle-explorers-prediction"
+   },
+   {
+    "title": "Dayton basketball: Joseph hot again, but Flyers trail Liberty at halftime",
+    "url": "https://www.daytondailynews.com/sports/dayton-basketball-joseph-hot-again-but-flyers-trail-liberty-at-halftime/article_05af8e25-234d-5109-92b4-a878f18b537e.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Detroit Pistons v New Orleans Pelicans|Detroit Pistons": {
+  "at": "2026-12-30T11:10:20Z",
+  "call": "avoid",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Cunningham (knee), Collins (ankle) and Prince (knee) are ruled out for Detroit, with Jalen Duren and Tolu Smith listed questionable.",
+  "numbers": "Detroit are 19-13 and first in the Central Division, scoring about 111 and conceding about 108 per game on a 17-13 snapshot. New Orleans are 8-26, and I could not confirm either side's last six results.",
+  "reads": 1,
+  "reason": "Cade Cunningham, John Collins and Taurean Prince are all out for Detroit, and Pelicans' Bennedict Mathurin is also out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Pelicans vs. Pistons: Injury Report, Game Preview 12/30/2026",
+    "url": "https://www.nba.com/pelicans/news/pelicans-vs-pistons-injury-report-game-preview-12-30-2026"
+   },
+   {
+    "title": "Preview: New Orleans Pelicans vs. Detroit Pistons: Player props, injury report and prediction",
+    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/new-orleans-pelicans-vs-detroit-pistons-player-props-injury-report-and-prediction--nba_612016.html"
+   },
+   {
+    "title": "Detroit Pistons Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
+   },
+   {
+    "title": "Pelicans vs. Pistons Injury Report - Dec. 30",
+    "url": "https://www.newsbreak.com/iheartsports-399562707/5098061623085-pelicans-vs-pistons-injury-report-dec-30"
+   }
+  ],
+  "verdict": "against"
+ },
+ "George Mason Patriots v Richmond Spiders|George Mason Patriots": {
+  "at": "2026-12-30T11:10:20Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Emmanuel Kanga (knee) is out for the rest of the season, but George Mason has won since he was sidelined; Richmond has had nine days' rest, George Mason three.",
+  "numbers": "George Mason is 12-2 overall, 10-0 at home, with five straight wins. Richmond is 9-5 overall and 1-3 away; their last game was a 100-76 win over Lafayette. Points for and against, league table positions and each side's last six results were not confirmed in the pages I found.",
+  "reads": 1,
+  "reason": "No flags: George Mason is 12-2 and 10-0 at home, and it has won recent games without Emmanuel Kanga, who is out for the season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Richmond vs. George Mason Odds & Prediction, Dec 30",
+    "url": "https://kalshi.com/markets/kxncaambgame/richmond-vs-george-mason/kxncaambgame-26dec30richgmu"
+   },
+   {
+    "title": "Richmond vs George Mason Basketball Prediction",
+    "url": "https://bangthebook.com/richmond-spiders-vs-george-mason-patriots-prediction-2026-12-30/"
+   },
+   {
+    "title": "Emmanuel Kanga to Miss Remainder of 2026-27 Season - George Mason University Athletics",
+    "url": "https://gomason.com/news/2026/12/19/mens-basketball-emmanuel-kanga-to-miss-remainder-of-2026-27-season.aspx"
+   },
+   {
+    "title": "George Mason vs. Bryant: Tuesday Tipoff, TV, Game Preview",
+    "url": "https://bvmsports.com/2026/12/21/george-mason-vs-bryant-tuesday-tipoff-tv-game-preview/"
    }
   ],
   "verdict": "clear"
