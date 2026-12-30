@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-30",
+ "published": "2026-12-30T13:02:28Z",
+ "groups": [
+  {
+   "name": "Daily 2x",
+   "risk": "On trial: one 2x a day, strongest picks first",
+   "band": [
+    2.0,
+    null
+   ],
+   "minChance": 0,
+   "odds": 2.14,
+   "p": 0.532,
+   "pFair": 0.3775,
+   "implied": 0.4677,
+   "estimates": 0,
+   "basis": "model",
+   "rule": 1,
+   "wide": false,
+   "legs": [
+    {
+     "sport": "football",
+     "event": "Shabab Al Ahli Dubai v Al-Ittihad Kalba",
+     "home": "Shabab Al Ahli Dubai",
+     "away": "Al-Ittihad Kalba",
+     "side": "h",
+     "pick": "Shabab Al Ahli Dubai",
+     "code": "af.301",
+     "comp": "Pro League",
+     "country": "United Arab Emirates",
+     "when": "2026-12-30T12:55:00Z",
+     "date": "2026-12-30",
+     "pModel": 0.7593,
+     "p": 0.7593,
+     "fx": {
+      "u21Side": false,
+      "league": "af.301",
+      "leagueName": "Pro League",
+      "short": "PRO",
+      "country": "United Arab Emirates",
+      "iso": "are",
+      "tier": 2,
+      "order": 619,
+      "round": null,
+      "cup": false,
+      "date": "2026-12-30",
+      "time": "12:55",
+      "kickoff": "2026-12-30T12:55:00Z",
+      "home": {
+       "name": "Shabab Al Ahli Dubai",
+       "att": 1.271,
+       "def": 0.673,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Pro League",
+       "form": {
+        "pts": 9,
+        "max": 15,
+        "seq": "LWWWL"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 26,
+        "W": 17,
+        "D": 7,
+        "L": 2,
+        "GF": 60,
+        "GA": 18,
+        "GD": 42,
+        "Pts": 58,
+        "PPG": 2.231
+       },
+       "now": {
+        "P": 11,
+        "W": 7,
+        "D": 1,
+        "L": 3,
+        "GF": 20,
+        "GA": 11,
+        "GD": 9,
+        "Pts": 22,
+        "PPG": 2.0
+       }
+      },
+      "away": {
+       "name": "Al-Ittihad Kalba",
+       "att": 0.874,
+       "def": 1.201,
+       "played": 11,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Pro League",
+       "form": {
+        "pts": 7,
+        "max": 15,
+        "seq": "WLLWD"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 26,
+        "W": 5,
+        "D": 9,
+        "L": 12,
+        "GF": 29,
+        "GA": 45,
+        "GD": -16,
+        "Pts": 24,
+        "PPG": 0.923
+       },
+       "now": {
+        "P": 11,
+        "W": 3,
+        "D": 3,
+        "L": 5,
+        "GF": 15,
+        "GA": 22,
+        "GD": -7,
+        "Pts": 12,
+        "PPG": 1.091
+       }
+      },
+      "p": {
+       "h": 0.7593,
+       "d": 0.1591,
+       "a": 0.0816
+      },
+      "xg": [
+       2.55,
+       0.72
+      ],
+      "btts": 0.5135,
+      "over25": 0.5654,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.7593,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.6004,
+        0.2188,
+        0.1808
+       ],
+       "best": [
+        1.5,
+        4.33,
+        5.0
+       ],
+       "avg": [
+        1.49,
+        4.08,
+        4.94
+       ],
+       "ev": [
+        0.1389,
+        -0.3111,
+        -0.592
+       ],
+       "src": "API-Football",
+       "books": 10
+      },
+      "rank": 2,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7832,
+       "n": 964,
+       "cumHit": 0.8229,
+       "cumN": 2236,
+       "season": "2025, wider leagues"
+      },
+      "edge": null
+     },
+     "hit": 0.8229,
+     "n": 2236,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.1591,
+     "multOnly": false,
+     "odds": 1.49,
+     "best": 1.5,
+     "books": 10,
+     "opp": 4.94,
+     "draw": 4.08,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.5,
+      "Bet365": 1.5,
+      "Betfair": 1.5,
+      "BetVictor": 1.44
+     },
+     "margin": 1.1192,
+     "pricedAt": "2026-12-30T06:05:46Z",
+     "src": "API-Football, average of 10 bookmakers",
+     "implied": 0.6711,
+     "pTested": 0.7593,
+     "fair": 0.5996,
+     "edge": -0.1066,
+     "context": {
+      "reason": "Shabab Al Ahli are fourth in the table and have won four of their last five without the injured trio, so no flag applies.",
+      "numbers": "Shabab Al Ahli: 4th, 22 points from 11 games (7W 1D 3L), 20 scored, 11 conceded, last five WLWWW. Kalba: 9th, 12 points from 11 games (3W 3D 5L), 15 scored, 22 conceded, last five WLLWD.",
+      "news": "Guilherme, Yuri César and Juan Alvina are out, but Shabab have won most recent games without them, and no new line-up or late-injury report was found.",
+      "sources": [
+       {
+        "title": "Shabab Al Ahly: Table & Standings - 365Scores",
+        "url": "https://www.365scores.com/football/team/shabab-al-ahly-8347/standings"
+       },
+       {
+        "title": "Shabab AlAhli vs Ittihad Kalba FC Live Stream - Stats and Predictions",
+        "url": "https://www.footballstreams.com/matches/shabab-alahli-vs-ittihad-kalba-fc-20261030/"
+       }
+      ],
+      "verdict": "clear",
+      "call": "banker",
+      "flags": [],
+      "rule": 2,
+      "cleared": [
+       "absence"
+      ],
+      "at": "2026-12-30T06:06:30Z",
+      "model": "claude-haiku-5-5",
+      "reads": 2
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.49
+    },
+    {
+     "sport": "football",
+     "event": "Rangers v Dundee",
+     "home": "Rangers",
+     "away": "Dundee",
+     "side": "h",
+     "pick": "Rangers",
+     "code": "sco.1",
+     "comp": "Premiership",
+     "country": "Scotland",
+     "when": "2026-12-30T19:45:00Z",
+     "date": "2026-12-30",
+     "pModel": 0.8366,
+     "p": 0.8366,
+     "fx": {
+      "u21Side": false,
+      "league": "sco.1",
+      "leagueName": "Premiership",
+      "short": "SPL",
+      "country": "Scotland",
+      "iso": "sct",
+      "tier": 1,
+      "order": 5,
+      "round": "1st Phase - 21",
+      "cup": false,
+      "date": "2026-12-30",
+      "time": "19:45",
+      "kickoff": "2026-12-30T19:45:00Z",
+      "home": {
+       "name": "Rangers",
+       "att": 1.379,
+       "def": 0.669,
+       "played": 19,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 15,
+        "max": 15,
+        "seq": "WWWWW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 20,
+        "D": 12,
+        "L": 6,
+        "GF": 76,
+        "GA": 43,
+        "GD": 33,
+        "Pts": 72,
+        "PPG": 1.895
+       },
+       "now": {
+        "P": 19,
+        "W": 15,
+        "D": 3,
+        "L": 1,
+        "GF": 41,
+        "GA": 16,
+        "GD": 25,
+        "Pts": 48,
+        "PPG": 2.526
+       }
+      },
+      "away": {
+       "name": "Dundee",
+       "att": 0.805,
+       "def": 1.157,
+       "played": 20,
+       "unrated": false,
+       "noPrior": false,
+       "carriedFrom": null,
+       "league": "Premiership",
+       "form": {
+        "pts": 6,
+        "max": 15,
+        "seq": "LWLLW"
+       },
+       "adj": null,
+       "out": null,
+       "outFactors": null,
+       "lastSeason": "2025/26",
+       "last": {
+        "P": 38,
+        "W": 11,
+        "D": 9,
+        "L": 18,
+        "GF": 42,
+        "GA": 61,
+        "GD": -19,
+        "Pts": 42,
+        "PPG": 1.105
+       },
+       "now": {
+        "P": 20,
+        "W": 7,
+        "D": 2,
+        "L": 11,
+        "GF": 25,
+        "GA": 37,
+        "GD": -12,
+        "Pts": 23,
+        "PPG": 1.15
+       }
+      },
+      "p": {
+       "h": 0.8366,
+       "d": 0.116,
+       "a": 0.0474
+      },
+      "xg": [
+       2.67,
+       0.65
+      ],
+      "btts": 0.5036,
+      "over25": 0.5698,
+      "score": [
+       2,
+       0
+      ],
+      "confidence": 0.8366,
+      "evidence": "current",
+      "unrated": false,
+      "rankAdjusted": false,
+      "modelConfidence": null,
+      "shots": true,
+      "celtic": null,
+      "market": {
+       "p": [
+        0.825,
+        0.1118,
+        0.0632
+       ],
+       "best": [
+        1.17,
+        9.5,
+        17.0
+       ],
+       "avg": [
+        1.13,
+        8.34,
+        14.75
+       ],
+       "ev": [
+        -0.0212,
+        0.102,
+        -0.1942
+       ]
+      },
+      "rank": 1,
+      "list": false,
+      "why": "below",
+      "reserve": true,
+      "accuracy": {
+       "from": 0.8,
+       "to": 0.85,
+       "hit": 0.8444,
+       "n": 379,
+       "cumHit": 0.852,
+       "cumN": 716,
+       "season": "2022-26, shots and goals"
+      },
+      "edge": null
+     },
+     "hit": 0.852,
+     "n": 716,
+     "list": false,
+     "reserve": true,
+     "pDraw": 0.116,
+     "multOnly": false,
+     "odds": 1.13,
+     "best": 1.14,
+     "books": 10,
+     "opp": 17.02,
+     "draw": 8.51,
+     "bestBook": "William Hill",
+     "bookOdds": {
+      "William Hill": 1.14,
+      "Bet365": 1.14,
+      "Betfair": 1.11,
+      "BetVictor": 1.1
+     },
+     "margin": 1.0636,
+     "pricedAt": "2026-12-30T06:05:46Z",
+     "src": "API-Football, average of 10 bookmakers",
+     "implied": 0.885,
+     "pTested": 0.8366,
+     "fair": 0.8321,
+     "edge": -0.0597,
+     "context": {
+      "reason": "Rangers, on 11 straight wins and four points clear at the top, host a Dundee side under interim boss David Longwell with several injured players missing.",
+      "numbers": "Rangers are 1st with 48 points from 19 games, 41 scored and 16 conceded, and their last five league results are all wins. Dundee are 6th with 23 points from 20 games, 25 scored and 37 conceded, with last five results W L L W L.",
+      "news": "Rangers are without Dan Neil and Youssef Chermiti long-term and Daisuke Yokota is still recovering; Dundee are without Simon Murray and Finlay Robertson, with Brad Halliday also injured.",
+      "sources": [
+       {
+        "title": "Read Rangers: How to watch Rangers vs Dundee, team news",
+        "url": "https://readrangers.com/2026/12/29/how-to-watch-rangers-vs-dundee-tv-channel-kickoff-time-team-news"
+       },
+       {
+        "title": "Dave Sport: Rangers v Dundee injury news",
+        "url": "https://dave.sport/news/rangers-v-dundee-news/"
+       },
+       {
+        "title": "Sky Sports: Scottish Premiership Table",
+        "url": "https://www.skysports.com/scottish-premiership-table"
+       },
+       {
+        "title": "Goal: Rangers Tables & Standings 2026/2027",
+        "url": "https://www.goal.com/en-gb/team/rangers/table/cnnku8uihko7u4th0fms4pvg6"
+       }
+      ],
+      "verdict": "clear",
+      "call": "banker",
+      "flags": [],
+      "rule": 2,
+      "at": "2026-12-30T06:06:30Z",
+      "model": "claude-haiku-5-5",
+      "reads": 1
+     },
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.13,
+     "lastOdds": 1.1,
+     "lastBest": 1.1,
+     "lastAt": "2026-12-30T13:02:28Z",
+     "lastPricedAt": "2026-12-30T12:53:19Z"
+    },
+    {
+     "sport": "nba",
+     "event": "Detroit Pistons v New Orleans Pelicans",
+     "home": "Detroit Pistons",
+     "away": "New Orleans Pelicans",
+     "pick": "Detroit Pistons",
+     "comp": "NBA",
+     "when": "2026-12-31T00:00Z",
+     "date": "2026-12-31",
+     "id": "401910220",
+     "pModel": 0.8375,
+     "p": 0.8375,
+     "pRated": 0.7878,
+     "hit": 0.8221,
+     "n": 298,
+     "list": false,
+     "reserve": true,
+     "multOnly": true,
+     "listOff": false,
+     "fx": {
+      "id": "401910220",
+      "sport": "nba",
+      "label": "NBA",
+      "feed": "basketball/nba",
+      "when": "2026-12-31T00:00Z",
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans",
+      "neutral": false,
+      "pHome": 0.7878,
+      "pick": "Detroit Pistons",
+      "confidence": 0.7878,
+      "tier": "Strong",
+      "eloH": 1572,
+      "eloA": 1322,
+      "gamesH": 298,
+      "gamesA": 286,
+      "hfa": 25,
+      "eloDiff": 275.5,
+      "line": {
+       "spread": -9.5,
+       "total": 220.5,
+       "mlH": -371.0,
+       "mlA": 295.0,
+       "by": "Draft Kings"
+      },
+      "model": {
+       "pHome": 0.8375,
+       "pick": "Detroit Pistons",
+       "confidence": 0.8375
+      },
+      "rated": {
+       "fair": 0.7568,
+       "w": 0.65,
+       "by": "blend"
+      },
+      "wary": null,
+      "accuracy": {
+       "from": 0.75,
+       "to": 0.8,
+       "hit": 0.7668,
+       "n": 133,
+       "cumHit": 0.8221,
+       "cumN": 298
+      },
+      "formH": [
+       {
+        "r": "W",
+        "score": "104-97",
+        "opp": "Portland Trail Blazers",
+        "home": true,
+        "date": "2026-12-28"
+       },
+       {
+        "r": "W",
+        "score": "115-106",
+        "opp": "Chicago Bulls",
+        "home": false,
+        "date": "2026-12-27"
+       },
+       {
+        "r": "L",
+        "score": "102-129",
+        "opp": "Atlanta Hawks",
+        "home": false,
+        "date": "2026-12-24"
+       },
+       {
+        "r": "W",
+        "score": "127-117",
+        "opp": "Oklahoma City Thunder",
+        "home": false,
+        "date": "2026-12-23"
+       },
+       {
+        "r": "L",
+        "score": "115-118",
+        "opp": "Boston Celtics",
+        "home": false,
+        "date": "2026-12-21"
+       }
+      ],
+      "formA": [
+       {
+        "r": "L",
+        "score": "95-108",
+        "opp": "Toronto Raptors",
+        "home": false,
+        "date": "2026-12-29"
+       },
+       {
+        "r": "L",
+        "score": "110-113",
+        "opp": "Brooklyn Nets",
+        "home": false,
+        "date": "2026-12-26"
+       },
+       {
+        "r": "L",
+        "score": "98-108",
+        "opp": "Oklahoma City Thunder",
+        "home": true,
+        "date": "2026-12-24"
+       },
+       {
+        "r": "L",
+        "score": "90-102",
+        "opp": "Memphis Grizzlies",
+        "home": true,
+        "date": "2026-12-22"
+       },
+       {
+        "r": "L",
+        "score": "96-109",
+        "opp": "San Antonio Spurs",
+        "home": true,
+        "date": "2026-12-21"
+       }
+      ],
+      "recordH": {
+       "w": 19,
+       "l": 13,
+       "d": 0
+      },
+      "recordA": {
+       "w": 8,
+       "l": 26,
+       "d": 0
+      },
+      "h2h": [
+       {
+        "date": "2026-11-19",
+        "home": "New Orleans Pelicans",
+        "away": "Detroit Pistons",
+        "score": "109-122"
+       },
+       {
+        "date": "2026-03-26",
+        "home": "Detroit Pistons",
+        "away": "New Orleans Pelicans",
+        "score": "129-108"
+       },
+       {
+        "date": "2026-01-22",
+        "home": "New Orleans Pelicans",
+        "away": "Detroit Pistons",
+        "score": "104-112"
+       }
+      ],
+      "list": false,
+      "reserve": true
+     },
+     "odds": 1.27,
+     "margin": 1.0406,
+     "opp": 3.95,
+     "src": "ESPN, Draft Kings moneyline",
+     "bookOdds": {
+      "William Hill": 1.25,
+      "Betfair": 1.29,
+      "BetVictor": 1.24
+     },
+     "pricedAt": "2026-12-30T06:06:43Z",
+     "implied": 0.7874,
+     "pTested": 0.7668,
+     "fair": 0.7567,
+     "edge": -0.039,
+     "basis": "model",
+     "tier": "reserve",
+     "firstOdds": 1.27,
+     "lastOdds": 1.27,
+     "lastBest": 1.27,
+     "lastAt": "2026-12-30T13:02:28Z",
+     "lastPricedAt": "2026-12-30T13:02:46Z"
+    }
+   ],
+   "tested": 0.5129,
+   "short": false,
+   "tiers": [
+    "reserve"
+   ],
+   "bestOdds": 2.17,
+   "window": "Day",
+   "rank": "Day",
+   "seq": 1,
+   "first": "2026-12-30T06:06:30Z",
+   "checked": "2026-12-30T06:06:30Z",
+   "lockAt": "2026-12-30T12:55:00Z",
+   "locked": true,
+   "late": false,
+   "status": "underway",
+   "paper": true,
+   "bench": [],
+   "book": "William Hill",
+   "stake": 0,
+   "bookOdds": 2.14,
+   "archivedAt": "2026-12-30T13:02:28Z"
+  }
+ ]
+}
