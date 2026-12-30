@@ -31,7 +31,18 @@ class Bar(unittest.TestCase):
                     json.dump({"graded": rows}, f)
             r = DL.bar_record(BARS, d)
         self.assertEqual((r["was"]["all"]["n"], r["was"]["all"]["won"]), (4, 3))
-        self.assertEqual((r["now"]["all"]["n"], r["now"]["all"]["won"]), (2, 1))   # never one that was not on the list
+        self.assertNotIn("all", r["now"])          # no price on file, so none can meet today's rule
+
+    def test_todays_rule_reads_both_chances(self):
+        g = lambda i, c, lst, won=True: {"confidence": c, "list": lst, "reserve": not lst, "won": won, "league": "en.1", "home": f"H{i}",
+                                         "away": f"A{i}", "pick": "h", "kickoff": "2026-12-20T15:00:00Z", "date": "2026-12-20"}
+        rows = [g(1, .86, True), g(2, .86, True, False), g(3, .82, False), g(4, .79, False)]
+        px = {("football", f"h{i}", f"a{i}"): [("2026-12-20T15:00:00Z", f"H{i}", o, {"o": o})] for i, o in ((1, 1.15), (2, 1.30), (3, 1.19), (4, 1.10))}
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "record-graded.json"), "w") as f: json.dump({"graded": rows}, f)
+            r = DL.bar_record(BARS, d, px)
+        self.assertEqual((r["now"]["all"]["n"], r["now"]["all"]["won"]), (2, 2))    # 1 and 3; 2 the bookmakers doubt, 4 the model
+        self.assertEqual((r["was"]["all"]["n"], r["reserve"]["all"]["n"]), (2, 2))
 
 
 class Odds(unittest.TestCase):

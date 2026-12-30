@@ -142,7 +142,7 @@ RISK = {"Double": "Lowest risk", "Treble": "Low risk", "Wider Double": "Higher r
 RETIRED = ["Banker", "Steady", "Balanced", "Stretch"]
 LEG_MIN = 0.75          # tested rate, model and bookmaker's fair chance, each
 MAX_ABOVE_BOOK = 0.05   # the model may sit at most this far above the market
-CLEAN_WHY = (None, "below")   # football: on the Daily List, or off it only for the bar
+CLEAN_WHY = (None, "below", "doubt", "unpriced")   # football: on the Daily List, or off it only for the bar or the bookmakers' half of the rule (agree.py)
 LIST_NUDGE = 0.02       # per leg on the Daily List: 78% landed v 69% off it, 4-21 Oct
 # Sports whose tested rates have held up on live legs (19 Oct 2026, 234
 # settled legs, 5-18 Oct): football landed 75.5% against 77.5% quoted.
@@ -395,7 +395,7 @@ def legs(dates, extra=None):
                         # so the group still carries its full fixture row after kick-off
                         # when the live files no longer list the game (Douglas).
                         "fx": g,
-                        "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
+                        "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")), **own_of(g),
                         "pDraw": round(p.get("d", 0), 4), "multOnly": pl < WIDE_MIN})
     # 24 Oct 2026, Douglas: "Multipliers should be across all sports". Every
     # published sport's picks now enter the pool; those outside GROUP_SPORTS,
@@ -425,7 +425,7 @@ def legs(dates, extra=None):
                     "players": [m.get("playerA"), m.get("playerB")],
                     "comp": f"{m.get('tournament')} {m.get('round') or ''}".strip(), "when": when, "timeEst": time_est, "date": d, "id": m.get("id"), "fx": m,
                     "pModel": round(m["confidence"], 4), "p": round(pl, 4), "hit": m["accuracy"].get("cumHit", m["accuracy"]["hit"]), "n": m["accuracy"].get("cumN", m["accuracy"]["n"]),
-                    "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), "multOnly": "tennis" not in GROUP_SPORTS or pl < WIDE_MIN,
+                    "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), **own_of(m), "multOnly": "tennis" not in GROUP_SPORTS or pl < WIDE_MIN,
                     # 25 Oct 2026, Douglas: tennis back on the Card. It stays off the
                     # Daily List (build_tennis.LIST_ON) until its live record holds;
                     # on the Card a tennis pick still needs a bookmaker price, the
@@ -448,9 +448,26 @@ def legs(dates, extra=None):
                         "pick": g["pick"], "comp": g.get("label") or sp.get("name"), "when": g.get("when"), "date": t.date().isoformat(),
                         "id": g.get("id"), "pModel": round(model_p(g), 4), "p": round(pl, 4),
                         **rated_bits(g),
-                        "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
+                        "hit": g["accuracy"].get("cumHit", g["accuracy"]["hit"]), "n": g["accuracy"].get("cumN", g["accuracy"]["n"]), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")), **own_of(g),
                         "multOnly": key not in GROUP_SPORTS or pl < WIDE_MIN, "listOff": bool(sp.get("listOff")), "fx": g})
     return out
+
+def own_of(g):
+    """The model's half of the list's rule (agree.py), where the row carries it."""
+    return {"own": bool(g["own"])} if "own" in g else {}
+
+def settle_legs(L):
+    """30 Dec 2026: the legs' list and reserve flags at the prices this build
+    just read, so the List card takes the day's list as the page shows it."""
+    import agree
+    for l in L:
+        if "own" not in l: continue
+        fx, odds = l.get("fx"), None if l.get("est") else l.get("odds")
+        if not odds and l.get("sport") == "football":
+            odds = (((fx or {}).get("market") or {}).get("avg") or [None] * 3)[0 if l.get("side") == "h" else 2]
+        agree.settle(l, odds)
+        if isinstance(fx, dict): fx.update({k: l[k] for k in ("list", "reserve") if k in l})
+    return L
 
 def rated_bits(g):
     """What a leg carries when the learning loop re-rated its row: the
@@ -3068,6 +3085,19 @@ def is_list_long(name): return str(name) == "List long"
 # gets its strongest slip, marked short. Graded on its own line (cardDaily);
 # staking is the reader's.
 DAILY_NAME = "Daily 2x"
+# 30 Dec 2026 (claude/list-agreement-2026-12-30.md), Douglas, shown the slip at
+# 17 of 43 won and down 12%, and the best of sixteen shapes replayed over five
+# football-data seasons: "Yes". DAILY_RULE 2: football favourites at 1.10 to
+# 1.40 with the other side at 9.0 or longer, in the divisions that were tested
+# (edge_leagues), strongest first by the average of the model's chance and the
+# bookmakers', until the slip pays 2x, six at most: 71 of 143 won, +11% at the
+# average price and +23% at the best, ahead in four seasons of five, about 29 a
+# season. The best of sixteen, so expect less. A day that cannot make it has no
+# slip. Rule 1 (daily_group_v1) stays for its record and its replay.
+DAILY_RULE = 2
+DAILY_ODDS = (1.10, 1.40)
+DAILY_OPP_MIN = 9.0
+DAILY_SLIP_MAX = 6
 DAILY_TARGET = 2.0
 DAILY_ODDS_MIN = 1.10
 DAILY_LEGS_MAX = 8
@@ -3075,7 +3105,7 @@ DAILY_FB_MIN = 0.65
 DAILY_ANY_MIN = 0.65
 DAILY_SPORTS_OFF = {"ncaab", "cfb"}
 DAILY_TIERS = ("list", "reserve", "football", "any")
-RISK[DAILY_NAME] = "On trial: one 2x a day, strongest picks first"
+RISK[DAILY_NAME] = "On trial: short favourites, the other side 9.0+"
 def is_daily(name): return str(name) == DAILY_NAME
 
 def daily_tier(l):
@@ -3087,7 +3117,28 @@ def daily_tier(l):
     return None
 
 def daily_group(L, after):
-    """The Daily 2x from a day's legs (see DAILY_*): tier by tier, strongest
+    """The Daily 2x from a day's legs under DAILY_RULE 2, or None: no slip is
+    made short, and none on a day whose picks do not reach DAILY_TARGET."""
+    cands, codes = [], edge_leagues()
+    for l in L:
+        if (l.get("sport") != "football" or l.get("turned") or l.get("est") or l.get("code") not in codes
+                or not DAILY_ODDS[0] <= (l.get("odds") or 0) <= DAILY_ODDS[1] or (l.get("opp") or 0) < DAILY_OPP_MIN
+                or not l.get("when") or (parse(l["when"]) or after) < after or slips_fault(l)):
+            continue
+        cands.append(as_model(l))
+    mean = lambda l: l["pModel"] + (l.get("fair") or l.get("implied") or 1 / l["odds"])
+    cands.sort(key=lambda l: (-mean(l), l["when"]))
+    legs_, seen, o = [], set(), 1.0
+    for l in cands:
+        if l["event"] in seen: continue
+        legs_.append(dict(l)); seen.add(l["event"]); o *= l["odds"]
+        if o >= DAILY_TARGET or len(legs_) >= DAILY_SLIP_MAX: break
+    if o < DAILY_TARGET: return None
+    return daily_slip(legs_, o, DAILY_RULE)
+
+
+def daily_group_v1(L, after):
+    """Rule 1, 17 Nov to 30 Dec 2026: the Daily 2x from a day's legs (see DAILY_*): tier by tier, strongest
     first within a tier, until the price reaches DAILY_TARGET. Always returns
     a slip when any pick qualifies; short=True when it stops below 2x."""
     cands = []
@@ -3105,14 +3156,18 @@ def daily_group(L, after):
         legs_.append(dict(l)); seen.add(l["event"]); o *= l["odds"]
         if o >= DAILY_TARGET or len(legs_) >= DAILY_LEGS_MAX: break
     if not legs_: return None
+    return dict(daily_slip(legs_, o, 1), tiers=sorted({l["tier"] for l in legs_}, key=DAILY_TIERS.index))
+
+
+def daily_slip(legs_, o, rule):
     legs_.sort(key=lambda l: l.get("when") or "9")
     fair = [l.get("fair") for l in legs_]
     return {"name": DAILY_NAME, "risk": RISK[DAILY_NAME], "band": [DAILY_TARGET, None], "minChance": 0,
             "odds": round(o, 2), "p": round(math.prod(l["pModel"] for l in legs_), 4),
             "pFair": round(math.prod(fair), 4) if all(f is not None for f in fair) else None,
             "implied": round(math.prod(l.get("implied") or 1 / l["odds"] for l in legs_), 4),
-            "estimates": 0, "basis": "model", "rule": 1, "wide": False, "legs": legs_, "tested": list_tested(legs_),
-            "short": o < DAILY_TARGET, "tiers": sorted({l["tier"] for l in legs_}, key=DAILY_TIERS.index),
+            "estimates": 0, "basis": "model", "rule": rule, "wide": False, "legs": legs_, "tested": list_tested(legs_),
+            "short": o < DAILY_TARGET,
             "bestOdds": round(math.prod(max(l.get("best") or l["odds"], l["odds"]) for l in legs_), 2)}
 
 
@@ -3961,8 +4016,6 @@ def build_list_card(L, date, now, prev=None, archived=None):
     for g in list(archived) + [g for g in (prev or []) if is_list(g.get("name"))]:
         if g["name"] in filled: continue
         lock = first_kick(g) or lock_time(date, w)
-        # 17 Nov 2026: a Daily 2x built short of 2x is rebuilt until it starts,
-        # as prices for later days arrive; a full one is held as first built.
         # 23 Nov 2026: held only from the day's own start (07:00 UK, the day's
         # window). Before then it is rebuilt on every build: a slip first built
         # two or three days ahead was held on that day's prices and on the
@@ -3974,7 +4027,7 @@ def build_list_card(L, date, now, prev=None, archived=None):
         # beside it on the day, sharing two and three picks).
         # claude/list-card-on-its-day-2026-11-24.md
         if (not g.get("locked") and now < lock
-                and (now < lock_time(date, w) or (is_daily(g.get("name")) and g.get("short")))): continue
+                and now < lock_time(date, w)): continue
         g = dict(g, locked=bool(g.get("locked") or now >= lock), lockAt=g.get("lockAt") or iso(lock))
         g["status"] = ("underway" if underway(g, now) else "locked") if g["locked"] else "holding"
         groups.append(g); filled.add(g["name"])
@@ -5281,7 +5334,10 @@ def grade(now=None):
            # 16 Nov 2026: the List 2x, the Daily List's own picks on paper, its own line
            "cardList": tally([g for g in allg if is_list(g["name"]) and not is_list_long(g["name"]) and not is_daily(g["name"])]),
            # 17 Nov 2026: the Daily 2x, one slip a day, its own line
-           "cardDaily": tally([g for g in allg if is_daily(g["name"])]),
+           # 30 Dec 2026: under the rule it is built by now; rule 1's record stays beside it
+           "cardDaily": tally([g for g in allg if is_daily(g["name"]) and g.get("rule") == DAILY_RULE]),
+           "cardDailyV1": tally([g for g in allg if is_daily(g["name"]) and g.get("rule") != DAILY_RULE]),
+           "dailyRule": DAILY_RULE,
            # 17 Nov 2026: the List long, the same picks at any price to 2x, its own line
            "cardListLong": tally([g for g in allg if is_list_long(g["name"])]),
            # 29 Oct 2026: each Card rule version on its own line, so a change to the
@@ -5330,6 +5386,7 @@ def main():
     XL = []      # 10 Dec 2026: list and reserve picks with no tested rate, for the context check alone (context_only)
     L = legs(set(dates), extra=XL)
     report = price(L, set(dates))
+    settle_legs(L)
     if probe:
         print(json.dumps(report, indent=1)); return
     prev = previous()

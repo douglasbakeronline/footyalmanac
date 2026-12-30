@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-list-agreement: The Daily List needs the bookmakers to agree (tag pending)
+
+**What changed:** a pick is on the Daily List only when the model and the bookmakers' average price both make it 80% or better; the other clean picks are the reserve, marked when the bookmakers doubt them or no price is in yet. The Daily 2x is now football favourites at 1.10 to 1.40 against a side at 9.0 or longer, with no slip on days without one and a record that starts again.
+**Evidence:** list picks where the two agreed landed 214 of 240 (89%) against 55 of 72 (76%); five football seasons 176 of 198 against 126 of 164. The 2x's rule won 71 of 143 on those seasons (+11% at the average price), the best of sixteen shapes. `claude/list-agreement-2026-12-30.md`.
+**Files:** agree.py (new), build.py, build_tennis.py, sports.py, groupings.py, daylist.py, mailer.py, index.html, analysis.html, deploy.yml, tests, README.md, CLAUDE.md, the note.
+**Not changed:** any model number, any past flag or grade, the blind-spot exclusions, the college price floor.
+**Roll back:** `agree.ON = False` restores the bars; `git revert` the merge for the rest.
+
 ## 2026-12-30-shown-record: The list's record counts only the picks shown (tag pending)
 
 **What changed:** the masthead, the Daily List's headings, How it went's all-time tiles, Recent list results and the Analysis page's list table leave out picks the page itself had left off. The headline moves from 90% to 85% (811 of 956).
