@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-card-rugby-note: Card rugby legs read, no change (tag pending)
+
+**What changed:** a note only. Rugby Card legs 12 of 18 v 13.9 expected, z -1.08.
+**Evidence:** 18 legs, under the 50-leg / 2 SE tripwire; the Card is stopped (24 Dec 2026) and Card constants are Douglas's. No history with rugby prices to confirm a split.
+**Files:** claude/card-rugby-legs-2026-12-30.md, RELEASES.md.
+**Not changed:** `CARD_SPORTS_OFF`, any Card rule.
+**Roll back:** revert the commit.
+
 ## 2026-12-30-card-2x-gap-read: Card 2x gap read, no change (tag pending)
 
 **What changed:** a note only. The Card 2x shortfall (15 of 63 v 24.0, z -2.36) is the small leg-level shortfall (121 of 189 legs) compounded, spread over every sport, not a correlated cluster.
