@@ -147,7 +147,7 @@
    "market": {
     "all": {
      "gain": 0.021,
-     "n": 5658,
+     "n": 5659,
      "pWorse": 0.0,
      "pass": true
     },
@@ -157,7 +157,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 5996,
+    "priced": 5997,
     "top": {
      "gain": 0.0151,
      "n": 794,
@@ -169,7 +169,7 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11964,
+     "n": 11965,
      "pWorse": 0.006,
      "pass": true
     },
@@ -179,7 +179,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 12358,
+    "picks": 12359,
     "top": {
      "gain": 0.0002,
      "n": 1796,
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-30T21:11:26Z",
+ "generated": "2026-12-30T22:05:36Z",
  "rule": 1,
  "tags": [
   {
@@ -982,32 +982,32 @@
    "z": 1.44
   },
   {
-   "landed": 0.6588,
-   "n": 2975,
+   "landed": 0.6586,
+   "n": 2976,
    "quoted": 0.6476,
    "recent": {
-    "landed": 0.6848,
-    "n": 682,
-    "quoted": 0.6497,
-    "z": 1.95
+    "landed": 0.6837,
+    "n": 683,
+    "quoted": 0.6496,
+    "z": 1.9
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.3
+   "z": 1.28
   },
   {
-   "landed": 0.602,
-   "n": 1784,
+   "landed": 0.6017,
+   "n": 1785,
    "quoted": 0.5919,
    "recent": {
-    "landed": 0.6361,
-    "n": 393,
+    "landed": 0.6345,
+    "n": 394,
     "quoted": 0.5899,
-    "z": 1.87
+    "z": 1.81
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
-   "z": 0.87
+   "z": 0.85
   },
   {
    "landed": 0.7036,
@@ -1094,18 +1094,18 @@
    "z": 0.16
   },
   {
-   "landed": 0.7051,
-   "n": 390,
-   "quoted": 0.6295,
+   "landed": 0.7033,
+   "n": 391,
+   "quoted": 0.6294,
    "recent": {
-    "landed": 0.7327,
-    "n": 101,
-    "quoted": 0.6303,
-    "z": 2.16
+    "landed": 0.7255,
+    "n": 102,
+    "quoted": 0.6296,
+    "z": 2.03
    },
    "state": "over",
    "tag": "football-wider: away picks",
-   "z": 3.12
+   "z": 3.06
   },
   {
    "landed": 0.6367,
