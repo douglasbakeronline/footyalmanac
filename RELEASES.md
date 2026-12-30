@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-30-nba-legs-fourth-read: Card NBA legs fourth read, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** `cardLegsBySport.nba` 49 of 70 v 51.51 (z -0.69), tripwire False. Ledger 65%+ home NBA 106 of 155 v 116.4 (z -1.96, just short of the 22 Dec trigger of z -2), away 64 of 86 v 62.9. Post hoc cut; Rule 3 test not warranted yet.
+**Files:** `claude/card-nba-legs-fourth-read-2026-12-30.md`, `RELEASES.md`.
+**Not changed:** `CARD_SPORTS_OFF`, any Card constant (the Card is stopped), any model number.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-price-band-sixth-read: Card legs 1.30-1.60, already read today (tag pending)
 
 **What changed:** nothing; RELEASES entry only. The planner's 67 of 108 (z -1.8) is the Card's own legs against the bookmakers' chance; the rule's pool on the ledger is on the model (`claude/card-price-band-reread-2026-12-29.md`, `claude/card-price-band-row-2026-11-30.md`).
