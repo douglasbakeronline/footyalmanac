@@ -4,6 +4,14 @@ Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
 
+## 2026-12-29-price-band-sixth-read: Card legs 1.30-1.60, already read today (tag pending)
+
+**What changed:** nothing; RELEASES entry only. The planner's 67 of 108 (z -1.8) is the Card's own legs against the bookmakers' chance; the rule's pool on the ledger is on the model (`claude/card-price-band-reread-2026-12-29.md`, `claude/card-price-band-row-2026-11-30.md`).
+**Evidence:** `m7short`, `m7cap160` and `m7floor130` are the replays of this idea and already failed the gate (`m7floor130` p(worse) 0.258, ahead in 1 of 2 football-data seasons). The Card is stopped (24 Dec 2026), so no Card constant may change without Douglas.
+**Files:** RELEASES.md.
+**Not changed:** `CARD_ODDS`, any Card constant.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-29-calibration-65-70: football 65-70% band, fourth read (tag pending)
 
 **What changed:** a dated note only; no code or model change.
