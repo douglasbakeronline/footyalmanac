@@ -97,7 +97,15 @@ def _football(g):
             "pick": {"h": g["home"], "a": g["away"], "d": "Draw"}[side], "side": side,
             "conf": g.get("confidence"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
             "celtic": bool(g.get("celtic")), "why": g.get("why"), "published": g.get("published"),
-            "_price": price}
+            **_football_model(g, side), "_price": price}
+
+
+def _football_model(g, side):
+    """A league game the bookmakers' number re-rated (agree.rate_football): the
+    model's own chance for the published pick, and its own pick and chance."""
+    m = g.get("model") or {}
+    if not m.get("p"): return {}
+    return {"model": round(m["p"][side], 4), "modelSide": m.get("pick"), "modelConf": m.get("confidence")}
 
 
 def _tennis(m):
@@ -424,7 +432,7 @@ def ledger_key(r):
 
 
 KEEP = ("sport", "comp", "tour", "id", "date", "start", "timed", "home", "away", "pick", "side",
-        "conf", "model", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
+        "conf", "model", "modelSide", "modelConf", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
 
 
 def band(conf):

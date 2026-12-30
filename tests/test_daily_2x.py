@@ -13,7 +13,7 @@ NOW = datetime(2026, 11, 17, 8, 0, tzinfo=timezone.utc)
 def leg(i, odds, pm, lst=False, res=False, sport="nba", hour=15, est=False):
     l = {"event": f"a{i} v b{i}", "pick": f"a{i}", "sport": sport, "comp": "c", "odds": odds, "p": pm, "pModel": pm,
          "when": f"{DAY}T{hour:02d}:00:00Z", "est": est, "margin": 1.04, "date": DAY, "code": "x", "list": lst, "reserve": res}
-    return G.honest(l)
+    return dict(G.honest(l), fair=round(pm - 0.02, 4))      # the bookmakers close to the model: a leg they doubt is refused (30 Dec 2026)
 
 
 class Daily2x(unittest.TestCase):
@@ -44,7 +44,7 @@ class Daily2x(unittest.TestCase):
         l = {"event": f"a{i} v b{i}", "pick": f"a{i}", "home": f"a{i}", "away": f"b{i}", "side": "h", "sport": "football", "comp": "c",
              "code": "en.1", "odds": odds, "opp": opp, "draw": 5.5, "p": pm, "pModel": pm, "when": f"{DAY}T15:00:00Z", "est": False,
              "margin": 1.04, "date": DAY, "list": False, "reserve": True}
-        return G.honest(dict(l, **kw))
+        return dict(G.honest(dict(l, **kw)), fair=round(pm - 0.02, 4))      # close to the model: a doubted leg is refused
 
     def test_rule_2_takes_short_favourites_against_outsiders(self):
         good = [self.fb(i) for i in range(1, 4)]

@@ -220,7 +220,8 @@ def college_tier(g):
         return "leave"
     if g.get("neutral") or (by is not None and by < TIER_BANKER):
         return "caution"
-    return "solid" if by is None else "banker"
+    # 30 Dec 2026: no Banker where the bookmakers sit 10+ points under the model (agree.py)
+    return "solid" if by is None or g.get("doubt") else "banker"
 
 
 def by_college_tier(graded):

@@ -229,7 +229,7 @@ def college_tier(g, now):
     if not home and not g.get("neutral"): return "leave"
     if by is not None and by < TIER_CAUTION: return "leave"
     if g.get("neutral") or (by is not None and by < TIER_BANKER): return "caution"
-    if by is not None: return "banker"
+    if by is not None: return "solid" if g.get("doubt") else "banker"
     t = parse_utc(g.get("when") or g.get("start"))
     if t and (t - now).total_seconds() > TIER_WAIT_H * 3600: return None
     return "solid"
@@ -309,7 +309,7 @@ def pick_price(g, sport, side, G):
 
 def likely_winner(g, sport, G, now):
     """likelyWinner: the ⭐ on a Daily List pick that passes every check the record backs."""
-    if not g or not g.get("list"): return False
+    if not g or not g.get("list") or g.get("doubt"): return False
     side = pick_side(g, sport)
     if not side: return False
     if sport == "football":

@@ -3379,6 +3379,8 @@ function tier(g){
     const i = TIERS.indexOf(t);
     if(i < TIERS.length - 1) t = TIERS[i + 1];
   }
+  // 30 Dec 2026 (agree.py `doubt`): never Strong where the bookmakers are 10+ points under the model
+  if(g.doubt && t === TIERS[0]) t = TIERS[1];
   return t;
 }
 
@@ -3578,9 +3580,9 @@ function cxWhen(c){
 }
 // The whole read in an open row (6 Dec 2026): the call, its reason, the news,
 // the season's numbers and the sources, for a banker as well as a doubt.
-function cxDetail(sport, home, away){
+function cxDetail(sport, home, away, doubt){
   const c = cxFor(sport, home, away); if(!c || !c.verdict) return "";
-  return `<div class="cxfull">${ogContext({context: c}).replace("<details ", "<details open ")}</div>`;
+  return `<div class="cxfull">${ogContext({context: c, doubt}).replace("<details ", "<details open ")}</div>`;
 }
 function hillChip(sport, home, away){
   const G = window.__GROUPINGS__, k = lbKey(sport, home, away), m = G && G.listBooks && G.listBooks[k];
@@ -3732,7 +3734,7 @@ function detail(g){
         <em>54%</em> base rate across all fixtures. Goals markets are much harder to call from
         season averages than the result is, so treat this as a nudge rather than a read.
       </div>`;
-    return `<div class="detail">${research}${cxDetail("football", g.home.name, g.away.name)}${bv}${cl}
+    return `<div class="detail">${research}${cxDetail("football", g.home.name, g.away.name, g.doubt)}${bv}${cl}
       <div class="detail-grid" style="margin-top:16px">${teamSheet(g.home,"Home")}${teamSheet(g.away,"Away")}</div>
       ${teamRecBlock("football", g.league, g.home.name, g.away.name)}
     </div>`;
@@ -3764,8 +3766,8 @@ function detail(g){
     : `<div class="why" style="border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:0">
          <b>${T.name} read on ${side}.</b> ${g.rankAdjusted ? `Re-scored with the FIFA world ranking
            (${g.home.name} #${g.home.worldRank}, ${g.away.name} #${g.away.worldRank}), which in testing on 2026
-           internationals made the calls measurably more accurate. ` : ""}${g.accuracy ? accLine(g.accuracy)
-           : `Fixtures the model quoted around ${pct(g.confidence)}% came in ${T.was} of the time last season.`}${g.celtic ? " This one is flagged below and should be discounted a notch." : ""}
+           internationals made the calls measurably more accurate. ` : ""}${g.accuracy ? accLine(g.accuracy, g)
+           : `Fixtures the model quoted around ${pct(g.confidence)}% came in ${T.was} of the time last season.`}${g.celtic ? " This one is flagged below and should be discounted a notch." : ""}${ratedLine(g)}
        </div>`;
 
   const O = D.odds || {};
@@ -3774,11 +3776,12 @@ function detail(g){
       The flag takes favourites at 1.15 to 1.90 whose opposition is priced 4/1 (5.0) or more (from 11 Nov 2026; 9.0+ before). At 9.0+ they landed 83.8% against the bookmakers' 76.2% over five seasons (511 picks), about +4% at the average price and +7% at the best; with the opposition at 4.0 to 6.0 they lost in every season, and at 6.0 to 9.0 they were about break-even.
       ${edgeRecordText("Flagged fixtures on this site since " + ((RS && RS.edge && RS.edge.all && RS.edge.all.from) ? fmtShort(RS.edge.all.from) : "September"))}
       The edge is small and needs the best price; in a short run it can lose. Shown from the bookmakers' prices, never used by the model.</div>` : "";
+  const mo = g.model && g.model.p || g.p;     // the model's own numbers, whatever the row is rated at
   const mk = g.market ? `<div class="why" style="border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:0">
       <b>Against the bookmakers.</b>
       <div class="tscroll"><table class="mktgrid"><thead><tr><th></th><th>${g.home.name}</th><th>Draw</th><th>${g.away.name}</th></tr></thead>
       <tbody>
-        <tr><td>Model</td><td>${pct(g.p.h)}%</td><td>${pct(g.p.d)}%</td><td>${pct(g.p.a)}%</td></tr>
+        <tr><td>Model</td><td>${pct(mo.h)}%</td><td>${pct(mo.d)}%</td><td>${pct(mo.a)}%</td></tr>
         <tr><td>Bookies</td><td>${pct(g.market.p[0])}%</td><td>${pct(g.market.p[1])}%</td><td>${pct(g.market.p[2])}%</td></tr>
         <tr><td>Best price</td><td>${g.market.best[0].toFixed(2)}</td><td>${g.market.best[1].toFixed(2)}</td><td>${g.market.best[2].toFixed(2)}</td></tr>
       </tbody></table></div>
@@ -3786,13 +3789,13 @@ function detail(g){
         worth about <em>${Math.round(g.value.ev*100)}%</em> more than the model's own fair price.`
         : (O.verdict || "")}
       ${g.market.src === "API-Football"
-        ? `Prices from API-Football, the average of ${g.market.books} bookmaker${g.market.books === 1 ? "" : "s"}, refreshed with each build. Shown beside the model, never used by it.`
+        ? `Prices from API-Football, the average of ${g.market.books} bookmaker${g.market.books === 1 ? "" : "s"}, refreshed with each build. ${g.rated ? "This game's rating follows them; the Model line is the model's own." : "Shown beside the model, never used by it."}`
         : "Prices from football-data.co.uk, collected Friday for the weekend and Tuesday for midweek."}
     </div>` : "";
 
   return `<div class="detail">
     ${research}
-    ${cxDetail("football", g.home.name, g.away.name)}
+    ${cxDetail("football", g.home.name, g.away.name, g.doubt)}
     ${verdict}
     ${ew}
     ${mk}
@@ -3851,7 +3854,7 @@ function appendFixture(sec, g, i, dayDate, btts){
     <div class="barcell">${btts ? bttsBar(g) : bar(g) + mktLine(g)}</div>
     <div class="pred"><b>${g.score[0]}–${g.score[1]}</b><small>${g.xg[0].toFixed(2)}–${g.xg[1].toFixed(2)}</small></div>
     <div class="side away"><div class="club">${flag(g.iso,g.country)}<span>${g.away.name}</span>${btts ? "" : winStar(g, "football", "a")}</div>${sideStats(g.away, g.cup)}</div>
-    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy)}${btts ? "" : rowChips(g, "football")}</div>${btts ? "" : bookNote(g, "football")}`;
+    <div class="conf">${pct(btts ? g.btts : g.confidence)}<span class="tier t${T.k}">${T.name}</span>${btts ? "" : accChip(g.accuracy, g)}${btts ? "" : rowChips(g, "football")}</div>${btts ? "" : bookNote(g, "football")}`;
   btn.dataset.oid = id;
   btn.rowDetail = () => detail(g);
   btn.addEventListener("click", () => toggleRow(btn, state.open, id, btn.rowDetail));
@@ -4369,7 +4372,7 @@ const lbSettled = it => it.kind === "pinned" && ["won", "lost", "void"].includes
    with its own heading, record and numbering. The flags are the pipelines'
    own (list, reserve); display only, nothing regraded. Starred stays one run. */
 const LTIER = {list: ["", "Daily List", "The model and the bookmakers both make it 80% or better"],
-  res: [" res", "Reserve", "Second tier: under 80% with one of them, or no price yet"],
+  res: [" res", "Reserve", "Second tier: not on the list, but priced 1.30 or shorter, or rated 85%+ with no price yet (the rule since 31 Dec)"],
   board: [" board", "From the board", "Edge games on neither the list nor the reserve"]};
 // the live record of a tier over every sport: {n, correct}
 function shownRecord(k){   // hoisted: the masthead reads it while the page loads
@@ -4603,7 +4606,7 @@ function upsetFair(g, sport){   // the bookmakers' chance for the pick: {fair, p
 }
 function upsetOk(it){
   if(!it || !it.g) return false;
-  const conf = it.g.confidence || 0, b = conf ? upsetFair(it.past ? {...it.g, past: true} : it.g, itemSport(it)) : null;
+  const conf = ownConf(it.g, itemSport(it)) || 0, b = conf ? upsetFair(it.past ? {...it.g, past: true} : it.g, itemSport(it)) : null;
   return !!b && conf - b.fair >= UPSET.gap;
 }
 /* 1 Dec 2026 (Douglas, shown the rule with the best five-season replay on
@@ -5065,7 +5068,7 @@ function renderList(){
   host.innerHTML = `
     <div class="lede">
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
-      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks both the model and the bookmakers make 80% or better. The <b>Reserve</b> sits apart below it: the picks only one of them rates that high, the next ones down, and any still waiting for a price. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
+      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks both the model and the bookmakers make 80% or better. The <b>Reserve</b> sits apart below it: the next picks down that the bookmakers price at 1.30 or shorter, and any rated 85% or better that nobody has priced yet. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, nothing the bookmakers rate 5+ points lower. <b>Bookies</b> and a number marks a pick the bookmakers rate 5+ points under the model, the one warning the record backs. In football, <b>Opp</b> is the other side's price: green at 9.0 or longer is a good sign, amber under 5.0 is not. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
@@ -5082,9 +5085,11 @@ function renderList(){
         World rankings feed in where testing showed they help: FIFA for internationals, ATP for men's tennis.
         An international also needs 75% on the model's own number before the ranking moves it.</p>
         <p>Every pick that qualifies is shown, and below them, in a section of its own, the <b>reserve</b>: games that miss
-        the rule but are otherwise clean, each marked Reserve and numbered separately.
+        the rule but are otherwise clean and are priced at 1.30 or shorter (or rated 85%+ while no price is up), each marked Reserve and numbered separately.
+        Longer prices have been left off this page since 31 December 2026: they lost far more often. They are still on their sport's own tab.
         The reserve is graded as its own group, so it never flatters the list's record.</p>
-        <p>The percentage on a row is still the site's own rating; the bookmakers decide only whether a pick makes the list.
+        <p>The percentage on a row is the site's own rating. In football league games, college basketball and the NBA it follows the bookmakers' chances once a price is up,
+        because on this site's record they have been the better forecast; the model's own number is kept beside it. A pick the bookmakers rate 10+ points under the model is never called Strong and never goes in a slip the site builds.
         Around one pick in ten will still miss; that is sport, and no rule removes it. Short prices also mean that landing often is not the same as making money.
         ${liveN ? "" : "The list's live record starts from its first graded day."}</p>
       </details>
@@ -5891,7 +5896,7 @@ function collegeTier(g){
   if(!home && !g.neutral) return "leave";
   if(by != null && by < TIER_CAUTION) return "leave";
   if(g.neutral || (by != null && by < TIER_BANKER)) return "caution";
-  if(by != null) return "banker";
+  if(by != null) return g.doubt ? "solid" : "banker";   // 30 Dec 2026: no Banker the bookmakers put 10+ points under the model
   const t = Date.parse(g.when || g.start || "");
   if(isFinite(t) && t - Date.now() > TIER_WAIT_H * 3600e3) return null;   // the line is not out yet
   return "solid";
@@ -5972,8 +5977,12 @@ function bookFair(g, sport){
   const f = mlFair(g.line, side);
   return f == null ? null : {fair: f, pick, by: g.line.by ? `${g.line.by} via ESPN` : "ESPN's line"};
 }
+function ownConf(g, sport){   // the model's own chance for the row's pick, where a football row is rated from the bookmakers (30 Dec 2026)
+  const r = sport === "football" ? ratedOf(g) : null;
+  return r ? r.model : g && g.confidence;
+}
 function bookGap(g, sport){   // the model's lead over the bookmakers for the row's pick, or null
-  const conf = g && g.confidence, b = conf ? (upsetOn() ? upsetFair(g, sport) : bookFair(g, sport)) : null;
+  const conf = upsetOn() ? ownConf(g, sport) : g && g.confidence, b = conf ? (upsetOn() ? upsetFair(g, sport) : bookFair(g, sport)) : null;
   return b ? {...b, conf, gap: conf - b.fair} : null;
 }
 function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter: the star's rule reads this
@@ -5981,6 +5990,7 @@ function bookMarked(g, sport){   // the Bookies mark itself, whatever the filter
   return !!b && conf - b.fair >= BOOK_GAP;
 }
 function bookDoubted(g, sport){   // the wider gap that earns the line under the row
+  if(g && g.doubt) return true;    // agree.py's own mark: the model's number, whatever the row is rated at
   const conf = g && g.confidence, b = conf ? bookFair(g, sport) : null;
   return !!b && conf - b.fair >= BOOK_DOUBT;
 }
@@ -6012,11 +6022,18 @@ function oppMark(g){
    in full (ratedLine). Display only: every number here is as published. */
 const RATED_GAP = 0.05;
 function ratedOf(g){   // {by, model: the model's chance for the row's pick, turned, pick, fair, offset} or null
-  if(!g || !g.rated || !g.model || g.model.pHome == null || !g.pick) return null;
+  if(!g || !g.rated || !g.model) return null;
+  if(g.model.p){     // football league games since 31 Dec 2026 (agree.rate_football): three outcomes
+    if(!g.p) return null;
+    const k = ["h", "d", "a"].reduce((a, b) => g.p[b] > g.p[a] ? b : a), n = x => x === "d" ? "the draw" : (x === "h" ? g.home : g.away).name || (x === "h" ? g.home : g.away);
+    return {by: g.rated.by, model: g.model.p[k], turned: g.model.pick !== k, pick: n(g.model.pick), pickP: g.model.p[g.model.pick],
+            on: n(k), fair: (g.rated.fair || [])["hda".indexOf(k)], w: g.rated.w};
+  }
+  if(g.model.pHome == null || !g.pick) return null;
   const m = g.pick === g.home ? g.model.pHome : 1 - g.model.pHome;
   // g.rated.fair is the bookmakers' fair chance of a HOME win: turned here to the row's pick
   const f = g.rated.fair == null ? null : g.pick === g.home ? g.rated.fair : 1 - g.rated.fair;
-  return {by: g.rated.by, model: m, turned: !!g.model.pick && g.model.pick !== g.pick, pick: g.model.pick,
+  return {by: g.rated.by, model: m, turned: !!g.model.pick && g.model.pick !== g.pick, pick: g.model.pick, pickP: 1 - m, on: g.pick,
           fair: f, offset: g.rated.offset, w: g.rated.w};
 }
 function ratedChip(g){
@@ -6027,19 +6044,19 @@ function ratedChip(g){
     : r.by === "blend" ? `a blend of the model and the bookmakers' line (${Math.round((r.w || 0) * 100)}% the line)`
     : "the model's number corrected from this sport's live record";
   const tip = r.turned
-    ? `The model alone picked ${ogEsc(r.pick)} (${100 - m}%). The rating is taken from ${src}, which makes ${ogEsc(g.pick)} ${c}%.`
-    : `The model alone gives ${ogEsc(g.pick)} ${m}%. The rating, ${c}%, is taken from ${src}.`;
+    ? `The model alone picked ${ogEsc(r.pick)} (${Math.round(r.pickP * 100)}%). The rating is taken from ${src}, which makes ${ogEsc(r.on)} ${c}%.`
+    : `The model alone gives ${ogEsc(r.on)} ${m}%. The rating, ${c}%, is taken from ${src}.`;
   return `<span class="flagged gap rated" title="${tip} On this sport's graded record that has been the better forecast, so the site rates the game from it.">Model ${m}</span>`;
 }
 function ratedLine(g){
   const r = ratedOf(g);
   if(!r) return "";
   const m = Math.round(r.model * 100), c = Math.round((g.confidence || 0) * 100);
-  const fairTxt = r.fair == null ? "" : ` (their fair chance for ${ogEsc(g.pick)} is ${Math.round(r.fair * 100)}%)`;
+  const fairTxt = r.fair == null ? "" : ` (their fair chance for ${ogEsc(r.on)} is ${Math.round(r.fair * 100)}%)`;
   const from = r.by === "bookmakers" ? `the bookmakers' line${fairTxt}`
     : r.by === "blend" ? `a blend of the model and the bookmakers' line, ${Math.round((r.w || 0) * 100)}% the line${fairTxt}`
     : "the model's number, corrected from this sport's own graded record";
-  return ` <b>Rated from ${from}.</b> The model alone ${r.turned ? `picked ${ogEsc(r.pick)} at ${100 - m}%` : `makes it ${m}%`}. `
+  return ` <b>Rated from ${from}.</b> The model alone ${r.turned ? `picked ${ogEsc(r.pick)} at ${Math.round(r.pickP * 100)}%` : `makes it ${m}%`}. `
     + `The site re-rates a sport only while its own results show the other number has been the better forecast, and checks that on every build.`;
 }
 function bookGapChip(g, sport){
@@ -6065,7 +6082,9 @@ function bookNote(g, sport){
   if(!g || !(g.list || g.reserve) || !bookDoubted(g, sport)) return "";
   const b = bookFair(g, sport), conf = g.confidence;
   if(!b || !conf) return "";
-  const side = pickSide(g, sport), px = side ? pickPrice(g, sport, side) : null;
+  const side = pickSide(g, sport), px = side ? pickPrice(g, sport, side) : null, r = ratedOf(g);
+  if(r && g.doubt) return `<div class="cxnote bknote"><span class="cx-k">Bookies doubt it<i> · weak slip leg</i></span>`
+    + `<span class="cx-r">The model alone made ${ogEsc(r.on)} ${Math.round(r.model * 100)}%; the bookies are 10 or more points lower. The rating here already follows the bookies, who have been right more often in games like this.</span></div>`;
   const theirs = px ? `price ${ogEsc(b.pick)} at ${px.toFixed(2)}` : `make ${ogEsc(b.pick)} about a ${(1 / b.fair).toFixed(2)} shot`;
   return `<div class="cxnote bknote"><span class="cx-k">Bookies doubt it<i> · weak slip leg</i></span>`
     + `<span class="cx-r">The bookies ${theirs}; a pick rated this high would be about ${(1 / conf).toFixed(2)}. `
@@ -6115,7 +6134,7 @@ function likelyWinner(g, sport){
     if(px && px >= WIN_FB_MAX) return false;
   }
   if(tennisWary(g) || sideWary(g) || trailWary(g)) return false;
-  if(bookMarked(g, sport)) return false;
+  if(g.doubt || bookMarked(g, sport)) return false;
   const ct = collegeTier(g); if(ct === "caution" || ct === "leave") return false;   // 23 Nov 2026
   return true;   // 24 Dec 2026: the context check no longer takes a star off
 }
@@ -6262,7 +6281,7 @@ function sportDetail(g){
       <div><h3>${g.away} · ${rec(g.recordA)}</h3>${formLines(g.formA)}</div></div>` : "";
   const h2h = g.h2h && g.h2h.length ? `<div class="why"><b>Last meetings.</b> ${g.h2h.map(m =>
       `${m.home} ${m.score} ${m.away} <em>${m.date}</em>`).join(" · ")}</div>` : "";
-  return `<div class="detail">${research}${cxDetail(g.sport, g.home, g.away)}${verdict}${why}${sheets}${teamRecBlock(g.sport, "", g.home, g.away)}${h2h}</div>`;
+  return `<div class="detail">${research}${cxDetail(g.sport, g.home, g.away, g.doubt)}${verdict}${why}${sheets}${teamRecBlock(g.sport, "", g.home, g.away)}${h2h}</div>`;
 }
 
 // A Daily List pick that has started: frozen as published before the start,
@@ -7408,7 +7427,9 @@ function ogOpp(l){
 function ogContext(l){
   const c = l.context; if(!c || !c.verdict) return "";
   const k = cxCall(c);     // 6 Dec 2026: the committed call, when the read made one
-  const lab = k ? {banker: "Checked: clear", doubt: cxDoubtOff() ? "Doubt · not for slips" : "Doubt", avoid: "Avoid · not for slips"}[k]
+  // 30 Dec 2026: no clean bill from the news where the bookmakers are 10+ points under the model
+  const dbt = l.doubt || (l.fair != null && l.pModel != null && l.pModel - l.fair >= BOOK_DOUBT);
+  const lab = k ? {banker: dbt ? "No bad news found, but the bookies doubt it" : "Checked: clear", doubt: cxDoubtOff() ? "Doubt · not for slips" : "Doubt", avoid: "Avoid · not for slips"}[k]
     : {clear: "Context clear", caution: "Context: caution", against: "Context against", unread: "No news found"}[c.verdict] || "Context";
   const src = (c.sources || []).filter(s => /^https?:/.test(s.url || "")).map(s => `<a href="${ogEsc(s.url)}" target="_blank" rel="noopener">${ogEsc(s.title || s.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</a>`).join(" · ");
   return `<details class="og-cx ${ogEsc(c.verdict)}"><summary><span class="cx-v">${lab}</span> ${ogEsc(c.reason || "")}</summary>
@@ -7823,7 +7844,7 @@ function tbFind(line){
       if(!side) continue;
       const i = side === "h" ? 0 : 2;
       return {pick: side === "h" ? g.home.name : g.away.name, event:`${g.home.name} v ${g.away.name}`, sport:"football",
-        date:day.date, model:g.p[side], fair: g.market ? g.market.p[i] : null, odds: g.market && g.market.avg ? g.market.avg[i] : null,
+        date:day.date, model:(g.model && g.model.p || g.p)[side], fair: g.market ? g.market.p[i] : null, odds: g.market && g.market.avg ? g.market.avg[i] : null,
         celtic:!!g.celtic, unrated:!!g.unrated, fav: g.p[side] >= Math.max(g.p.h, g.p.d, g.p.a)};
     }
   }
@@ -9151,12 +9172,15 @@ function renderScale(){
   const open = day.picks.filter(p => scState(p) === "up" && (p.tier || "list") === "list").length;
   const byT = (S.replay && S.replay.byTier) || {}, tr = t => byT[t] && byT[t].n ? `${byT[t].scale.toLocaleString("en-GB")} of ${byT[t].n.toLocaleString("en-GB")} (${scOf(byT[t].scale, byT[t].n)})` : "";
   const why = tr("list") && tr("reserve") ? `<p class="sc-foot">Why Daily List picks only, outside football: across every sport on this tab their Scale bet has landed ${tr("list")} times in the site's record, the reserve's ${tr("reserve")}. Three legs at the first rate land together about one time in four; three at the second, about one in nine. Football legs come from every fixture ${scE(S.book)} offers, ranked by the model's own chance for each one.</p>` : "";
+  // 30 Dec 2026 (scale.py LEG_MATCH_MAX, rule 5): the limit on every leg's match price, on trial
+  const tn = S.trial, trialNote = !tn ? "" : `<p class="sc-foot"><b>On trial since ${scE(scDate(tn.from))}:</b> every leg must be a pick priced ${tn.max.toFixed(2)} or shorter to win its match, and not one the bookmakers rate 10+ points under the model. A leg with no match price yet is left out. Single legs under that limit have landed far more often; whole groups have not yet clearly improved. ${tn.n ? `Groups under it so far: ${tn.won} of ${tn.n} won.` : "No group under it has finished yet."}</p>`;
   const scGroups = day.groups.filter(g => !SCALE_SPORTS.length || g.legs.some(k => byKey[k] && SCALE_SPORTS.includes(byKey[k].sport)));
-  const groups = `<section class="sc-sec"><h3 class="sc-h3 sc-sech">Scale groups<small>Daily List picks and any football fixture, the most likely to land first</small></h3>
+  const groups = `<section class="sc-sec"><h3 class="sc-h3 sc-sech">Scale groups<small>${tn && day.date >= tn.from ? `picks priced ${tn.max.toFixed(2)} or shorter to win` : "Daily List picks and any football fixture"}, the most likely to land first</small></h3>
     ${scGroups.length ? `<div class="sc-groups">${scGroups.map(g => scCard(g, byKey)).join("")}</div>`
       : day.groups.length ? fbEmpty("scale", `No group on this day includes a pick from ${SCALE_SPORTS.map(sportLabel).join(" or ")}.`)
-      : `<div class="empty"><b class="empty-t">No group ${day.date === S.today ? "today" : "this day"}</b>${day.past ? "No group was built for this day." : `A group needs two legs still to start: Daily List picks, or any football fixture ${scE(S.book)} offers.`}</div>`}
+      : `<div class="empty"><b class="empty-t">No group ${day.date === S.today ? "today" : "this day"}</b>${day.past ? "No group was built for this day." : `A group needs two legs still to start: Daily List picks, or any football fixture ${scE(S.book)} offers${tn ? `, each priced ${tn.max.toFixed(2)} or shorter to win its match` : ""}.`}</div>`}
     ${why}
+    ${trialNote}
     ${ledger("scale")}
   </section>`;
   // where the book prices the football bet
@@ -9635,8 +9659,9 @@ $("#footer").innerHTML = `
   <a href="https://www.football-data.co.uk">football-data.co.uk</a>; bookmaker prices from football-data.co.uk
   and API-Football; world rankings from FIFA, ATP and
   WTA; tennis history from Jeff Sackmann's archive.</p>
-  <p>This is a model, not a tip sheet. Outside basketball the rating is the model's own; the betting market
-  sees team news it does not and on average prices matches better, which is why the Daily List needs both to agree.</p>`;
+  <p>This is a model, not a tip sheet. The betting market sees team news it does not
+  and on average prices matches better, which is why football league games and basketball are rated from the bookmakers' prices once
+  they are up, and why the Daily List needs both to agree.</p>`;
 
 /* ---------- the emails on the Mailer tab (25 Nov 2026, Douglas) ----------
    mailbox.js (mail_page.py): the last seven mornings' emails, each as sent (mail-archive/)

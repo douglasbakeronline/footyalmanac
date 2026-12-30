@@ -74,10 +74,20 @@ from datetime import date, datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ARCHIVE = "scale-archive"
-RULE = 4                    # the pick and group rule (estimated prices, 15 Nov 2026, are display and record only, no bump); bump on any change (1: Daily List picks only, football and tennis;
+RULE = 5                    # the pick and group rule (estimated prices, 15 Nov 2026, are display and record only, no bump); bump on any change (1: Daily List picks only, football and tennis;
                             # 2: three tiers, the margin sports, groups from the top of the tier order, football to win
                             # and both score; 3: groups from Daily List picks only, football to win and over 2.5 goals;
-                            # 4: a group's football legs from every football fixture at FLOOR+ that William Hill offers)
+                            # 4: a group's football legs from every football fixture at FLOOR+ that William Hill offers;
+                            # 5: LEG_MATCH_MAX on every group leg, from CAP_FROM)
+BET_RULE = 4                # the last rule that changed a pick, a bet or how a past day is replayed: a group frozen, or a
+                            # day replayed, under this or later stands as it is
+# 30 Dec 2026 (Douglas: "Yes, all four"), ON TRIAL: a group's leg is a pick whose own match price is 1.30 or
+# shorter, and not one the bookmakers rate 10+ points under the model (agree.py). On the graded legs to 30 Dec
+# those at 1.30 or shorter landed their Scale bet about 76% of the time and longer ones 52%, but whole groups
+# did not clearly improve, so the groups under it are tallied apart (`trial`). A leg nobody has priced for the
+# match is left out: its price cannot be shown to be short enough.
+LEG_MATCH_MAX = 1.30
+CAP_FROM = "2026-12-31"
 LIVE_FROM = "2026-11-15"    # the tab's first day; earlier days are filled once from the pre-start archives and tallied apart
 BOOK = "William Hill"
 DAYS_AHEAD = 2              # UK days built: today and tomorrow
@@ -275,6 +285,7 @@ def day_picks(day, now, here, market_rows, sample, proxy=None):
     for it or its league is one BOOK prices the bet in now, its chance is the
     model's number worked from the archived expected goals, and it has no
     price."""
+    import agree as AG
     import daylist as D
     archives = D.read_archives(day, here)
     items = D.pinned(day, archives, now, every=True)
@@ -295,6 +306,8 @@ def day_picks(day, now, here, market_rows, sample, proxy=None):
         base = {"key": i["key"], "sport": i["sport"], "tier": tier, "start": i["start"], "timed": i.get("timed", True),
                 "comp": i.get("comp"), "home": i["home"], "away": i["away"], "pick": i["pick"],
                 "side": i.get("side"), "conf": conf, "bet": cfg["bet"]}
+        mc = AG.model_conf(i)
+        if mc and abs(mc - conf) > 1e-4: base["model"] = round(mc, 4)      # the model's own number, where the site re-rated the pick
         if i["sport"] == "football":
             base.update(league=i.get("league"), date=i.get("date"), comp=league_name(i.get("league")), market=FOOTBALL_MARKET)
             if proxy is None:
@@ -399,26 +412,43 @@ def choose(cands, old, now):
     return top + opened[:need]
 
 
-def with_group_legs(picks, cands, now, off_keys=None):
+def match_prices(picks, table):
+    """Give each pick its match price (`mo`, the bookmakers' average for the win)
+    and `doubt`, from this build's prices (agree.prices)."""
+    import agree as AG
+    for p in picks:
+        o, f = AG.quote(table, p["sport"], p["home"], p["away"], p["pick"], p.get("start"))
+        for k in ("mo", "doubt"): p.pop(k, None)
+        if o: p["mo"] = round(float(o), 2)
+        if AG.doubted(p.get("model") or p.get("conf"), o, f): p["doubt"] = True
+    return picks
+
+
+def short_enough(p):
+    return bool(p.get("mo") and p["mo"] <= LEG_MATCH_MAX and not p.get("doubt"))
+
+
+def with_group_legs(picks, cands, now, off_keys=None, cap=False):
     """The day's picks and groups when a group may take a candidate the day's
     top-up left out (GROUP_ANY_TIER): groups are built from the picks plus
     those candidates, and any leg chosen from outside the picks joins them."""
     have = {p["key"] for p in picks}
     extra = [c for c in cands if c["key"] not in have and c.get("sport") in GROUP_ANY_TIER]
-    groups = build_groups(picks + extra, now, off_keys)
+    groups = build_groups(picks + extra, now, off_keys, cap)
     legs = {k for g in groups for k in g["legs"]}
     return picks + [c for c in extra if c["key"] in legs], groups
 
 
-def build_groups(picks, now, off_keys=None):
+def build_groups(picks, now, off_keys=None, cap=False):
     """The day's groups from the Daily List picks still to start (GROUP_TIERS),
     most likely to land first: a double, threefold, fourfold and fivefold,
     each as far as those picks go. A day with fewer than two has no group;
     the reserve and the rest never fill one. 6 Dec 2026: a pick the context
     check marks Not for slips (`off_keys`, context_review.off_keys, the live
-    build only) is never a group's leg; it stays among the day's picks."""
+    build only) is never a group's leg; it stays among the day's picks. `cap`
+    (rule 5, from CAP_FROM) keeps out a leg `short_enough` refuses."""
     off_keys = off_keys or ()
-    cand = sorted([p for p in picks if parse_utc(p["start"]) > now and p.get("chance")
+    cand = sorted([p for p in picks if parse_utc(p["start"]) > now and p.get("chance") and (not cap or short_enough(p))
                    and f"{p.get('sport')}|{str(p.get('home') or '').lower()}|{str(p.get('away') or '').lower()}" not in off_keys
                    and ((p.get("tier") or "list") in GROUP_TIERS or p.get("sport") in GROUP_ANY_TIER)],
                   key=lambda p: (-p["chance"], p["start"], p["key"]))
@@ -469,7 +499,7 @@ def merge_day(old, picks, off, groups, now, stamp, pool=None):
     have = {p["key"] for p in new_picks}
     old_rule = old.get("rule") or 1
     frozen_legs = {k for g in old.get("groups") or [] if started(g["first"])
-                   and ((g.get("rule") or old_rule) >= RULE or all(k in keys for k in g["legs"])) for k in g["legs"]}
+                   and ((g.get("rule") or old_rule) >= BET_RULE or all(k in keys for k in g["legs"])) for k in g["legs"]}
     for p in list(old.get("picks") or []) + list(pool or []):
         if p["key"] in frozen_legs and p["key"] not in have:
             new_picks.append(p); have.add(p["key"])
@@ -481,7 +511,7 @@ def merge_day(old, picks, off, groups, now, stamp, pool=None):
     # group would then show, and grade by, a bet it was never built from.
     begun = keys
     frozen = {g["kind"]: g for g in old.get("groups") or [] if started(g["first"])
-              and ((g.get("rule") or old_rule) >= RULE or all(k in begun for k in g["legs"]))}
+              and ((g.get("rule") or old_rule) >= BET_RULE or all(k in begun for k in g["legs"]))}
     new_groups = list(frozen.values())
     for g in groups:
         if g["kind"] not in frozen and all(k in have for k in g["legs"]):
@@ -705,13 +735,15 @@ def build(now=None, here=HERE):
         cx_off = CX.off_keys(here)
     except Exception:
         cx_off = set()
+    import agree as AG
+    match = AG.prices(here, now)
     for k in range(-GLANCE_DAYS, DAYS_AHEAD):
         day = (today + timedelta(days=k)).isoformat()
         path = os.path.join(adir, f"{day}.json")
         old = _load(path, {}) or {}
         if day < LIVE_FROM:
             # before the tab: replayed once under the current rule, and again only when the rule changes
-            if old and (old.get("rule") or 1) >= RULE:
+            if old and (old.get("rule") or 1) >= BET_RULE:
                 continue
         elif k < 0 and old:
             continue                # a past live day on file is never rebuilt
@@ -722,9 +754,14 @@ def build(now=None, here=HERE):
                 merged = replay_day(day, here, sample, proxy)
             else:
                 cands, off = day_picks(day, now, here, market_rows, sample)
-                picks, groups = with_group_legs(choose(cands, old, now), cands, now, cx_off)
+                cap = day >= CAP_FROM
+                if cap: match_prices(cands, match)
+                picks, groups = with_group_legs(choose(cands, old, now), cands, now, cx_off, cap)
                 merged = merge_day(old, picks, off, groups, now, stamp, pool=cands)
                 merged["date"] = day
+                if not cap:             # a day before the trial is still rule 4's
+                    merged["rule"] = BET_RULE
+                    for g in merged["groups"]: g["rule"] = min(g.get("rule") or BET_RULE, BET_RULE)
         except Exception as e:      # a bad archive never stops the days already on file
             print(f"scale: {day} not built ({type(e).__name__}: {e})", file=sys.stderr)
             continue
@@ -734,6 +771,7 @@ def build(now=None, here=HERE):
 
     res = results(here)
     pkeys = priced_keys(here)
+    trial = {"from": CAP_FROM, "max": LEG_MATCH_MAX, "n": 0, "won": 0}
     files = sorted(fn for fn in os.listdir(adir) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn))
     by_sport, by_tier, before, before_tier, kinds, before_kinds, graded_groups, days_out, glance = {}, {}, {}, {}, {}, {}, [], [], []
     for fn in files:
@@ -762,6 +800,8 @@ def build(now=None, here=HERE):
                     t["priced"] += 1; t["returned"] += gg["ret"]
                 if "estRet" in gg:
                     t["estN"] += 1; t["estReturned"] += gg["estRet"]
+                if (g.get("rule") or 1) >= 5:
+                    trial["n"] += 1; trial["won"] += gg["state"] == "won"
                 if not d.get("replay"): graded_groups.append({"date": day, "name": g["name"], "kind": g["kind"], "state": gg["state"], "price": g.get("price"),
                                       "ret": gg.get("ret"), "est": g.get("est"), "estRet": gg.get("estRet"), "legs": [by_key[k]["pick"] for k in g["legs"] if k in by_key]})
             elif gg["state"] == "void":
@@ -806,7 +846,7 @@ def build(now=None, here=HERE):
                       "byTier": {t: _done(before_tier[t]) for t in TIERS if t in before_tier},
                       "groups": {k: {"name": t["name"], "n": t["n"], "won": t["won"], "void": t["void"], **({"estN": t["estN"], "estRet": round(t["estReturned"] / t["estN"] - 1, 4)} if t.get("estN") else {})}
                                  for k, t in sorted(before_kinds.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else 99)}},
-           "ladder": lad,
+           "ladder": lad, "trial": trial,
            "replay": {"football": replay(here, {c["league"] for c in cov}, LIVE_FROM), "basis": basis(sample),
                       "byTier": basis_tier(sample)},
            "leagues": cov}

@@ -385,7 +385,7 @@ def row_for(g, prices=None, published=None):
     """The archive row for one predictions/ entry g, or None when it cannot
     be priced by the model (no expected goals, an unrated side)."""
     if not g.get("xg") or not g.get("p") or g.get("unrated"): return None
-    side, nums = numbers(g["xg"][0], g["xg"][1], g["p"], g.get("btts"), g.get("over25"))
+    side, nums = numbers(g["xg"][0], g["xg"][1], (g.get("model") or {}).get("p") or g["p"], g.get("btts"), g.get("over25"))   # the model's own chances
     for mk, v in nums.items():
         blk = price_of(prices, mk, v["s"])
         if blk: v.update(blk)
