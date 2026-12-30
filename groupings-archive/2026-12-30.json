@@ -472,7 +472,7 @@
      "firstOdds": 1.13,
      "lastOdds": 1.1,
      "lastBest": 1.1,
-     "lastAt": "2026-12-30T13:48:11Z",
+     "lastAt": "2026-12-30T13:54:39Z",
      "lastPricedAt": "2026-12-30T12:53:19Z"
     },
     {
@@ -665,8 +665,8 @@
      "firstOdds": 1.27,
      "lastOdds": 1.27,
      "lastBest": 1.27,
-     "lastAt": "2026-12-30T13:48:11Z",
-     "lastPricedAt": "2026-12-30T13:48:25Z"
+     "lastAt": "2026-12-30T13:54:39Z",
+     "lastPricedAt": "2026-12-30T13:54:55Z"
     }
    ],
    "tested": 0.5129,
