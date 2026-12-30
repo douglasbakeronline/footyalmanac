@@ -1,46 +1,40 @@
-# Prime's football rule replayed on past seasons (tools/prime_seasons.py):
-# run on any pull request that changes the tool, and by hand. Writes nothing
-# to the repo: the report is the log, the run's summary and an artifact. The
-# cloud sandbox cannot reach football-data.co.uk, so this runs here.
-# 1 Dec 2026, Douglas: "is prime selection the absolute best example of
-# proven returns? or can it be bettered?" (claude/prime-seasons-2026-12-01.md)
+# Branch-only edit (30 Dec 2026): runs tools/gap_seasons.py for the reserve
+# investigation and keeps its output on this branch. Never merge.
 name: Prime seasons
 on:
   workflow_dispatch:
     inputs:
       seasons:
-        description: "Past seasons to add to the fit and check seasons, comma-separated"
+        description: "unused here"
         required: false
-        default: "2022-23,2023-24,2024-25"
-  pull_request:
-    paths:
-      - tools/prime_seasons.py
-      - .github/workflows/prime-seasons.yml
+        default: ""
 permissions:
-  contents: read
+  contents: write
 jobs:
   replay:
+    if: github.ref_name == 'claude/reserve-losses-2026-12-30'
     runs-on: ubuntu-latest
     env:
       API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-      SEASONS: ${{ inputs.seasons || '2022-23,2023-24,2024-25' }}
+      AF_FRUGAL: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # shell: bash gives pipefail, so a crash is not hidden by tee
+      - uses: actions/cache/restore@v4
+        with:
+          path: .afcache
+          key: afcache-none
+          restore-keys: afcache-
       - shell: bash
-        run: python3 tools/prime_seasons.py --seasons "$SEASONS" --out prime-seasons.json | tee prime-seasons.log
+        run: |
+          mkdir -p investigation
+          python3 tools/gap_seasons.py --out investigation/gap-seasons.json.gz 2>&1 | tail -c 60000 > investigation/gap-seasons.log
         timeout-minutes: 60
       - if: always()
-        shell: bash
         run: |
-          { echo '```'; cat prime-seasons.log 2>/dev/null || echo "no report"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: prime-seasons
-          path: |
-            prime-seasons.json
-            prime-seasons.log
+          git config user.name "almanac-investigation"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f investigation
+          git commit -m "Investigation output [skip ci]" && git push origin HEAD:claude/reserve-losses-2026-12-30
