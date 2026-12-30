@@ -381,7 +381,7 @@ def legs(dates, extra=None):
                 odds = avg[0 if side == "h" else 2] if len(avg) == 3 else None
                 extra.append(context_only({"sport": "football", "event": f"{h} v {a}", "home": h, "away": a, "side": side,
                                            "pick": h if side == "h" else a, "code": g.get("league"), "comp": g.get("leagueName"),
-                                           "when": g.get("kickoff"), "date": day["date"], "pModel": round(p[side], 4),
+                                           "when": g.get("kickoff"), "date": day["date"], "pModel": round(model_p(g) if g.get("model") else p[side], 4), **rated_bits(g),
                                            "list": bool(g.get("list")), "reserve": bool(g.get("reserve"))},
                                           **({"odds": odds} if odds else {})))
             # 24 Oct 2026: mid-priced picks join the pool for the Multipliers
@@ -390,7 +390,7 @@ def legs(dates, extra=None):
             if pl is None or p[side] < MULT_MODEL_MIN: continue
             out.append({"sport": "football", "event": f"{h} v {a}", "home": h, "away": a, "side": side,
                         "pick": h if side == "h" else a, "code": g.get("league"), "comp": g.get("leagueName"), "country": g.get("country"),
-                        "when": g.get("kickoff"), "date": day["date"], "pModel": round(p[side], 4), "p": round(pl, 4),
+                        "when": g.get("kickoff"), "date": day["date"], "pModel": round(model_p(g) if g.get("model") else p[side], 4), "p": round(pl, 4), **rated_bits(g),
                         # 26 Oct 2026: the row as the board showed it, frozen with the leg,
                         # so the group still carries its full fixture row after kick-off
                         # when the live files no longer list the game (Douglas).
@@ -454,7 +454,7 @@ def legs(dates, extra=None):
 
 def own_of(g):
     """The model's half of the list's rule (agree.py), where the row carries it."""
-    return {"own": bool(g["own"])} if "own" in g else {}
+    return {**({"own": bool(g["own"])} if "own" in g else {}), **({"clean": True} if g.get("clean") else {})}
 
 def settle_legs(L):
     """30 Dec 2026: the legs' list and reserve flags at the prices this build
@@ -465,7 +465,7 @@ def settle_legs(L):
         fx, odds = l.get("fx"), None if l.get("est") else l.get("odds")
         if not odds and l.get("sport") == "football":
             odds = (((fx or {}).get("market") or {}).get("avg") or [None] * 3)[0 if l.get("side") == "h" else 2]
-        agree.settle(l, odds)
+        agree.settle(l, odds, l.get("when") or l.get("date"), rated_p(l))
         if isinstance(fx, dict): fx.update({k: l[k] for k in ("list", "reserve") if k in l})
     return L
 
@@ -478,7 +478,8 @@ def rated_bits(g):
     back, and no card takes it."""
     if not g.get("rated") or not g.get("model"): return {}
     out = {"pRated": round(g.get("confidence") or 0, 4)}
-    if g["model"].get("pick") and g["model"]["pick"] != g.get("pick"): out["turned"] = True
+    pick = g.get("pick") or (max(g["p"], key=g["p"].get) if g.get("p") else None)      # a football row carries no pick
+    if g["model"].get("pick") and g["model"]["pick"] != pick: out["turned"] = True
     return out
 
 def model_p(g):
@@ -489,6 +490,9 @@ def model_p(g):
     model's picks and its rules weigh the model against the bookmakers, so a
     leg's pModel stays the model's number: fed the rating, the value demand
     would compare the bookmakers with themselves."""
+    if (g.get("model") or {}).get("p"):       # a football league game (agree.rate_football)
+        p = g["p"]
+        return g["model"]["p"][max(p, key=p.get)]
     mp = (g.get("model") or {}).get("pHome")
     if mp is None: return g["confidence"]
     return mp if g.get("pick") == g.get("home") else 1 - mp
@@ -3123,7 +3127,7 @@ def daily_group(L, after):
     for l in L:
         if (l.get("sport") != "football" or l.get("turned") or l.get("est") or l.get("code") not in codes
                 or not DAILY_ODDS[0] <= (l.get("odds") or 0) <= DAILY_ODDS[1] or (l.get("opp") or 0) < DAILY_OPP_MIN
-                or not l.get("when") or (parse(l["when"]) or after) < after or slips_fault(l)):
+                or not l.get("when") or (parse(l["when"]) or after) < after or slips_fault(l) or book_doubt(l)):
             continue
         cands.append(as_model(l))
     mean = lambda l: l["pModel"] + (l.get("fair") or l.get("implied") or 1 / l["odds"])
@@ -3390,6 +3394,13 @@ def slips_fault(l):
         return f"{l.get('pick')}: the context check calls it {'an avoid' if call == 'avoid' else 'a doubt'}: {cx.get('reason') or 'see the sources'}"
     return None
 
+def book_doubt(l):
+    """30 Dec 2026 (Douglas: "Yes, all four"): the bookmakers rate the pick 10+
+    points under the model (agree.DOUBT), so no slip the site builds takes it.
+    Apart from slips_fault, which the stopped Card's rules and replays read."""
+    import agree
+    return not l.get("est") and agree.doubted(l.get("pModel"), l.get("odds"), l.get("fair"))
+
 def core_league(code):
     """A core football league: in engine.LEAGUES, not the API-Football wider
     set (af.*), not a cup, not an international competition."""
@@ -3498,9 +3509,16 @@ def edge_leagues():
     import odds as O_
     return set(O_.DIVS.values())
 
+def _model_row(g):
+    """A football row as the model alone made it (agree.rate_football)."""
+    p = (g.get("model") or {}).get("p")
+    return dict(g, p=p) if p else g
+
 def edge_flag(g):
     """The green edge flag for one football fixture as build.py writes it
-    (p as h/d/a, market avg / p as [h, d, a]), or None."""
+    (p as h/d/a, market avg / p as [h, d, a]), or None. The model's own
+    numbers, whatever the row is published at."""
+    g = _model_row(g)
     p, mk = g.get("p") or {}, g.get("market") or {}
     avg, fair = mk.get("avg"), mk.get("p")
     if not p or not avg or not fair or len(avg) != 3 or not all(avg): return None
@@ -3982,7 +4000,7 @@ def list_group(L, used, after, name=LIST_KINDS[0][0], target=LIST_KINDS[0][1], o
     target. None when the day's list cannot reach it in legs_max picks."""
     cands = [as_model(l) for l in L if l.get("list") and not l.get("turned") and not l.get("est") and l.get("odds") and l["odds"] >= odds_min
              and l.get("sport") not in LIST_SPORTS_OFF and not slips_fault(l)     # 6 Dec 2026: "Not for slips"
-             and l["event"] not in used and (parse(l.get("when")) or after) >= after]
+             and not book_doubt(l) and l["event"] not in used and (parse(l.get("when")) or after) >= after]
     cands.sort(key=lambda l: (-l["pModel"], -l["odds"], l.get("when") or "9"))
     legs_, seen, o = [], set(), 1.0
     for l in cands:

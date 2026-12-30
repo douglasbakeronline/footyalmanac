@@ -60,8 +60,14 @@ def band_of(gap):
     return BANDS[-1][2]
 
 
+def own_row(r):
+    """The row at the model's own number: a football game since 31 Dec 2026 may
+    be published at the bookmakers' (agree.rate_football)."""
+    return dict(r, conf=r["model"], model=None) if r.get("sport") == "football" and r.get("model") is not None else r
+
+
 def settled(rows, floor=0.60):
-    for r in rows:
+    for r in map(own_row, rows):
         o = (r.get("first") or {}).get("o")
         if not o or o <= 1 or r.get("result") not in ("won", "lost") or (r.get("conf") or 0) < floor: continue
         yield r, o, (1 / o) / LEDGER_MARGIN

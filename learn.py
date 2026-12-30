@@ -35,9 +35,10 @@ file). It switches itself off the same way. One exception, Douglas's call on
 24 Dec 2026: the NBA's bookmakers' weight, on before MIN_N games (EARLY).
 
 What is applied: sports.py reads learning.json and rates its games through
-`rate` (the Elo sports: NFL, NBA, college sports, rugby, baseball). Football
-and tennis are learnt and reported here but have no hook yet: `applied` says
-so per family. The model's own number is kept beside every learnt rating
+`rate` (the Elo sports: NFL, NBA, college sports, rugby, baseball); since
+30 Dec 2026 build.py rates football's league games through `rate3`, the
+bookmakers' weight alone. Football's cups and tennis are learnt and reported
+here but have no hook: `applied` says so per family. The model's own number is kept beside every learnt rating
 (`model`), and this file always learns from that, never from its own output.
 
 Douglas's decisions this rests on (9 Dec 2026), each one reversed by a
@@ -68,6 +69,11 @@ MARKET = True          # the bookmakers' weight may be applied (False: learnt an
 # Families a pipeline takes its rating from this file for. sports.py is the
 # only hook so far; a family not here is learnt and reported, never applied.
 HOOKED = {"nfl", "nba", "wnba", "mlb", "ncaab", "cfb", "rugby"}
+# 30 Dec 2026 (Douglas: "Yes, all four"): football's league games take the bookmakers'
+# weight too (build.py, `rate3`), never the live correction, which he was not asked about.
+# Domestic and continental cups and internationals (football-cups) did not pass and have
+# no hook. claude/bookmaker-corrected-football-2026-12-30.md
+MARKET_HOOKED = {"football-core", "football-wider"}
 
 # Families whose bookmakers' weight Douglas switched on before MIN_N priced
 # games were judged (24 Dec 2026: "Fine, just for NBA"). `early_on`: on while
@@ -149,8 +155,19 @@ def published_rows(ledger=None):
         out.append({"date": r["date"], "sport": r["sport"], "fam": family(r["sport"], r.get("comp"), r.get("tour")),
                     "p": float(r["conf"]), "y": 1 if r["result"] == "won" else 0,
                     "list": bool(r.get("list")), "reserve": bool(r.get("reserve")),
-                    "celtic": bool(r.get("celtic")), "side": r.get("side")})
+                    "celtic": bool(r.get("celtic")), "side": r.get("side"), **_own_call(r)})
     return out
+
+
+def _own_call(r):
+    """The model's own pick on a football ledger row the bookmakers' weight
+    re-rated: {"mp": its chance, "my": did it win}, or {} for every other row."""
+    if r.get("sport") != "football" or r.get("modelConf") is None or not r.get("modelSide") or not r.get("score"): return {}
+    try:
+        hs, as_ = (int(x) for x in str(r["score"]).split("-")[:2])
+    except ValueError:
+        return {}
+    return {"mp": float(r["modelConf"]), "my": int(("h" if hs > as_ else "a" if as_ > hs else "d") == r["modelSide"])}
 
 
 def _american(x):
@@ -175,12 +192,12 @@ def fair_home(line):
 def model_rows(ledger=None, sports_graded=None):
     """One row a graded pick as THE MODEL called it: what the live correction
     is learnt on. Football and tennis from the ledger (their published number
-    is the model's); the Elo sports from sports-graded.json, where a row rated
+    is the model's, or a re-rated football row's own call beside it); the Elo sports from sports-graded.json, where a row rated
     by this file keeps the model's own number under `model`."""
     out = []
     for r in published_rows(ledger):
         if r["sport"] in ("football", "tennis"):
-            out.append({"date": r["date"], "fam": r["fam"], "p": r["p"], "y": r["y"]})
+            out.append({"date": r["date"], "fam": r["fam"], "p": r.get("mp", r["p"]), "y": r.get("my", r["y"])})
     G = _load(SPORTS_GRADED) if sports_graded is None else sports_graded
     for g in G.get("graded") or []:
         ph = (g.get("model") or {}).get("pHome", g.get("pHome"))
@@ -228,6 +245,7 @@ def market_rows(ledger=None, sports_graded=None, pred_dir=None, today=None):
             if k in res: latest[k] = r
     for k, r in latest.items():
         outcome, comp = res[k]
+        r = {**r, "p": model_p3(r)}
         out.append({"date": k[2], "fam": family("football", comp or r.get("league")),
                     "pm": [r["p"]["h"], r["p"]["d"], r["p"]["a"]], "pk": list(r["market"]["p"]), "out": outcome})
     G = _load(SPORTS_GRADED) if sports_graded is None else sports_graded
@@ -442,15 +460,15 @@ def learn(today=None, ledger=None, sports_graded=None, pred_dir=None, groups_rec
         fk = [r for r in krows if r["fam"] == fam]
         off_now, off_then = learn_offset(fm, seed=fam), learn_offset(fm, until=week_ago, seed=fam)
         w_now, w_then = learn_weight(fk, seed=fam), learn_weight(fk, until=week_ago, seed=fam)
-        hooked = fam in HOOKED
+        hooked, m_hooked = fam in HOOKED, fam in HOOKED or fam in MARKET_HOOKED
         off_on = bool(LIVE and off_now["pass"] and off_then["pass"])
         early = early_on(fam, w_now, w_then)
         w_on = bool(MARKET and ((w_now["pass"] and w_then["pass"]) or early) and w_now["w"] > 0)
         fams[fam] = {
             "offset": {**off_now, "passWeekAgo": off_then["pass"], "on": off_on, "applied": bool(off_on and hooked)},
-            "market": {**w_now, "passWeekAgo": w_then["pass"], "on": w_on, "applied": bool(w_on and hooked),
+            "market": {**w_now, "passWeekAgo": w_then["pass"], "on": w_on, "applied": bool(w_on and m_hooked),
                        "early": bool(w_on and early)},
-            "hooked": hooked}
+            "hooked": m_hooked}
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "rule": RULE,
             "asOf": today.isoformat(),
             "gates": {"minN": MIN_N, "maxPWorse": MAX_P_WORSE, "minGain": MIN_GAIN, "top": TOP, "ridge": RIDGE,
@@ -476,6 +494,27 @@ def load(path=None, now=None):
         return {}
     if (now or datetime.now(timezone.utc)) - made > timedelta(days=STALE_DAYS): return {}
     return d
+
+
+def model_p3(g):
+    """A football row's chances as the model alone made them."""
+    return (g.get("model") or {}).get("p") or g.get("p") or {}
+
+
+def rate3(fam, p, fair, cfg=None):
+    """The rating for a football league game: ({h, d, a}, how). `p` is the
+    model's own three chances, `fair` the bookmakers' [h, d, a] with the margin
+    out. `how` is None when the model's numbers stand."""
+    mk = (((cfg or {}).get("families") or {}).get(fam) or {}).get("market") or {}
+    if not (MARKET and fam in MARKET_HOOKED and mk.get("applied") and mk.get("w")): return p, None
+    try:
+        fair = [float(x) for x in fair]
+    except (TypeError, ValueError):
+        return p, None
+    if len(fair) != 3 or not all(0 < x < 1 for x in fair) or abs(sum(fair) - 1) > 0.02: return p, None
+    q = pool([p[k] for k in "hda"], fair, mk["w"])
+    return ({k: round(x, 4) for k, x in zip("hda", q)},
+            {"fair": [round(x, 4) for x in fair], "w": mk["w"], "by": "bookmakers" if mk["w"] >= 0.995 else "blend"})
 
 
 def rate(fam, p_home, fair=None, cfg=None):
@@ -515,15 +554,15 @@ def hold(out, prev):
     off between builds, and a weight step moves every lined game's rating.
     So what the first build of a day decided (on or off, the offset, the
     weight) stands for that day: later builds refresh the evidence beside it
-    and say `held`. A new day, a new RULE, a change to EARLY or no earlier
-    file decides afresh."""
+    and say `held`. A new day, a new RULE, a change to EARLY, a family
+    given a hook since or no earlier file decides afresh."""
     if not isinstance(prev, dict) or prev.get("rule") != out["rule"] or prev.get("asOf") != out["asOf"]:
         return out
     if (prev.get("gates") or {}).get("early", []) != (out.get("gates") or {}).get("early", []):
         return out
     for fam, f in out["families"].items():
         p = (prev.get("families") or {}).get(fam)
-        if not p: continue
+        if not p or bool(p.get("hooked")) != bool(f.get("hooked")): continue
         for part, value in (("offset", "value"), ("market", "w")):
             if part not in p: continue
             for k in HELD + (value,):

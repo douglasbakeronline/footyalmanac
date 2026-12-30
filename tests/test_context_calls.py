@@ -266,7 +266,7 @@ class Slips(unittest.TestCase):
     def test_the_daily_2x_and_the_list_card_leave_a_doubt_out(self):
         after = datetime(2026, 12, 12, 7, 0, tzinfo=timezone.utc)
         def pick(name, pm, **kw):
-            return self.model_leg(event=f"{name} v X", pick=name, home=name, pModel=pm, odds=1.45, list=True, **kw)
+            return self.model_leg(event=f"{name} v X", pick=name, home=name, pModel=pm, fair=pm - 0.02, odds=1.45, list=True, **kw)
         a, b, c = pick("A", 0.90), pick("B", 0.88, context={"verdict": "caution", "rule": 2, "reason": "x"}), pick("C", 0.86)
         g = G.daily_group_v1([a, b, c], after)
         self.assertEqual(sorted(l["pick"] for l in g["legs"]), ["A", "C"])

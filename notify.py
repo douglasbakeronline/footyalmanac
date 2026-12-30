@@ -273,7 +273,8 @@ def briefing(og, data, now, slot="morning", idx=None):
     # is never named as strongest or put in the model treble; it gets its own line
     # with the reason, as the push is read at the times he bets.
     off = [l for l in open_ if _off_slips(l)]
-    good = [l for l in open_ if not _off_slips(l)]
+    import groupings as _G
+    good = [l for l in open_ if not _off_slips(l) and not _G.book_doubt(l)]      # 30 Dec 2026: nor one the bookmakers rate 10+ points lower
     a = [l for l in good if _rated(l) >= GROUP_A_MIN][:5] or good[:3]
     if a:
         lines.append(("Strongest to come: " if slot != "morning" else "Group A: ")

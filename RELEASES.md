@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-30-bookmaker-corrected-football: Shorter reserve, football rated from the bookmakers, no Strong where they disagree, Scale's 1.30 limit (tag pending)
+
+**What changed:** from games on 31 December. (1) The reserve shows only picks priced 1.30 or shorter, or rated 85%+ while unpriced. (2) A football league game's rating follows the bookmakers' chances once they are up, with the model's own number beside it; cups stay on the model. (3) A pick the bookmakers rate 10+ points under the model is never Strong, never a Banker, never starred and never a leg of a slip the site builds. (4) On trial, every Scale group leg must be priced 1.30 or shorter to win its match.
+**Evidence:** Douglas, 30 Dec 2026, after three reserve losses and the investigation: "Yes, all four"; the second reverses his rule on football's rating. Picks with a 10+ point gap landed 214 of 373 since 1 November. Football 70%+ on the page, November and December replayed on the archive with this code: 275 of 329 (83.6%) against 272 of 355 (76.6%) for the old page. The Scale limit is unproven for whole groups. `claude/bookmaker-corrected-football-2026-12-30.md`.
+**Files:** agree.py, learn.py, build.py, groupings.py, scale.py, daylist.py, score.py, score_tennis.py, ledger.py, markets.py, sports.py, mailer.py, notify.py, index.html, analysis.html, tests, CLAUDE.md, the note.
+**Not changed:** any past pick, number or grade; the Daily List's own rule; the model itself; tennis, NFL, rugby and college football ratings; the stopped Card.
+**Roll back:** `git revert` the merge, or one part at a time by the switches in the note.
+
 ## 2026-12-30-southern-central: Southern League Premier Central v its quotes, third look, no test possible (tag pending)
 
 **What changed:** nothing in the model or the page. A dated note.

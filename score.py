@@ -90,7 +90,7 @@ def ladder():
 
 
 
-def tier_of(confidence, celtic, unrated=False):
+def tier_of(confidence, celtic, unrated=False, doubt=False):
     # A side with no rating is priced off a 1.00/1.00 placeholder, so the
     # number is not a read at all, however confident it looks.
     if unrated:
@@ -98,6 +98,10 @@ def tier_of(confidence, celtic, unrated=False):
     i = next(i for i, (m, _, _) in enumerate(TIERS) if confidence >= m)
     if celtic and i < len(TIERS) - 1:
         i += 1
+    # 30 Dec 2026: a pick the bookmakers rate 10+ points under the model (agree.py
+    # `doubt`, archived with the row) is never Strong
+    if doubt and i == 0:
+        i = 1
     return TIERS[i]
 
 
@@ -631,7 +635,7 @@ def tier_table(rows):
     """
     out = []
     for lo, k, name in TIERS:
-        g = [r for r in rows if tier_of(r["confidence"], r["celtic"], r["unrated"])[2] == name]
+        g = [r for r in rows if tier_of(r["confidence"], r["celtic"], r["unrated"], r.get("doubt"))[2] == name]
         if not g:
             continue
         w, rd = sum(1 for r in g if won(r)), sum(1 for r in g if correct(r))
@@ -746,6 +750,8 @@ def graded_rows(save=True):
             "score": tuple(g.get("score") or (-1, -1)), "result": (hg, ag),
             "published": g.get("published"), "kickoff": g.get("kickoff"),
             "edge": edge_of(g, flag_of),
+            # 30 Dec 2026: what the model alone said of a row the bookmakers' number re-rated, and the doubt mark
+            **{k: g[k] for k in ("model", "rated", "doubt") if g.get(k)},
         })
     # One row per match (21 Nov 2026, #464): a match archived under two
     # spellings is graded once.
@@ -937,7 +943,7 @@ def main():
     fidx = form_index(form_res)
 
     def game_row(r):
-        _, k, name = tier_of(r["confidence"], r["celtic"], r["unrated"])
+        _, k, name = tier_of(r["confidence"], r["celtic"], r["unrated"], r.get("doubt"))
         return {"league": r["league"], "home": r["home"], "away": r["away"],
                 "p": [round(x, 4) for x in r["p"]], "pick": r["pick"],
                 "actual": r["actual"], "confidence": r["confidence"],
@@ -1021,7 +1027,7 @@ def main():
     with open(GRADED, "w") as f:
         json.dump({"generated": payload["generated"], "graded": [
             {**r, "p": list(r["p"]), "score": list(r["score"]), "result": list(r["result"]),
-             "tier": tier_of(r["confidence"], r["celtic"], r["unrated"])[2],
+             "tier": tier_of(r["confidence"], r["celtic"], r["unrated"], r.get("doubt"))[2],
              "ok": correct(r), "won": won(r),
              "drawRead": r["actual"] == "d" and r["pick"] != "d" and score_draw(r),
              "expected": round(expected(r), 4)}

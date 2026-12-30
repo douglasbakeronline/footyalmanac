@@ -23,7 +23,7 @@ class ListCardReplay(unittest.TestCase):
         self.assertEqual({l["pick"] for l in conf["legs"]}, {"a3", "a1"})
 
     def test_list_card_admits_reserve_only_under_confidence(self):
-        L = [leg(1, 1.50, 0.9, res=True), leg(2, 1.50, 0.85, res=True)]
+        L = [dict(leg(1, 1.50, 0.9, res=True), fair=0.88), dict(leg(2, 1.50, 0.85, res=True), fair=0.83)]
         self.assertEqual(R.build_list(L, AFTER, "live"), [])
         self.assertEqual(len(R.build_list(L, AFTER, "confidence")[0]["legs"]), 2)
 

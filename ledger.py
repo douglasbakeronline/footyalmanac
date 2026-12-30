@@ -97,7 +97,15 @@ def _football(g):
             "pick": {"h": g["home"], "a": g["away"], "d": "Draw"}[side], "side": side,
             "conf": g.get("confidence"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
             "celtic": bool(g.get("celtic")), "why": g.get("why"), "published": g.get("published"),
-            "_price": price}
+            **_football_model(g, side), "_price": price}
+
+
+def _football_model(g, side):
+    """A league game the bookmakers' number re-rated (agree.rate_football): the
+    model's own chance for the published pick, and its own pick and chance."""
+    m = g.get("model") or {}
+    if not m.get("p"): return {}
+    return {"model": round(m["p"][side], 4), "modelSide": m.get("pick"), "modelConf": m.get("confidence")}
 
 
 def _tennis(m):
@@ -424,7 +432,7 @@ def ledger_key(r):
 
 
 KEEP = ("sport", "comp", "tour", "id", "date", "start", "timed", "home", "away", "pick", "side",
-        "conf", "model", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
+        "conf", "model", "modelSide", "modelConf", "list", "reserve", "celtic", "why", "published", "movedTo", "droppedOn")
 
 
 def band(conf):
@@ -470,6 +478,8 @@ def merge(old_rows, new_rows, now=None):
             rows[n["key"]] = n; continue
         m = {**o, **{k: v for k, v in n.items() if v is not None}}
         if "droppedOn" not in n: m.pop("droppedOn", None)   # back on the board, or played
+        if n.get("sport") == "football" and n.get("model") is None:      # the newer copy is the model's own number again: the re-rated one's must not stay
+            for k in ("model", "modelSide", "modelConf"): m.pop(k, None)
         start = parse_utc(n.get("start") or o.get("start"))
         if n.get("result") is None and o.get("result") is not None and not (start and start > now):
             m["result"], m["score"] = o["result"], o.get("score")

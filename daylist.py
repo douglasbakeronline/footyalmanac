@@ -48,11 +48,12 @@ def _load(path, default=None):
         return default
 
 
-def _football_tier(conf, celtic, unrated):
+def _football_tier(conf, celtic, unrated, doubt=False):
     if unrated: return "No read"
     tiers = [(0.70, "Strong"), (0.62, "Firm"), (0.55, "Lean"), (0.0, "No read")]
     i = next(i for i, (m, _) in enumerate(tiers) if conf >= m)
     if celtic and i < len(tiers) - 1: i += 1
+    if doubt and i == 0: i = 1      # agree.py `doubt`, as score.tier_of
     return tiers[i][1]
 
 
@@ -108,9 +109,9 @@ def football_item(g, leagues):
             "home": g["home"], "away": g["away"], "side": side,
             "pick": {"h": g["home"], "a": g["away"], "d": "Draw"}[side],
             "confidence": g.get("confidence"), "p": p,
-            "tier": _football_tier(g.get("confidence") or 0, g.get("celtic"), g.get("unrated")),
+            "tier": _football_tier(g.get("confidence") or 0, g.get("celtic"), g.get("unrated"), g.get("doubt")),
             "accuracy": _accuracy(g, leagues), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
-            "why": g.get("why"), "published": g.get("published")}
+            "why": g.get("why"), **{k: g[k] for k in ("model", "rated", "doubt") if g.get(k)}, "published": g.get("published")}
 
 
 NY = ZoneInfo("America/New_York")
@@ -141,7 +142,7 @@ def tennis_item(m):
             "chip": m.get("tour"), "home": m["playerA"], "away": m["playerB"],
             "side": "h" if m.get("pick") == m["playerA"] else "a", "pick": m.get("pick"),
             "pHome": pa, "confidence": m.get("confidence"), "tier": m.get("tier"), "accuracy": m.get("accuracy"),
-            "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), **({"why": m["why"]} if m.get("why") else {}), "published": m.get("published")}
+            "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), **{k: m[k] for k in ("why", "doubt") if m.get(k)}, "published": m.get("published")}
 
 
 def sport_item(g):
@@ -155,7 +156,7 @@ def sport_item(g):
             "pHome": g.get("pHome"), "confidence": g.get("confidence"), "tier": g.get("tier"),
             "accuracy": g.get("accuracy"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")), **({"why": g["why"]} if g.get("why") else {}),
             # 9 Dec 2026: a row the learning loop re-rated keeps the model's own call and what moved it
-            **{k: g[k] for k in ("model", "rated") if g.get(k)},
+            **{k: g[k] for k in ("model", "rated", "doubt") if g.get(k)},
             # 10 Nov 2026: the ESPN feed, so the page can read a started pick's live score
             "feed": g.get("feed"),
             # 30 Dec 2026: read from the full row, as the slim copy a past day keeps has no line or venue
@@ -275,7 +276,7 @@ def attach_results(items, record, trec, srec):
 
 PLAYED_KEEP = ("sport", "id", "league", "start", "timed", "date", "comp", "chip", "home", "away", "side", "pick", "p",
                "pHome", "confidence", "tier", "accuracy", "list", "reserve", "feed", "status", "result",
-               "model", "rated", "od")
+               "model", "rated", "doubt", "od")
 PLAYED_DAYS = 2     # today and the UK day before (21 Nov 2026: at midnight "today" empties)
 
 
@@ -827,7 +828,8 @@ def bar_record(bars, here=HERE, prices=None):
         if not (g.get("list") or g.get("reserve")) or g.get("void") or not c: continue
         if prices and was_left_off(g, prices): continue
         if AG.ON:       # the picks shown, list or reserve, that meet today's rule
-            on = c >= AG.MODEL_MIN and AG.now_list(sport, c, average_of(sport, g, prices))
+            own = (AG.model_conf(g) or c) if sport == "football" else c      # the list rule's own half, as each pipeline sets it
+            on = own >= AG.MODEL_MIN and AG.now_list(sport, c, average_of(sport, g, prices))
         else:
             bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
             on = bool(g.get("list")) and bar is not None and c >= bar

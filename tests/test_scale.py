@@ -252,7 +252,7 @@ class MergeDay(unittest.TestCase):
               pick("a", "2026-11-15T15:00:00Z", 0.3, 3.0)]
         done = {"kind": 2, "name": "Scale double", "legs": ["e", "f"], "first": "2026-11-15T09:00:00Z", "chance": 0.36, "price": 2.56}
         half = {"kind": "f3", "name": "Football threefold", "legs": ["e", "f", "a"], "first": "2026-11-15T09:00:00Z", "chance": 0.1, "price": 7.7}
-        m = S.merge_day({"rule": S.RULE - 1, "picks": ps, "groups": [done, half]}, ps, [], [], NOW, "t")
+        m = S.merge_day({"rule": S.BET_RULE - 1, "picks": ps, "groups": [done, half]}, ps, [], [], NOW, "t")
         self.assertEqual([g["kind"] for g in m["groups"]], [2])                 # "a" is still to start and is this rule's pick now
         m = S.merge_day({"rule": S.RULE, "picks": ps, "groups": [done, half]}, ps, [], [], NOW, "t")
         self.assertEqual(sorted(str(g["kind"]) for g in m["groups"]), ["2", "f3"])   # frozen under this rule: stands

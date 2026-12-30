@@ -18,6 +18,7 @@ from bands import band_rate
 import rankings as RK
 import shots as X
 import agree as AG
+import learn as LN
 
 # The global split-year season, from today's date (engine.current_season;
 # 25 Oct 2026, bug 6). ALMANAC_SEASON still overrides it for a replay.
@@ -3043,6 +3044,12 @@ def main():
 
     days = []
     agree_prices = AG.prices(os.path.dirname(os.path.abspath(__file__)))
+    # 30 Dec 2026 (Douglas: "Yes, all four"): a league game with a bookmakers' price is
+    # published at the learning loop's rating (learn.rate3); the model's own number stays
+    # under `model`, and everything that weighs the model against a price reads that.
+    learnt = LN.load()
+    n_rated = sum(1 for d in by_day for g in by_day[d] if AG.rate_football(g, learnt).get("rated"))
+    print(f"football: {n_rated} league game(s) rated from the bookmakers' price by the learning loop", file=sys.stderr)
     for d in sorted(by_day):
         # Every fixture of the day, most one-sided first. A fixture with an
         # unrated side can look confident purely because the placeholder rating
@@ -3054,7 +3061,8 @@ def main():
             g["why"] = list_reason(g)
             g["reserve"] = list_reserve(g)
             # 30 Dec 2026: the list takes a pick the model and the bookmakers both rate 80%+ (agree.py)
-            g["own"] = list_reason(g, AG.MODEL_MIN) is None
+            # the model's half is read on the model's own number, and only for the pick published
+            g["own"] = AG.model_conf(g) >= AG.MODEL_MIN - 1e-9 and list_reason({**g, "p": LN.model_p3(g)}, AG.MODEL_MIN) is None
             AG.football(g, agree_prices)
             g["accuracy"] = accuracy_for(g["confidence"], E.LEAGUES[g["league"]].get("international"),
                                          g.get("rankAdjusted"), g["league"])
@@ -3119,6 +3127,9 @@ def main():
              "unrated": g["unrated"], **({"shots": True} if g.get("shots") else {}),
              # fixed at publication, so the list is graded on what it said
              "list": g["list"], "reserve": g["reserve"], "own": g["own"], "why": g.get("why"),
+             # the learning loop's rating and what the model alone said, the reserve's
+             # and the slips' marks (agree.py), 30 Dec 2026
+             **{k: g[k] for k in ("model", "rated", "clean", "doubt") if g.get(k)},
              # archived so the prices a reader saw can be graded later
              "market": g.get("market"), "value": g.get("value"), "edge": g.get("edge"),
              # the tested rate shown on the row, so daylist.py can order a

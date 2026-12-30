@@ -13,7 +13,7 @@ NOW = datetime(2026, 11, 17, 8, 0, tzinfo=timezone.utc)
 def leg(i, odds, pm, lst=True, est=False, hour=15, sport="nba"):
     l = {"event": f"a{i} v b{i}", "pick": f"a{i}", "sport": sport, "comp": "c", "odds": odds, "p": pm, "pModel": pm,
          "when": f"{DAY}T{hour:02d}:00:00Z", "est": est, "margin": 1.04, "date": DAY, "code": "x", "list": lst}
-    return G.honest(l)
+    return dict(G.honest(l), fair=round(pm - 0.02, 4))      # the bookmakers close to the model: a leg they doubt is refused (30 Dec 2026)
 
 
 def nodaily(gs):
