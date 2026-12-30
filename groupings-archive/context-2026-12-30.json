@@ -58,37 +58,60 @@
   ],
   "verdict": "against"
  },
- "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
-  "at": "2026-12-30T00:22:56Z",
-  "call": "doubt",
-  "flags": [
-   "absence"
-  ],
+ "Rangers v Dundee|Rangers": {
+  "at": "2026-12-30T06:06:30Z",
+  "call": "banker",
+  "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Shabab Al Ahli are missing Guilherme and Yuri C\u00e9sar (both out for the season with cruciate ligament injuries) and Juan Alvina (injured), while Kalba have no unavailable players listed.",
-  "numbers": "Shabab Al Ahli are 3rd with 22 points after 10 league games, with 52 scored and 11 conceded and a last five of L W W W D in Goal.com's table. Kalba are 12th with 8 points after 9 games and a last five of D D D L D, with 26 scored and 39 conceded.",
+  "news": "Rangers are without Dan Neil and Youssef Chermiti long-term and Daisuke Yokota is still recovering; Dundee are without Simon Murray and Finlay Robertson, with Brad Halliday also injured.",
+  "numbers": "Rangers are 1st with 48 points from 19 games, 41 scored and 16 conceded, and their last five league results are all wins. Dundee are 6th with 23 points from 20 games, 25 scored and 37 conceded, with last five results W L L W L.",
   "reads": 1,
-  "reason": "Shabab Al Ahli are without Guilherme and Yuri C\u00e9sar, both out for the season with cruciate injuries, plus Juan Alvina, so the favourite is weakened.",
+  "reason": "Rangers, on 11 straight wins and four points clear at the top, host a Dundee side under interim boss David Longwell with several injured players missing.",
   "rule": 2,
   "sources": [
    {
-    "title": "Shabab Al-Ahli Dubai FC vs Kalba FC - live score, predicted lineups and H2H stats (FotMob)",
-    "url": "https://fotmob.com/matches/al-ahli-vs-al-ittihad-kalba/m9e1xfl"
+    "title": "Read Rangers: How to watch Rangers vs Dundee, team news",
+    "url": "https://readrangers.com/2026/12/29/how-to-watch-rangers-vs-dundee-tv-channel-kickoff-time-team-news"
    },
    {
-    "title": "Shabab Al Ahli fixtures, results & Pro League table",
-    "url": "https://football-live-score.com/en/team/364"
+    "title": "Dave Sport: Rangers v Dundee injury news",
+    "url": "https://dave.sport/news/rangers-v-dundee-news/"
    },
    {
-    "title": "Kalba fixtures, results & Pro League table",
-    "url": "https://football-live-score.com/en/team/7829"
+    "title": "Sky Sports: Scottish Premiership Table",
+    "url": "https://www.skysports.com/scottish-premiership-table"
    },
    {
-    "title": "Al Ittihad Kalba Tables & Standings - 2025/2026 (Goal.com)",
-    "url": "https://www.goal.com/en-ae/team/kalba/table/djdso06gmsozbzspxyc1jes3n"
+    "title": "Goal: Rangers Tables & Standings 2026/2027",
+    "url": "https://www.goal.com/en-gb/team/rangers/table/cnnku8uihko7u4th0fms4pvg6"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
+ },
+ "Shabab Al Ahli Dubai v Al-Ittihad Kalba|Shabab Al Ahli Dubai": {
+  "at": "2026-12-30T06:06:30Z",
+  "call": "banker",
+  "cleared": [
+   "absence"
+  ],
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Guilherme, Yuri C\u00e9sar and Juan Alvina are out, but Shabab have won most recent games without them, and no new line-up or late-injury report was found.",
+  "numbers": "Shabab Al Ahli: 4th, 22 points from 11 games (7W 1D 3L), 20 scored, 11 conceded, last five WLWWW. Kalba: 9th, 12 points from 11 games (3W 3D 5L), 15 scored, 22 conceded, last five WLLWD.",
+  "reads": 2,
+  "reason": "Shabab Al Ahli are fourth in the table and have won four of their last five without the injured trio, so no flag applies.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Shabab Al Ahly: Table & Standings - 365Scores",
+    "url": "https://www.365scores.com/football/team/shabab-al-ahly-8347/standings"
+   },
+   {
+    "title": "Shabab AlAhli vs Ittihad Kalba FC Live Stream - Stats and Predictions",
+    "url": "https://www.footballstreams.com/matches/shabab-alahli-vs-ittihad-kalba-fc-20261030/"
+   }
+  ],
+  "verdict": "clear"
  },
  "Svay Rieng v Phnom Penh Crown|Svay Rieng": {
   "at": "2026-12-30T04:54:45Z",
