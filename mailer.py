@@ -717,7 +717,7 @@ def daily_email(day, src=None, with_scale=False, now=None):
     # 1. The Daily List
     if items:
         inner = []
-        text.append(f"THE DAILY LIST · {len(items)} pick{'' if len(items) == 1 else 's'} clear the bar")
+        text.append(f"THE DAILY LIST · {len(items)} pick{'' if len(items) == 1 else 's'} on the list")
         text.append("")
         for it in items:
             inner.append(list_row(src, it, day))
@@ -738,10 +738,10 @@ def daily_email(day, src=None, with_scale=False, now=None):
             text.append(f"\n{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out.")
             inner.append(_p(f"{off} college basketball pick{'' if off == 1 else 's'} left off: no price at 1.05 or better on file, or tiered Leave out. On the college basketball tab.", 12, MUTE))
         inner.append(_p("Strongest first. The percentage is the Sports Almanac model's chance; tested is how often calls at that level landed on games never tuned on. "
-                        f"Prices are William Hill's where read (Avg: the bookmakers' average), shown only: the list never sees a price. Short: priced under {SHORT_PRICE:.2f}, too short for a slip. It wins often, adds pennies to an accumulator and is still one more way to lose it.", 12, MUTE))
-        rows.append(section("The Daily List", f"{len(items)} pick{'' if len(items) == 1 else 's'} clear the bar", "".join(inner)))
+                        f"Prices are William Hill's where read (Avg: the bookmakers' average), and a list pick needs 80% from the model and from the bookmakers' average. Short: priced under {SHORT_PRICE:.2f}, too short for a slip. It wins often, adds pennies to an accumulator and is still one more way to lose it.", 12, MUTE))
+        rows.append(section("The Daily List", f"{len(items)} pick{'' if len(items) == 1 else 's'}, the model and the bookmakers both at 80%+", "".join(inner)))
     else:
-        msg = "Nothing clears the Daily List's bar today, in any sport, so nothing is served. No padding: a blank list is the rule working."
+        msg = "No pick today, in any sport, is 80% or better with both the model and the bookmakers, so nothing is served. No padding: a blank list is the rule working."
         rows.append(section("The Daily List", "none today", _p(msg, 14, INK2, "padding-top:10px")))
         text.append("THE DAILY LIST\n  " + msg)
 
@@ -753,17 +753,17 @@ def daily_email(day, src=None, with_scale=False, now=None):
     if d2:
         oh, ot = group_odds(d2)
         n = len(d2.get("legs") or [])
-        line = f"{n} picks, the Sports Almanac model's strongest at 1.10+" + (" · <b>short of 2x today</b>" if d2.get("short") else " · on trial")
+        line = f"{n} picks, short football favourites against clear outsiders" + (" · <b>short of 2x today</b>" if d2.get("short") else " · on trial")
         inner = [group_head("Today's 2x", line, oh)] + [leg_row(src, l, day=day) for l in d2.get("legs") or []]
         if d2.get("short"): inner.append(_p("Nothing more qualified today, so this slip pays under 2x.", 12, MUTE, "padding-top:8px"))
         inner.append(_p(f"All {n} land: Sports Almanac model {pct(d2.get('p'))}. One unit; graded on its own line.", 12, MUTE, "padding-top:8px"))
-        rows.append(section("The Daily 2x", "one slip a day", "".join(inner)))
+        rows.append(section("The Daily 2x", "on trial", "".join(inner)))
         text.append(f"\nTHE DAILY 2X · {ot}{' · short of 2x today' if d2.get('short') else ''}")
         text += [f"  {when_on(l.get('when'), day)}  {l.get('pick')} ({l.get('event')}) · {pct(l.get('p'))} · "
                  f"{'Hill %.2f' % l['bookOdds'][BOOK] if (l.get('bookOdds') or {}).get(BOOK) else 'avg %.2f' % float(l['odds'])}" for l in d2.get("legs") or []]
     else:
-        msg = "No 2x yet today: no priced pick at 1.10+ has come in. It is rebuilt on every build; the Bets tab has the latest."
-        rows.append(section("The Daily 2x", "one slip a day", _p(msg, 14, INK2, "padding-top:10px")))
+        msg = "No 2x today: not enough football favourites at 1.10 to 1.40 with the other side at 9.0 or longer to reach 2x. Most days have none."
+        rows.append(section("The Daily 2x", "on trial", _p(msg, 14, INK2, "padding-top:10px")))
         text.append("\nTHE DAILY 2X\n  " + msg)
 
     # (24 Dec 2026, Douglas: the Card is stopped and out of the email. claude/card-stopped-2026-12-24.md)
@@ -816,8 +816,8 @@ def daily_email(day, src=None, with_scale=False, now=None):
 
     links = [("Today's Daily List", SITE + "#list"), ("Bets", SITE + "#today"), ("Scale", SITE + "#scale"), ("Every card's record", SITE + "#results?board=cards")]
     n = len(items)
-    subject = f"The Daily List, {short_day(day)}: " + (f"{n} pick{'' if n == 1 else 's'}" if n else "nothing clears the bar")
-    pre = (f"{n} picks clear the bar today" + (f", led by {items[0]['pick']} at {pct(items[0]['confidence'])}." if n else ".")) if n else "Nothing clears the bar today."
+    subject = f"The Daily List, {short_day(day)}: " + (f"{n} pick{'' if n == 1 else 's'}" if n else "nothing on the list")
+    pre = (f"{n} pick{'' if n == 1 else 's'} on the list today" + (f", led by {items[0]['pick']} at {pct(items[0]['confidence'])}." if n else ".")) if n else "Nothing makes the list today."
     body = wrap("The Daily List", dl, pre, rows, footer_html(links))
     return {"subject": subject, "html": body, "text": "\n".join(text) + "\n\n" + footer_text(links), "count": n, "kind": "daily"}
 
@@ -1004,7 +1004,7 @@ def weekly_email(day, src=None):
         if sent:
             line = f"The picks in {'all seven' if mornings == 7 else mornings} morning email{'' if mornings == 1 else 's'}."
             if full["n"] > tot["n"]:
-                line += (f" Every pick that cleared the bar, with those the emails left off (mostly college basketball with no price "
+                line += (f" Every list pick, with those the emails left off (mostly college basketball with no price "
                          f"at {LIST_PRICE_MIN['ncaab']:.2f} or better): {full['won']} of {full['n']} ({pct(full['won'] / full['n'])}).")
             inner.append(_p(E(line), 12, MUTE))
         extra = [f"{tot['void']} void" if tot["void"] else "", f"{tot['pending']} still to settle" if tot["pending"] else ""]

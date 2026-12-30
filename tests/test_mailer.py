@@ -107,8 +107,8 @@ class DailyList(unittest.TestCase):
 
     def test_empty_day_says_so(self):
         m = M.daily_email(DAY, src([]), now=NOW)
-        self.assertIn("Nothing clears the Daily List's bar today", m["text"])
-        self.assertIn("nothing clears the bar", m["subject"])
+        self.assertIn("No pick today, in any sport, is 80% or better", m["text"])
+        self.assertIn("nothing on the list", m["subject"])
 
     def test_scale_only_for_scale_subscribers(self):
         s = src()

@@ -35,6 +35,7 @@ import argparse, concurrent.futures as cf, json, math, os, random, sys, time, ur
 from datetime import date, datetime, timedelta, timezone
 from bands import band_rate
 import learn
+import agree as AG
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HIST_DIR = os.path.join(HERE, "history-sports")
@@ -1331,6 +1332,7 @@ def build(start=None):
     start = start or date.today()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     payload = {"generated": now, "from": start.isoformat(), "sports": {}}
+    agree_prices = AG.prices(HERE)
     archive = []
     for sport, cfg in SPORTS.items():
         sp = P.get(sport)
@@ -1380,7 +1382,10 @@ def build(start=None):
                    # bar, Firm or better (build.RESERVE_MIN); every Firm+ pick
                    # of a sport kept off the list (LIST_OFF)
                    "reserve": bool(entry["listMin"] and RESERVE_MIN <= conf
-                                   and (entry["listOff"] or conf < entry["listMin"]))}
+                                   and (entry["listOff"] or conf < entry["listMin"])),
+                   # 30 Dec 2026: the model's half of the list's rule (agree.py)
+                   "own": bool(entry["listMin"] and not entry["listOff"] and conf >= AG.MODEL_MIN)}
+            AG.sport(row, agree_prices)
             entry["games"].append(row)
             archive.append({**row, "published": now})
         entry["games"].sort(key=lambda r: r["when"])

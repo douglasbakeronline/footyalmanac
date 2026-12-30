@@ -12,7 +12,7 @@ lands at its confidence whether it sits on the list or the reserve, so the
 Daily List page shows them together. The two List-built slips still put
 the list first:
 
-  live        groupings.daily_group: list, then reserve, then football 65%+,
+  live        groupings.daily_group_v1 (rule 1, to 30 Dec 2026): list, then reserve, then football 65%+,
               then any sport 65%+, strongest first within a tier;
               build_list_card: the List 2x (list picks 1.15+, six) else the
               List long (list picks, any price, ten).
@@ -88,7 +88,7 @@ def merged(day_legs, variant):
 
 
 def build_daily(day_legs, after, variant):
-    g = G.daily_group(merged(day_legs, variant), after)
+    g = G.daily_group_v1(merged(day_legs, variant), after)
     return [g] if g else []
 
 

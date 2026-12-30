@@ -268,12 +268,12 @@ class Slips(unittest.TestCase):
         def pick(name, pm, **kw):
             return self.model_leg(event=f"{name} v X", pick=name, home=name, pModel=pm, odds=1.45, list=True, **kw)
         a, b, c = pick("A", 0.90), pick("B", 0.88, context={"verdict": "caution", "rule": 2, "reason": "x"}), pick("C", 0.86)
-        g = G.daily_group([a, b, c], after)
+        g = G.daily_group_v1([a, b, c], after)
         self.assertEqual(sorted(l["pick"] for l in g["legs"]), ["A", "C"])
         g = G.list_group([a, b, c], set(), after)
         self.assertEqual(sorted(l["pick"] for l in g["legs"]), ["A", "C"])
         b["context"] = {"verdict": "caution", "reason": "x"}            # the old hedge: still taken, as it was
-        self.assertEqual(sorted(l["pick"] for l in G.daily_group([a, b, c], after)["legs"]), ["A", "B"])
+        self.assertEqual(sorted(l["pick"] for l in G.daily_group_v1([a, b, c], after)["legs"]), ["A", "B"])
 
     def test_which_picks_are_read(self):
         ok = {"list": True, "odds": 1.33, "pModel": 0.81}

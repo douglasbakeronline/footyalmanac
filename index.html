@@ -2552,7 +2552,7 @@ footer b{color:var(--ink-2)}
       <h3>What a daily email holds</h3>
       <ol>
         <li>The Daily List, strongest first: time, the model's chance, the tested rate and William Hill's price, short prices marked.</li>
-        <li>The Daily 2x: one slip a day, each pick and the price at William Hill.</li>
+        <li>The Daily 2x, on the days that have one: each pick and the price at William Hill.</li>
         <li>The day's Edge picks: football favourites priced against a clear outsider.</li>
         <li>The Scale bets, if you've chosen them: the list's winners with a second condition, for bigger odds.</li>
       </ol>
@@ -3192,7 +3192,7 @@ const metaCells = [
       <b>${pct(o.accuracy)}%</b> of the time, against ${pct(o.homeRate)}% for always backing the home side${o.readRate != null
         ? ` (<span class="thin">${pct(o.readRate)}% counting a predicted draw scoreline on a level game as a read</span>)` : ""}.${strong && strong.n
         ? ` Strong calls (70% or more) landed <b>${pct(strong.hit)}%</b> (${strong.n.toLocaleString("en-GB")} games).` : ""}
-      Picks rated ${pct((D.list || {}).min || 0.85)}% or more go on the Daily List${L && L.n ? `; so far <b>${pct(L.accuracy)}%</b> of them came in (${L.n} games)` : ""}.`
+      A pick the model and the bookmakers both make 80% or better goes on the Daily List${L && L.n ? `; so far <b>${pct(L.accuracy)}%</b> of them came in (${L.n} games)` : ""}.`
     : "The record starts with the first graded games."}</p>`;
 })();
 $("#meta").insertAdjacentHTML("afterbegin", metaCells.map(([k,v,sub,cls])=>
@@ -3538,7 +3538,7 @@ const LB_BOOK = "William Hill";
 const lbKey = (sport, home, away) => `${sport}|${String(home || "").toLowerCase()}|${String(away || "").toLowerCase()}`;
 function bookChip(v, best){
   if(v == null) return "";
-  if(v > 0) return `<span class="bkchip" title="${LB_BOOK}'s price for the pick, read before the start. Display only: the list never sees a price.">Hill<b>${(+v).toFixed(2)}</b></span>`;
+  if(v > 0) return `<span class="bkchip" title="${LB_BOOK}'s price for the pick, read before the start. Shown for reference; the list reads the bookmakers' average.">Hill<b>${(+v).toFixed(2)}</b></span>`;
   if(v === 0) return `<span class="bkchip off" title="UK bookmakers price this game${best ? ` (best ${best[0]} ${(+best[1]).toFixed(2)})` : ""} but ${LB_BOOK} does not."><span class="lg">Not at Hill</span><span class="sm">No Hill</span></span>`;
   return `<span class="bkchip none" title="The UK bookmakers' list was read and this game was not on it (or its name did not match). Big college favourites are often not offered in the UK."><span class="lg">No UK price</span><span class="sm">No UK</span></span>`;
 }
@@ -3944,7 +3944,7 @@ const slipWhen = iso => { if(!iso) return ""; const d = new Date(iso); if(isNaN(
 /* What today's list was chosen from (daylist.py coverage, 7 Oct 2026): every
    game priced for the day, per sport, and what the rules kept off. A gap is
    data the board did not get, shown in red rather than passing as a quiet day. */
-const COV_WHY = {cup:"cup ties (no replay yet)", new:"new competitions (no replay yet)", step3:"English step 3",
+const COV_WHY = {cup:"cup ties (no replay yet)", new:"new competitions (no replay yet)", step3:"English step 3", doubt:"the bookmakers rate under 80%", unpriced:"with no bookmaker price yet",
   u21:"under-21", draw:"draw picks", below:"below the bar", celtic:"Celtic's Law", unrated:"unrated sides",
   rankOnly:"ranking-only", thin:"clubs with no prior season", boardOnly:"from board-only sports", rule:"other list rules",
   older:"priced before this check"};
@@ -3959,7 +3959,7 @@ function coverageLine(){
     .map(([k,n]) => `${n} ${COV_WHY[k] || k}`).join(", ");
   return `<p class="cov">Today's list (${fmtShort(DLX.date)}) was chosen from <b>${tot.toLocaleString("en-GB")}</b> games:
       ${ent.map(([k,c]) => `${c.games.toLocaleString("en-GB")} ${nm(k)} in ${c.comps} competition${c.comps===1?"":"s"}`).join(", ")}.
-      ${onl} made the list${why.below ? `, ${why.below.toLocaleString("en-GB")} fell below the bar` : ""}${off ? `; kept off by rule: ${off}` : ""}.</p>
+      ${onl} made the list${why.below ? `, ${why.below.toLocaleString("en-GB")} were under 80% with the model` : ""}${off ? `; kept off by rule: ${off}` : ""}.</p>
     ${(cv.gaps || []).length ? `<p class="cov gap"><b>Missing data today:</b> ${cv.gaps.join("; ")}. The list may be shorter than it should be.</p>` : ""}`;
 }
 
@@ -3975,7 +3975,7 @@ function runSlip(){
       <td class="n">${pct(l.p)}%<small>${fairOdds(l.p)}</small></td>
       <td class="n">${l.acc ? pct(l.acc.hit) + "%" : "–"}<small>${l.acc ? (accLive(l.acc) ? "live at " : "tested at ") + bandLabel(l.acc) : ""}</small></td>
       <td><span class="verdict">${l.verdict}</span>${l.warn.length ? `<small>${l.warn.map(w => w[0].toUpperCase() + w.slice(1)).join(". ")}.</small>`
-        : `<small>${l.list ? "Clears the Daily List bar." : "Below the bar, Firm or better."}</small>`}${l.short ? `<small class="slip-short">Too short for a slip: priced ${l.px.toFixed(2)}.</small>` : ""}${l.cx ? ogContext({context: l.cx}) : ""}</td>
+        : `<small>${l.list ? "On the Daily List." : "Off the Daily List, 62% or better."}</small>`}${l.short ? `<small class="slip-short">Too short for a slip: priced ${l.px.toFixed(2)}.</small>` : ""}${l.cx ? ogContext({context: l.cx}) : ""}</td>
     </tr>`).join("");
   const strong = legs.filter(l => l.verdict === "Strong").length;
   const wary = legs.filter(l => l.verdict === "Wary").length;
@@ -4014,7 +4014,7 @@ function slipFlags(legs){
     out.push(`<b>Blind ${blind.length === 1 ? "spot" : "spots"}:</b> ${names(blind)}. The model is flagged as not seeing ${blind.length === 1 ? "this game" : "these games"} properly, so ${blind.length === 1 ? "it is" : "they are"} kept off the Daily List and the reserve.`);
   const offl = legs.filter(l => !l.list && !l.blind);
   if(offl.length)
-    out.push(`<b>Not Daily List ${offl.length === 1 ? "pick" : "picks"}:</b> ${offl.map(l => e(l.pick) + (l.reserve ? " (reserve)" : "")).join(", ")}. Under the bar the list is tested at.`);
+    out.push(`<b>Not Daily List ${offl.length === 1 ? "pick" : "picks"}:</b> ${offl.map(l => e(l.pick) + (l.reserve ? " (reserve)" : "")).join(", ")}. The list needs 80% from the model and the bookmakers.`);
   return out;
 }
 
@@ -4364,8 +4364,8 @@ const lbSettled = it => it.kind === "pinned" && ["won", "lost", "void"].includes
    went's day draw the list proper first and the reserve apart below it, each
    with its own heading, record and numbering. The flags are the pipelines'
    own (list, reserve); display only, nothing regraded. Starred stays one run. */
-const LTIER = {list: ["", "Daily List", "Highest confidence: cleared the bar in testing"],
-  res: [" res", "Reserve", "Second tier: under the bar, a riskier pick"],
+const LTIER = {list: ["", "Daily List", "The model and the bookmakers both make it 80% or better"],
+  res: [" res", "Reserve", "Second tier: under 80% with one of them, or no price yet"],
   board: [" board", "From the board", "Edge games on neither the list nor the reserve"]};
 // the live record of a tier over every sport: {n, correct}
 function shownRecord(k){   // hoisted: the masthead reads it while the page loads
@@ -4379,10 +4379,10 @@ function listTierRecord(k){
 }
 function tierHead(k, n){
   const [, name, what] = LTIER[k], rec = k === "board" ? {n: 0} : listTierRecord(k === "res" ? "reserve" : "list");
-  // 26 Dec 2026: the list's record at today's bar first, then the whole of it as published
+  // 26 Dec 2026: the record under today's rule first, then the whole of it as published
   const at = k === "list" && (((window.__DAY_LIST__ || {}).barRecord || {}).now || {}).all, nf = v => v.toLocaleString("en-GB");
   if(at && at.n && rec.n) return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
-    <p>${what}. Past list picks that clear today's bar landed <b>${Math.round(at.won / at.n * 100)}%</b> (${nf(at.won)} of ${nf(at.n)}); every pick shown, ${Math.round(rec.correct / rec.n * 100)}% (${nf(rec.correct)} of ${nf(rec.n)}).</p></div>`;
+    <p>${what}. Past picks that meet this rule landed <b>${Math.round(at.won / at.n * 100)}%</b> (${nf(at.won)} of ${nf(at.n)}); every list pick shown, under the rules of its day, ${Math.round(rec.correct / rec.n * 100)}% (${nf(rec.correct)} of ${nf(rec.n)}).</p></div>`;
   return `<div class="ltier-head"><h3>${name}</h3><span class="n">${n} pick${n === 1 ? "" : "s"}</span>
     <p>${what}${rec.n ? `. <b>${Math.round(rec.correct / rec.n * 100)}%</b> landed so far (${rec.correct.toLocaleString("en-GB")} of ${rec.n.toLocaleString("en-GB")})` : ""}.</p></div>`;
 }
@@ -4412,7 +4412,10 @@ function dayRows(sec, rows, date, o){
     (o.put || listPut)(sec, r.it, rank.get(r.it), date);
     for(let j = n0; j < sec.children.length; j++){
       const c = sec.children[j].querySelector && sec.children[j].querySelector(".conf"); if(!c) continue;
-      if(r.reserve) c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Reserve: just under its sport's bar for the Daily List. Graded apart from the list.">Reserve</span>`);
+      if(r.reserve){
+        const wy = r.it.past || lbSettled(r.it) ? "" : r.it.g.why;   // agree.py: the model's 80%+ is there, the bookmakers' is not
+        c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Reserve: ${wy === "unpriced" ? "the model makes it 80% or better, but no bookmaker's price has been read yet. It joins the Daily List if they agree." : wy === "doubt" ? "the model makes it 80% or better, the bookmakers do not." : "under the Daily List's 80%."} Graded apart from the list.">Reserve${wy === "unpriced" ? "<br>no price yet" : wy === "doubt" ? "<br>bookies under 80" : ""}</span>`);
+      }
       if(r.board) c.insertAdjacentHTML("beforeend", `<span class="resvtag" title="Board: an Edge game the model rates under the Daily List's bar, shown here by the Edge filter. Edge is a price rule, graded on its own record.">Board</span>`);
       const px = itemPrice(r.it);
       if(px && px < SHORT_PRICE && !lbSettled(r.it)) c.insertAdjacentHTML("beforeend", `<span class="shortpx" title="Priced ${px.toFixed(2)}: it wins often, but it adds pennies to an accumulator and is still one more way to lose it. No slip the site builds takes a pick under ${SHORT_PRICE.toFixed(2)}."><span>Too short</span><span>for a slip</span></span>`);
@@ -4500,6 +4503,10 @@ function listCollect(){
       (f && !((itemPrice(it) || 0) >= f)) || itemTier(it) === "leave" ? (offDay[d] = offDay[d] || []).push(it) : keep.push(it); });
     byDay[d] = keep;
   });
+  // 30 Dec 2026: an 80%+ college pick nobody has priced waits off the reserve too, as it did off the list
+  Object.keys(resDay).forEach(d => { resDay[d] = resDay[d].filter(it => {
+    if(!(it.g.why === "unpriced" && listPriceMin(spOf(it)))) return true;
+    (offDay[d] = offDay[d] || []).push(it); return false; }); });
   return {byDay, resDay, offDay, edgeDay};
 }
 // A list item's college tier: a started pick is drawn from its slim pinned
@@ -4728,13 +4735,12 @@ let GL_DATE = null;   // the day the glance draws ("week" or a date), kept acros
    track opens on today and swipes left into the week behind. */
 /* 26 Dec 2026 (Douglas: "With the recent change, can you update all historic
    data visualisation graphs"): past days drawn under today's bar. Nothing is
-   regraded and no number is changed: of the picks published on the list, those
-   whose published confidence would still clear today's bar stay on it, and the
-   rest sit in the reserve, marked "List then". "As shown" is the other view
+   regraded and no number is changed: the shown picks that meet today's rule are
+   the list and the rest sit in the reserve, marked "List then" if they were on it. "As shown" is the other view
    and both totals are always shown. The bars are the build's own
    (daylist.py bar_now); a day from the change on is drawn as it stands.
    30 Dec 2026 (Douglas: "I need the graph to mirror exactly what was shown on
-   the day"): past days open As shown, today's bar is the one a tap away, and a
+   the day"): past days open As shown, today's rule is the one a tap away, and a
    pick the day's page left off (daylist.py off_list: college basketball under
    1.05, unpriced or tiered Leave out) is on neither the glance nor the rows. */
 var OFF_LIST = {};
@@ -4748,22 +4754,19 @@ function histNow(){
   if(HIST_BAR == null){ try { HIST_BAR = localStorage.getItem("almanacBar2") === "now" ? "now" : "was"; } catch(e){ HIST_BAR = "was"; } }
   return HIST_BAR === "now";
 }
-function barNow(sport, league, comp){
-  const B = (window.__DAY_LIST__ || {}).barNow; if(!B) return null;
-  if(sport === "football") return (B.shots || []).includes(league) && B.footballShots ? B.footballShots : B.football;
-  if(sport === "tennis") return (B.tennis || {})[String(comp || "").split(" · ")[0].toUpperCase()];
-  return (B.sports || {})[sport];
-}
-// true when a pick published on the list would not clear today's bar
-function underBar(date, sport, league, comp, conf){
+/* 30 Dec 2026 (claude/list-agreement-2026-12-30.md): today's rule is the model
+   at 80%+ and the bookmakers' average price giving the pick 80%+ too (agree.py;
+   `model`, `maxOdds`). Whether a past day's shown pick would be on the list under
+   it; null when the day is drawn as it stands. */
+function nowOn(date, sport, conf, od){
   const B = (window.__DAY_LIST__ || {}).barNow;
-  if(!B || !B.football || date >= B.from) return false;
-  const bar = barNow(sport, league, comp);
-  return bar == null || (conf || 0) < bar;
+  if(!B || !B.maxOdds || date >= B.from) return null;
+  const o = od && +(od.o || od.h || 0);
+  return (conf || 0) >= B.model && !!o && o >= 1 && o <= B.maxOdds && !(sport === "ncaab" && o < 1.05);
 }
 function histSwitch(){
   if(!(window.__DAY_LIST__ || {}).barNow) return "";
-  return `<div class="seg seg--sm histsw" role="group" aria-label="Which bar past days are drawn under">${[["was", "As shown"], ["now", "Today's bar"]].map(([k, l]) =>
+  return `<div class="seg seg--sm histsw" role="group" aria-label="Which rule past days are drawn under">${[["was", "As shown"], ["now", "Today's rule"]].map(([k, l]) =>
     `<button type="button" data-hist="${k}" aria-pressed="${(k === "now") === histNow()}">${l}</button>`).join("")}</div>`;
 }
 document.addEventListener("click", e => {
@@ -4778,8 +4781,9 @@ document.addEventListener("click", e => {
 function glancePast(){
   const out = glancePublished();
   if(!histNow()) return out;
-  return out.map(p => ({...p, items: p.items.map(it =>
-    !it.reserve && underBar(p.date, it.g.sport, it.g.league, it.g.comp, it.g.confidence) ? {...it, reserve: true, was: true} : it)}));
+  return out.map(p => ({...p, items: p.items.map(it => {
+    const on = nowOn(p.date, it.g.sport, it.g.confidence, it.g.od || (it.g.px ? {o: it.g.px} : null));
+    return on == null || on === !it.reserve ? it : on ? {...it, reserve: false} : {...it, reserve: true, was: true}; })}));
 }
 function glancePublished(){
   const DL = window.__DAY_LIST__;
@@ -5026,7 +5030,7 @@ function listPastDay(host, date, items, byTime){
   const rows = xs.map(it => ({it, reserve: !!it.reserve}));
   sec.innerHTML = `<div class="day-head"><h2>${fmtDay(date)}</h2>
     <div class="count">${xs.length} pick${xs.length === 1 ? "" : "s"} · ${won} won · ${lost} lost${open ? ` · ${open} not graded` : ""}<span class="sofar">${date < ((window.__DAY_LIST__ || {}).barNow || {from: ""}).from && histNow()
-      ? `Numbers as published, today's bar${moved ? `: ${moved} list pick${moved === 1 ? "" : "s"} of the day now in the reserve` : ""}` : "The list as it stood before each game started"}</span></div></div>
+      ? `Numbers as published, today's rule${moved ? `: ${moved} list pick${moved === 1 ? "" : "s"} of the day now in the reserve` : ""}` : "The list as it stood before each game started"}</span></div></div>
     ${date < ((window.__DAY_LIST__ || {}).barNow || {from: ""}).from ? histSwitch() : ""}`;
   const byT = (a, b) => String(a.g.start || "").localeCompare(String(b.g.start || "")) || listByStrength(a, b);
   dayTiers(sec, rows, date, {byStrength: listByStrength, byTime: byT, time: byTime,
@@ -5039,19 +5043,9 @@ function renderList(){
   const L = D.list || {min:0.85};
   const Rx = R || {};
   const pc = x => Math.round(x*100) + "%";
-
-  // Each sport's threshold, as its own testing set it.
-  const TDL = window.__TENNIS_DATA__;
-  const thresholds = [`football leagues ${pc(L.min)}`];
-  if(L.minShots) thresholds.push(`the big European football leagues ${pc(L.minShots)}`);
-  if(L.minIntl) thresholds.push(`internationals ${pc(L.minIntl)}`);
-  // min is per tour now; an older tennis file (kept when a day's fetch fails) has one number
-  if(TDL && TDL.list && TDL.list.min) thresholds.push(`tennis ${pc(typeof TDL.list.min === "number"
-    ? TDL.list.min : Math.min(...Object.values(TDL.list.min)))}`);
-  const absent = [];
+  const TDL = window.__TENNIS_DATA__, absent = [];
   if(TDL && TDL.list && TDL.list.off) absent.push("Tennis");
-  if(SD && SD.sports) Object.values(SD.sports).forEach(sp =>
-    sp.published && sp.listMin && !sp.listOff ? thresholds.push(`${sp.name === "NFL" ? "NFL" : sp.name.toLowerCase()} ${pc(sp.listMin)}`) : absent.push(sp.name));
+  if(SD && SD.sports) Object.values(SD.sports).forEach(sp => { if(!(sp.published && sp.listMin && !sp.listOff)) absent.push(sp.name); });
 
   // One live record for the list, across every sport that has graded picks.
   const recs = [Rx.list, TT ? TT.list : RS && RS.tennis && RS.tennis.list, SR ? SR.list : RS && RS.sports && RS.sports.list].filter(Boolean);
@@ -5067,7 +5061,7 @@ function renderList(){
   host.innerHTML = `
     <div class="lede">
       <h2>${_n} on the list this week, ${LIST_ORDER === "time" ? "by kick-off" : "strongest first"}</h2>
-      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks that cleared the bar. The <b>Reserve</b> sits apart below it: the next picks down, and riskier. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
+      <p>Two tiers a day. The <b>Daily List</b> comes first: the picks both the model and the bookmakers make 80% or better. The <b>Reserve</b> sits apart below it: the picks only one of them rates that high, the next ones down, and any still waiting for a price. Both open on 70% and up, and the confidence filter takes them to all, 80% or 90% and up.${liveN ? ` The list so far: <b>${liveC} of ${liveN}</b> landed (${pc(liveC/liveN)}).` : ""}</p>
       <details class="how"><summary>How the list works</summary>
         <p class="winkey"><i aria-hidden="true">⭐</i> beside a name marks a <b>likely winner</b>: a list pick that also passes every check the record backs. Football under ${WIN_FB_MAX.toFixed(2)}, no college pick away, neutral or behind .500, nothing the bookmakers rate 5+ points lower. <b>Bookies</b> and a number marks a pick the bookmakers rate 5+ points under the model, the one warning the record backs. In football, <b>Opp</b> is the other side's price: green at 9.0 or longer is a good sign, amber under 5.0 is not. <b>Short</b> marks a price under ${SHORT_PRICE.toFixed(2)}: it lands as often as quoted but adds little to a slip.</p>
         <p><b>Prime</b>, at the end of the Sport filters, keeps only Daily List picks at ${PRIME.conf}%+ priced ${PRIME.lo.toFixed(2)} to ${PRIME.hi.toFixed(2)}, with the college sports left out: likely enough to land and priced enough to matter. A filter on past results, not a tested rule.</p>
@@ -5076,17 +5070,18 @@ function renderList(){
         <p>Each row shows its own tested rate, for picks at its own level only: <b>"86% landed"</b> means calls at that level came off 86% of the time on games the model never saw.</p>
         ${coverageLine()}
         <p>Every finished game keeps the odds recorded for the pick before it started: William Hill's when it was read, else the bookmakers' average. Open the row for the best price and the first one read. About one game in six was never priced, and says so.</p>
-        <p>The bar is set high on purpose, sport by sport, where the strongest calls have landed about nine
-        times in ten: ${thresholds.join(", ")}. Some days few picks clear it, or none.${absent.length ? ` Not on the list: ${absent.join(", ")}, whose strongest calls do not land often enough.` : ""}</p>
+        <p>A list pick needs 80% twice: from the model, and from the bookmakers' average price once their margin is taken off
+        (about ${((L.agree || {}).odds || 1.196).toFixed(2)} or shorter). Picks where the two agreed have landed about nine times in ten, and picks the bookmakers doubted about three
+        in four, on this site's record and on five past football seasons. Prices arrive one to three days before a game, so later days fill up as they come in. Some days few picks qualify, or none.${absent.length ? ` Not on the list: ${absent.join(", ")}, whose strongest calls do not land often enough.` : ""}</p>
         <p>Football leaves out anything the model is blind to (promoted sides, cross-division cup ties,
         clubs with no prior season) and never picks a draw. Tennis leaves out qualifying rounds.
         World rankings feed in where testing showed they help: FIFA for internationals, ATP for men's tennis.
-        An international also needs the model's own number to clear the bar before the ranking moves it.</p>
-        <p>Every pick that clears the bar is shown, and below them, in a section of its own, the <b>reserve</b>: games just under
-        their sport's bar but otherwise clean, each marked Reserve and numbered separately.
+        An international also needs 75% on the model's own number before the ranking moves it.</p>
+        <p>Every pick that qualifies is shown, and below them, in a section of its own, the <b>reserve</b>: games that miss
+        the rule but are otherwise clean, each marked Reserve and numbered separately.
         The reserve is graded as its own group, so it never flatters the list's record.</p>
-        <p>Everything is the model's own read, with no bookmaker input. Around one pick in ten
-        will still miss, more often in football; that is sport, and no bar removes it.
+        <p>The percentage on a row is still the site's own rating; the bookmakers decide only whether a pick makes the list.
+        Around one pick in ten will still miss; that is sport, and no rule removes it. Short prices also mean that landing often is not the same as making money.
         ${liveN ? "" : "The list's live record starts from its first graded day."}</p>
       </details>
     </div>`;
@@ -5200,7 +5195,7 @@ function renderList(){
     const rows = [...allItems.map(it => ({it, reserve: false})), ...allExtra.map(it => ({it, reserve: true})),
       ...boardX.map(it => ({it, board: true}))];
     sec.innerHTML = `<div class="day-head"><h2>${fmtDay(date)}</h2>
-      <div class="count">${allItems.length} clear the bar${allExtra.length ? ` · ${allExtra.length} reserve` : ""}${boardX.length ? ` · ${boardX.length} from the board` : ""}${sofar}<span data-livetally="${date}"></span></div></div>
+      <div class="count">${allItems.length} on the list${allExtra.length ? ` · ${allExtra.length} reserve` : ""}${boardX.length ? ` · ${boardX.length} from the board` : ""}${sofar}<span data-livetally="${date}"></span></div></div>
       ${offHill ? `
       <p class="list-off">${offHill} college basketball pick${offHill === 1 ? "" : "s"} left off: no price at ${listPriceMin("ncaab").toFixed(2)} or better on file${(offDay[date] || []).some(it => itemTier(it) === "leave") ? `, or tiered Leave out` : ""}. <button type="button" data-goview="sport:ncaab">On the college basketball tab</button></p>` : ""}`;
     dayTiers(sec, rows, date, {byStrength, byTime, time: LIST_ORDER === "time",
@@ -5214,7 +5209,7 @@ function renderList(){
   if(!dates.length && !one){
     const e = document.createElement("div");
     e.className = "empty";
-    e.innerHTML = `Nothing clears the bar in this window, in any sport, so nothing is served.
+    e.innerHTML = `Nothing makes the list in this window, in any sport, so nothing is served.
       Each sport's full slate is on its own tab.`;
     host.appendChild(e);
   }
@@ -6652,7 +6647,7 @@ function tennisAsGame(m){
     label:`${m.tour} · ${m.tournament || ""}${m.round ? " · " + m.round : ""}`,
     chip:m.tour, sub:`${m.tournament || "Tour event"}${m.round ? " · " + m.round : ""} · ${m.surface}`,
     when, home:m.playerA, away:m.playerB, neutral:false, pHome:m.p.a, pick:m.pick,
-    confidence:m.confidence, tier:m.tier, accuracy:m.accuracy, list:m.list, reserve:m.reserve,
+    confidence:m.confidence, tier:m.tier, accuracy:m.accuracy, list:m.list, reserve:m.reserve, why:m.why,
     statH:`${m.rankA ? `<b class="wr">${m.tour} #${m.rankA}</b> · ` : ""}${ratingStat(m.ratingA.surfaceElo, m.ratingA.matches, "matches")}`,
     statA:`${m.rankB ? `<b class="wr">${m.tour} #${m.rankB}</b> · ` : ""}${ratingStat(m.ratingB.surfaceElo, m.ratingB.matches, "matches")}`,
     research:tennisResearch(m),
@@ -6661,7 +6656,7 @@ function tennisAsGame(m){
       ${m.surface.toLowerCase()}-court rating <em>${m.ratingA.surfaceElo}</em> against <em>${m.ratingB.surfaceElo}</em>, blended and pulled toward a coin flip
       by the amount testing found honest for the ${m.tour}.${m.rankAdjusted
         ? ` Then re-scored with the ATP world ranking (${m.rankA ? "#" + m.rankA : "outside the top 150"} v ${m.rankB ? "#" + m.rankB : "outside the top 150"}), which made ATP calls measurably more accurate in testing.`
-        : (m.tour === "WTA" ? " WTA rankings are shown for reference: in testing they did not improve on the ratings, so they do not move the number." : "")}${m.list ? "" : m.confidence >= 0.75 ? " Not on the Daily List: qualifying rounds and thinly-rated players are excluded, because that is not what was tested." : ""}`};
+        : (m.tour === "WTA" ? " WTA rankings are shown for reference: in testing they did not improve on the ratings, so they do not move the number." : "")}${m.list ? "" : m.confidence >= 0.75 ? " Not on the Daily List: it needs 80% from the model and the bookmakers, and qualifying rounds and thinly-rated players are excluded." : ""}`};
 }
 
 /* ---------- NFL, baseball, basketball, rugby ----------
@@ -6688,7 +6683,7 @@ function sportEvidence(sp){
   return `Checked on <b>${c.n}</b> games since July 2025 that it was never fitted on: picked the
     winner <b>${pct(c.accuracy)}%</b> of the time, against ${pct(c.homeRate)}% for always backing the
     home side.${b ? ` Calls at 75% or more landed <b>${pct(b.hit)}%</b> (${b.n} games).` : ""}
-    ${sp.listMin ? `Games at <b>${pct(sp.listMin)}%</b> or more go on the Daily List.`
+    ${sp.listMin ? `Games the model and the bookmakers both make 80% or better go on the Daily List.`
       : `No games from this sport go on the Daily List: its strongest calls did not land often enough in testing.`}`;
 }
 
@@ -6868,7 +6863,8 @@ function listReviewDays(asPublished){
   };
   const now = !asPublished && histNow();
   return Object.keys(byDate).sort().reverse().map(date => {
-    const all = byDate[date].map(x => now && x.grp === "list" && underBar(date, x.sk, x.lg, x.comp, x.conf) ? {...x, grp: "reserve", was: true} : x)
+    const all = byDate[date].map(x => { const on = now ? nowOn(date, x.sk, x.conf, x.od || oddsOf(x.sk, x.home, x.away, x.pick, date)) : null;
+        return on == null || on === (x.grp === "list") ? x : on ? {...x, grp: "list"} : {...x, grp: "reserve", was: true}; })
       .sort((a,b) => b.conf - a.conf);
     const items = all.filter(x => x.grp === "list"), reserve = all.filter(x => x.grp === "reserve");
     const r = tally(reserve);
@@ -7035,7 +7031,7 @@ function bandTable(){
 function reviewRows(items, resItems, row, ruler){
   const run = (k, xs) => !xs.length ? "" : `<div class="ltier${LTIER[k][0]}">${tierHead(k, xs.length)}${ruler}${
     xs.slice().sort((p, q) => (q.conf || 0) - (p.conf || 0)).map((x, i) => { const h = row(x, i);
-      return k === "res" ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>' + (x.was ? '<span class="resvtag" title="Published on the Daily List; its number would not clear today\'s bar">List then</span>' : "")) : h; }).join("")}</div>`;
+      return k === "res" ? h.replace('<div class="conf">', '<div class="conf"><span class="resvtag" title="Reserve: graded apart from the list">Reserve</span>' + (x.was ? '<span class="resvtag" title="Published on the Daily List; it does not meet today\'s rule">List then</span>' : "")) : h; }).join("")}</div>`;
   return run("list", items) + run("res", resItems);
 }
 function listReview(){
@@ -7052,12 +7048,12 @@ function listReview(){
   // the whole record both ways (daylist.py bar_record): always both, whichever is drawn
   const BR = (window.__DAY_LIST__ || {}).barRecord || {}, was = (BR.was || {}).all, now = (BR.now || {}).all, nb = histNow();
   const nf = v => v.toLocaleString("en-GB");
-  const histNote = was && now ? `<div class="histbar">${histSwitch()}<p>The list's bar went up on 26 December. ${nb
-      ? "Past days here are drawn under today's bar: the picks we published, at the numbers we published, that would still make the list. The others sit in the reserve, marked List then."
+  const histNote = was && now ? `<div class="histbar">${histSwitch()}<p>Since 30 December a list pick needs 80% from the model and from the bookmakers. ${nb
+      ? "Past days here are drawn under that rule: the picks we published, at the numbers and prices of the day, that meet it. List picks that do not sit in the reserve, marked List then."
       : "Past days here are drawn as the Daily List showed them on the day."}</p></div>` : "";
   const tile = (label, w, n, note) => n ? `<div class="${w / n >= .8 ? "good" : "bad"}"><span>${label}</span><b>${w} / ${n}</b>
       <small>${pct(w / n)}% landed${note ? " · " + note : ""}</small></div>` : "";
-  const whole = was && now ? [["As shown, all time", was], ["Under today's bar, all time", now]].map(([l, t]) =>
+  const whole = was && now ? [["As shown, all time", was], ["Meets today's rule, all time", now]].map(([l, t]) =>
     tile(l, t.won, t.n, `quoted ${pct(t.quoted)}%`)).join("") : "";
   const st = x => x.status === "won" ? mark(true) : x.status === "lost" ? mark(false)
     : `<div class="mark wait">${x.status === "void" ? "void" : x.status === "started" ? (x.waiting ? "due" : "live") : "–"}</div>`;
@@ -7084,14 +7080,14 @@ function listReview(){
     <div class="scoreline" style="margin-top:14px">${whole}${tile("Last 7 list days", w7, n7)}${tile("Every list day here", wa, na)}
       ${tile(fmtShort(day.date), day.won, day.won + day.lost, day.open ? `${day.open} still to finish` : "")}${bookTile()}</div>
     ${bandTable()}
-    ${listHonesty(days, histNote && nb ? " that clear today's bar" : "")}
+    ${listHonesty(days, histNote && nb ? " that meet today's rule" : "")}
     ${trustMap()}
     ${daysGlance(days, day.date)}
     ${dayRibbon("results", days.map(d => ({d: d.date, n: d.items.length ? `${d.won}/${d.won + d.lost}${d.open ? "+" + d.open : ""}` : "–", none: !d.items.length})), day.date)}
     ${resBar}
     <div class="day-head" style="margin-top:22px"><h2>${fmtDay(day.date)}</h2>
       <div class="count">${day.items.length ? `${day.won} of ${day.won + day.lost} landed${day.open ? ` · ${day.open} to finish` : ""} · ${sports.join(", ")}`
-        : "no pick cleared the bar"}</div></div>
+        : "no pick made the list"}</div></div>
     ${items.length || resItems.length ? reviewRows(items, resItems, row, ruler) : day.items.length ? fbEmpty("results", "No list pick on this day matches this confidence band.") : ""}`;
 }
 
@@ -7159,7 +7155,7 @@ function daysGlance(days, sel){
     <div class="gl-top"><h3>Days at a glance</h3><p>Every Daily List and reserve pick${bandOf("list") === "all" ? "" : ` at ${BANDS.find(b => b.k === bandOf("list")).label}`} at its start, one line a day${late ? ", to 06:00 the next morning" : ""} · <b>${all[0]} of ${all[1]}</b> landed across these days. Tap a day to open it.</p></div>
     <div class="dg-grid"><div class="dg-axisrow"><span></span>${axis}</div>${rows.map((r, i) => {
       const at = ((window.__DAY_LIST__ || {}).barNow || {}).from;    // the day the bar moved, between the days either side of it
-      return (at && r.d.date < at && (!i || rows[i - 1].d.date >= at) ? `<div class="dg-mark"><span>26 Dec: the bar went up and the ratings changed. ${histNow() ? "Days below are drawn under today's bar." : "Days below are as the list showed them."}</span></div>` : "") + line(r); }).join("")}</div>
+      return (at && r.d.date < at && (!i || rows[i - 1].d.date >= at) ? `<div class="dg-mark"><span>30 Dec: the list now needs the bookmakers to agree. ${histNow() ? "Days below are drawn under that rule." : "Days below are as the list showed them."}</span></div>` : "") + line(r); }).join("")}</div>
     <div class="gl-key"><span><i class="gl-d won"></i>Won</span><span><i class="gl-d lost"></i>Lost</span><span><i class="gl-d void" style="background:var(--rule);border-color:var(--mute)"></i>Void</span><span><i class="gl-d up"></i>Not yet graded</span>${GL_TIER_KEY}<span>Times are your local time</span></div>
   </section>`;
 }
@@ -7574,8 +7570,8 @@ const betsEmpty = what => fbEmpty("today", what === "Edge picks" ? "Every Edge p
   : `No ${what} on this day includes a pick from ${BETS_SPORTS.map(sportLabel).join(" or ")}.`);
 function dailySection(day){
   const g = day.groups.find(x => x.name === "Daily 2x");
-  return `<section class="tb-win tb-daily"><h3 class="tb-h">Today's 2x <small>one slip a day, the model's strongest picks at 1.10+, to 2x · on trial</small></h3>
-    ${g && !betsOk(g) ? betsEmpty("2x") : g ? `<div class="og-grid">${ogCard(g)}</div>` : `<div class="empty">No 2x for ${fmtDay(day.date)} yet: no priced pick at 1.10+ has come in. It is rebuilt on every build.</div>`}
+  return `<section class="tb-win tb-daily"><h3 class="tb-h">Today's 2x <small>${g && g.rule === 1 ? "one slip a day, the model's strongest picks at 1.10+, to 2x · the last under the old rule" : "short football favourites against a clear outsider, to 2x · on trial"}</small></h3>
+    ${g && !betsOk(g) ? betsEmpty("2x") : g ? `<div class="og-grid">${ogCard(g)}</div>` : `<div class="empty">No 2x for ${fmtDay(day.date)}. It needs enough football favourites at 1.10 to 1.40 with the other side at 9.0 or longer to reach 2x in six picks, and most days do not have them. Checked again on every build.</div>`}
     ${ledgerFold("daily")}</section>`;
 }
 function ogRecord(compact){
@@ -8255,16 +8251,19 @@ const LEDGER_CARDS = {
   daily: {
     title: "The 2x's record", sub: "one unit a slip", view0: "today",
     ok: () => !!(OG && OG.record && OG.record.cardDaily),
-    ranges: () => [["all", "All"], ["14", "Last 14 days"]],
-    since: () => { const r = ledGroupDays(g => g.name === "Daily 2x"); return r.length ? fmtShort(r[0].d) : ""; },
+    // 30 Dec 2026: rule 2 keeps its own record from its first slip; rule 1 (17 Nov to 30 Dec) stays a tap away
+    ranges: () => [["all", "This rule"], ["old", "Before 31 Dec"]],
+    since: r => { const x = ledGroupDays(g => g.name === "Daily 2x" && (g.rule === 2) !== (r === "old")); return x.length ? fmtShort(x[0].d) : ""; },
     detail: ledGroupDetail(g => g.name === "Daily 2x"),
     view(r){
-      const all = ledGroupDays(g => g.name === "Daily 2x"), rows = r === "14" ? ledLast14(all) : all;
-      const head = r === "all" ? ledTally(OG.record.cardDaily, "one unit a slip") : ledRows(rows, "one unit a slip");
-      head.none = "The tracker fills from the first settled slip, one tile a day.";
+      const old = r === "old", t = (old ? OG.record.cardDailyV1 : OG.record.cardDaily) || {};
+      const rows = ledGroupDays(g => g.name === "Daily 2x" && (g.rule === 2) !== old);
+      const head = ledTally(t, "one unit a slip");
+      head.none = "No slip settled under this rule yet. The record starts with its first one.";
       return {head, rows: ledFill(rows), lines: [{k: "a", label: "profit"}, {k: "b", label: "expected"}], unit: "units", emptyWord: "no slip that day",
-        subline: (() => { const t = OG.record.cardDaily; return t.legs ? `Picks landed: ${t.legsWon} of ${t.legs} (${Math.round(t.legsWon / t.legs * 100)}%).` : ""; })(),
-        note: `<b>What we're learning.</b> Before the tab, the same rule replayed on 3 Oct to 16 Nov: 28 slips in 33 days, 14 won (50%), +22% at the price recorded, about four picks a slip. Ranking picks by the model's strength beat ranking by the shortest price (36%) on the same picks, which is why the model picks the order. Every pick above 1.15 has landed slightly under its price, so the slip wins on the model's ordering, not on value. We judge it at 50 settled slips: won against expected, and the return.`};
+        subline: t.legs ? `Picks landed: ${t.legsWon} of ${t.legs} (${Math.round(t.legsWon / t.legs * 100)}%).` : "",
+        note: old ? "The first rule, 17 Nov to 30 Dec: the model's strongest picks at 1.10 or more from any sport, a slip every day."
+          : `<b>How it is built.</b> Football favourites the model also picks, at 1.10 to 1.40, with the other side at 9.0 or longer, in the 20 European divisions it was tested on. Strongest first by the average of the model's chance and the bookmakers', until the slip pays 2x, six picks at most. On five past seasons it won 71 of 143: +11% at the average price, +23% at the best, ahead in four seasons of five. It was the best of sixteen shapes tried, so expect less than that. About 29 slips a season; a day without one stays empty.`};
     }
   },
   list: {
@@ -9632,8 +9631,8 @@ $("#footer").innerHTML = `
   <a href="https://www.football-data.co.uk">football-data.co.uk</a>; bookmaker prices from football-data.co.uk
   and API-Football; world rankings from FIFA, ATP and
   WTA; tennis history from Jeff Sackmann's archive.</p>
-  <p>This is a model, not a tip sheet. Outside basketball it is the model's own independent read; the betting market
-  sees team news it does not, and on average prices matches better.</p>`;
+  <p>This is a model, not a tip sheet. Outside basketball the rating is the model's own; the betting market
+  sees team news it does not and on average prices matches better, which is why the Daily List needs both to agree.</p>`;
 
 /* ---------- the emails on the Mailer tab (25 Nov 2026, Douglas) ----------
    mailbox.js (mail_page.py): the last seven mornings' emails, each as sent (mail-archive/)
@@ -9709,7 +9708,7 @@ function renderMailbox(){
       </div>
       <p class="mb-rec">${lead}; ${rec.join(", ")}.</p>
       <section class="mb-sec"><h3>The Daily List<span class="o">${L.length}</span></h3>
-        ${L.length ? first.map(lrow).join("") : `<p class="why">Nothing cleared the bar.</p>`}
+        ${L.length ? first.map(lrow).join("") : `<p class="why">Nothing made the list.</p>`}
         ${rest.length ? `<details class="mb-more"><summary>${rest.length} more pick${rest.length === 1 ? "" : "s"}</summary>${rest.map(lrow).join("")}</details>` : ""}</section>
       ${d.daily ? grp("The Daily 2x", d.daily) : ""}
       ${(d.cards || []).map(g => grp(esc(g.name), g)).join("") || (hadCard ? `<section class="mb-sec"><h3>The Card</h3><p class="why">${esc(d.cardShort)}</p></section>` : "")}

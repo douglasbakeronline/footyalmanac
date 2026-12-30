@@ -68,7 +68,7 @@ fixtures (ESPN, API-Football, openfootball, football-data.co.uk)
    -> ratings (football Dixon-Coles Poisson; Elo for tennis and other sports)
    -> calibrated probability per game
    -> tested rate: how often calls at that level landed on held-out games
-   -> Daily List (clears its sport's bar) / reserve (62% up to the bar) / board
+   -> Daily List (model and bookmakers both 80%+) / reserve (other clean picks from 62%) / board
    -> archived before the start (predictions*/)
    -> graded after the result (record*.json) -> "How it went" and Analysis
    -> Odds tab: five-leg groups priced by bookmakers, graded the same way
@@ -80,9 +80,9 @@ not live.
 
 ## Sports and their Daily List bars
 
-One aim for every sport: the bar sits where calls landed about nine times in
-ten on seasons the model was tested on (26 Dec 2026; four in five before). It
-differs by sport because the evidence does.
+Since 30 Dec 2026 a List pick needs 80% twice: from the model, and from the
+bookmakers' average price less their margin (`agree.py`). The bars below were
+the rule from 26 to 30 Dec 2026 and return if `agree.ON` is set to False.
 
 | Sport | Model | List bar | Notes |
 |---|---|---|---|

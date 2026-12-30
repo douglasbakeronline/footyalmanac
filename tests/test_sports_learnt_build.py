@@ -82,7 +82,8 @@ class LearntBuild(unittest.TestCase):
         self.assertEqual(r["model"]["pick"], "Team 1")           # away, on the ratings
         self.assertEqual(r["pick"], "Team 4")                    # the line makes the home side a heavy favourite
         self.assertGreater(r["confidence"], 0.9)
-        self.assertTrue(r["list"])
+        self.assertTrue(r["own"])
+        self.assertEqual((r["list"], r["reserve"], r["why"]), (False, True, "unpriced"))   # no bookmaker price on file (agree.py)
 
     def test_the_archive_keeps_the_models_call_too(self):
         self._rows()
@@ -97,7 +98,7 @@ class LearntBuild(unittest.TestCase):
         rows = self._rows()
         self.assertTrue(all("model" not in r and "rated" not in r for r in rows.values()))
         self.assertGreater(rows["g1"]["confidence"], 0.85)
-        self.assertTrue(rows["g1"]["list"])
+        self.assertTrue(rows["g1"]["own"])
 
 
 if __name__ == "__main__":

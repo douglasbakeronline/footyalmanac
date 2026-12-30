@@ -17,6 +17,7 @@ import sources as S
 from bands import band_rate
 import rankings as RK
 import shots as X
+import agree as AG
 
 # The global split-year season, from today's date (engine.current_season;
 # 25 Oct 2026, bug 6). ALMANAC_SEASON still overrides it for a replay.
@@ -346,10 +347,14 @@ WHY = {"step3": "English step 3 (replayed, below the bar)", "cup": "domestic cup
        "new": "new competition (no replay yet)", "u21": "under-21 side or competition",
        "draw": "draw pick", "below": "below the list bar", "celtic": "Celtic's Law flag",
        "unrated": "unrated side", "rankOnly": "only the ranking makes it confident",
-       "thin": "a club with no prior season on file"}
+       "thin": "a club with no prior season on file",
+       "doubt": "the bookmakers rate it under 80%", "unpriced": "no bookmaker price yet"}
 
 
-def list_reason(g):
+def list_reason(g, floor=None):
+    """`floor` reads the same rules at one bar for every league: agree.py's
+    MODEL_MIN, the model's half of the list's rule since 30 Dec 2026. A cup
+    keeps its own bar, which its replay set."""
     p = g["p"]
     pick = max(("h", "d", "a"), key=lambda k: p[k])
     intl = bool(E.LEAGUES[g["league"]].get("international"))
@@ -367,6 +372,8 @@ def list_reason(g):
         bar = LIST_MIN_AFX
     if g.get("shots"):
         bar = LIST_MIN_SHOTS
+    if floor is not None:
+        bar = floor
     if cup:
         bar = max(CUP_LIST["bar"], LIST_MIN["league"])
     if pick == "d":
@@ -3035,6 +3042,7 @@ def main():
             print(f"  ODDS {line}", file=sys.stderr)
 
     days = []
+    agree_prices = AG.prices(os.path.dirname(os.path.abspath(__file__)))
     for d in sorted(by_day):
         # Every fixture of the day, most one-sided first. A fixture with an
         # unrated side can look confident purely because the placeholder rating
@@ -3045,6 +3053,9 @@ def main():
             g["list"] = list_eligible(g)
             g["why"] = list_reason(g)
             g["reserve"] = list_reserve(g)
+            # 30 Dec 2026: the list takes a pick the model and the bookmakers both rate 80%+ (agree.py)
+            g["own"] = list_reason(g, AG.MODEL_MIN) is None
+            AG.football(g, agree_prices)
             g["accuracy"] = accuracy_for(g["confidence"], E.LEAGUES[g["league"]].get("international"),
                                          g.get("rankAdjusted"), g["league"])
         days.append({"date": d, "count": len(games), "games": games})
@@ -3067,7 +3078,8 @@ def main():
         # 10 Nov 2026: the Edge flag's legs as accumulators on the football-data
         # seasons (tools/card_legs_history.py edgeAccas), for the Bets tab
         "edgeTested": edge_tested(),
-        "list": {"min": LIST_MIN["league"], "minIntl": LIST_MIN["intl"], "minShots": LIST_MIN_SHOTS if X.ACTIVE else None, "shots": sorted(X.ACTIVE), "backtest": LIST_BACKTEST},
+        "list": {"min": LIST_MIN["league"], "minIntl": LIST_MIN["intl"], "minShots": LIST_MIN_SHOTS if X.ACTIVE else None, "shots": sorted(X.ACTIVE), "backtest": LIST_BACKTEST,
+                 "agree": {"model": AG.MODEL_MIN, "book": AG.BOOK_MIN, "odds": round(AG.MAX_ODDS, 4)} if AG.ON else None},
         "days": days,
         "model": {
             "blendK": E.BLEND_K, "formCap": E.FORM_MAX, "rho": E.RHO, "temperature": E.TEMPERATURE,
@@ -3106,7 +3118,7 @@ def main():
              "confidence": g["confidence"], "celtic": bool(g["celtic"]),
              "unrated": g["unrated"], **({"shots": True} if g.get("shots") else {}),
              # fixed at publication, so the list is graded on what it said
-             "list": g["list"], "reserve": g["reserve"], "why": g.get("why"),
+             "list": g["list"], "reserve": g["reserve"], "own": g["own"], "why": g.get("why"),
              # archived so the prices a reader saw can be graded later
              "market": g.get("market"), "value": g.get("value"), "edge": g.get("edge"),
              # the tested rate shown on the row, so daylist.py can order a

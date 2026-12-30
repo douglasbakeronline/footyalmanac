@@ -22,6 +22,7 @@ import glob, json, os, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from sports import college_tier
+import agree as AG
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UK = ZoneInfo("Europe/London")
@@ -140,7 +141,7 @@ def tennis_item(m):
             "chip": m.get("tour"), "home": m["playerA"], "away": m["playerB"],
             "side": "h" if m.get("pick") == m["playerA"] else "a", "pick": m.get("pick"),
             "pHome": pa, "confidence": m.get("confidence"), "tier": m.get("tier"), "accuracy": m.get("accuracy"),
-            "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), "published": m.get("published")}
+            "list": bool(m.get("list")), "reserve": bool(m.get("reserve")), **({"why": m["why"]} if m.get("why") else {}), "published": m.get("published")}
 
 
 def sport_item(g):
@@ -152,7 +153,7 @@ def sport_item(g):
             "home": g.get("home"), "away": g.get("away"),
             "side": "h" if g.get("pick") == g.get("home") else "a", "pick": g.get("pick"),
             "pHome": g.get("pHome"), "confidence": g.get("confidence"), "tier": g.get("tier"),
-            "accuracy": g.get("accuracy"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")),
+            "accuracy": g.get("accuracy"), "list": bool(g.get("list")), "reserve": bool(g.get("reserve")), **({"why": g["why"]} if g.get("why") else {}),
             # 9 Dec 2026: a row the learning loop re-rated keeps the model's own call and what moved it
             **{k: g[k] for k in ("model", "rated") if g.get(k)},
             # 10 Nov 2026: the ESPN feed, so the page can read a started pick's live score
@@ -316,7 +317,7 @@ def played_today(day, archives, now, records, here=HERE, days=PLAYED_DAYS, price
 # only their last 14 days of rows. A read of the archive and the record:
 # nothing is priced or graded here.
 BACK_DAYS = 28
-BACK_KEEP = PLAYED_KEEP + ("px", "ctier")     # `od` is in PLAYED_KEEP
+BACK_KEEP = PLAYED_KEEP + ("px", "ctier", "why")     # `od` is in PLAYED_KEEP
 
 
 def full_records(here=HERE):
@@ -371,6 +372,7 @@ LIST_PRICE_MIN = {"ncaab": 1.05}      # index.html listPriceMin, mailer.LIST_PRI
 def left_off(it):
     if it.get("ctier") == "leave": return True
     floor = LIST_PRICE_MIN.get(it.get("sport"))
+    if floor and it.get("why") == "unpriced": return True     # 30 Dec 2026: 80%+ with the model, no price (agree.py)
     return bool(it.get("list") and floor and (it.get("px") or 0) < floor)
 
 
@@ -386,6 +388,7 @@ def was_left_off(g, prices):
     floor, start = LIST_PRICE_MIN.get(g.get("sport")), parse_utc(g.get("when") or g.get("start"))
     if not floor or not start: return False
     day = uk_day(start)
+    if g.get("why") == "unpriced" and not g.get("list"): return True
     if day >= LEAVE_FROM and college_tier(g) == "leave": return True
     if day < OFF_FROM or not g.get("list"): return False
     px = price_of({"sport": g["sport"], "home": g.get("home"), "away": g.get("away"), "pick": g.get("pick"),
@@ -570,10 +573,10 @@ def coverage(day, archives, here=HERE, now=None):
             if k == "football":
                 why = it.get("why") or "older"
             elif k == "tennis":
-                why = "boardOnly" if t_off else "below" if (it.get("confidence") or 0) < 0.85 else "rule"
+                why = it.get("why") or ("boardOnly" if t_off else "below" if (it.get("confidence") or 0) < (AG.MODEL_MIN if AG.ON else 0.85) else "rule")
             else:
                 bar = (sp_cfg.get(k) or {}).get("listMin")
-                why = "boardOnly" if bar is None else "below" if (it.get("confidence") or 0) < bar else "rule"
+                why = it.get("why") or ("boardOnly" if bar is None else "below" if (it.get("confidence") or 0) < (AG.MODEL_MIN if AG.ON else bar) else "rule")
             c["why"][why] = c["why"].get(why, 0) + 1
     for c in out.values():
         c["comps"] = len(c["comps"])
@@ -782,7 +785,9 @@ def bar_now(here=HERE):
     fb = (_load(os.path.join(here, "data.json"), {}) or {}).get("list") or {}
     tn = (_load_js(os.path.join(here, "tennis-data.js")) or {}).get("list") or {}
     sp = (_load_js(os.path.join(here, "sports-data.js")) or {}).get("sports") or {}
-    return {"from": "2026-12-26", "football": fb.get("min"), "footballShots": fb.get("minShots"), "shots": fb.get("shots") or [],
+    # 30 Dec 2026: today's rule is the model's 80%+ and the bookmakers' (agree.py);
+    # `maxOdds` is their half as a price. The bars after it are the rule's if it is off.
+    return {**({"from": AG.FROM, "model": AG.MODEL_MIN, "maxOdds": round(AG.MAX_ODDS, 4)} if AG.ON else {"from": "2026-12-26"}), "football": fb.get("min"), "footballShots": fb.get("minShots"), "shots": fb.get("shots") or [],
             "tennis": tn.get("min") or {}, "sports": {k: None if v.get("listOff") else v.get("listMin") for k, v in sp.items()}}
 
 
@@ -794,9 +799,19 @@ def bar_of(bars, sport, league=None, tour=None):
     return (bars.get("sports") or {}).get(sport)
 
 
+def average_of(sport, g, prices):
+    """The bookmakers' average price for a graded row's pick on the ledger, else
+    its William Hill price; None when it was never priced."""
+    home, away = g.get("home") or g.get("playerA"), g.get("away") or g.get("playerB")
+    pick = {"h": home, "a": away}.get(g.get("pick"), g.get("pick"))
+    start = g.get("kickoff") or g.get("when") or g.get("start") or (f"{g['date']}T12:00:00Z" if g.get("date") else None)
+    near = _nearest({"sport": sport, "home": home, "away": away, "pick": pick, "start": start}, prices)
+    return ((near[2] or {}).get("o") or near[1]) if near else None
+
+
 def bar_record(bars, here=HERE, prices=None):
     """Every graded Daily List pick the page showed: {"was": all of them, "now":
-    the ones that clear today's bar}, each {n, won, quoted}, whole and by sport;
+    the picks shown, list or reserve, that meet today's rule (agree.py)}, each {n, won, quoted}, whole and by sport;
     "reserve" the reserve's own {"all": ...}. With no ledger read there is no
     price to judge by, so nothing is left out for its price (`shown` False)."""
     prices = ledger_prices(here) if prices is None else prices
@@ -804,20 +819,23 @@ def bar_record(bars, here=HERE, prices=None):
     rows += [("tennis", g, g.get("ok")) for g in (_load(os.path.join(here, "tennis-record.json"), {}) or {}).get("graded") or []]
     rows += [(g.get("sport"), g, g.get("ok")) for g in (_load(os.path.join(here, "sports-graded.json"), {}) or {}).get("graded") or []]
     out = {"was": {}, "now": {}, "reserve": {}}
+    def add(k, key, won, c):
+        t = out[k].setdefault(key, {"n": 0, "won": 0, "quoted": 0.0})
+        t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
     for sport, g, won in rows:
         c = g.get("confidence")
         if not (g.get("list") or g.get("reserve")) or g.get("void") or not c: continue
         if prices and was_left_off(g, prices): continue
-        if not g.get("list"):
-            t = out["reserve"].setdefault("all", {"n": 0, "won": 0, "quoted": 0.0})
-            t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
-            continue
-        bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
-        for k, ok in (("was", True), ("now", bar is not None and c >= bar)):
-            if not ok: continue
-            for key in ("all", sport):
-                t = out[k].setdefault(key, {"n": 0, "won": 0, "quoted": 0.0})
-                t["n"] += 1; t["won"] += bool(won); t["quoted"] += c
+        if AG.ON:       # the picks shown, list or reserve, that meet today's rule
+            on = c >= AG.MODEL_MIN and AG.now_list(sport, c, average_of(sport, g, prices))
+        else:
+            bar = bar_of(bars, sport, g.get("league"), g.get("tour"))
+            on = bool(g.get("list")) and bar is not None and c >= bar
+        if on:
+            for key in ("all", sport): add("now", key, won, c)
+        if g.get("list"):
+            for key in ("all", sport): add("was", key, won, c)
+        else: add("reserve", "all", won, c)
     for d in out.values():
         for t in d.values(): t["quoted"] = round(t["quoted"] / t["n"], 4)
     out["shown"] = bool(prices)

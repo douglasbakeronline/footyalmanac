@@ -320,6 +320,14 @@ jobs:
               print(f"today's groupings record: {new_n} groups")
           PY
 
+      # 30 Dec 2026: the Daily List takes a pick the model and the bookmakers both
+      # rate 80%+ (agree.py). The pipelines above settled their rows at the last
+      # build's prices; this settles today's archives and the page's data again at
+      # the prices groupings.py just read, before the ledger and the archive commit.
+      # The rebuild below reads the same prices. Allowed to fail: those flags stand.
+      - name: Settle the Daily List at this build's prices
+        run: python3 agree.py || echo "::warning::agreement step failed; the list stands at the last build's prices"
+
       # The results ledger (ledger.py, 14 Nov 2026): every prediction of every
       # sport with its result and its pre-start price, merged and never
       # trimmed, and the ungraded report (a ::warning:: on Monday's first

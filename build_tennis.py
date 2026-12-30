@@ -38,6 +38,7 @@ Standard library only, like the rest of the project.
 import argparse, json, os, re, sys, time, unicodedata, urllib.error, urllib.request
 import rankings as RK
 import tune_tennis as TT
+import agree as AG
 from datetime import date, datetime, timedelta, timezone
 try:
     from zoneinfo import ZoneInfo
@@ -365,8 +366,8 @@ def list_reserve(conf, tour, round_name, matches_a, matches_b, ranked=False):
             and matches_a >= LIST_MIN_MATCHES and matches_b >= LIST_MIN_MATCHES)
 
 
-def list_eligible(conf, tour, round_name, matches_a, matches_b, ranked=False):
-    return (LIST_ON.get(tour.upper(), False) and conf >= LIST_MIN["ATP_RANKED" if ranked else tour.upper()] and "qualif" not in (round_name or "").lower()
+def list_eligible(conf, tour, round_name, matches_a, matches_b, ranked=False, floor=None):
+    return (LIST_ON.get(tour.upper(), False) and conf >= (floor or LIST_MIN["ATP_RANKED" if ranked else tour.upper()]) and "qualif" not in (round_name or "").lower()
             and matches_a >= LIST_MIN_MATCHES and matches_b >= LIST_MIN_MATCHES)
 
 
@@ -840,6 +841,7 @@ def main():
 
     log = []
     matches = []
+    agree_prices = AG.prices(HERE)
     feed_ok = True      # every tour's window answered without an error
     for tour in ("atp", "wta"):
         pool = ratings[tour]["ratings"]
@@ -967,7 +969,12 @@ def main():
                 "reserve": (not time_placeholder(r["date"], r["time"])
                             and list_reserve(max(p, 1 - p), tour, r["round"],
                                              pool[a]["matches"], pool[b]["matches"], ranked)),
+                # 30 Dec 2026: the model's half of the list's rule (agree.py)
+                "own": (not time_placeholder(r["date"], r["time"])
+                        and list_eligible(max(p, 1 - p), tour, r["round"], pool[a]["matches"], pool[b]["matches"],
+                                          ranked, floor=AG.MODEL_MIN)),
             })
+            AG.tennis(matches[-1], agree_prices)
         log.append(f"{tour}: {len(rows)} fetched, {dropped} dropped (no rating on file for a side)")
 
     for line in log:

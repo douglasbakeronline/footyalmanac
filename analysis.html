@@ -708,13 +708,13 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
 
   <div class="ab-prod" id="ab-list">
     <div class="ab-head"><h3>The Daily List</h3><span class="ab-chip r1">Risky</span></div>
-    <p>The strongest single picks of the day across every sport. Since 26 December 2026 a pick needs 85% or more, and higher still where testing asked for it: 88% in men's tennis and the football leagues rated on shots, 90% in rugby and college football. <span id="ab-listrec">Expect about one pick in ten to miss.</span></p>
+    <p>The strongest single picks of the day across every sport. Since 30 December 2026 a pick needs 80% twice: from the model, and from the bookmakers' average price. <span id="ab-listrec">Expect about one pick in ten to miss.</span></p>
     <div class="ab-strip" aria-label="The Daily List, the last seven days and today"></div>
     <p class="ab-key" id="ab-listnote"></p>
   </div>
   <div class="ab-prod" id="ab-daily">
     <div class="ab-head"><h3>Bets: the Daily 2x</h3><span class="ab-chip r2">Riskier</span></div>
-    <p>One slip a day: the model's strongest priced picks combined to pay about twice the stake. Every pick has to land, so one miss loses the lot, and it loses more days than it wins. On trial.</p>
+    <p>Short football favourites against clear outsiders, combined to pay about twice the stake, on the days that have enough of them. Every pick has to land, so one miss loses the lot, and expect it to lose about as often as it wins. On trial; the rule changed on 30 December.</p>
     <div class="ab-strip" aria-label="The Daily 2x, the last seven days and today"></div>
   </div>
   <div class="ab-prod" id="ab-scale">
@@ -722,7 +722,7 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
     <p>The model's winners with a second condition for bigger odds: to win with over 2.5 goals in football, in straight sets in tennis, by a margin in the US sports and rugby. Bigger prices because they lose far more often. The highest risk on the site.</p>
     <div class="ab-strip" aria-label="Scale, the last seven days and today"></div>
   </div>
-  <p class="ab-key"><i class="w"></i>won <i class="l"></i>lost <i class="p"></i>to come or not yet graded. Each tile is one day: the Daily List and Scale count picks, the Daily 2x counts its one slip.</p>
+  <p class="ab-key"><i class="w"></i>won <i class="l"></i>lost <i class="p"></i>to come or not yet graded. Each tile is one day: the Daily List and Scale count picks, the Daily 2x counts its one slip and is empty on days without one.</p>
 </section>
 
 <script src="daylist.js"></script>
@@ -759,7 +759,7 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
     // 30 Dec 2026: past days as the Daily List showed them (index.html leftOff)
     const off = d => new Set((DL && DL.offList || {})[d] || []);
     const shown = (d, xs) => { const o = off(d); return (xs || []).filter(g => !o.has(`${g.sport}|${g.home}|${g.away}`.toLowerCase())); };
-    if(C && C.n) document.getElementById("ab-listrec").innerHTML = `Of every past list pick that clears today's bar, <b>${C.won.toLocaleString("en-GB")} of ${C.n.toLocaleString("en-GB")}</b> landed (${(100 * C.won / C.n).toFixed(0)}%), so expect about one in ${Math.max(2, Math.round(C.n / Math.max(1, C.n - C.won)))} to miss.`;
+    if(C && C.n) document.getElementById("ab-listrec").innerHTML = `Of every past pick that meets that rule, <b>${C.won.toLocaleString("en-GB")} of ${C.n.toLocaleString("en-GB")}</b> landed (${(100 * C.won / C.n).toFixed(0)}%), so expect about one in ${Math.max(2, Math.round(C.n / Math.max(1, C.n - C.won)))} to miss.`;
     if(DL) { (DL.past || []).forEach(p => m[p.date] = shown(p.date, p.list).map(g => g.status)); if(DL.date) m[DL.date] = shown(DL.date, DL.list).map(g => g.status); }
     draw("ab-list", DL ? m : null);
   } catch(e) { draw("ab-list", null); }
@@ -814,21 +814,21 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--home);font-size:
 <details class="more" id="daymore" hidden><summary>Show every day</summary></details>
 
 <h2 class="sect" id="list">The Daily List by sport</h2>
-<div class="prose"><p>Every sport has its own bar, set where its calls landed about nine times in ten on seasons the model was tested on. This is the live record of list picks since September: every pick the list showed, and the ones whose published number would still clear today's bar. College basketball picks left off the list for a price under 1.05, or for being away or lightly favoured, are not counted. Nothing is regraded.</p></div>
+<div class="prose"><p>A list pick needs 80% from the model and from the bookmakers' average price. This is the live record since September: every pick the list showed under the rules of its day, and every shown pick, list or reserve, that meets today's rule at the number and price of the day. College basketball picks left off the list for a price under 1.05, or for being away or lightly favoured, are not counted. Nothing is regraded.</p></div>
 <div style="overflow-x:auto;margin-top:12px">
 <table class="bandtab" id="listtab">
-  <thead><tr><th>Sport, bar</th><th>Today's bar</th><th class="hide-s">Quoted</th><th>As shown</th></tr></thead>
+  <thead><tr><th>Sport</th><th>Today's rule</th><th class="hide-s">Quoted</th><th>As shown</th></tr></thead>
   <tbody></tbody>
 </table>
 </div>
 
 <h2 class="sect" id="change">What changed on 26 December</h2>
 <div class="prose">
-  <p>The Daily List was raised from about 80% to 85% and up, and the ratings under it were rebuilt sport by sport. Football leagues now read <b>shots and shots on target</b> as well as goals. Goals are rare and noisy; shots show sooner how good a side is, so strong favourites stand out more clearly. The chart replays five past seasons of those leagues both ways: more games reach each level, and the calls land more often.</p>
+  <p>The ratings under the Daily List were rebuilt sport by sport. Football leagues now read <b>shots and shots on target</b> as well as goals. Goals are rare and noisy; shots show sooner how good a side is, so strong favourites stand out more clearly. The chart replays five past seasons of those leagues both ways: more games reach each level, and the calls land more often.</p>
 </div>
 <div class="chart" id="shotchart"></div>
 <div class="prose">
-  <p><b>Tennis</b> ratings now move further on a 6-1 6-2 than on a match that went to three tie-breaks. On 2026 matches, which were never used to set it, women's calls at 85% or more went from 245 of 267 to 393 of 432: far more of them, still landing nine in ten. Men's Grand Slam matches are priced as best of five, where the better player wins more often. <b>College football</b> gained an attack and defence rating in points and is back on the list at 90%.</p>
+  <p><b>Tennis</b> ratings now move further on a 6-1 6-2 than on a match that went to three tie-breaks. On 2026 matches, which were never used to set it, women's calls at 85% or more went from 245 of 267 to 393 of 432: far more of them, still landing nine in ten. Men's Grand Slam matches are priced as best of five, where the better player wins more often. <b>College football</b> gained an attack and defence rating in points and is back on the list.</p>
 </div>
 
 <h2 class="sect" id="how">How a prediction is made</h2>
@@ -1118,7 +1118,7 @@ function renderDays(R){
   m.hidden = rows.length <= 14;
   m.querySelector("summary").textContent = `Show all ${rows.length} days`;
 }
-// The running figures the cumulative brackets used to give: 60%+, 70%+, 80%+ and 85%+ (the Daily List's bar since 26 Dec 2026).
+// The running figures the cumulative brackets used to give: 60%+, 70%+, 80%+ and 85%+ (the Daily List's bar from 26 to 30 Dec 2026).
 function renderCum(R){
   const bd = R.byDay || [];
   const parts = [60, 70, 80, 85].map(lo => {
@@ -1133,13 +1133,10 @@ function renderList(){
   const D = window.__DAY_LIST__ || {}, B = D.barNow, Rc = D.barRecord, tb = $("#listtab tbody");
   if(!B || !Rc || !Rc.was || !Rc.was.all){ tb.innerHTML = `<tr class="empty"><td colspan="4">Not available right now; it fills in on the next build.</td></tr>`; return; }
   const names = {football: "Football", tennis: "Tennis", ncaab: "College basketball", nba: "NBA", nfl: "NFL", cfb: "College football", rugby: "Rugby union", wnba: "WNBA", nrl: "Rugby league"};
-  const p0 = v => Math.round(100 * v) + "%";
-  const bar = k => k === "football" ? (B.footballShots && B.footballShots !== B.football ? `${p0(B.football)}, ${p0(B.footballShots)} on shots` : p0(B.football || .85))
-    : k === "tennis" ? Object.entries(B.tennis || {}).map(([t, v]) => `${t} ${p0(v)}`).join(", ") : (B.sports || {})[k] ? p0(B.sports[k]) : "off the list";
   const of = t => t ? `${t.won.toLocaleString("en-GB")} of ${t.n.toLocaleString("en-GB")}` : "none";
   const row = (k, n) => { const a = Rc.now[k], w = Rc.was[k];
     const cell = t => t ? `<b>${pct(t.won / t.n, 0)}</b>${t.n < 30 ? `<span class="small-n" title="Under 30 picks: read as direction, not proof">*</span>` : ""}<small>${of(t)}</small>` : "none";
-    return `<tr${k === "all" ? ' class="tot"' : ""}><td>${n}<small>${k === "all" ? "" : bar(k)}</small></td><td>${cell(a)}</td><td class="hide-s">${a ? pct(a.quoted, 0) : "—"}</td><td>${cell(w)}</td></tr>`; };
+    return `<tr${k === "all" ? ' class="tot"' : ""}><td>${n}</td><td>${cell(a)}</td><td class="hide-s">${a ? pct(a.quoted, 0) : "—"}</td><td>${cell(w)}</td></tr>`; };
   tb.innerHTML = Object.keys(Rc.was).filter(k => k !== "all").sort((x, y) => Rc.was[y].n - Rc.was[x].n).map(k => row(k, names[k] || k)).join("") + row("all", "Every sport");
 }
 // tools/shots_rating_eval.py: 19 divisions, 2022-23 to 2026-27, each season rated only on what came before it
@@ -1190,7 +1187,7 @@ function renderSteps(R){
     ["Turn ratings into expected goals", `Each side's expected goals multiply its attack, the opponent's defence, the league's average goals per side, and a venue factor (top tier: home ×${n2(M.homeMult)}, away ×${n2(M.awayMult)}; lower divisions a little more). Recent form adds a nudge of at most ±${M.formMax != null ? Math.round(M.formMax * 100) : "—"}%.<div class="formula">home goals = attack(home) × defence(away) × league average × ${n2(M.homeMult)} × form</div>`],
     ["Price every scoreline", `The two expected-goal numbers go into a Poisson grid covering every score from 0-0 to 15-15, with the Dixon-Coles correction (ρ = ${M.rho ?? "—"}) that fixes how often low scores such as 0-0 and 1-1 really happen. Adding up the cells gives the chance of a home win, a draw and an away win. The single likeliest cell is the <b>predicted score</b>.`],
     ["Calibrate the confidence", `Raw Poisson numbers are over-confident on close games and cautious on strong ones. A curve flattens or sharpens each game by its own confidence:<div class="formula">T = ${C.a ?? "—"} ${C.b < 0 ? "−" : "+"} ${Math.abs(C.b ?? 0)} × (confidence − 0.45),  then p ↦ p^(1/T), renormalised</div>${C.fitted ? `Fitted ${dayY(C.fitted)}. ` : ""}It is refitted weekly and only replaces the live curve when it also improves a season it was not fitted on.`],
-    ["Tier it, and pick the Daily List", `Each game gets a confidence tier. A game the model is blind on before kick-off (a promoted side, an unrated club, a cross-division cup tie) is flagged under Celtic's Law and dropped a tier. The <b>Daily List</b> takes only win picks, never a draw, at <b>${Li.min ? Math.round(Li.min * 100) : 85}%</b> or more for leagues and <b>${Li.minIntl ? Math.round(Li.minIntl * 100) : 85}%</b> for internationals and the wider leagues; the football leagues rated on shots need ${Li.minShots ? Math.round(Li.minShots * 100) : 88}%, women's tennis, the NBA, the NFL and college basketball 85%, men's tennis 88%, and rugby and college football 90%. Men's internationals use their own ratings, re-scored with the FIFA ranking, and must clear the bar on the model's own number before the ranking moves it. Picks are ordered by confidence. The list is never padded: some days it is short or empty.`],
+    ["Tier it, and pick the Daily List", `Each game gets a confidence tier. A game the model is blind on before kick-off (a promoted side, an unrated club, a cross-division cup tie) is flagged under Celtic's Law and dropped a tier. The <b>Daily List</b> takes only win picks, never a draw, where the model makes it <b>80%</b> or better and the bookmakers' average price, less their margin, does too. Picks where the two agreed have landed about nine times in ten; picks the bookmakers doubted, about three in four. The price decides only what makes the list: it never changes the model's number. Men's internationals use their own ratings, re-scored with the FIFA ranking, and need 75% on the model's own number before the ranking moves it. Picks are ordered by confidence. The list is never padded: some days it is short or empty.`],
   ];
   $("#steps").innerHTML = steps.map(([h, p]) => `<div class="step"><h3>${h}</h3><div class="sp">${p}</div></div>`).join("") +
     `<div class="prose"><p><b>Other sports</b> use their own models and are graded separately. Tennis uses surface-blended Elo (results since June are read as hard court, the one surface source that is free), and a clear win moves a rating further than a close one, by the share of games won. Men's Grand Slam matches are priced as best of five. Rankings are shown, never used. College football is rated on points scored and allowed as well as results. The NFL, basketball, ice hockey, college sports and both rugby codes use Elo with home advantage, margin of victory and an off-season pull towards average; in college basketball a team's first six games of a season count half as much again, because rosters change so much over the summer. A sport is only published if it beats simply backing the home side, and it reaches the Daily List only where calls at its bar landed about nine in ten on games it was never tuned on. Every sport's record is tallied by side and by band on the site, never fitted.</p></div>`;
