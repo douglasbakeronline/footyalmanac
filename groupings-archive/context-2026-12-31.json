@@ -1,30 +1,235 @@
 {
- "Polisi Tanzania v Simba|Simba": {
-  "at": "2026-12-31T02:40:50Z",
+ "App State Mountaineers v Troy Trojans|App State Mountaineers": {
+  "at": "2026-12-31T06:06:04Z",
   "call": "banker",
   "flags": [],
   "model": "claude-haiku-5-5",
-  "news": "Nothing significant: no injuries, suspensions or line-up news was reported for either side, and Simba's coach Steve Barker has not changed.",
-  "numbers": "Simba SC: 1st with 33 points from 11 games, 25 scored and 7 conceded, last five all wins. Polisi Tanzania: 11th with 15 points from 13 games, 13 scored and 15 conceded, last five L L W L D. Sources differ on exact totals, so these figures are approximate.",
+  "news": "Nothing significant: Troy's injury report lists no injuries, and App State's lists none either, though Troy's Jacoi Hutchinson had returned from a one-game absence earlier in the season.",
+  "numbers": "App State is 9-5 overall and 1-0 in Sun Belt play; Troy is 6-8 overall and 0-2 in Sun Belt play. I could not find either side's last six results or season points-per-game totals.",
   "reads": 1,
-  "reason": "Simba are unbeaten and top of the table, with no reported absences or fixture congestion, while Polisi have won just one of their last five.",
+  "reason": "Home side App State leads Troy on the Sun Belt table, and I found no injuries, suspensions, manager change or motive issue that would change that.",
   "rule": 2,
   "sources": [
    {
-    "title": "Goal.com Simba SC Tables & Standings 2026/2027",
-    "url": "https://www.goal.com/en-za/team/simba-sc/table/649j6ge70givt65ltkwro9645"
+    "title": "Troy Visits App State in New Year's Eve Matinee - Troy University Athletics",
+    "url": "https://troytrojans.com/news/2026/12/30/basketball-m-troy-visits-app-state-in-new-years-eve-matinee"
    },
    {
-    "title": "The Citizen: Pressure mounts ahead of Simba SC, Polisi showdown",
-    "url": "https://www.thecitizen.co.tz/tanzania/sports/football/pressure-mounts-ahead-of-simba-sc-polisi-showdown-11263792"
+    "title": "Appalachian State Mountaineers Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/appalachian-state-mountaineers/injuries"
    },
    {
-    "title": "GHANAsoccernet: Polisi Tanzania vs Simba preview",
+    "title": "Troy Trojans Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/troy-trojans/injuries"
+   },
+   {
+    "title": "Men's Basketball Comes Up Short at Chattanooga - Troy University Athletics",
+    "url": "https://troytrojans.com/news/2026/11/28/basketball-m-mens-basketball-comes-up-short-at-chattanooga"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Atlanta Hawks v Milwaukee Bucks|Atlanta Hawks": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "avoid",
+  "flags": [
+   "absence",
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Johnson (ankle) and Wiggins (Achilles) are out for Atlanta, with Gueye, Newell and Veesaar also absent; Milwaukee are missing Myles Turner and Jaime Jaquez Jr., with Kuzma and Rollins day-to-day.",
+  "numbers": "Atlanta are 19-13 and fifth in the East, 9-7 at home, with a last-five record of 2-3 and a defence ranked 8th per 100 possessions. Milwaukee are 5-29, have lost 11 straight and their last five, and rank 30th defensively.",
+  "reads": 1,
+  "reason": "Jalen Johnson and Aaron Wiggins are out for Atlanta, and the Hawks are playing on only one day's rest after Tuesday's game.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Hawks vs. Bucks: Jalen Johnson, Myles Turner Lead Injury Lists - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/hawks-vs-bucks-jalen-johnson-050448790.html"
+   },
+   {
+    "title": "Bucks vs. Hawks (Dec 31, 2026) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910227/bucks-hawks"
+   },
+   {
+    "title": "Bucks vs. Hawks Time, TV & Stream - Dec. 31",
+    "url": "https://foxsports1070.iheart.com/content/2026-12-31-bucks-vs-hawks-time-tv-stream-dec-31/"
+   },
+   {
+    "title": "Atlanta Hawks Last 5 Games - Land of Basketball",
+    "url": "https://www.landofbasketball.com/nba_teams_games/last_5/hawks_all.htm"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Charlotte Hornets v San Antonio Spurs|San Antonio Spurs": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, and Victor Wembanyama is managing an ankle; Hornets without Kon Knueppel and Coby White.",
+  "numbers": "Spurs 29-6, first in the West, 16-2 away, six straight wins, averaging 111.0 points over their last ten. Hornets 14-18, 10th in the East, 9-9 at home, five straight wins, 9-1 in their last ten, averaging 112.2 points and allowing 102.2. Season points for and against were not found.",
+  "reads": 1,
+  "reason": "Spurs are 29-6 and have won six straight despite Fox and Johnson being out, but one day's rest before Charlotte flags travel, so keep them off the accumulator.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "San Antonio Spurs @ Charlotte Hornets - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets"
+   },
+   {
+    "title": "Spurs vs. Hornets Injury Report - iHeart",
+    "url": "https://sports.iheart.com/content/2026-12-31-spurs-vs-hornets-injury-report-dec-31/"
+   },
+   {
+    "title": "Spurs-Hornets injury report: Two hot streaks meet - Air Alamo",
+    "url": "https://airalamo.com/spurs-hornets-injury-report-two-hot-streaks-meet-but-only-one-can-survive"
+   },
+   {
+    "title": "Spurs Head To Charlotte With Six-Game Win Streak Intact - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/spurs-head-charlotte-six-game-141444049.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Cleveland Cavaliers v LA Clippers|Cleveland Cavaliers": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Clippers: Darius Garland questionable with an ankle sprain, Bradley Beal out with a knee injury, Jordan Miller out with a shoulder injury. Cavaliers: Jaylon Tyson out with an ankle injury and Nae'Qwan Tomlin out with a back injury, but the expected starting five is unchanged.",
+  "numbers": "Cleveland are 15-18, eighth in the East, averaging 115.7 points and allowing 116.4, with a 10-8 home record and four wins in their last five. The Clippers are 6-26, 14th in the West, with a 1-15 road record and 11 defeats in their last 12.",
+  "reads": 1,
+  "reason": "Cavaliers are at home against a Clippers side that has lost 11 of 12 and is missing Bradley Beal and Jordan Miller; Garland's status is unresolved.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cavs vs. Clippers: Preview, how to watch, odds, and injury report - Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/cavs-vs-clippers-preview-watch-000000511.html"
+   },
+   {
+    "title": "Clippers vs. Cavaliers Predictions, Odds & Stats - iHeart",
+    "url": "https://wone.iheart.com/content/2026-12-31-clippers-vs-cavaliers-predictions-odds-stats-dec-31/"
+   },
+   {
+    "title": "Clippers at Cavaliers preview: LA short-handed in Cleveland - HoopsNightly",
+    "url": "https://hoopsnightly.com/games/2026-12-31-lac-at-cle"
+   },
+   {
+    "title": "Clippers at Cavaliers Prediction & Odds: Dec. 31, 2026 - OG.com",
+    "url": "https://og.com/learn/clippers-at-cavaliers-prediction"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Polisi Tanzania v Simba|Simba": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Chilambo, Loemba and Nashon remained absent, Mgunda was injured against TRA United, and Maema was ruled out for about three weeks in early December; no team news for this fixture was found.",
+  "numbers": "Simba were unbeaten and top of the table in the earlier check; I could not confirm current points, goals or Polisi's last six from the pages I found. Simba's recent results include a 2-2 draw with Orlando Pirates and a 1-1 league draw with TRA United.",
+  "reads": 2,
+  "reason": "Simba's Champions League tie against Mbeya City on January 4 falls within four days, so changes and tired legs are likely against Polisi.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Polisi Tanzania vs Simba: Unbeaten Simba aim to extend perfect run on December 31",
     "url": "https://ghanasoccernet.com/polisi-tanzania-vs-simba-unbeaten-simba-aim-to-extend-perfect-run-on-december-31"
    },
    {
-    "title": "Panafrica Football: Barker warns Simba against underestimating Polisi Tanzania",
-    "url": "https://panafricafootball.com/article/barker-simba-polisi"
+    "title": "Simba live scores, results, fixtures",
+    "url": "https://www.flashscore.com/team/simba/C2SQy01d/"
+   },
+   {
+    "title": "Simba Struggling With Injuries Ahead RS Berkane Clash, Admits Head Coach Steve Barker",
+    "url": "https://blog.hollywoodbets.net/soccer/caf-champions-league-soccer/simba-struggling-with-injuries-ahead-rs-berkane-clash-admits-head-coach-steve-barker/"
+   },
+   {
+    "title": "Simba lose Maema at crucial stage of CAF, domestic campaigns",
+    "url": "https://www.thecitizen.co.tz/tanzania/sports/football/simba-lose-maema-at-crucial-stage-of-caf-domestic-campaigns-11244636"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Stony Brook Seawolves v Monmouth Hawks|Stony Brook Seawolves": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Stony Brook guards Collin O'Connor and \u00d6zg\u00fcr Cengiz were reported injured in early season, with timelines unclear, but no confirmed line-ups or current Monmouth news were found.",
+  "numbers": "Current-season position, points, goals for and against, and last six results could not be verified for either side; older 2025-26 listings conflict with each other. Stony Brook is listed as a favourite at about 1.26 with an unbeaten home record, but that does not settle the call.",
+  "reads": 1,
+  "reason": "Could not find reliable current-season form, standings or confirmed team news for both sides, so no call can be made safely.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Monmouth vs Stony Brook Basketball Prediction (Bang the Book, 31 Dec 2026)",
+    "url": "https://bangthebook.com/monmouth-hawks-vs-stony-brook-seawolves-prediction-2026-12-31/"
+   },
+   {
+    "title": "Ugusuk steps up in new role as Stony Brook men's basketball wins fifth straight",
+    "url": "https://thestonybrooksideline.substack.com/p/ugusuk-steps-up-in-new-role-as-stony"
+   },
+   {
+    "title": "Stony Brook Seawolves Injuries (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/ncaab/teams/stony-brook/injuries/"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "UNC Wilmington Seahawks v Campbell Fighting Camels|UNC Wilmington Seahawks": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant found: no injury, suspension, or coaching change reported for either side.",
+  "numbers": "UNC Wilmington is 13-1 overall and 9-0 at home, with a nine-game winning streak into this game. Campbell is 6-8 overall and 4-8 away. I found no goals or points for and against figures for this 2026-27 season, and no last-six results for Campbell.",
+  "reads": 1,
+  "reason": "UNC Wilmington, 13-1 and on a nine-game winning streak, hosts 6-8 Campbell with no injury, rotation, or motive flags found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Campbell vs UNC Wilmington Basketball Prediction",
+    "url": "https://bangthebook.com/campbell-fighting-camels-vs-unc-wilmington-seahawks-prediction-2026-12-31/"
+   },
+   {
+    "title": "UNC Wilmington Seahawks Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/team/_/id/350/unc-wilmington-seahawks"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "William & Mary Tribe v Drexel Dragons|William & Mary Tribe": {
+  "at": "2026-12-31T06:06:04Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "No William & Mary injuries, suspensions or rotation concerns were found in the sources, and Drexel's injury reports only concern the opponent.",
+  "numbers": "William & Mary are 9-5 and have won their last two games, averaging 84.2 points per game. Drexel are 8-6 with three straight wins, 3-4 away, and sit fifth in the CAA per one source. Goals-against and William & Mary's league position were not found.",
+  "reads": 1,
+  "reason": "Tribe are 6-0 at home and rested after nine days off, while Drexel are 3-4 on the road. No William & Mary absences were reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "William & Mary Opens CAA Play vs. Drexel on CBS Sports Network - BVM Sports",
+    "url": "https://bvmsports.com/2026/12/29/william-mary-opens-caa-play-vs-drexel-on-cbs-sports-network/"
+   },
+   {
+    "title": "Drexel vs William & Mary Basketball Prediction - Bang The Book",
+    "url": "https://bangthebook.com/drexel-dragons-vs-william-mary-tribe-prediction-2026-12-31/"
+   },
+   {
+    "title": "Men's Basketball to Open CAA Play on CBS Sports Network Against William & Mary - Drexel University Athletics",
+    "url": "https://drexeldragons.com/news/2026/12/30/mens-basketball-to-open-caa-play-on-cbs-sports-network-against-william-mary"
+   },
+   {
+    "title": "Drexel vs. William & Mary Prediction & Preview - Basketball Quant",
+    "url": "https://basketballquant.com/game/401905213"
    }
   ],
   "verdict": "clear"
