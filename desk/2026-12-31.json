@@ -229,6 +229,56 @@
   "sport": "nba",
   "start": "2026-12-31T03:00:00Z"
  },
+ "ncaab|app state mountaineers|troy trojans": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Troy Trojans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "App State Mountaineers",
+  "news": "No injuries reported for either side; both last played on 21 December.",
+  "numbers": "App State 9-5, 1-0 in the Sun Belt, 5-0 at home, lost at Grambling last time out. Troy 6-8, 0-2 in the Sun Belt, beat William Carey last time out.",
+  "pick": "App State Mountaineers",
+  "reads": 1,
+  "reason": "App State are 5-0 at home and opened the Sun Belt with a win, while Troy are 0-2 in the league.",
+  "sources": [
+   {
+    "title": "Troy visits App State in New Year's Eve matinee",
+    "url": "https://troytrojans.com/news/2026/12/30/basketball-m-troy-visits-app-state-in-new-years-eve-matinee"
+   },
+   {
+    "title": "Sun Belt men's basketball crosses into new year",
+    "url": "https://sunbeltsports.org/news/2026/12/30/sun-belt-mens-basketball-crosses-into-new-year-with-arkansas-state-james-madison-showdown.aspx"
+   },
+   {
+    "title": "The Read on Sun Belt Hoops",
+    "url": "https://oduunfiltered.com/read-on-sun-belt-hoops-december-28-january-1/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T18:00:00Z"
+ },
+ "ncaab|charleston cougars|northeastern huskies": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Northeastern Huskies",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Charleston Cougars",
+  "news": "nothing significant",
+  "numbers": "Charleston 8-6, the CAA's best shooting side at 50.9 per cent. Northeastern 5-9.",
+  "pick": "Charleston Cougars",
+  "reads": 1,
+  "reason": "Charleston are 8-6 and have beaten Northeastern eight times running, while Northeastern are 5-9.",
+  "sources": [
+   {
+    "title": "CAA MBB notebook, 30 Dec 2026",
+    "url": "https://caasports.com/news/2026/12/30/mens-basketball-caahoops-mbb-notebook-dec-30-2026.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T21:00:00Z"
+ },
  "ncaab|cleveland state vikings|wright state raiders": {
   "at": "2026-12-30T20:46:06Z",
   "away": "Wright State Raiders",
@@ -361,6 +411,33 @@
   "sport": "ncaab",
   "start": "2026-12-31T01:00:00Z"
  },
+ "ncaab|marshall thundering herd|south alabama jaguars": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "South Alabama Jaguars",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Marshall Thundering Herd",
+  "news": "No injuries reported; Noah Otshudi averages 19.6 for Marshall and Jalen Langsy 18.9 for South Alabama.",
+  "numbers": "Marshall 8-6, 1-1 in the Sun Belt, beat Old Dominion then lost to Louisiana. South Alabama 8-7, 0-2 in the Sun Belt after two heavy defeats.",
+  "pick": "Marshall Thundering Herd",
+  "reads": 1,
+  "reason": "Marshall at 8-6 and 1-1 in the Sun Belt are barely ahead of South Alabama at 8-7, and lost to Louisiana last time out.",
+  "sources": [
+   {
+    "title": "Sun Belt men's basketball crosses into new year",
+    "url": "https://sunbeltsports.org/news/2026/12/30/sun-belt-mens-basketball-crosses-into-new-year-with-arkansas-state-james-madison-showdown.aspx"
+   },
+   {
+    "title": "The Read on Sun Belt Hoops",
+    "url": "https://oduunfiltered.com/read-on-sun-belt-hoops-december-28-january-1/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T21:00:00Z"
+ },
  "ncaab|memphis tigers|east carolina pirates": {
   "at": "2026-12-30T20:46:06Z",
   "away": "East Carolina Pirates",
@@ -428,6 +505,56 @@
   "sport": "ncaab",
   "start": "2026-12-31T00:00:00Z"
  },
+ "ncaab|sam houston bearkats|missouri state bears": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Missouri State Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Sam Houston Bearkats",
+  "news": "No injuries reported for either side.",
+  "numbers": "Sam Houston 8-6, 0-0 in Conference USA, won three straight, scoring 79.4 and allowing 75.6. Missouri State 5-7, 0-0, lost five straight, scoring 67.5 and allowing 69.9.",
+  "pick": "Sam Houston Bearkats",
+  "reads": 1,
+  "reason": "Sam Houston have won three straight, including at Utah, while Missouri State have lost five in a row.",
+  "sources": [
+   {
+    "title": "Bears open CUSA play at Sam Houston and NM State",
+    "url": "https://missouristatebears.com/news/2026/12/28/mens-basketball-bears-open-cusa-play-at-sam-houston-and-nm-state"
+   },
+   {
+    "title": "Kats close nonconference with win",
+    "url": "https://gobearkats.com/news/2026/12/27/mens-basketball-kats-close-nonconference-with-win"
+   },
+   {
+    "title": "Missouri State vs Sam Houston, ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905606/missouri-st-sam-houston"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T20:30:00Z"
+ },
+ "ncaab|san diego state aztecs|life pacific warriors": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Life Pacific Warriors",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "San Diego State Aztecs",
+  "news": "No injuries reported.",
+  "numbers": "San Diego State 13 games played, beat BYU 70-69 and LIU 86-49 in their last two; Life Pacific are an NAIA programme with no record given.",
+  "pick": "San Diego State Aztecs",
+  "reads": 1,
+  "reason": "San Diego State, who beat BYU and sit 28th in the NET, host Life Pacific, an NAIA side.",
+  "sources": [
+   {
+    "title": "Men's hoops closes 2026 hosting Life Pacific",
+    "url": "https://goaztecs.com/news/2026/12/30/mens-hoops-closes-2026-hosting-life-pacific"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T22:00:00Z"
+ },
  "ncaab|st. bonaventure bonnies|vcu rams": {
   "at": "2026-12-30T12:48:05Z",
   "away": "VCU Rams",
@@ -450,6 +577,48 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-31T01:00:00Z"
+ },
+ "ncaab|stony brook seawolves|monmouth hawks": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Monmouth Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Stony Brook Seawolves",
+  "news": "nothing significant; Monmouth have won the last five meetings.",
+  "numbers": "Stony Brook 10-4, allow 60.6 points a game, fifth nationally. Monmouth 2-12, ended a ten-game losing run by beating Cornell.",
+  "pick": "Stony Brook Seawolves",
+  "reads": 1,
+  "reason": "Stony Brook are 10-4 with one of the country's best defences, while Monmouth are 2-12.",
+  "sources": [
+   {
+    "title": "CAA MBB notebook, 30 Dec 2026",
+    "url": "https://caasports.com/news/2026/12/30/mens-basketball-caahoops-mbb-notebook-dec-30-2026.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T18:00:00Z"
+ },
+ "ncaab|unc wilmington seahawks|campbell fighting camels": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Campbell Fighting Camels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UNC Wilmington Seahawks",
+  "news": "nothing significant",
+  "numbers": "UNC Wilmington 13-1, won nine straight, last beat Columbia College 101-54. Campbell 6-8, lost 89-67 at Mississippi State last time out.",
+  "pick": "UNC Wilmington Seahawks",
+  "reads": 1,
+  "reason": "UNC Wilmington are 13-1 on a nine-game winning streak, while Campbell are 6-8 and lost by 22 at Mississippi State.",
+  "sources": [
+   {
+    "title": "CAA MBB notebook, 30 Dec 2026",
+    "url": "https://caasports.com/news/2026/12/30/mens-basketball-caahoops-mbb-notebook-dec-30-2026.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T19:00:00Z"
  },
  "ncaab|ut martin skyhawks|morehead state eagles": {
   "at": "2026-12-30T20:46:06Z",
@@ -475,6 +644,29 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-31T02:00:00Z"
+ },
+ "ncaab|william & mary tribe|drexel dragons": {
+  "at": "2026-12-31T06:51:21Z",
+  "away": "Drexel Dragons",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "William & Mary Tribe",
+  "news": "nothing significant",
+  "numbers": "William & Mary 9-5, 6-0 at home, beat Coastal Carolina last time out. Drexel 8-6, won three in a row.",
+  "pick": "William & Mary Tribe",
+  "reads": 1,
+  "reason": "William & Mary at 9-5 are level in all but name with Drexel at 8-6, who have won three straight and five of the last six meetings.",
+  "sources": [
+   {
+    "title": "CAA MBB notebook, 30 Dec 2026",
+    "url": "https://caasports.com/news/2026/12/30/mens-basketball-caahoops-mbb-notebook-dec-30-2026.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T19:00:00Z"
  },
  "ncaab|wisconsin badgers|colorado state rams": {
   "at": "2026-12-30T20:46:06Z",
