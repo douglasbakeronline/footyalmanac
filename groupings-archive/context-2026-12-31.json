@@ -155,6 +155,32 @@
   ],
   "verdict": "caution"
  },
+ "New Orleans Pelicans v Los Angeles Lakers|Los Angeles Lakers": {
+  "at": "2026-12-31T11:08:35Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Pelicans' Michael Porter Jr. and Saddiq Bey are listed questionable with illness, and Lakers' Cameron Carr is probable with a hip contusion; no confirmed starter is out for either side.",
+  "numbers": "Lakers are 25-8 with 3859 points scored and 3709 conceded, going 3-2 over their last five and W-W-L over their last three. Pelicans sit at 0-5 over their last five, and I found no current full-season record or points totals for them.",
+  "reads": 1,
+  "reason": "Lakers, 25-8 and first in the Pacific, have won two straight, while Pelicans are on a nine-game losing run with no confirmed major absence.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lakers Standings 2026-27: Los Angeles Lakers Record",
+    "url": "https://standingstoday.com/nba/teams/los-angeles-lakers/"
+   },
+   {
+    "title": "Preview: New Orleans Pelicans vs. Los Angeles Lakers: Player props, injury report and prediction",
+    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/new-orleans-pelicans-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_612163.html"
+   },
+   {
+    "title": "Los Angeles Lakers Standings - Basketball - 365Scores",
+    "url": "https://www.365scores.com/en-us/basketball/team/los-angeles-lakers-1317/standings"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Old Dominion Monarchs v UL Monroe Warhawks|Old Dominion Monarchs": {
   "at": "2026-12-31T06:48:30Z",
   "by": "desk",
