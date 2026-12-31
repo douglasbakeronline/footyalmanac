@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-31-pool-replay-done-fourth: backlog #154 already shipped; note only (tag pending)
+
+**What changed:** nothing in code. The planner queued "make the pool the Card replay's source" again; it has been the source from `POOL_FROM` (30 Oct 2026) since 9 Nov 2026 (`claude/card-replay-pool-source-done-2026-11-25.md`).
+**Evidence:** `tools/card_replay.py` `main()` reads `pool_legs()`; `tests/test_card_pool_replay.py` passes. The Card is stopped (24 Dec 2026), so no new Card replay work is wanted.
+**Files:** `RELEASES.md`.
+**Not changed:** the replay, any Card rule, the model, the page.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-30-card-tennis-legs-read: Tennis group legs 31 of 49 v 37 read, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
