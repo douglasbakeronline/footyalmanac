@@ -1,0 +1,64 @@
+{
+ "day": "2026-12-31",
+ "sentAt": "2026-12-31T07:13:29Z",
+ "subject": "The Daily List, Thu 31 Dec: 2 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Old Dominion Monarchs",
+   "away": "UL Monroe Warhawks",
+   "pick": "Old Dominion Monarchs",
+   "comp": "NCAA",
+   "start": "2026-12-31T19:00:00Z",
+   "timed": true,
+   "conf": 0.8887,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.06
+   },
+   "star": true,
+   "A": true,
+   "read": true
+  },
+  {
+   "sport": "nba",
+   "home": "New Orleans Pelicans",
+   "away": "Los Angeles Lakers",
+   "pick": "Los Angeles Lakers",
+   "comp": "NBA",
+   "start": "2027-01-01T01:00:00Z",
+   "timed": true,
+   "conf": 0.8326,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.15
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  }
+ ],
+ "daily": null,
+ "cards": [],
+ "edge": [],
+ "scale": {
+  "picks": [
+   {
+    "key": "s|401910222|Chicago Bulls|Boston Celtics",
+    "sport": "nba",
+    "pick": "Boston Celtics",
+    "home": "Chicago Bulls",
+    "away": "Boston Celtics",
+    "start": "2026-12-31T01:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8015,
+    "chance": 0.52,
+    "price": null,
+    "est": 1.78
+   }
+  ],
+  "groups": []
+ }
+}
