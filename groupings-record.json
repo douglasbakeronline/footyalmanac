@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-31T19:12:02Z",
+ "graded": "2026-12-31T21:08:59Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -219,18 +219,18 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 300,
-   "won": 262,
-   "rate": 0.8733,
-   "quoted": 0.886,
-   "returned": 286.99,
-   "ret": -0.0434
+   "n": 301,
+   "won": 263,
+   "rate": 0.8738,
+   "quoted": 0.8863,
+   "returned": 288.05,
+   "ret": -0.043
   },
   "notAtBook": {
-   "n": 606,
-   "won": 567,
-   "rate": 0.9356,
-   "quoted": 0.9229
+   "n": 611,
+   "won": 570,
+   "rate": 0.9329,
+   "quoted": 0.9225
   },
   "unchecked": {
    "n": 62,
@@ -285,18 +285,18 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 169,
-     "won": 154,
-     "rate": 0.9112,
-     "quoted": 0.9264,
-     "returned": 160.73,
-     "ret": -0.0489
+     "n": 170,
+     "won": 155,
+     "rate": 0.9118,
+     "quoted": 0.9266,
+     "returned": 161.79,
+     "ret": -0.0483
     },
     "notAtBook": {
-     "n": 572,
-     "won": 536,
-     "rate": 0.9371,
-     "quoted": 0.9256
+     "n": 577,
+     "won": 539,
+     "rate": 0.9341,
+     "quoted": 0.9252
     },
     "unchecked": {
      "n": 13,
@@ -763,7 +763,7 @@
    "ncaab|cal state fullerton titans|uc san diego tritons|2026-12-31": -1,
    "ncaab|eastern washington eagles|southern utah thunderbirds|2026-12-31": -1,
    "ncaab|gonzaga bulldogs|cornell big red|2027-01-01": 0,
-   "ncaab|murray state racers|drake bulldogs|2027-01-01": -1,
+   "ncaab|murray state racers|drake bulldogs|2027-01-01": 0,
    "rugby|zebre|glasgow warriors|2027-01-02": -1,
    "rugby|bordeaux begles|perpignan|2027-01-02": -1,
    "ncaab|syracuse orange|georgia tech yellow jackets|2027-01-02": -1,
@@ -779,20 +779,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 330,
-   "landed": 283,
-   "rate": 0.8576,
-   "model": 0.8376,
-   "fair": 0.8086,
-   "zModel": 1.03
+   "legs": 334,
+   "landed": 286,
+   "rate": 0.8563,
+   "model": 0.8378,
+   "fair": 0.8082,
+   "zModel": 0.96
   },
   "caution": {
-   "legs": 166,
-   "landed": 124,
-   "rate": 0.747,
-   "model": 0.7762,
-   "fair": 0.7364,
-   "zModel": -0.94
+   "legs": 167,
+   "landed": 125,
+   "rate": 0.7485,
+   "model": 0.7767,
+   "fair": 0.7365,
+   "zModel": -0.91
   },
   "against": {
    "legs": 36,
@@ -804,20 +804,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 316,
-    "landed": 274,
-    "rate": 0.8671,
-    "model": 0.8426,
-    "fair": 0.8145,
-    "zModel": 1.26
+    "legs": 320,
+    "landed": 277,
+    "rate": 0.8656,
+    "model": 0.8428,
+    "fair": 0.814,
+    "zModel": 1.18
    },
    "caution": {
-    "legs": 125,
-    "landed": 99,
-    "rate": 0.792,
-    "model": 0.7869,
-    "fair": 0.7577,
-    "zModel": 0.15
+    "legs": 126,
+    "landed": 100,
+    "rate": 0.7937,
+    "model": 0.7874,
+    "fair": 0.7578,
+    "zModel": 0.18
    },
    "against": {
     "legs": 36,
