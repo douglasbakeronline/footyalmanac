@@ -1,13 +1,13 @@
 {
  "App State Mountaineers v Troy Trojans|App State Mountaineers": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No injuries reported for either side; both last played on 21 December.",
   "numbers": "App State 9-5, 1-0 in the Sun Belt, 5-0 at home, lost at Grambling last time out. Troy 6-8, 0-2 in the Sun Belt, beat William Carey last time out.",
-  "reads": 1,
+  "reads": 2,
   "reason": "App State are 5-0 at home and opened the Sun Belt with a win, while Troy are 0-2 in the league.",
   "rule": 2,
   "sources": [
@@ -27,34 +27,74 @@
   "verdict": "clear"
  },
  "Atlanta Hawks v Milwaukee Bucks|Atlanta Hawks": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "absence"
   ],
   "model": "desk",
-  "news": "Hawks without Jalen Johnson, Mouhamed Gueye, Aaron Wiggins, Asa Newell and Henri Veesaar; Bucks without Myles Turner and Jaime Jaquez Jr.",
-  "numbers": "Hawks 19-13, fourth in the East, 9-7 at home, won their last game. Bucks 5-29, fifteenth in the East, 1-16 away, lost eleven in a row.",
-  "reads": 1,
+  "news": "Hawks without Jalen Johnson, Aaron Wiggins and Mouhamed Gueye; Bucks without Kyle Kuzma, Ryan Rollins, Jaime Jaquez Jr. and Myles Turner.",
+  "numbers": "Hawks 19-13, 9-7 at home, 2-3 in their last five, won their last game. Bucks 5-29, 1-16 away, lost ten or more in a row.",
+  "reads": 2,
   "reason": "All-Star Jalen Johnson has missed every game since spraining an ankle on 12 December, and the Hawks are only 5-5 in their last ten.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bucks at Hawks, 31 Dec 2026",
+    "title": "Bucks vs Hawks preview, injuries and stats",
+    "url": "https://statchasers.com/nba/atlanta-hawks-vs-milwaukee-bucks/2026-12-31/"
+   },
+   {
+    "title": "Milwaukee Bucks at Atlanta Hawks, 31 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330497-milwaukee-bucks-at-atlanta-hawks-2026-12-31/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Butler Bulldogs v UConn Huskies|UConn Huskies": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UConn 9-4, number 21, 1-0 in the Big East, scoring 81.8 and allowing 65.2. Butler 8-6, 0-2 in the Big East, 7-2 at home, allowing 72.9.",
+  "reads": 1,
+  "reason": "Ranked UConn have won four of their last five and opened the Big East with a win, while Butler are 0-2 in the league.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UConn vs Butler prediction, odds and picks",
+    "url": "https://www.fanduel.com/research/uconn-vs-butler-college-basketball-predictions-odds-picks-best-bets-for-12-31-2026"
    },
    {
-    "title": "Bucks v Hawks prediction",
-    "url": "https://www.legz.com.au/nba/matches/5762/milwaukee-bucks-v-atlanta-hawks"
+    "title": "UConn Huskies vs Butler Bulldogs picks and odds",
+    "url": "https://www.bettingnews.com/ncaab/matchup/2026-12-31-uconn_huskies-butler_bulldogs-n-1/"
    },
    {
-    "title": "Hawks rule out Jalen Johnson, CJ McCollum again vs Hornets",
-    "url": "https://roundtable.io/sports/nba/hornets/news/hawks-rule-out-jalen-johnson-cj-mccollum-again-vs-hornets"
-   },
+    "title": "UConn vs Butler prediction",
+    "url": "https://bangthebook.com/uconn-huskies-vs-butler-bulldogs-prediction-2026-12-31/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "California Baptist Lancers v UC Santa Barbara Gauchos|UC Santa Barbara Gauchos": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Santa Barbara 10-2, 1-1 in the Big West, lost 68-56 at Fresno State. California Baptist 5-7, 2-0 in the Big West, lost 108-70 at Purdue after a seven-game road run.",
+  "reads": 1,
+  "reason": "Santa Barbara are 1-1 in the Big West and lost at Fresno State last time out, while California Baptist are 2-0 in the league.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "Hawks All-Star forward Johnson expected to miss at least 10-14 days",
-    "url": "https://www.tsn.ca/nba/article/hawks-all-star-forward-johnson-expected-to-miss-at-least-10-14-days-with-left-ankle-sprain/"
+    "title": "Santa Barbara returns to Big West play with pair in Inland Empire",
+    "url": "https://ucsbgauchos.com/news/2026/12/30/mens-basketball-santa-barbara-returns-to-big-west-play-with-pair-in-inland-empire.aspx"
    }
   ],
   "verdict": "caution"
@@ -79,56 +119,123 @@
   "verdict": "clear"
  },
  "Charlotte Hornets v San Antonio Spurs|San Antonio Spurs": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, all out for a while; Hornets without Kon Knueppel and Coby White.",
-  "numbers": "Spurs 29-6, first in the West, 16-2 away, won six in a row. Hornets 14-18, tenth in the East, 9-9 at home, won five in a row.",
-  "reads": 1,
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, Maliq Brown day to day; Hornets without Kon Knueppel and Coby White.",
+  "numbers": "Spurs 29-6, 16-2 away, won six in a row. Hornets 14-18, 9-9 at home, won five in a row.",
+  "reads": 2,
   "reason": "The Spurs have won six straight and nine of ten without De'Aaron Fox, and are 16-2 on the road.",
   "rule": 2,
   "sources": [
    {
-    "title": "Spurs at Hornets, 31 Dec 2026",
+    "title": "San Antonio Spurs at Charlotte Hornets, 31 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330496-san-antonio-spurs-at-charlotte-hornets-2026-12-31/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Cincinnati Bengals v Baltimore Ravens|Cincinnati Bengals": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Bengals without Dax Hill, Shemar Stewart and Dalton Risner, Joe Burrow fit; Ravens without Lamar Jackson for the season and Hamilton, Humphrey and Stanley ruled out.",
+  "numbers": "Bengals 10-5, top of the AFC North, beat the Colts 41-23 last time out. Ravens 5-9-1, bottom of the division, ended a nine-game winless run in overtime against Cleveland.",
+  "reads": 1,
+  "reason": "The Bengals clinch the AFC North with a win, while the Ravens start Jacoby Brissett on a short week without Kyle Hamilton, Marlon Humphrey and Ronnie Stanley.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Ravens vs Bengals odds, preview and splits",
+    "url": "https://www.thespread.com/nfl-articles/ravens-vs-bengals-odds-preview-december-31-2026/"
    },
    {
-    "title": "Spurs v Hornets prediction",
-    "url": "https://www.legz.com.au/nba/matches/5761/san-antonio-spurs-v-charlotte-hornets"
+    "title": "Bengals and Ravens final injury reports",
+    "url": "https://www.archynewsy.com/cincinnati-bengals-baltimore-ravens-final-injury-reports-ahead-thursday/"
    },
    {
-    "title": "Report: Spurs' Fox to miss several weeks with hamstring strain",
-    "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/"
+    "title": "Ravens injury report raises concerns about 3 starters",
+    "url": "https://sports.yahoo.com/nfl/articles/ravens-injury-report-raises-concerns-004447559.html"
    }
   ],
   "verdict": "clear"
  },
  "Cleveland Cavaliers v LA Clippers|Cleveland Cavaliers": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "standing"
   ],
   "model": "desk",
-  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; no Clippers absences listed.",
-  "numbers": "Cavaliers 15-18, eighth in the East, 10-8 at home, 5-5 in their last ten, lost their last game. Clippers 6-26, fourteenth in the West, 1-15 away, lost three in a row.",
-  "reads": 1,
+  "news": "Clippers without Darius Garland, Bradley Beal and Jordan Miller; Cavaliers without Jaylon Tyson and Nae'Qwan Tomlin; neither on a back-to-back.",
+  "numbers": "Cavaliers 15-18, eighth in the East, 4-1 in their last five. Clippers 6-26, fourteenth in the West, 1-9 in their last ten, lost three in a row.",
+  "reads": 2,
   "reason": "Cleveland are 15-18 and eighth in the East, a losing side backed against the 6-26 Clippers.",
   "rule": 2,
   "sources": [
    {
-    "title": "Clippers at Cavaliers, 31 Dec 2026",
-    "url": "https://www.sportbusy.com/games/nba/14330498-los-angeles-clippers-at-cleveland-cavaliers-2026-12-31/"
-   },
-   {
-    "title": "Clippers v Cavaliers prediction",
-    "url": "https://www.legz.com.au/nba/matches/5763/la-clippers-v-cleveland-cavaliers"
+    "title": "Clippers at Cavaliers preview: LA short-handed in Cleveland",
+    "url": "https://hoopsnightly.com/games/2026-12-31-lac-at-cle"
    }
   ],
   "verdict": "caution"
+ },
+ "Gonzaga Bulldogs v Cornell Big Red|Gonzaga Bulldogs": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Gonzaga 7-5, 4-1 at home, four home wins in a row, 5-5 in their last ten. Cornell 7-6 or 8-6, 2-6 away, three road defeats in a row, 5-5 in their last ten.",
+  "reads": 1,
+  "reason": "Gonzaga are only 7-5 and have lost four of their last six, though they are 4-1 at home and Cornell are 2-6 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Gonzaga puts home win streak on the line against Cornell",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/gonzaga-puts-home-win-streak-092717356.html"
+   },
+   {
+    "title": "Game preview: Cornell vs Gonzaga",
+    "url": "https://www.newsbreak.com/news/5099998657184-game-preview-cornell-vs-gonzaga-zags-look-to-ring-in-new-year-with-win-ahead-of-pac-12-play"
+   },
+   {
+    "title": "Cornell vs Gonzaga predictions, 31 Dec",
+    "url": "https://933kjr.iheart.com/content/2026-12-31-cornell-vs-gonzaga-predictions-dec-31/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Long Beach State Beach v UC Irvine Anteaters|UC Irvine Anteaters": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UC Irvine 10-3, 2-0 in the Big West, first, six wins in a row, 2-1 in true road games. Long Beach State fourth in the Big West, lost three straight.",
+  "reads": 1,
+  "reason": "UC Irvine have won six straight and lead the Big West, while Long Beach State have lost their last three.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UC Irvine vs Long Beach State, 31 Dec 2026",
+    "url": "https://www.foxsports.com/college-basketball/uc-irvine-anteaters-vs-long-beach-state-beach-dec-31-2026-game-boxscore-267882"
+   },
+   {
+    "title": "2026-27 UC Irvine men's basketball schedule",
+    "url": "https://bigwest.org/schedule.aspx?schedule=2880"
+   }
+  ],
+  "verdict": "clear"
  },
  "Marshall Thundering Herd v South Alabama Jaguars|Marshall Thundering Herd": {
   "at": "2026-12-31T06:51:21Z",
@@ -156,40 +263,37 @@
   "verdict": "caution"
  },
  "New Orleans Pelicans v Los Angeles Lakers|Los Angeles Lakers": {
-  "at": "2026-12-31T11:08:35Z",
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Pelicans' Michael Porter Jr. and Saddiq Bey are listed questionable with illness, and Lakers' Cameron Carr is probable with a hip contusion; no confirmed starter is out for either side.",
-  "numbers": "Lakers are 25-8 with 3859 points scored and 3709 conceded, going 3-2 over their last five and W-W-L over their last three. Pelicans sit at 0-5 over their last five, and I found no current full-season record or points totals for them.",
+  "model": "desk",
+  "news": "Pelicans' Michael Porter Jr. and Saddiq Bey ill and day to day; Lakers' Cameron Carr day to day with a hip problem.",
+  "numbers": "Lakers 25-8, second in the West, 13-3 away, 7-3 in their last ten, won two straight. Pelicans 8-27, thirteenth in the West, 4-15 at home, lost nine straight.",
   "reads": 1,
-  "reason": "Lakers, 25-8 and first in the Pacific, have won two straight, while Pelicans are on a nine-game losing run with no confirmed major absence.",
+  "reason": "The Lakers are second in the West and 13-3 on the road, while the Pelicans have lost nine straight and play the second night of a back-to-back.",
   "rule": 2,
   "sources": [
    {
-    "title": "Lakers Standings 2026-27: Los Angeles Lakers Record",
-    "url": "https://standingstoday.com/nba/teams/los-angeles-lakers/"
+    "title": "Lakers vs Pelicans preview, injuries and stats",
+    "url": "https://statchasers.com/nba/los-angeles-lakers-vs-new-orleans-pelicans/2026-12-31/"
    },
    {
-    "title": "Preview: New Orleans Pelicans vs. Los Angeles Lakers: Player props, injury report and prediction",
-    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/new-orleans-pelicans-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_612163.html"
-   },
-   {
-    "title": "Los Angeles Lakers Standings - Basketball - 365Scores",
-    "url": "https://www.365scores.com/en-us/basketball/team/los-angeles-lakers-1317/standings"
+    "title": "New Orleans hosts Los Angeles after Doncic's 40-point outing",
+    "url": "https://sports.yahoo.com/nba/articles/orleans-hosts-los-angeles-doncics-070331160.html"
    }
   ],
   "verdict": "clear"
  },
  "Old Dominion Monarchs v UL Monroe Warhawks|Old Dominion Monarchs": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No injury report found for either side.",
   "numbers": "Old Dominion 11-4, 1-1 in the Sun Belt, 8-0 at home, won three in a row. UL Monroe 3-12, 1-1 in the Sun Belt, 1-8 away.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Old Dominion are 8-0 at home and have won three straight, while UL Monroe are 3-12 and 1-8 away.",
   "rule": 2,
   "sources": [
@@ -230,14 +334,14 @@
   "verdict": "caution"
  },
  "Sam Houston Bearkats v Missouri State Bears|Sam Houston Bearkats": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "No injuries reported for either side.",
   "numbers": "Sam Houston 8-6, 0-0 in Conference USA, won three straight, scoring 79.4 and allowing 75.6. Missouri State 5-7, 0-0, lost five straight, scoring 67.5 and allowing 69.9.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Sam Houston have won three straight, including at Utah, while Missouri State have lost five in a row.",
   "rule": 2,
   "sources": [
@@ -275,15 +379,38 @@
   ],
   "verdict": "clear"
  },
+ "Southern Indiana Screaming Eagles v Tennessee State Tigers|Tennessee State Tigers": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Tennessee State 7-4, 1-0 in the OVC, five wins in a row, 1-3 on the road. Southern Indiana 6-9, 0-0, 5-2 at home, four wins in five.",
+  "reads": 1,
+  "reason": "Tennessee State have won five straight and opened the OVC with a win, though Southern Indiana are 5-2 at home and won four of five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Game information: the road Southern Indiana game",
+    "url": "https://tsutigers.com/news/2026/12/30/mens-basketball-mens-basketball-game-information-the-road-southern-indiana-game"
+   },
+   {
+    "title": "Screaming Eagles challenge reigning league champion in OVC opener",
+    "url": "https://usiscreamingeagles.com/news/2026/12/30/mens-basketball-screaming-eagles-challenge-reigning-league-champion-in-ovc-opener.aspx"
+   }
+  ],
+  "verdict": "clear"
+ },
  "Stony Brook Seawolves v Monmouth Hawks|Stony Brook Seawolves": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant; Monmouth have won the last five meetings.",
   "numbers": "Stony Brook 10-4, allow 60.6 points a game, fifth nationally. Monmouth 2-12, ended a ten-game losing run by beating Cornell.",
-  "reads": 1,
+  "reads": 2,
   "reason": "Stony Brook are 10-4 with one of the country's best defences, while Monmouth are 2-12.",
   "rule": 2,
   "sources": [
@@ -295,14 +422,14 @@
   "verdict": "clear"
  },
  "UNC Wilmington Seahawks v Campbell Fighting Camels|UNC Wilmington Seahawks": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
   "numbers": "UNC Wilmington 13-1, won nine straight, last beat Columbia College 101-54. Campbell 6-8, lost 89-67 at Mississippi State last time out.",
-  "reads": 1,
+  "reads": 2,
   "reason": "UNC Wilmington are 13-1 on a nine-game winning streak, while Campbell are 6-8 and lost by 22 at Mississippi State.",
   "rule": 2,
   "sources": [
@@ -313,8 +440,27 @@
   ],
   "verdict": "clear"
  },
+ "Wichita State Shockers v North Texas Mean Green|Wichita State Shockers": {
+  "at": "2026-12-31T12:47:24Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Wichita State short of big men, with Jaret Valencia back from a torn Achilles; no North Texas news.",
+  "numbers": "Wichita State 11-3, 0-0 in the American, lost their last home game after 13 straight home wins. North Texas 9-5, 0-0.",
+  "reads": 1,
+  "reason": "Wichita State are 11-3 and won 13 straight at home before losing to Jacksonville State; North Texas are 9-5.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "MBB preview: North Texas, 31 Dec",
+    "url": "https://goshockers.com/news/2026/12/29/mens-basketball-mbb-preview-north-texas-dec-31.aspx"
+   }
+  ],
+  "verdict": "clear"
+ },
  "William & Mary Tribe v Drexel Dragons|William & Mary Tribe": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -323,7 +469,7 @@
   "model": "desk",
   "news": "nothing significant",
   "numbers": "William & Mary 9-5, 6-0 at home, beat Coastal Carolina last time out. Drexel 8-6, won three in a row.",
-  "reads": 1,
+  "reads": 2,
   "reason": "William & Mary at 9-5 are level in all but name with Drexel at 8-6, who have won three straight and five of the last six meetings.",
   "rule": 2,
   "sources": [
