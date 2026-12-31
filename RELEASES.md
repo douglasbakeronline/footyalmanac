@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-31-odds-legs-by-sport: Odds tab group legs 272 of 380 v 284.9, spread across sports, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** Card legs by sport: football 50 of 77 (z -0.97), NBA 47 of 68 (z -0.87), rugby 12 of 18 (z -1.08), tennis 12 of 26 (z -3.45, the known leak). No cell reaches Rule 3's 250 games.
+**Files:** `claude/odds-tab-legs-by-sport-2026-12-31.md`, `RELEASES.md`.
+**Not changed:** every Card constant (the Card is stopped, Douglas, 24 Dec), the model, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-card-short-band-stopped: Card legs at 1.0-1.3, 43 of 58 v 46.3, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
