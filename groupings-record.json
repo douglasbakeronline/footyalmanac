@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-31T00:36:58Z",
+ "graded": "2026-12-31T01:44:25Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -753,7 +753,7 @@
    "ncaab|app state mountaineers|troy trojans|2026-12-31": -1,
    "ncaab|stony brook seawolves|monmouth hawks|2026-12-31": -1,
    "ncaab|queens university royals|austin peay governors|2026-12-31": -1,
-   "ncaab|central arkansas bears|florida gulf coast eagles|2026-12-31": -1,
+   "ncaab|central arkansas bears|florida gulf coast eagles|2026-12-31": 0,
    "ncaab|old dominion monarchs|ul monroe warhawks|2026-12-31": 0,
    "ncaab|unc wilmington seahawks|campbell fighting camels|2026-12-31": 0,
    "ncaab|william & mary tribe|drexel dragons|2026-12-31": -1,
@@ -779,12 +779,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 321,
-   "landed": 274,
-   "rate": 0.8536,
-   "model": 0.8394,
-   "fair": 0.8086,
-   "zModel": 0.73
+   "legs": 323,
+   "landed": 276,
+   "rate": 0.8545,
+   "model": 0.8387,
+   "fair": 0.8083,
+   "zModel": 0.81
   },
   "caution": {
    "legs": 160,
@@ -804,12 +804,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 307,
-    "landed": 265,
-    "rate": 0.8632,
-    "model": 0.8446,
-    "fair": 0.8147,
-    "zModel": 0.94
+    "legs": 309,
+    "landed": 267,
+    "rate": 0.8641,
+    "model": 0.8438,
+    "fair": 0.8143,
+    "zModel": 1.03
    },
    "caution": {
     "legs": 119,
