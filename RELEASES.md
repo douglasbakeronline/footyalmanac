@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-31-card-short-band-stopped: Card legs at 1.0-1.3, 43 of 58 v 46.3, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** z -1.1 on the live record (a locator, not a fit); live `CARD_ODDS` already floors at 1.15; `m7floor130` is already pre-registered (fit +0.29 units a day, p(worse) 0.164; check p 0.413 on 6 legs). The Card is stopped (24 Dec 2026).
+**Files:** `claude/card-short-band-stopped-2026-12-31.md`, `RELEASES.md`.
+**Not changed:** `CARD_ODDS`, `CARD_RULE`, any model number, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-pool-replay-done-fourth: backlog #154 already shipped; note only (tag pending)
 
 **What changed:** nothing in code. The planner queued "make the pool the Card replay's source" again; it has been the source from `POOL_FROM` (30 Oct 2026) since 9 Nov 2026 (`claude/card-replay-pool-source-done-2026-11-25.md`).
