@@ -1,4 +1,35 @@
 {
+ "football|polisi tanzania|simba": {
+  "at": "2026-12-31T06:48:30Z",
+  "away": "Simba",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Polisi Tanzania",
+  "news": "nothing significant",
+  "numbers": "Simba second on 34 points, 11 wins and a draw from 12, 26 scored and 8 conceded, 6-1-0 away. Polisi twelfth on 16 points from 14, 13 scored and 15 conceded, one win in five.",
+  "pick": "Simba",
+  "reads": 1,
+  "reason": "Simba are unbeaten in the league but have won two of their last six, drawing three and losing at Renaissance Berkane.",
+  "sources": [
+   {
+    "title": "Polisi Tanzania vs Simba predictions, 31 Dec 2026",
+    "url": "https://footballpredictions.ai/football-predictions/polisi-tanzania-vs-simba-predictions-tips-31-dec-2026/"
+   },
+   {
+    "title": "Polisi Tanzania v Simba, Predictz",
+    "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214787/"
+   },
+   {
+    "title": "Tanzania Premier League table",
+    "url": "https://www.windrawwin.com/league-table/tanzania-premier-league/polisi-tanzania/simba/"
+   }
+  ],
+  "sport": "football",
+  "start": "2026-12-31T13:15:00Z"
+ },
  "football|waterhouse|chapelton": {
   "at": "2026-12-30T12:48:05Z",
   "away": "Chapelton",
@@ -19,6 +50,70 @@
   ],
   "sport": "football",
   "start": "2026-12-31T00:00:00Z"
+ },
+ "nba|atlanta hawks|milwaukee bucks": {
+  "at": "2026-12-31T06:48:30Z",
+  "away": "Milwaukee Bucks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Atlanta Hawks",
+  "news": "Hawks without Jalen Johnson, Mouhamed Gueye, Aaron Wiggins, Asa Newell and Henri Veesaar; Bucks without Myles Turner and Jaime Jaquez Jr.",
+  "numbers": "Hawks 19-13, fourth in the East, 9-7 at home, won their last game. Bucks 5-29, fifteenth in the East, 1-16 away, lost eleven in a row.",
+  "pick": "Atlanta Hawks",
+  "reads": 1,
+  "reason": "All-Star Jalen Johnson has missed every game since spraining an ankle on 12 December, and the Hawks are only 5-5 in their last ten.",
+  "sources": [
+   {
+    "title": "Bucks at Hawks, 31 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330497-milwaukee-bucks-at-atlanta-hawks-2026-12-31/"
+   },
+   {
+    "title": "Bucks v Hawks prediction",
+    "url": "https://www.legz.com.au/nba/matches/5762/milwaukee-bucks-v-atlanta-hawks"
+   },
+   {
+    "title": "Hawks rule out Jalen Johnson, CJ McCollum again vs Hornets",
+    "url": "https://roundtable.io/sports/nba/hornets/news/hawks-rule-out-jalen-johnson-cj-mccollum-again-vs-hornets"
+   },
+   {
+    "title": "Hawks All-Star forward Johnson expected to miss at least 10-14 days",
+    "url": "https://www.tsn.ca/nba/article/hawks-all-star-forward-johnson-expected-to-miss-at-least-10-14-days-with-left-ankle-sprain/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-31T20:00:00Z"
+ },
+ "nba|charlotte hornets|san antonio spurs": {
+  "at": "2026-12-31T06:48:30Z",
+  "away": "San Antonio Spurs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Charlotte Hornets",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, all out for a while; Hornets without Kon Knueppel and Coby White.",
+  "numbers": "Spurs 29-6, first in the West, 16-2 away, won six in a row. Hornets 14-18, tenth in the East, 9-9 at home, won five in a row.",
+  "pick": "San Antonio Spurs",
+  "reads": 1,
+  "reason": "The Spurs have won six straight and nine of ten without De'Aaron Fox, and are 16-2 on the road.",
+  "sources": [
+   {
+    "title": "Spurs at Hornets, 31 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330496-san-antonio-spurs-at-charlotte-hornets-2026-12-31/"
+   },
+   {
+    "title": "Spurs v Hornets prediction",
+    "url": "https://www.legz.com.au/nba/matches/5761/san-antonio-spurs-v-charlotte-hornets"
+   },
+   {
+    "title": "Report: Spurs' Fox to miss several weeks with hamstring strain",
+    "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-31T18:00:00Z"
  },
  "nba|chicago bulls|boston celtics": {
   "at": "2026-12-30T20:44:06Z",
@@ -48,6 +143,33 @@
   ],
   "sport": "nba",
   "start": "2026-12-31T01:00:00Z"
+ },
+ "nba|cleveland cavaliers|la clippers": {
+  "at": "2026-12-31T06:48:30Z",
+  "away": "LA Clippers",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Cleveland Cavaliers",
+  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; no Clippers absences listed.",
+  "numbers": "Cavaliers 15-18, eighth in the East, 10-8 at home, 5-5 in their last ten, lost their last game. Clippers 6-26, fourteenth in the West, 1-15 away, lost three in a row.",
+  "pick": "Cleveland Cavaliers",
+  "reads": 1,
+  "reason": "Cleveland are 15-18 and eighth in the East, a losing side backed against the 6-26 Clippers.",
+  "sources": [
+   {
+    "title": "Clippers at Cavaliers, 31 Dec 2026",
+    "url": "https://www.sportbusy.com/games/nba/14330498-los-angeles-clippers-at-cleveland-cavaliers-2026-12-31/"
+   },
+   {
+    "title": "Clippers v Cavaliers prediction",
+    "url": "https://www.legz.com.au/nba/matches/5763/la-clippers-v-cleveland-cavaliers"
+   }
+  ],
+  "sport": "nba",
+  "start": "2026-12-31T20:00:00Z"
  },
  "nba|detroit pistons|new orleans pelicans": {
   "at": "2026-12-30T20:44:06Z",
@@ -263,6 +385,27 @@
   ],
   "sport": "ncaab",
   "start": "2026-12-31T02:30:00Z"
+ },
+ "ncaab|old dominion monarchs|ul monroe warhawks": {
+  "at": "2026-12-31T06:48:30Z",
+  "away": "UL Monroe Warhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Old Dominion Monarchs",
+  "news": "No injury report found for either side.",
+  "numbers": "Old Dominion 11-4, 1-1 in the Sun Belt, 8-0 at home, won three in a row. UL Monroe 3-12, 1-1 in the Sun Belt, 1-8 away.",
+  "pick": "Old Dominion Monarchs",
+  "reads": 1,
+  "reason": "Old Dominion are 8-0 at home and have won three straight, while UL Monroe are 3-12 and 1-8 away.",
+  "sources": [
+   {
+    "title": "Louisiana Monroe at Old Dominion, 31 Dec 2026",
+    "url": "https://www.sportbusy.com/games/ncaam/14526507-louisiana-monroe-warhawks-at-old-dominion-monarchs-2026-12-31/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T19:00:00Z"
  },
  "ncaab|saint joseph's hawks|rhode island rams": {
   "at": "2026-12-30T12:48:05Z",
