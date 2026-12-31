@@ -52,7 +52,7 @@
   "start": "2026-12-31T00:00:00Z"
  },
  "nba|atlanta hawks|milwaukee bucks": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Milwaukee Bucks",
   "by": "desk",
   "call": "doubt",
@@ -60,56 +60,40 @@
    "absence"
   ],
   "home": "Atlanta Hawks",
-  "news": "Hawks without Jalen Johnson, Mouhamed Gueye, Aaron Wiggins, Asa Newell and Henri Veesaar; Bucks without Myles Turner and Jaime Jaquez Jr.",
-  "numbers": "Hawks 19-13, fourth in the East, 9-7 at home, won their last game. Bucks 5-29, fifteenth in the East, 1-16 away, lost eleven in a row.",
+  "news": "Hawks without Jalen Johnson, Aaron Wiggins and Mouhamed Gueye; Bucks without Kyle Kuzma, Ryan Rollins, Jaime Jaquez Jr. and Myles Turner.",
+  "numbers": "Hawks 19-13, 9-7 at home, 2-3 in their last five, won their last game. Bucks 5-29, 1-16 away, lost ten or more in a row.",
   "pick": "Atlanta Hawks",
-  "reads": 1,
+  "reads": 2,
   "reason": "All-Star Jalen Johnson has missed every game since spraining an ankle on 12 December, and the Hawks are only 5-5 in their last ten.",
   "sources": [
    {
-    "title": "Bucks at Hawks, 31 Dec 2026",
+    "title": "Bucks vs Hawks preview, injuries and stats",
+    "url": "https://statchasers.com/nba/atlanta-hawks-vs-milwaukee-bucks/2026-12-31/"
+   },
+   {
+    "title": "Milwaukee Bucks at Atlanta Hawks, 31 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330497-milwaukee-bucks-at-atlanta-hawks-2026-12-31/"
-   },
-   {
-    "title": "Bucks v Hawks prediction",
-    "url": "https://www.legz.com.au/nba/matches/5762/milwaukee-bucks-v-atlanta-hawks"
-   },
-   {
-    "title": "Hawks rule out Jalen Johnson, CJ McCollum again vs Hornets",
-    "url": "https://roundtable.io/sports/nba/hornets/news/hawks-rule-out-jalen-johnson-cj-mccollum-again-vs-hornets"
-   },
-   {
-    "title": "Hawks All-Star forward Johnson expected to miss at least 10-14 days",
-    "url": "https://www.tsn.ca/nba/article/hawks-all-star-forward-johnson-expected-to-miss-at-least-10-14-days-with-left-ankle-sprain/"
    }
   ],
   "sport": "nba",
   "start": "2026-12-31T20:00:00Z"
  },
  "nba|charlotte hornets|san antonio spurs": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "San Antonio Spurs",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Charlotte Hornets",
-  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, all out for a while; Hornets without Kon Knueppel and Coby White.",
-  "numbers": "Spurs 29-6, first in the West, 16-2 away, won six in a row. Hornets 14-18, tenth in the East, 9-9 at home, won five in a row.",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, Maliq Brown day to day; Hornets without Kon Knueppel and Coby White.",
+  "numbers": "Spurs 29-6, 16-2 away, won six in a row. Hornets 14-18, 9-9 at home, won five in a row.",
   "pick": "San Antonio Spurs",
-  "reads": 1,
+  "reads": 2,
   "reason": "The Spurs have won six straight and nine of ten without De'Aaron Fox, and are 16-2 on the road.",
   "sources": [
    {
-    "title": "Spurs at Hornets, 31 Dec 2026",
+    "title": "San Antonio Spurs at Charlotte Hornets, 31 Dec 2026",
     "url": "https://www.sportbusy.com/games/nba/14330496-san-antonio-spurs-at-charlotte-hornets-2026-12-31/"
-   },
-   {
-    "title": "Spurs v Hornets prediction",
-    "url": "https://www.legz.com.au/nba/matches/5761/san-antonio-spurs-v-charlotte-hornets"
-   },
-   {
-    "title": "Report: Spurs' Fox to miss several weeks with hamstring strain",
-    "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/"
    }
   ],
   "sport": "nba",
@@ -145,7 +129,7 @@
   "start": "2026-12-31T01:00:00Z"
  },
  "nba|cleveland cavaliers|la clippers": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "LA Clippers",
   "by": "desk",
   "call": "doubt",
@@ -153,19 +137,15 @@
    "standing"
   ],
   "home": "Cleveland Cavaliers",
-  "news": "Cleveland without Jaylon Tyson and Nae'qwan Tomlin; no Clippers absences listed.",
-  "numbers": "Cavaliers 15-18, eighth in the East, 10-8 at home, 5-5 in their last ten, lost their last game. Clippers 6-26, fourteenth in the West, 1-15 away, lost three in a row.",
+  "news": "Clippers without Darius Garland, Bradley Beal and Jordan Miller; Cavaliers without Jaylon Tyson and Nae'Qwan Tomlin; neither on a back-to-back.",
+  "numbers": "Cavaliers 15-18, eighth in the East, 4-1 in their last five. Clippers 6-26, fourteenth in the West, 1-9 in their last ten, lost three in a row.",
   "pick": "Cleveland Cavaliers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Cleveland are 15-18 and eighth in the East, a losing side backed against the 6-26 Clippers.",
   "sources": [
    {
-    "title": "Clippers at Cavaliers, 31 Dec 2026",
-    "url": "https://www.sportbusy.com/games/nba/14330498-los-angeles-clippers-at-cleveland-cavaliers-2026-12-31/"
-   },
-   {
-    "title": "Clippers v Cavaliers prediction",
-    "url": "https://www.legz.com.au/nba/matches/5763/la-clippers-v-cleveland-cavaliers"
+    "title": "Clippers at Cavaliers preview: LA short-handed in Cleveland",
+    "url": "https://hoopsnightly.com/games/2026-12-31-lac-at-cle"
    }
   ],
   "sport": "nba",
@@ -230,7 +210,7 @@
   "start": "2026-12-31T03:00:00Z"
  },
  "ncaab|app state mountaineers|troy trojans": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Troy Trojans",
   "by": "desk",
   "call": "banker",
@@ -239,7 +219,7 @@
   "news": "No injuries reported for either side; both last played on 21 December.",
   "numbers": "App State 9-5, 1-0 in the Sun Belt, 5-0 at home, lost at Grambling last time out. Troy 6-8, 0-2 in the Sun Belt, beat William Carey last time out.",
   "pick": "App State Mountaineers",
-  "reads": 1,
+  "reads": 2,
   "reason": "App State are 5-0 at home and opened the Sun Belt with a win, while Troy are 0-2 in the league.",
   "sources": [
    {
@@ -464,7 +444,7 @@
   "start": "2026-12-31T02:30:00Z"
  },
  "ncaab|old dominion monarchs|ul monroe warhawks": {
-  "at": "2026-12-31T06:48:30Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "UL Monroe Warhawks",
   "by": "desk",
   "call": "banker",
@@ -473,7 +453,7 @@
   "news": "No injury report found for either side.",
   "numbers": "Old Dominion 11-4, 1-1 in the Sun Belt, 8-0 at home, won three in a row. UL Monroe 3-12, 1-1 in the Sun Belt, 1-8 away.",
   "pick": "Old Dominion Monarchs",
-  "reads": 1,
+  "reads": 2,
   "reason": "Old Dominion are 8-0 at home and have won three straight, while UL Monroe are 3-12 and 1-8 away.",
   "sources": [
    {
@@ -506,7 +486,7 @@
   "start": "2026-12-31T00:00:00Z"
  },
  "ncaab|sam houston bearkats|missouri state bears": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Missouri State Bears",
   "by": "desk",
   "call": "banker",
@@ -515,7 +495,7 @@
   "news": "No injuries reported for either side.",
   "numbers": "Sam Houston 8-6, 0-0 in Conference USA, won three straight, scoring 79.4 and allowing 75.6. Missouri State 5-7, 0-0, lost five straight, scoring 67.5 and allowing 69.9.",
   "pick": "Sam Houston Bearkats",
-  "reads": 1,
+  "reads": 2,
   "reason": "Sam Houston have won three straight, including at Utah, while Missouri State have lost five in a row.",
   "sources": [
    {
@@ -579,7 +559,7 @@
   "start": "2026-12-31T01:00:00Z"
  },
  "ncaab|stony brook seawolves|monmouth hawks": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Monmouth Hawks",
   "by": "desk",
   "call": "banker",
@@ -588,7 +568,7 @@
   "news": "nothing significant; Monmouth have won the last five meetings.",
   "numbers": "Stony Brook 10-4, allow 60.6 points a game, fifth nationally. Monmouth 2-12, ended a ten-game losing run by beating Cornell.",
   "pick": "Stony Brook Seawolves",
-  "reads": 1,
+  "reads": 2,
   "reason": "Stony Brook are 10-4 with one of the country's best defences, while Monmouth are 2-12.",
   "sources": [
    {
@@ -600,7 +580,7 @@
   "start": "2026-12-31T18:00:00Z"
  },
  "ncaab|unc wilmington seahawks|campbell fighting camels": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Campbell Fighting Camels",
   "by": "desk",
   "call": "banker",
@@ -609,7 +589,7 @@
   "news": "nothing significant",
   "numbers": "UNC Wilmington 13-1, won nine straight, last beat Columbia College 101-54. Campbell 6-8, lost 89-67 at Mississippi State last time out.",
   "pick": "UNC Wilmington Seahawks",
-  "reads": 1,
+  "reads": 2,
   "reason": "UNC Wilmington are 13-1 on a nine-game winning streak, while Campbell are 6-8 and lost by 22 at Mississippi State.",
   "sources": [
    {
@@ -646,7 +626,7 @@
   "start": "2026-12-31T02:00:00Z"
  },
  "ncaab|william & mary tribe|drexel dragons": {
-  "at": "2026-12-31T06:51:21Z",
+  "at": "2026-12-31T12:43:22Z",
   "away": "Drexel Dragons",
   "by": "desk",
   "call": "doubt",
@@ -657,7 +637,7 @@
   "news": "nothing significant",
   "numbers": "William & Mary 9-5, 6-0 at home, beat Coastal Carolina last time out. Drexel 8-6, won three in a row.",
   "pick": "William & Mary Tribe",
-  "reads": 1,
+  "reads": 2,
   "reason": "William & Mary at 9-5 are level in all but name with Drexel at 8-6, who have won three straight and five of the last six meetings.",
   "sources": [
    {
