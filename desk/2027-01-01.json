@@ -1,0 +1,185 @@
+{
+ "nba|new orleans pelicans|los angeles lakers": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "Los Angeles Lakers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "New Orleans Pelicans",
+  "news": "Pelicans' Michael Porter Jr. and Saddiq Bey ill and day to day; Lakers' Cameron Carr day to day with a hip problem.",
+  "numbers": "Lakers 25-8, second in the West, 13-3 away, 7-3 in their last ten, won two straight. Pelicans 8-27, thirteenth in the West, 4-15 at home, lost nine straight.",
+  "pick": "Los Angeles Lakers",
+  "reads": 1,
+  "reason": "The Lakers are second in the West and 13-3 on the road, while the Pelicans have lost nine straight and play the second night of a back-to-back.",
+  "sources": [
+   {
+    "title": "Lakers vs Pelicans preview, injuries and stats",
+    "url": "https://statchasers.com/nba/los-angeles-lakers-vs-new-orleans-pelicans/2026-12-31/"
+   },
+   {
+    "title": "New Orleans hosts Los Angeles after Doncic's 40-point outing",
+    "url": "https://sports.yahoo.com/nba/articles/orleans-hosts-los-angeles-doncics-070331160.html"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-01T01:00:00Z"
+ },
+ "ncaab|butler bulldogs|uconn huskies": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "UConn Huskies",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Butler Bulldogs",
+  "news": "nothing significant",
+  "numbers": "UConn 9-4, number 21, 1-0 in the Big East, scoring 81.8 and allowing 65.2. Butler 8-6, 0-2 in the Big East, 7-2 at home, allowing 72.9.",
+  "pick": "UConn Huskies",
+  "reads": 1,
+  "reason": "Ranked UConn have won four of their last five and opened the Big East with a win, while Butler are 0-2 in the league.",
+  "sources": [
+   {
+    "title": "UConn vs Butler prediction, odds and picks",
+    "url": "https://www.fanduel.com/research/uconn-vs-butler-college-basketball-predictions-odds-picks-best-bets-for-12-31-2026"
+   },
+   {
+    "title": "UConn Huskies vs Butler Bulldogs picks and odds",
+    "url": "https://www.bettingnews.com/ncaab/matchup/2026-12-31-uconn_huskies-butler_bulldogs-n-1/"
+   },
+   {
+    "title": "UConn vs Butler prediction",
+    "url": "https://bangthebook.com/uconn-huskies-vs-butler-bulldogs-prediction-2026-12-31/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T00:00:00Z"
+ },
+ "ncaab|california baptist lancers|uc santa barbara gauchos": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "UC Santa Barbara Gauchos",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "California Baptist Lancers",
+  "news": "nothing significant",
+  "numbers": "Santa Barbara 10-2, 1-1 in the Big West, lost 68-56 at Fresno State. California Baptist 5-7, 2-0 in the Big West, lost 108-70 at Purdue after a seven-game road run.",
+  "pick": "UC Santa Barbara Gauchos",
+  "reads": 1,
+  "reason": "Santa Barbara are 1-1 in the Big West and lost at Fresno State last time out, while California Baptist are 2-0 in the league.",
+  "sources": [
+   {
+    "title": "Santa Barbara returns to Big West play with pair in Inland Empire",
+    "url": "https://ucsbgauchos.com/news/2026/12/30/mens-basketball-santa-barbara-returns-to-big-west-play-with-pair-in-inland-empire.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T02:00:00Z"
+ },
+ "ncaab|gonzaga bulldogs|cornell big red": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "Cornell Big Red",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Gonzaga Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Gonzaga 7-5, 4-1 at home, four home wins in a row, 5-5 in their last ten. Cornell 7-6 or 8-6, 2-6 away, three road defeats in a row, 5-5 in their last ten.",
+  "pick": "Gonzaga Bulldogs",
+  "reads": 1,
+  "reason": "Gonzaga are only 7-5 and have lost four of their last six, though they are 4-1 at home and Cornell are 2-6 on the road.",
+  "sources": [
+   {
+    "title": "Gonzaga puts home win streak on the line against Cornell",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/gonzaga-puts-home-win-streak-092717356.html"
+   },
+   {
+    "title": "Game preview: Cornell vs Gonzaga",
+    "url": "https://www.newsbreak.com/news/5099998657184-game-preview-cornell-vs-gonzaga-zags-look-to-ring-in-new-year-with-win-ahead-of-pac-12-play"
+   },
+   {
+    "title": "Cornell vs Gonzaga predictions, 31 Dec",
+    "url": "https://933kjr.iheart.com/content/2026-12-31-cornell-vs-gonzaga-predictions-dec-31/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T01:00:00Z"
+ },
+ "ncaab|southern indiana screaming eagles|tennessee state tigers": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "Tennessee State Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Southern Indiana Screaming Eagles",
+  "news": "nothing significant",
+  "numbers": "Tennessee State 7-4, 1-0 in the OVC, five wins in a row, 1-3 on the road. Southern Indiana 6-9, 0-0, 5-2 at home, four wins in five.",
+  "pick": "Tennessee State Tigers",
+  "reads": 1,
+  "reason": "Tennessee State have won five straight and opened the OVC with a win, though Southern Indiana are 5-2 at home and won four of five.",
+  "sources": [
+   {
+    "title": "Game information: the road Southern Indiana game",
+    "url": "https://tsutigers.com/news/2026/12/30/mens-basketball-mens-basketball-game-information-the-road-southern-indiana-game"
+   },
+   {
+    "title": "Screaming Eagles challenge reigning league champion in OVC opener",
+    "url": "https://usiscreamingeagles.com/news/2026/12/30/mens-basketball-screaming-eagles-challenge-reigning-league-champion-in-ovc-opener.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T01:30:00Z"
+ },
+ "ncaab|wichita state shockers|north texas mean green": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "North Texas Mean Green",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wichita State Shockers",
+  "news": "Wichita State short of big men, with Jaret Valencia back from a torn Achilles; no North Texas news.",
+  "numbers": "Wichita State 11-3, 0-0 in the American, lost their last home game after 13 straight home wins. North Texas 9-5, 0-0.",
+  "pick": "Wichita State Shockers",
+  "reads": 1,
+  "reason": "Wichita State are 11-3 and won 13 straight at home before losing to Jacksonville State; North Texas are 9-5.",
+  "sources": [
+   {
+    "title": "MBB preview: North Texas, 31 Dec",
+    "url": "https://goshockers.com/news/2026/12/29/mens-basketball-mbb-preview-north-texas-dec-31.aspx"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T01:00:00Z"
+ },
+ "nfl|cincinnati bengals|baltimore ravens": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "Baltimore Ravens",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Cincinnati Bengals",
+  "news": "Bengals without Dax Hill, Shemar Stewart and Dalton Risner, Joe Burrow fit; Ravens without Lamar Jackson for the season and Hamilton, Humphrey and Stanley ruled out.",
+  "numbers": "Bengals 10-5, top of the AFC North, beat the Colts 41-23 last time out. Ravens 5-9-1, bottom of the division, ended a nine-game winless run in overtime against Cleveland.",
+  "pick": "Cincinnati Bengals",
+  "reads": 1,
+  "reason": "The Bengals clinch the AFC North with a win, while the Ravens start Jacoby Brissett on a short week without Kyle Hamilton, Marlon Humphrey and Ronnie Stanley.",
+  "sources": [
+   {
+    "title": "Ravens vs Bengals odds, preview and splits",
+    "url": "https://www.thespread.com/nfl-articles/ravens-vs-bengals-odds-preview-december-31-2026/"
+   },
+   {
+    "title": "Bengals and Ravens final injury reports",
+    "url": "https://www.archynewsy.com/cincinnati-bengals-baltimore-ravens-final-injury-reports-ahead-thursday/"
+   },
+   {
+    "title": "Ravens injury report raises concerns about 3 starters",
+    "url": "https://sports.yahoo.com/nfl/articles/ravens-injury-report-raises-concerns-004447559.html"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2027-01-01T01:15:00Z"
+ }
+}

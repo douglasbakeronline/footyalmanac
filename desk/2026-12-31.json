@@ -391,6 +391,31 @@
   "sport": "ncaab",
   "start": "2026-12-31T01:00:00Z"
  },
+ "ncaab|long beach state beach|uc irvine anteaters": {
+  "at": "2026-12-31T12:47:24Z",
+  "away": "UC Irvine Anteaters",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Long Beach State Beach",
+  "news": "nothing significant",
+  "numbers": "UC Irvine 10-3, 2-0 in the Big West, first, six wins in a row, 2-1 in true road games. Long Beach State fourth in the Big West, lost three straight.",
+  "pick": "UC Irvine Anteaters",
+  "reads": 1,
+  "reason": "UC Irvine have won six straight and lead the Big West, while Long Beach State have lost their last three.",
+  "sources": [
+   {
+    "title": "UC Irvine vs Long Beach State, 31 Dec 2026",
+    "url": "https://www.foxsports.com/college-basketball/uc-irvine-anteaters-vs-long-beach-state-beach-dec-31-2026-game-boxscore-267882"
+   },
+   {
+    "title": "2026-27 UC Irvine men's basketball schedule",
+    "url": "https://bigwest.org/schedule.aspx?schedule=2880"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2026-12-31T23:00:00Z"
+ },
  "ncaab|marshall thundering herd|south alabama jaguars": {
   "at": "2026-12-31T06:51:21Z",
   "away": "South Alabama Jaguars",
