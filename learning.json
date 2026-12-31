@@ -146,8 +146,8 @@
    "hooked": true,
    "market": {
     "all": {
-     "gain": 0.021,
-     "n": 5660,
+     "gain": 0.0211,
+     "n": 5665,
      "pWorse": 0.0,
      "pass": true
     },
@@ -157,7 +157,7 @@
     "on": true,
     "pass": true,
     "passWeekAgo": true,
-    "priced": 5998,
+    "priced": 6003,
     "top": {
      "gain": 0.0151,
      "n": 794,
@@ -169,7 +169,7 @@
    "offset": {
     "all": {
      "gain": 0.0009,
-     "n": 11968,
+     "n": 11974,
      "pWorse": 0.008,
      "pass": true
     },
@@ -179,7 +179,7 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 12362,
+    "picks": 12368,
     "top": {
      "gain": 0.0002,
      "n": 1797,
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2026-12-31T13:12:02Z",
+ "generated": "2026-12-31T15:04:13Z",
  "rule": 1,
  "tags": [
   {
@@ -982,32 +982,32 @@
    "z": 1.44
   },
   {
-   "landed": 0.6587,
-   "n": 2977,
+   "landed": 0.6589,
+   "n": 2979,
    "quoted": 0.6476,
    "recent": {
-    "landed": 0.6842,
-    "n": 665,
-    "quoted": 0.6488,
-    "z": 1.95
+    "landed": 0.6852,
+    "n": 667,
+    "quoted": 0.6486,
+    "z": 2.01
    },
    "state": "on quote",
    "tag": "football-wider: every pick at 55%+",
-   "z": 1.29
+   "z": 1.32
   },
   {
-   "landed": 0.6017,
-   "n": 1785,
-   "quoted": 0.5919,
+   "landed": 0.6021,
+   "n": 1787,
+   "quoted": 0.5918,
    "recent": {
-    "landed": 0.6312,
-    "n": 385,
-    "quoted": 0.5897,
-    "z": 1.66
+    "landed": 0.6331,
+    "n": 387,
+    "quoted": 0.5896,
+    "z": 1.74
    },
    "state": "on quote",
    "tag": "football-wider: 55-65%",
-   "z": 0.85
+   "z": 0.89
   },
   {
    "landed": 0.7036,
@@ -1080,32 +1080,32 @@
    "z": -0.72
   },
   {
-   "landed": 0.652,
-   "n": 2586,
+   "landed": 0.6521,
+   "n": 2587,
    "quoted": 0.6504,
    "recent": {
-    "landed": 0.6755,
-    "n": 567,
-    "quoted": 0.6525,
-    "z": 1.17
+    "landed": 0.6761,
+    "n": 568,
+    "quoted": 0.6524,
+    "z": 1.21
    },
    "state": "on quote",
    "tag": "football-wider: home picks",
-   "z": 0.17
+   "z": 0.19
   },
   {
-   "landed": 0.7033,
-   "n": 391,
-   "quoted": 0.6294,
+   "landed": 0.7041,
+   "n": 392,
+   "quoted": 0.6292,
    "recent": {
-    "landed": 0.7347,
-    "n": 98,
-    "quoted": 0.6276,
-    "z": 2.22
+    "landed": 0.7374,
+    "n": 99,
+    "quoted": 0.627,
+    "z": 2.3
    },
    "state": "over",
    "tag": "football-wider: away picks",
-   "z": 3.06
+   "z": 3.1
   },
   {
    "landed": 0.6367,
