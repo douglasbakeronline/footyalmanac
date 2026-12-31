@@ -1,0 +1,32 @@
+{
+ "Polisi Tanzania v Simba|Simba": {
+  "at": "2026-12-31T02:40:50Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing significant: no injuries, suspensions or line-up news was reported for either side, and Simba's coach Steve Barker has not changed.",
+  "numbers": "Simba SC: 1st with 33 points from 11 games, 25 scored and 7 conceded, last five all wins. Polisi Tanzania: 11th with 15 points from 13 games, 13 scored and 15 conceded, last five L L W L D. Sources differ on exact totals, so these figures are approximate.",
+  "reads": 1,
+  "reason": "Simba are unbeaten and top of the table, with no reported absences or fixture congestion, while Polisi have won just one of their last five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Goal.com Simba SC Tables & Standings 2026/2027",
+    "url": "https://www.goal.com/en-za/team/simba-sc/table/649j6ge70givt65ltkwro9645"
+   },
+   {
+    "title": "The Citizen: Pressure mounts ahead of Simba SC, Polisi showdown",
+    "url": "https://www.thecitizen.co.tz/tanzania/sports/football/pressure-mounts-ahead-of-simba-sc-polisi-showdown-11263792"
+   },
+   {
+    "title": "GHANAsoccernet: Polisi Tanzania vs Simba preview",
+    "url": "https://ghanasoccernet.com/polisi-tanzania-vs-simba-unbeaten-simba-aim-to-extend-perfect-run-on-december-31"
+   },
+   {
+    "title": "Panafrica Football: Barker warns Simba against underestimating Polisi Tanzania",
+    "url": "https://panafricafootball.com/article/barker-simba-polisi"
+   }
+  ],
+  "verdict": "clear"
+ }
+}

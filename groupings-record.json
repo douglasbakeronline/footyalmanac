@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-31T01:44:25Z",
+ "graded": "2026-12-31T02:41:26Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -7,8 +7,8 @@
   "z": -1.78,
   "lost": 93,
   "pending": 0,
-  "legs": 453,
-  "legsWon": 328,
+  "legs": 454,
+  "legsWon": 329,
   "returned": 111.09,
   "staked": 139,
   "returnedBest": 113.53,
@@ -227,10 +227,10 @@
    "ret": -0.0434
   },
   "notAtBook": {
-   "n": 602,
-   "won": 564,
-   "rate": 0.9369,
-   "quoted": 0.923
+   "n": 604,
+   "won": 565,
+   "rate": 0.9354,
+   "quoted": 0.9228
   },
   "unchecked": {
    "n": 62,
@@ -293,10 +293,10 @@
      "ret": -0.0489
     },
     "notAtBook": {
-     "n": 568,
-     "won": 533,
-     "rate": 0.9384,
-     "quoted": 0.9257
+     "n": 570,
+     "won": 534,
+     "rate": 0.9368,
+     "quoted": 0.9256
     },
     "unchecked": {
      "n": 13,
@@ -779,20 +779,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 323,
-   "landed": 276,
-   "rate": 0.8545,
-   "model": 0.8387,
-   "fair": 0.8083,
-   "zModel": 0.81
+   "legs": 326,
+   "landed": 279,
+   "rate": 0.8558,
+   "model": 0.838,
+   "fair": 0.8082,
+   "zModel": 0.92
   },
   "caution": {
-   "legs": 160,
-   "landed": 120,
-   "rate": 0.75,
-   "model": 0.7788,
-   "fair": 0.7347,
-   "zModel": -0.91
+   "legs": 162,
+   "landed": 122,
+   "rate": 0.7531,
+   "model": 0.7793,
+   "fair": 0.7355,
+   "zModel": -0.83
   },
   "against": {
    "legs": 35,
@@ -804,20 +804,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 309,
-    "landed": 267,
-    "rate": 0.8641,
-    "model": 0.8438,
-    "fair": 0.8143,
-    "zModel": 1.03
+    "legs": 312,
+    "landed": 270,
+    "rate": 0.8654,
+    "model": 0.8431,
+    "fair": 0.8141,
+    "zModel": 1.14
    },
    "caution": {
-    "legs": 119,
-    "landed": 95,
-    "rate": 0.7983,
-    "model": 0.791,
-    "fair": 0.7567,
-    "zModel": 0.2
+    "legs": 121,
+    "landed": 97,
+    "rate": 0.8017,
+    "model": 0.7914,
+    "fair": 0.7573,
+    "zModel": 0.29
    },
    "against": {
     "legs": 35,
@@ -1190,8 +1190,8 @@
   "z": -0.57,
   "lost": 27,
   "pending": 0,
-  "legs": 153,
-  "legsWon": 118,
+  "legs": 154,
+  "legsWon": 119,
   "returned": 37.87,
   "staked": 44,
   "returnedBest": 38.77,
@@ -1563,9 +1563,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 1,
+     "legsWon": 2,
      "legsLost": 1,
-     "legsPending": 1,
+     "legsPending": 0,
      "legs": [
       {
        "pick": "Shabab Al Ahli Dubai",
@@ -1621,8 +1621,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8375,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "115-97",
        "opp": 3.95,
        "rule12Fault": null,
        "r12": false
