@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-30T22:45:18Z",
+ "graded": "2026-12-31T00:12:48Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -7,8 +7,8 @@
   "z": -1.78,
   "lost": 93,
   "pending": 0,
-  "legs": 452,
-  "legsWon": 327,
+  "legs": 453,
+  "legsWon": 328,
   "returned": 111.09,
   "staked": 139,
   "returnedBest": 113.53,
@@ -359,29 +359,6 @@
    }
   },
   "picks": {
-   "football|pistoiese|coriano|2026-12-09": 1.25,
-   "ncaab|virginia cavaliers|bethune-cookman wildcats|2026-12-09": 1.0,
-   "ncaab|uconn huskies|mississippi valley state delta devils|2026-12-09": 0,
-   "ncaab|northern kentucky norse|defiance yellow jackets|2026-12-09": -1,
-   "ncaab|columbia lions|hofstra pride|2026-12-09": 1.4,
-   "ncaab|cornell big red|ualbany great danes|2026-12-09": 1.12,
-   "ncaab|george mason patriots|morgan state bears|2026-12-09": 0,
-   "ncaab|notre dame fighting irish|long island university sharks|2026-12-09": -1,
-   "ncaab|wake forest demon deacons|hampton pirates|2026-12-09": 1.01,
-   "ncaab|texas tech red raiders|omaha mavericks|2026-12-09": 0,
-   "ncaab|kentucky wildcats|bryant bulldogs|2026-12-09": 0,
-   "ncaab|texas longhorns|jackson state tigers|2026-12-09": 0,
-   "ncaab|texas state bobcats|ut rio grande valley vaqueros|2026-12-09": 0,
-   "ncaab|tcu horned frogs|alabama state hornets|2026-12-09": 0,
-   "ncaab|smu mustangs|utsa roadrunners|2026-12-09": 0,
-   "ncaab|arkansas razorbacks|oakland golden grizzlies|2026-12-09": 0,
-   "ncaab|grand canyon lopes|northwestern state demons|2026-12-09": 0,
-   "ncaab|depaul blue demons|maine black bears|2026-12-09": 0,
-   "ncaab|washington huskies|southern utah thunderbirds|2026-12-09": 0,
-   "ncaab|arizona state sun devils|mercer bears|2026-12-09": 0,
-   "ncaab|san josé state spartans|long beach state beach|2026-12-09": -1,
-   "ncaab|temple owls|cheyney (pa) wolves|2026-12-09": -1,
-   "ncaab|georgetown hoyas|rider broncs|2026-12-09": 1.0,
    "ncaab|new haven chargers|njit highlanders|2026-12-10": 0,
    "ncaab|south florida bulls|jacksonville dolphins|2026-12-10": 1.03,
    "ncaab|george washington revolutionaries|american university eagles|2026-12-10": -1,
@@ -796,7 +773,8 @@
    "ncaab|kent state golden flashes|buffalo bulls|2027-01-02": -1,
    "ncaab|duke blue devils|california golden bears|2027-01-02": -1,
    "ncaab|alabama state hornets|mississippi valley state delta devils|2027-01-02": -1,
-   "ncaab|illinois state redbirds|indiana state sycamores|2027-01-02": -1
+   "ncaab|illinois state redbirds|indiana state sycamores|2027-01-02": -1,
+   "football|real madrid|getafe|2027-01-03": 1.08
   }
  },
  "cardContext": {
@@ -809,20 +787,20 @@
    "zModel": 0.73
   },
   "caution": {
-   "legs": 159,
-   "landed": 119,
-   "rate": 0.7484,
-   "model": 0.7785,
-   "fair": 0.7343,
-   "zModel": -0.94
+   "legs": 160,
+   "landed": 120,
+   "rate": 0.75,
+   "model": 0.7788,
+   "fair": 0.7347,
+   "zModel": -0.91
   },
   "against": {
-   "legs": 34,
-   "landed": 26,
-   "rate": 0.7647,
-   "model": 0.73,
-   "fair": 0.7008,
-   "zModel": 0.47
+   "legs": 35,
+   "landed": 27,
+   "rate": 0.7714,
+   "model": 0.7331,
+   "fair": 0.7042,
+   "zModel": 0.53
   },
   "rule2": {
    "clear": {
@@ -834,20 +812,20 @@
     "zModel": 0.94
    },
    "caution": {
-    "legs": 118,
-    "landed": 94,
-    "rate": 0.7966,
-    "model": 0.7906,
-    "fair": 0.7564,
-    "zModel": 0.17
+    "legs": 119,
+    "landed": 95,
+    "rate": 0.7983,
+    "model": 0.791,
+    "fair": 0.7567,
+    "zModel": 0.2
    },
    "against": {
-    "legs": 34,
-    "landed": 26,
-    "rate": 0.7647,
-    "model": 0.73,
-    "fair": 0.7008,
-    "zModel": 0.47
+    "legs": 35,
+    "landed": 27,
+    "rate": 0.7714,
+    "model": 0.7331,
+    "fair": 0.7042,
+    "zModel": 0.53
    }
   }
  },
@@ -1212,8 +1190,8 @@
   "z": -0.57,
   "lost": 27,
   "pending": 0,
-  "legs": 152,
-  "legsWon": 117,
+  "legs": 153,
+  "legsWon": 118,
   "returned": 37.87,
   "staked": 44,
   "returnedBest": 38.77,
@@ -1585,9 +1563,9 @@
      "paid": 0,
      "paidBest": 0,
      "paidLock": null,
-     "legsWon": 0,
+     "legsWon": 1,
      "legsLost": 1,
-     "legsPending": 2,
+     "legsPending": 1,
      "legs": [
       {
        "pick": "Shabab Al Ahli Dubai",
@@ -1623,8 +1601,8 @@
        "lockBook": null,
        "est": false,
        "p": 0.8366,
-       "status": "pending",
-       "result": null,
+       "status": "won",
+       "result": "3-0",
        "opp": 17.02,
        "rule12Fault": null,
        "r12": false

@@ -15,13 +15,13 @@
  "crossBar": null,
  "note": "Domestic cups (API-Football) replayed by build.cup_replay: each played tie priced as of its own morning, prior season finished before the tie. Nothing fitted.",
  "version": 7,
- "day": "2026-12-30",
- "ties": 7963,
+ "day": "2026-12-31",
+ "ties": 7941,
  "priced": 2854,
  "skipped": {
-  "priorAfter": 599,
-  "unrated": 3863,
-  "womenYouth": 647
+  "unrated": 3857,
+  "priorAfter": 584,
+  "womenYouth": 646
  },
  "cups": 122,
  "bands": [
