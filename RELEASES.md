@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** pool of 66 days: 868 football legs at 65%+, 242 real-priced, under the 250 a Rule 3 fit / check split needs. No outcomes read (Rule 1).
+**Files:** `claude/leg-property-tenth-2026-12-31.md`, `RELEASES.md`.
+**Not changed:** every Card constant (the Card is stopped), the model, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-odds-legs-by-sport: Odds tab group legs 272 of 380 v 284.9, spread across sports, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
