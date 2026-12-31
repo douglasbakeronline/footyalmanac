@@ -54,7 +54,7 @@
   "start": "2027-01-01T00:00:00Z"
  },
  "ncaab|california baptist lancers|uc santa barbara gauchos": {
-  "at": "2026-12-31T12:47:24Z",
+  "at": "2026-12-31T20:45:38Z",
   "away": "UC Santa Barbara Gauchos",
   "by": "desk",
   "call": "doubt",
@@ -63,14 +63,14 @@
   ],
   "home": "California Baptist Lancers",
   "news": "nothing significant",
-  "numbers": "Santa Barbara 10-2, 1-1 in the Big West, lost 68-56 at Fresno State. California Baptist 5-7, 2-0 in the Big West, lost 108-70 at Purdue after a seven-game road run.",
+  "numbers": "UC Santa Barbara 10-2 overall, 1-1 Big West; California Baptist 2-0 Big West.",
   "pick": "UC Santa Barbara Gauchos",
-  "reads": 1,
+  "reads": 2,
   "reason": "Santa Barbara are 1-1 in the Big West and lost at Fresno State last time out, while California Baptist are 2-0 in the league.",
   "sources": [
    {
-    "title": "Santa Barbara returns to Big West play with pair in Inland Empire",
-    "url": "https://ucsbgauchos.com/news/2026/12/30/mens-basketball-santa-barbara-returns-to-big-west-play-with-pair-in-inland-empire.aspx"
+    "title": "California Baptist v UC Santa Barbara prediction",
+    "url": "https://knup.com/sports/cbb/predictions/california-baptist-vs-uc-santa-barbara-prediction-betting-tips-12-31-2026/"
    }
   ],
   "sport": "ncaab",
@@ -100,46 +100,50 @@
   "start": "2027-01-01T01:00:00Z"
  },
  "ncaab|southern indiana screaming eagles|tennessee state tigers": {
-  "at": "2026-12-31T12:47:24Z",
+  "at": "2026-12-31T20:45:38Z",
   "away": "Tennessee State Tigers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Southern Indiana Screaming Eagles",
   "news": "nothing significant",
-  "numbers": "Tennessee State 7-4, 1-0 in the OVC, five wins in a row, 1-3 on the road. Southern Indiana 6-9, 0-0, 5-2 at home, four wins in five.",
+  "numbers": "Tennessee State 7-4, 1-0 OVC, five straight wins; Southern Indiana 6-9, 0-0 OVC, 5-5 in their last ten.",
   "pick": "Tennessee State Tigers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Tennessee State have won five straight and opened the OVC with a win, though Southern Indiana are 5-2 at home and won four of five.",
   "sources": [
    {
-    "title": "Game information: the road Southern Indiana game",
-    "url": "https://tsutigers.com/news/2026/12/30/mens-basketball-mens-basketball-game-information-the-road-southern-indiana-game"
+    "title": "Southern Indiana plays Tennessee State",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/southern-indiana-plays-tennessee-state-092413061.html"
    },
    {
-    "title": "Screaming Eagles challenge reigning league champion in OVC opener",
-    "url": "https://usiscreamingeagles.com/news/2026/12/30/mens-basketball-screaming-eagles-challenge-reigning-league-champion-in-ovc-opener.aspx"
+    "title": "Game information: the road Southern Indiana game",
+    "url": "https://tsutigers.com/news/2026/12/30/mens-basketball-mens-basketball-game-information-the-road-southern-indiana-game"
    }
   ],
   "sport": "ncaab",
   "start": "2027-01-01T01:30:00Z"
  },
  "ncaab|wichita state shockers|north texas mean green": {
-  "at": "2026-12-31T12:47:24Z",
+  "at": "2026-12-31T20:45:38Z",
   "away": "North Texas Mean Green",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Wichita State Shockers",
-  "news": "Wichita State short of big men, with Jaret Valencia back from a torn Achilles; no North Texas news.",
-  "numbers": "Wichita State 11-3, 0-0 in the American, lost their last home game after 13 straight home wins. North Texas 9-5, 0-0.",
+  "news": "No Wichita State absences reported; North Texas's Reece Robinson has played limited minutes since Thanksgiving.",
+  "numbers": "Wichita State 11-3, a 13-game home run ended by Jacksonville State; North Texas 9-5 with home defeats to Bethune-Cookman and Santa Clara.",
   "pick": "Wichita State Shockers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Wichita State are 11-3 and won 13 straight at home before losing to Jacksonville State; North Texas are 9-5.",
   "sources": [
    {
-    "title": "MBB preview: North Texas, 31 Dec",
-    "url": "https://goshockers.com/news/2026/12/29/mens-basketball-mbb-preview-north-texas-dec-31.aspx"
+    "title": "Wichita State v North Texas game preview",
+    "url": "https://bvmsports.com/2026/12/29/wichita-state-vs-north-texas-game-preview-time-tv-and-stats/"
+   },
+   {
+    "title": "North Texas v Wichita State prediction",
+    "url": "https://vsin.com/college-basketball/north-texas-vs-wichita-state-basketball-prediction-thursday-december-31-2026/"
    }
   ],
   "sport": "ncaab",
