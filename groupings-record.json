@@ -1,5 +1,5 @@
 {
- "graded": "2026-12-31T22:32:01Z",
+ "graded": "2027-01-01T00:04:39Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -219,12 +219,12 @@
   "book": "William Hill",
   "from": "2026-11-10",
   "atBook": {
-   "n": 301,
+   "n": 302,
    "won": 263,
-   "rate": 0.8738,
-   "quoted": 0.8863,
+   "rate": 0.8709,
+   "quoted": 0.8865,
    "returned": 288.05,
-   "ret": -0.043
+   "ret": -0.0462
   },
   "notAtBook": {
    "n": 613,
@@ -285,12 +285,12 @@
    },
    "ncaab": {
     "atBook": {
-     "n": 170,
+     "n": 171,
      "won": 155,
-     "rate": 0.9118,
-     "quoted": 0.9266,
+     "rate": 0.9064,
+     "quoted": 0.9267,
      "returned": 161.79,
-     "ret": -0.0483
+     "ret": -0.0539
     },
     "notAtBook": {
      "n": 579,
@@ -359,20 +359,6 @@
    }
   },
   "picks": {
-   "ncaab|new haven chargers|njit highlanders|2026-12-10": 0,
-   "ncaab|south florida bulls|jacksonville dolphins|2026-12-10": 1.03,
-   "ncaab|george washington revolutionaries|american university eagles|2026-12-10": -1,
-   "ncaab|xavier musketeers|purdue fort wayne mastodons|2026-12-10": 0,
-   "ncaab|louisiana tech bulldogs|arkansas baptist buffaloes|2026-12-10": -1,
-   "ncaab|davidson wildcats|campbell fighting camels|2026-12-10": 0,
-   "ncaab|marquette golden eagles|new hampshire wildcats|2026-12-10": 0,
-   "ncaab|murray state racers|arkansas-pine bluff golden lions|2026-12-10": 0,
-   "ncaab|baylor bears|queens university royals|2026-12-10": 0,
-   "ncaab|gonzaga bulldogs|incarnate word cardinals|2026-12-10": 0,
-   "ncaab|boston college eagles|northeastern huskies|2026-12-10": 0,
-   "ncaab|sacramento state hornets|bethesda flames|2026-12-10": -1,
-   "ncaab|saint mary's gaels|new mexico state aggies|2026-12-10": 0,
-   "ncaab|nevada wolf pack|loyola marymount lions|2026-12-10": 0,
    "football|al qadsiah|al fateh|2026-12-11": 1.22,
    "nba|los angeles lakers|utah jazz|2026-12-11": 1.4,
    "nba|sacramento kings|minnesota timberwolves|2026-12-11": 1.22,
@@ -779,20 +765,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 335,
-   "landed": 287,
-   "rate": 0.8567,
-   "model": 0.838,
-   "fair": 0.8081,
-   "zModel": 0.98
+   "legs": 337,
+   "landed": 288,
+   "rate": 0.8546,
+   "model": 0.8383,
+   "fair": 0.8082,
+   "zModel": 0.85
   },
   "caution": {
-   "legs": 169,
+   "legs": 170,
    "landed": 127,
-   "rate": 0.7515,
-   "model": 0.7767,
-   "fair": 0.7373,
-   "zModel": -0.82
+   "rate": 0.7471,
+   "model": 0.777,
+   "fair": 0.7375,
+   "zModel": -0.97
   },
   "against": {
    "legs": 36,
@@ -804,20 +790,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 321,
-    "landed": 278,
-    "rate": 0.866,
-    "model": 0.8429,
+    "legs": 323,
+    "landed": 279,
+    "rate": 0.8638,
+    "model": 0.8432,
     "fair": 0.8139,
-    "zModel": 1.19
+    "zModel": 1.07
    },
    "caution": {
-    "legs": 128,
+    "legs": 129,
     "landed": 102,
-    "rate": 0.7969,
-    "model": 0.7873,
-    "fair": 0.7584,
-    "zModel": 0.28
+    "rate": 0.7907,
+    "model": 0.7875,
+    "fair": 0.7585,
+    "zModel": 0.09
    },
    "against": {
     "legs": 36,
