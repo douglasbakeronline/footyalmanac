@@ -86,6 +86,38 @@
   ],
   "verdict": "clear"
  },
+ "Milwaukee Bucks v Philadelphia 76ers|Philadelphia 76ers": {
+  "at": "2027-01-01T11:09:10Z",
+  "call": "doubt",
+  "flags": [
+   "travel"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "LeBron James and Joel Embiid are cleared after sitting Wednesday; VJ Edgecombe and Kentavious Caldwell-Pope are questionable, and Ariel Hukporti is out for the season. Bucks without Myles Turner, Jaime Jaquez Jr., Kyle Kuzma and Ryan Rollins.",
+  "numbers": "Philadelphia are 22-12, second in the East, scoring 111.7 and allowing 111.8 per game, and went 3-2 over their last five. Milwaukee are 5-30, 15th in the East, scoring 108.6 and allowing 119.8 per game, and have lost their last 10 (0-10).",
+  "reads": 1,
+  "reason": "Sixers are far stronger (22-12 vs 5-30) and Bucks lost 12 straight, but Sixers played Phoenix on Dec 30 and play here Jan 1, with only one day between games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "76ers vs. Bucks Preview: LeBron and Embiid Cleared, Injury Report, Odds",
+    "url": "https://www.ibtimes.com.au/76ers-bucks-preview-odds-injuries-january-1-1882619"
+   },
+   {
+    "title": "Sixers Standings 2026-27: Philadelphia 76ers Record",
+    "url": "https://standingstoday.com/nba/teams/philadelphia-76ers/"
+   },
+   {
+    "title": "Philadelphia 76ers: Table & Standings - 365Scores",
+    "url": "https://www.365scores.com/basketball/team/philadelphia-76ers-1306/standings"
+   },
+   {
+    "title": "76ers vs Bucks Prediction 1/1/2027",
+    "url": "https://scoregpt.app/ai-nba-predictions/philadelphia-76ers-vs-milwaukee-bucks-2027-01-01"
+   }
+  ],
+  "verdict": "caution"
+ },
  "Murray State Racers v Drake Bulldogs|Murray State Racers": {
   "at": "2027-01-01T06:44:28Z",
   "by": "desk",
@@ -109,6 +141,32 @@
    {
     "title": "Drake Bulldogs at Murray State Racers",
     "url": "https://www.sportbusy.com/games/ncaam/14526537-drake-bulldogs-at-murray-state-racers-2027-01-01/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Rider Broncs v Fairfield Stags|Fairfield Stags": {
+  "at": "2027-01-01T11:09:10Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Fairfield reports no injuries; I found no Rider injury report, and no absences, rotation or coaching changes were reported for either side.",
+  "numbers": "Fairfield 9-5 overall and 1-2 in MAAC play, allowing about 68.8 points per game. Rider 3-11 overall and 1-2 in MAAC play, 2-2 at home, allowing about 79.7 points and losing its last three. Last-six results for both sides were not found.",
+  "reads": 1,
+  "reason": "No flag applies: Fairfield reports no injuries, is 9-5 against Rider's 3-11, and Rider is on a three-game losing streak.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Fairfield visits Brisco and Rider - Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/fairfield-visits-brisco-rider-092510634.html"
+   },
+   {
+    "title": "Fairfield Stags Injuries 2026-2027 - Covers",
+    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/fairfield-stags/injuries"
+   },
+   {
+    "title": "Fairfield vs. Rider Predictions - Jan. 1",
+    "url": "https://foxphlgambler.iheart.com/content/2027-01-01-fairfield-vs-rider-predictions-jan-1/"
    }
   ],
   "verdict": "clear"
