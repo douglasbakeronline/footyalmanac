@@ -1,0 +1,148 @@
+{
+ "day": "2027-01-01",
+ "sentAt": "2027-01-01T07:10:50Z",
+ "subject": "The Daily List, Fri 1 Jan: 3 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Marist Red Foxes",
+   "away": "Canisius Golden Griffins",
+   "pick": "Marist Red Foxes",
+   "comp": "NCAA",
+   "start": "2027-01-01T19:00:00Z",
+   "timed": true,
+   "conf": 0.857,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": true,
+   "A": true,
+   "read": true,
+   "cx": "avoid"
+  },
+  {
+   "sport": "nba",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "pick": "San Antonio Spurs",
+   "comp": "NBA",
+   "start": "2027-01-01T22:00:00Z",
+   "timed": true,
+   "conf": 0.8502,
+   "tested": 0.8816,
+   "px": {
+    "label": "Hill",
+    "price": 1.11
+   },
+   "star": true,
+   "A": true,
+   "read": true
+  },
+  {
+   "sport": "nba",
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers",
+   "pick": "Philadelphia 76ers",
+   "comp": "NBA",
+   "start": "2027-01-02T01:00:00Z",
+   "timed": true,
+   "conf": 0.806,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.15
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  }
+ ],
+ "daily": null,
+ "cards": [],
+ "edge": [
+  {
+   "pick": "Middlesbrough",
+   "opp": "Preston North End",
+   "oppOdds": 8.92,
+   "comp": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "odds": 1.29,
+   "best": 1.31
+  },
+  {
+   "pick": "Walsall",
+   "opp": "Cheltenham Town",
+   "oppOdds": 5.14,
+   "comp": "League Two",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "odds": 1.52,
+   "best": 1.55
+  },
+  {
+   "pick": "Swansea City",
+   "opp": "Charlton Athletic",
+   "oppOdds": 5.44,
+   "comp": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "odds": 1.54,
+   "best": 1.57
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "s|401910235|Washington Wizards|San Antonio Spurs",
+    "sport": "nba",
+    "pick": "San Antonio Spurs",
+    "home": "Washington Wizards",
+    "away": "San Antonio Spurs",
+    "start": "2027-01-01T22:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8502,
+    "chance": 0.537,
+    "price": null,
+    "est": 1.72
+   },
+   {
+    "key": "s|401910232|New Orleans Pelicans|Los Angeles Lakers",
+    "sport": "nba",
+    "pick": "Los Angeles Lakers",
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers",
+    "start": "2027-01-01T01:00:00Z",
+    "bet": "By 10 or more",
+    "conf": 0.8213,
+    "chance": 0.5312,
+    "price": null,
+    "est": 1.74
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "s|401910235|Washington Wizards|San Antonio Spurs",
+     "s|401910232|New Orleans Pelicans|Los Angeles Lakers"
+    ],
+    "chance": 0.2907,
+    "price": null,
+    "est": 2.94
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "s|401910235|Washington Wizards|San Antonio Spurs",
+     "s|401910232|New Orleans Pelicans|Los Angeles Lakers",
+     "f|en.2|2027-01-01|Middlesbrough|Preston North End"
+    ],
+    "chance": 0.1404,
+    "price": null,
+    "est": 5.09
+   }
+  ]
+ }
+}
