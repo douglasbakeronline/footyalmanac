@@ -1,0 +1,122 @@
+{
+ "nba|houston rockets|dallas mavericks": {
+  "at": "2027-01-01T12:44:12Z",
+  "away": "Dallas Mavericks",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Houston Rockets",
+  "news": "Dallas without Irving, Lively, Washington and Jett Howard, with Cooper Flagg, Gafford and Caleb Martin doubtful; Houston list only Tari Eason questionable, Durant back.",
+  "numbers": "Houston 22-11 on three straight defeats, the last 106-105 to Golden State. Dallas 20-11 on five straight wins, the last 115-99 over Miami.",
+  "pick": "Houston Rockets",
+  "reads": 1,
+  "reason": "Houston at 22-11 have lost three straight and sit barely above a 20-11 Dallas, though the Mavericks lack Irving, Lively, Washington and probably Flagg.",
+  "sources": [
+   {
+    "title": "Mavericks vs Rockets injury report, 1 Jan",
+    "url": "https://am1300thezone.iheart.com/content/2027-01-01-mavericks-vs-rockets-injury-report-jan-1/"
+   },
+   {
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
+   },
+   {
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "Legz: Mavericks v Rockets",
+    "url": "https://www.legz.com.au/nba/matches/5774/dallas-mavericks-v-houston-rockets"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-02T01:30:00Z"
+ },
+ "nba|milwaukee bucks|philadelphia 76ers": {
+  "at": "2027-01-01T12:44:12Z",
+  "away": "Philadelphia 76ers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Milwaukee Bucks",
+  "news": "76ers list Caldwell-Pope and Edgecombe questionable; Bucks without Myles Turner and Jaime Jaquez Jr., with Kuzma and Rollins out on Thursday.",
+  "numbers": "Philadelphia 22-12, lost at Phoenix on Wednesday. Milwaukee 5-29 on an eleven-game losing run.",
+  "pick": "Philadelphia 76ers",
+  "reads": 1,
+  "reason": "LeBron James and Joel Embiid are off the injury report, while Milwaukee are 5-29, have lost eleven straight and play the second night of a back-to-back.",
+  "sources": [
+   {
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
+   },
+   {
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "Legz: 76ers v Bucks",
+    "url": "https://www.legz.com.au/nba/matches/5773/philadelphia-76ers-v-milwaukee-bucks"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-02T01:00:00Z"
+ },
+ "nba|utah jazz|boston celtics": {
+  "at": "2027-01-01T12:44:12Z",
+  "away": "Boston Celtics",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Utah Jazz",
+  "news": "Tatum and Mitchell Robinson questionable for rest, Devin Carter doubtful; Jazz without Bailey, Peterson, Nurkic, Hayes and Green.",
+  "numbers": "Boston 25-8 on thirteen straight wins. Utah 9-25, lost their last game.",
+  "pick": "Boston Celtics",
+  "reads": 1,
+  "reason": "Boston have won thirteen straight, and Utah are 9-25 without Ace Bailey, Darryn Peterson, Nurkic, Hayes and Josh Green.",
+  "sources": [
+   {
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
+   },
+   {
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "Legz: Celtics v Jazz",
+    "url": "https://www.legz.com.au/nba/matches/5775/boston-celtics-v-utah-jazz"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-02T02:30:00Z"
+ },
+ "ncaab|rider broncs|fairfield stags": {
+  "at": "2027-01-01T12:44:12Z",
+  "away": "Fairfield Stags",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Rider Broncs",
+  "news": "nothing significant",
+  "numbers": "Fairfield 9-5, 1-2 MAAC, lost 79-72 to Siena on Tuesday, about 62 points a game away. Rider 3-11, 1-2 MAAC, three straight defeats, the last 70-61 to Quinnipiac.",
+  "pick": "Fairfield Stags",
+  "reads": 1,
+  "reason": "Fairfield are 9-5 against a 3-11 Rider on three straight defeats, but both are 1-2 in the MAAC and Fairfield score far less away.",
+  "sources": [
+   {
+    "title": "Fox The Gambler: Fairfield vs Rider predictions",
+    "url": "https://foxphlgambler.iheart.com/content/2027-01-01-fairfield-vs-rider-predictions-jan-1/"
+   },
+   {
+    "title": "Bleacher Nation: Fairfield vs Rider",
+    "url": "https://www.bleachernation.com/how-to-watch/2027/01/01/fairfield-vs-rider-start-time-streaming-live-tv-channel-how-to-watch/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T00:00:00Z"
+ }
+}
