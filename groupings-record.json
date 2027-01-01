@@ -1,5 +1,5 @@
 {
- "graded": "2027-01-01T00:04:39Z",
+ "graded": "2027-01-01T00:54:42Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -227,10 +227,10 @@
    "ret": -0.0462
   },
   "notAtBook": {
-   "n": 613,
-   "won": 571,
-   "rate": 0.9315,
-   "quoted": 0.9223
+   "n": 616,
+   "won": 573,
+   "rate": 0.9302,
+   "quoted": 0.9224
   },
   "unchecked": {
    "n": 62,
@@ -293,9 +293,9 @@
      "ret": -0.0539
     },
     "notAtBook": {
-     "n": 579,
-     "won": 540,
-     "rate": 0.9326,
+     "n": 582,
+     "won": 542,
+     "rate": 0.9313,
      "quoted": 0.925
     },
     "unchecked": {
@@ -765,12 +765,12 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 337,
-   "landed": 288,
-   "rate": 0.8546,
+   "legs": 339,
+   "landed": 290,
+   "rate": 0.8555,
    "model": 0.8383,
-   "fair": 0.8082,
-   "zModel": 0.85
+   "fair": 0.8081,
+   "zModel": 0.9
   },
   "caution": {
    "legs": 170,
@@ -790,12 +790,12 @@
   },
   "rule2": {
    "clear": {
-    "legs": 323,
-    "landed": 279,
-    "rate": 0.8638,
+    "legs": 325,
+    "landed": 281,
+    "rate": 0.8646,
     "model": 0.8432,
-    "fair": 0.8139,
-    "zModel": 1.07
+    "fair": 0.8138,
+    "zModel": 1.11
    },
    "caution": {
     "legs": 129,
