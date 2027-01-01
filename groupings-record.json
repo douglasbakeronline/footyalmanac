@@ -1,5 +1,5 @@
 {
- "graded": "2027-01-01T02:46:41Z",
+ "graded": "2027-01-01T06:45:02Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -227,10 +227,10 @@
    "ret": -0.0462
   },
   "notAtBook": {
-   "n": 616,
-   "won": 573,
-   "rate": 0.9302,
-   "quoted": 0.9224
+   "n": 617,
+   "won": 574,
+   "rate": 0.9303,
+   "quoted": 0.9223
   },
   "unchecked": {
    "n": 62,
@@ -293,9 +293,9 @@
      "ret": -0.0539
     },
     "notAtBook": {
-     "n": 582,
-     "won": 542,
-     "rate": 0.9313,
+     "n": 583,
+     "won": 543,
+     "rate": 0.9314,
      "quoted": 0.925
     },
     "unchecked": {
@@ -749,7 +749,7 @@
    "ncaab|cal state fullerton titans|uc san diego tritons|2026-12-31": -1,
    "ncaab|eastern washington eagles|southern utah thunderbirds|2026-12-31": -1,
    "ncaab|gonzaga bulldogs|cornell big red|2027-01-01": 0,
-   "ncaab|murray state racers|drake bulldogs|2027-01-01": 1.04,
+   "ncaab|murray state racers|drake bulldogs|2027-01-01": 1.03,
    "rugby|zebre|glasgow warriors|2027-01-02": -1,
    "rugby|bordeaux begles|perpignan|2027-01-02": -1,
    "ncaab|syracuse orange|georgia tech yellow jackets|2027-01-02": -1,
@@ -765,20 +765,20 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 340,
-   "landed": 291,
-   "rate": 0.8559,
-   "model": 0.838,
-   "fair": 0.8079,
-   "zModel": 0.94
+   "legs": 344,
+   "landed": 295,
+   "rate": 0.8576,
+   "model": 0.837,
+   "fair": 0.8076,
+   "zModel": 1.09
   },
   "caution": {
-   "legs": 170,
-   "landed": 127,
-   "rate": 0.7471,
-   "model": 0.777,
-   "fair": 0.7375,
-   "zModel": -0.97
+   "legs": 172,
+   "landed": 129,
+   "rate": 0.75,
+   "model": 0.7768,
+   "fair": 0.739,
+   "zModel": -0.88
   },
   "against": {
    "legs": 36,
@@ -790,20 +790,20 @@
   },
   "rule2": {
    "clear": {
-    "legs": 326,
-    "landed": 282,
-    "rate": 0.865,
-    "model": 0.8429,
-    "fair": 0.8136,
-    "zModel": 1.15
+    "legs": 330,
+    "landed": 286,
+    "rate": 0.8667,
+    "model": 0.8417,
+    "fair": 0.8132,
+    "zModel": 1.3
    },
    "caution": {
-    "legs": 129,
-    "landed": 102,
-    "rate": 0.7907,
-    "model": 0.7875,
-    "fair": 0.7585,
-    "zModel": 0.09
+    "legs": 131,
+    "landed": 104,
+    "rate": 0.7939,
+    "model": 0.7872,
+    "fair": 0.7601,
+    "zModel": 0.19
    },
    "against": {
     "legs": 36,
