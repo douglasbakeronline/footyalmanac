@@ -177,29 +177,33 @@
   "verdict": "clear"
  },
  "Rider Broncs v Fairfield Stags|Fairfield Stags": {
-  "at": "2027-01-01T12:44:12Z",
-  "by": "desk",
-  "call": "doubt",
+  "at": "2027-01-01T16:05:01Z",
+  "call": "avoid",
   "flags": [
-   "standing"
+   "standing",
+   "absence"
   ],
-  "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Fairfield 9-5, 1-2 MAAC, lost 79-72 to Siena on Tuesday, about 62 points a game away. Rider 3-11, 1-2 MAAC, three straight defeats, the last 70-61 to Quinnipiac.",
-  "reads": 1,
-  "reason": "Fairfield are 9-5 against a 3-11 Rider on three straight defeats, but both are 1-2 in the MAAC and Fairfield score far less away.",
+  "model": "claude-haiku-5-5",
+  "news": "Isaac Munkadi, Declan Wucherpfennig, Cole Edelen and Jaden Brown are all listed out with suspensions for Fairfield, and Rider's Ty Bevins is questionable.",
+  "numbers": "Fairfield's most recent result I found was a 79-72 home win over Siena on December 29. I found no current standings or points totals for either side in the sources.",
+  "reads": 2,
+  "reason": "Four Fairfield players, including top scorer Declan Wucherpfennig, are reported out on suspension, so the Stags are heavily weakened for this game.",
   "rule": 2,
   "sources": [
    {
-    "title": "Fox The Gambler: Fairfield vs Rider predictions",
-    "url": "https://foxphlgambler.iheart.com/content/2027-01-01-fairfield-vs-rider-predictions-jan-1/"
+    "title": "Fairfield Stags at Rider Broncs AI Computer Pick & NCAA Basketball Prediction 1/1/27",
+    "url": "https://www.capperspicks.com/free-picks/ai/fairfield-stags-vs-rider-broncs-pick-ncaa-basketball-prediction-preview-odds-1-1-2027/"
    },
    {
-    "title": "Bleacher Nation: Fairfield vs Rider",
-    "url": "https://www.bleachernation.com/how-to-watch/2027/01/01/fairfield-vs-rider-start-time-streaming-live-tv-channel-how-to-watch/"
+    "title": "Rider vs Fairfield Prediction 2027-01-01",
+    "url": "https://rallyfuel.com/predictions/mens-basketball/date/2027-01-01/rider-vs-fairfield"
+   },
+   {
+    "title": "Fairfield Stags News, Scores and Stats 2026-27 - CBS Sports",
+    "url": "https://www.cbssports.com/college-basketball/teams/FAIR/fairfield-stags/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  },
  "Siena Saints v Iona Gaels|Siena Saints": {
   "at": "2027-01-01T12:44:12Z",
@@ -284,36 +288,36 @@
   "verdict": "clear"
  },
  "Washington Wizards v San Antonio Spurs|San Antonio Spurs": {
-  "at": "2027-01-01T06:44:28Z",
-  "by": "desk",
-  "call": "doubt",
+  "at": "2027-01-01T16:05:01Z",
+  "call": "avoid",
   "flags": [
-   "rotation"
+   "rotation",
+   "travel"
   ],
-  "model": "desk",
-  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance; Washington without Anthony Davis after his trade, with Porzingis, George and Green out and Sarr questionable.",
-  "numbers": "San Antonio are 30-6, best in the league, on a seven-game winning run and 17-19 on the road. Washington are 12-22, 14th in the East, and lost three of their last five.",
-  "reads": 2,
-  "reason": "San Antonio play the second night of a back-to-back after winning at Charlotte, though they have won seven straight without Fox.",
+  "model": "claude-haiku-5-5",
+  "news": "Fox (hamstring), Keldon Johnson (hamstring) and Quaintance (knee) are out for the Spurs; Washington is without Porzingis, Green, Champagnie, Moody and Watkins, with Sarr and Riley doubtful.",
+  "numbers": "Spurs are 30-6, first in the West, and have won seven straight; Wizards are 12-22, 14th in the East, with Anthony Davis traded. Points for and against and last-six records were not found.",
+  "reads": 3,
+  "reason": "Spurs play the second night of a back-to-back at Washington, with Fox, Keldon Johnson and Quaintance out, so tired legs and rotation changes are likely.",
   "rule": 2,
   "sources": [
    {
-    "title": "Spurs vs. Wizards preview: will Wembanyama play",
-    "url": "https://www.ibtimes.com.au/wembanyama-spurs-wizards-new-years-day-preview-1882625"
+    "title": "Spurs vs. Wizards Injury Report - Jan. 1 (iHeart)",
+    "url": "https://khey1380.iheart.com/content/2027-01-01-spurs-vs-wizards-injury-report-jan-1/"
    },
    {
-    "title": "Spurs vs. Wizards: how to watch, who's starting, who's out",
-    "url": "https://sports.yahoo.com/nba/articles/spurs-vs-wizards-watch-game-192939432.html"
+    "title": "Spurs vs. Wizards (Jan 1, 2027) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards"
    },
    {
-    "title": "Spurs vs. Wizards time, TV and stream",
-    "url": "https://khey1380.iheart.com/content/2027-01-01-spurs-vs-wizards-time-tv-stream-jan-1/"
+    "title": "Spurs face the Wizards, look for 8th straight win - NewsBreak",
+    "url": "https://www.newsbreak.com/daily-independent-1591896/5102089153261-spurs-face-the-wizards-look-for-8th-straight-win"
    },
    {
-    "title": "Report: Spurs' Fox to miss several weeks with hamstring strain",
-    "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/"
+    "title": "Spurs vs. Wizards Preview: Will Wembanyama Play? (Australia News Beep)",
+    "url": "https://www.newsbeep.com/au/1017765/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "against"
  }
 }
