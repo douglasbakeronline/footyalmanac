@@ -57,28 +57,31 @@
   "verdict": "against"
  },
  "Middlesbrough v Preston North End|Middlesbrough": {
-  "at": "2027-01-01T06:44:28Z",
-  "by": "desk",
+  "at": "2027-01-01T07:07:37Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Middlesbrough without Will Lankshear, Connor Barron, Peart-Harris and Pukstas; Preston without Callum Lang, Harry Clarke and Pol Valentin, with Kenny, Gibbs and Lindsay doubtful or out.",
-  "numbers": "Middlesbrough are first on 48 points from 24 games, nine wins and three draws at home, four wins in their last six. Preston are bottom on 19 points, though they won 6-0 at West Brom on Tuesday.",
-  "reads": 2,
+  "model": "claude-haiku-5-5",
+  "news": "Lankshear, Barron, Peart-Harris and Pukstas are out for Middlesbrough, while Lang, Clarke and Valentin are out for Preston and Lindsay is doubtful.",
+  "numbers": "Middlesbrough are first with 48 points from 24 games, goal difference +17, and have won four of their last five. Preston are 24th with 19 points from 24 games, goal difference -10, and have lost six of their last 12 away; they beat West Brom 6-0 last time out.",
+  "reads": 3,
   "reason": "Middlesbrough top the Championship unbeaten at home and have won three of four without Lankshear; Preston are bottom with eight players out.",
   "rule": 2,
   "sources": [
    {
-    "title": "Middlesbrough vs Preston prediction, team news, lineups",
+    "title": "Middlesbrough vs Preston North End predictions and betting tips",
+    "url": "https://www.squawka.com/en/news/previews/middlesbrough-vs-preston-predictions-betting-tips-01-01-27/"
+   },
+   {
+    "title": "Middlesbrough vs Preston preview: Boro face six-goal warning on New Year's Day",
+    "url": "https://dave.sport/news/middlesbrough-vs-preston-preview"
+   },
+   {
+    "title": "Middlesbrough vs Preston injury news: 2 big setbacks",
+    "url": "https://dave.sport/news/middlesbrough-vs-preston-injury-news/"
+   },
+   {
+    "title": "Preview: Middlesbrough vs Preston North End - prediction, team news, lineups",
     "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html"
-   },
-   {
-    "title": "Middlesbrough vs Preston full squads and predicted XIs",
-    "url": "https://starting11.com/fixtures/middlesbrough-vs-preston-20270101"
-   },
-   {
-    "title": "Middlesbrough vs Preston preview, team news, prediction",
-    "url": "https://www.thestatszone.com/middlesbrough-vs-preston-preview-team-news-prediction-256763"
    }
   ],
   "verdict": "clear"
