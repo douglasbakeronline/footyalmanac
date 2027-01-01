@@ -326,3 +326,18 @@ Independent source: ESPN's public scoreboards (reachable).
 Handling re-read: `sports.NOT_PLAYED`, ties void, tennis walkover/cancel void, `played_by_both`: unchanged, pinned by `tests/test_grading_unplayed.py`. The 18 Nov first-set retirement policy question remains Douglas's.
 
 **Not changed:** any grader, model or record file.
+
+## Grading audit, 1 Jan 2027 (Susie, Results Auditor)
+
+**Outcome: report only. No grading bug found, no code change.** The evidence does not fail a gate; there was nothing to fix.
+
+Independent source: ESPN's public scoreboards (reachable).
+
+- Football: 276 graded rows dated 27 Dec to 1 Jan; 93 matched by normalised club names to ESPN's `soccer/all` completed events. **93 agree on the full-time score, 0 differ.**
+- US sports, college and rugby (28 Dec to 1 Jan, matched by ESPN event id, day and day before): 211 graded rows with a score, 72 found completed on ESPN, **72 agree on both scores** (either orientation, for neutral-site listings). 139 not found by the lookup (other UTC day or feed), not checked.
+- Tennis: 10 graded (non-void) matches since 28 Dec in the record; 32 graded-row to ESPN ATP and WTA board matches by player pair, **32 agree on the winner**. 0 retirements in the range, void total 26 unchanged.
+- Total independently checked: 197 results, 0 disagreements.
+
+Handling re-read (`sports.NOT_PLAYED`, ties void, tennis walkover/cancel void by status or note, `played_by_both`): unchanged, pinned by `tests/test_grading_unplayed.py`. The 18 Nov first-set retirement policy question remains Douglas's.
+
+**Not changed:** any grader, model or record file.

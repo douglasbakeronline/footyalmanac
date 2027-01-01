@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2027-01-01-results-audit: Grading audit, 1 Jan 2027 (tag pending)
+
+**What changed:** nothing a reader sees. A dated audit note in `claude/results-review-board.md`.
+**Evidence:** 197 graded results checked against ESPN (football 93 of 93, US sports and college 72 of 72, tennis 32 of 32 winners); no disagreement. Walkover, cancelled, postponed and retired handling re-read, unchanged, pinned by `tests/test_grading_unplayed.py`.
+**Files:** `claude/results-review-board.md`, `RELEASES.md`.
+**Not changed:** any grader, model or record file. Report only: no bug found.
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
