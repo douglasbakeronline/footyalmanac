@@ -3,6 +3,18 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2027-01-01-weakest-sport-read: Weakest other sport read, no change (tag pending)
+
+**What changed:** nothing on the site. A dated note records that no other sport or tour sits 2+ standard errors under quote on the whole record.
+
+**Evidence:** all picks landed v quoted: tennis 64.1 v 64.3, college basketball 76.4 v 76.6, NFL 62.7 v 66.1 (z -1.0, 193), NBA 65.2 v 66.2. College basketball since the 29 Nov neutral-court fix: 1,203 picks 77.6% v 77.5% (z +0.09), neutral 103 picks 73.8% v 67.5%.
+
+**Files:** claude/weakest-sport-read-2026-01-01.md.
+
+**Not changed:** every model, rating and rule.
+
+**Roll back:** `git revert` the merge.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
