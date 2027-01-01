@@ -1,0 +1,32 @@
+{
+ "Middlesbrough v Preston North End|Middlesbrough": {
+  "at": "2027-01-01T01:56:17Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Middlesbrough are without Myles Peart-Harris (hamstring) and Will Lankshear is unavailable, while Preston are missing several players including Callum Lang, Johnny Kenny and Jordan Thompson, who is suspended.",
+  "numbers": "Middlesbrough are first with 45 points from 22 games, scoring 41 and conceding 24, and their recent form reads W W W D L. Preston are bottom of the table, but I could not confirm their exact points, goals or last-six record.",
+  "reads": 1,
+  "reason": "Middlesbrough lead the Championship, have the league's best home record, and Preston's injuries and suspensions add to the case for the home side.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Goal.com Middlesbrough Tables & Standings 2026/2027",
+    "url": "https://www.goal.com/en/team/middlesbrough/table/cq0jd5ztepqjjeikk5trb15vr"
+   },
+   {
+    "title": "Sports Mole: Middlesbrough vs Preston prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html"
+   },
+   {
+    "title": "The Hard Tackle: Middlesbrough vs Preston Preview",
+    "url": "https://thehardtackle.com/round-up/2026/12/31/middlesbrough-vs-preston-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+   },
+   {
+    "title": "Dave.sport: Middlesbrough vs Preston injury news",
+    "url": "https://dave.sport/news/middlesbrough-vs-preston-injury-news"
+   }
+  ],
+  "verdict": "clear"
+ }
+}
