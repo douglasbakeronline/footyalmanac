@@ -1,0 +1,31 @@
+{
+ "NagaWorld v National Defense|NagaWorld": {
+  "at": "2027-01-01T20:43:46Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "NagaWorld 4th on 19 points from 12, goals 17-15, last six W D D D L L; National Defense 11th on 3 points, goals 12-49, lost five of six.",
+  "reads": 1,
+  "reason": "NagaWorld have won once in six, a cup tie, though National Defense have lost eleven of twelve league games and conceded 49.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "National Defense Ministry v NagaWorld predictions",
+    "url": "https://oddspedia.com/football/national-defense-ministry-naga-world-fc-231658/predictions.md"
+   },
+   {
+    "title": "NagaCorp FC results",
+    "url": "https://scores24.live/en/soccer/t-nagacorp-fc"
+   },
+   {
+    "title": "Cambodia 2026/27",
+    "url": "https://rsssf.org/tablesc/cambod2027.html"
+   }
+  ],
+  "verdict": "caution"
+ }
+}
