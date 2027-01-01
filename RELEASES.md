@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2026-12-31-card-tennis-legs-stopped: Card tennis legs under quote, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** Card tennis legs 12 of 26 v 19.52 expected (z -3.45); at the 75% floor 10 of 16 v 12.72 (z -1.69), under the 50-leg tripwire. The Card is stopped (24 Dec 2026), so no constant is touched without Douglas.
+**Files:** `claude/card-tennis-legs-stopped-2026-12-31.md`, `RELEASES.md`.
+**Not changed:** `CARD_SPORTS_OFF`, every Card constant, the model, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
