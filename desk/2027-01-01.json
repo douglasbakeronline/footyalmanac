@@ -1,4 +1,62 @@
 {
+ "cfb|georgia bulldogs|byu cougars": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "BYU Cougars",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Georgia Bulldogs",
+  "news": "Georgia out linebackers AJ Kruah and Nick Abrams and defensive back Kyron Jones; BYU out Bott Mulitalo, Sione Moa, Reggie Frischknecht, Vincent Tautau and Trevin Ostler, with Bodie Schoonover doubtful.",
+  "numbers": "Georgia are the top seed and SEC champions, with one loss, at Auburn in October, and opened 17-point favourites. BYU are the eighth seed and beat Indiana 31-21 in the first round.",
+  "pick": "Georgia Bulldogs",
+  "reads": 2,
+  "reason": "Top seed Georgia have no major absences for the Peach Bowl, while BYU lose their starting right tackle and four others.",
+  "sources": [
+   {
+    "title": "Georgia's initial availability report ahead of Peach Bowl vs BYU",
+    "url": "https://saturdaydownsouth.com/news/college-football/georgias-initial-availability-report-released-ahead-of-peach-bowl-playoff-quarterfinal-vs-byu"
+   },
+   {
+    "title": "BYU injury report ahead of Peach Bowl against Georgia",
+    "url": "https://deseret.com/sports/2026/12/29/byu-cougars-football-injury-report-ahead-of-peach-bowl-against-georgia"
+   },
+   {
+    "title": "No. 8 BYU enters Peach Bowl as 17-point underdog against No. 1 Georgia",
+    "url": "https://kutv.com/news/local/no-8-byu-enters-peach-bowl-as-17-point-underdog-against-no-1-georgia"
+   }
+  ],
+  "sport": "cfb",
+  "start": "2027-01-01T21:00:00Z"
+ },
+ "football|middlesbrough|preston north end": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "Preston North End",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Middlesbrough",
+  "news": "Middlesbrough without Will Lankshear, Connor Barron, Peart-Harris and Pukstas; Preston without Callum Lang, Harry Clarke and Pol Valentin, with Kenny, Gibbs and Lindsay doubtful or out.",
+  "numbers": "Middlesbrough are first on 48 points from 24 games, nine wins and three draws at home, four wins in their last six. Preston are bottom on 19 points, though they won 6-0 at West Brom on Tuesday.",
+  "pick": "Middlesbrough",
+  "reads": 2,
+  "reason": "Middlesbrough top the Championship unbeaten at home and have won three of four without Lankshear; Preston are bottom with eight players out.",
+  "sources": [
+   {
+    "title": "Middlesbrough vs Preston prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html"
+   },
+   {
+    "title": "Middlesbrough vs Preston full squads and predicted XIs",
+    "url": "https://starting11.com/fixtures/middlesbrough-vs-preston-20270101"
+   },
+   {
+    "title": "Middlesbrough vs Preston preview, team news, prediction",
+    "url": "https://www.thestatszone.com/middlesbrough-vs-preston-preview-team-news-prediction-256763"
+   }
+  ],
+  "sport": "football",
+  "start": "2027-01-01T15:00:00Z"
+ },
  "nba|new orleans pelicans|los angeles lakers": {
   "at": "2026-12-31T20:44:08Z",
   "away": "Los Angeles Lakers",
@@ -27,6 +85,41 @@
   ],
   "sport": "nba",
   "start": "2027-01-01T01:00:00Z"
+ },
+ "nba|washington wizards|san antonio spurs": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "San Antonio Spurs",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "rotation"
+  ],
+  "home": "Washington Wizards",
+  "news": "Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance; Washington without Anthony Davis after his trade, with Porzingis, George and Green out and Sarr questionable.",
+  "numbers": "San Antonio are 30-6, best in the league, on a seven-game winning run and 17-19 on the road. Washington are 12-22, 14th in the East, and lost three of their last five.",
+  "pick": "San Antonio Spurs",
+  "reads": 2,
+  "reason": "San Antonio play the second night of a back-to-back after winning at Charlotte, though they have won seven straight without Fox.",
+  "sources": [
+   {
+    "title": "Spurs vs. Wizards preview: will Wembanyama play",
+    "url": "https://www.ibtimes.com.au/wembanyama-spurs-wizards-new-years-day-preview-1882625"
+   },
+   {
+    "title": "Spurs vs. Wizards: how to watch, who's starting, who's out",
+    "url": "https://sports.yahoo.com/nba/articles/spurs-vs-wizards-watch-game-192939432.html"
+   },
+   {
+    "title": "Spurs vs. Wizards time, TV and stream",
+    "url": "https://khey1380.iheart.com/content/2027-01-01-spurs-vs-wizards-time-tv-stream-jan-1/"
+   },
+   {
+    "title": "Report: Spurs' Fox to miss several weeks with hamstring strain",
+    "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-01T22:00:00Z"
  },
  "ncaab|butler bulldogs|uconn huskies": {
   "at": "2026-12-31T20:44:08Z",
@@ -98,6 +191,92 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-01T01:00:00Z"
+ },
+ "ncaab|marist red foxes|canisius golden griffins": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "Canisius Golden Griffins",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "home": "Marist Red Foxes",
+  "news": "nothing significant",
+  "numbers": "Marist are 4-9 and 0-3 in the MAAC, 3-2 at home, with one win in six. Canisius are 4-10, 0-2 in the MAAC and 1-6 on the road, beaten in their last seven.",
+  "pick": "Marist Red Foxes",
+  "reads": 2,
+  "reason": "Marist have won one of their last six, are winless in the MAAC and on a three-game losing run, though Canisius have lost seven straight.",
+  "sources": [
+   {
+    "title": "Canisius vs Marist basketball prediction and pick",
+    "url": "https://bangthebook.com/canisius-golden-griffins-vs-marist-red-foxes-prediction-2027-01-01/"
+   },
+   {
+    "title": "Marist vs. Canisius: start time, streaming, how to watch",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/31/marist-vs-canisius-start-time-streaming-live-tv-channel-how-to-watch/"
+   },
+   {
+    "title": "Marist basketball schedule, scores and stats 2026-27",
+    "url": "https://thecourtauthority.com/teams/marist/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T19:00:00Z"
+ },
+ "ncaab|murray state racers|drake bulldogs": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "Drake Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Murray State Racers",
+  "news": "nothing significant",
+  "numbers": "Murray State are 14-1, 3-0 in the Missouri Valley and 8-0 at home on a nine-game winning run. Drake are 8-7, 2-1 in the league and 1-3 away, beaten at Indiana State on Tuesday.",
+  "pick": "Murray State Racers",
+  "reads": 2,
+  "reason": "Murray State are 14-1, unbeaten at home and in the Valley, on nine straight wins, and beat UIC by 38 on Tuesday.",
+  "sources": [
+   {
+    "title": "Second half statement leads Racers past UIC",
+    "url": "https://goracers.com/news/2026/12/29/mens-basketball-second-half-statement-leads-racers-past-uic"
+   },
+   {
+    "title": "Men's basketball preview: Indiana State and Murray State",
+    "url": "https://godrakebulldogs.com/news/2026/12/28/mens-basketball-preview-indiana-state-murray-state.aspx"
+   },
+   {
+    "title": "Drake Bulldogs at Murray State Racers",
+    "url": "https://www.sportbusy.com/games/ncaam/14526537-drake-bulldogs-at-murray-state-racers-2027-01-01/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T21:00:00Z"
+ },
+ "ncaab|siena saints|iona gaels": {
+  "at": "2027-01-01T06:44:28Z",
+  "away": "Iona Gaels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Siena Saints",
+  "news": "nothing significant",
+  "numbers": "Siena are 11-4 and 3-0 in the MAAC, winners over Fairfield on Tuesday. Iona are 6-9 and 2-1 in the MAAC, beaten by Merrimack on Tuesday.",
+  "pick": "Siena Saints",
+  "reads": 2,
+  "reason": "Siena are unbeaten in the MAAC on a five-game home winning run; Iona are 6-9 and have lost eight straight on the road.",
+  "sources": [
+   {
+    "title": "Siena vs. Iona prediction, picks, odds and best bets",
+    "url": "https://www.bleachernation.com/picks/2026/12/31/siena-vs-iona-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
+   },
+   {
+    "title": "How to watch Siena Saints vs. Iona Gaels",
+    "url": "https://www.bleachernation.com/how-to-watch/2026/12/31/how-to-watch-siena-saints-vs-iona-gaels-live-stream-or-on-tv/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-01T20:00:00Z"
  },
  "ncaab|southern indiana screaming eagles|tennessee state tigers": {
   "at": "2026-12-31T20:45:38Z",
