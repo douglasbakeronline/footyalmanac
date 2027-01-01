@@ -1,30 +1,66 @@
 {
  "Georgia Bulldogs v BYU Cougars|Georgia Bulldogs": {
-  "at": "2027-01-01T06:44:28Z",
-  "by": "desk",
+  "at": "2027-01-01T13:43:05Z",
   "call": "banker",
   "flags": [],
-  "model": "desk",
-  "news": "Georgia out linebackers AJ Kruah and Nick Abrams and defensive back Kyron Jones; BYU out Bott Mulitalo, Sione Moa, Reggie Frischknecht, Vincent Tautau and Trevin Ostler, with Bodie Schoonover doubtful.",
-  "numbers": "Georgia are the top seed and SEC champions, with one loss, at Auburn in October, and opened 17-point favourites. BYU are the eighth seed and beat Indiana 31-21 in the first round.",
-  "reads": 2,
+  "model": "claude-haiku-5-5",
+  "news": "Georgia are out linebackers AJ Kruah and Nick Williams and safety Kyron Jones, with Amaris Williams questionable; Nate Frazier is listed as available. BYU are without Mulitalo, Tautua, Saleapaga and others, with Bodie Schoonover doubtful.",
+  "numbers": "Georgia are 12-1 and the No. 1 seed; BYU are 11-2 and the No. 8 seed. The sources I found give no points totals, goals for or against, or last-six records for either side, though Georgia allow 13.1 points per game.",
+  "reads": 3,
   "reason": "Top seed Georgia have no major absences for the Peach Bowl, while BYU lose their starting right tackle and four others.",
   "rule": 2,
   "sources": [
    {
-    "title": "Georgia's initial availability report ahead of Peach Bowl vs BYU",
-    "url": "https://saturdaydownsouth.com/news/college-football/georgias-initial-availability-report-released-ahead-of-peach-bowl-playoff-quarterfinal-vs-byu"
+    "title": "Georgia vs BYU live updates: Follow Peach Bowl in CFP quarterfinals - Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-byu-live-updates-110057610.html"
    },
    {
-    "title": "BYU injury report ahead of Peach Bowl against Georgia",
-    "url": "https://deseret.com/sports/2026/12/29/byu-cougars-football-injury-report-ahead-of-peach-bowl-against-georgia"
+    "title": "Georgia vs. BYU: Peach Bowl CFP Quarterfinal Odds, Predictions and Best Bets - Rotowire",
+    "url": "https://www.rotowire.com/cfootball/article/byu-vs-georgia-predictions-odds-picks-peach-bowl-155245"
    },
    {
-    "title": "No. 8 BYU enters Peach Bowl as 17-point underdog against No. 1 Georgia",
-    "url": "https://kutv.com/news/local/no-8-byu-enters-peach-bowl-as-17-point-underdog-against-no-1-georgia"
+    "title": "Georgia vs. BYU: Peach Bowl Preview, Time, TV and Pick - OnTap Sports Net",
+    "url": "https://ontapsportsnet.com/college/georgia-vs-byu-peach-bowl-preview-pick/"
+   },
+   {
+    "title": "BYU Dealt Double Blow Before Georgia Showdown - Heavy",
+    "url": "https://heavy.com/sports/college-football/byu-cougars/byu-bodie-schoonover-roger-saleapaga-georgia-injury/"
    }
   ],
   "verdict": "clear"
+ },
+ "Houston Rockets v Dallas Mavericks|Houston Rockets": {
+  "at": "2027-01-01T12:44:12Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Dallas without Irving, Lively, Washington and Jett Howard, with Cooper Flagg, Gafford and Caleb Martin doubtful; Houston list only Tari Eason questionable, Durant back.",
+  "numbers": "Houston 22-11 on three straight defeats, the last 106-105 to Golden State. Dallas 20-11 on five straight wins, the last 115-99 over Miami.",
+  "reads": 1,
+  "reason": "Houston at 22-11 have lost three straight and sit barely above a 20-11 Dallas, though the Mavericks lack Irving, Lively, Washington and probably Flagg.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Mavericks vs Rockets injury report, 1 Jan",
+    "url": "https://am1300thezone.iheart.com/content/2027-01-01-mavericks-vs-rockets-injury-report-jan-1/"
+   },
+   {
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
+   },
+   {
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "Legz: Mavericks v Rockets",
+    "url": "https://www.legz.com.au/nba/matches/5774/dallas-mavericks-v-houston-rockets"
+   }
+  ],
+  "verdict": "caution"
  },
  "Marist Red Foxes v Canisius Golden Griffins|Marist Red Foxes": {
   "at": "2027-01-01T06:44:28Z",
@@ -87,36 +123,31 @@
   "verdict": "clear"
  },
  "Milwaukee Bucks v Philadelphia 76ers|Philadelphia 76ers": {
-  "at": "2027-01-01T11:09:10Z",
-  "call": "doubt",
-  "flags": [
-   "travel"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "LeBron James and Joel Embiid are cleared after sitting Wednesday; VJ Edgecombe and Kentavious Caldwell-Pope are questionable, and Ariel Hukporti is out for the season. Bucks without Myles Turner, Jaime Jaquez Jr., Kyle Kuzma and Ryan Rollins.",
-  "numbers": "Philadelphia are 22-12, second in the East, scoring 111.7 and allowing 111.8 per game, and went 3-2 over their last five. Milwaukee are 5-30, 15th in the East, scoring 108.6 and allowing 119.8 per game, and have lost their last 10 (0-10).",
+  "at": "2027-01-01T12:44:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "76ers list Caldwell-Pope and Edgecombe questionable; Bucks without Myles Turner and Jaime Jaquez Jr., with Kuzma and Rollins out on Thursday.",
+  "numbers": "Philadelphia 22-12, lost at Phoenix on Wednesday. Milwaukee 5-29 on an eleven-game losing run.",
   "reads": 1,
-  "reason": "Sixers are far stronger (22-12 vs 5-30) and Bucks lost 12 straight, but Sixers played Phoenix on Dec 30 and play here Jan 1, with only one day between games.",
+  "reason": "LeBron James and Joel Embiid are off the injury report, while Milwaukee are 5-29, have lost eleven straight and play the second night of a back-to-back.",
   "rule": 2,
   "sources": [
    {
-    "title": "76ers vs. Bucks Preview: LeBron and Embiid Cleared, Injury Report, Odds",
-    "url": "https://www.ibtimes.com.au/76ers-bucks-preview-odds-injuries-january-1-1882619"
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
    },
    {
-    "title": "Sixers Standings 2026-27: Philadelphia 76ers Record",
-    "url": "https://standingstoday.com/nba/teams/philadelphia-76ers/"
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
    },
    {
-    "title": "Philadelphia 76ers: Table & Standings - 365Scores",
-    "url": "https://www.365scores.com/basketball/team/philadelphia-76ers-1306/standings"
-   },
-   {
-    "title": "76ers vs Bucks Prediction 1/1/2027",
-    "url": "https://scoregpt.app/ai-nba-predictions/philadelphia-76ers-vs-milwaukee-bucks-2027-01-01"
+    "title": "Legz: 76ers v Bucks",
+    "url": "https://www.legz.com.au/nba/matches/5773/philadelphia-76ers-v-milwaukee-bucks"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
  },
  "Murray State Racers v Drake Bulldogs|Murray State Racers": {
   "at": "2027-01-01T06:44:28Z",
@@ -146,50 +177,108 @@
   "verdict": "clear"
  },
  "Rider Broncs v Fairfield Stags|Fairfield Stags": {
-  "at": "2027-01-01T11:09:10Z",
-  "call": "banker",
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Fairfield reports no injuries; I found no Rider injury report, and no absences, rotation or coaching changes were reported for either side.",
-  "numbers": "Fairfield 9-5 overall and 1-2 in MAAC play, allowing about 68.8 points per game. Rider 3-11 overall and 1-2 in MAAC play, 2-2 at home, allowing about 79.7 points and losing its last three. Last-six results for both sides were not found.",
+  "at": "2027-01-01T12:44:12Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Fairfield 9-5, 1-2 MAAC, lost 79-72 to Siena on Tuesday, about 62 points a game away. Rider 3-11, 1-2 MAAC, three straight defeats, the last 70-61 to Quinnipiac.",
   "reads": 1,
-  "reason": "No flag applies: Fairfield reports no injuries, is 9-5 against Rider's 3-11, and Rider is on a three-game losing streak.",
+  "reason": "Fairfield are 9-5 against a 3-11 Rider on three straight defeats, but both are 1-2 in the MAAC and Fairfield score far less away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Fairfield visits Brisco and Rider - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/fairfield-visits-brisco-rider-092510634.html"
-   },
-   {
-    "title": "Fairfield Stags Injuries 2026-2027 - Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/fairfield-stags/injuries"
-   },
-   {
-    "title": "Fairfield vs. Rider Predictions - Jan. 1",
+    "title": "Fox The Gambler: Fairfield vs Rider predictions",
     "url": "https://foxphlgambler.iheart.com/content/2027-01-01-fairfield-vs-rider-predictions-jan-1/"
+   },
+   {
+    "title": "Bleacher Nation: Fairfield vs Rider",
+    "url": "https://www.bleachernation.com/how-to-watch/2027/01/01/fairfield-vs-rider-start-time-streaming-live-tv-channel-how-to-watch/"
    }
   ],
-  "verdict": "clear"
+  "verdict": "caution"
  },
  "Siena Saints v Iona Gaels|Siena Saints": {
-  "at": "2027-01-01T06:44:28Z",
+  "at": "2027-01-01T12:44:12Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Siena are 11-4 and 3-0 in the MAAC, winners over Fairfield on Tuesday. Iona are 6-9 and 2-1 in the MAAC, beaten by Merrimack on Tuesday.",
-  "reads": 2,
+  "numbers": "Siena 11-4, 3-0 MAAC, four wins in their last five including 79-72 at Fairfield. Iona 6-9, 2-1 MAAC, three straight road defeats at Charlotte, Saint Mary's and Merrimack.",
+  "reads": 3,
   "reason": "Siena are unbeaten in the MAAC on a five-game home winning run; Iona are 6-9 and have lost eight straight on the road.",
   "rule": 2,
   "sources": [
    {
-    "title": "Siena vs. Iona prediction, picks, odds and best bets",
-    "url": "https://www.bleachernation.com/picks/2026/12/31/siena-vs-iona-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
+    "title": "ESPN: Iona vs Siena",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921197/iona-siena"
    },
    {
-    "title": "How to watch Siena Saints vs. Iona Gaels",
-    "url": "https://www.bleachernation.com/how-to-watch/2026/12/31/how-to-watch-siena-saints-vs-iona-gaels-live-stream-or-on-tv/"
+    "title": "Bleacher Nation: Siena vs Iona prediction",
+    "url": "https://www.bleachernation.com/picks/2026/12/31/siena-vs-iona-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Toronto Raptors v LA Clippers|Toronto Raptors": {
+  "at": "2027-01-01T13:43:05Z",
+  "call": "avoid",
+  "flags": [
+   "absence"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Barnes (knee) and Leonard (knee) are out for Toronto, and Jackson-Davis (ankle) is also out, while the Clippers' Garland and Ingram were doubtful on a second night of a back-to-back.",
+  "numbers": "Raptors are 14-19, fourth in the Atlantic, on a two-game winning streak, and allow about 111 points a game. Clippers are 6-27, have lost four straight and have won only one of 17 road games, and allow more than 116 points a game; I could not confirm either side's exact last six results.",
+  "reads": 1,
+  "reason": "Scottie Barnes and Kawhi Leonard are out for Toronto, with Trayce Jackson-Davis also out, so the Raptors lack their top scorer and a star.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Clippers vs. Raptors (Jan 1, 2027) Live Score - ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors"
+   },
+   {
+    "title": "Preview: Los Angeles Clippers vs. Toronto Raptors: Player props, injury report and prediction",
+    "url": "https://www.sportsmole.co.uk/basketball/la-clippers/preview/los-angeles-clippers-vs-toronto-raptors-player-props-injury-report-and-prediction--nba_612287.html"
+   },
+   {
+    "title": "Clippers vs. Raptors Preview: Is Darius Garland Playing? Injury Report, Betting Odds, TV and Livestream",
+    "url": "https://www.ibtimes.com.au/raptors-clippers-first-three-game-winning-streak-1882623"
+   },
+   {
+    "title": "Toronto Raptors Scores, Stats and Highlights - ESPN",
+    "url": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Utah Jazz v Boston Celtics|Boston Celtics": {
+  "at": "2027-01-01T12:44:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Tatum and Mitchell Robinson questionable for rest, Devin Carter doubtful; Jazz without Bailey, Peterson, Nurkic, Hayes and Green.",
+  "numbers": "Boston 25-8 on thirteen straight wins. Utah 9-25, lost their last game.",
+  "reads": 1,
+  "reason": "Boston have won thirteen straight, and Utah are 9-25 without Ace Bailey, Darryn Peterson, Nurkic, Hayes and Josh Green.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "IBTimes: NBA injury report Friday",
+    "url": "https://www.ibtimes.com.au/nba-injury-report-cooper-flagg-lebron-james-jayson-tatum-1882584"
+   },
+   {
+    "title": "ESPN: NBA injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "Legz: Celtics v Jazz",
+    "url": "https://www.legz.com.au/nba/matches/5775/boston-celtics-v-utah-jazz"
    }
   ],
   "verdict": "clear"
