@@ -158,6 +158,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
  },
+ "ncaab|james madison dukes|troy trojans": {
+  "at": "2027-01-02T06:45:20Z",
+  "away": "Troy Trojans",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "James Madison Dukes",
+  "news": "nothing significant",
+  "numbers": "James Madison 12-4, 3-0 Sun Belt, 8-2 at home, won six straight; Troy 7-8, 1-2 Sun Belt, 1-3 away.",
+  "pick": "James Madison Dukes",
+  "reads": 1,
+  "reason": "James Madison have won six straight and are 3-0 in the Sun Belt, hosting a Troy side that is 7-8 and 1-3 away.",
+  "sources": [
+   {
+    "title": "Troy at James Madison, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526619-troy-trojans-at-james-madison-dukes-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
+ },
  "ncaab|lsu tigers|south carolina gamecocks": {
   "at": "2027-01-02T06:43:26Z",
   "away": "South Carolina Gamecocks",
@@ -178,6 +199,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T20:30:00Z"
+ },
+ "ncaab|queens university royals|eastern kentucky colonels": {
+  "at": "2027-01-02T06:45:20Z",
+  "away": "Eastern Kentucky Colonels",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Queens University Royals",
+  "news": "nothing significant",
+  "numbers": "Queens 9-8, 4-0 at home; Eastern Kentucky 7-8, 2-4 away; both 0-0 in the ASUN.",
+  "pick": "Queens University Royals",
+  "reads": 1,
+  "reason": "Queens are unbeaten at home at 4-0 and open ASUN play against an Eastern Kentucky side that is 2-4 away.",
+  "sources": [
+   {
+    "title": "Eastern Kentucky at Queens, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526656-eastern-kentucky-colonels-at-queens-royals-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
  },
  "ncaab|rider broncs|fairfield stags": {
   "at": "2027-01-01T20:43:46Z",
@@ -205,5 +247,51 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T00:00:00Z"
+ },
+ "ncaab|ucf knights|utah utes": {
+  "at": "2027-01-02T06:45:20Z",
+  "away": "Utah Utes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UCF Knights",
+  "news": "nothing significant",
+  "numbers": "UCF 8-6, 7-2 at home; Utah 7-7, 0-0 away; both 0-0 in the Big 12.",
+  "pick": "UCF Knights",
+  "reads": 1,
+  "reason": "UCF are 7-2 at home and open Big 12 play favoured by ten points against a Utah side that has not won away.",
+  "sources": [
+   {
+    "title": "Utah at UCF, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526562-utah-utes-at-ucf-knights-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
+ },
+ "rugby|zebre|glasgow warriors": {
+  "at": "2027-01-02T06:45:20Z",
+  "away": "Glasgow Warriors",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Zebre",
+  "news": "Glasgow make eight changes with Rory Darge, Matt Fagerson, Scott Cummings and Rory Sutherland among fifteen unavailable; Sione Tuipulotu captains.",
+  "numbers": "Glasgow 1st in the URC, beat Edinburgh 22-17 and Pau 43-12, lost 39-14 at Leinster; Zebre 16th.",
+  "pick": "Glasgow Warriors",
+  "reads": 1,
+  "reason": "Glasgow top the URC after winning at Edinburgh and have beaten bottom side Zebre in their last five meetings, despite a long injury list.",
+  "sources": [
+   {
+    "title": "Eight changes ahead of Zebre Parma trip",
+    "url": "https://glasgowwarriors.org/news-and-features/eight-changes-ahead-of-zebre-parma-trip/"
+   },
+   {
+    "title": "Zebre v Glasgow, 2 Jan 2027",
+    "url": "https://www.rugbypass.com/live/glasgow-vs-zebre/?g=951246"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2027-01-02T15:00:00Z"
  }
 }
