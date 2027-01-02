@@ -116,6 +116,48 @@
   "sport": "nba",
   "start": "2027-01-02T02:30:00Z"
  },
+ "ncaab|baylor bears|kansas state wildcats": {
+  "at": "2027-01-02T06:51:28Z",
+  "away": "Kansas State Wildcats",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Baylor Bears",
+  "news": "nothing significant",
+  "numbers": "Baylor 10-3, 8-0 at home; Kansas State 8-6, 0-1 away; both 0-0 in the Big 12.",
+  "pick": "Baylor Bears",
+  "reads": 1,
+  "reason": "Baylor are 8-0 at home and open Big 12 play favoured by fourteen points against a Kansas State side yet to win away.",
+  "sources": [
+   {
+    "title": "Kansas State at Baylor, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526565-kansas-state-wildcats-at-baylor-bears-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T17:00:00Z"
+ },
+ "ncaab|duke blue devils|california golden bears": {
+  "at": "2027-01-02T06:51:28Z",
+  "away": "California Golden Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Duke Blue Devils",
+  "news": "nothing significant",
+  "numbers": "Duke 12-2, 1-0 ACC, 6-1 at home, won nine straight; California 11-4, 0-1 ACC, 1-1 away, lost last game.",
+  "pick": "Duke Blue Devils",
+  "reads": 1,
+  "reason": "Duke have won nine straight and are 1-0 in the ACC, hosting a California side that lost its ACC opener last time out.",
+  "sources": [
+   {
+    "title": "California at Duke, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526602-california-berkeley-golden-bears-at-duke-blue-devils-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:15:00Z"
+ },
  "ncaab|eastern illinois panthers|tennessee state tigers": {
   "at": "2027-01-02T06:43:26Z",
   "away": "Tennessee State Tigers",
@@ -268,6 +310,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T21:00:00Z"
+ },
+ "ncaab|vcu rams|duquesne dukes": {
+  "at": "2027-01-02T06:51:28Z",
+  "away": "Duquesne Dukes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "VCU Rams",
+  "news": "nothing significant",
+  "numbers": "VCU score 82.5 and allow 68.9 a game; Duquesne score 71.4 and allow 70.3.",
+  "pick": "VCU Rams",
+  "reads": 1,
+  "reason": "VCU host Duquesne as fourteen-point favourites, scoring eleven more points a game while allowing slightly fewer.",
+  "sources": [
+   {
+    "title": "Duquesne at VCU matchup stats",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/dukes-rams-2027-01-02/stats"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T17:30:00Z"
  },
  "rugby|zebre|glasgow warriors": {
   "at": "2027-01-02T06:45:20Z",
