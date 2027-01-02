@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2027-01-02-sports-check-helper-tests: tests for sports_check's helpers, no bug found (tag pending)
+
+**What changed:** 18 unit tests for `sports_check.py`'s helpers (`game_of` both API shapes, `_total`, `match` time window and swapped sides, `near_games`, `_sim`, `_load` / `_write`, `_doubt`, `disagreements`). Also fixes `tests/test_seasons.py`: `test_roll_changes_only_stale_entries` rolled every real league to 25 Oct 2026 and never rolled back, so `Today.test_every_competition` failed on 1-2 Jan 2027 (calendar leagues read 2026); it now calls `E.roll_seasons()` afterwards. Tests only; no production code change.
+**Evidence:** the module is the integrity check's second source for staked US-sport and rugby results and had only end-to-end tests. All 18 new tests pass against the unchanged code; the full suite passes.
+**Files:** `tests/test_sports_check_helpers.py`, `tests/test_seasons.py`, `RELEASES.md`.
+**Not changed:** `sports_check.py`, the model, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.

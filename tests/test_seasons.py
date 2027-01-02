@@ -61,6 +61,7 @@ class Derivation(unittest.TestCase):
             self.assertEqual(E.roll_seasons(date(2026, 10, 25)), {})
         finally:
             del E.LEAGUES["zz.roll"]
+            E.roll_seasons()          # the calls above rolled every real league to 25 Oct 2026; put today back
 
 
 class Today(unittest.TestCase):
