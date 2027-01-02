@@ -355,6 +355,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
  },
+ "ncaab|houston christian huskies|incarnate word cardinals": {
+  "at": "2027-01-02T06:56:42Z",
+  "away": "Incarnate Word Cardinals",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Houston Christian Huskies",
+  "news": "nothing significant",
+  "numbers": "Houston Christian 9-5, 2-2 Southland, 5-1 at home, lost two straight; Incarnate Word 2-13, 1-3 Southland, 0-11 away.",
+  "pick": "Houston Christian Huskies",
+  "reads": 1,
+  "reason": "Houston Christian are 5-1 at home and host an Incarnate Word side that is 2-13 and has lost all eleven away games.",
+  "sources": [
+   {
+    "title": "Incarnate Word at Houston Christian, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526665-incarnate-word-cardinals-at-houston-christian-huskies-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:30:00Z"
+ },
  "ncaab|howard bison|south carolina state bulldogs": {
   "at": "2027-01-02T06:43:26Z",
   "away": "South Carolina State Bulldogs",
@@ -536,6 +557,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:00:00Z"
  },
+ "ncaab|northwestern state demons|lsu new orleans privateers": {
+  "at": "2027-01-02T06:56:42Z",
+  "away": "LSU New Orleans Privateers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Northwestern State Demons",
+  "news": "nothing significant",
+  "numbers": "Northwestern State 7-7, 3-1 Southland, 4-2 at home, won two straight; New Orleans 3-11, 0-4 Southland, 1-7 away, lost nine straight.",
+  "pick": "Northwestern State Demons",
+  "reads": 1,
+  "reason": "Northwestern State are 3-1 in the Southland and have won two straight, hosting a New Orleans side on a nine-game losing run.",
+  "sources": [
+   {
+    "title": "New Orleans at Northwestern State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526558-new-orleans-privateers-at-northwestern-state-demons-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:30:00Z"
+ },
  "ncaab|queens university royals|eastern kentucky colonels": {
   "at": "2027-01-02T06:45:20Z",
   "away": "Eastern Kentucky Colonels",
@@ -583,6 +625,51 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T00:00:00Z"
+ },
+ "ncaab|southeast missouri state redhawks|southern indiana screaming eagles": {
+  "at": "2027-01-02T06:56:42Z",
+  "away": "Southern Indiana Screaming Eagles",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Southeast Missouri State Redhawks",
+  "news": "nothing significant",
+  "numbers": "Southeast Missouri State 8-8, 1-0 OVC, 6-1 at home, won four straight; Southern Indiana 6-10, 0-1 OVC, 1-7 away.",
+  "pick": "Southeast Missouri State Redhawks",
+  "reads": 1,
+  "reason": "Southeast Missouri State have won four straight and are 6-1 at home, while Southern Indiana are 1-7 away.",
+  "sources": [
+   {
+    "title": "Southern Indiana at Southeast Missouri State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526629-southern-indiana-screaming-eagles-at-southeast-missouri-state-redhawks-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:30:00Z"
+ },
+ "ncaab|stephen f. austin lumberjacks|se louisiana lions": {
+  "at": "2027-01-02T06:56:42Z",
+  "away": "SE Louisiana Lions",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "home": "Stephen F. Austin Lumberjacks",
+  "news": "nothing significant",
+  "numbers": "Stephen F. Austin 8-6, 1-3 Southland, 4-2 at home, lost four straight; SE Louisiana 6-9, 3-1 Southland, 2-9 away, lost two straight.",
+  "pick": "Stephen F. Austin Lumberjacks",
+  "reads": 1,
+  "reason": "Stephen F. Austin have lost four straight and are 1-3 in the Southland, while SE Louisiana sit 3-1 in the league.",
+  "sources": [
+   {
+    "title": "SE Louisiana at Stephen F. Austin, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526589-southeastern-louisiana-lions-at-stephen-f-austin-lumberjacks-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T22:30:00Z"
  },
  "ncaab|syracuse orange|georgia tech yellow jackets": {
   "at": "2027-01-02T06:54:12Z",
