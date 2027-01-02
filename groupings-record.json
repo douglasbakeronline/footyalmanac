@@ -1,5 +1,5 @@
 {
- "graded": "2027-01-02T12:15:54Z",
+ "graded": "2027-01-02T14:22:20Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -763,12 +763,12 @@
    "zModel": 1.24
   },
   "caution": {
-   "legs": 175,
-   "landed": 131,
-   "rate": 0.7486,
-   "model": 0.7761,
-   "fair": 0.7409,
-   "zModel": -0.91
+   "legs": 176,
+   "landed": 132,
+   "rate": 0.75,
+   "model": 0.7764,
+   "fair": 0.7413,
+   "zModel": -0.87
   },
   "against": {
    "legs": 38,
@@ -788,12 +788,12 @@
     "zModel": 1.46
    },
    "caution": {
-    "legs": 134,
-    "landed": 106,
-    "rate": 0.791,
-    "model": 0.7861,
-    "fair": 0.7621,
-    "zModel": 0.15
+    "legs": 135,
+    "landed": 107,
+    "rate": 0.7926,
+    "model": 0.7863,
+    "fair": 0.7625,
+    "zModel": 0.18
    },
    "against": {
     "legs": 38,

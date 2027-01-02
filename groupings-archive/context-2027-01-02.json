@@ -70,26 +70,30 @@
   "verdict": "clear"
  },
  "Baylor Bears v Kansas State Wildcats|Baylor Bears": {
-  "at": "2027-01-02T06:51:28Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Baylor 10-3, 8-0 at home; Kansas State 8-6, 0-1 away; both 0-0 in the Big 12.",
-  "reads": 1,
+  "numbers": "Baylor are 10-3 with losses only to Texas, Gonzaga and TCU; Kansas State are 8-6.",
+  "reads": 2,
   "reason": "Baylor are 8-0 at home and open Big 12 play favoured by fourteen points against a Kansas State side yet to win away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Kansas State at Baylor, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526565-kansas-state-wildcats-at-baylor-bears-2027-01-02/"
+    "title": "MBB Opens Big 12 Play Against Kansas State in Waco",
+    "url": "https://baylorbears.com/news/2027/1/1/mens-basketball-mbb-opens-big-12-play-against-kansas-state-in-waco"
+   },
+   {
+    "title": "Kansas State vs. Baylor prediction",
+    "url": "https://www.dimers.com/cbb/news/kansas-state-vs-baylor-prediction-01-02-2027-ac"
    }
   ],
   "verdict": "clear"
  },
  "Binghamton Bearcats v Vermont Catamounts|Vermont Catamounts": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -97,30 +101,35 @@
   ],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Vermont 6-10, 3-5 away; Binghamton 9-6, 4-0 at home; both 0-0 in the America East.",
-  "reads": 1,
+  "numbers": "Vermont are 6-10 after beating Western New England 78-53; Binghamton are 9-6 after beating Marywood 88-59.",
+  "reads": 2,
   "reason": "Vermont are 6-10 and visit a Binghamton side with the better record and unbeaten at home, though Vermont are eight-point favourites.",
   "rule": 2,
   "sources": [
    {
-    "title": "Vermont at Binghamton, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526661-vermont-catamounts-at-binghamton-bearcats-2027-01-02/"
+    "title": "Men's Basketball Opens Conference Play at Binghamton Saturday Afternoon",
+    "url": "https://uvmathletics.com/news/2027/1/1/mens-basketball-opens-conference-play-at-binghamton-saturday-afternoon.aspx"
    }
   ],
   "verdict": "caution"
  },
  "Bordeaux Begles v Perpignan|Bordeaux Begles": {
-  "at": "2027-01-02T07:06:02Z",
+  "at": "2027-01-02T12:45:46Z",
   "by": "desk",
   "call": null,
   "flags": [],
   "model": "desk",
-  "news": "not found",
-  "numbers": "not found",
-  "reads": 1,
-  "reason": "No reliable current Top 14 table, December results or team selection could be found for this fixture.",
+  "news": "Bordeaux start Jalibert at fly-half and Penaud at centre, with Lucu among the replacements; Perpignan start Garbisi.",
+  "numbers": "No current Top 14 table or results for either side were found.",
+  "reads": 2,
+  "reason": "Bordeaux name Jalibert and Penaud to start, but no current table or recent results for either side could be found.",
   "rule": 2,
-  "sources": [],
+  "sources": [
+   {
+    "title": "Top 14 - Les compos de la 14e journ\u00e9e du 2 et 3 janvier 2027",
+    "url": "https://www.allrugby.com/news/top-14-2027-j14-compos-3969.html"
+   }
+  ],
   "verdict": "unread"
  },
  "Bryant Bulldogs v Maine Black Bears|Bryant Bulldogs": {
@@ -182,39 +191,47 @@
   "verdict": "unread"
  },
  "Coastal Carolina Chanticleers v UL Monroe Warhawks|Coastal Carolina Chanticleers": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Coastal Carolina 8-8, 2-1 Sun Belt, 5-3 at home, lost two straight; UL Monroe 3-13, 1-2 Sun Belt, 1-9 away, lost two straight.",
-  "reads": 1,
+  "numbers": "Coastal Carolina are 8-8, 5-3 at home, and lost 86-68 to Louisiana Tech last time; UL Monroe are 3-13 and lost 68-61 to Old Dominion.",
+  "reads": 2,
   "reason": "Coastal Carolina are 2-1 in the Sun Belt and host a UL Monroe side that is 3-13 and 1-9 away.",
   "rule": 2,
   "sources": [
    {
-    "title": "UL Monroe at Coastal Carolina, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526622-louisiana-monroe-warhawks-at-coastal-carolina-chanticleers-2027-01-02/"
+    "title": "UL Monroe at Coastal Carolina: storylines, stats and series",
+    "url": "https://spottingboards.com/preview/324/2433?league=mens"
+   },
+   {
+    "title": "UL Monroe vs Coastal Carolina prediction",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2027/ul-monroe-warhawks-vs-coastal-carolina-chanticleers-prediction-1-2-2027-college-basketball-picks-best-bets-odds.html"
    }
   ],
   "verdict": "clear"
  },
  "Duke Blue Devils v California Golden Bears|Duke Blue Devils": {
-  "at": "2027-01-02T06:51:28Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Duke 12-2, 1-0 ACC, 6-1 at home, won nine straight; California 11-4, 0-1 ACC, 1-1 away, lost last game.",
-  "reads": 1,
+  "news": "Patrick Ngongba is out with an ankle injury and Maxime Meyer is out for the season; Duke have already won without both.",
+  "numbers": "Duke are 12-2 and 1-0 in the ACC after an 80-60 win at Georgia Tech; Cal are 11-4 and 0-1 after losing at North Carolina.",
+  "reads": 2,
   "reason": "Duke have won nine straight and are 1-0 in the ACC, hosting a California side that lost its ACC opener last time out.",
   "rule": 2,
   "sources": [
    {
-    "title": "California at Duke, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526602-california-berkeley-golden-bears-at-duke-blue-devils-2027-01-02/"
+    "title": "No. 6 Duke eyes 1,000th win at Cameron Indoor vs. Cal",
+    "url": "https://fieldlevelmedia.com/ncaab/no-6-duke-eyes-1000th-win-at-cameron-indoor-vs-cal/"
+   },
+   {
+    "title": "Duke basketball vs. Cal: how to watch, odds, injuries",
+    "url": "https://balldurham.com/duke-basketball-vs-cal-how-to-watch-odds-injuries-more-for-acc-home-opener"
    }
   ],
   "verdict": "clear"
@@ -239,32 +256,32 @@
   "verdict": "clear"
  },
  "Edinburgh v Benetton Treviso|Edinburgh": {
-  "at": "2027-01-02T07:06:02Z",
+  "at": "2027-01-02T12:45:46Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
    "other"
   ],
   "model": "desk",
-  "news": "Ewan Ashman out after a failed head assessment and Glen Young with a shoulder injury; five changes in all.",
-  "numbers": "Edinburgh 4th on 27 points and three from three at home in the URC; Benetton beat them in October.",
-  "reads": 1,
+  "news": "Edinburgh start Darcy Graham, Duhan van der Merwe and Liam McConnell; no new absences reported.",
+  "numbers": "Edinburgh are fourth on 27 points from eight and unbeaten at home in the URC; Benetton are ninth on 22 and unbeaten in five.",
+  "reads": 2,
   "reason": "Edinburgh have lost three in a row, to Vannes, Connacht and Glasgow, and are without Ewan Ashman and Glen Young, though unbeaten at home.",
   "rule": 2,
   "sources": [
    {
-    "title": "Richardson and Rae start in 2027 opener",
-    "url": "https://edinburghrugby.org/news-and-features/richardson-and-rae-start-in-2027-opener/"
+    "title": "Match preview: Edinburgh Rugby vs Benetton",
+    "url": "https://scottishrugby.org/news-and-features/match-preview-edinburgh-rugby-vs-benetton/"
    },
    {
-    "title": "Edinburgh v Benetton teams",
-    "url": "https://www.rugbypass.com/live/benetton-vs-edinburgh/teams/?g=951249"
+    "title": "Edinburgh Rugby v Benetton Rugby lineup",
+    "url": "https://www.ultimaterugby.com/www/vhosts/ultimaterugby.com/app/public/index.php/match/edinburgh-rugby-vs-benetton-rugby-at-hive-stadium-2nd-jan-2027/100054/lineup"
    }
   ],
   "verdict": "caution"
  },
  "Florida A&M Rattlers v Bethune-Cookman Wildcats|Bethune-Cookman Wildcats": {
-  "at": "2027-01-02T07:06:02Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -272,14 +289,14 @@
   ],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Bethune-Cookman 2-12, 1-11 away; Florida A&M 0-14, 0-2 at home; both 0-0 in the SWAC.",
-  "reads": 1,
+  "numbers": "Bethune-Cookman are 2-12 with one road win at North Texas; Florida A&M are 0-14 and lost 84-74 at home to Thomas on Wednesday.",
+  "reads": 2,
   "reason": "Bethune-Cookman are 2-12 with one away win, though they face a Florida A&M side still without a win at 0-14.",
   "rule": 2,
   "sources": [
    {
-    "title": "Bethune-Cookman at Florida A&M, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526557-bethune-cookman-wildcats-at-florida-a-m-rattlers-2027-01-02/"
+    "title": "Old Foes Open SWAC Season in Tallahassee",
+    "url": "https://famuathletics.com/news/2027/1/1/mens-basketball-old-foes-open-swac-season-in-tallahassee.aspx"
    }
   ],
   "verdict": "caution"
@@ -299,6 +316,29 @@
    {
     "title": "Incarnate Word at Houston Christian, 2 Jan 2027",
     "url": "https://www.sportbusy.com/games/ncaam/14526665-incarnate-word-cardinals-at-houston-christian-huskies-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Houston Cougars v TCU Horned Frogs|Houston Cougars": {
+  "at": "2027-01-02T12:53:14Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Houston are 13-1, their only loss to LSU; TCU are 12-2 and have won eight of their last nine.",
+  "reads": 1,
+  "reason": "Houston are 13-1 and have won their last nine at home, though TCU arrive on a seven-game winning run.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "PREVIEW: Men's Basketball Opens Big 12 Conference Play",
+    "url": "https://uhcougars.com/news/2027/1/1/mens-basketball-preview-3-3-mens-basketball-opens-big-12-conference-play"
+   },
+   {
+    "title": "TCU Basketball vs. No. 3 Houston Preview",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/tcu-basketball-vs-no-3-140007158.html"
    }
   ],
   "verdict": "clear"
@@ -356,98 +396,244 @@
   "verdict": "unread"
  },
  "James Madison Dukes v Troy Trojans|James Madison Dukes": {
-  "at": "2027-01-02T06:45:20Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant",
-  "numbers": "James Madison 12-4, 3-0 Sun Belt, 8-2 at home, won six straight; Troy 7-8, 1-2 Sun Belt, 1-3 away.",
-  "reads": 1,
+  "news": "James Madison played their last game without Cavan Reilly; Troy's Sam Walters missed their last game.",
+  "numbers": "James Madison are 12-4 and won their last five, including Arkansas State 96-93; Troy are 7-8 and 3-2 in their last five.",
+  "reads": 2,
   "reason": "James Madison have won six straight and are 3-0 in the Sun Belt, hosting a Troy side that is 7-8 and 1-3 away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Troy at James Madison, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526619-troy-trojans-at-james-madison-dukes-2027-01-02/"
+    "title": "Troy vs. James Madison Prediction & Preview",
+    "url": "https://basketballquant.com/game/401911968"
+   },
+   {
+    "title": "James Madison vs. Troy prediction",
+    "url": "https://rosterindex.com/games/basketball/373344?season=2027"
    }
   ],
   "verdict": "clear"
  },
  "Kansas Jayhawks v West Virginia Mountaineers|Kansas Jayhawks": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Kansas 12-2, 7-0 at home; West Virginia 12-2, 8-0 at home and no away games; both 0-0 in the Big 12.",
-  "reads": 1,
+  "news": "Kansas are without Grant Mordini and Dennis Parker; West Virginia's Finley Bizjack is doubtful and Lorient and Buchanan are expected to miss out.",
+  "numbers": "Both sides are 12-2; West Virginia have won eight straight and Kansas won the November meeting 86-82.",
+  "reads": 2,
   "reason": "Kansas are 7-0 at Allen Fieldhouse and eight-point favourites over a West Virginia side yet to win away.",
   "rule": 2,
   "sources": [
    {
-    "title": "West Virginia at Kansas, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526561-west-virginia-mountaineers-at-kansas-jayhawks-2027-01-02/"
+    "title": "Kansas Jayhawks get huge Melvin Council Jr. injury update",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-huge-melvin-council-033348340.html"
+   },
+   {
+    "title": "West Virginia vs. Kansas preview",
+    "url": "https://www.wvsportsnation.com/west-virginia-vs-kansas-preview-can-wvu-avenge-its-november-loss-in-lawrence/"
    }
   ],
   "verdict": "clear"
  },
  "LSU Tigers v South Carolina Gamecocks|LSU Tigers": {
-  "at": "2027-01-02T06:43:26Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant",
-  "numbers": "LSU 13-0, 9-0 at home; South Carolina 12-2, 1-0 away; both 0-0 in the SEC.",
-  "reads": 1,
+  "news": "Head coach Will Wade misses his second game under an agreement with the SEC; no player injuries reported.",
+  "numbers": "LSU are 13-0 with wins over Houston and Gonzaga; South Carolina are 11-2 and open SEC play on the road.",
+  "reads": 2,
   "reason": "LSU are unbeaten at 13-0 and 9-0 at home, and open SEC play favoured by twelve points against South Carolina.",
   "rule": 2,
   "sources": [
    {
-    "title": "South Carolina at LSU, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526652-south-carolina-gamecocks-at-lsu-tigers-2027-01-02/"
+    "title": "South Carolina Men Face LSU in Baton Rouge Today",
+    "url": "https://www.herecolumbia.com/2027/01/02/baton-rouge-la-south-carolina-men-lsu-preview-jan-2/"
+   },
+   {
+    "title": "South Carolina Gets Its Biggest Test Yet In Baton Rouge",
+    "url": "https://fanrecap.com/south-carolina-gamecocks/south-carolina-gets-its-biggest-test-yet-in-baton-rouge--pyJlL"
    }
   ],
   "verdict": "clear"
  },
  "Leicester Tigers v Exeter Chiefs|Leicester Tigers": {
-  "at": "2027-01-02T07:06:02Z",
+  "at": "2027-01-02T12:45:46Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Exeter without Harry Wilson, serving a four-match ban; no Leicester absences reported.",
-  "numbers": "Exeter's own preview has Leicester top of the Premiership; Exeter have taken nine points from their last three rounds, two draws and a win.",
-  "reads": 1,
+  "news": "Cameron Henderson returns for Leicester; Exeter lose Harry Wilson to a four-match ban and make four backline changes.",
+  "numbers": "Leicester are first on 32 points from eight, six wins; Exeter are eighth on 19, two wins and two draws.",
+  "reads": 2,
   "reason": "Leicester won 27-12 at Bath last time and host an Exeter side without Harry Wilson, banned after his red card against Saracens.",
   "rule": 2,
   "sources": [
    {
-    "title": "Chiefs open the New Year at Welford Road",
+    "title": "Team news: two changes for visit of Exeter",
+    "url": "https://www.leicestertigers.com/news/team-news-two-changes-for-visit-of-exeter"
+   },
+   {
+    "title": "Team news: Chiefs open the new year at Welford Road",
     "url": "https://www.exeterchiefs.co.uk/news/team-news-chiefs-open-the-new-year-at-welford-road"
    },
    {
-    "title": "Leicester v Exeter, 2 Jan 2027",
-    "url": "https://www.rugbypass.com/fr/live/exeter-chiefs-vs-leicester/?g=952988"
+    "title": "Chiefs aim to start New Year with a bang",
+    "url": "https://www.thepost.uk.com/sport/exeter-chiefs-leicester-tigers-rugby-union-sport-1963855"
    }
   ],
   "verdict": "clear"
  },
- "Michigan Wolverines v Washington Huskies|Michigan Wolverines": {
-  "at": "2027-01-02T06:54:12Z",
+ "Leinster v Ulster|Leinster": {
+  "at": "2027-01-02T12:56:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Leinster rotate under the IRFU's player management with Snyman, Boyle and Furlong on the bench; Ulster lose four to injury but welcome back Juarno Augustus.",
+  "numbers": "Leinster are second, four points clear of seventh-placed Ulster; Ulster have won their last four in all competitions.",
+  "reads": 1,
+  "reason": "Second-placed Leinster make eleven changes after losing 24-7 at Munster, and host a seventh-placed Ulster side missing Stockdale, Timoney, Murphy and Baloucoune.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Leinster must react to Munster setback to end Ulster's winning streak",
+    "url": "https://www.irishtimes.com/sport/rugby/2027/01/01/leinster-must-react-to-munster-setback-to-end-ulsters-winning-streak/"
+   },
+   {
+    "title": "RG Snyman: Huge Leinster boost as Cullen makes 11 changes",
+    "url": "https://www.sportsjoe.ie/rugby/rg-snyman-leinster-ulster-368513"
+   },
+   {
+    "title": "Leinster v Ulster line-ups",
+    "url": "https://dave.sport/news/leinster-v-ulster-line-ups-urc/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Liberty Flames v Delaware Blue Hens|Liberty Flames": {
+  "at": "2027-01-02T12:56:05Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Liberty are 10-4 with eight straight home wins; Delaware are 9-5 and have won five of six.",
+  "reads": 1,
+  "reason": "Liberty have won five straight and are 7-0 at home, hosting a Delaware side at 9-5 in the conference opener.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Liberty vs. Delaware: Flames Open CUSA Play",
+    "url": "https://www.aseaofred.com/liberty-vs-delaware-flames-open-cusa-play-looking-to-carry-momentum-into-the-new-year/"
+   },
+   {
+    "title": "Delaware vs Liberty Prediction & Pick",
+    "url": "https://www.thelowpost.com/teams/delaware/games/vs-liberty-2027-01-02"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Los Angeles Chargers v Kansas City Chiefs|Kansas City Chiefs": {
+  "at": "2027-01-02T12:57:22Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Kansas City are without Xavier Worthy and kicker Harrison Butker, with Sneed questionable; the Chargers lose Daiyan Henley and Teair Tart.",
+  "numbers": "Kansas City are 10-5, second in the AFC West, and beat San Francisco 20-9 last week; the Chargers are 3-12 and 0-7 at home, winning two of their last three.",
+  "reads": 1,
+  "reason": "Kansas City need a win to clinch a play-off place and visit a 3-12 Chargers side winless at home, with Mahomes fit.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Week 17 Chiefs vs. Chargers: Odds, Preview",
+    "url": "https://www.thespread.com/nfl-articles/chiefs-vs-chargers-odds-preview-january-2-2027/"
+   },
+   {
+    "title": "Kansas City Chiefs make updates to final injury report for Week 17",
+    "url": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-updates-final-203000398.html"
+   },
+   {
+    "title": "Five Things to Watch on Saturday",
+    "url": "https://www.chiefs.com/news/five-things-to-watch-on-saturday-chiefs-vs-chargers"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Louisville Cardinals v Stanford Cardinal|Louisville Cardinals": {
+  "at": "2027-01-02T12:53:14Z",
   "by": "desk",
   "call": null,
   "flags": [],
   "model": "desk",
   "news": "not found",
-  "numbers": "not found",
+  "numbers": "Stanford are 10-5, unbeaten at home and lost 60-49 at Notre Dame last time; Louisville's record was not found.",
   "reads": 1,
-  "reason": "No current records, form or team news for this game could be found.",
+  "reason": "Stanford's side could be read but nothing current on Louisville's record, form or team news was found.",
   "rule": 2,
-  "sources": [],
+  "sources": [
+   {
+    "title": "Men's Basketball Opens 2027 at Louisville",
+    "url": "https://gostanford.com/news/2026/12/31/mens-basketball-opens-2027-at-louisville"
+   }
+  ],
   "verdict": "unread"
+ },
+ "Michigan Wolverines v Washington Huskies|Michigan Wolverines": {
+  "at": "2027-01-02T12:43:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Michigan are 9-5 and 1-1 in the Big Ten, 6-4 in their last ten; Washington are 8-6 and 0-2, 4-6 in their last ten.",
+  "reads": 2,
+  "reason": "Michigan host a Washington side that is 0-2 in the Big Ten and 4-6 in its last ten, with no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Michigan faces conference rival Washington",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-faces-conference-rival-washington-092431751.html"
+   },
+   {
+    "title": "Game 15: Washington at Michigan Preview",
+    "url": "https://umhoops.com/2027/01/01/game-15-washington-at-michigan-preview/"
+   },
+   {
+    "title": "Washington vs. Michigan prediction",
+    "url": "https://dimers.com/cbb/news/washington-vs-michigan-prediction-01-02-2027-ac"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Montana State Bobcats v Northern Colorado Bears|Montana State Bobcats": {
+  "at": "2027-01-02T12:56:05Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Montana State are 8-6 and 1-1 in the Big Sky with three straight wins; Northern Colorado are 7-8 and 2-1 after losing at Montana.",
+  "reads": 1,
+  "reason": "Montana State are 7-0 at home and Northern Colorado 0-6 away, but the visitors sit above them in the Big Sky at 2-1.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bobcats Host Northern Colorado to Wrap Up Four-Game Homestand",
+    "url": "https://msubobcats.com/news/2027/1/1/mens-basketball-bobcats-host-northern-colorado-to-wrap-up-four-game-homestand"
+   }
+  ],
+  "verdict": "caution"
  },
  "Morgan State Bears v Maryland Eastern Shore Hawks|Morgan State Bears": {
   "at": "2027-01-02T06:55:45Z",
@@ -467,6 +653,25 @@
    }
   ],
   "verdict": "clear"
+ },
+ "NC State Wolfpack v Clemson Tigers|NC State Wolfpack": {
+  "at": "2027-01-02T12:57:22Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "No current records or results were found for either side.",
+  "reads": 1,
+  "reason": "Only betting lines could be read for this game; no records, form or team news for either side were found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Clemson vs. North Carolina State prediction",
+    "url": "https://www.dimers.com/cbb/news/clemson-vs-north-carolina-state-prediction-01-02-2027-ac"
+   }
+  ],
+  "verdict": "unread"
  },
  "NagaWorld v National Defense|NagaWorld": {
   "at": "2027-01-02T06:43:26Z",
@@ -533,48 +738,230 @@
   ],
   "verdict": "clear"
  },
- "Queens University Royals v Eastern Kentucky Colonels|Queens University Royals": {
-  "at": "2027-01-02T06:45:20Z",
+ "Oklahoma City Thunder v Utah Jazz|Oklahoma City Thunder": {
+  "at": "2027-01-02T12:53:14Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "model": "desk",
+  "news": "Holmgren, Jalen Williams, Cason Wallace and Thomas Sorber are out for Oklahoma City; Utah lack Darryn Peterson and Josh Green.",
+  "numbers": "Oklahoma City are 20-14, eighth in the West, eight wins in ten; Utah are 9-26, twelfth, eight losses in ten.",
+  "reads": 1,
+  "reason": "Oklahoma City have won five straight and Utah are on a back-to-back, but Chet Holmgren and Jalen Williams are both out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Oklahoma City Thunder vs. Utah Jazz",
+    "url": "https://www.sportsmole.co.uk/basketball/utah-jazz/preview/oklahoma-city-thunder-vs-utah-jazz-player-props-injury-report-and-prediction--nba_612348.html"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Oklahoma State Cowboys v Colorado Buffaloes|Oklahoma State Cowboys": {
+  "at": "2027-01-02T12:54:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Oklahoma State's Jordan Burks has missed the last three games; nothing reported for Colorado.",
+  "numbers": "Oklahoma State are 11-3 and eight wins in nine; Colorado are 8-6, 6-4 in their last ten and 0-1 on the road.",
+  "reads": 1,
+  "reason": "Oklahoma State are 9-0 at home and have won three straight without leading scorer Jordan Burks, hosting a Colorado side at 8-6.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Oklahoma State puts home win streak on the line against Colorado",
+    "url": "https://krmg.com/2027/01/02/oklahoma-state-puts-home-win-streak-on-the-line-against-colorado/"
+   },
+   {
+    "title": "Buffs Keep Shining In The Second Half Ahead Of League Play",
+    "url": "https://cubuffs.com/news/2027/1/1/mens-basketball-buffs-keep-shining-in-the-second-half-ahead-of-league-play"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Ole Miss Rebels v Georgia Bulldogs|Ole Miss Rebels": {
+  "at": "2027-01-02T12:57:22Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Queens 9-8, 4-0 at home; Eastern Kentucky 7-8, 2-4 away; both 0-0 in the ASUN.",
+  "numbers": "Ole Miss are 13-1; Georgia are 11-3 on a four-game winning run, all three losses in the four games before it.",
   "reads": 1,
+  "reason": "Ole Miss are 13-1 and ranked nineteenth, hosting a Georgia side at 11-3 in the SEC opener, with no injuries reported.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "No. 19 Ole Miss brings raised expectations into SEC opener vs. Georgia",
+    "url": "https://fieldlevelmedia.com/ncaab/no-19-ole-miss-brings-raised-expectations-into-sec-opener-vs-georgia/"
+   },
+   {
+    "title": "Bulldogs Begin SEC Play at Ole Miss",
+    "url": "https://georgiadogs.com/news/2027/1/1/mens-basketball-bulldogs-begin-sec-play-at-ole-miss"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Phoenix Suns v Sacramento Kings|Phoenix Suns": {
+  "at": "2027-01-02T12:53:14Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Dillon Brooks and Koa Peat are out for Phoenix and Dejounte Murray is cleared after flu; Sacramento's De'Andre Hunter is questionable.",
+  "numbers": "Phoenix are 18-16, tenth in the West and 8-2 in their last ten; Sacramento are 4-28, fifteenth, and lost their last six.",
+  "reads": 1,
+  "reason": "Phoenix have won three straight and host a Kings side on a six-game losing run, but sit only tenth in the West.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Kings vs Suns Preview, Injuries & Stats",
+    "url": "https://statchasers.com/nba/phoenix-suns-vs-sacramento-kings/2027-01-02/"
+   },
+   {
+    "title": "Phoenix Suns vs Sacramento Kings: Dejounte Murray Returns",
+    "url": "https://news-usa.today/phoenix-suns-sacramento-kings-dejounte-murray-returns-dillon-brooks/"
+   },
+   {
+    "title": "Kings at Suns: Sacramento Aims to Snap 6-Game Skid",
+    "url": "https://bytewire.news/kings-suns-sacramento-aims-snap-6-game-skid-phoenix/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Queens University Royals v Eastern Kentucky Colonels|Queens University Royals": {
+  "at": "2027-01-02T12:43:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Queens won their last game against Austin Peay and are unbeaten at home; Eastern Kentucky edged West Florida by a point and score far less away.",
+  "reads": 2,
   "reason": "Queens are unbeaten at home at 4-0 and open ASUN play against an Eastern Kentucky side that is 2-4 away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Eastern Kentucky at Queens, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526656-eastern-kentucky-colonels-at-queens-royals-2027-01-02/"
+    "title": "Eastern Kentucky at Queens prediction",
+    "url": "https://www.predictem.com/college-basketball/eastern-kentucky-at-queens-college-basketball-prediction/"
+   },
+   {
+    "title": "Eastern Kentucky vs. Queens University prediction",
+    "url": "https://www.dimers.com/cbb/news/eastern-kentucky-vs-queens-university-prediction-01-02-2027-ac"
    }
   ],
   "verdict": "clear"
  },
  "RCD Espanyol de Barcelona v FC Barcelona|FC Barcelona": {
-  "at": "2027-01-02T06:54:12Z",
+  "at": "2027-01-02T12:45:46Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Barcelona without de Jong and Christensen injured and Gerard Mart\u00edn suspended; Espanyol without Exp\u00f3sito, Salinas, Calatrava and Moscardo.",
-  "numbers": "Barcelona have 71 goals, last six all won, latest 3-0 v Real Sociedad; Espanyol have 19 goals, last six W2 D4, unbeaten under Sarabia.",
-  "reads": 1,
+  "news": "Barcelona are without De Jong, Christensen and the suspended Gerard Mart\u00edn, with Lamine Yamal back; Espanyol lack Exp\u00f3sito, Calatrava and Moscardo.",
+  "numbers": "Barcelona have 51 points from 18 games with 71 scored; Espanyol are tenth on 21, seven league games unbeaten, 19 scored and 17 conceded.",
+  "reads": 2,
   "reason": "Barcelona have won six straight in all competitions, including Manchester City, and Espanyol are without Exp\u00f3sito, Salinas and Calatrava.",
   "rule": 2,
   "sources": [
    {
-    "title": "Espanyol v Barcelona squads and predicted XIs",
-    "url": "https://starting11.com/fixtures/espanyol-vs-barcelona-20270102"
+    "title": "Espanyol vs Barcelona: seven-game unbeaten run meets LaLiga's top attack",
+    "url": "https://www.razonysaber.com/en/2026/laliga/espanyol-barcelona-preview-derby-january-2-2027/"
    },
    {
-    "title": "Espanyol v Barcelona, La Liga gameweek 18",
-    "url": "https://www.sportsmole.co.uk/football/la-liga/espanyol-vs-barcelona_game_264984.html"
+    "title": "Three talking points ahead of Espanyol vs Barcelona",
+    "url": "https://sports.yahoo.com/soccer/articles/three-talking-points-ahead-espanyol-193000809.html"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Saint Louis Billikens v St. Bonaventure Bonnies|Saint Louis Billikens": {
+  "at": "2027-01-02T12:56:05Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Saint Louis are 10-5 and 0-1 in the A-10; St. Bonaventure are 11-4, 1-0, and have won two straight.",
+  "reads": 1,
+  "reason": "Saint Louis lost their A-10 opener at Fordham and host a St. Bonaventure side with the better record that beat VCU.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "MBB PREVIEW: Bonnies in Town for Saturday Clash",
+    "url": "https://slubillikens.com/news/2027/1/1/mens-basketball-mbb-preview-bonnies-in-town-for-saturday-clash.aspx"
    },
    {
-    "title": "Espanyol start derby work without Edu Exp\u00f3sito",
-    "url": "https://www.livescore.com/en/news/football/laliga/espanyol-start-derby-work-without-edu-expsito-as-bara-chase-a-13th-straight-win-sempre-bara/"
+    "title": "Saint Louis vs. St. Bonaventure: Saturday A-10 Game Preview",
+    "url": "https://bvmsports.com/2027/01/01/saint-louis-vs-st-bonaventure-saturday-a-10-game-preview/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Saint Mary's Gaels v San Diego Toreros|Saint Mary's Gaels": {
+  "at": "2027-01-02T12:54:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Saint Mary's are 12-4 and won their last three; San Diego are 10-4, 8-1 at home and 0-3 away.",
+  "reads": 1,
+  "reason": "Saint Mary's are 11-0 at home, have won 37 straight there and 22 straight against a San Diego side 0-3 on the road.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "USD, Saint Mary's Face Off in Moraga to Open Up 2027 Slate",
+    "url": "https://usdtoreros.com/news/2026/12/31/mens-basketball-usd-saint-marys-face-off-in-moraga-to-open-up-2027-slate"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Seattle U Redhawks v Loyola Marymount Lions|Seattle U Redhawks": {
+  "at": "2027-01-02T12:54:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Seattle U are 11-4 and 4-1 in their last five; Loyola Marymount are 8-8 and 2-3, winning their last two.",
+  "reads": 1,
+  "reason": "Seattle U are 11-4 and won four of their last five, the one loss at Illinois, against a Loyola Marymount side at 8-8.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Seattle U vs. Loyola Marymount prediction",
+    "url": "https://rosterindex.com/games/basketball/376351?season=2027"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Sharks v Lions|Sharks": {
+  "at": "2027-01-02T12:43:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Ivan van Zyl starts at scrum-half for the injured Jaden Hendrikse; Emile van Heerden returns.",
+  "numbers": "Sharks are sixth and have lost only to the Bulls at home; the Lions are fourteenth and lost heavily to the Stormers last time.",
+  "reads": 1,
+  "reason": "Sixth-placed Sharks host fourteenth-placed Lions at Kings Park with Springbok props Nche and Du Toit back, though Jaden Hendrikse is injured.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Sharks bring in Springbok props Nche and Du Toit for the Lions derby",
+    "url": "https://www.businesssense.co.za/post/sharks-team-lions-urc-derby-nche-du-toit"
+   },
+   {
+    "title": "2027 URC Round 9 Fixtures and Predictions",
+    "url": "https://ougrote.com/2026/12/31/2027-urc-round-9-fixtures-and-predictions/"
    }
   ],
   "verdict": "clear"
@@ -635,69 +1022,85 @@
   "verdict": "against"
  },
  "Stockport County v Burton Albion|Stockport County": {
-  "at": "2027-01-02T06:54:12Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "nothing significant",
-  "numbers": "Stockport 1st, 43 points from 22, 41 for and 19 against, last six W3 D2 L1; Burton 16th, 25 points, 30 for and 40 against, last six W1 D2 L3.",
-  "reads": 1,
+  "news": "Stockport lose Kyron Gordon and Ryan Glover to red cards and remain without Adama Sidibeh and Brad Hills; Burton have six or more out.",
+  "numbers": "Stockport are first on 43 points, 41 scored and 19 conceded, three wins in six; Burton are sixteenth on 25, 30 scored and 40 conceded.",
+  "reads": 2,
   "reason": "Stockport top League One and are unbeaten in four league games, hosting a 16th-placed Burton side beaten 4-1 at Barnsley last time.",
   "rule": 2,
   "sources": [
    {
-    "title": "Stockport County v Burton Albion, 2 Jan 2027",
-    "url": "https://footballpredictions.ai/football-predictions/stockport-county-vs-burton-albion-predictions-tips-02-jan-2027/"
+    "title": "Preview: Stockport County vs Burton Albion",
+    "url": "https://www.sportsmole.co.uk/football/stockport-county/preview/stockport-vs-burton-albion-prediction-team-news-lineups_612180.html"
    },
    {
-    "title": "Stockport v Burton team history",
-    "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+    "title": "Stockport vs Burton predictions",
+    "url": "https://www.squawka.com/en/news/previews/stockport-vs-burton-predictions-today-02-01-2027/"
    }
   ],
   "verdict": "clear"
  },
  "Syracuse Orange v Georgia Tech Yellow Jackets|Syracuse Orange": {
-  "at": "2027-01-02T06:54:12Z",
+  "at": "2027-01-02T12:43:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Syracuse 11-3, 0-1 ACC, 9-0 at home, lost last game; Georgia Tech 8-7, 0-1 ACC, 0-1 away, lost last game.",
-  "reads": 1,
+  "numbers": "Both sides lost their ACC openers; Georgia Tech lost 80-60 at home to Duke on 30 December.",
+  "reads": 2,
   "reason": "Syracuse are 9-0 at home and sixteen-point favourites against a Georgia Tech side without an away win this season.",
   "rule": 2,
   "sources": [
    {
-    "title": "Georgia Tech at Syracuse, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526597-georgia-tech-yellow-jackets-at-syracuse-orange-2027-01-02/"
+    "title": "Georgia Tech vs. Syracuse prediction",
+    "url": "https://www.dimers.com/cbb/news/georgia-tech-vs-syracuse-prediction-01-02-2027-ac"
+   },
+   {
+    "title": "No. 6 Duke eyes 1,000th win at Cameron Indoor vs. Cal",
+    "url": "https://fieldlevelmedia.com/ncaab/no-6-duke-eyes-1000th-win-at-cameron-indoor-vs-cal/"
    }
   ],
   "verdict": "clear"
  },
  "Temple Owls v UTSA Roadrunners|Temple Owls": {
-  "at": "2027-01-02T05:59:29Z",
+  "at": "2027-01-02T12:54:42Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "No Temple injuries are reported, and I found no UTSA team news.",
-  "numbers": "Temple is 8-7 overall and 0-1 in the American, averaging 81.7 points for and 74.6 against. UTSA is 6-8 overall and 0-0 in conference play, averaging 75.9 for and 76.2 against. Sources give conflicting records (ESPN lists Temple 8-6 and UTSA 6-7), and I could not confirm last-six results or the current conference table.",
+  "model": "desk",
+  "news": "Baboucarr Njie returned for Temple at Rice; UTSA are led by interim head coach Nick Bowman.",
+  "numbers": "Temple are 8-7 and 0-1 in the American after losing 60-59 at Rice; UTSA are 6-8 and lost 91-56 at Minnesota.",
   "reads": 1,
-  "reason": "Temple hosts a 6-8 UTSA side that opens American Conference play on the road, with no Owls injuries reported and no flag applying.",
+  "reason": "Temple have won five of their last six and host a UTSA side under an interim coach that has lost six straight to Division I opponents.",
   "rule": 2,
   "sources": [
    {
-    "title": "UTSA Roadrunners at Temple Owls live score - ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927638/utsa-temple"
-   },
+    "title": "Game Guide: UTSA - Temple",
+    "url": "https://owlsports.com/news/2027/1/1/mens-basketball-game-guide-utsa"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "UC Davis Aggies v Grand Canyon Lopes|Grand Canyon Lopes": {
+  "at": "2027-01-02T12:54:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Grand Canyon are 12-2, their last loss to Florida; UC Davis are 9-5.",
+  "reads": 1,
+  "reason": "Grand Canyon are 12-2 and won their last two comfortably, opening Mountain West play at a UC Davis side that is 9-5.",
+  "rule": 2,
+  "sources": [
    {
-    "title": "UTSA opens American play at Temple - UTSA Athletics",
-    "url": "https://goutsa.com/news/2027/01/01/mbb2027-temple-preview"
-   },
-   {
-    "title": "Temple Owls Injuries 2026-2027 - Covers",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/temple-owls/injuries"
+    "title": "Lopes open MW play at top of all winning teams",
+    "url": "https://gculopes.com/news/2027/1/1/mens-basketball-mountain-west-conference-preview-grand-canyon"
    }
   ],
   "verdict": "clear"
@@ -721,40 +1124,101 @@
   ],
   "verdict": "clear"
  },
- "VCU Rams v Duquesne Dukes|VCU Rams": {
-  "at": "2027-01-02T06:51:28Z",
+ "UNC Wilmington Seahawks v Northeastern Huskies|UNC Wilmington Seahawks": {
+  "at": "2027-01-02T12:56:05Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "VCU score 82.5 and allow 68.9 a game; Duquesne score 71.4 and allow 70.3.",
+  "numbers": "UNC Wilmington score 89 and allow 72 a game; Northeastern score 73 and allow 80, and lost 102-79 to Charleston last time.",
   "reads": 1,
-  "reason": "VCU host Duquesne as fourteen-point favourites, scoring eleven more points a game while allowing slightly fewer.",
+  "reason": "UNC Wilmington top the CAA on five straight wins and host a twelfth-placed Northeastern side that has lost four of its last five.",
   "rule": 2,
   "sources": [
    {
-    "title": "Duquesne at VCU matchup stats",
-    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/dukes-rams-2027-01-02/stats"
+    "title": "Northeastern vs. UNCW - January 02, 2027",
+    "url": "https://www.foxsports.com/college-basketball/northeastern-huskies-vs-unc-wilmington-seahawks-jan-02-2027-game-boxscore-267144"
    }
   ],
   "verdict": "clear"
  },
- "Western Carolina Catamounts v VMI Keydets|Western Carolina Catamounts": {
-  "at": "2027-01-02T07:06:02Z",
+ "UTEP Miners v New Mexico Lobos|New Mexico Lobos": {
+  "at": "2027-01-02T12:54:42Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "Western Carolina 8-7, 3-1 SoCon, 6-1 at home, won two straight; VMI 8-7, 1-2 SoCon, 0-5 away, lost two straight.",
+  "numbers": "New Mexico were 11-3 in non-conference play and beat Northern New Mexico 120-58 on Tuesday; UTEP were 9-4.",
   "reads": 1,
+  "reason": "New Mexico went 11-3 outside the conference with Jake Hall scoring 25 a game, and open Mountain West play at a 9-4 UTEP.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Lobos Open Mountain West Play Saturday Night at UTEP",
+    "url": "https://golobos.com/news/2027/01/01/lobos-open-mountain-west-play-saturday-night-at-utep"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "VCU Rams v Duquesne Dukes|VCU Rams": {
+  "at": "2027-01-02T12:43:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Duquesne forward Kerem Konan has missed the last two games; nothing reported for VCU.",
+  "numbers": "VCU are 10-2 and 0-1 in the A-10; Duquesne are 9-6, 0-1, and won two of their last five.",
+  "reads": 2,
+  "reason": "VCU host Duquesne as fourteen-point favourites, scoring eleven more points a game while allowing slightly fewer.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Duquesne at VCU",
+    "url": "https://goduquesne.com/news/2027/1/1/mens-basketball-preview-duquesne-at-vcu"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Virginia Cavaliers v SMU Mustangs|Virginia Cavaliers": {
+  "at": "2027-01-02T12:53:14Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "No current records or results were found for either side.",
+  "reads": 1,
+  "reason": "Only betting lines could be read for this game; no records, form or team news for either side were found.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SMU vs. Virginia prediction",
+    "url": "https://www.dimers.com/cbb/news/smu-vs-virginia-prediction-01-02-2027-ac"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Western Carolina Catamounts v VMI Keydets|Western Carolina Catamounts": {
+  "at": "2027-01-02T12:51:43Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Western Carolina are 8-7 and 3-1 in the conference; VMI are 8-7 and 1-2, 8-2 at home and winless in five away trips.",
+  "reads": 2,
   "reason": "Western Carolina are 3-1 in the Southern Conference and 6-1 at home, while VMI have lost two straight and all five away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "VMI at Western Carolina, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526624-virginia-military-institute-keydets-at-western-carolina-catamounts-2027-01-02/"
+    "title": "Catamounts Host VMI Saturday to Open 2027",
+    "url": "https://catamountsports.com/news/2027/1/1/mens-basketball-catamounts-host-vmi-saturday-to-open-2027.aspx"
+   },
+   {
+    "title": "Basketball Begins 2027 With Trip to Western Carolina",
+    "url": "https://vmikeydets.com/news/2027/1/1/mens-basketball-basketball-begins-2027-with-trip-to-western-carolina.aspx"
    }
   ],
   "verdict": "clear"
@@ -778,25 +1242,44 @@
   ],
   "verdict": "clear"
  },
- "Zebre v Glasgow Warriors|Glasgow Warriors": {
-  "at": "2027-01-02T06:45:20Z",
+ "Wisconsin Badgers v Illinois Fighting Illini|Illinois Fighting Illini": {
+  "at": "2027-01-02T12:53:14Z",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "model": "desk",
-  "news": "Glasgow make eight changes with Rory Darge, Matt Fagerson, Scott Cummings and Rory Sutherland among fifteen unavailable; Sione Tuipulotu captains.",
-  "numbers": "Glasgow 1st in the URC, beat Edinburgh 22-17 and Pau 43-12, lost 39-14 at Leinster; Zebre 16th.",
+  "news": "Illinois have played most of the season without Jake Davis; Wisconsin lack Ball, Janicki, Manchester and Fenderson for the season.",
+  "numbers": "Illinois are 12-1 and 2-0 in the Big Ten, 4-1 away from home; Wisconsin are 9-5 and 1-1.",
   "reads": 1,
+  "reason": "Illinois have won ten straight, all by ten or more, and won at Duke, while Wisconsin are 9-5 with four players out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "B1G Play Resumes for No. 1 Illinois at Wisconsin",
+    "url": "https://fightingillini.com/news/2027/1/1/mens-basketball-b1g-play-resumes-for-no-1-illinois-at-wisconsin-saturday-night"
+   },
+   {
+    "title": "Illinois basketball vs. Wisconsin: how to watch, odds, injuries",
+    "url": "https://writingillini.com/illinois-basketball-vs-wisconsin-how-to-watch-odds-injuries-announcers-more"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Zebre v Glasgow Warriors|Glasgow Warriors": {
+  "at": "2027-01-02T12:43:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Zebre are without Passarella, Rizzoli, Pitinari, Odiase, Minervino and Allan; no new Glasgow absences found.",
+  "numbers": "Glasgow top the URC; Zebre lost 31-14 to Benetton on 27 December and have no URC win this season.",
+  "reads": 2,
   "reason": "Glasgow top the URC after winning at Edinburgh and have beaten bottom side Zebre in their last five meetings, despite a long injury list.",
   "rule": 2,
   "sources": [
    {
-    "title": "Eight changes ahead of Zebre Parma trip",
-    "url": "https://glasgowwarriors.org/news-and-features/eight-changes-ahead-of-zebre-parma-trip/"
-   },
-   {
-    "title": "Zebre v Glasgow, 2 Jan 2027",
-    "url": "https://www.rugbypass.com/live/glasgow-vs-zebre/?g=951246"
+    "title": "URC: il 2027 delle Zebre si apre con la sfida alla capolista Glasgow",
+    "url": "https://sportparma.com/rugby_sport_parma/urc-il-2027-delle-zebre-si-apre-con-la-sfida-alla-capolista-glasgow.html"
    }
   ],
   "verdict": "clear"
