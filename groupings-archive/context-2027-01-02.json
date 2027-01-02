@@ -27,6 +27,28 @@
   ],
   "verdict": "caution"
  },
+ "Al Qadsiah v Al Khaleej|Al Qadsiah": {
+  "at": "2027-01-02T02:45:44Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nahitan N\u00e1ndez is out with a foot injury, and no other confirmed absence for Al Qadsiah was found for this match.",
+  "numbers": "Al Qadsiah: 3rd, 37 points from 16 games, 42 scored and 15 conceded, last five W W L W W. Al Khaleej: 12th, 16 points from 16 games, 19 scored and 31 conceded, last five L L D L W.",
+  "reads": 1,
+  "reason": "Al Qadsiah are third and winning, with N\u00e1ndez the only absence reported; Al Khaleej are 12th and have won once in five.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "WATCH HERE! Al Qadsiah vs Al Khaleej Saudi Pro League Matchday 17: Live stream, team news, kick-off time",
+    "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-khaleej/blt7ab0a5917a341804"
+   },
+   {
+    "title": "Al Qadsiah vs Al Khaleej Prediction: Can the Hosts Continue this Run?",
+    "url": "https://www.telecomasia.net/sports-betting/tips/football/al-qadsiah-vs-al-khaleej-match-prediction-02-january-2027/"
+   }
+  ],
+  "verdict": "clear"
+ },
  "NagaWorld v National Defense|NagaWorld": {
   "at": "2027-01-01T20:43:46Z",
   "by": "desk",

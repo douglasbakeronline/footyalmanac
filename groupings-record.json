@@ -1,5 +1,5 @@
 {
- "graded": "2027-01-02T02:02:22Z",
+ "graded": "2027-01-02T02:46:27Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -745,11 +745,11 @@
    "ncaab|syracuse orange|georgia tech yellow jackets|2027-01-02": 1.03,
    "ncaab|vcu rams|duquesne dukes|2027-01-02": 1.06,
    "ncaab|coastal carolina chanticleers|ul monroe warhawks|2027-01-02": -1,
-   "ncaab|james madison dukes|troy trojans|2027-01-02": -1,
+   "ncaab|james madison dukes|troy trojans|2027-01-02": 0,
    "ncaab|kent state golden flashes|buffalo bulls|2027-01-02": -1,
    "ncaab|duke blue devils|california golden bears|2027-01-02": 0,
    "ncaab|alabama state hornets|mississippi valley state delta devils|2027-01-02": -1,
-   "ncaab|illinois state redbirds|indiana state sycamores|2027-01-02": -1,
+   "ncaab|illinois state redbirds|indiana state sycamores|2027-01-02": 0,
    "football|real madrid|getafe|2027-01-03": 1.08
   }
  },
@@ -763,12 +763,12 @@
    "zModel": 1.2
   },
   "caution": {
-   "legs": 173,
-   "landed": 130,
-   "rate": 0.7514,
-   "model": 0.7772,
-   "fair": 0.7398,
-   "zModel": -0.84
+   "legs": 174,
+   "landed": 131,
+   "rate": 0.7529,
+   "model": 0.7769,
+   "fair": 0.74,
+   "zModel": -0.79
   },
   "against": {
    "legs": 37,
@@ -788,12 +788,12 @@
     "zModel": 1.42
    },
    "caution": {
-    "legs": 132,
-    "landed": 105,
-    "rate": 0.7955,
-    "model": 0.7876,
-    "fair": 0.761,
-    "zModel": 0.23
+    "legs": 133,
+    "landed": 106,
+    "rate": 0.797,
+    "model": 0.7872,
+    "fair": 0.7611,
+    "zModel": 0.29
    },
    "against": {
     "legs": 37,
