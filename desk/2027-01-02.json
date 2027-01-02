@@ -232,6 +232,50 @@
   "sport": "ncaab",
   "start": "2027-01-02T17:00:00Z"
  },
+ "ncaab|binghamton bearcats|vermont catamounts": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Vermont Catamounts",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "home": "Binghamton Bearcats",
+  "news": "nothing significant",
+  "numbers": "Vermont 6-10, 3-5 away; Binghamton 9-6, 4-0 at home; both 0-0 in the America East.",
+  "pick": "Vermont Catamounts",
+  "reads": 1,
+  "reason": "Vermont are 6-10 and visit a Binghamton side with the better record and unbeaten at home, though Vermont are eight-point favourites.",
+  "sources": [
+   {
+    "title": "Vermont at Binghamton, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526661-vermont-catamounts-at-binghamton-bearcats-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
+ },
+ "ncaab|bryant bulldogs|maine black bears": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Maine Black Bears",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Bryant Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Bryant 6-10, 5-3 at home; Maine 5-11, 3-5 away; both 0-0 in the America East.",
+  "pick": "Bryant Bulldogs",
+  "reads": 1,
+  "reason": "Bryant are 5-3 at home and seven-point favourites over a Maine side that is 5-11 and 3-5 away.",
+  "sources": [
+   {
+    "title": "Maine at Bryant, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526616-maine-black-bears-at-bryant-bulldogs-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
+ },
  "ncaab|charleston cougars|north carolina a&t aggies": {
   "at": "2027-01-02T06:54:12Z",
   "away": "North Carolina A&T Aggies",
@@ -247,6 +291,27 @@
   "sources": [],
   "sport": "ncaab",
   "start": "2027-01-02T21:00:00Z"
+ },
+ "ncaab|coastal carolina chanticleers|ul monroe warhawks": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "UL Monroe Warhawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Coastal Carolina Chanticleers",
+  "news": "nothing significant",
+  "numbers": "Coastal Carolina 8-8, 2-1 Sun Belt, 5-3 at home, lost two straight; UL Monroe 3-13, 1-2 Sun Belt, 1-9 away, lost two straight.",
+  "pick": "Coastal Carolina Chanticleers",
+  "reads": 1,
+  "reason": "Coastal Carolina are 2-1 in the Sun Belt and host a UL Monroe side that is 3-13 and 1-9 away.",
+  "sources": [
+   {
+    "title": "UL Monroe at Coastal Carolina, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526622-louisiana-monroe-warhawks-at-coastal-carolina-chanticleers-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T18:00:00Z"
  },
  "ncaab|duke blue devils|california golden bears": {
   "at": "2027-01-02T06:51:28Z",
@@ -311,6 +376,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
  },
+ "ncaab|idaho vandals|southern utah thunderbirds": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Southern Utah Thunderbirds",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Idaho Vandals",
+  "news": "nothing significant",
+  "numbers": "Idaho 7-8, 1-2 Big Sky, 7-1 at home, won last game; Southern Utah 3-12, 0-3 Big Sky, 0-8 away, lost twelve straight.",
+  "pick": "Idaho Vandals",
+  "reads": 1,
+  "reason": "Idaho are 7-1 at home, and Southern Utah have lost twelve straight without an away win.",
+  "sources": [
+   {
+    "title": "Southern Utah at Idaho, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526614-southern-utah-thunderbirds-at-idaho-vandals-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T22:00:00Z"
+ },
  "ncaab|illinois state redbirds|indiana state sycamores": {
   "at": "2027-01-02T06:54:12Z",
   "away": "Indiana State Sycamores",
@@ -348,6 +434,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T19:00:00Z"
  },
+ "ncaab|kansas jayhawks|west virginia mountaineers": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "West Virginia Mountaineers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Kansas Jayhawks",
+  "news": "nothing significant",
+  "numbers": "Kansas 12-2, 7-0 at home; West Virginia 12-2, 8-0 at home and no away games; both 0-0 in the Big 12.",
+  "pick": "Kansas Jayhawks",
+  "reads": 1,
+  "reason": "Kansas are 7-0 at Allen Fieldhouse and eight-point favourites over a West Virginia side yet to win away.",
+  "sources": [
+   {
+    "title": "West Virginia at Kansas, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526561-west-virginia-mountaineers-at-kansas-jayhawks-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T18:30:00Z"
+ },
  "ncaab|lsu tigers|south carolina gamecocks": {
   "at": "2027-01-02T06:43:26Z",
   "away": "South Carolina Gamecocks",
@@ -384,6 +491,50 @@
   "sources": [],
   "sport": "ncaab",
   "start": "2027-01-02T19:00:00Z"
+ },
+ "ncaab|morgan state bears|maryland eastern shore hawks": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Maryland Eastern Shore Hawks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Morgan State Bears",
+  "news": "nothing significant",
+  "numbers": "Morgan State 4-11, 2-4 at home; Maryland Eastern Shore 2-15, 0-12 away; both 0-0 in the MEAC.",
+  "pick": "Morgan State Bears",
+  "reads": 1,
+  "reason": "Morgan State are eight-point favourites over Maryland Eastern Shore, who are 2-15 and have lost all twelve away games.",
+  "sources": [
+   {
+    "title": "Maryland Eastern Shore at Morgan State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526556-maryland-eastern-shore-hawks-at-morgan-state-bears-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
+ },
+ "ncaab|new mexico state aggies|missouri state bears": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Missouri State Bears",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "New Mexico State Aggies",
+  "news": "nothing significant",
+  "numbers": "New Mexico State 5-9, 0-1 in the league, 5-2 at home, lost last game; Missouri State 6-7, 1-0, 1-3 away, won last game.",
+  "pick": "New Mexico State Aggies",
+  "reads": 1,
+  "reason": "New Mexico State are 5-9 and lost their league opener, while Missouri State are 1-0 in the league with the better record.",
+  "sources": [
+   {
+    "title": "Missouri State at New Mexico State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526635-missouri-state-bears-at-new-mexico-state-aggies-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
  },
  "ncaab|queens university royals|eastern kentucky colonels": {
   "at": "2027-01-02T06:45:20Z",
@@ -495,6 +646,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T17:30:00Z"
+ },
+ "ncaab|william & mary tribe|elon phoenix": {
+  "at": "2027-01-02T06:55:45Z",
+  "away": "Elon Phoenix",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "William & Mary Tribe",
+  "news": "nothing significant",
+  "numbers": "William and Mary 10-5, 1-0 CAA, 7-0 at home, won three straight; Elon 7-8, 0-1 CAA, 1-6 away, lost two straight.",
+  "pick": "William & Mary Tribe",
+  "reads": 1,
+  "reason": "William and Mary have won three straight and are 7-0 at home, while Elon have lost two in a row and are 1-6 away.",
+  "sources": [
+   {
+    "title": "Elon at William and Mary, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526640-elon-phoenix-at-william-mary-tribe-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
  },
  "rugby|zebre|glasgow warriors": {
   "at": "2027-01-02T06:45:20Z",
