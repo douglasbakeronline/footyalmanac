@@ -1,5 +1,5 @@
 {
- "graded": "2027-01-02T02:46:27Z",
+ "graded": "2027-01-02T06:04:03Z",
  "overall": {
   "groups": 139,
   "settled": 139,
@@ -743,7 +743,7 @@
    "rugby|zebre|glasgow warriors|2027-01-02": -1,
    "rugby|bordeaux begles|perpignan|2027-01-02": -1,
    "ncaab|syracuse orange|georgia tech yellow jackets|2027-01-02": 1.03,
-   "ncaab|vcu rams|duquesne dukes|2027-01-02": 1.06,
+   "ncaab|vcu rams|duquesne dukes|2027-01-02": 1.05,
    "ncaab|coastal carolina chanticleers|ul monroe warhawks|2027-01-02": -1,
    "ncaab|james madison dukes|troy trojans|2027-01-02": 0,
    "ncaab|kent state golden flashes|buffalo bulls|2027-01-02": -1,
@@ -755,53 +755,53 @@
  },
  "cardContext": {
   "clear": {
-   "legs": 348,
-   "landed": 299,
-   "rate": 0.8592,
-   "model": 0.8365,
-   "fair": 0.8077,
-   "zModel": 1.2
+   "legs": 349,
+   "landed": 300,
+   "rate": 0.8596,
+   "model": 0.8362,
+   "fair": 0.8078,
+   "zModel": 1.24
   },
   "caution": {
-   "legs": 174,
+   "legs": 175,
    "landed": 131,
-   "rate": 0.7529,
-   "model": 0.7769,
-   "fair": 0.74,
-   "zModel": -0.79
+   "rate": 0.7486,
+   "model": 0.7761,
+   "fair": 0.7409,
+   "zModel": -0.91
   },
   "against": {
-   "legs": 37,
-   "landed": 29,
-   "rate": 0.7838,
-   "model": 0.7339,
-   "fair": 0.7083,
-   "zModel": 0.71
+   "legs": 38,
+   "landed": 30,
+   "rate": 0.7895,
+   "model": 0.7366,
+   "fair": 0.7102,
+   "zModel": 0.76
   },
   "rule2": {
    "clear": {
-    "legs": 334,
-    "landed": 290,
-    "rate": 0.8683,
-    "model": 0.8411,
-    "fair": 0.8132,
-    "zModel": 1.42
+    "legs": 335,
+    "landed": 291,
+    "rate": 0.8687,
+    "model": 0.8409,
+    "fair": 0.8133,
+    "zModel": 1.46
    },
    "caution": {
-    "legs": 133,
+    "legs": 134,
     "landed": 106,
-    "rate": 0.797,
-    "model": 0.7872,
-    "fair": 0.7611,
-    "zModel": 0.29
+    "rate": 0.791,
+    "model": 0.7861,
+    "fair": 0.7621,
+    "zModel": 0.15
    },
    "against": {
-    "legs": 37,
-    "landed": 29,
-    "rate": 0.7838,
-    "model": 0.7339,
-    "fair": 0.7083,
-    "zModel": 0.71
+    "legs": 38,
+    "landed": 30,
+    "rate": 0.7895,
+    "model": 0.7366,
+    "fair": 0.7102,
+    "zModel": 0.76
    }
   }
  },
