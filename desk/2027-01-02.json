@@ -211,6 +211,27 @@
   "sport": "nba",
   "start": "2027-01-02T02:30:00Z"
  },
+ "ncaab|alabama a&m bulldogs|arkansas-pine bluff golden lions": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Arkansas-Pine Bluff Golden Lions",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Alabama A&M Bulldogs",
+  "news": "nothing significant",
+  "numbers": "Alabama A&M 6-8, 5-2 at home; Arkansas-Pine Bluff 2-12, 0-12 away; both 0-0 in the SWAC.",
+  "pick": "Alabama A&M Bulldogs",
+  "reads": 1,
+  "reason": "Alabama A&M are 5-2 at home and twelve-point favourites over Arkansas-Pine Bluff, who have lost all twelve away games.",
+  "sources": [
+   {
+    "title": "Arkansas-Pine Bluff at Alabama A&M, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526663-arkansas-pine-bluff-golden-lions-at-alabama-a-m-bulldogs-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T22:00:00Z"
+ },
  "ncaab|baylor bears|kansas state wildcats": {
   "at": "2027-01-02T06:51:28Z",
   "away": "Kansas State Wildcats",
@@ -354,6 +375,29 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
+ },
+ "ncaab|florida a&m rattlers|bethune-cookman wildcats": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Bethune-Cookman Wildcats",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "home": "Florida A&M Rattlers",
+  "news": "nothing significant",
+  "numbers": "Bethune-Cookman 2-12, 1-11 away; Florida A&M 0-14, 0-2 at home; both 0-0 in the SWAC.",
+  "pick": "Bethune-Cookman Wildcats",
+  "reads": 1,
+  "reason": "Bethune-Cookman are 2-12 with one away win, though they face a Florida A&M side still without a win at 0-14.",
+  "sources": [
+   {
+    "title": "Bethune-Cookman at Florida A&M, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526557-bethune-cookman-wildcats-at-florida-a-m-rattlers-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T20:30:00Z"
  },
  "ncaab|houston christian huskies|incarnate word cardinals": {
   "at": "2027-01-02T06:56:42Z",
@@ -734,6 +778,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T17:30:00Z"
  },
+ "ncaab|western carolina catamounts|vmi keydets": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "VMI Keydets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Western Carolina Catamounts",
+  "news": "nothing significant",
+  "numbers": "Western Carolina 8-7, 3-1 SoCon, 6-1 at home, won two straight; VMI 8-7, 1-2 SoCon, 0-5 away, lost two straight.",
+  "pick": "Western Carolina Catamounts",
+  "reads": 1,
+  "reason": "Western Carolina are 3-1 in the Southern Conference and 6-1 at home, while VMI have lost two straight and all five away games.",
+  "sources": [
+   {
+    "title": "VMI at Western Carolina, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526624-virginia-military-institute-keydets-at-western-carolina-catamounts-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T18:00:00Z"
+ },
  "ncaab|william & mary tribe|elon phoenix": {
   "at": "2027-01-02T06:55:45Z",
   "away": "Elon Phoenix",
@@ -754,6 +819,101 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T19:00:00Z"
+ },
+ "rugby|bordeaux begles|perpignan": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Perpignan",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Bordeaux Begles",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Bordeaux Begles",
+  "reads": 1,
+  "reason": "No reliable current Top 14 table, December results or team selection could be found for this fixture.",
+  "sources": [],
+  "sport": "rugby",
+  "start": "2027-01-02T15:35:00Z"
+ },
+ "rugby|cardiff blues|ospreys": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Ospreys",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Cardiff Blues",
+  "news": "Cardiff make five changes with Faletau and Dan Thomas back; Jarrod Evans ruled out.",
+  "numbers": "Cardiff 13th, lost to the Dragons on 26 December; Ospreys 10th, beat the Scarlets last time out.",
+  "pick": "Cardiff Blues",
+  "reads": 1,
+  "reason": "Cardiff sit 13th in the URC, below tenth-placed Ospreys, and lost the Boxing Day derby to the Dragons.",
+  "sources": [
+   {
+    "title": "Cardiff change five for Ospreys derby",
+    "url": "https://www.cardiffrugby.wales/news/cardiff-change-five-for-ospreys-derby-2/"
+   },
+   {
+    "title": "Cardiff v Ospreys teams",
+    "url": "https://www.rugbypass.com/live/cardiff-blues-vs-ospreys/teams/?g=951250"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2027-01-02T17:30:00Z"
+ },
+ "rugby|edinburgh|benetton treviso": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Benetton Treviso",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "home": "Edinburgh",
+  "news": "Ewan Ashman out after a failed head assessment and Glen Young with a shoulder injury; five changes in all.",
+  "numbers": "Edinburgh 4th on 27 points and three from three at home in the URC; Benetton beat them in October.",
+  "pick": "Edinburgh",
+  "reads": 1,
+  "reason": "Edinburgh have lost three in a row, to Vannes, Connacht and Glasgow, and are without Ewan Ashman and Glen Young, though unbeaten at home.",
+  "sources": [
+   {
+    "title": "Richardson and Rae start in 2027 opener",
+    "url": "https://edinburghrugby.org/news-and-features/richardson-and-rae-start-in-2027-opener/"
+   },
+   {
+    "title": "Edinburgh v Benetton teams",
+    "url": "https://www.rugbypass.com/live/benetton-vs-edinburgh/teams/?g=951249"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2027-01-02T17:30:00Z"
+ },
+ "rugby|leicester tigers|exeter chiefs": {
+  "at": "2027-01-02T07:06:02Z",
+  "away": "Exeter Chiefs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Leicester Tigers",
+  "news": "Exeter without Harry Wilson, serving a four-match ban; no Leicester absences reported.",
+  "numbers": "Exeter's own preview has Leicester top of the Premiership; Exeter have taken nine points from their last three rounds, two draws and a win.",
+  "pick": "Leicester Tigers",
+  "reads": 1,
+  "reason": "Leicester won 27-12 at Bath last time and host an Exeter side without Harry Wilson, banned after his red card against Saracens.",
+  "sources": [
+   {
+    "title": "Chiefs open the New Year at Welford Road",
+    "url": "https://www.exeterchiefs.co.uk/news/team-news-chiefs-open-the-new-year-at-welford-road"
+   },
+   {
+    "title": "Leicester v Exeter, 2 Jan 2027",
+    "url": "https://www.rugbypass.com/fr/live/exeter-chiefs-vs-leicester/?g=952988"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2027-01-02T17:30:00Z"
  },
  "rugby|zebre|glasgow warriors": {
   "at": "2027-01-02T06:45:20Z",
