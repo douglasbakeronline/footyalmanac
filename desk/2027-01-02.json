@@ -1,6 +1,6 @@
 {
  "football|nagaworld|national defense": {
-  "at": "2027-01-01T20:43:46Z",
+  "at": "2027-01-02T06:43:26Z",
   "away": "National Defense",
   "by": "desk",
   "call": "doubt",
@@ -9,18 +9,14 @@
   ],
   "home": "NagaWorld",
   "news": "nothing significant",
-  "numbers": "NagaWorld 4th on 19 points from 12, goals 17-15, last six W D D D L L; National Defense 11th on 3 points, goals 12-49, lost five of six.",
+  "numbers": "NagaWorld 4th, 19 points from 12, goals 17 for and 15 against, last six W1 D3 L2; National Defense 11th, 3 points, 12 for and 49 against, lost five of six.",
   "pick": "NagaWorld",
-  "reads": 1,
+  "reads": 2,
   "reason": "NagaWorld have won once in six, a cup tie, though National Defense have lost eleven of twelve league games and conceded 49.",
   "sources": [
    {
-    "title": "National Defense Ministry v NagaWorld predictions",
-    "url": "https://oddspedia.com/football/national-defense-ministry-naga-world-fc-231658/predictions.md"
-   },
-   {
-    "title": "NagaCorp FC results",
-    "url": "https://scores24.live/en/soccer/t-nagacorp-fc"
+    "title": "NagaWorld v National Defense, 2 Jan 2027",
+    "url": "https://footballpredictions.ai/football-predictions/nagaworld-vs-national-defense-predictions-tips-02-jan-2027/"
    },
    {
     "title": "Cambodia 2026/27",
@@ -119,6 +115,69 @@
   ],
   "sport": "nba",
   "start": "2027-01-02T02:30:00Z"
+ },
+ "ncaab|eastern illinois panthers|tennessee state tigers": {
+  "at": "2027-01-02T06:43:26Z",
+  "away": "Tennessee State Tigers",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Eastern Illinois Panthers",
+  "news": "nothing significant",
+  "numbers": "Tennessee State 8-4, 2-0 OVC, 2-3 away, won six straight; Eastern Illinois 4-12, 0-1 OVC, 4-4 at home.",
+  "pick": "Tennessee State Tigers",
+  "reads": 1,
+  "reason": "Tennessee State have won six straight and lead the OVC at 2-0, while Eastern Illinois are 4-12 and lost last time.",
+  "sources": [
+   {
+    "title": "Tennessee State at Eastern Illinois, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526667-tennessee-state-tigers-at-eastern-illinois-panthers-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:30:00Z"
+ },
+ "ncaab|howard bison|south carolina state bulldogs": {
+  "at": "2027-01-02T06:43:26Z",
+  "away": "South Carolina State Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Howard Bison",
+  "news": "nothing significant",
+  "numbers": "Howard 9-7, 5-2 at home; South Carolina State 4-11, 2-9 away; both 0-0 in the MEAC.",
+  "pick": "Howard Bison",
+  "reads": 1,
+  "reason": "Howard host a South Carolina State side that is 4-11 and 2-9 away, with Howard favoured by twelve points.",
+  "sources": [
+   {
+    "title": "South Carolina State at Howard, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526555-south-carolina-state-bulldogs-at-howard-bison-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:30:00Z"
+ },
+ "ncaab|lsu tigers|south carolina gamecocks": {
+  "at": "2027-01-02T06:43:26Z",
+  "away": "South Carolina Gamecocks",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "LSU Tigers",
+  "news": "nothing significant",
+  "numbers": "LSU 13-0, 9-0 at home; South Carolina 12-2, 1-0 away; both 0-0 in the SEC.",
+  "pick": "LSU Tigers",
+  "reads": 1,
+  "reason": "LSU are unbeaten at 13-0 and 9-0 at home, and open SEC play favoured by twelve points against South Carolina.",
+  "sources": [
+   {
+    "title": "South Carolina at LSU, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526652-south-carolina-gamecocks-at-lsu-tigers-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T20:30:00Z"
  },
  "ncaab|rider broncs|fairfield stags": {
   "at": "2027-01-01T20:43:46Z",
