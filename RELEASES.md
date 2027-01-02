@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2027-01-02-opp-under6-sixth: Card legs with the opposition under 6, sixth read, no change (tag pending)
+
+**What changed:** a dated note only; no code or model change.
+**Evidence:** live 59 of 90 v 66.7 expected (z -1.9), unchanged from 26 Dec; seasons show under-6 legs on the model, surplus from 7 (`m7opp7` read, p(worse) 0.83).
+**Files:** `claude/card-opp-under6-sixth-read-2026-12-31.md`, `RELEASES.md`.
+**Not changed:** every Card constant (the Card is stopped, Douglas, 24 Dec), the model, the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
