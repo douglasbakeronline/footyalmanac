@@ -811,6 +811,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T17:00:00Z"
  },
+ "ncaab|temple owls|utsa roadrunners": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "UTSA Roadrunners",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Temple Owls",
+  "news": "Baboucarr Njie returned for Temple at Rice; UTSA are led by interim head coach Nick Bowman.",
+  "numbers": "Temple are 8-7 and 0-1 in the American after losing 60-59 at Rice; UTSA are 6-8 and lost 91-56 at Minnesota.",
+  "pick": "Temple Owls",
+  "reads": 1,
+  "reason": "Temple have won five of their last six and host a UTSA side under an interim coach that has lost six straight to Division I opponents.",
+  "sources": [
+   {
+    "title": "Game Guide: UTSA - Temple",
+    "url": "https://owlsports.com/news/2027/1/1/mens-basketball-game-guide-utsa"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
+ },
  "ncaab|ucf knights|utah utes": {
   "at": "2027-01-02T06:45:20Z",
   "away": "Utah Utes",

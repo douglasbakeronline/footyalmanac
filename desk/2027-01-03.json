@@ -78,6 +78,115 @@
   "sport": "ncaab",
   "start": "2027-01-03T01:00:00Z"
  },
+ "ncaab|oklahoma state cowboys|colorado buffaloes": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "Colorado Buffaloes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Oklahoma State Cowboys",
+  "news": "Oklahoma State's Jordan Burks has missed the last three games; nothing reported for Colorado.",
+  "numbers": "Oklahoma State are 11-3 and eight wins in nine; Colorado are 8-6, 6-4 in their last ten and 0-1 on the road.",
+  "pick": "Oklahoma State Cowboys",
+  "reads": 1,
+  "reason": "Oklahoma State are 9-0 at home and have won three straight without leading scorer Jordan Burks, hosting a Colorado side at 8-6.",
+  "sources": [
+   {
+    "title": "Oklahoma State puts home win streak on the line against Colorado",
+    "url": "https://krmg.com/2027/01/02/oklahoma-state-puts-home-win-streak-on-the-line-against-colorado/"
+   },
+   {
+    "title": "Buffs Keep Shining In The Second Half Ahead Of League Play",
+    "url": "https://cubuffs.com/news/2027/1/1/mens-basketball-buffs-keep-shining-in-the-second-half-ahead-of-league-play"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ },
+ "ncaab|saint mary's gaels|san diego toreros": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "San Diego Toreros",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Saint Mary's Gaels",
+  "news": "nothing significant",
+  "numbers": "Saint Mary's are 12-4 and won their last three; San Diego are 10-4, 8-1 at home and 0-3 away.",
+  "pick": "Saint Mary's Gaels",
+  "reads": 1,
+  "reason": "Saint Mary's are 11-0 at home, have won 37 straight there and 22 straight against a San Diego side 0-3 on the road.",
+  "sources": [
+   {
+    "title": "USD, Saint Mary's Face Off in Moraga to Open Up 2027 Slate",
+    "url": "https://usdtoreros.com/news/2026/12/31/mens-basketball-usd-saint-marys-face-off-in-moraga-to-open-up-2027-slate"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T03:00:00Z"
+ },
+ "ncaab|seattle u redhawks|loyola marymount lions": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "Loyola Marymount Lions",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Seattle U Redhawks",
+  "news": "nothing significant",
+  "numbers": "Seattle U are 11-4 and 4-1 in their last five; Loyola Marymount are 8-8 and 2-3, winning their last two.",
+  "pick": "Seattle U Redhawks",
+  "reads": 1,
+  "reason": "Seattle U are 11-4 and won four of their last five, the one loss at Illinois, against a Loyola Marymount side at 8-8.",
+  "sources": [
+   {
+    "title": "Seattle U vs. Loyola Marymount prediction",
+    "url": "https://rosterindex.com/games/basketball/376351?season=2027"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T03:00:00Z"
+ },
+ "ncaab|uc davis aggies|grand canyon lopes": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "Grand Canyon Lopes",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UC Davis Aggies",
+  "news": "nothing significant",
+  "numbers": "Grand Canyon are 12-2, their last loss to Florida; UC Davis are 9-5.",
+  "pick": "Grand Canyon Lopes",
+  "reads": 1,
+  "reason": "Grand Canyon are 12-2 and won their last two comfortably, opening Mountain West play at a UC Davis side that is 9-5.",
+  "sources": [
+   {
+    "title": "Lopes open MW play at top of all winning teams",
+    "url": "https://gculopes.com/news/2027/1/1/mens-basketball-mountain-west-conference-preview-grand-canyon"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ },
+ "ncaab|utep miners|new mexico lobos": {
+  "at": "2027-01-02T12:54:42Z",
+  "away": "New Mexico Lobos",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UTEP Miners",
+  "news": "nothing significant",
+  "numbers": "New Mexico were 11-3 in non-conference play and beat Northern New Mexico 120-58 on Tuesday; UTEP were 9-4.",
+  "pick": "New Mexico Lobos",
+  "reads": 1,
+  "reason": "New Mexico went 11-3 outside the conference with Jake Hall scoring 25 a game, and open Mountain West play at a 9-4 UTEP.",
+  "sources": [
+   {
+    "title": "Lobos Open Mountain West Play Saturday Night at UTEP",
+    "url": "https://golobos.com/news/2027/01/01/lobos-open-mountain-west-play-saturday-night-at-utep"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ },
  "ncaab|wisconsin badgers|illinois fighting illini": {
   "at": "2027-01-02T12:53:14Z",
   "away": "Illinois Fighting Illini",
