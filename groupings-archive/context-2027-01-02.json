@@ -55,5 +55,89 @@
    }
   ],
   "verdict": "caution"
+ },
+ "South Shields v Radcliffe|South Shields": {
+  "at": "2027-01-02T01:59:22Z",
+  "call": null,
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Nothing current found: the only team-news item I found is from an earlier season.",
+  "numbers": "South Shields sit 2nd on 42 points from 20 games with a goal difference of +14, per one live table. Another listing has them 1st on 48 points from 22 games. Radcliffe are 22nd on 17 points from 21 games with a goal difference of -18. Neither side's last six results could be verified from current sources.",
+  "reads": 1,
+  "reason": "No current team news found, and sources disagree on South Shields' table position, so I cannot give a reliable read on this fixture.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Shields vs Radcliffe - National League North / South (OneFootball)",
+    "url": "https://onefootball.com/en/match/2709419"
+   },
+   {
+    "title": "South Shields vs Radcliffe, 2027-01-02 - National League North (Telefootball)",
+    "url": "https://www.telefootball.net/IN/South-Shields-Radcliffe-2027-01-02-689039.html"
+   }
+  ],
+  "verdict": "unread"
+ },
+ "Stockport County v Burton Albion|Stockport County": {
+  "at": "2027-01-02T01:59:22Z",
+  "call": "banker",
+  "flags": [],
+  "model": "claude-haiku-5-5",
+  "news": "Stockport are without defenders Kyron Gordon and Ryan Glover through suspension, while Burton are missing Charlie Webster, Jack Armer, Will Collar, Finn Delap, Joe Lewis and Jason Sraha.",
+  "numbers": "Stockport County: 1st on 43 points from 22 games (13 wins, 4 draws, 5 losses), last six L W D W W D; goals for and against not found. Burton Albion: 16th on 25 points from 22 games, with 6 wins and 9 losses; last six and goal totals not found.",
+  "reads": 1,
+  "reason": "Stockport sit top on 43 points, missing two suspended defenders; Burton are 16th and badly hit by injuries, so the pick stands.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Preview: Stockport County vs Burton Albion - prediction, team news, lineups - Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/stockport-county/preview/stockport-vs-burton-albion-prediction-team-news-lineups_612180.html"
+   },
+   {
+    "title": "PREVIEW: STOCKPORT COUNTY v BURTON ALBION - Burton Albion FC",
+    "url": "https://www.burtonalbionfc.co.uk/news/2027/january/01/preview--stockport-county-v-burton-albion"
+   },
+   {
+    "title": "Stockport County vs Burton Albion predictions today (3pm KO) - Squawka",
+    "url": "https://www.squawka.com/en/news/previews/stockport-vs-burton-predictions-today-02-01-2027/"
+   },
+   {
+    "title": "Stockport vs Burton Preview: Team News & Prediction - The Stats Zone",
+    "url": "https://www.thestatszone.com/stockport-vs-burton-preview-team-news-prediction-257991"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Zebre v Glasgow Warriors|Glasgow Warriors": {
+  "at": "2027-01-02T01:59:22Z",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Glasgow made eight personnel changes and one positional switch, with Franco Smith giving youth a chance and the back five described as down to the bare bones.",
+  "numbers": "Glasgow Warriors are top on 30 points from 8 games (5-2-1, +16 difference), with their last six results unconfirmed. Zebre Parma are bottom (16th) on 3 points from 8 games (0-8, -148 difference), winless in their last six.",
+  "reads": 1,
+  "reason": "Glasgow's eight personnel changes and a depleted back five make this unsafe for an accumulator, though Zebre have won none of their eight games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Franco Smith on Glasgow Warriors' youth challenge as young trio handed Zebre chance",
+    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/news/26857562.franco-smith-need-glasgow-warriors-squad-balance/"
+   },
+   {
+    "title": "Ally Miller keen to embrace new Glasgow Warriors challenge",
+    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/interviews/26858757.ally-miller-keen-embrace-new-glasgow-warriors-challenge/"
+   },
+   {
+    "title": "Rowe among eight changes for Glasgow in Italy",
+    "url": "https://sports.yahoo.com/general/articles/rowe-among-eight-changes-glasgow-182131843.html"
+   },
+   {
+    "title": "Jamie Dobie Trades The Wing For No. 9 In Zebre Vs. Glasgow Warriors Lineups",
+    "url": "https://www.florugby.com/articles/16730686-zebre-parma-vs-glasgow-warriors-lineups-and-dobies-new-role"
+   }
+  ],
+  "verdict": "caution"
  }
 }
