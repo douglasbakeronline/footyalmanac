@@ -1,4 +1,29 @@
 {
+ "football|al qadsiah|al khaleej": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Al Khaleej",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Al Qadsiah",
+  "news": "nothing significant",
+  "numbers": "Al Qadsiah 3rd, last five WLWWL, scoring 2.4 and conceding 1.0 a game; Al Khaleej 11th, last five LDLWL, conceding 2.6 a game.",
+  "pick": "Al Qadsiah",
+  "reads": 1,
+  "reason": "Third-placed Al Qadsiah host eleventh-placed Al Khaleej, whose last five league games brought one win.",
+  "sources": [
+   {
+    "title": "Al Qadisiyah v Al Khaleej prediction",
+    "url": "https://www.foresportia.com/en/prediction/saudi-pro-league/al-qadisiyah-fc-al-khaleej-saihat-2027-01-02/"
+   },
+   {
+    "title": "Al Qadsiah v Al Khaleej preview",
+    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-khaleej-preview-prediction-258052"
+   }
+  ],
+  "sport": "football",
+  "start": "2027-01-02T16:30:00Z"
+ },
  "football|nagaworld|national defense": {
   "at": "2027-01-02T06:43:26Z",
   "away": "National Defense",
@@ -25,6 +50,76 @@
   ],
   "sport": "football",
   "start": "2027-01-02T11:00:00Z"
+ },
+ "football|rcd espanyol de barcelona|fc barcelona": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "FC Barcelona",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "RCD Espanyol de Barcelona",
+  "news": "Barcelona without de Jong and Christensen injured and Gerard Martín suspended; Espanyol without Expósito, Salinas, Calatrava and Moscardo.",
+  "numbers": "Barcelona have 71 goals, last six all won, latest 3-0 v Real Sociedad; Espanyol have 19 goals, last six W2 D4, unbeaten under Sarabia.",
+  "pick": "FC Barcelona",
+  "reads": 1,
+  "reason": "Barcelona have won six straight in all competitions, including Manchester City, and Espanyol are without Expósito, Salinas and Calatrava.",
+  "sources": [
+   {
+    "title": "Espanyol v Barcelona squads and predicted XIs",
+    "url": "https://starting11.com/fixtures/espanyol-vs-barcelona-20270102"
+   },
+   {
+    "title": "Espanyol v Barcelona, La Liga gameweek 18",
+    "url": "https://www.sportsmole.co.uk/football/la-liga/espanyol-vs-barcelona_game_264984.html"
+   },
+   {
+    "title": "Espanyol start derby work without Edu Expósito",
+    "url": "https://www.livescore.com/en/news/football/laliga/espanyol-start-derby-work-without-edu-expsito-as-bara-chase-a-13th-straight-win-sempre-bara/"
+   }
+  ],
+  "sport": "football",
+  "start": "2027-01-02T20:00:00Z"
+ },
+ "football|south shields|radcliffe": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Radcliffe",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "South Shields",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "South Shields",
+  "reads": 1,
+  "reason": "No current table, form or team news for this National League North fixture could be found.",
+  "sources": [],
+  "sport": "football",
+  "start": "2027-01-02T15:00:00Z"
+ },
+ "football|stockport county|burton albion": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Burton Albion",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Stockport County",
+  "news": "nothing significant",
+  "numbers": "Stockport 1st, 43 points from 22, 41 for and 19 against, last six W3 D2 L1; Burton 16th, 25 points, 30 for and 40 against, last six W1 D2 L3.",
+  "pick": "Stockport County",
+  "reads": 1,
+  "reason": "Stockport top League One and are unbeaten in four league games, hosting a 16th-placed Burton side beaten 4-1 at Barnsley last time.",
+  "sources": [
+   {
+    "title": "Stockport County v Burton Albion, 2 Jan 2027",
+    "url": "https://footballpredictions.ai/football-predictions/stockport-county-vs-burton-albion-predictions-tips-02-jan-2027/"
+   },
+   {
+    "title": "Stockport v Burton team history",
+    "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+   }
+  ],
+  "sport": "football",
+  "start": "2027-01-02T15:00:00Z"
  },
  "nba|houston rockets|dallas mavericks": {
   "at": "2027-01-01T20:43:46Z",
@@ -137,6 +232,22 @@
   "sport": "ncaab",
   "start": "2027-01-02T17:00:00Z"
  },
+ "ncaab|charleston cougars|north carolina a&t aggies": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "North Carolina A&T Aggies",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Charleston Cougars",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Charleston Cougars",
+  "reads": 1,
+  "reason": "Only a betting line was found for this game; no current records, form or team news.",
+  "sources": [],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
+ },
  "ncaab|duke blue devils|california golden bears": {
   "at": "2027-01-02T06:51:28Z",
   "away": "California Golden Bears",
@@ -200,6 +311,22 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
  },
+ "ncaab|illinois state redbirds|indiana state sycamores": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Indiana State Sycamores",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Illinois State Redbirds",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Illinois State Redbirds",
+  "reads": 1,
+  "reason": "No current records, form or team news for this game could be found.",
+  "sources": [],
+  "sport": "ncaab",
+  "start": "2027-01-02T22:00:00Z"
+ },
  "ncaab|james madison dukes|troy trojans": {
   "at": "2027-01-02T06:45:20Z",
   "away": "Troy Trojans",
@@ -241,6 +368,22 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T20:30:00Z"
+ },
+ "ncaab|michigan wolverines|washington huskies": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Washington Huskies",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Michigan Wolverines",
+  "news": "not found",
+  "numbers": "not found",
+  "pick": "Michigan Wolverines",
+  "reads": 1,
+  "reason": "No current records, form or team news for this game could be found.",
+  "sources": [],
+  "sport": "ncaab",
+  "start": "2027-01-02T19:00:00Z"
  },
  "ncaab|queens university royals|eastern kentucky colonels": {
   "at": "2027-01-02T06:45:20Z",
@@ -289,6 +432,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T00:00:00Z"
+ },
+ "ncaab|syracuse orange|georgia tech yellow jackets": {
+  "at": "2027-01-02T06:54:12Z",
+  "away": "Georgia Tech Yellow Jackets",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Syracuse Orange",
+  "news": "nothing significant",
+  "numbers": "Syracuse 11-3, 0-1 ACC, 9-0 at home, lost last game; Georgia Tech 8-7, 0-1 ACC, 0-1 away, lost last game.",
+  "pick": "Syracuse Orange",
+  "reads": 1,
+  "reason": "Syracuse are 9-0 at home and sixteen-point favourites against a Georgia Tech side without an away win this season.",
+  "sources": [
+   {
+    "title": "Georgia Tech at Syracuse, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526597-georgia-tech-yellow-jackets-at-syracuse-orange-2027-01-02/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T17:00:00Z"
  },
  "ncaab|ucf knights|utah utes": {
   "at": "2027-01-02T06:45:20Z",
