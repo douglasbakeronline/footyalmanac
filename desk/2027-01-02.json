@@ -549,6 +549,31 @@
   "sport": "ncaab",
   "start": "2027-01-02T18:30:00Z"
  },
+ "ncaab|liberty flames|delaware blue hens": {
+  "at": "2027-01-02T12:56:05Z",
+  "away": "Delaware Blue Hens",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Liberty Flames",
+  "news": "nothing significant",
+  "numbers": "Liberty are 10-4 with eight straight home wins; Delaware are 9-5 and have won five of six.",
+  "pick": "Liberty Flames",
+  "reads": 1,
+  "reason": "Liberty have won five straight and are 7-0 at home, hosting a Delaware side at 9-5 in the conference opener.",
+  "sources": [
+   {
+    "title": "Liberty vs. Delaware: Flames Open CUSA Play",
+    "url": "https://www.aseaofred.com/liberty-vs-delaware-flames-open-cusa-play-looking-to-carry-momentum-into-the-new-year/"
+   },
+   {
+    "title": "Delaware vs Liberty Prediction & Pick",
+    "url": "https://www.thelowpost.com/teams/delaware/games/vs-liberty-2027-01-02"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T23:00:00Z"
+ },
  "ncaab|louisville cardinals|stanford cardinal": {
   "at": "2027-01-02T12:53:14Z",
   "away": "Stanford Cardinal",
@@ -740,6 +765,33 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T00:00:00Z"
+ },
+ "ncaab|saint louis billikens|st. bonaventure bonnies": {
+  "at": "2027-01-02T12:56:05Z",
+  "away": "St. Bonaventure Bonnies",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Saint Louis Billikens",
+  "news": "nothing significant",
+  "numbers": "Saint Louis are 10-5 and 0-1 in the A-10; St. Bonaventure are 11-4, 1-0, and have won two straight.",
+  "pick": "Saint Louis Billikens",
+  "reads": 1,
+  "reason": "Saint Louis lost their A-10 opener at Fordham and host a St. Bonaventure side with the better record that beat VCU.",
+  "sources": [
+   {
+    "title": "MBB PREVIEW: Bonnies in Town for Saturday Clash",
+    "url": "https://slubillikens.com/news/2027/1/1/mens-basketball-mbb-preview-bonnies-in-town-for-saturday-clash.aspx"
+   },
+   {
+    "title": "Saint Louis vs. St. Bonaventure: Saturday A-10 Game Preview",
+    "url": "https://bvmsports.com/2027/01/01/saint-louis-vs-st-bonaventure-saturday-a-10-game-preview/"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T21:00:00Z"
  },
  "ncaab|southeast missouri state redhawks|southern indiana screaming eagles": {
   "at": "2027-01-02T06:56:42Z",
@@ -1044,6 +1096,35 @@
   ],
   "sport": "rugby",
   "start": "2027-01-02T17:30:00Z"
+ },
+ "rugby|leinster|ulster": {
+  "at": "2027-01-02T12:56:05Z",
+  "away": "Ulster",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Leinster",
+  "news": "Leinster rotate under the IRFU's player management with Snyman, Boyle and Furlong on the bench; Ulster lose four to injury but welcome back Juarno Augustus.",
+  "numbers": "Leinster are second, four points clear of seventh-placed Ulster; Ulster have won their last four in all competitions.",
+  "pick": "Leinster",
+  "reads": 1,
+  "reason": "Second-placed Leinster make eleven changes after losing 24-7 at Munster, and host a seventh-placed Ulster side missing Stockdale, Timoney, Murphy and Baloucoune.",
+  "sources": [
+   {
+    "title": "Leinster must react to Munster setback to end Ulster's winning streak",
+    "url": "https://www.irishtimes.com/sport/rugby/2027/01/01/leinster-must-react-to-munster-setback-to-end-ulsters-winning-streak/"
+   },
+   {
+    "title": "RG Snyman: Huge Leinster boost as Cullen makes 11 changes",
+    "url": "https://www.sportsjoe.ie/rugby/rg-snyman-leinster-ulster-368513"
+   },
+   {
+    "title": "Leinster v Ulster line-ups",
+    "url": "https://dave.sport/news/leinster-v-ulster-line-ups-urc/"
+   }
+  ],
+  "sport": "rugby",
+  "start": "2027-01-02T19:45:00Z"
  },
  "rugby|sharks|lions": {
   "at": "2027-01-02T12:43:42Z",

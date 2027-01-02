@@ -78,6 +78,29 @@
   "sport": "ncaab",
   "start": "2027-01-03T01:00:00Z"
  },
+ "ncaab|montana state bobcats|northern colorado bears": {
+  "at": "2027-01-02T12:56:05Z",
+  "away": "Northern Colorado Bears",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Montana State Bobcats",
+  "news": "nothing significant",
+  "numbers": "Montana State are 8-6 and 1-1 in the Big Sky with three straight wins; Northern Colorado are 7-8 and 2-1 after losing at Montana.",
+  "pick": "Montana State Bobcats",
+  "reads": 1,
+  "reason": "Montana State are 7-0 at home and Northern Colorado 0-6 away, but the visitors sit above them in the Big Sky at 2-1.",
+  "sources": [
+   {
+    "title": "Bobcats Host Northern Colorado to Wrap Up Four-Game Homestand",
+    "url": "https://msubobcats.com/news/2027/1/1/mens-basketball-bobcats-host-northern-colorado-to-wrap-up-four-game-homestand"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ },
  "ncaab|oklahoma state cowboys|colorado buffaloes": {
   "at": "2027-01-02T12:54:42Z",
   "away": "Colorado Buffaloes",
@@ -165,6 +188,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-03T01:00:00Z"
+ },
+ "ncaab|unc wilmington seahawks|northeastern huskies": {
+  "at": "2027-01-02T12:56:05Z",
+  "away": "Northeastern Huskies",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "UNC Wilmington Seahawks",
+  "news": "nothing significant",
+  "numbers": "UNC Wilmington score 89 and allow 72 a game; Northeastern score 73 and allow 80, and lost 102-79 to Charleston last time.",
+  "pick": "UNC Wilmington Seahawks",
+  "reads": 1,
+  "reason": "UNC Wilmington top the CAA on five straight wins and host a twelfth-placed Northeastern side that has lost four of its last five.",
+  "sources": [
+   {
+    "title": "Northeastern vs. UNCW - January 02, 2027",
+    "url": "https://www.foxsports.com/college-basketball/northeastern-huskies-vs-unc-wilmington-seahawks-jan-02-2027-game-boxscore-267144"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T00:00:00Z"
  },
  "ncaab|utep miners|new mexico lobos": {
   "at": "2027-01-02T12:54:42Z",
