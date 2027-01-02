@@ -451,7 +451,7 @@
    "offset": {
     "all": {
      "gain": -0.0011,
-     "n": 476,
+     "n": 477,
      "pWorse": 0.857,
      "pass": false
     },
@@ -461,10 +461,10 @@
     "on": false,
     "pass": false,
     "passWeekAgo": false,
-    "picks": 580,
+    "picks": 581,
     "top": {
      "gain": -0.0004,
-     "n": 278,
+     "n": 279,
      "pWorse": 0.627,
      "pass": false
     },
@@ -578,7 +578,7 @@
   "ridge": 60.0,
   "top": 0.6
  },
- "generated": "2027-01-02T06:04:14Z",
+ "generated": "2027-01-02T07:08:15Z",
  "rule": 1,
  "tags": [
   {
@@ -1530,18 +1530,18 @@
    "z": -0.92
   },
   {
-   "landed": 0.6736,
-   "n": 435,
-   "quoted": 0.6735,
+   "landed": 0.6743,
+   "n": 436,
+   "quoted": 0.6738,
    "recent": {
-    "landed": 0.5625,
-    "n": 16,
-    "quoted": 0.6899,
-    "z": -1.12
+    "landed": 0.5882,
+    "n": 17,
+    "quoted": 0.6982,
+    "z": -1.01
    },
    "state": "on quote",
    "tag": "tennis-atp: every pick at 55%+",
-   "z": 0.01
+   "z": 0.02
   },
   {
    "landed": 0.5797,
@@ -1572,18 +1572,18 @@
    "z": -0.28
   },
   {
-   "landed": 0.8611,
-   "n": 72,
-   "quoted": 0.7922,
+   "landed": 0.863,
+   "n": 73,
+   "quoted": 0.7927,
    "recent": {
-    "landed": 0.6667,
-    "n": 3,
-    "quoted": 0.7967,
-    "z": -0.56
+    "landed": 0.75,
+    "n": 4,
+    "quoted": 0.805,
+    "z": -0.28
    },
    "state": "on quote",
    "tag": "tennis-atp: 75-85%",
-   "z": 1.45
+   "z": 1.49
   },
   {
    "landed": 0.9,

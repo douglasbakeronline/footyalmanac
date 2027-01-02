@@ -28,85 +28,243 @@
   "verdict": "caution"
  },
  "Al Qadsiah v Al Khaleej|Al Qadsiah": {
-  "at": "2027-01-02T02:45:44Z",
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nahitan N\u00e1ndez is out with a foot injury, and no other confirmed absence for Al Qadsiah was found for this match.",
-  "numbers": "Al Qadsiah: 3rd, 37 points from 16 games, 42 scored and 15 conceded, last five W W L W W. Al Khaleej: 12th, 16 points from 16 games, 19 scored and 31 conceded, last five L L D L W.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Al Qadsiah 3rd, last five WLWWL, scoring 2.4 and conceding 1.0 a game; Al Khaleej 11th, last five LDLWL, conceding 2.6 a game.",
   "reads": 1,
-  "reason": "Al Qadsiah are third and winning, with N\u00e1ndez the only absence reported; Al Khaleej are 12th and have won once in five.",
+  "reason": "Third-placed Al Qadsiah host eleventh-placed Al Khaleej, whose last five league games brought one win.",
   "rule": 2,
   "sources": [
    {
-    "title": "WATCH HERE! Al Qadsiah vs Al Khaleej Saudi Pro League Matchday 17: Live stream, team news, kick-off time",
-    "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-khaleej/blt7ab0a5917a341804"
+    "title": "Al Qadisiyah v Al Khaleej prediction",
+    "url": "https://www.foresportia.com/en/prediction/saudi-pro-league/al-qadisiyah-fc-al-khaleej-saihat-2027-01-02/"
    },
    {
-    "title": "Al Qadsiah vs Al Khaleej Prediction: Can the Hosts Continue this Run?",
-    "url": "https://www.telecomasia.net/sports-betting/tips/football/al-qadsiah-vs-al-khaleej-match-prediction-02-january-2027/"
+    "title": "Al Qadsiah v Al Khaleej preview",
+    "url": "https://www.thestatszone.com/al-qadsiah-vs-al-khaleej-preview-prediction-258052"
    }
   ],
   "verdict": "clear"
  },
- "James Madison Dukes v Troy Trojans|James Madison Dukes": {
-  "at": "2027-01-02T05:59:29Z",
+ "Alabama A&M Bulldogs v Arkansas-Pine Bluff Golden Lions|Alabama A&M Bulldogs": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing significant: the only injury mention is a pre-season projection noting K.J. Windham and Cavan Reilly as out, but no current report confirms it and James Madison has won six straight without confirmed losses to injury.",
-  "numbers": "James Madison is 12-4 overall, 3-0 in the Sun Belt, 8-2 at home, with a six-game winning streak. Troy is 7-8 overall and 1-3 away, with two straight wins heading into this game. Goals for and against and Troy's conference table position were not confirmed in the pages I found.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Alabama A&M 6-8, 5-2 at home; Arkansas-Pine Bluff 2-12, 0-12 away; both 0-0 in the SWAC.",
   "reads": 1,
-  "reason": "James Madison is 12-4 and unbeaten in Sun Belt play, on a six-game winning streak, at home against a Troy side that is 7-8 and 1-3 on the road.",
+  "reason": "Alabama A&M are 5-2 at home and twelve-point favourites over Arkansas-Pine Bluff, who have lost all twelve away games.",
   "rule": 2,
   "sources": [
    {
-    "title": "Trojans Wrap Up Road Trip at James Madison - Troy University Athletics",
-    "url": "https://troytrojans.com/news/2027/1/1/basketball-m-trojans-wrap-up-road-trip-at-james-madison"
-   },
-   {
-    "title": "Troy vs James Madison Basketball Prediction & Pick",
-    "url": "https://bangthebook.com/troy-trojans-vs-james-madison-dukes-prediction-2027-01-02/"
-   },
-   {
-    "title": "Troy vs. James Madison Prediction & Preview",
-    "url": "https://basketballquant.com/game/401911968"
+    "title": "Arkansas-Pine Bluff at Alabama A&M, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526663-arkansas-pine-bluff-golden-lions-at-alabama-a-m-bulldogs-2027-01-02/"
    }
   ],
   "verdict": "clear"
  },
- "Michigan Wolverines v Washington Huskies|Michigan Wolverines": {
-  "at": "2027-01-02T05:59:29Z",
+ "Baylor Bears v Kansas State Wildcats|Baylor Bears": {
+  "at": "2027-01-02T06:51:28Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Michigan's J.P. Estrella missed consecutive games with a hand injury, Moustapha Thiam returned from an ankle injury, and Joseph Hartman, Brandon McCoy Jr. and Lincoln Cosby are out for the season; Michigan won the recent games without Estrella.",
-  "numbers": "Michigan is 9-5 (1-1 Big Ten), scoring 87.0 points a game and outscoring opponents by 9.9. Washington is 8-6 (0-2 Big Ten), allowing 71.6 points a game, ranked 96th nationally by KenPom, and has lost four of its last six.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Baylor 10-3, 8-0 at home; Kansas State 8-6, 0-1 away; both 0-0 in the Big 12.",
   "reads": 1,
-  "reason": "Michigan, 7-0 at home and on a four-game win streak, hosts an 8-6 Washington side that is 0-2 in the Big Ten and lost four of six.",
+  "reason": "Baylor are 8-0 at home and open Big 12 play favoured by fourteen points against a Kansas State side yet to win away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Michigan Basketball Preview: Big Ten Play Resumes Against Washington - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-preview-big-ten-151457359.html"
-   },
-   {
-    "title": "Michigan faces conference rival Washington - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-faces-conference-rival-washington-092431751.html"
-   },
-   {
-    "title": "Michigan basketball shifts focus to Big Ten grind: 'We'll be ready' - Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-shifts-focus-big-140140559.html"
-   },
-   {
-    "title": "Game 15: Washington at Michigan Preview - UMHoops",
-    "url": "https://umhoops.com/2027/01/01/game-15-washington-at-michigan-preview/"
+    "title": "Kansas State at Baylor, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526565-kansas-state-wildcats-at-baylor-bears-2027-01-02/"
    }
   ],
   "verdict": "clear"
  },
- "NagaWorld v National Defense|NagaWorld": {
-  "at": "2027-01-02T05:59:29Z",
+ "Binghamton Bearcats v Vermont Catamounts|Vermont Catamounts": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Vermont 6-10, 3-5 away; Binghamton 9-6, 4-0 at home; both 0-0 in the America East.",
+  "reads": 1,
+  "reason": "Vermont are 6-10 and visit a Binghamton side with the better record and unbeaten at home, though Vermont are eight-point favourites.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Vermont at Binghamton, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526661-vermont-catamounts-at-binghamton-bearcats-2027-01-02/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Bordeaux Begles v Perpignan|Bordeaux Begles": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No reliable current Top 14 table, December results or team selection could be found for this fixture.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Bryant Bulldogs v Maine Black Bears|Bryant Bulldogs": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Bryant 6-10, 5-3 at home; Maine 5-11, 3-5 away; both 0-0 in the America East.",
+  "reads": 1,
+  "reason": "Bryant are 5-3 at home and seven-point favourites over a Maine side that is 5-11 and 3-5 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Maine at Bryant, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526616-maine-black-bears-at-bryant-bulldogs-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Cardiff Blues v Ospreys|Cardiff Blues": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "Cardiff make five changes with Faletau and Dan Thomas back; Jarrod Evans ruled out.",
+  "numbers": "Cardiff 13th, lost to the Dragons on 26 December; Ospreys 10th, beat the Scarlets last time out.",
+  "reads": 1,
+  "reason": "Cardiff sit 13th in the URC, below tenth-placed Ospreys, and lost the Boxing Day derby to the Dragons.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Cardiff change five for Ospreys derby",
+    "url": "https://www.cardiffrugby.wales/news/cardiff-change-five-for-ospreys-derby-2/"
+   },
+   {
+    "title": "Cardiff v Ospreys teams",
+    "url": "https://www.rugbypass.com/live/cardiff-blues-vs-ospreys/teams/?g=951250"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Charleston Cougars v North Carolina A&T Aggies|Charleston Cougars": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "Only a betting line was found for this game; no current records, form or team news.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Coastal Carolina Chanticleers v UL Monroe Warhawks|Coastal Carolina Chanticleers": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Coastal Carolina 8-8, 2-1 Sun Belt, 5-3 at home, lost two straight; UL Monroe 3-13, 1-2 Sun Belt, 1-9 away, lost two straight.",
+  "reads": 1,
+  "reason": "Coastal Carolina are 2-1 in the Sun Belt and host a UL Monroe side that is 3-13 and 1-9 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "UL Monroe at Coastal Carolina, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526622-louisiana-monroe-warhawks-at-coastal-carolina-chanticleers-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Duke Blue Devils v California Golden Bears|Duke Blue Devils": {
+  "at": "2027-01-02T06:51:28Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Duke 12-2, 1-0 ACC, 6-1 at home, won nine straight; California 11-4, 0-1 ACC, 1-1 away, lost last game.",
+  "reads": 1,
+  "reason": "Duke have won nine straight and are 1-0 in the ACC, hosting a California side that lost its ACC opener last time out.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "California at Duke, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526602-california-berkeley-golden-bears-at-duke-blue-devils-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Eastern Illinois Panthers v Tennessee State Tigers|Tennessee State Tigers": {
+  "at": "2027-01-02T06:43:26Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Tennessee State 8-4, 2-0 OVC, 2-3 away, won six straight; Eastern Illinois 4-12, 0-1 OVC, 4-4 at home.",
+  "reads": 1,
+  "reason": "Tennessee State have won six straight and lead the OVC at 2-0, while Eastern Illinois are 4-12 and lost last time.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Tennessee State at Eastern Illinois, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526667-tennessee-state-tigers-at-eastern-illinois-panthers-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Edinburgh v Benetton Treviso|Edinburgh": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "other"
+  ],
+  "model": "desk",
+  "news": "Ewan Ashman out after a failed head assessment and Glen Young with a shoulder injury; five changes in all.",
+  "numbers": "Edinburgh 4th on 27 points and three from three at home in the URC; Benetton beat them in October.",
+  "reads": 1,
+  "reason": "Edinburgh have lost three in a row, to Vannes, Connacht and Glasgow, and are without Ewan Ashman and Glen Young, though unbeaten at home.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Richardson and Rae start in 2027 opener",
+    "url": "https://edinburghrugby.org/news-and-features/richardson-and-rae-start-in-2027-opener/"
+   },
+   {
+    "title": "Edinburgh v Benetton teams",
+    "url": "https://www.rugbypass.com/live/benetton-vs-edinburgh/teams/?g=951249"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Florida A&M Rattlers v Bethune-Cookman Wildcats|Bethune-Cookman Wildcats": {
+  "at": "2027-01-02T07:06:02Z",
   "by": "desk",
   "call": "doubt",
   "flags": [
@@ -114,18 +272,219 @@
   ],
   "model": "desk",
   "news": "nothing significant",
-  "numbers": "NagaWorld 4th on 19 points from 12, goals 17-15, last six W D D D L L; National Defense 11th on 3 points, goals 12-49, lost five of six.",
+  "numbers": "Bethune-Cookman 2-12, 1-11 away; Florida A&M 0-14, 0-2 at home; both 0-0 in the SWAC.",
+  "reads": 1,
+  "reason": "Bethune-Cookman are 2-12 with one away win, though they face a Florida A&M side still without a win at 0-14.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Bethune-Cookman at Florida A&M, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526557-bethune-cookman-wildcats-at-florida-a-m-rattlers-2027-01-02/"
+   }
+  ],
+  "verdict": "caution"
+ },
+ "Houston Christian Huskies v Incarnate Word Cardinals|Houston Christian Huskies": {
+  "at": "2027-01-02T06:56:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Houston Christian 9-5, 2-2 Southland, 5-1 at home, lost two straight; Incarnate Word 2-13, 1-3 Southland, 0-11 away.",
+  "reads": 1,
+  "reason": "Houston Christian are 5-1 at home and host an Incarnate Word side that is 2-13 and has lost all eleven away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Incarnate Word at Houston Christian, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526665-incarnate-word-cardinals-at-houston-christian-huskies-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Howard Bison v South Carolina State Bulldogs|Howard Bison": {
+  "at": "2027-01-02T06:43:26Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Howard 9-7, 5-2 at home; South Carolina State 4-11, 2-9 away; both 0-0 in the MEAC.",
+  "reads": 1,
+  "reason": "Howard host a South Carolina State side that is 4-11 and 2-9 away, with Howard favoured by twelve points.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Carolina State at Howard, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526555-south-carolina-state-bulldogs-at-howard-bison-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Idaho Vandals v Southern Utah Thunderbirds|Idaho Vandals": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Idaho 7-8, 1-2 Big Sky, 7-1 at home, won last game; Southern Utah 3-12, 0-3 Big Sky, 0-8 away, lost twelve straight.",
+  "reads": 1,
+  "reason": "Idaho are 7-1 at home, and Southern Utah have lost twelve straight without an away win.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Utah at Idaho, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526614-southern-utah-thunderbirds-at-idaho-vandals-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Illinois State Redbirds v Indiana State Sycamores|Illinois State Redbirds": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current records, form or team news for this game could be found.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "James Madison Dukes v Troy Trojans|James Madison Dukes": {
+  "at": "2027-01-02T06:45:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "James Madison 12-4, 3-0 Sun Belt, 8-2 at home, won six straight; Troy 7-8, 1-2 Sun Belt, 1-3 away.",
+  "reads": 1,
+  "reason": "James Madison have won six straight and are 3-0 in the Sun Belt, hosting a Troy side that is 7-8 and 1-3 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Troy at James Madison, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526619-troy-trojans-at-james-madison-dukes-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Kansas Jayhawks v West Virginia Mountaineers|Kansas Jayhawks": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Kansas 12-2, 7-0 at home; West Virginia 12-2, 8-0 at home and no away games; both 0-0 in the Big 12.",
+  "reads": 1,
+  "reason": "Kansas are 7-0 at Allen Fieldhouse and eight-point favourites over a West Virginia side yet to win away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "West Virginia at Kansas, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526561-west-virginia-mountaineers-at-kansas-jayhawks-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "LSU Tigers v South Carolina Gamecocks|LSU Tigers": {
+  "at": "2027-01-02T06:43:26Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "LSU 13-0, 9-0 at home; South Carolina 12-2, 1-0 away; both 0-0 in the SEC.",
+  "reads": 1,
+  "reason": "LSU are unbeaten at 13-0 and 9-0 at home, and open SEC play favoured by twelve points against South Carolina.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "South Carolina at LSU, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526652-south-carolina-gamecocks-at-lsu-tigers-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Leicester Tigers v Exeter Chiefs|Leicester Tigers": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Exeter without Harry Wilson, serving a four-match ban; no Leicester absences reported.",
+  "numbers": "Exeter's own preview has Leicester top of the Premiership; Exeter have taken nine points from their last three rounds, two draws and a win.",
+  "reads": 1,
+  "reason": "Leicester won 27-12 at Bath last time and host an Exeter side without Harry Wilson, banned after his red card against Saracens.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Chiefs open the New Year at Welford Road",
+    "url": "https://www.exeterchiefs.co.uk/news/team-news-chiefs-open-the-new-year-at-welford-road"
+   },
+   {
+    "title": "Leicester v Exeter, 2 Jan 2027",
+    "url": "https://www.rugbypass.com/fr/live/exeter-chiefs-vs-leicester/?g=952988"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Michigan Wolverines v Washington Huskies|Michigan Wolverines": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current records, form or team news for this game could be found.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Morgan State Bears v Maryland Eastern Shore Hawks|Morgan State Bears": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Morgan State 4-11, 2-4 at home; Maryland Eastern Shore 2-15, 0-12 away; both 0-0 in the MEAC.",
+  "reads": 1,
+  "reason": "Morgan State are eight-point favourites over Maryland Eastern Shore, who are 2-15 and have lost all twelve away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Maryland Eastern Shore at Morgan State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526556-maryland-eastern-shore-hawks-at-morgan-state-bears-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "NagaWorld v National Defense|NagaWorld": {
+  "at": "2027-01-02T06:43:26Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "form"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "NagaWorld 4th, 19 points from 12, goals 17 for and 15 against, last six W1 D3 L2; National Defense 11th, 3 points, 12 for and 49 against, lost five of six.",
   "reads": 2,
   "reason": "NagaWorld have won once in six, a cup tie, though National Defense have lost eleven of twelve league games and conceded 49.",
   "rule": 2,
   "sources": [
    {
-    "title": "National Defense Ministry v NagaWorld predictions",
-    "url": "https://oddspedia.com/football/national-defense-ministry-naga-world-fc-231658/predictions.md"
-   },
-   {
-    "title": "NagaCorp FC results",
-    "url": "https://scores24.live/en/soccer/t-nagacorp-fc"
+    "title": "NagaWorld v National Defense, 2 Jan 2027",
+    "url": "https://footballpredictions.ai/football-predictions/nagaworld-vs-national-defense-predictions-tips-02-jan-2027/"
    },
    {
     "title": "Cambodia 2026/27",
@@ -134,76 +493,185 @@
   ],
   "verdict": "caution"
  },
- "Queens University Royals v Eastern Kentucky Colonels|Queens University Royals": {
-  "at": "2027-01-02T05:59:29Z",
-  "call": null,
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Queens has no reported injuries on pages I found, but no current or dated Queens team news confirms the men's fixture or the line-up.",
-  "numbers": "Queens' 2026-27 position, points, scoring, and last six results were not found. Eastern Kentucky is 5-3 (0-0 UAC) in the 2026-27 season's listed games, and its 2026-27 scoring figures beyond those games were not found.",
+ "New Mexico State Aggies v Missouri State Bears|New Mexico State Aggies": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "New Mexico State 5-9, 0-1 in the league, 5-2 at home, lost last game; Missouri State 6-7, 1-0, 1-3 away, won last game.",
   "reads": 1,
-  "reason": "I could not find Queens' 2026-27 record, recent results or a confirmed men's line-up, so there is no reliable current read on this game.",
+  "reason": "New Mexico State are 5-9 and lost their league opener, while Missouri State are 1-0 in the league with the better record.",
   "rule": 2,
   "sources": [
    {
-    "title": "2026\u201327 Eastern Kentucky Colonels men's basketball team",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Eastern_Kentucky_Colonels_men's_basketball_team"
-   },
-   {
-    "title": "Queens University Royals Injuries 2026-2027 - Updated NCAAB Injury Report",
-    "url": "https://www.covers.com/sport/basketball/ncaab/teams/main/queens-university-royals/injuries"
+    "title": "Missouri State at New Mexico State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526635-missouri-state-bears-at-new-mexico-state-aggies-2027-01-02/"
    }
   ],
-  "verdict": "unread"
+  "verdict": "caution"
  },
- "South Shields v Radcliffe|South Shields": {
-  "at": "2027-01-02T01:59:22Z",
-  "call": null,
-  "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Nothing current found: the only team-news item I found is from an earlier season.",
-  "numbers": "South Shields sit 2nd on 42 points from 20 games with a goal difference of +14, per one live table. Another listing has them 1st on 48 points from 22 games. Radcliffe are 22nd on 17 points from 21 games with a goal difference of -18. Neither side's last six results could be verified from current sources.",
-  "reads": 1,
-  "reason": "No current team news found, and sources disagree on South Shields' table position, so I cannot give a reliable read on this fixture.",
-  "rule": 2,
-  "sources": [
-   {
-    "title": "South Shields vs Radcliffe - National League North / South (OneFootball)",
-    "url": "https://onefootball.com/en/match/2709419"
-   },
-   {
-    "title": "South Shields vs Radcliffe, 2027-01-02 - National League North (Telefootball)",
-    "url": "https://www.telefootball.net/IN/South-Shields-Radcliffe-2027-01-02-689039.html"
-   }
-  ],
-  "verdict": "unread"
- },
- "Stockport County v Burton Albion|Stockport County": {
-  "at": "2027-01-02T01:59:22Z",
+ "Northwestern State Demons v LSU New Orleans Privateers|Northwestern State Demons": {
+  "at": "2027-01-02T06:56:42Z",
+  "by": "desk",
   "call": "banker",
   "flags": [],
-  "model": "claude-haiku-5-5",
-  "news": "Stockport are without defenders Kyron Gordon and Ryan Glover through suspension, while Burton are missing Charlie Webster, Jack Armer, Will Collar, Finn Delap, Joe Lewis and Jason Sraha.",
-  "numbers": "Stockport County: 1st on 43 points from 22 games (13 wins, 4 draws, 5 losses), last six L W D W W D; goals for and against not found. Burton Albion: 16th on 25 points from 22 games, with 6 wins and 9 losses; last six and goal totals not found.",
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Northwestern State 7-7, 3-1 Southland, 4-2 at home, won two straight; New Orleans 3-11, 0-4 Southland, 1-7 away, lost nine straight.",
   "reads": 1,
-  "reason": "Stockport sit top on 43 points, missing two suspended defenders; Burton are 16th and badly hit by injuries, so the pick stands.",
+  "reason": "Northwestern State are 3-1 in the Southland and have won two straight, hosting a New Orleans side on a nine-game losing run.",
   "rule": 2,
   "sources": [
    {
-    "title": "Preview: Stockport County vs Burton Albion - prediction, team news, lineups - Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/stockport-county/preview/stockport-vs-burton-albion-prediction-team-news-lineups_612180.html"
+    "title": "New Orleans at Northwestern State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526558-new-orleans-privateers-at-northwestern-state-demons-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Queens University Royals v Eastern Kentucky Colonels|Queens University Royals": {
+  "at": "2027-01-02T06:45:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Queens 9-8, 4-0 at home; Eastern Kentucky 7-8, 2-4 away; both 0-0 in the ASUN.",
+  "reads": 1,
+  "reason": "Queens are unbeaten at home at 4-0 and open ASUN play against an Eastern Kentucky side that is 2-4 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Eastern Kentucky at Queens, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526656-eastern-kentucky-colonels-at-queens-royals-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "RCD Espanyol de Barcelona v FC Barcelona|FC Barcelona": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Barcelona without de Jong and Christensen injured and Gerard Mart\u00edn suspended; Espanyol without Exp\u00f3sito, Salinas, Calatrava and Moscardo.",
+  "numbers": "Barcelona have 71 goals, last six all won, latest 3-0 v Real Sociedad; Espanyol have 19 goals, last six W2 D4, unbeaten under Sarabia.",
+  "reads": 1,
+  "reason": "Barcelona have won six straight in all competitions, including Manchester City, and Espanyol are without Exp\u00f3sito, Salinas and Calatrava.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Espanyol v Barcelona squads and predicted XIs",
+    "url": "https://starting11.com/fixtures/espanyol-vs-barcelona-20270102"
    },
    {
-    "title": "PREVIEW: STOCKPORT COUNTY v BURTON ALBION - Burton Albion FC",
-    "url": "https://www.burtonalbionfc.co.uk/news/2027/january/01/preview--stockport-county-v-burton-albion"
+    "title": "Espanyol v Barcelona, La Liga gameweek 18",
+    "url": "https://www.sportsmole.co.uk/football/la-liga/espanyol-vs-barcelona_game_264984.html"
    },
    {
-    "title": "Stockport County vs Burton Albion predictions today (3pm KO) - Squawka",
-    "url": "https://www.squawka.com/en/news/previews/stockport-vs-burton-predictions-today-02-01-2027/"
+    "title": "Espanyol start derby work without Edu Exp\u00f3sito",
+    "url": "https://www.livescore.com/en/news/football/laliga/espanyol-start-derby-work-without-edu-expsito-as-bara-chase-a-13th-straight-win-sempre-bara/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "South Shields v Radcliffe|South Shields": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": null,
+  "flags": [],
+  "model": "desk",
+  "news": "not found",
+  "numbers": "not found",
+  "reads": 1,
+  "reason": "No current table, form or team news for this National League North fixture could be found.",
+  "rule": 2,
+  "sources": [],
+  "verdict": "unread"
+ },
+ "Southeast Missouri State Redhawks v Southern Indiana Screaming Eagles|Southeast Missouri State Redhawks": {
+  "at": "2027-01-02T06:56:42Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Southeast Missouri State 8-8, 1-0 OVC, 6-1 at home, won four straight; Southern Indiana 6-10, 0-1 OVC, 1-7 away.",
+  "reads": 1,
+  "reason": "Southeast Missouri State have won four straight and are 6-1 at home, while Southern Indiana are 1-7 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Southern Indiana at Southeast Missouri State, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526629-southern-indiana-screaming-eagles-at-southeast-missouri-state-redhawks-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Stephen F. Austin Lumberjacks v SE Louisiana Lions|Stephen F. Austin Lumberjacks": {
+  "at": "2027-01-02T06:56:42Z",
+  "by": "desk",
+  "call": "avoid",
+  "flags": [
+   "form",
+   "standing"
+  ],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Stephen F. Austin 8-6, 1-3 Southland, 4-2 at home, lost four straight; SE Louisiana 6-9, 3-1 Southland, 2-9 away, lost two straight.",
+  "reads": 1,
+  "reason": "Stephen F. Austin have lost four straight and are 1-3 in the Southland, while SE Louisiana sit 3-1 in the league.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "SE Louisiana at Stephen F. Austin, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526589-southeastern-louisiana-lions-at-stephen-f-austin-lumberjacks-2027-01-02/"
+   }
+  ],
+  "verdict": "against"
+ },
+ "Stockport County v Burton Albion|Stockport County": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Stockport 1st, 43 points from 22, 41 for and 19 against, last six W3 D2 L1; Burton 16th, 25 points, 30 for and 40 against, last six W1 D2 L3.",
+  "reads": 1,
+  "reason": "Stockport top League One and are unbeaten in four league games, hosting a 16th-placed Burton side beaten 4-1 at Barnsley last time.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Stockport County v Burton Albion, 2 Jan 2027",
+    "url": "https://footballpredictions.ai/football-predictions/stockport-county-vs-burton-albion-predictions-tips-02-jan-2027/"
    },
    {
-    "title": "Stockport vs Burton Preview: Team News & Prediction - The Stats Zone",
-    "url": "https://www.thestatszone.com/stockport-vs-burton-preview-team-news-prediction-257991"
+    "title": "Stockport v Burton team history",
+    "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Syracuse Orange v Georgia Tech Yellow Jackets|Syracuse Orange": {
+  "at": "2027-01-02T06:54:12Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Syracuse 11-3, 0-1 ACC, 9-0 at home, lost last game; Georgia Tech 8-7, 0-1 ACC, 0-1 away, lost last game.",
+  "reads": 1,
+  "reason": "Syracuse are 9-0 at home and sixteen-point favourites against a Georgia Tech side without an away win this season.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Georgia Tech at Syracuse, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526597-georgia-tech-yellow-jackets-at-syracuse-orange-2027-01-02/"
    }
   ],
   "verdict": "clear"
@@ -234,36 +702,103 @@
   ],
   "verdict": "clear"
  },
- "Zebre v Glasgow Warriors|Glasgow Warriors": {
-  "at": "2027-01-02T01:59:22Z",
-  "call": "doubt",
-  "flags": [
-   "other"
-  ],
-  "model": "claude-haiku-5-5",
-  "news": "Glasgow made eight personnel changes and one positional switch, with Franco Smith giving youth a chance and the back five described as down to the bare bones.",
-  "numbers": "Glasgow Warriors are top on 30 points from 8 games (5-2-1, +16 difference), with their last six results unconfirmed. Zebre Parma are bottom (16th) on 3 points from 8 games (0-8, -148 difference), winless in their last six.",
+ "UCF Knights v Utah Utes|UCF Knights": {
+  "at": "2027-01-02T06:45:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "UCF 8-6, 7-2 at home; Utah 7-7, 0-0 away; both 0-0 in the Big 12.",
   "reads": 1,
-  "reason": "Glasgow's eight personnel changes and a depleted back five make this unsafe for an accumulator, though Zebre have won none of their eight games.",
+  "reason": "UCF are 7-2 at home and open Big 12 play favoured by ten points against a Utah side that has not won away.",
   "rule": 2,
   "sources": [
    {
-    "title": "Franco Smith on Glasgow Warriors' youth challenge as young trio handed Zebre chance",
-    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/news/26857562.franco-smith-need-glasgow-warriors-squad-balance/"
-   },
-   {
-    "title": "Ally Miller keen to embrace new Glasgow Warriors challenge",
-    "url": "https://www.scotlandrugbynews.com/glasgow-warriors/interviews/26858757.ally-miller-keen-embrace-new-glasgow-warriors-challenge/"
-   },
-   {
-    "title": "Rowe among eight changes for Glasgow in Italy",
-    "url": "https://sports.yahoo.com/general/articles/rowe-among-eight-changes-glasgow-182131843.html"
-   },
-   {
-    "title": "Jamie Dobie Trades The Wing For No. 9 In Zebre Vs. Glasgow Warriors Lineups",
-    "url": "https://www.florugby.com/articles/16730686-zebre-parma-vs-glasgow-warriors-lineups-and-dobies-new-role"
+    "title": "Utah at UCF, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526562-utah-utes-at-ucf-knights-2027-01-02/"
    }
   ],
-  "verdict": "caution"
+  "verdict": "clear"
+ },
+ "VCU Rams v Duquesne Dukes|VCU Rams": {
+  "at": "2027-01-02T06:51:28Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "VCU score 82.5 and allow 68.9 a game; Duquesne score 71.4 and allow 70.3.",
+  "reads": 1,
+  "reason": "VCU host Duquesne as fourteen-point favourites, scoring eleven more points a game while allowing slightly fewer.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Duquesne at VCU matchup stats",
+    "url": "https://www.teamrankings.com/ncaa-basketball/matchup/dukes-rams-2027-01-02/stats"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Western Carolina Catamounts v VMI Keydets|Western Carolina Catamounts": {
+  "at": "2027-01-02T07:06:02Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "Western Carolina 8-7, 3-1 SoCon, 6-1 at home, won two straight; VMI 8-7, 1-2 SoCon, 0-5 away, lost two straight.",
+  "reads": 1,
+  "reason": "Western Carolina are 3-1 in the Southern Conference and 6-1 at home, while VMI have lost two straight and all five away games.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "VMI at Western Carolina, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526624-virginia-military-institute-keydets-at-western-carolina-catamounts-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "William & Mary Tribe v Elon Phoenix|William & Mary Tribe": {
+  "at": "2027-01-02T06:55:45Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "nothing significant",
+  "numbers": "William and Mary 10-5, 1-0 CAA, 7-0 at home, won three straight; Elon 7-8, 0-1 CAA, 1-6 away, lost two straight.",
+  "reads": 1,
+  "reason": "William and Mary have won three straight and are 7-0 at home, while Elon have lost two in a row and are 1-6 away.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Elon at William and Mary, 2 Jan 2027",
+    "url": "https://www.sportbusy.com/games/ncaam/14526640-elon-phoenix-at-william-mary-tribe-2027-01-02/"
+   }
+  ],
+  "verdict": "clear"
+ },
+ "Zebre v Glasgow Warriors|Glasgow Warriors": {
+  "at": "2027-01-02T06:45:20Z",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "model": "desk",
+  "news": "Glasgow make eight changes with Rory Darge, Matt Fagerson, Scott Cummings and Rory Sutherland among fifteen unavailable; Sione Tuipulotu captains.",
+  "numbers": "Glasgow 1st in the URC, beat Edinburgh 22-17 and Pau 43-12, lost 39-14 at Leinster; Zebre 16th.",
+  "reads": 1,
+  "reason": "Glasgow top the URC after winning at Edinburgh and have beaten bottom side Zebre in their last five meetings, despite a long injury list.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Eight changes ahead of Zebre Parma trip",
+    "url": "https://glasgowwarriors.org/news-and-features/eight-changes-ahead-of-zebre-parma-trip/"
+   },
+   {
+    "title": "Zebre v Glasgow, 2 Jan 2027",
+    "url": "https://www.rugbypass.com/live/glasgow-vs-zebre/?g=951246"
+   }
+  ],
+  "verdict": "clear"
  }
 }
