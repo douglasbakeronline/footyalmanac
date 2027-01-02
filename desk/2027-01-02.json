@@ -549,6 +549,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T18:30:00Z"
  },
+ "ncaab|louisville cardinals|stanford cardinal": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "Stanford Cardinal",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Louisville Cardinals",
+  "news": "not found",
+  "numbers": "Stanford are 10-5, unbeaten at home and lost 60-49 at Notre Dame last time; Louisville's record was not found.",
+  "pick": "Louisville Cardinals",
+  "reads": 1,
+  "reason": "Stanford's side could be read but nothing current on Louisville's record, form or team news was found.",
+  "sources": [
+   {
+    "title": "Men's Basketball Opens 2027 at Louisville",
+    "url": "https://gostanford.com/news/2026/12/31/mens-basketball-opens-2027-at-louisville"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T23:00:00Z"
+ },
  "ncaab|lsu tigers|south carolina gamecocks": {
   "at": "2027-01-02T12:43:42Z",
   "away": "South Carolina Gamecocks",
@@ -831,6 +852,27 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T17:30:00Z"
+ },
+ "ncaab|virginia cavaliers|smu mustangs": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "SMU Mustangs",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "Virginia Cavaliers",
+  "news": "not found",
+  "numbers": "No current records or results were found for either side.",
+  "pick": "Virginia Cavaliers",
+  "reads": 1,
+  "reason": "Only betting lines could be read for this game; no records, form or team news for either side were found.",
+  "sources": [
+   {
+    "title": "SMU vs. Virginia prediction",
+    "url": "https://www.dimers.com/cbb/news/smu-vs-virginia-prediction-01-02-2027-ac"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T23:00:00Z"
  },
  "ncaab|western carolina catamounts|vmi keydets": {
   "at": "2027-01-02T12:51:43Z",

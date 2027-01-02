@@ -1,0 +1,106 @@
+{
+ "nba|oklahoma city thunder|utah jazz": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "Utah Jazz",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "absence"
+  ],
+  "home": "Oklahoma City Thunder",
+  "news": "Holmgren, Jalen Williams, Cason Wallace and Thomas Sorber are out for Oklahoma City; Utah lack Darryn Peterson and Josh Green.",
+  "numbers": "Oklahoma City are 20-14, eighth in the West, eight wins in ten; Utah are 9-26, twelfth, eight losses in ten.",
+  "pick": "Oklahoma City Thunder",
+  "reads": 1,
+  "reason": "Oklahoma City have won five straight and Utah are on a back-to-back, but Chet Holmgren and Jalen Williams are both out.",
+  "sources": [
+   {
+    "title": "Preview: Oklahoma City Thunder vs. Utah Jazz",
+    "url": "https://www.sportsmole.co.uk/basketball/utah-jazz/preview/oklahoma-city-thunder-vs-utah-jazz-player-props-injury-report-and-prediction--nba_612348.html"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-03T01:00:00Z"
+ },
+ "nba|phoenix suns|sacramento kings": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "Sacramento Kings",
+  "by": "desk",
+  "call": "doubt",
+  "flags": [
+   "standing"
+  ],
+  "home": "Phoenix Suns",
+  "news": "Dillon Brooks and Koa Peat are out for Phoenix and Dejounte Murray is cleared after flu; Sacramento's De'Andre Hunter is questionable.",
+  "numbers": "Phoenix are 18-16, tenth in the West and 8-2 in their last ten; Sacramento are 4-28, fifteenth, and lost their last six.",
+  "pick": "Phoenix Suns",
+  "reads": 1,
+  "reason": "Phoenix have won three straight and host a Kings side on a six-game losing run, but sit only tenth in the West.",
+  "sources": [
+   {
+    "title": "Kings vs Suns Preview, Injuries & Stats",
+    "url": "https://statchasers.com/nba/phoenix-suns-vs-sacramento-kings/2027-01-02/"
+   },
+   {
+    "title": "Phoenix Suns vs Sacramento Kings: Dejounte Murray Returns",
+    "url": "https://news-usa.today/phoenix-suns-sacramento-kings-dejounte-murray-returns-dillon-brooks/"
+   },
+   {
+    "title": "Kings at Suns: Sacramento Aims to Snap 6-Game Skid",
+    "url": "https://bytewire.news/kings-suns-sacramento-aims-snap-6-game-skid-phoenix/"
+   }
+  ],
+  "sport": "nba",
+  "start": "2027-01-03T02:00:00Z"
+ },
+ "ncaab|houston cougars|tcu horned frogs": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "TCU Horned Frogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Houston Cougars",
+  "news": "nothing significant",
+  "numbers": "Houston are 13-1, their only loss to LSU; TCU are 12-2 and have won eight of their last nine.",
+  "pick": "Houston Cougars",
+  "reads": 1,
+  "reason": "Houston are 13-1 and have won their last nine at home, though TCU arrive on a seven-game winning run.",
+  "sources": [
+   {
+    "title": "PREVIEW: Men's Basketball Opens Big 12 Conference Play",
+    "url": "https://uhcougars.com/news/2027/1/1/mens-basketball-preview-3-3-mens-basketball-opens-big-12-conference-play"
+   },
+   {
+    "title": "TCU Basketball vs. No. 3 Houston Preview",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/tcu-basketball-vs-no-3-140007158.html"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ },
+ "ncaab|wisconsin badgers|illinois fighting illini": {
+  "at": "2027-01-02T12:53:14Z",
+  "away": "Illinois Fighting Illini",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Wisconsin Badgers",
+  "news": "Illinois have played most of the season without Jake Davis; Wisconsin lack Ball, Janicki, Manchester and Fenderson for the season.",
+  "numbers": "Illinois are 12-1 and 2-0 in the Big Ten, 4-1 away from home; Wisconsin are 9-5 and 1-1.",
+  "pick": "Illinois Fighting Illini",
+  "reads": 1,
+  "reason": "Illinois have won ten straight, all by ten or more, and won at Duke, while Wisconsin are 9-5 with four players out.",
+  "sources": [
+   {
+    "title": "B1G Play Resumes for No. 1 Illinois at Wisconsin",
+    "url": "https://fightingillini.com/news/2027/1/1/mens-basketball-b1g-play-resumes-for-no-1-illinois-at-wisconsin-saturday-night"
+   },
+   {
+    "title": "Illinois basketball vs. Wisconsin: how to watch, odds, injuries",
+    "url": "https://writingillini.com/illinois-basketball-vs-wisconsin-how-to-watch-odds-injuries-announcers-more"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-03T01:00:00Z"
+ }
+}
