@@ -3,6 +3,14 @@
 Newest first. Every release is an annotated git tag (`release-YYYY-MM-DD`,
 with `-2`, `-3` for a second release the same day) and an entry here.
 
+## 2027-01-02-office-review: office review and next week's priorities (tag pending)
+
+**What changed:** a dated note only (report by nature); no code or model change.
+**Evidence:** `record.json`: football 20,751 graded, reads 68.05% v 66.69% quoted, log loss 1.0046; list 247 of 299 v 82.4% quoted, reserve 702 of 1,034 v 68.3%.
+**Files:** `claude/office-review-2027-01-02.md`, `RELEASES.md`.
+**Not changed:** the model, any Card constant (stopped), the page.
+**Roll back:** `git revert` the commit.
+
 ## 2026-12-31-leg-property-tenth: which legs land at their quote, tenth look, no change (tag pending)
 
 **What changed:** a dated note only; no code or model change.
