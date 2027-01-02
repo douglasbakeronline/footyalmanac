@@ -267,7 +267,7 @@
   "start": "2027-01-02T17:00:00Z"
  },
  "ncaab|binghamton bearcats|vermont catamounts": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "away": "Vermont Catamounts",
   "by": "desk",
   "call": "doubt",
@@ -276,14 +276,14 @@
   ],
   "home": "Binghamton Bearcats",
   "news": "nothing significant",
-  "numbers": "Vermont 6-10, 3-5 away; Binghamton 9-6, 4-0 at home; both 0-0 in the America East.",
+  "numbers": "Vermont are 6-10 after beating Western New England 78-53; Binghamton are 9-6 after beating Marywood 88-59.",
   "pick": "Vermont Catamounts",
-  "reads": 1,
+  "reads": 2,
   "reason": "Vermont are 6-10 and visit a Binghamton side with the better record and unbeaten at home, though Vermont are eight-point favourites.",
   "sources": [
    {
-    "title": "Vermont at Binghamton, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526661-vermont-catamounts-at-binghamton-bearcats-2027-01-02/"
+    "title": "Men's Basketball Opens Conference Play at Binghamton Saturday Afternoon",
+    "url": "https://uvmathletics.com/news/2027/1/1/mens-basketball-opens-conference-play-at-binghamton-saturday-afternoon.aspx"
    }
   ],
   "sport": "ncaab",
@@ -327,21 +327,25 @@
   "start": "2027-01-02T21:00:00Z"
  },
  "ncaab|coastal carolina chanticleers|ul monroe warhawks": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "away": "UL Monroe Warhawks",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Coastal Carolina Chanticleers",
   "news": "nothing significant",
-  "numbers": "Coastal Carolina 8-8, 2-1 Sun Belt, 5-3 at home, lost two straight; UL Monroe 3-13, 1-2 Sun Belt, 1-9 away, lost two straight.",
+  "numbers": "Coastal Carolina are 8-8, 5-3 at home, and lost 86-68 to Louisiana Tech last time; UL Monroe are 3-13 and lost 68-61 to Old Dominion.",
   "pick": "Coastal Carolina Chanticleers",
-  "reads": 1,
+  "reads": 2,
   "reason": "Coastal Carolina are 2-1 in the Sun Belt and host a UL Monroe side that is 3-13 and 1-9 away.",
   "sources": [
    {
-    "title": "UL Monroe at Coastal Carolina, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526622-louisiana-monroe-warhawks-at-coastal-carolina-chanticleers-2027-01-02/"
+    "title": "UL Monroe at Coastal Carolina: storylines, stats and series",
+    "url": "https://spottingboards.com/preview/324/2433?league=mens"
+   },
+   {
+    "title": "UL Monroe vs Coastal Carolina prediction",
+    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2027/ul-monroe-warhawks-vs-coastal-carolina-chanticleers-prediction-1-2-2027-college-basketball-picks-best-bets-odds.html"
    }
   ],
   "sport": "ncaab",
@@ -521,21 +525,25 @@
   "start": "2027-01-02T19:00:00Z"
  },
  "ncaab|kansas jayhawks|west virginia mountaineers": {
-  "at": "2027-01-02T06:55:45Z",
+  "at": "2027-01-02T12:51:43Z",
   "away": "West Virginia Mountaineers",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Kansas Jayhawks",
-  "news": "nothing significant",
-  "numbers": "Kansas 12-2, 7-0 at home; West Virginia 12-2, 8-0 at home and no away games; both 0-0 in the Big 12.",
+  "news": "Kansas are without Grant Mordini and Dennis Parker; West Virginia's Finley Bizjack is doubtful and Lorient and Buchanan are expected to miss out.",
+  "numbers": "Both sides are 12-2; West Virginia have won eight straight and Kansas won the November meeting 86-82.",
   "pick": "Kansas Jayhawks",
-  "reads": 1,
+  "reads": 2,
   "reason": "Kansas are 7-0 at Allen Fieldhouse and eight-point favourites over a West Virginia side yet to win away.",
   "sources": [
    {
-    "title": "West Virginia at Kansas, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526561-west-virginia-mountaineers-at-kansas-jayhawks-2027-01-02/"
+    "title": "Kansas Jayhawks get huge Melvin Council Jr. injury update",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-huge-melvin-council-033348340.html"
+   },
+   {
+    "title": "West Virginia vs. Kansas preview",
+    "url": "https://www.wvsportsnation.com/west-virginia-vs-kansas-preview-can-wvu-avenge-its-november-loss-in-lawrence/"
    }
   ],
   "sport": "ncaab",
@@ -825,21 +833,25 @@
   "start": "2027-01-02T17:30:00Z"
  },
  "ncaab|western carolina catamounts|vmi keydets": {
-  "at": "2027-01-02T07:06:02Z",
+  "at": "2027-01-02T12:51:43Z",
   "away": "VMI Keydets",
   "by": "desk",
   "call": "banker",
   "flags": [],
   "home": "Western Carolina Catamounts",
   "news": "nothing significant",
-  "numbers": "Western Carolina 8-7, 3-1 SoCon, 6-1 at home, won two straight; VMI 8-7, 1-2 SoCon, 0-5 away, lost two straight.",
+  "numbers": "Western Carolina are 8-7 and 3-1 in the conference; VMI are 8-7 and 1-2, 8-2 at home and winless in five away trips.",
   "pick": "Western Carolina Catamounts",
-  "reads": 1,
+  "reads": 2,
   "reason": "Western Carolina are 3-1 in the Southern Conference and 6-1 at home, while VMI have lost two straight and all five away games.",
   "sources": [
    {
-    "title": "VMI at Western Carolina, 2 Jan 2027",
-    "url": "https://www.sportbusy.com/games/ncaam/14526624-virginia-military-institute-keydets-at-western-carolina-catamounts-2027-01-02/"
+    "title": "Catamounts Host VMI Saturday to Open 2027",
+    "url": "https://catamountsports.com/news/2027/1/1/mens-basketball-catamounts-host-vmi-saturday-to-open-2027.aspx"
+   },
+   {
+    "title": "Basketball Begins 2027 With Trip to Western Carolina",
+    "url": "https://vmikeydets.com/news/2027/1/1/mens-basketball-basketball-begins-2027-with-trip-to-western-carolina.aspx"
    }
   ],
   "sport": "ncaab",
