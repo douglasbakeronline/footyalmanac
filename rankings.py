@@ -441,27 +441,37 @@ def tennis_ranks(tour):
     .afcache is used with a warning (Rule 9: yesterday's ranks beat silently
     dropping the ATP adjustment from every pick); {} only when there is none."""
     keep = os.path.join(RANKS_CACHE_DIR, f"tennis-ranks-{tour}.json")
+
+    def last_good(why):
+        try:
+            with open(keep) as fh:
+                out = json.load(fh)
+            if not isinstance(out, dict) or not out:
+                raise ValueError("empty copy")
+            age = (time.time() - os.path.getmtime(keep)) / 86400
+            print(f"WARNING: {tour} rankings {why}: "
+                  f"using the last good copy ({age:.1f} days old)", file=sys.stderr)
+            return out
+        except (OSError, ValueError):
+            print(f"WARNING: {tour} rankings {why} "
+                  f"and no earlier copy: ranks unavailable", file=sys.stderr)
+            return {}
+
     try:
         idx = _get_retry(f"https://sports.core.api.espn.com/v2/sports/tennis/leagues/{tour}/rankings")
         ref = idx["items"][0]["$ref"].replace("http://", "https://")
         doc = _get_retry(ref)
     except Exception as e:
-        try:
-            with open(keep) as fh:
-                out = json.load(fh)
-            age = (time.time() - os.path.getmtime(keep)) / 86400
-            print(f"WARNING: {tour} rankings unreachable ({type(e).__name__}: {e}): "
-                  f"using the last good copy ({age:.1f} days old)", file=sys.stderr)
-            return out
-        except (OSError, ValueError):
-            print(f"WARNING: {tour} rankings unreachable ({type(e).__name__}: {e}) "
-                  f"and no earlier copy: ranks unavailable", file=sys.stderr)
-            return {}
+        return last_good(f"unreachable ({type(e).__name__}: {e})")
     out = {}
     for r in doc.get("ranks") or []:
         m = re.search(r"/athletes/(\d+)", (r.get("athlete") or {}).get("$ref", ""))
         if m and r.get("current"):
             out[m.group(1)] = int(r["current"])
+    if not out:
+        # A 200 with no usable ranks (a changed shape, a partial answer) used to
+        # return {} silently and drop the ATP adjustment from every pick.
+        return last_good("answered with no usable ranks")
     if out:
         try:
             os.makedirs(RANKS_CACHE_DIR, exist_ok=True)

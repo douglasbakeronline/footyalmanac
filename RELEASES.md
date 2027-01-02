@@ -255,6 +255,14 @@ with `-2`, `-3` for a second release the same day) and an entry here.
 **Roll back:** `git revert` the commit.
 
 
+## 2026-12-26-tennis-ranks-empty (tag pending)
+
+**What changed:** `rankings.tennis_ranks` treats an ESPN rankings answer that parses to no usable ranks (a 200 with a changed shape or a partial body) like an outage: it uses the last good copy in `.afcache` with a WARNING, instead of returning `{}` silently and dropping the ATP adjustment from every pick. Outage handling is unchanged.
+**Evidence:** read of every fetcher in `sources.py`, `odds.py`, `daylist.py`, `build_tennis.py`, `rankings.py`: all retry with backoff and keep a last good copy except this one empty-success path. Three new tests with a fake failing source (`TennisRanksFallback`); `tests/test_rankings.py` 47 tests pass, `nametest.py` all clear.
+**Files:** rankings.py, tests/test_rankings.py, RELEASES.md
+**Not changed:** the model, ratings, any constant, the FIFA scan, retry counts.
+**Roll back:** `git revert` this commit.
+
 ## 2026-12-26-card-return-note: Card return task, not acted on (tag pending)
 
 **What changed:** a dated note only (`claude/card-return-task-stopped-2026-12-26.md`).
