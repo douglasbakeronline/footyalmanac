@@ -1,0 +1,695 @@
+{
+ "day": "2027-01-02",
+ "sentAt": "2027-01-02T07:10:20Z",
+ "subject": "The Daily List, Sat 2 Jan: 30 picks",
+ "list": [
+  {
+   "sport": "ncaab",
+   "home": "Duke Blue Devils",
+   "away": "California Golden Bears",
+   "pick": "Duke Blue Devils",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:15:00Z",
+   "timed": true,
+   "conf": 0.9229,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.05,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "UNLV Rebels",
+   "away": "North Dakota Fighting Hawks",
+   "pick": "UNLV Rebels",
+   "comp": "NCAA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.9148,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.06,
+    "not_hill": true
+   },
+   "star": true,
+   "A": true,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "American University Eagles",
+   "away": "Holy Cross Crusaders",
+   "pick": "American University Eagles",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:00:00Z",
+   "timed": true,
+   "conf": 0.9068,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.07,
+    "not_hill": false
+   },
+   "star": true,
+   "A": true,
+   "read": false
+  },
+  {
+   "sport": "rugby",
+   "home": "Zebre",
+   "away": "Glasgow Warriors",
+   "pick": "Glasgow Warriors",
+   "comp": "URC",
+   "start": "2027-01-02T15:00:00Z",
+   "timed": true,
+   "conf": 0.9015,
+   "tested": 0.8768,
+   "px": {
+    "label": "Avg",
+    "price": 1.15,
+    "not_hill": false
+   },
+   "star": false,
+   "A": true,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Baylor Bears",
+   "away": "Kansas State Wildcats",
+   "pick": "Baylor Bears",
+   "comp": "NCAA",
+   "start": "2027-01-02T17:00:00Z",
+   "timed": true,
+   "conf": 0.9011,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.05
+   },
+   "star": true,
+   "A": true,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "VCU Rams",
+   "away": "Duquesne Dukes",
+   "pick": "VCU Rams",
+   "comp": "NCAA",
+   "start": "2027-01-02T17:30:00Z",
+   "timed": true,
+   "conf": 0.8958,
+   "tested": 0.9254,
+   "px": {
+    "label": "Hill",
+    "price": 1.05
+   },
+   "star": true,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Virginia Cavaliers",
+   "away": "SMU Mustangs",
+   "pick": "Virginia Cavaliers",
+   "comp": "NCAA",
+   "start": "2027-01-02T23:00:00Z",
+   "timed": true,
+   "conf": 0.8791,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.1,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Houston Cougars",
+   "away": "TCU Horned Frogs",
+   "pick": "Houston Cougars",
+   "comp": "NCAA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.8777,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.1,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Montana State Bobcats",
+   "away": "Northern Colorado Bears",
+   "pick": "Montana State Bobcats",
+   "comp": "NCAA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.8745,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Illinois State Redbirds",
+   "away": "Indiana State Sycamores",
+   "pick": "Illinois State Redbirds",
+   "comp": "NCAA",
+   "start": "2027-01-02T22:00:00Z",
+   "timed": true,
+   "conf": 0.8729,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "LSU Tigers",
+   "away": "South Carolina Gamecocks",
+   "pick": "LSU Tigers",
+   "comp": "NCAA",
+   "start": "2027-01-02T20:30:00Z",
+   "timed": true,
+   "conf": 0.8693,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Charleston Cougars",
+   "away": "North Carolina A&T Aggies",
+   "pick": "Charleston Cougars",
+   "comp": "NCAA",
+   "start": "2027-01-02T21:00:00Z",
+   "timed": true,
+   "conf": 0.864,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Louisville Cardinals",
+   "away": "Stanford Cardinal",
+   "pick": "Louisville Cardinals",
+   "comp": "NCAA",
+   "start": "2027-01-02T23:00:00Z",
+   "timed": true,
+   "conf": 0.864,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "UNC Wilmington Seahawks",
+   "away": "Northeastern Huskies",
+   "pick": "UNC Wilmington Seahawks",
+   "comp": "NCAA",
+   "start": "2027-01-03T00:00:00Z",
+   "timed": true,
+   "conf": 0.864,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Oklahoma State Cowboys",
+   "away": "Colorado Buffaloes",
+   "pick": "Oklahoma State Cowboys",
+   "comp": "NCAA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.864,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.12,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Howard Bison",
+   "away": "South Carolina State Bulldogs",
+   "pick": "Howard Bison",
+   "comp": "NCAA",
+   "start": "2027-01-02T21:30:00Z",
+   "timed": true,
+   "conf": 0.8553,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Michigan Wolverines",
+   "away": "Washington Huskies",
+   "pick": "Michigan Wolverines",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:00:00Z",
+   "timed": true,
+   "conf": 0.8529,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Saint Mary's Gaels",
+   "away": "San Diego Toreros",
+   "pick": "Saint Mary's Gaels",
+   "comp": "NCAA",
+   "start": "2027-01-03T03:00:00Z",
+   "timed": true,
+   "conf": 0.8523,
+   "tested": 0.9254,
+   "px": {
+    "label": "Avg",
+    "price": 1.13,
+    "not_hill": true
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "nba",
+   "home": "Phoenix Suns",
+   "away": "Sacramento Kings",
+   "pick": "Phoenix Suns",
+   "comp": "NBA",
+   "start": "2027-01-03T02:00:00Z",
+   "timed": true,
+   "conf": 0.8428,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "McNeese Cowboys",
+   "away": "Lamar Cardinals",
+   "pick": "McNeese Cowboys",
+   "comp": "NCAA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.8425,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.18,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Queens University Royals",
+   "away": "Eastern Kentucky Colonels",
+   "pick": "Queens University Royals",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:00:00Z",
+   "timed": true,
+   "conf": 0.8413,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.15,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Temple Owls",
+   "away": "UTSA Roadrunners",
+   "pick": "Temple Owls",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:00:00Z",
+   "timed": true,
+   "conf": 0.8408,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.15,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "UCF Knights",
+   "away": "Utah Utes",
+   "pick": "UCF Knights",
+   "comp": "NCAA",
+   "start": "2027-01-02T21:00:00Z",
+   "timed": true,
+   "conf": 0.8251,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.17,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "ncaab",
+   "home": "Seattle U Redhawks",
+   "away": "Loyola Marymount Lions",
+   "pick": "Seattle U Redhawks",
+   "comp": "NCAA",
+   "start": "2027-01-03T03:00:00Z",
+   "timed": true,
+   "conf": 0.8238,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.17,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Liberty Flames",
+   "away": "Delaware Blue Hens",
+   "pick": "Liberty Flames",
+   "comp": "NCAA",
+   "start": "2027-01-02T23:00:00Z",
+   "timed": true,
+   "conf": 0.8231,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.17,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "James Madison Dukes",
+   "away": "Troy Trojans",
+   "pick": "James Madison Dukes",
+   "comp": "NCAA",
+   "start": "2027-01-02T19:00:00Z",
+   "timed": true,
+   "conf": 0.8189,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.18,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": true
+  },
+  {
+   "sport": "nba",
+   "home": "Oklahoma City Thunder",
+   "away": "Utah Jazz",
+   "pick": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "start": "2027-01-03T01:00:00Z",
+   "timed": true,
+   "conf": 0.8175,
+   "tested": 0.8667,
+   "px": {
+    "label": "Hill",
+    "price": 1.15
+   },
+   "star": true,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Saint Louis Billikens",
+   "away": "St. Bonaventure Bonnies",
+   "pick": "Saint Louis Billikens",
+   "comp": "NCAA",
+   "start": "2027-01-02T21:00:00Z",
+   "timed": true,
+   "conf": 0.8133,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.18,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": false
+  },
+  {
+   "sport": "ncaab",
+   "home": "Stephen F. Austin Lumberjacks",
+   "away": "SE Louisiana Lions",
+   "pick": "Stephen F. Austin Lumberjacks",
+   "comp": "NCAA",
+   "start": "2027-01-02T22:30:00Z",
+   "timed": true,
+   "conf": 0.8036,
+   "tested": 0.8822,
+   "px": {
+    "label": "Avg",
+    "price": 1.11,
+    "not_hill": true
+   },
+   "star": false,
+   "A": false,
+   "read": true,
+   "cx": "avoid"
+  },
+  {
+   "sport": "football",
+   "home": "NagaWorld",
+   "away": "National Defense",
+   "pick": "NagaWorld",
+   "comp": "Cambodia C-League",
+   "start": "2027-01-02T11:00:00Z",
+   "timed": true,
+   "conf": 0.7981,
+   "tested": 0.8229,
+   "px": {
+    "label": "Hill",
+    "price": 1.12
+   },
+   "star": true,
+   "A": false,
+   "read": true
+  }
+ ],
+ "daily": null,
+ "cards": [],
+ "edge": [
+  {
+   "pick": "Toulouse",
+   "opp": "Angers SCO",
+   "oppOdds": 6.17,
+   "comp": "Ligue 1",
+   "kickoff": null,
+   "odds": 1.46,
+   "best": 1.5
+  },
+  {
+   "pick": "Stockport County",
+   "opp": "Burton Albion",
+   "oppOdds": 9.39,
+   "comp": "League One",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "odds": 1.25,
+   "best": 1.28
+  },
+  {
+   "pick": "FC Barcelona",
+   "opp": "RCD Espanyol de Barcelona",
+   "oppOdds": 12.63,
+   "comp": "La Liga",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "odds": 1.16,
+   "best": 1.2
+  },
+  {
+   "pick": "Sporting Clube de Portugal",
+   "opp": "CD Santa Clara",
+   "oppOdds": 8.31,
+   "comp": "Primeira Liga",
+   "kickoff": "2027-01-02T20:30:00Z",
+   "odds": 1.32,
+   "best": 1.36
+  }
+ ],
+ "scale": {
+  "picks": [
+   {
+    "key": "s|604095|Zebre|Glasgow Warriors",
+    "sport": "rugby",
+    "pick": "Glasgow Warriors",
+    "home": "Zebre",
+    "away": "Glasgow Warriors",
+    "start": "2027-01-02T15:00:00Z",
+    "bet": "By 8 or more",
+    "conf": 0.9015,
+    "chance": 0.7347,
+    "price": null,
+    "est": 1.26
+   },
+   {
+    "key": "f|af.410|2027-01-02|NagaWorld|National Defense",
+    "sport": "football",
+    "pick": "NagaWorld",
+    "home": "NagaWorld",
+    "away": "National Defense",
+    "start": "2027-01-02T11:00:00Z",
+    "bet": "And over 2.5 goals",
+    "conf": 0.7981,
+    "chance": 0.676,
+    "price": 1.36,
+    "est": null
+   }
+  ],
+  "groups": [
+   {
+    "kind": 2,
+    "name": "Scale double",
+    "legs": [
+     "s|604095|Zebre|Glasgow Warriors",
+     "f|af.410|2027-01-02|NagaWorld|National Defense"
+    ],
+    "chance": 0.4967,
+    "price": null,
+    "est": 1.71
+   },
+   {
+    "kind": 3,
+    "name": "Scale threefold",
+    "legs": [
+     "s|604095|Zebre|Glasgow Warriors",
+     "f|af.410|2027-01-02|NagaWorld|National Defense",
+     "f|en.6n|2027-01-02|South Shields|Radcliffe"
+    ],
+    "chance": 0.3065,
+    "price": null,
+    "est": 2.42
+   },
+   {
+    "kind": 4,
+    "name": "Scale fourfold",
+    "legs": [
+     "s|604095|Zebre|Glasgow Warriors",
+     "f|af.410|2027-01-02|NagaWorld|National Defense",
+     "f|en.6n|2027-01-02|South Shields|Radcliffe",
+     "f|en.3|2027-01-02|Stockport County|Burton Albion"
+    ],
+    "chance": 0.1515,
+    "price": null,
+    "est": 4.04
+   },
+   {
+    "kind": 5,
+    "name": "Scale fivefold",
+    "legs": [
+     "s|604095|Zebre|Glasgow Warriors",
+     "f|af.410|2027-01-02|NagaWorld|National Defense",
+     "f|en.6n|2027-01-02|South Shields|Radcliffe",
+     "f|en.3|2027-01-02|Stockport County|Burton Albion",
+     "f|es.1|2027-01-02|RCD Espanyol de Barcelona|FC Barcelona"
+    ],
+    "chance": 0.0675,
+    "price": null,
+    "est": 5.37
+   }
+  ]
+ }
+}
