@@ -1,4 +1,32 @@
 {
+ "Aigle Royal de Moungo v Colombe|Colombe": {
+  "at": "2027-01-02T00:56:24Z",
+  "call": "doubt",
+  "flags": [
+   "manager"
+  ],
+  "model": "claude-haiku-5-5",
+  "news": "Aigle Royal replaced Anicet Mbarga Foe with Koung Anicet until season end; I found no confirmed injury, suspension or line-up news for either side.",
+  "numbers": "Colombe are 8th with 13 points from 9 matches, goal difference +5, last five N D V N D, and 0 wins in their last four away games. Aigle Royal are 14th, in the relegation zone, with 5 points from 11, goal difference -18, and last five N D D D D.",
+  "reads": 1,
+  "reason": "Aigle Royal du Moungo appointed Koung Anicet as coach in late December, replacing Anicet Mbarga Foe; Colombe may still win but don't accumulate.",
+  "rule": 2,
+  "sources": [
+   {
+    "title": "Calendrier Elite One (Cameroun) : programme et horaires du week-end (2-3 janvier 2027)",
+    "url": "https://sportnewsafrica.com/actualites/calendrier-elite-one-cameroun-programme-et-horaires-du-week-end-2-3-janvier-2027/"
+   },
+   {
+    "title": "Exclusif : Koung Anicet en op\u00e9ration sauvetage \u00e0 Aigle du Moungo",
+    "url": "https://www.camfoot.com/actualites/exclusif-koung-anicet-en-operation-sauvetage-a-aigle-du-moungo,563588.html"
+   },
+   {
+    "title": "Elite One : Dynamo de Douala brise les ailes de l'Aigle du Moungo",
+    "url": "https://www.camfoot.com/actualites/elite-one-dynamo-de-douala-brise-les-ailes-de-laigle-du-moungo,563514.html"
+   }
+  ],
+  "verdict": "caution"
+ },
  "NagaWorld v National Defense|NagaWorld": {
   "at": "2027-01-01T20:43:46Z",
   "by": "desk",
