@@ -670,6 +670,27 @@
   "sport": "ncaab",
   "start": "2027-01-02T21:00:00Z"
  },
+ "ncaab|nc state wolfpack|clemson tigers": {
+  "at": "2027-01-02T12:57:22Z",
+  "away": "Clemson Tigers",
+  "by": "desk",
+  "call": "unread",
+  "flags": [],
+  "home": "NC State Wolfpack",
+  "news": "not found",
+  "numbers": "No current records or results were found for either side.",
+  "pick": "NC State Wolfpack",
+  "reads": 1,
+  "reason": "Only betting lines could be read for this game; no records, form or team news for either side were found.",
+  "sources": [
+   {
+    "title": "Clemson vs. North Carolina State prediction",
+    "url": "https://www.dimers.com/cbb/news/clemson-vs-north-carolina-state-prediction-01-02-2027-ac"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T18:00:00Z"
+ },
  "ncaab|new mexico state aggies|missouri state bears": {
   "at": "2027-01-02T06:55:45Z",
   "away": "Missouri State Bears",
@@ -713,6 +734,31 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-02T21:30:00Z"
+ },
+ "ncaab|ole miss rebels|georgia bulldogs": {
+  "at": "2027-01-02T12:57:22Z",
+  "away": "Georgia Bulldogs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Ole Miss Rebels",
+  "news": "nothing significant",
+  "numbers": "Ole Miss are 13-1; Georgia are 11-3 on a four-game winning run, all three losses in the four games before it.",
+  "pick": "Ole Miss Rebels",
+  "reads": 1,
+  "reason": "Ole Miss are 13-1 and ranked nineteenth, hosting a Georgia side at 11-3 in the SEC opener, with no injuries reported.",
+  "sources": [
+   {
+    "title": "No. 19 Ole Miss brings raised expectations into SEC opener vs. Georgia",
+    "url": "https://fieldlevelmedia.com/ncaab/no-19-ole-miss-brings-raised-expectations-into-sec-opener-vs-georgia/"
+   },
+   {
+    "title": "Bulldogs Begin SEC Play at Ole Miss",
+    "url": "https://georgiadogs.com/news/2027/1/1/mens-basketball-bulldogs-begin-sec-play-at-ole-miss"
+   }
+  ],
+  "sport": "ncaab",
+  "start": "2027-01-02T18:00:00Z"
  },
  "ncaab|queens university royals|eastern kentucky colonels": {
   "at": "2027-01-02T12:43:42Z",

@@ -255,5 +255,34 @@
   ],
   "sport": "ncaab",
   "start": "2027-01-03T01:00:00Z"
+ },
+ "nfl|los angeles chargers|kansas city chiefs": {
+  "at": "2027-01-02T12:57:22Z",
+  "away": "Kansas City Chiefs",
+  "by": "desk",
+  "call": "banker",
+  "flags": [],
+  "home": "Los Angeles Chargers",
+  "news": "Kansas City are without Xavier Worthy and kicker Harrison Butker, with Sneed questionable; the Chargers lose Daiyan Henley and Teair Tart.",
+  "numbers": "Kansas City are 10-5, second in the AFC West, and beat San Francisco 20-9 last week; the Chargers are 3-12 and 0-7 at home, winning two of their last three.",
+  "pick": "Kansas City Chiefs",
+  "reads": 1,
+  "reason": "Kansas City need a win to clinch a play-off place and visit a 3-12 Chargers side winless at home, with Mahomes fit.",
+  "sources": [
+   {
+    "title": "Week 17 Chiefs vs. Chargers: Odds, Preview",
+    "url": "https://www.thespread.com/nfl-articles/chiefs-vs-chargers-odds-preview-january-2-2027/"
+   },
+   {
+    "title": "Kansas City Chiefs make updates to final injury report for Week 17",
+    "url": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-updates-final-203000398.html"
+   },
+   {
+    "title": "Five Things to Watch on Saturday",
+    "url": "https://www.chiefs.com/news/five-things-to-watch-on-saturday-chiefs-vs-chargers"
+   }
+  ],
+  "sport": "nfl",
+  "start": "2027-01-03T01:00:00Z"
  }
 }
